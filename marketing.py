@@ -321,6 +321,29 @@ def find(args):
         print(result)
 
 
+def memory(rows):
+    import sessions
+    active=sessions.version()
+    latest=next(e for e in reversed(rows) if e['kind']=='skill')
+    require(latest.get('release')==active,'Phiên bản đang dùng khác nhật ký cập nhật skill')
+    stamp=datetime.fromisoformat(latest['at']).astimezone(timezone(timedelta(hours=7)))
+    print(f"Bộ nhớ repo · v{active} · {stamp:%d/%m/%Y} · {latest['event']} · Nhật ký {rows[-1]['event']}")
+    print('Quy tắc chung: README.md · AGENTS.md · skil/brand/brand-registry.md')
+    print('Tự tăng Z, ghi ngày theo giờ Việt Nam. Chỉ tăng X hoặc Y khi chủ biên yêu cầu.')
+    tasks={e['id']:e for e in rows}
+    pending=[e for e in tasks.values() if e['state']=='review']
+    print('Đề xuất đang chờ:',len(pending))
+    for e in pending:
+        if not e.get('proposal'):
+            print(e['id'],'· Cần duyệt rõ ·',e['summary'])
+            continue
+        p=e['proposal']
+        dest=current_path(p['target'])
+        ok=(ROOT/dest).is_file() and digest(dest)==p['base']
+        print(e['id'],dest,'·', 'Chưa áp dụng' if ok else 'Đích đã đổi, cần đối chiếu lại')
+        print(e['summary'])
+
+
 def skill_target(name):
     name = local(name)
     require(name.startswith('skil/') and name.endswith('/SKILL.md')
@@ -415,11 +438,19 @@ def intake(skill, source):
     require(not errors,'Cần kiểm tra: '+', '.join(errors))
 
 
-def prepare_release(rows, bump, edit):
+def prepare_release(rows, bump, edit, amend=None):
     event = rows[-1]
     previous = next((e['release'] for e in reversed(rows[:-1]) if 'release' in e), '1.3.1')
     x,y,z = map(int,previous.split('.'))
     version = {'patch':f'{x}.{y}.{z+1}', 'minor':f'{x}.{y+1}.0', 'major':f'{x+1}.0.0'}[bump]
+    if amend:
+        base=next(e for e in reversed(rows[:-1]) if e.get('release'))
+        tz=timezone(timedelta(hours=7))
+        require(amend==previous and 'v'+amend in event['approval'] and bump=='patch'
+                and datetime.fromisoformat(base['at']).astimezone(tz).date()==datetime.fromisoformat(event['at']).astimezone(tz).date(),
+                'Chỉ đính chính bản hiện hành trong ngày khi chủ biên chỉ rõ phiên bản.')
+        version,bump=previous,'amend'
+        event['amends']=base['event']
     event['release'] = version
     event['bump'] = bump
     prior = {k:v for row in rows[:-1] for k,v in row['files'].items()}
@@ -434,7 +465,8 @@ def prepare_release(rows, bump, edit):
     voice = SEO+'/skills/nhavan-editorial-voice'
     prefix = voice+'/references/seo-article-rules-v'
     old,new = prefix+previous+'.md',prefix+version+'.md'
-    require(digest(old)==prior[old],'Giữ nguyên bản lưu trữ: '+old)
+    if not amend:
+        require(digest(old)==prior[old],'Giữ nguyên bản lưu trữ: '+old)
     if not (ROOT/new).exists():
         stage(new,(ROOT/old).read_text('utf8').replace('v'+previous,'v'+version,1))
     else:
@@ -477,7 +509,7 @@ def main():
     access=sub.add_parser('intake',help='Kiểm tra đọc hai gốc cục bộ, không mở lịch sử')
     access.add_argument('--skill',type=Path,required=True)
     access.add_argument('--source',type=Path,required=True)
-    for command in ('status','check','changes','rebuild'):
+    for command in ('status','memory','check','changes','rebuild'):
         sub.add_parser(command)
     c = sub.add_parser('compare')
     c.add_argument('target')
@@ -504,6 +536,7 @@ def main():
     r.add_argument('--approval',help='Xác nhận phạm vi dùng chung của người dùng')
     r.add_argument('--bump', choices=('patch','minor','major'),default='patch',
                    help='Chỉ dùng minor hoặc major khi chủ biên yêu cầu rõ trong --approval')
+    r.add_argument('--amend-version',help='Đính chính trong ngày khi chủ biên chỉ rõ số phiên bản hiện hành')
     for arg in ('id','summary','next'):
         r.add_argument('--'+arg,required=True)
     r.add_argument('--kind',required=True,choices=KINDS)
@@ -517,6 +550,8 @@ def main():
         return compare(a.target,a.incoming)
     if a.cmd == 'find':
         return find(a)
+    if a.cmd=='memory':
+        return memory(events())
     if a.cmd == 'status':
         text = (ROOT/'status.md').read_text(encoding='utf-8')
         from collections import deque
@@ -595,7 +630,9 @@ def main():
             previous = {n:v for row in rows for n,v in row['files'].items()}
             for name,value in hashes.items():
                 rule = (Path(name).name in ('AGENTS.md','SKILL.md','README.md') or
-                        name.startswith(('skil/brand/', SEO+'/agents/', SEO+'/skills/')))
+                        name in ('marketing.py','sessions.py') or
+                        name.startswith(('skil/brand/', SEO+'/agents/', SEO+'/skills/',
+                                         SEO+'/scripts/', SEO+'/templates/')))
                 if rule and not name.startswith('reports/') and previous.get(name)!=value:
                     require(a.kind=='skill','Thay đổi quy tắc cần --kind skill và xác nhận dùng chung: '+name)
             e = dict(event=uuid4().hex[:12],at=datetime.now(timezone.utc).isoformat(timespec='seconds'),
@@ -608,7 +645,7 @@ def main():
             rows.append(e)
         updates = {}
         if a.cmd!='rebuild' and e['kind']=='skill':
-            updates,edit=prepare_release(rows,getattr(a,'bump','patch'),edit)
+            updates,edit=prepare_release(rows,getattr(a,'bump','patch'),edit,getattr(a,'amend_version',None))
         views = render(rows)
         if a.cmd!='rebuild':
             old = (ROOT/LOG).read_text(encoding='utf8') if rows[:-1] else ''

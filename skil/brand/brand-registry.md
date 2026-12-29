@@ -6,7 +6,7 @@ Ngày 2026-12-29 • `locked/verified` theo từng trường đã duyệt A1–E
 |---|---|---|
 | A1 | Khóa tên đầy đủ/ngắn, phương châm, người sáng lập, định danh, năm, tiền thân, mô hình, sứ mệnh, lĩnh vực, độc giả, font như bên dưới | [ĐÃ XÁC MINH: Người dùng _A1: Duyệt toàn bộ._] |
 | B7 | Cho dùng nội bộ, giới thiệu công khai và Person đối với trường phù hợp đã xác minh. B3/B4 ưu tiên tuyệt đối. Không chuyển mọi dữ kiện thành thuộc tính schema, không gán mặc định cho mọi bài. | [ĐÃ XÁC MINH: Người dùng _B7: C_] |
-| E1 cập nhật | Bản vận hành mới nhất đã duyệt `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.2.md`. Bản trước chỉ lưu trữ. | [ĐÃ XÁC MINH: Chủ biên áp dụng mục III cho Markdown và yêu cầu ghi nhớ dùng chung trong repo.] |
+| E1 cập nhật | Bản vận hành mới nhất đã duyệt `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.3.md`. Bản trước chỉ lưu trữ. | [ĐÃ XÁC MINH: Chủ biên áp dụng mục III cho Markdown và yêu cầu ghi nhớ dùng chung trong repo.] |
 
 | Trường | Giá trị và phạm vi | Bằng chứng |
 |---|---|---|
@@ -59,7 +59,7 @@ Ngày 2026-12-29 • `locked/verified` theo từng trường đã duyệt A1–E
 | Định hướng nội bộ | Chia sẻ tri thức, bảo tồn di sản ngôn từ, nuôi dưỡng văn hóa đọc. Không công bố thành danh sách giá trị cốt lõi. | [ĐÃ XÁC MINH: Người dùng _A2: B._] |
 | Nghiên cứu | Từ sự kiện cụ thể đến phân tích, chứng cứ, phản biện và giới hạn nhận định | [ĐÃ XÁC MINH: Người dùng _C1: Duyệt._] |
 | Thực hành | So sánh ví dụ, giải thích nguyên lý và đưa tiêu chí tự thực hành | [ĐÃ XÁC MINH: Người dùng _C2: Duyệt._] |
-| Tản văn | Bảo tồn ngôi kể, ký ức, nhịp điệu, khoảng lặng và chữ thường có chủ ý; không ép cấu trúc SEO học thuật | [ĐÃ XÁC MINH: Người dùng _C3: Duyệt._] |
+| Tản văn | Bảo tồn ngôi kể, ký ức, nhịp điệu, khoảng lặng theo giọng tác giả. Chỉ giữ chữ thường có chủ đích trong thơ hoặc sáng tác khi chủ biên đã xác nhận đúng trường hợp. Nếu nghi ngờ dụng ý, giữ nguyên đoạn đang xét, ghi vị trí và câu hỏi ngoài bài, trao đổi với chủ biên trước khi sửa. Không tự suy ra ngoại lệ từ thể loại. Không ép cấu trúc SEO học thuật | [ĐÃ XÁC MINH: Chủ biên xác nhận C3 phương án B, v1.3.3] |
 | Giọng mục tiêu | Học thuật rõ, gọn, chính xác, đọc trực tuyến thuận lợi | [ĐÃ XÁC MINH: skil/seo/references/source-promt-seo.txt:26–34] |
 | Điều cấm | Quy chụp tập thể, kỳ thị, công kích, nhồi từ khóa | [ĐÃ XÁC MINH: skil/seo/references/source-promt-seo.txt:33–34,71–73,83] |
 | Cách mô tả hạ tầng công khai | nhavan.vn dùng Astro trên Cloudflare Workers & Pages, media nhavan.org trên Cloudflare R2, đã triển khai IndexNow. Vercel là hạ tầng cũ. Thông tin khác trong README, bio GitHub và trang giới thiệu cần rà khi có PR. | [ĐÃ XÁC MINH: Người dùng _A3: Duyệt toàn bộ._] |

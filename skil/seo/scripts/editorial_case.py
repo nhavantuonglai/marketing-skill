@@ -39,7 +39,7 @@ def number_issues(text):
 
 
 def sentence_issue(text):
-    for m in re.finditer(r'(?:^|[.!?]\s+)(?:#{1,6}\s+|–\s+)?[_“"]?([^\W\d_])([\w./@-]*)',text):
+    for m in re.finditer(r'(?:^|(?<=[.!?])\s+)(?:#{1,6}\s+|–\s+)?[_“"]?([^\W\d_])([\w/@-]*(?:\.\w+)*)',text):
         if m[1].islower() and not re.search(r'[-./@_]',m[2]):
             return True
     return False

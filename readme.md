@@ -42,6 +42,16 @@ Lệnh chỉ đọc. Báo riêng đường dẫn đã phân giải, tệp mở �
 
 ## Phạm vi ghi nhớ khi tiếp nhận yêu cầu mới
 
+### Ghi nhớ qua phiên và thiết bị
+
+Quy tắc tiếp nhận này có hiệu lực trên toàn repo. Mọi phiên thường chạy `python marketing.py memory` sau khi kiểm tra hai đường dẫn. So phiên bản, ngày, mã cập nhật skill và mã nhật ký mới nhất với bản bàn giao. Khi có chênh lệch, đối chiếu các thay đổi cục bộ và lấy bản đã đồng bộ trước khi ghi tiếp. Cùng phiên bản chưa chắc cùng danh sách đề xuất. Phiên QA độc lập hoãn bước này đến sau `session first`.
+
+Mặc định ghi vào bộ kỹ năng mọi điều chỉnh được chủ biên yêu cầu rõ cho cách làm chung, dù nhỏ và dù không nhắc lại cụm từ _ghi nhớ._ Không tự nâng yêu cầu sửa riêng một bài thành quy ước chung. Đề xuất chưa duyệt phải có mã để tra tiếp qua phiên nếu đủ điều kiện ghi tạm. Với thay đổi cần duyệt rõ, ghi đầu việc `review` kèm nội dung cần quyết định trong `status.md` qua `record`, không thay quy chuẩn trước khi có quyết định. Không lưu yêu cầu chỉ dùng trong phiên.
+
+Khi tiếp nhận trên máy khác, đọc trạng thái chờ bằng `memory` và `status`. Không coi việc mở phiên hay đổi máy là đồng ý. Nếu không xác định được tin nhắn kế tiếp sau khi thông báo đề xuất, trình lại thay vì tự duyệt. Sau khi ghi, chạy `check` và `memory`, bàn giao số phiên bản, mã sự kiện và đề xuất còn chờ. Chỉ xác nhận đồng bộ sang thiết bị khác khi đã kiểm tra bản ở đó.
+
+### Xác định phạm vi
+
 Bộ nhớ dùng chung nằm trong repo. Mỗi phiên mới đọc `AGENTS.md`, `README.md` và quy chuẩn được chỉ định trong `skil/brand/brand-registry.md`. Phiên QA sạch chỉ đọc hướng dẫn cần thiết và quy chuẩn trước khi khóa nhận định, không tra lịch sử hay báo cáo. Khi đổi máy, dùng đúng bản repo đã đồng bộ hoặc gói bàn giao mới nhất.
 
 Với từng yêu cầu mới, kể cả thay đổi nhỏ về tên tệp, ngày, phiên bản hoặc cách trình bày, xác định phạm vi trước khi xử lý. Nếu chủ biên yêu cầu áp dụng chung hoặc ghi nhớ, cập nhật ngay quy tắc đích, mẫu, bộ kiểm tra và hướng dẫn liên quan, ghi sự kiện cấp repo rồi kiểm tra lại. Nêu rõ quy tắc đã nạp, chỉ áp dụng lần này hay đang chờ duyệt. Không coi tin nhắn hoặc nhật ký riêng lẻ là quy tắc đang hoạt động. Nếu chưa rõ phạm vi, áp dụng thủ tục bên dưới.
@@ -78,9 +88,11 @@ Cuối phản hồi hỏi duyệt theo mã: Nhập phần chọn, dùng tạm, g
 
 – Viết số đếm, năm và tỷ lệ bằng chữ số, ví dụ 5, 20, 348, 2025, 10%, 10.000. Viết thứ tự bằng chữ, chẳng hạn thứ nhất, thứ hai, thứ ba. Dùng số La Mã cho thế kỷ, ví dụ thế kỷ XV, thế kỷ XIX. Viết niên đại như năm 500 TCN. Giữ số mục, mã quyết định, số phiên bản, ngày tháng và số trong tên riêng đúng chức năng.
 
-– Khi soát, phân biệt số đếm với từ chỉ lượng không xác định và phân biệt tên riêng với viết hoa tùy tiện. Không thay chữ trong trích dẫn nguyên văn. Nếu cần, diễn giải có dẫn nguồn. Không áp đặt cách viết hoa lên dụng ý nghệ thuật đã được xác nhận theo C3.
+– Khi soát, phân biệt số đếm với từ chỉ lượng không xác định và phân biệt tên riêng với viết hoa tùy tiện. Chỉ giữ chữ thường có chủ đích trong thơ hoặc sáng tác khi chủ biên đã xác nhận đúng trường hợp. Nếu nghi ngờ dụng ý, giữ nguyên đoạn đang xét, ghi vị trí và câu hỏi ngoài bài, trao đổi với chủ biên trước khi sửa. Không tự suy ra ngoại lệ từ thể loại.
 
-Áp dụng cho toàn bộ văn bản trình bày trong repo và mọi bài tạo hoặc biên tập trong `/van`. Sau dấu hai chấm trong văn bản trình bày, viết hoa chữ đầu tiên, kể cả khi có dấu mở trích dẫn, liên kết hoặc ký hiệu nhấn mạnh. Ví dụ: _Một câu chuyện._ Giữ nguyên cú pháp kỹ thuật, mã, khóa YAML, URL, email, đường dẫn và định danh. Không sửa nguyên văn nguồn để ép kiểu chữ; nếu cần, chuyển sang lời dẫn gián tiếp có căn cứ.
+Ví dụ chuyển từ `"văn học là một hành trình... đi tìm con người."` thành `_Văn học là một hành trình… đi tìm con người._`
+
+Áp dụng cho toàn bộ văn bản trình bày trong repo và mọi bài tạo hoặc biên tập trong `/van`. Sau dấu hai chấm trong văn bản trình bày, viết hoa chữ đầu tiên, kể cả khi có dấu mở trích dẫn, liên kết hoặc ký hiệu nhấn mạnh. Ví dụ: _Một câu chuyện._ Giữ nguyên cú pháp kỹ thuật, mã, khóa YAML, URL, email, đường dẫn và định danh. Quy chuẩn biên tập có ưu tiên cao nhất đối với văn bản hiển thị. Dữ liệu đầu vào là căn cứ đối chiếu. Giữ bản nguồn và cú pháp kỹ thuật, nhưng chuẩn hóa phần chữ hiển thị, kể cả trích dẫn ngắn và dài. Giữ từ ngữ, ý nghĩa, số liệu và nguồn dẫn. Không gọi bản đã chuẩn hóa là bản sao từng ký tự. Nếu thay hình thức có thể làm sai nghĩa, hỏi chủ biên trước khi sửa.
 
 Mỗi lần cập nhật skill được ghi nhận bằng một sự kiện `skill` tương ứng một phiên bản `vX.Y.Z` và một mục H3 trong lịch sử. Tự tăng Z một đơn vị. Chỉ tăng X hoặc Y khi chủ biên yêu cầu rõ, ghi căn cứ trong `--approval` và dùng `--bump major` hoặc `--bump minor` tương ứng. Đặt các thành phần thấp hơn về 0 khi tăng cấp. Phiên bài viết, dữ liệu và báo cáo riêng không tăng phiên bản.
 
@@ -220,7 +232,9 @@ python marketing.py check
 
 ## Lịch sử phiên bản
 
-### v1.3.3 – Quy tắc định dạng và ghi nhớ trong repo
+### v1.3.3 – 29/12/2026 – Quy tắc định dạng và ghi nhớ trong repo
+
+Đính chính theo yêu cầu giữ số v1.3.3 của chủ biên: C3 cần xác nhận riêng, dữ liệu nguồn dùng để đối chiếu và phần trích dẫn hiển thị phải được chuẩn hóa. Mã sự kiện phân biệt hai bản cùng số. Các lần cập nhật thông thường vẫn tự tăng Z.
 
 Áp dụng mục III cho Markdown và bài viết. Bổ sung rà soát số, thứ tự, thế kỷ, tiêu đề và dấu câu. Kiểm tra ngày của từng phiên bản từ v1.3.2 theo giờ Việt Nam. Yêu cầu áp dụng chung phải được ghi vào quy tắc đang vận hành.
 

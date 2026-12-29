@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `bb5a5be7fbf2` · 2026-12-29T13:13:33+00:00 · 31 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `a6756bc38579` · 2026-12-29T13:40:15+00:00 · 33 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: Viết hoa sau dấu hai chấm trong repo và /van. Đồng bộ README và tự tăng phiên bản vá. → Tiếp nhận yêu cầu rà soát các bài cũ, sao lưu trước khi sửa.
+Lần ghi cuối: Làm rõ C3, hỏi trước khi sửa nếu nghi vấn. Chuẩn hóa hình thức trích dẫn theo quy chuẩn, giữ nguồn để đối chiếu. → Chờ chủ biên chọn nhóm bài cần rà soát.
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -30,11 +30,15 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 – `seo-semrush` · Tạm gác · Semrush hết API units. → Giữ MCP tắt, dùng dữ liệu Google.
 
-– `seo-tech` · Chưa làm · Pha 5–6 chưa triển khai. → Chờ QA, diff, HTML và mốc đo.
+– `seo-tech` · Chưa làm · Pha 5 – 6 chưa triển khai. → Chờ QA, diff, HTML và mốc đo.
 
-– `seo-topic-review` · Chưa làm · 1.096 bài nhóm 08–10 còn chờ đánh giá mức phù hợp. → Chọn một nhóm và đọc theo lô nhỏ.
+– `seo-topic-review` · Chưa làm · 1.096 bài nhóm 08 – 10 còn chờ đánh giá mức phù hợp. → Chọn một nhóm và đọc theo lô nhỏ.
 
 ## Đã xong gần nhất
+
+– `editorial-exceptions-133` · Đã xong · Làm rõ C3, hỏi trước khi sửa nếu nghi vấn. Chuẩn hóa hình thức trích dẫn theo quy chuẩn, giữ nguồn để đối chiếu. → Chờ chủ biên chọn nhóm bài cần rà soát.
+
+– `shared-editorial-memory` · Đã xong · Chuẩn hóa tiếp nhận thay đổi nhỏ và đề xuất qua phiên, đồng bộ ngày phiên bản và quy tắc định dạng mục III. → Dùng memory và status khi nhận repo. Giữ quy trình QA sạch cho từng bài.
 
 – `editorial-case-132` · Đã xong · Viết hoa sau dấu hai chấm trong repo và /van. Đồng bộ README và tự tăng phiên bản vá. → Tiếp nhận yêu cầu rà soát các bài cũ, sao lưu trước khi sửa.
 
@@ -51,10 +55,6 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 – `seo-doi-chieu-31` · Đã xong · C1–C10 đã duyệt: v1.2 thay v1.1. Sửa trực tiếp toàn lô, sao lưu tracking theo phiên, lịch sử bài trong history. QA độc lập trước khi xem lịch sử. Chuẩn hóa meta, dấu câu và kiểm chứng ngoài bài. Giữ nguồn bất biến. → Phiên thường tra session resume. Phiên QA mới chốt vòng một trước khi mở lịch sử.
 
 – `marketing-tool-check` · Đã xong · Đã xóa chú thích Python, sửa phép trừ ở validator và khôi phục định dạng bản xem theo readme. Kiểm tra chung đã bao gồm cú pháp Python. → Dùng check trước bàn giao.
-
-– `seo-batch-001-format` · Đã xong · Đối chiếu các thay đổi dấu câu đã có trong bốn nháp và bỏ xuống dòng cuối tệp. → Giữ trạng thái chờ QA của từng bài.
-
-– `seo-query-notation` · Đã xong · Đã khôi phục dấu trừ truy vấn nhóm 18 theo dòng 72 GSC, khớp mã băm dữ liệu ban đầu. → Dùng nguyên văn truy vấn nguồn.
 
 ## Bàn giao theo việc đang mở
 
