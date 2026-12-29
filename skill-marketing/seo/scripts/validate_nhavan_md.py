@@ -1,4 +1,3 @@
-"""Read-only lint for the simple YAML subset used by Astro's van collection."""
 import argparse
 from collections import Counter
 from datetime import datetime
@@ -10,7 +9,6 @@ import unicodedata
 from urllib.parse import urlsplit
 
 FLAG = "[CẦN KIỂM CHỨNG]"
-# D4: examples, not an exhaustive vocabulary. Other terms get human review.
 ALLOW = set("SEO ADN AI".split())
 WORD = re.compile(r"[^\W_]+(?:[.,](?=\d)\d+)*", re.UNICODE)
 UPPER = "A-ZĐÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂĨŨƠƯ" + "".join(chr(i) for i in range(0x1EA0, 0x1EFA, 2))
@@ -25,7 +23,6 @@ FILE_PATH = re.compile(r"(?<!\w)(?:[A-Za-z]:[\\/]|\.{0,2}[\\/]|[\w.-]+[\\/])(?:[
 
 
 def scalar(value):
-    """Reject ambiguous YAML rather than treating a broken scalar as verified."""
     if value.startswith('"'):
         data, end = json.JSONDecoder().raw_decode(value)
         if value[end:].strip() and not value[end:].lstrip().startswith("#"):
@@ -73,7 +70,7 @@ def frontmatter(lines, issue, image):
         if not row.strip() or row.lstrip().startswith("#"):
             continue
         if parent == "tags" and row.lstrip().startswith("- "):
-            continue  # the multiline declaration itself is already flagged
+            continue
         match = re.fullmatch(r"( *)([\w-]+):(?:\s+(.*))?", row)
         if not match:
             issue(n, "YAML sai cú pháp hoặc ngoài tập hỗ trợ")
@@ -131,7 +128,6 @@ def frontmatter(lines, issue, image):
 
 
 def prose(lines, start, image):
-    """Mask technical regions while retaining physical line numbers."""
     clean, fence = [], None
     for n, line in enumerate(lines[start:], start + 1):
         if fence:
@@ -239,9 +235,9 @@ def inspect(path, args):
                     section["words"] += len(words)
         line = re.sub(r"^\s*-\s+", "", line)
         if "..." in line:
-            issue(n, "dùng… thay ...")
+            issue(n, "dùng … thay ...")
         if "-" in line:
-            issue(n, "kiểm tra – hoặc --, dùng – trong văn xuôi")
+            issue(n, "kiểm tra - hoặc --, dùng – trong văn xuôi")
         if '"' in line:
             issue(n, 'ngoặc kép trong văn xuôi, dùng _…_')
         if re.search(r"(?<!\w)_[^_\n]+_[.,;:!?…]", line):

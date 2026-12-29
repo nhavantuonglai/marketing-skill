@@ -1,4 +1,3 @@
-"""Portable marketing workspace. Python 3.9+, standard library, no network."""
 import argparse
 import csv
 import difflib
@@ -128,7 +127,7 @@ def catalog():
 
 def line(e):
     items = ' · '+', '.join(e['items']) if e['items'] else ''
-    return f"- `{e['id']}`{items} · {STATES[e['state']]} · {e['summary']} → {e['next']}"
+    return f"– `{e['id']}`{items} · {STATES[e['state']]} · {e['summary']} → {e['next']}"
 
 
 def presentation(text):
@@ -144,14 +143,29 @@ def check_style():
         if not name.isascii() or any(part != part.lower() and part not in ('AGENTS.md','SKILL.md')
                                      for part in path.parts):
             errors.append(name)
+        if path.suffix == '.py':
+            compile((ROOT/name).read_bytes(),name,'exec')
         if path.suffix != '.md':
             continue
+        source = (ROOT/name).read_text(encoding='utf8')
+        if source.endswith('\n'):
+            errors.append(name+' (xuống dòng cuối tệp)')
         fenced = False
-        for n, text in enumerate((ROOT/name).read_text(encoding='utf8').splitlines(),1):
+        frontmatter = source.startswith('---\n')
+        previous_item = False
+        for n, text in enumerate(source.splitlines(),1):
+            if frontmatter:
+                if n>1 and text=='---':
+                    frontmatter = False
+                continue
+            item = not fenced and text.lstrip().startswith('– ')
+            if not fenced and (text.lstrip().startswith('- ') or (item and previous_item)):
+                errors.append(f'{name}:{n} (dấu liệt kê hoặc dòng phân cách)')
+            previous_item = item
             if text.lstrip().startswith(('```','~~~')):
                 fenced = not fenced
             elif not fenced and ('*' in re.sub(r'`[^`]*`','',text)
-                                 or (path.name=='SKILL.md' and re.match(r'^\t* +(?:[-+]|\d+[.)])\s',text))):
+                                 or (path.name=='SKILL.md' and re.match(r'^\t* +(?:[–+]|\d+[.)])\s',text))):
                 errors.append(f'{name}:{n}')
     require(not errors,'Kiểm tra tên tệp hoặc định dạng Markdown: '+', '.join(errors))
 
@@ -195,9 +209,9 @@ def render(rows):
               '', '## Đang làm, chờ duyệt và bị chặn', '']
     current = {e['event'] for e in [*latest.values(), *by_item.values()]}
     recent = [e for e in reversed(rows) if e['event'] in current]
-    status += [line(e) for e in recent if e['state'] in ('active','review','blocked')] or ['- Không có.']
+    status += [line(e) for e in recent if e['state'] in ('active','review','blocked')] or ['– Không có.']
     status += ['', '## Chưa làm hoặc tạm gác', '']
-    status += [line(e) for e in recent if e['state'] in ('planned','hold')] or ['- Không có.']
+    status += [line(e) for e in recent if e['state'] in ('planned','hold')] or ['– Không có.']
     status += ['', '## Đã xong gần nhất', ''] + [line(e) for e in recent if e['state']=='done'][:10]
     status += ['', '## Bàn giao theo việc đang mở', '']
     for e in recent:
@@ -206,9 +220,10 @@ def render(rows):
         links = [f'[{Path(n).name}]({n})' for n,v in e['files'].items() if v and
                  n.startswith(SEO+'/') and ('/work/' in n or '/reports/' in n) and (ROOT/presentation(n)).is_file()]
         if links:
-            status.append(f"- `{e['id']}` {' '.join(e['items'])}: " + ' · '.join(links))
-    return {'status.md': presentation('\n'.join(status)).rstrip()+'\n',
-            DATA+'/index.md': presentation('\n'.join(idx)).rstrip()+'\n', 'tracking/content.csv':buf.getvalue()}
+            status.append(f"– `{e['id']}` {' '.join(e['items'])}: " + ' · '.join(links))
+    body = re.sub(r'\n+(?=– )', '\n\n', '\n'.join(status))
+    return {'status.md': presentation(body).rstrip(),
+            DATA+'/index.md': presentation('\n'.join(idx)).rstrip(), 'tracking/content.csv':buf.getvalue()}
 
 
 def replace(name, text):
@@ -451,5 +466,5 @@ if __name__ == '__main__':
             stream.reconfigure(encoding='utf-8')
     try:
         main()
-    except (ValueError, OSError, KeyError, csv.Error) as exc:
+    except (ValueError, OSError, KeyError, csv.Error, SyntaxError) as exc:
         sys.exit('Lỗi: '+str(exc))

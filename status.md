@@ -1,16 +1,14 @@
 # Tiếp nhận marketing-skill
 
-Mốc `803fef743127` · 2026-12-29T07:20:48+00:00 · 18 sự kiện. Bản xem tự sinh từ [nhật ký](history/events.jsonl).
+Mốc `9c7945aab3c5` · 2026-12-29T11:15:01+00:00 · 21 sự kiện. Bản xem tự sinh từ [nhật ký](history/events.jsonl).
 
-Lần ghi cuối: Bổ sung tổng quan bộ kỹ năng, chuẩn hóa danh sách tài liệu và bỏ ký tự xuống dòng cuối Markdown. → Dùng quy ước này cho tài liệu và bản xem tự sinh.
+Lần ghi cuối: Đã xóa chú thích Python, sửa phép trừ ở validator và khôi phục định dạng bản xem theo readme. Kiểm tra chung đã bao gồm cú pháp Python. → Dùng check trước bàn giao.
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có lịch sử xử lý riêng. 1,264 dòng từ khóa theo nguồn.
 
 [Quy trình và menu](readme.md) · [SEO](skill-marketing/seo/SKILL.md) · [Cụm](skill-marketing/seo/data/index.md) · [Theo dõi bài](tracking/content.csv)
 
 ## Đang làm, chờ duyệt và bị chặn
-
-– `seo-query-notation` · Chờ duyệt · Ghi nhận khác biệt có sẵn trong nhóm 18: một truy vấn công thức dùng dấu gạch dài thay dấu trừ. Giữ tệp hiện có. → Đối chiếu GSC gốc trước khi dùng truy vấn này để so khớp chính xác.
 
 – `seo-batch-001` · Chờ duyệt · Pha 3 đã giao 5 nháp từ bài gốc, 65 cờ; chưa QA. → A hoặc F: Pha 4 trong phiên mới, dùng index.md của lô.
 
@@ -35,6 +33,12 @@ Lần ghi cuối: Bổ sung tổng quan bộ kỹ năng, chuẩn hóa danh sách
 – `seo-topic-review` · Chưa làm · 1.096 bài nhóm 08–10 còn chờ đánh giá mức phù hợp. → Chọn một nhóm và đọc theo lô nhỏ.
 
 ## Đã xong gần nhất
+
+– `marketing-tool-check` · Đã xong · Đã xóa chú thích Python, sửa phép trừ ở validator và khôi phục định dạng bản xem theo readme. Kiểm tra chung đã bao gồm cú pháp Python. → Dùng check trước bàn giao.
+
+– `seo-batch-001-format` · Đã xong · Đối chiếu các thay đổi dấu câu đã có trong bốn nháp và bỏ xuống dòng cuối tệp. → Giữ trạng thái chờ QA của từng bài.
+
+– `seo-query-notation` · Đã xong · Đã khôi phục dấu trừ truy vấn nhóm 18 theo dòng 72 GSC, khớp mã băm dữ liệu ban đầu. → Dùng nguyên văn truy vấn nguồn.
 
 – `marketing-markdown` · Đã xong · Bổ sung tổng quan bộ kỹ năng, chuẩn hóa danh sách tài liệu và bỏ ký tự xuống dòng cuối Markdown. → Dùng quy ước này cho tài liệu và bản xem tự sinh.
 

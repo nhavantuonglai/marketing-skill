@@ -1,4 +1,3 @@
-"""Read-only inventory. No network, API calls or cache writes."""
 import argparse
 import json
 import sys
