@@ -1,6 +1,7 @@
 """Portable marketing workspace. Python 3.9+, standard library, no network."""
 import argparse
 import csv
+import difflib
 from datetime import datetime, timezone
 import hashlib
 import io
@@ -16,7 +17,7 @@ ROOT = Path(__file__).resolve().parent
 SEO = 'skill-marketing/seo'
 DATA = SEO + '/data'
 LOG = 'history/events.jsonl'
-VIEWS = {'STATUS.md', 'tracking/content.csv', DATA + '/INDEX.md'}
+VIEWS = {'status.md', 'tracking/content.csv', DATA + '/index.md'}
 STATES = {'planned': 'Chưa làm', 'active': 'Đang làm', 'review': 'Chờ duyệt',
           'blocked': 'Bị chặn', 'hold': 'Tạm gác', 'done': 'Đã xong'}
 KINDS = ('skill', 'data', 'brief', 'draft', 'qa', 'report', 'decision', 'workflow', 'task')
@@ -73,6 +74,10 @@ def events():
                 and e['summary'].strip() and e['next'].strip() and e['id']
                 and isinstance(e['items'], list) and isinstance(e['files'], dict),
                 f'Sự kiện lỗi hoặc trùng tại dòng {n}')
+        if 'scope' in e:
+            require(e['scope'] in ('repo','task') and
+                    (e['scope']!='repo' or e.get('approval','').strip()) and
+                    (e['kind']!='skill' or e['scope']=='repo'), f'Phạm vi ghi nhớ lỗi tại dòng {n}')
         datetime.fromisoformat(e['at'])
         seen.add(e['event'])
         rows.append(e)
@@ -123,7 +128,32 @@ def catalog():
 
 def line(e):
     items = ' · '+', '.join(e['items']) if e['items'] else ''
-    return f"- `{e['id']}`{items} · {STATES[e['state']]} · {e['summary']} → **{e['next']}**"
+    return f"- `{e['id']}`{items} · {STATES[e['state']]} · {e['summary']} → {e['next']}"
+
+
+def presentation(text):
+    for stem in ('README', 'STATUS', 'INDEX'):
+        text = text.replace(stem+'.md', stem.lower()+'.md')
+    return text.replace('**', '')
+
+
+def check_style():
+    errors = []
+    for name in [*files(), *VIEWS]:
+        path = Path(name)
+        if not name.isascii() or any(part != part.lower() and part not in ('AGENTS.md','SKILL.md')
+                                     for part in path.parts):
+            errors.append(name)
+        if path.suffix != '.md':
+            continue
+        fenced = False
+        for n, text in enumerate((ROOT/name).read_text(encoding='utf8').splitlines(),1):
+            if text.lstrip().startswith(('```','~~~')):
+                fenced = not fenced
+            elif not fenced and ('*' in re.sub(r'`[^`]*`','',text)
+                                 or (path.name=='SKILL.md' and re.match(r'^\t* +(?:[-+]|\d+[.)])\s',text))):
+                errors.append(f'{name}:{n}')
+    require(not errors,'Kiểm tra tên tệp hoặc định dạng Markdown: '+', '.join(errors))
 
 
 def render(rows):
@@ -158,10 +188,10 @@ def render(rows):
     last = rows[-1]
     status = ['# Tiếp nhận marketing-skill', '',
               f"Mốc `{last['event']}` · {last['at']} · {len(rows)} sự kiện. Bản xem tự sinh từ [nhật ký]({LOG}).",
-              '', f"**Lần ghi cuối:** {last['summary']} → {last['next']}", '',
+              '', f"Lần ghi cuối: {last['summary']} → {last['next']}", '',
               f"Đã phân loại sơ bộ {len(entries):,} bài; {len(set(entries) & set(by_item))} bài có lịch sử xử lý riêng. "
               f"{sum(len(rs) for k, _, rs in indexes if k=='keywords'):,} dòng từ khóa theo nguồn.",
-              '',f'[Quy trình và menu](README.md) · [SEO]({SEO}/SKILL.md) · [Cụm]({DATA}/INDEX.md) · [Theo dõi bài](tracking/content.csv)',
+              '',f'[Quy trình và menu](readme.md) · [SEO]({SEO}/SKILL.md) · [Cụm]({DATA}/index.md) · [Theo dõi bài](tracking/content.csv)',
               '', '## Đang làm, chờ duyệt và bị chặn', '']
     current = {e['event'] for e in [*latest.values(), *by_item.values()]}
     recent = [e for e in reversed(rows) if e['event'] in current]
@@ -174,11 +204,11 @@ def render(rows):
         if e['state'] in ('done','hold'):
             continue
         links = [f'[{Path(n).name}]({n})' for n,v in e['files'].items() if v and
-                 n.startswith(SEO+'/') and ('/work/' in n or '/reports/' in n) and (ROOT/n).is_file()]
+                 n.startswith(SEO+'/') and ('/work/' in n or '/reports/' in n) and (ROOT/presentation(n)).is_file()]
         if links:
             status.append(f"- `{e['id']}` {' '.join(e['items'])}: " + ' · '.join(links))
-    return {'STATUS.md': '\n'.join(status).rstrip()+'\n',
-            DATA+'/INDEX.md': '\n'.join(idx).rstrip()+'\n', 'tracking/content.csv':buf.getvalue()}
+    return {'status.md': presentation('\n'.join(status)).rstrip()+'\n',
+            DATA+'/index.md': presentation('\n'.join(idx)).rstrip()+'\n', 'tracking/content.csv':buf.getvalue()}
 
 
 def replace(name, text):
@@ -219,20 +249,95 @@ def find(args):
         print(result)
 
 
+def skill_target(name):
+    name = local(name)
+    require(name.startswith('skill-marketing/') and name.endswith('/SKILL.md')
+            and (ROOT/name).is_file(), 'Cần đường dẫn SKILL.md đang có trong repo.')
+    return name
+
+
+def compare(target, incoming):
+    current = ROOT/skill_target(target)
+    candidate = Path(incoming)
+    texts = []
+    for label, path in [('Hiện tại',current),('Đầu vào',candidate)]:
+        raw = path.read_bytes()
+        print(label, 'SHA-256', hashlib.sha256(raw).hexdigest())
+        texts.append(raw.decode('utf-8-sig').splitlines())
+    if texts[0] == texts[1]:
+        print('Nội dung trùng sau khi chuẩn hóa xuống dòng và BOM.')
+    else:
+        for line_text in difflib.unified_diff(*texts,fromfile='hien-tai',tofile='de-xuat',lineterm=''):
+            print(line_text)
+
+
+def proposal(a, rows):
+    name = skill_target(a.target)
+    require(all(s.strip() for s in (a.before,a.after,a.reason)) and a.before!=a.after,
+            'Cần nội dung cũ, nội dung mới khác nhau và căn cứ.')
+    text = (ROOT/name).read_text(encoding='utf8')
+    require(text.count(a.before)==1, 'Đoạn cũ phải khớp đúng một lần.')
+    require(name not in differences(rows),'Ghi nhận bản đích hiện tại trước khi đề xuất.')
+    code = uuid4().hex[:12]
+    return dict(event=code, id='pending-'+code, kind='decision', state='review', scope='task',
+                summary=f'Tạm lưu {code} · {name}: {a.reason}',
+                next='Xét tin người dùng sau thông báo; chưa áp dụng.',
+                files={}, items=[], proposal=dict(target=name, base=digest(name),
+                                                  before=a.before, after=a.after))
+
+
+def resolution(a, rows):
+    task = 'pending-'+a.code
+    prev = next((r for r in reversed(rows) if r['id']==task),None)
+    require(prev and prev.get('proposal') and prev['state']=='review',
+            'Mã không tồn tại hoặc đề xuất đã đóng.')
+    event = dict(event=uuid4().hex[:12],id=task,kind='decision',state='done',scope='task',
+                 summary='Đã đóng đề xuất '+a.code, next='Giữ nguyên skill.', files={},items=[])
+    if a.decision=='reject':
+        return event, None
+    require(a.next_user_turn,'Chưa xác nhận lượt người dùng kế tiếp sau thông báo.')
+    p = prev['proposal']
+    name = skill_target(p['target'])
+    require(digest(name)==p['base'] and name not in differences(rows),
+            'Skill đã thay đổi, cần đối chiếu và trình lại.')
+    old = (ROOT/name).read_bytes()
+    text = old.decode('utf8').replace('\r\n','\n')
+    require(text.count(p['before'])==1,'Đoạn đích không còn duy nhất.')
+    new = text.replace(p['before'],p['after'],1)
+    event.update(kind='skill',scope='repo',summary=f'Đã áp dụng {a.code} vào {name}.',
+                 approval='Duyệt tự động: tác nhân xác nhận lượt kế tiếp không từ chối.',
+                 next='Dùng phiên bản đã cập nhật.',files={name:hashlib.sha256(new.encode()).hexdigest()})
+    return event, (name,old,new)
+
+
 def main():
     parser = argparse.ArgumentParser(description='Tiếp nhận và ghi lịch sử marketing-skill ngoại tuyến.')
     sub = parser.add_subparsers(dest='cmd',required=True)
     for command in ('status','check','changes','rebuild'):
         sub.add_parser(command)
+    c = sub.add_parser('compare')
+    c.add_argument('target')
+    c.add_argument('incoming')
+    p = sub.add_parser('propose')
+    p.add_argument('target')
+    for arg in ('before','after','reason'):
+        p.add_argument('--'+arg,required=True)
+    d = sub.add_parser('resolve')
+    d.add_argument('code')
+    d.add_argument('--decision',choices=['auto','reject'],required=True)
+    d.add_argument('--next-user-turn',action='store_true')
     f = sub.add_parser('find')
     f.add_argument('text')
     f.add_argument('--group',help='Tên tệp cụm, bỏ .csv')
     f.add_argument('--scope',choices=['all','articles','keywords'],default='all')
     f.add_argument('--limit',type=int,default=12)
     h = sub.add_parser('history')
+    h.add_argument('--scope',choices=['repo','task','legacy'])
     for arg in ('id','item','kind','file'):
         h.add_argument('--'+arg)
     r = sub.add_parser('record')
+    r.add_argument('--scope',choices=['repo','task'],default='task')
+    r.add_argument('--approval',help='Xác nhận phạm vi dùng chung của người dùng')
     for arg in ('id','summary','next'):
         r.add_argument('--'+arg,required=True)
     r.add_argument('--kind',required=True,choices=KINDS)
@@ -240,10 +345,12 @@ def main():
     for arg in ('file','removed','item'):
         r.add_argument('--'+arg,action='append',default=[])
     a = parser.parse_args()
+    if a.cmd=='compare':
+        return compare(a.target,a.incoming)
     if a.cmd == 'find':
         return find(a)
     if a.cmd == 'status':
-        text = (ROOT/'STATUS.md').read_text(encoding='utf-8')
+        text = (ROOT/'status.md').read_text(encoding='utf-8')
         from collections import deque
         with (ROOT/LOG).open(encoding='utf8') as log:
             last = json.loads(deque(log,1).pop())
@@ -255,8 +362,11 @@ def main():
     if a.cmd == 'history':
         for e in rows:
             if ((not a.id or a.id==e['id']) and (not a.item or a.item in e['items'])
-                    and (not a.kind or a.kind==e['kind']) and (not a.file or a.file in e['files'])):
-                print(e['at'],e['event'],line(e),', '.join(e['items']),', '.join(e['files']))
+                    and (not a.kind or a.kind==e['kind']) and (not a.scope or a.scope==e.get('scope','legacy'))
+                    and (not a.file or any(a.file.replace('\\','/').lower()==n.lower() for n in e['files']))):
+                print(e['at'],e['event'],e.get('scope','legacy'),e.get('approval',''),line(e),', '.join(e['files']))
+                if 'proposal' in e:
+                    print(json.dumps(e['proposal'],ensure_ascii=False))
         return
     if a.cmd in ('changes','check'):
         diffs = differences(rows)
@@ -267,6 +377,7 @@ def main():
         stale = [p for p,s in views.items() if not (ROOT/p).is_file() or (ROOT/p).read_text(encoding='utf-8')!=s]
         require(not stale,'Bản xem cần rebuild: '+', '.join(stale))
         require(not diffs,'Ghi nhận các thay đổi bằng record trước khi bàn giao.')
+        check_style()
         print('OK · nhật ký, dữ liệu và bản xem khớp.')
         return
     lock = ROOT/'history/.write.tmp'
@@ -275,29 +386,58 @@ def main():
         f.write(str(os.getpid()))
     try:
         rows = events() if (ROOT/LOG).exists() else []
+        edit = None
+        if a.cmd=='propose':
+            e = proposal(a,rows)
+        if a.cmd=='resolve':
+            e,edit = resolution(a,rows)
         if a.cmd=='record':
+            require(not a.id.startswith('pending-'),'Mã pending- dành cho propose/resolve.')
             require(re.fullmatch('[a-z0-9][a-z0-9-]*',a.id),'Mã việc cần dùng kebab-case')
             require(all(x.strip() and '\n' not in x for x in [a.summary,a.next]),'Cần nội dung và bước tiếp theo trên một dòng')
             names = [local(n) for n in a.file]
             removed = [local(n) for n in a.removed]
-            require(all(not (ROOT/n).exists() for n in removed),'Tệp chưa bị loại')
+            require(all(not (ROOT/n).exists() or (
+                any(new.lower()==n.lower() and new!=n for new in names)
+                and Path(n).name not in os.listdir((ROOT/n).parent))
+                for n in removed),'Tệp chưa bị loại')
             require(a.kind not in ('skill','draft','report') or names or removed,'Thiếu tệp bằng chứng')
+            require(a.kind!='skill' or a.scope=='repo','Cần xác nhận phạm vi repo trước khi cập nhật skill.')
+            require(a.scope!='repo' or (a.approval or '').strip(),'Thiếu xác nhận dùng chung --approval.')
             require(a.kind!='qa' or a.state!='done' or any('/reports/' in n for n in names),'QA hoàn tất cần có tệp báo cáo')
             entries,_ = catalog()
             for slug in a.item:
                 require(slug in entries, 'Slug chưa phân loại: '+slug)
             hashes = {n:digest(n) for n in names}
             hashes.update({n:None for n in removed})
+            previous = {n:v for row in rows for n,v in row['files'].items()}
+            for name,value in hashes.items():
+                rule = (Path(name).name in ('AGENTS.md','SKILL.md','readme.md') or
+                        name.startswith(('skill-marketing/_shared/', SEO+'/agents/', SEO+'/skills/')))
+                if rule and '/reports/' not in name and previous.get(name)!=value:
+                    require(a.kind=='skill','Thay đổi quy tắc cần --kind skill và xác nhận dùng chung: '+name)
             e = dict(event=uuid4().hex[:12],at=datetime.now(timezone.utc).isoformat(timespec='seconds'),
-                     id=a.id,kind=a.kind,state=a.state,summary=a.summary,next=a.next,
+                     id=a.id,kind=a.kind,state=a.state,summary=a.summary,next=a.next,scope=a.scope,
                      items=list(dict.fromkeys(a.item)),files=hashes)
+            if a.scope=='repo':
+                e['approval']=a.approval.strip()
+        if a.cmd!='rebuild':
+            e['at']=datetime.now(timezone.utc).isoformat(timespec='seconds')
             rows.append(e)
         views = render(rows)
-        if a.cmd=='record':
+        if a.cmd!='rebuild':
             old = (ROOT/LOG).read_text(encoding='utf8') if rows[:-1] else ''
             if old and not old.endswith('\n'):
                 old += '\n'
-            replace(LOG,old+json.dumps(e,ensure_ascii=False)+'\n')
+            try:
+                if edit:
+                    replace(edit[0],edit[2])
+                    check_style()
+                replace(LOG,old+json.dumps(e,ensure_ascii=False)+'\n')
+            except Exception:
+                if edit:
+                    (ROOT/edit[0]).write_bytes(edit[1])
+                raise
             print('Đã ghi',e['event'])
         for name,text in views.items():
             replace(name,text)

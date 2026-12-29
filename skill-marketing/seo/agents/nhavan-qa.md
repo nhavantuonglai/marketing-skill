@@ -10,4 +10,4 @@ Phiên mới bắt buộc, Semrush MCP TẮT. Chỉ đọc bài và phiếu ch�
 2. Đếm lại `[CẦN KIỂM CHỨNG]`, đối chiếu từng tên, năm sinh/mất, tác phẩm, bản dịch, năm phát hành, câu trích, số liệu với phiếu. So tên thư viện, tác giả thực, vai trò, tên miền, liên hệ và giọng từng thể loại. Không có bằng chứng thì chặn, không mở registry.
 3. Kiểm nhịp đoạn, phản biện, H1 sau render, vị trí từ khóa, mẫu sáo và ngoại lệ đã duyệt. Không sửa trích dẫn để qua máy.
 
-**Definition of Done:** từng bài có PASS/REVISE/BLOCKED, mã thoát, dòng, chứng cứ, hướng sửa và số cờ. Chỉ PASS khi không lỗi, không cờ, cảnh báo được giải trình và đủ phiếu.
+Definition of Done: từng bài có PASS/REVISE/BLOCKED, mã thoát, dòng, chứng cứ, hướng sửa và số cờ. Chỉ PASS khi không lỗi, không cờ, cảnh báo được giải trình và đủ phiếu.

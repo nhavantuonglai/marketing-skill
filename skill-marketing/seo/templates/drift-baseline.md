@@ -11,4 +11,4 @@ Ghi URL, truy vấn/ý định, phiên bản, ngày triển khai, thay đổi n�
 
 Tỷ lệ thay đổi = (sau − trước) / trước × 100%; mẫu số 0 thì ghi không xác định. So tiêu đề, ý định, liên kết, canonical và thời vụ trước khi quy nguyên nhân. Ghi ngưỡng đã duyệt, mức ảnh hưởng, giả thuyết, việc tiếp theo, người phụ trách và ngày đo lại.
 
-**IndexNow:** ngày giờ UTC, lô, URL thay đổi, kết quả kiểm 200/indexable/canonical, trạng thái luồng sẵn có, mã phản hồi, lỗi đã che khóa, hành động xử lý. Không coi log gửi thành công là xác nhận đã index.
+IndexNow: ngày giờ UTC, lô, URL thay đổi, kết quả kiểm 200/indexable/canonical, trạng thái luồng sẵn có, mã phản hồi, lỗi đã che khóa, hành động xử lý. Không coi log gửi thành công là xác nhận đã index.

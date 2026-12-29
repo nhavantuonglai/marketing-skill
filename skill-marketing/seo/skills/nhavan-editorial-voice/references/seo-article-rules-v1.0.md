@@ -30,7 +30,7 @@ Nhãn xác minh ở đây xác nhận yêu cầu trong nguồn, không chứng t
 
 | # | Xung đột và cách thử trong nháp, không tự khóa | Trạng thái |
 |---|---|---|
-| 1 | 3 × (200 + 3 × 3 × 300) = 8.700 chữ **chưa kể mở và kết**, vượt 5.000–7.000. `pillar-academic`: chọn giữ khung và nới trần, hoặc giữ tổng và nới số/độ dài đoạn; ghi lựa chọn trong brief. `refresh-existing`: giữ quy mô, thể loại và cấu trúc hữu ích, không kéo dài tản văn. | [SUY LUẬN – CẦN DUYỆT: skill-marketing/seo/references/source-promt-seo.txt:7–15] |
+| 1 | 3 × (200 + 3 × 3 × 300) = 8.700 chữ chưa kể mở và kết, vượt 5.000–7.000. `pillar-academic`: chọn giữ khung và nới trần, hoặc giữ tổng và nới số/độ dài đoạn; ghi lựa chọn trong brief. `refresh-existing`: giữ quy mô, thể loại và cấu trúc hữu ích, không kéo dài tản văn. | [SUY LUẬN – CẦN DUYỆT: skill-marketing/seo/references/source-promt-seo.txt:7–15] |
 | 2 | 1%–2% tức khoảng 50–140 lượt trên 5.000–7.000 chữ dễ gây nhồi. Coi dải này là trần tham khảo, không ép đạt sàn. Đếm cụm chính và biến thể tự nhiên duyệt trước, tránh đếm chồng, chia số chữ thân bài × 100; máy chỉ đo cụm chính. | [SUY LUẬN – CẦN DUYỆT: skill-marketing/seo/references/source-promt-seo.txt:82–84] |
 | 3 | Đoạn 300–400 chữ dài trên điện thoại và khác dẫn nhập 200–300. Cấu hình `paragraph_policy: strict` giữ gốc với ngoại lệ dẫn nhập hoặc `mobile` tách theo đơn vị ý, giữ liên kết. | [SUY LUẬN – CẦN DUYỆT: skill-marketing/seo/references/source-promt-seo.txt:12–14,87] |
 | 4 | Cấm viết tắt nhưng có ký hiệu và thuật ngữ. Dùng bảng ngoại lệ tạm dưới đây để rà thủ công; chưa duyệt thì viết đầy đủ trong văn xuôi. | [SUY LUẬN – CẦN DUYỆT: skill-marketing/seo/references/source-promt-seo.txt:28,51,80–87] |

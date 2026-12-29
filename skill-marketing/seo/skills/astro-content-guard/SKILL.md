@@ -16,6 +16,6 @@ Nguồn ghi dưới đây là xuất xứ, không phải lệnh mở thêm repo.
 | Ngày | Giữ `pubDatetime` gốc. JSON-LD lấy `post.updateDate` rồi fallback `pubDatetime`, sitemap lại đọc `updatedDate`; schema và normalize hiện không truyền ngày sửa. | [ĐÃ XÁC MINH: ../nhavan.vn/src/components/javascript/schema-article.astro:42,67 và ../nhavan.vn/src/pages/sitemap.xml.ts:15 và ../nhavan.vn/src/utils/blog.ts:52–81] |
 | Tags | Mảng YAML một dòng, ví dụ `tags: ["viet lach", "ky nang viet"]`; giữ từ vựng hiện có, không tự đổi tác giả hoặc chuyên mục | [ĐÃ XÁC MINH: người dùng “tags trên 1 dòng”] |
 
-**Cổng ngày sửa:** khi có thay đổi nội dung thực, ghi thời điểm thật có múi giờ trong phiếu bàn giao. Đề nghị PR riêng bổ sung `updateDate` tùy chọn kiểu ngày vào schema, type và normalize, đồng bộ sitemap, kiểm JSON-LD `dateModified` bằng ngày đó và không trước ngày đăng. Chưa hỗ trợ thì báo BLOCKED cho cập nhật ngày, không nhét `dateModified` vào YAML hoặc đổi ngày đăng để giả lập.
+Cổng ngày sửa: khi có thay đổi nội dung thực, ghi thời điểm thật có múi giờ trong phiếu bàn giao. Đề nghị PR riêng bổ sung `updateDate` tùy chọn kiểu ngày vào schema, type và normalize, đồng bộ sitemap, kiểm JSON-LD `dateModified` bằng ngày đó và không trước ngày đăng. Chưa hỗ trợ thì báo BLOCKED cho cập nhật ngày, không nhét `dateModified` vào YAML hoặc đổi ngày đăng để giả lập.
 
 Trước PR kiểm build do người vận hành cung cấp, liên kết, ảnh/alt, H1, canonical, title, description, robots và JSON-LD. Không thực thi MDX không tin cậy.

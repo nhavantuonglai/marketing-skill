@@ -13,7 +13,7 @@ Không phải phụ thuộc runtime. Không tải/cài trong Pha 0–6. Tên dư
 | `/seo schema`, `/seo images`, `/seo flow` | Đối chiếu schema, ảnh và luồng liên kết |
 | `/seo drift`, `/seo bing`, `/seo google`, `/seo publish` | Sai lệch theo kỳ, trạng thái từng máy tìm kiếm và kiểm tra phát hành |
 
-**Cài lẻ tùy chọn ở môi trường thử riêng**, không cài nguyên repo, không tự đồng bộ vào kho này. Với CLI `skills`, dùng `npx skills add OWNER/REPO --list` trước, đọc mã, quyền và giấy phép, chỉ chọn tên đúng trong danh sách. Ví dụ cú pháp sau khi xác nhận tên và đích:
+Cài lẻ tùy chọn ở môi trường thử riêng, không cài nguyên repo, không tự đồng bộ vào kho này. Với CLI `skills`, dùng `npx skills add OWNER/REPO --list` trước, đọc mã, quyền và giấy phép, chỉ chọn tên đúng trong danh sách. Ví dụ cú pháp sau khi xác nhận tên và đích:
 
 ```sh
 npx skills add semrush/skills --skill TEN_DA_KIEM_TRA

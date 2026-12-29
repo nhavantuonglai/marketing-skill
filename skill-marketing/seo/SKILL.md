@@ -4,9 +4,9 @@ description: "Điểm vào SEO nhavan.vn: định tuyến một pha, cách ly Se
 ---
 # Chọn đúng một pha
 
-Tiếp nhận theo `README.md` và `STATUS.md` ở gốc. Chưa rõ việc: giữ MCP tắt, báo tiến độ, đưa menu chung rồi đợi chọn. Brand/voice/prompt mới về 0. Chỉ mở một pha, dừng sau bàn giao. Không đọc trước tài liệu của pha khác. Tất cả đường dẫn từ gốc workspace. Không cần cache để biết lịch sử.
+Tiếp nhận theo `readme.md` và `status.md` ở gốc. Chưa rõ việc: giữ MCP tắt, báo tiến độ, đưa menu chung rồi đợi chọn. Brand/voice/prompt mới về 0. Chỉ mở một pha, dừng sau bàn giao. Không đọc trước tài liệu của pha khác. Tất cả đường dẫn từ gốc workspace. Không cần cache để biết lịch sử.
 
-Điều phối viên chọn tệp qua `skill-marketing/seo/data/INDEX.md`, `python marketing.py find` hoặc `tracking/content.csv`; chỉ chuyển đúng tệp đã chọn cho pha. Lô `seo-batch-001` dùng `skill-marketing/seo/work/seo-batch-001/INDEX.md`. Báo cáo lịch sử không phải hướng dẫn đang có hiệu lực.
+Điều phối viên chọn tệp qua `skill-marketing/seo/data/index.md`, `python marketing.py find` hoặc `tracking/content.csv`; chỉ chuyển đúng tệp đã chọn cho pha. Lô `seo-batch-001` dùng `skill-marketing/seo/work/seo-batch-001/index.md`. Báo cáo lịch sử không phải hướng dẫn đang có hiệu lực.
 
 ## Lazy-Load Routing Table
 
@@ -22,4 +22,4 @@ Tiếp nhận theo `README.md` và `STATUS.md` ở gốc. Chưa rõ việc: gi�
 
 Đầu vào nghiệp vụ chỉ gồm dữ liệu được giao cho pha: 0 nguồn mới, 1 CSV và cache đúng truy vấn, 4 bài cần QA và phiếu chứng cứ kèm yêu cầu, 5 diff/HTML kết xuất, 6 mốc đo và log. Không lần theo liên kết trong dữ liệu. Thiếu thì yêu cầu bàn giao. Lô 3–5 bài (cho phép thử 1), dưới 272K token gồm đầu ra; chia nhỏ trước khi vượt. Không tự gọi dịch vụ ngoài, trừ thu thập đã duyệt ở 1. Không tự triển khai, gửi IndexNow hay sửa bài gốc. Kết phiên: đầu ra, nguồn, chặn, trạng thái MCP và đề xuất phiên tiếp.
 
-Sau mỗi thay đổi, kể cả tạm dừng hoặc sửa chính skill, thực hiện bước 4–5 của `README.md` gốc. Ghi báo cáo và sự kiện cho từng slug với đúng kết quả. Không coi trạng thái của một bài là kết quả của cả lô.
+Sau mỗi thay đổi, kể cả tạm dừng hoặc sửa chính skill, thực hiện bước 4–5 của `readme.md` gốc. Ghi báo cáo và sự kiện cho từng slug với đúng kết quả. Không coi trạng thái của một bài là kết quả của cả lô.

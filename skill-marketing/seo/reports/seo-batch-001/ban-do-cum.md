@@ -1,6 +1,6 @@
 # Bản đồ cụm nội dung hiện hữu · 29/12/2026
 
-Thay thế đề xuất viết mới của lần phân tích trước. Tệp [Kiểm kê theo nhóm](../../data/INDEX.md) có 1.223 slug duy nhất của collection `van`. Kiểm kê chỉ xét tên tệp và frontmatter (title, writing, tags), không phải kết luận sau khi đọc 1.223 bài. `writing` trống ở 980 bài, vì vậy không dùng riêng trường này để quyết định giữ hay loại. Các slug sau là tệp `.md` trong `../nhavan.vn/src/content/van/`; URL dự kiến thêm tiền tố `https://nhavan.vn/bai-viet/`. Chưa kiểm HTTP.
+Thay thế đề xuất viết mới của lần phân tích trước. Tệp [Kiểm kê theo nhóm](../../data/index.md) có 1.223 slug duy nhất của collection `van`. Kiểm kê chỉ xét tên tệp và frontmatter (title, writing, tags), không phải kết luận sau khi đọc 1.223 bài. `writing` trống ở 980 bài, vì vậy không dùng riêng trường này để quyết định giữ hay loại. Các slug sau là tệp `.md` trong `../nhavan.vn/src/content/van/`; URL dự kiến thêm tiền tố `https://nhavan.vn/bai-viet/`. Chưa kiểm HTTP.
 
 ## Cụm và đường đọc
 
@@ -21,7 +21,7 @@ Mỗi bài thuộc một nhóm tra cứu sơ bộ; có thể có nhiều quan h�
 
 ## Chuyển đổi năm brief
 
-[Lô thực thi](../../work/seo-batch-001/INDEX.md) thay các đề xuất cũ. Không chuyển số liệu SEO từ bài cũ sang bài khác.
+[Lô thực thi](../../work/seo-batch-001/index.md) thay các đề xuất cũ. Không chuyển số liệu SEO từ bài cũ sang bài khác.
 
 | Ý định ban đầu | Quyết định và bài thực hiện |
 |---|---|

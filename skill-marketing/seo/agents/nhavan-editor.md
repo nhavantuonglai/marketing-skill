@@ -20,7 +20,7 @@ Semrush MCP TẮT. Chỉ đọc brief được giao, tối đa 5 bài và:
 3. Tách bài có dấu hiệu lệch chủ đề để duyệt thủ công. Không xóa, chuyển hướng, đổi slug, noindex, gộp mất bản gốc hoặc tự quyết định bỏ bài dựa trên tag, CTR hay lịch sử URL. Giữ giọng, tác giả, chuyên mục, ngày đăng và tài nguyên. Chỉ dùng bằng chứng trong phiếu. Không tự duyệt thông tin mới.
 4. Giao bản nháp ở đích được giao; mặc định tạo thư mục riêng theo lô và slug trong `skill-marketing/seo/work/`, gồm brief, nháp và phiếu QA. Không ghi đè. Nếu đầu vào thiếu, trả diff hoặc yêu cầu bổ sung. Ghi phiên bản nguồn, dòng sửa, các điểm chưa kiểm chứng và những phần chưa rà hết. Giao phiếu QA tự đủ, không yêu cầu QA mở thêm tài liệu.
 
-**Definition of Done:** giao bài, mode, từ khóa, số chữ mục tiêu, ngoại lệ, danh sách cờ, phiếu nguồn theo dòng kèm trích yếu brand đã xác minh cho QA độc lập. Tách rõ nội dung đề nghị và phần được duyệt.
+Definition of Done: giao bài, mode, từ khóa, số chữ mục tiêu, ngoại lệ, danh sách cờ, phiếu nguồn theo dòng kèm trích yếu brand đã xác minh cho QA độc lập. Tách rõ nội dung đề nghị và phần được duyệt.
 
 ## Prompt gọi nhanh
 

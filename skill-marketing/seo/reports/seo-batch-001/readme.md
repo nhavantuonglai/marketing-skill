@@ -1,6 +1,6 @@
 # Bàn giao SEO · 29/12/2026 · seo-batch-001
 
-Mốc chuyển từ cache sang kho dùng chung. [Trạng thái hiện tại](../../../../STATUS.md) · [Dữ liệu](../../data/INDEX.md) · [Bản đồ cụm](ban-do-cum.md) · [Hồ sơ từng bài](../../work/seo-batch-001/INDEX.md).
+Mốc chuyển từ cache sang kho dùng chung. [Trạng thái hiện tại](../../../../status.md) · [Dữ liệu](../../data/index.md) · [Bản đồ cụm](ban-do-cum.md) · [Hồ sơ từng bài](../../work/seo-batch-001/index.md).
 
 ## Đã xử lý
 
