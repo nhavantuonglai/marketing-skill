@@ -2,7 +2,7 @@
 
 Mốc `bb5a5be7fbf2` · 2026-12-29T13:13:33+00:00 · 31 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: Vi?t hoa sau d?u hai ch?m trong repo v? /van. ??ng b? README v? t? t?ng phi?n b?n v?. → Ti?p nh?n y?u c?u r? so?t c?c b?i c?, sao l?u tr??c khi s?a.
+Lần ghi cuối: Viết hoa sau dấu hai chấm trong repo và /van. Đồng bộ README và tự tăng phiên bản vá. → Tiếp nhận yêu cầu rà soát các bài cũ, sao lưu trước khi sửa.
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -36,7 +36,7 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
-– `editorial-case-132` · Đã xong · Vi?t hoa sau d?u hai ch?m trong repo v? /van. ??ng b? README v? t? t?ng phi?n b?n v?. → Ti?p nh?n y?u c?u r? so?t c?c b?i c?, sao l?u tr??c khi s?a.
+– `editorial-case-132` · Đã xong · Viết hoa sau dấu hai chấm trong repo và /van. Đồng bộ README và tự tăng phiên bản vá. → Tiếp nhận yêu cầu rà soát các bài cũ, sao lưu trước khi sửa.
 
 – `seo-tags-131` · Đã xong · v1.3.1: Tags d?ng danh s?ch YAML nhi?u d?ng. Ki?m tra 1.223 b?i ??ng m?u, lo?i 302 l?i b?o nh?m kh?i b?ng ??u v?o. → Gi? nguy?n gi? tr? v? th? t? th?. R? c?c ph?t hi?n kh?c theo t?ng b?i.
 
