@@ -2,12 +2,12 @@
 
 Ghi phạm vi, URL, lý do, phiên bản trước/sau, người duyệt và cách khôi phục. Mỗi dấu chọn cần dẫn chứng từ diff, báo cáo hoặc HTML; thiếu thì ghi BLOCKED.
 
-- [ ] QA độc lập PASS, không còn cờ, ngoại lệ có người duyệt.
-- [ ] Build Astro thành công; đúng collection, kiểu dữ liệu, tags một dòng và ngày xuất bản cũ.
-- [ ] Slug đã index không đổi, 200, canonical nhavan.vn đúng, robots và sitemap nhất quán.
-- [ ] Một H1; title cuối dưới 65, description 150–160, heading và liên kết đúng.
-- [ ] Ảnh HTTPS nhavan.org có thật, alt phù hợp, kiểm hiển thị di động.
-- [ ] JSON-LD khớp nội dung; mỗi thuộc tính Person có bằng chứng registry đúng tác giả, không thêm FAQPage tự động.
-- [ ] dateModified phản ánh lần sửa thực, đối chiếu sitemap và ngày xuất bản.
-- [ ] Diff sạch cache, bí mật và dữ liệu ngoài phạm vi; có bản hoàn tác.
-- [ ] Bàn giao URL thay đổi và mốc đo cho luồng IndexNow sau triển khai, không gửi trùng.
+– [ ] QA độc lập PASS, không còn cờ, ngoại lệ có người duyệt.
+– [ ] Build Astro thành công; đúng collection, kiểu dữ liệu, tags một dòng và ngày xuất bản cũ.
+– [ ] Slug đã index không đổi, 200, canonical nhavan.vn đúng, robots và sitemap nhất quán.
+– [ ] Một H1; title cuối dưới 65, description 150–160, heading và liên kết đúng.
+– [ ] Ảnh HTTPS nhavan.org có thật, alt phù hợp, kiểm hiển thị di động.
+– [ ] JSON-LD khớp nội dung; mỗi thuộc tính Person có bằng chứng registry đúng tác giả, không thêm FAQPage tự động.
+– [ ] dateModified phản ánh lần sửa thực, đối chiếu sitemap và ngày xuất bản.
+– [ ] Diff sạch cache, bí mật và dữ liệu ngoài phạm vi; có bản hoàn tác.
+– [ ] Bàn giao URL thay đổi và mốc đo cho luồng IndexNow sau triển khai, không gửi trùng.

@@ -15,9 +15,9 @@ Căn cứ: kiểm kê và bản gốc 29/12/2026. GSC Web 28/08/2025–27/12/202
 
 Phạm vi: Giữ cặp đề về nỗi nhớ và các bài tập. Khôi phục cấp tiêu đề cho đề 4; đặt gợi ý dưới đề 6. Tận dụng liên kết doc-hieu-tho đã có ở dòng 181, không chèn trùng. Giữ dung lượng theo bài gốc, không kéo dài, độc giả đọc trên điện thoại có thể nghỉ theo đơn vị ý. Chỉ viết tắt thông dụng. Từ khóa chính `nghị luận thơ` ở title, mở bài và phần liên quan theo ngữ cảnh, không bắt buộc đạt sàn, trên 2% cần xem lại.
 
-- Title: Nghị luận thơ: lập dàn ý và viết lời bình (41 ký tự, dự kiến 60 khi có hậu tố).
-- Description: Nghị luận thơ bắt đầu từ việc đọc đúng yêu cầu của đề. Xem cách lập dàn ý, chọn dẫn chứng và viết lời bình cho một khổ thơ hoặc cả bài qua các ví dụ cụ thể. (156 ký tự).
-- Dòng thân bài nguồn được đề nghị biên tập: 279, 281, 283, 319, 339, 355, 357. Các chỉnh sửa này không cho phép sửa trực tiếp bài xuất bản.
+– Title: Nghị luận thơ: lập dàn ý và viết lời bình (41 ký tự, dự kiến 60 khi có hậu tố).
+– Description: Nghị luận thơ bắt đầu từ việc đọc đúng yêu cầu của đề. Xem cách lập dàn ý, chọn dẫn chứng và viết lời bình cho một khổ thơ hoặc cả bài qua các ví dụ cụ thể. (156 ký tự).
+– Dòng thân bài nguồn được đề nghị biên tập: 279, 281, 283, 319, 339, 355, 357. Các chỉnh sửa này không cho phép sửa trực tiếp bài xuất bản.
 
 Phiếu nguồn: Nguồn L285–351 là bài tập. Đối chiếu xuất xứ trích thơ ở L313–315 và các năm tác giả với bản in trước khi dùng. Đối chiếu tệp gốc và ấn bản/tài liệu sơ cấp ở từng dòng có cờ. Kiểm tác giả, bối cảnh và giấy phép ảnh trước khi công bố. Không tự bổ sung thông tin còn thiếu.
 

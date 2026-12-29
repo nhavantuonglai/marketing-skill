@@ -15,9 +15,9 @@ Căn cứ: kiểm kê và bản gốc 29/12/2026. GSC Web 28/08/2025–27/12/202
 
 Phạm vi: Đặt gợi ý dưới từng văn bản, phân biệt nhận diện với giải thích. Cuối bài dẫn sang nghi-luan-tho khi cần phát triển lời bình, không sao chép phần dàn ý. Giữ dung lượng theo bài gốc, không kéo dài, độc giả đọc trên điện thoại có thể nghỉ theo đơn vị ý. Chỉ viết tắt thông dụng. Từ khóa chính `đọc hiểu thơ` ở title, mở bài và phần liên quan theo ngữ cảnh, không bắt buộc đạt sàn, trên 2% cần xem lại.
 
-- Title: Đọc hiểu thơ qua chủ đề và mạch cảm xúc (39 ký tự, dự kiến 58 khi có hậu tố).
-- Description: Đọc hiểu thơ từ câu hỏi về chủ đề đến cách nhận ra mạch cảm xúc. Thử sức với các đề mẫu, rồi đối chiếu từng câu trả lời với chi tiết trong văn bản thơ. (151 ký tự).
-- Dòng thân bài nguồn được đề nghị biên tập: 322, 326, 328, 330, 346, 380, 420, 448, 460, 492, 520, 522, 524. Các chỉnh sửa này không cho phép sửa trực tiếp bài xuất bản.
+– Title: Đọc hiểu thơ qua chủ đề và mạch cảm xúc (39 ký tự, dự kiến 58 khi có hậu tố).
+– Description: Đọc hiểu thơ từ câu hỏi về chủ đề đến cách nhận ra mạch cảm xúc. Thử sức với các đề mẫu, rồi đối chiếu từng câu trả lời với chi tiết trong văn bản thơ. (151 ký tự).
+– Dòng thân bài nguồn được đề nghị biên tập: 322, 326, 328, 330, 346, 380, 420, 448, 460, 492, 520, 522, 524. Các chỉnh sửa này không cho phép sửa trực tiếp bài xuất bản.
 
 Phiếu nguồn: Nguồn L332–516 có đề và đáp án, L446–464 có Việt Bắc. Kiểm văn bản gốc, năm của tác giả và bối cảnh lịch sử; chưa có ấn bản độc lập. Đối chiếu tệp gốc và ấn bản/tài liệu sơ cấp ở từng dòng có cờ. Kiểm tác giả, bối cảnh và giấy phép ảnh trước khi công bố. Không tự bổ sung thông tin còn thiếu.
 

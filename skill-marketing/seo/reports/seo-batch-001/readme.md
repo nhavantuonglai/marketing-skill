@@ -4,10 +4,10 @@ Mốc chuyển từ cache sang kho dùng chung. [Trạng thái hiện tại](../
 
 ## Đã xử lý
 
-- Pha 0: chuẩn biên tập v1.1, giữ prompt nguồn và bản v1.0 để đối chiếu.
-- Pha 1: GSC Web 28/08/2025–27/12/2026, 487 ngày, 758 truy vấn, 1.000 URL. Keyword Planner 01/12/2025–30/11/2026, Việt Nam, tiếng Việt, 507 từ khóa. Không có báo cáo trả phí Semrush vì hết units. MCP tắt.
-- Pha 2: từ 1.265 dòng phân cụm, giữ 757 dòng GSC và 507 Planner, bỏ một truy vấn chứa URL. Mỗi nhóm truy vấn có tệp riêng. Mã nhóm bài và nhóm từ khóa độc lập. Chỉ dùng số liệu làm mốc lịch sử, không suy ra nhu cầu hiện hành.
-- Pha 3: kiểm kê metadata 1.223 bài, 980 thiếu `writing`. Bảy cụm đầu có 127 bài. Ba nhóm chờ rà (520, 402, 174 bài) tách theo `writing` hoặc tag đầu. 95 tệp là đơn vị tra cứu, không phải 95 cụm đã duyệt. Bản nháp giữ tên tệp, không sửa website. Hai hồ sơ tác giả và đề xuất văn hóa đọc tạm gác, xem bản đồ.
+– Pha 0: chuẩn biên tập v1.1, giữ prompt nguồn và bản v1.0 để đối chiếu.
+– Pha 1: GSC Web 28/08/2025–27/12/2026, 487 ngày, 758 truy vấn, 1.000 URL. Keyword Planner 01/12/2025–30/11/2026, Việt Nam, tiếng Việt, 507 từ khóa. Không có báo cáo trả phí Semrush vì hết units. MCP tắt.
+– Pha 2: từ 1.265 dòng phân cụm, giữ 757 dòng GSC và 507 Planner, bỏ một truy vấn chứa URL. Mỗi nhóm truy vấn có tệp riêng. Mã nhóm bài và nhóm từ khóa độc lập. Chỉ dùng số liệu làm mốc lịch sử, không suy ra nhu cầu hiện hành.
+– Pha 3: kiểm kê metadata 1.223 bài, 980 thiếu `writing`. Bảy cụm đầu có 127 bài. Ba nhóm chờ rà (520, 402, 174 bài) tách theo `writing` hoặc tag đầu. 95 tệp là đơn vị tra cứu, không phải 95 cụm đã duyệt. Bản nháp giữ tên tệp, không sửa website. Hai hồ sơ tác giả và đề xuất văn hóa đọc tạm gác, xem bản đồ.
 
 ## Kết luận dùng khi tiếp tục
 

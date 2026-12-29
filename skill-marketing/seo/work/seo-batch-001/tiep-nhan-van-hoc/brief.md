@@ -15,9 +15,9 @@ Căn cứ: kiểm kê và bản gốc 29/12/2026. GSC Web 28/08/2025–27/12/202
 
 Phạm vi: Tách thao tác đọc khỏi việc xếp hạng người đọc. Nối ly-thuyet-tiep-nhan để đào sâu Iser, giữ liên kết tac-gia-tac-pham-nguoi-doc ở L302. Thay ví dụ có tên nhân vật chưa chắc chắn ở L202 bằng đối chiếu cách đọc Kiều. Giữ dung lượng theo bài gốc, không kéo dài, độc giả đọc trên điện thoại có thể nghỉ theo đơn vị ý. Chỉ viết tắt thông dụng. Từ khóa chính `tiếp nhận văn học` ở title, mở bài và phần liên quan theo ngữ cảnh, không bắt buộc đạt sàn, trên 2% cần xem lại.
 
-- Title: Tiếp nhận văn học là gì và các mức độ (37 ký tự, dự kiến 56 khi có hậu tố).
-- Description: Tiếp nhận văn học là gì? Qua cảnh Kiều bán mình chuộc cha, phân biệt cảm thụ, lý giải và thẩm định, rồi thử đối chiếu cách hiểu của bạn với từng chi tiết. (154 ký tự).
-- Dòng thân bài nguồn được đề nghị biên tập: 31, 33, 168, 202, 414, 416, 418, 420, 422, 424, 426, 428, 430. Các chỉnh sửa này không cho phép sửa trực tiếp bài xuất bản.
+– Title: Tiếp nhận văn học là gì và các mức độ (37 ký tự, dự kiến 56 khi có hậu tố).
+– Description: Tiếp nhận văn học là gì? Qua cảnh Kiều bán mình chuộc cha, phân biệt cảm thụ, lý giải và thẩm định, rồi thử đối chiếu cách hiểu của bạn với từng chi tiết. (154 ký tự).
+– Dòng thân bài nguồn được đề nghị biên tập: 31, 33, 168, 202, 414, 416, 418, 420, 422, 424, 426, 428, 430. Các chỉnh sửa này không cho phép sửa trực tiếp bài xuất bản.
 
 Phiếu nguồn: Đối chiếu cách chia mức độ với giáo trình; kiểm chi tiết Truyện Kiều theo ấn bản. Bản gốc L21–27,164–170,202,412–432. Đối chiếu tệp gốc và ấn bản/tài liệu sơ cấp ở từng dòng có cờ. Kiểm tác giả, bối cảnh và giấy phép ảnh trước khi công bố. Không tự bổ sung thông tin còn thiếu.
 
