@@ -1,0 +1,4 @@
+# Dán vào .gitignore ở gốc trước khi lưu CSV, brief hoặc snapshot.
+.seo-cache/
+__pycache__/
+*.py[cod]

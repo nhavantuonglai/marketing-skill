@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Ví dụ OpenCode V2, không tự nạp. Thay URL mẫu bằng endpoint được duyệt.
+  // Nếu đã có server, giữ nguyên đầy đủ cấu hình kết nối và chỉ đổi disabled.
+  "mcp": {
+    "servers": {
+      "semrush": {
+        "type": "remote",
+        "url": "https://example.invalid/semrush",
+        "disabled": true
+      }
+    }
+  }
+}

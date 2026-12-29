@@ -1,0 +1,29 @@
+---
+mode: refresh-existing
+brand_facts_to_verify: []
+paragraph_policy: mobile
+---
+# Brief cho một URL
+
+Chọn đúng một `mode: pillar-academic|refresh-existing`. Các giá trị mẫu không thể hiện phê duyệt. Điền `brand_facts_to_verify` bằng danh sách trường chưa có bằng chứng; chỉ để rỗng sau khi kiểm.
+
+| Hạng mục | Dữ liệu cần bàn giao |
+|---|---|
+| Đích | URL, slug bất biến nếu đã index, tệp đầu vào, nơi nhận nháp |
+| Người đọc | Ai, câu hỏi chính, việc cần làm sau khi đọc, thể loại và ngôi kể |
+| Căn cứ | Tên CSV/snapshot, ngày thu, kỳ so sánh, thị trường, thiết bị, hạn và giới hạn mẫu |
+| Cơ hội | Click, impression, CTR, vị trí, volume tách nguồn; URL cạnh tranh, lý do chọn |
+| Từ khóa | Cụm chính, biến thể duyệt riêng, H1/sapo/H2/kết dự kiến |
+| Bố cục | H2 mở → H2 nội dung với H3, dẫn chứng, giới hạn → kết; với refresh ghi đoạn giữ/sửa và lý do |
+| Quy tắc đã chốt | Tổng chữ hay khung dài, strict/mobile, ngoại lệ viết tắt, mật độ, cách giao bài, xác nhận người dùng |
+| Meta | Đặt title trước description, ghi độ dài trước và sau hậu tố |
+| Liên kết, ảnh | URL nguồn/đích, anchor theo ý nghĩa, ảnh nhavan.org đã kiểm, alt và quyền sử dụng |
+| Thành công | Chỉ số gốc, ngưỡng đã thống nhất, kỳ đo lại, điều kiện dừng |
+
+## Phiếu bằng chứng gửi kèm bài
+
+Mỗi hàng một mệnh đề; không dùng dấu gạch trống để ngụ ý đã duyệt.
+
+| Mục/dòng | Mệnh đề, trường brand hoặc câu trích | Nguồn, trang, ngày, đoạn đối chiếu | Nhãn xác minh | Người cần trả lời |
+|---|---|---|---|---|
+| Hồ sơ | Tác giả thực của bài | Cung cấp hồ sơ đối chiếu | [CẦN XÁC MINH] | Chủ biên |

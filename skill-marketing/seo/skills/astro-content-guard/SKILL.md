@@ -1,0 +1,21 @@
+---
+name: astro-content-guard
+description: "Ánh xạ bài nhavan.vn vào collection van và kiểm tra kết xuất Astro."
+---
+# Hợp đồng Astro đã khảo sát
+
+Nguồn ghi dưới đây là xuất xứ, không phải lệnh mở thêm repo. Dùng bản đồ này ở Pha 3; Pha 5 so với diff và HTML được giao. Khi có thay đổi schema, yêu cầu khảo sát lại.
+
+| Phạm vi | Ánh xạ | Bằng chứng |
+|---|---|---|
+| Bài | Collection `van` trong `../nhavan.vn/src/content/van/`: bắt buộc `pubDatetime` ép kiểu Date và `title` chuỗi; tùy chọn `description`, `image`, `author`, `writing` đều chuỗi, `tags` mảng chuỗi; `metadata` tùy chọn gồm `noindex`, `nofollow` boolean và `canonical` chuỗi, từng khóa tùy chọn | [ĐÃ XÁC MINH: ../nhavan.vn/src/content/config.ts:3–18] |
+| Hồ sơ | Collection `author` cần `title`, `description` chuỗi, `image` chuỗi tùy chọn. Không dùng schema này để kiểm bài `van`. | [ĐÃ XÁC MINH: ../nhavan.vn/src/content/config.ts:20–32] |
+| Metadata | Dùng `title` và `description`, không tự thêm `metaTitle` hoặc `metaDescription`. `blog.ts` không chuyển `metadata` trong object chuẩn hóa; kiểm trực tiếp canonical và robots sau render. Kiểm hậu tố `%s \| Nhà văn Việt Nam` trong thẻ title cuối. | [ĐÃ XÁC MINH: ../nhavan.vn/src/utils/blog.ts:52–81 và ../nhavan.vn/src/config.yaml:13–17] |
+| H1 | Hero nhận `post.title`; kiểm DOM đúng một H1 trước khi thêm heading, thường bắt đầu thân bài bằng H2 | [ĐÃ XÁC MINH: ../nhavan.vn/src/components/article/single.astro:45] |
+| URL | Không đổi tên tệp, slug hay URL đã index. Đích `https://nhavan.vn/bai-viet/{slug}` không slash cuối. Ảnh mới dùng `https://nhavan.org` và đường dẫn có thật; gặp ảnh cũ host khác thì báo, không tự thay host. | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:5–7,61 và người dùng “media https://nhavan.org”] |
+| Ngày | Giữ `pubDatetime` gốc. JSON-LD lấy `post.updateDate` rồi fallback `pubDatetime`, sitemap lại đọc `updatedDate`; schema và normalize hiện không truyền ngày sửa. | [ĐÃ XÁC MINH: ../nhavan.vn/src/components/javascript/schema-article.astro:42,67 và ../nhavan.vn/src/pages/sitemap.xml.ts:15 và ../nhavan.vn/src/utils/blog.ts:52–81] |
+| Tags | Mảng YAML một dòng, ví dụ `tags: ["viet lach", "ky nang viet"]`; giữ từ vựng hiện có, không tự đổi tác giả hoặc chuyên mục | [ĐÃ XÁC MINH: người dùng “tags trên 1 dòng”] |
+
+**Cổng ngày sửa:** khi có thay đổi nội dung thực, ghi thời điểm thật có múi giờ trong phiếu bàn giao. Đề nghị PR riêng bổ sung `updateDate` tùy chọn kiểu ngày vào schema, type và normalize, đồng bộ sitemap, kiểm JSON-LD `dateModified` bằng ngày đó và không trước ngày đăng. Chưa hỗ trợ thì báo BLOCKED cho cập nhật ngày, không nhét `dateModified` vào YAML hoặc đổi ngày đăng để giả lập.
+
+Trước PR kiểm build do người vận hành cung cấp, liên kết, ảnh/alt, H1, canonical, title, description, robots và JSON-LD. Không thực thi MDX không tin cậy.

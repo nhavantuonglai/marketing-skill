@@ -1,0 +1,327 @@
+"""Read-only lint for the simple YAML subset used by Astro's van collection."""
+import argparse
+from collections import Counter
+from datetime import datetime
+import json
+from pathlib import Path
+import re
+import sys
+import unicodedata
+from urllib.parse import urlsplit
+
+FLAG = "[CẦN KIỂM CHỨNG]"
+ALLOW = set("TCN SCN SEO LSI UX H1 H2 H3".split())
+WORD = re.compile(r"[^\W_]+(?:[.,](?=\d)\d+)*", re.UNICODE)
+UPPER = "A-ZĐÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂĨŨƠƯ" + "".join(chr(i) for i in range(0x1EA0, 0x1EFA, 2))
+ABBR = re.compile(rf"(?<!\w)(?:[{UPPER}]{{2,}}(?:\.[{UPPER}]+)*|H[1-6]|"
+                  r"(?:[A-ZĐ]\.){2,}|ThS|Tp|v\.v\.?|v\.d\.?|đ/c|ko|khg|đc|t\.p\.)(?!\w)")
+TAG = re.compile(r"""</?[A-Za-z][\w:.-]*(?:\s+(?:"[^"]*"|'[^']*'|\{[^{}]*\}|[^"'<>])*)?/?>""")
+IMAGE = re.compile(r"""!\[[^\]]*\]\(\s*<?([^\s)>]+)|<(?:img|Image)\b[^>]*?\bsrc\s*=\s*\{?\s*["']([^"']+)""", re.I)
+INLINE = re.compile(r"(`+)(.+?)\1")
+LINK = re.compile(r"\[([^\]]+)\]\([^)\n]*\)")
+URL = re.compile(r"""(?:https?://|www\.)[^\s<>]+""", re.I)
+
+
+def scalar(value):
+    """Reject ambiguous YAML rather than treating a broken scalar as verified."""
+    if value.startswith('"'):
+        data, end = json.JSONDecoder().raw_decode(value)
+        if value[end:].strip() and not value[end:].lstrip().startswith("#"):
+            raise ValueError("sau chuỗi có ký tự thừa")
+        return data
+    if value.startswith("'"):
+        match = re.fullmatch(r"'((?:[^']|'')*)'(?:\s+#.*)?", value)
+        if not match:
+            raise ValueError("dấu nháy đơn không khớp")
+        return match[1].replace("''", "'")
+    value = re.split(r"\s+#", value, maxsplit=1)[0].strip()
+    if not value or value[0] in "[{&*!|>@`" or ": " in value or value.endswith(":"):
+        raise ValueError("giá trị YAML trống, sai hoặc ngoài tập hỗ trợ")
+    return value
+
+
+def check_tags(value):
+    match = re.fullmatch(r"\[(.*)\](?:\s+#.*)?", value)
+    if not match:
+        raise ValueError("tags phải là mảng trên 1 dòng")
+    rest = match[1].strip()
+    while rest:
+        item = re.match(r'''("(?:\\.|[^"\\])*"|'(?:[^']|'')*'|[^,'"\[\]]+)\s*(?:,|$)''', rest)
+        if not item:
+            raise ValueError("tags sai cú pháp")
+        raw = item[1].strip()
+        if raw.lower() in {"true", "false", "null", "~"} or re.fullmatch(r"[+-]?\d+(\.\d+)?", raw):
+            raise ValueError("tags cần chuỗi, hãy đặt trong dấu nháy")
+        scalar(raw)
+        rest = rest[item.end():].strip()
+
+
+def frontmatter(lines, issue, image):
+    fields = {}
+    if not lines or lines[0].strip() != "---":
+        issue(1, "thiếu YAML frontmatter")
+        return fields, 0
+    end = next((i for i in range(1, len(lines)) if lines[i].strip() == "---"), None)
+    if end is None:
+        issue(1, "thiếu dấu đóng YAML")
+        return fields, len(lines)
+    parent = None
+    child_indent = None
+    for n, row in enumerate(lines[1:end], 2):
+        if not row.strip() or row.lstrip().startswith("#"):
+            continue
+        if parent == "tags" and row.lstrip().startswith("- "):
+            continue  # the multiline declaration itself is already flagged
+        match = re.fullmatch(r"( *)([\w-]+):(?:\s+(.*))?", row)
+        if not match:
+            issue(n, "YAML sai cú pháp hoặc ngoài tập hỗ trợ")
+            continue
+        indent, key, raw = match.groups()
+        raw = (raw or "").strip()
+        if indent:
+            if parent != "metadata" or key not in ("canonical", "noindex", "nofollow"):
+                issue(n, "YAML thụt lề hoặc khóa con sai")
+                continue
+            if child_indent and child_indent != indent:
+                issue(n, "YAML metadata không thẳng hàng")
+            child_indent = indent
+            key = "metadata." + key
+        else:
+            parent = key
+        if key in fields:
+            issue(n, f"YAML lặp {key}")
+        fields[key] = ""
+        try:
+            if key == "tags":
+                check_tags(raw)
+                continue
+            if key == "metadata":
+                if raw not in ("", "{}"):
+                    issue(n, "metadata cần object YAML dạng khối")
+                if not raw and (n >= end or not lines[n].startswith(" ")):
+                    issue(n, "metadata trống")
+                continue
+            value = scalar(raw)
+            fields[key] = value
+            norm = key.lower().replace("_", "").replace("-", "")
+            if key == "pubDatetime":
+                datetime.fromisoformat(value.replace("Z", "+00:00"))
+            elif key in ("metadata.noindex", "metadata.nofollow"):
+                if raw.split()[0] not in ("true", "false"):
+                    issue(n, f"{key} cần boolean")
+            elif key == "image":
+                image(n, value)
+            elif norm in ("title", "metatitle", "seotitle"):
+                if not value.strip() or len(value) >= 65:
+                    issue(n, f"Meta Title {len(value)} ký tự, cần 1–64")
+            elif norm in ("description", "metadescription", "seodescription"):
+                if not 150 <= len(value) <= 160:
+                    issue(n, f"Meta Description {len(value)} ký tự, cần 150–160")
+            if key != "pubDatetime" and not key.startswith("metadata.") and (
+                    raw.lower() in ("true", "false", "null", "~") or re.fullmatch(r"[-+]?\d+(\.\d+)?", raw)):
+                issue(n, f"{key} cần chuỗi YAML")
+        except ValueError as exc:
+            issue(n, f"{key}: {exc}")
+    for key in ("pubDatetime", "title"):
+        if key not in fields:
+            issue(1, f"thiếu {key}")
+    return fields, end + 1
+
+
+def prose(lines, start, image):
+    """Mask technical regions while retaining physical line numbers."""
+    clean, fence = [], None
+    for n, line in enumerate(lines[start:], start + 1):
+        if fence:
+            if re.fullmatch(r"\s*" + fence + r"\s*", line):
+                fence = None
+            line = ""
+        else:
+            mark = re.match(r"^ {0,3}(`{3,}|~{3,})", line)
+            if mark:
+                fence = mark[1][0] + "{%d,}" % len(mark[1])
+                line = ""
+            elif line.startswith(("    ", "\t")):
+                line = ""
+        clean.append(INLINE.sub(" ", line))
+    text = "\n".join(clean)
+
+    def mask(match):
+        return " " + "\n" * match[0].count("\n")
+
+    text = re.sub(r"<!--.*?-->|<(script|style|pre|code)\b[^>]*>.*?</\1>", mask, text, flags=re.S | re.I)
+    for match in IMAGE.finditer(text):
+        image(start + 1 + text.count("\n", 0, match.start()), match[1] or match[2])
+    refs = {m[1].casefold(): m[2] for m in re.finditer(r"(?m)^ {0,3}\[([^]]+)\]:\s*<?([^\s>]+)", text)}
+    for match in re.finditer(r"!\[([^]]*)\]\[([^]]*)\]", text):
+        image(start + 1 + text.count("\n", 0, match.start()),
+              refs.get((match[2] or match[1]).casefold(), ""))
+    text = TAG.sub(mask, text)
+    text = re.sub(r"\{[^{}]*\}", mask, text)
+    for n, line in enumerate(text.split("\n"), start + 1):
+        line = re.sub(r"!\[[^]]*\](?:\([^)]*\)|\[[^]]*\])", " ", line)
+        line = LINK.sub(r"\1", line)
+        line = URL.sub(" ", line)
+        yield n, line
+
+
+def inspect(path, args):
+    lines = unicodedata.normalize("NFC", path.read_text(encoding="utf-8-sig")).splitlines()
+    counts, examples = Counter(), []
+
+    def issue(n, message, warn=False):
+        level = "W" if warn else "E"
+        counts[level] += 1
+        if len(examples) < 30:
+            examples.append(f"  {level} L{n}: {message[:150]}")
+
+    def image(n, url):
+        try:
+            parsed = urlsplit(url)
+            ok = parsed.scheme == "https" and parsed.netloc.lower() == "nhavan.org" and parsed.path.strip("/")
+        except ValueError:
+            ok = False
+        if not ok:
+            issue(n, "ảnh cần https://nhavan.org/ và đường dẫn hợp lệ")
+
+    fields, start = frontmatter(lines, issue, image)
+    for n, row in enumerate(lines, 1):
+        if row.rstrip() != row:
+            issue(n, "khoảng trắng cuối dòng")
+    total, flags, h1 = 0, 0, 0
+    for n, row in enumerate(lines[:start], 1):
+        if FLAG in row:
+            flags += row.count(FLAG)
+            issue(n, FLAG)
+    previous = 1 if fields.get("title") else 0
+    sections, body = [], []
+    h2 = h3 = None
+    for n, line in prose(lines, start, image):
+        if FLAG in line:
+            flags += line.count(FLAG)
+            issue(n, FLAG)
+            line = line.replace(FLAG, "")
+        if not line.strip() or re.fullmatch(r"\s*([-*_])(?:\s*\1){2,}\s*", line):
+            continue
+        heading = re.match(r"^ {0,3}(#{1,6})\s+(.+)", line)
+        if heading:
+            level, line = len(heading[1]), heading[2]
+            if level > previous + 1:
+                issue(n, f"heading nhảy H{previous} → H{level}")
+            previous = level
+            if level == 1:
+                h1 += 1
+                h2 = h3 = None
+                if h1 > 1:
+                    issue(n, "nhiều H1")
+                elif fields.get("title"):
+                    issue(n, "kiểm tra trùng H1 do Hero", True)
+            elif level in (2, 3):
+                section = {"level": level, "line": n, "words": 0, "children": 0}
+                sections.append(section)
+                if level == 2:
+                    h2, h3 = section, None
+                else:
+                    h3 = section
+                    if h2:
+                        h2["children"] += 1
+            words = WORD.findall(line)
+            if len(words) >= 4 and sum(w.istitle() for w in words) >= .75 * len(words):
+                issue(n, "có thể Title Case; kiểm tra tên riêng", True)
+        else:
+            words = WORD.findall(line)
+            total += len(words)
+            body.extend(w.casefold() for w in words)
+            for section in (h2, h3):
+                if section:
+                    section["words"] += len(words)
+        line = re.sub(r"^\s*-\s+", "", line)
+        if "..." in line:
+            issue(n, "dùng … thay ...")
+        if "-" in line:
+            issue(n, "kiểm tra - hoặc --, dùng – trong văn xuôi")
+        if '"' in line:
+            issue(n, 'ngoặc kép trong văn xuôi, dùng _…_')
+        if re.search(r"(?<!\w)_[^_\n]+_[.,;:!?…]", line):
+            issue(n, "đưa dấu câu vào trong _…_")
+        without_centuries = re.sub(r"(?i:thế k[ỷỉ])\s+[IVXLCDM]+\b", "", line)
+        for token in sorted(set(ABBR.findall(without_centuries)) - ALLOW):
+            issue(n, f"kiểm tra viết tắt: {token}", True)
+    mode = args.mode
+    if mode == "auto":
+        mode = "pillar-academic" if total >= 5000 else "refresh-existing"
+    if mode == "pillar-academic":
+        if not 5000 <= total <= 7000:
+            issue(1, "ngoài 5.000–7.000; đối chiếu lựa chọn trong brief", True)
+        major = [s for s in sections if s["level"] == 2]
+        if len(major) < 5:
+            issue(1, "pillar cần ít nhất 5 H2", True)
+        for i, s in enumerate(major):
+            edge = i in (0, len(major) - 1)
+            if (edge and s["children"]) or (not edge and s["children"] < 3):
+                issue(s["line"], "số H3 chưa đúng khung pillar", True)
+    density = ""
+    if args.keyword:
+        phrase = " ".join(WORD.findall(unicodedata.normalize("NFC", args.keyword).casefold()))
+        hits = len(re.findall(r"(?<!\S)" + re.escape(phrase) + r"(?!\S)", " ".join(body)))
+        rate = hits * 100 / total if total else 0
+        density = f" · cụm chính {hits}/{total} ({rate:.2f}%)"
+        if rate > 2:
+            issue(1, "cụm chính vượt 2%, xem lại tính tự nhiên", True)
+    summary = (f"{path} · {mode} · {total} chữ · cờ {flags}{density}"
+               f" · E={counts['E']} W={counts['W']}")
+    if sections:
+        summary += "\n  Chữ (H2 gồm H3): " + " ".join(
+            f"H{s['level']}@{s['line']}={s['words']}" for s in sections)
+    return summary, examples, counts
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Kiểm tra .md/.mdx Astro van, chỉ đọc. YAML đơn giản, không thay thế build.",
+        epilog="0: không lỗi (W cần xem); 1: lỗi E; 2: đầu vào hoặc đọc tệp lỗi. "
+               "Đếm chữ thân bài, loại heading và mã. Auto chọn pillar từ 5.000 chữ.")
+    parser.add_argument("path", type=Path, nargs="+", help="Tệp hoặc thư mục (quét đệ quy)")
+    parser.add_argument("--mode", choices=["pillar-academic", "refresh-existing", "auto"], default="auto")
+    parser.add_argument("--keyword", help="Cụm chính, không phân biệt hoa thường, không tính biến thể")
+    args = parser.parse_args()
+    if args.keyword is not None and not WORD.search(args.keyword):
+        parser.error("từ khóa cần có chữ hoặc số")
+    files = set()
+    for root in args.path:
+        candidates = root.rglob("*") if root.is_dir() else [root]
+        found = {p for p in candidates if p.is_file() and p.suffix.lower() in (".md", ".mdx")}
+        if not found:
+            parser.error(f"không có bài .md/.mdx: {root}")
+        files.update(found)
+    reports, details, totals = [], [], Counter()
+    for path in sorted(files):
+        summary, samples, counts = inspect(path, args)
+        totals.update(counts)
+        if len(reports) < 15:
+            reports.append(summary)
+            details.append(samples)
+    rows = [row for report in reports for row in report.splitlines()]
+    if len(files) > len(reports):
+        rows.append(f"Còn {len(files)-len(reports)} bài đã quét; chia lô để xem chi tiết.")
+    for i in range(30):
+        for j, samples in enumerate(details):
+            if i < len(samples) and len(rows) < 47:
+                rows.append(f"[{j+1}]{samples[i]}")
+    count = totals["E"] + totals["W"]
+    shown = sum(row.startswith("[") for row in rows)
+    rows.append(f"{len(files)} bài · {totals['E']} lỗi · {totals['W']} cảnh báo · "
+                f"{max(0, count-shown)} ghi chú ẩn. [n] = bài thứ n.")
+    print("\n".join(rows))
+    return int(bool(totals["E"]))
+
+
+if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
+    try:
+        sys.exit(main())
+    except (OSError, UnicodeError) as exc:
+        print(f"Lỗi đọc: {exc}", file=sys.stderr)
+        sys.exit(2)

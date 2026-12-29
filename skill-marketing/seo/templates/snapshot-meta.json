@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "pending",
+  "source": "semrush",
+  "fetched_at": null,
+  "ttl_days": 30,
+  "query": {
+    "report": null,
+    "target": null,
+    "database": null,
+    "device": null,
+    "period": null,
+    "filters": [],
+    "columns": [],
+    "sort": null,
+    "limit": 50
+  },
+  "payload": null,
+  "rows_returned": null,
+  "units": {
+    "per_row": null,
+    "fixed": null,
+    "estimated_max": null,
+    "approved_cap": null,
+    "actual": null
+  },
+  "limitations": [],
+  "mcp_disabled_confirmed": false
+}
