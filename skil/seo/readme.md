@@ -1,16 +1,16 @@
 # Một chu kỳ 5 giờ
 
-Đọc [quy trình gốc](../../readme.md). QA vòng một bỏ qua toàn bộ trạng thái và lịch sử. Thời lượng chỉ tham khảo.
+Đọc [quy trình gốc](../../README.md). QA vòng một bỏ qua toàn bộ trạng thái và lịch sử. Thời lượng chỉ tham khảo.
 
 | Phút | Phiên và sản phẩm |
 |---|---|
-| 0–20 | 0 nếu có thay đổi: đối chiếu, hỏi duyệt; nếu không, chuẩn bị CSV |
-| 20–35 | 1: xét cache, chỉ bật khi cần, đóng MCP sau snapshot |
-| 35–90 | 2: chốt cụm, ý định, brief |
-| 90–210 | 3: sao lưu, sửa trực tiếp toàn lô, tự kiểm |
-| 210–255 | 4: phiên sạch kiểm độc lập, đối chiếu history, xác minh hoặc sửa |
-| 255–285 | 5: kiểm diff, schema, chuẩn bị PR |
-| 285–300 | 6: lập baseline hoặc so kỳ đã đủ dữ liệu, kiểm log sau triển khai |
+| 0–20 | 0 nếu có thay đổi: Đối chiếu, hỏi duyệt; nếu không, chuẩn bị CSV |
+| 20–35 | 1: Xét cache, chỉ bật khi cần, đóng MCP sau snapshot |
+| 35–90 | 2: Chốt cụm, ý định, brief |
+| 90–210 | 3: Sao lưu, sửa trực tiếp toàn lô, tự kiểm |
+| 210–255 | 4: Phiên sạch kiểm độc lập, đối chiếu history, xác minh hoặc sửa |
+| 255–285 | 5: Kiểm diff, schema, chuẩn bị PR |
+| 285–300 | 6: Lập baseline hoặc so kỳ đã đủ dữ liệu, kiểm log sau triển khai |
 
 Mỗi dòng sau là một prompt độc lập. Đính kèm đầu vào được nhắc tới. Chưa đủ dữ liệu thì dừng ở câu hỏi. Thời gian chờ phê duyệt, triển khai và tích lũy chỉ số nằm ngoài chu kỳ.
 

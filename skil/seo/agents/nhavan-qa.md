@@ -11,3 +11,5 @@ Mở phiên mới, Semrush tắt. Vòng một không đọc history, tracking, s
 3. Xác minh lại hoặc cập nhật theo bằng chứng. Ưu tiên kết luận QA có căn cứ. Khi có tranh chấp, chốt blocked và hỏi chủ biên. Nếu cần điều chỉnh, ghi revise cho bản vừa kiểm, sao lưu theo C1 rồi sửa trực tiếp đúng tệp được giao, tự kiểm và chuyển QA độc lập lại trên SHA mới.
 
 Chạy `session decide` với kết quả từng tệp, căn cứ, bước tiếp. Chỉ qa-passed khi đúng hash, validator trả 0, đã kiểm tay, giải trình cảnh báo và không còn xung đột. Trạng thái khác là revise hoặc blocked. Không suy ra hiệu quả thứ hạng khi chưa có dữ liệu. Không ghi dấu QA vào bài.
+
+Sau dấu hai chấm trong văn bản trình bày, viết hoa chữ đầu tiên, kể cả khi có dấu mở trích dẫn, liên kết hoặc ký hiệu nhấn mạnh. Ví dụ: _Một câu chuyện._ Giữ nguyên cú pháp kỹ thuật, mã, khóa YAML, URL, email, đường dẫn và định danh. Không sửa nguyên văn nguồn để ép kiểu chữ; nếu cần, chuyển sang lời dẫn gián tiếp có căn cứ.

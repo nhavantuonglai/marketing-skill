@@ -1,6 +1,6 @@
 # Bộ lọc văn khuôn
 
-[SUY LUẬN – CẦN DUYỆT: đối chiếu yêu cầu súc tích và lập luận ở skil/seo/references/source-promt-seo.txt:27,65–68] Danh sách gợi ý rà soát, không xác định tác giả bằng từ vựng. Chỉ gắn lỗi khi cấu trúc thay thế thông tin, lặp máy móc hoặc phóng đại. Không sửa nguyên văn trích dẫn, lời nhân vật hay nhịp điệp có chủ đích.
+[SUY LUẬN – CẦN DUYỆT: Đối chiếu yêu cầu súc tích và lập luận ở skil/seo/references/source-promt-seo.txt:27,65–68] Danh sách gợi ý rà soát, không xác định tác giả bằng từ vựng. Chỉ gắn lỗi khi cấu trúc thay thế thông tin, lặp máy móc hoặc phóng đại. Không sửa nguyên văn trích dẫn, lời nhân vật hay nhịp điệp có chủ đích.
 
 | Nhóm | Mẫu cần xem lại | Cách biên tập |
 |---|---|---|
@@ -13,4 +13,4 @@
 | Nối ý | 25. Hơn thế nữa… ở mọi đoạn; 26. Điều đáng chú ý là…; 27. Điều này cho thấy rằng…; 28. Xét trên nhiều phương diện… | Nói rõ quan hệ nguyên nhân, đối chiếu hoặc ngoại lệ. |
 | Kết | 29. Tựu trung lại có thể thấy…; 30. Hy vọng bài viết đã giúp…; 31. Hãy bắt đầu hành trình ngay hôm nay…; 32. Tương lai đang chờ đón chúng ta… | Trở lại câu hỏi mở đầu, nêu hệ quả còn bỏ ngỏ. |
 
-Ghi dòng, câu gốc, ý còn lại khi bỏ mẫu, đề xuất thay và lý do. Ví dụ: thay “đóng vai trò vô cùng quan trọng” bằng động từ mô tả tác động đã được chứng minh; nếu không có bằng chứng, trả câu hỏi cho biên tập.
+Ghi dòng, câu gốc, ý còn lại khi bỏ mẫu, đề xuất thay và lý do. Ví dụ: Thay “đóng vai trò vô cùng quan trọng” bằng động từ mô tả tác động đã được chứng minh; nếu không có bằng chứng, trả câu hỏi cho biên tập.

@@ -1,7 +1,7 @@
 # SEO · Chọn đúng nhóm dữ liệu
 
-Tệp bài: một slug một hàng, tags cách nhau bằng `|`. Phân loại metadata là sơ bộ. Nguồn `src/content/van/` tính từ repo website. URL theo quy ước, chưa xác nhận HTTP.
-Tệp từ khóa: một nhóm ý định mỗi tệp. GSC Web toàn thị trường và Planner Việt Nam tiếng Việt khác kỳ, khác thước đo. Ô trống là thiếu/không áp dụng. Không cộng biến thể, không suy KD. Dữ liệu lịch sử không thay cho snapshot mới. Không nối từ khóa với URL bằng suy đoán.
+Tệp bài: Một slug một hàng, tags cách nhau bằng `|`. Phân loại metadata là sơ bộ. Nguồn `src/content/van/` tính từ repo website. URL theo quy ước, chưa xác nhận HTTP.
+Tệp từ khóa: Một nhóm ý định mỗi tệp. GSC Web toàn thị trường và Planner Việt Nam tiếng Việt khác kỳ, khác thước đo. Ô trống là thiếu/không áp dụng. Không cộng biến thể, không suy KD. Dữ liệu lịch sử không thay cho snapshot mới. Không nối từ khóa với URL bằng suy đoán.
 
 ## Bài viết
 

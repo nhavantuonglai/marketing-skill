@@ -7,6 +7,7 @@ import re
 import sys
 import unicodedata
 from urllib.parse import urlsplit
+from editorial_case import capitalize
 
 FLAG = "[CẦN KIỂM CHỨNG]"
 ALLOW = set("SEO ADN AI".split())
@@ -223,6 +224,8 @@ def inspect(path, args):
     sections, body = [], []
     h2 = h3 = None
     for n, line in prose(lines, start, image, issue):
+        if capitalize(line) != line:
+            issue(n, "Viết hoa chữ đầu tiên sau dấu hai chấm")
         if FLAG in line:
             flags += line.count(FLAG)
             issue(n, FLAG)

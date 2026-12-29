@@ -17,7 +17,7 @@ Thay thế đề xuất viết mới của lần phân tích trước. Tệp [Ki
 | 09 Chưa rõ quan hệ với trục chính | 402 | Thiếu dấu hiệu rõ ở metadata. Cần đọc trước khi phân loại. |
 | 10 Rà độ phù hợp liên ngành | 174 | Ưu tiên rà thủ công nhóm kỹ thuật, y học và khoa học chuyên sâu. Đây không phải danh sách xóa. |
 
-Mỗi bài thuộc một nhóm tra cứu sơ bộ; có thể có nhiều quan hệ sau khi đọc. Lô này chỉ mở thân 5 bài. Không tự tạo liên kết hàng loạt. Khi rà bài ngoài trục, lập phiếu: độc giả nào cần, quan hệ với tác phẩm hoặc nghiên cứu nào, giá trị độc lập, click hiện tại ngoài đợt dò index, liên kết đến/đi và nguồn. Đề xuất giữ, nối lại, chuyển kho hoặc lưu trữ; cần chủ biên duyệt từng quyết định trước thay đổi thật.
+Mỗi bài thuộc một nhóm tra cứu sơ bộ; có thể có nhiều quan hệ sau khi đọc. Lô này chỉ mở thân 5 bài. Không tự tạo liên kết hàng loạt. Khi rà bài ngoài trục, lập phiếu: Độc giả nào cần, quan hệ với tác phẩm hoặc nghiên cứu nào, giá trị độc lập, click hiện tại ngoài đợt dò index, liên kết đến/đi và nguồn. Đề xuất giữ, nối lại, chuyển kho hoặc lưu trữ; cần chủ biên duyệt từng quyết định trước thay đổi thật.
 
 ## Chuyển đổi năm brief
 

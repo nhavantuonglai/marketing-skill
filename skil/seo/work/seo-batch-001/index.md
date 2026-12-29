@@ -10,4 +10,4 @@ Lúc bàn giao: 5 nháp v1.1 ngày 29/12/2026, chưa QA. Xem trạng thái mới
 | am-thanh-bien-mat | [Brief](am-thanh-bien-mat/brief.md) | [Nháp](am-thanh-bien-mat/am-thanh-bien-mat.md) | [Phiếu](am-thanh-bien-mat/phieu-qa.md) | 45 |
 | tac-gia-tac-pham-nguoi-doc | [Brief](tac-gia-tac-pham-nguoi-doc/brief.md) | [Nháp](tac-gia-tac-pham-nguoi-doc/tac-gia-tac-pham-nguoi-doc.md) | [Phiếu](tac-gia-tac-pham-nguoi-doc/phieu-qa.md) | 3 |
 
-[Bản đồ cụm cho Pha 3](../../../../reports/seo/seo-batch-001/ban-do-cum.md) · [Tổng kết](../../../../reports/seo/seo-batch-001/readme.md)
+[Bản đồ cụm cho Pha 3](../../../../reports/seo/seo-batch-001/ban-do-cum.md) · [Tổng kết](../../../../reports/seo/seo-batch-001/README.md)

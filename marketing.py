@@ -3,6 +3,7 @@ import csv
 import difflib
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlsplit
+from skil.seo.scripts.editorial_case import markdown
 import hashlib
 import io
 import json
@@ -141,6 +142,7 @@ def line(e):
 
 
 def current_path(name):
+    name = name.replace('readme.md','README.md')
     for previous, current in [('skill-marketing/seo/reports/', 'reports/seo/'),
                               ('skill-marketing/seo/data/', DATA+'/'),
                               ('skill-marketing/_shared/', 'skil/brand/'),
@@ -151,9 +153,9 @@ def current_path(name):
 
 
 def presentation(text):
-    for stem in ('README', 'STATUS', 'INDEX'):
+    for stem in ('STATUS', 'INDEX'):
         text = text.replace(stem+'.md', stem.lower()+'.md')
-    return text.replace('**', '')
+    return markdown(text.replace('**', '').replace('readme.md','README.md'))
 
 
 def readme_information(rows):
@@ -173,7 +175,7 @@ def readme_information(rows):
         f"Vận hành và quản lý bởi: {field('Tên đầy đủ')} ({host}).",
         f"Email liên hệ: {field('Email')}.",
         f"{field('Thông báo bản quyền README')} © {year} {field('Tên ngắn')} ({host}).",
-        f"Cập nhật lần cuối: ngày {date:%d} tháng {date:%m} năm {date:%Y}."])
+        f"Cập nhật lần cuối: Ngày {date:%d} tháng {date:%m} năm {date:%Y}."])
 
 
 def synced_readme(text, rows):
@@ -189,7 +191,7 @@ def check_style():
     errors = []
     for name in [*files(), *VIEWS]:
         path = Path(name)
-        if not name.isascii() or any(part != part.lower() and part not in ('AGENTS.md','SKILL.md')
+        if not name.isascii() or any(part != part.lower() and part not in ('AGENTS.md','SKILL.md','README.md')
                                      for part in path.parts):
             errors.append(name)
         if path.suffix == '.py':
@@ -197,6 +199,10 @@ def check_style():
         if path.suffix != '.md':
             continue
         source = (ROOT/name).read_text(encoding='utf8')
+        if name not in VIEWS and '/work/' not in name and (not path.name.startswith('seo-article-rules-v') or
+                path.name in (ROOT/'skil/brand/brand-registry.md').read_text('utf8')):
+            if markdown(source)!=source:
+                errors.append(name+' (viết hoa sau dấu hai chấm)')
         if source.endswith('\n'):
             errors.append(name+' (xuống dòng cuối tệp)')
         fenced = False
@@ -254,7 +260,7 @@ def render(rows):
               '', f"Lần ghi cuối: {last['summary']} → {last['next']}", '',
               f"Đã phân loại sơ bộ {len(entries):,} bài; {len(set(entries) & set(by_item))} bài có sự kiện quản trị riêng. "
               f"{sum(len(rs) for k, _, rs in indexes if k=='keywords'):,} dòng từ khóa theo nguồn.",
-              '',f'[Quy trình và menu](readme.md) · [SEO]({SEO}/SKILL.md) · [Cụm]({DATA}/index.md) · [Lịch sử bài](history/history.txt)',
+              '',f'[Quy trình và menu](README.md) · [SEO]({SEO}/SKILL.md) · [Cụm]({DATA}/index.md) · [Lịch sử bài](history/history.txt)',
               '', 'Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp cũ chỉ để đối chiếu, không thay thế trạng thái bản hiện hành.', '',
               '## Đang làm, chờ duyệt và bị chặn', '']
     current = {e['event'] for e in [*latest.values(), *by_item.values()]}
@@ -384,7 +390,7 @@ def intake(skill, source):
             require(base.is_dir(),'Không phải thư mục')
             if label=='Skill':
                 require(base==ROOT,'Hãy chạy marketing.py tại đúng gốc skill đã chỉ định')
-                for file in ('readme.md','AGENTS.md',SEO+'/SKILL.md',DATA+'/index.md'):
+                for file in ('README.md','AGENTS.md',SEO+'/SKILL.md',DATA+'/index.md'):
                     require((base/file).read_text('utf8').strip(),'Tệp trống: '+file)
                 import sessions
                 print(f'{label}: đọc được {base} · v{sessions.version()}')
@@ -407,6 +413,55 @@ def intake(skill, source):
             errors.append(label)
             print(f'{label}: không xác nhận được {folder}: {exc}')
     require(not errors,'Cần kiểm tra: '+', '.join(errors))
+
+
+def prepare_release(rows, bump, edit):
+    event = rows[-1]
+    previous = next((e['release'] for e in reversed(rows[:-1]) if 'release' in e), '1.3.1')
+    x,y,z = map(int,previous.split('.'))
+    version = {'patch':f'{x}.{y}.{z+1}', 'minor':f'{x}.{y+1}.0', 'major':f'{x+1}.0.0'}[bump]
+    event['release'] = version
+    event['bump'] = bump
+    prior = {k:v for row in rows[:-1] for k,v in row['files'].items()}
+    changes = {}
+    def stage(name, text):
+        p = ROOT/name
+        original = p.read_bytes() if p.exists() else None
+        if original is not None:
+            require(event['files'].get(name,prior.get(name))==digest(name),'Cần ghi thay đổi: '+name)
+        changes[name] = (original,text)
+        event['files'][name] = hashlib.sha256(text.encode()).hexdigest()
+    voice = SEO+'/skills/nhavan-editorial-voice'
+    prefix = voice+'/references/seo-article-rules-v'
+    old,new = prefix+previous+'.md',prefix+version+'.md'
+    require(digest(old)==prior[old],'Giữ nguyên bản lưu trữ: '+old)
+    if not (ROOT/new).exists():
+        stage(new,(ROOT/old).read_text('utf8').replace('v'+previous,'v'+version,1))
+    else:
+        require(new in event['files'],'Cần ghi phiên bản mới: '+new)
+    for name in ('skil/brand/brand-registry.md',SEO+'/SKILL.md',voice+'/SKILL.md',
+                 SEO+'/agents/nhavan-editor.md',SEO+'/templates/content-brief.md'):
+        if edit and edit[0]==name:
+            text=edit[2]
+            edit=None
+            event['files'][name]=prior[name]
+        else:
+            text=(ROOT/name).read_text('utf8')
+        text=text.replace(old,new).replace('editorial_version: "'+previous+'"','editorial_version: "'+version+'"')
+        text=text.replace('Quy tắc v'+previous+' |','Quy tắc v'+version+' |')
+        require(new in text or 'editorial_version: "'+version+'"' in text,'Lệch phiên bản: '+name)
+        if text!=(ROOT/name).read_text('utf8'):
+            stage(name,text)
+    text=(ROOT/'README.md').read_text('utf8')
+    date=datetime.fromisoformat(event['at']).astimezone(timezone(timedelta(hours=7)))
+    key='## Lịch sử phiên bản\n'
+    require(text.count(key)==1,'Thiếu mục lịch sử phiên bản')
+    section=text.split(key)[1].lstrip()
+    if not section.startswith('### v'+version+' '):
+        heading=f"### v{version} – {date:%d/%m/%Y} – {event['id']}"
+        text=text.replace(key,key+'\n'+heading+'\n\n'+markdown(event['summary'])+'\n')
+    stage('README.md',synced_readme(text,rows))
+    return changes,edit
 
 
 def main():
@@ -443,6 +498,8 @@ def main():
     r = sub.add_parser('record')
     r.add_argument('--scope',choices=['repo','task'],default='task')
     r.add_argument('--approval',help='Xác nhận phạm vi dùng chung của người dùng')
+    r.add_argument('--bump', choices=('patch','minor','major'),default='patch',
+                   help='Chỉ dùng minor hoặc major khi chủ biên yêu cầu rõ trong --approval')
     for arg in ('id','summary','next'):
         r.add_argument('--'+arg,required=True)
     r.add_argument('--kind',required=True,choices=KINDS)
@@ -484,8 +541,13 @@ def main():
         stale = [p for p,s in views.items() if not (ROOT/p).is_file() or (ROOT/p).read_text(encoding='utf-8')!=s]
         require(not stale,'Bản xem cần rebuild: '+', '.join(stale))
         require(not diffs,'Ghi nhận các thay đổi bằng record trước khi bàn giao.')
-        text=(ROOT/'readme.md').read_text('utf8')
+        text=(ROOT/'README.md').read_text('utf8')
         require(text==synced_readme(text,rows),'Thông tin cuối README chưa đồng bộ')
+        import sessions
+        active=sessions.version()
+        require(active==next(e.get('release') for e in reversed(rows) if e['kind']=='skill') and
+                text.split('## Lịch sử phiên bản\n')[-1].lstrip().startswith('### v'+active+' '),
+                'Lệch phiên bản README, registry hoặc nhật ký')
         check_style()
         import sessions
         sessions.check(rows)
@@ -523,7 +585,7 @@ def main():
             hashes.update({n:None for n in removed})
             previous = {n:v for row in rows for n,v in row['files'].items()}
             for name,value in hashes.items():
-                rule = (Path(name).name in ('AGENTS.md','SKILL.md','readme.md') or
+                rule = (Path(name).name in ('AGENTS.md','SKILL.md','README.md') or
                         name.startswith(('skil/brand/', SEO+'/agents/', SEO+'/skills/')))
                 if rule and not name.startswith('reports/') and previous.get(name)!=value:
                     require(a.kind=='skill','Thay đổi quy tắc cần --kind skill và xác nhận dùng chung: '+name)
@@ -535,33 +597,30 @@ def main():
         if a.cmd!='rebuild':
             e['at']=datetime.now(timezone.utc).isoformat(timespec='seconds')
             rows.append(e)
-        update = None
+        updates = {}
         if a.cmd!='rebuild' and e['kind']=='skill':
-            original=(ROOT/'readme.md').read_bytes()
-            text=original.decode('utf8').replace('\r\n','\n')
-            expected=synced_readme(text,rows)
-            if expected!=text:
-                previous_files={k:v for row in rows[:-1] for k,v in row['files'].items()}
-                for path in ('readme.md','skil/brand/brand-registry.md'):
-                    require(e['files'].get(path,previous_files.get(path))==digest(path),
-                            'Còn thay đổi chưa ghi, cần thêm --file '+path)
-                update=expected
-                e['files']['readme.md']=hashlib.sha256(expected.encode('utf8')).hexdigest()
+            updates,edit=prepare_release(rows,getattr(a,'bump','patch'),edit)
         views = render(rows)
         if a.cmd!='rebuild':
             old = (ROOT/LOG).read_text(encoding='utf8') if rows[:-1] else ''
             if old and not old.endswith('\n'):
                 old += '\n'
             try:
-                if update is not None:
-                    replace('readme.md',update)
+                for name,(_,text) in updates.items():
+                    replace(name,text)
                 if edit:
                     replace(edit[0],edit[2])
+                if updates:
+                    import sessions
+                    require(sessions.version()==e['release'],'Sai phiên bản vận hành')
                     check_style()
                 replace(LOG,old+json.dumps(e,ensure_ascii=False)+'\n')
             except Exception:
-                if update is not None:
-                    (ROOT/'readme.md').write_bytes(original)
+                for name,(original,_) in updates.items():
+                    if original is None:
+                        (ROOT/name).unlink(missing_ok=True)
+                    else:
+                        (ROOT/name).write_bytes(original)
                 if edit:
                     (ROOT/edit[0]).write_bytes(edit[1])
                 raise

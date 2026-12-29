@@ -4,13 +4,13 @@ Ngày 29 tháng 12 năm 2026. Tuyến H, Pha 0. Mốc đầu vào main `1eda2147
 
 ## Căn cứ
 
-– [ĐÃ XÁC MINH: yêu cầu tiếp nhận bộ mới và quyết định E1 trong skil/brand/brand-registry.md:9] Dùng marketing-skill làm chuẩn biên tập nhavan.vn. Đọc theo từng pha, không tự nhập phần phụ thuộc của bộ cũ. Không thay đổi nhận diện, quyền công bố hay thông tin tác giả.
+– [ĐÃ XÁC MINH: Yêu cầu tiếp nhận bộ mới và quyết định E1 trong skil/brand/brand-registry.md:9] Dùng marketing-skill làm chuẩn biên tập nhavan.vn. Đọc theo từng pha, không tự nhập phần phụ thuộc của bộ cũ. Không thay đổi nhận diện, quyền công bố hay thông tin tác giả.
 
 – C là nhavan-seo/SKILL.md bên ngoài, SHA-256 `492d06a5e53de60ea3d86197f7200cc1b25a6e78620f4a1f95f4b82499ecc1d5`. Đã dùng marketing.py compare với hai điểm vào dưới đây. Đối chiếu chức năng, không thay nguyên tệp.
 
 – Đ là [điều phối](../../../skil/seo/SKILL.md), `24b342bfdb04fcb761c5962bacc8e7ef492750ad2ff14c6bfdc9299c909cd50c`. G là [giọng văn](../../../skil/seo/skills/nhavan-editorial-voice/SKILL.md), `7666cc4a8676d45c06a73a733e39a47697e46dc951a65a8ce59fda3e66e91cf4`.
 
-– V là [v1.1](../../../skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.1.md), `fc2634d565c3f57bfc186587bdf92e67e7dc792408d643192a8398bb6ba1ce8f`. R là [readme gốc](../../../readme.md). H là yêu cầu hoặc kết quả trong hội thoại đợt 31, không tự trở thành luật. Vị trí prompt gốc theo dẫn chiếu của V, không mở bản lưu trữ để viết.
+– V là [v1.1](../../../skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.1.md), `fc2634d565c3f57bfc186587bdf92e67e7dc792408d643192a8398bb6ba1ce8f`. R là [readme gốc](../../../README.md). H là yêu cầu hoặc kết quả trong hội thoại đợt 31, không tự trở thành luật. Vị trí prompt gốc theo dẫn chiếu của V, không mở bản lưu trữ để viết.
 
 ## Quyết định theo chuẩn hiện hành
 
@@ -41,7 +41,7 @@ Ngày 29 tháng 12 năm 2026. Tuyến H, Pha 0. Mốc đầu vào main `1eda2147
 
 ## Kiểm tra và bàn giao
 
-– [ĐÃ XÁC MINH: đối chiếu trên dữ liệu hội thoại và phép đếm ký tự] Trường hợp thường: mô tả 155 ký tự đạt phần độ dài của cả hai. Biên: 149 đạt trần cũ nhưng thiếu 1 theo V. Hậu tố ` | Nhà văn Việt Nam` dài 19. Trường hợp hai nhóm đợt 31 có 10 và 11 lượt, trùng ky-uc-lang-quen, còn 20 slug. Đây là phép đối chiếu quy tắc, chưa chạy lại pipeline hay kiểm HTML.
+– [ĐÃ XÁC MINH: Đối chiếu trên dữ liệu hội thoại và phép đếm ký tự] Trường hợp thường: Mô tả 155 ký tự đạt phần độ dài của cả hai. Biên: 149 đạt trần cũ nhưng thiếu 1 theo V. Hậu tố ` | Nhà văn Việt Nam` dài 19. Trường hợp hai nhóm đợt 31 có 10 và 11 lượt, trùng ky-uc-lang-quen, còn 20 slug. Đây là phép đối chiếu quy tắc, chưa chạy lại pipeline hay kiểm HTML.
 
 – [CẦN XÁC MINH] am-thanh-bien-mat xuất hiện trong cả đợt 31 và seo-batch-001. Chưa so phiên bản, không đồng nhất nháp với tệp hiện hành. Lô 5 nháp có 65 cờ theo trạng thái tiếp nhận, chưa QA. Phiên QA mới nhận đúng nháp và phiếu, không nhận đánh giá của phiên viết.
 

@@ -1,12 +1,12 @@
 # Tiếp nhận marketing-skill
 
-Mốc `e6b1a5d117c4` · 2026-12-29T13:07:42+00:00 · 30 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `bb5a5be7fbf2` · 2026-12-29T13:13:33+00:00 · 31 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: v1.3.1: tags d?ng danh s?ch YAML nhi?u d?ng. Ki?m tra 1.223 b?i ??ng m?u, lo?i 302 l?i b?o nh?m kh?i b?ng ??u v?o. → Gi? nguy?n gi? tr? v? th? t? th?. R? c?c ph?t hi?n kh?c theo t?ng b?i.
+Lần ghi cuối: Vi?t hoa sau d?u hai ch?m trong repo v? /van. ??ng b? README v? t? t?ng phi?n b?n v?. → Ti?p nh?n y?u c?u r? so?t c?c b?i c?, sao l?u tr??c khi s?a.
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
-[Quy trình và menu](readme.md) · [SEO](skil/seo/SKILL.md) · [Cụm](data/seo/index.md) · [Lịch sử bài](history/history.txt)
+[Quy trình và menu](README.md) · [SEO](skil/seo/SKILL.md) · [Cụm](data/seo/index.md) · [Lịch sử bài](history/history.txt)
 
 Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp cũ chỉ để đối chiếu, không thay thế trạng thái bản hiện hành.
 
@@ -36,13 +36,15 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
-– `seo-tags-131` · Đã xong · v1.3.1: tags d?ng danh s?ch YAML nhi?u d?ng. Ki?m tra 1.223 b?i ??ng m?u, lo?i 302 l?i b?o nh?m kh?i b?ng ??u v?o. → Gi? nguy?n gi? tr? v? th? t? th?. R? c?c ph?t hi?n kh?c theo t?ng b?i.
+– `editorial-case-132` · Đã xong · Vi?t hoa sau d?u hai ch?m trong repo v? /van. ??ng b? README v? t? t?ng phi?n b?n v?. → Ti?p nh?n y?u c?u r? so?t c?c b?i c?, sao l?u tr??c khi s?a.
+
+– `seo-tags-131` · Đã xong · v1.3.1: Tags d?ng danh s?ch YAML nhi?u d?ng. Ki?m tra 1.223 b?i ??ng m?u, lo?i 302 l?i b?o nh?m kh?i b?ng ??u v?o. → Gi? nguy?n gi? tr? v? th? t? th?. R? c?c ph?t hi?n kh?c theo t?ng b?i.
 
 – `seo-preflight-302` · Đã xong · Đã kiểm kê kỹ thuật 302 bài cũ, khớp 281 bản sau, 20 bài khác tiêu đề và 1 bài khác thân bài. Danh sách tệp tách khỏi kết quả. Chưa QA nội dung. → Rà từ bản hiện hành. Đối chiếu 21 thay đổi, giữ nguyên giá trị tag khi chuẩn hóa. Phiên QA độc lập chỉ nhận danh sách tệp ở bước đầu.
 
 – `marketing-readme-information` · Đã xong · README bỏ số thứ tự heading. Chân trang dùng hồ sơ thương hiệu và ngày sự kiện skill theo giờ Việt Nam. Giữ chuẩn nội dung v1.3. → Chạy check sau mỗi thay đổi. Dữ liệu bài và báo cáo không làm đổi ngày cập nhật skill.
 
-– `marketing-layout-13` · Đã xong · v1.3: tách skil, data/seo và reports/seo. Xác minh hai gốc khi tiếp nhận. C1 giữ sửa trực tiếp sau sao lưu, C6 kiểm độc lập rồi đối chiếu và xác minh hoặc sửa, C9.4 quản lý lịch sử. → Phiên thường kiểm tra hai gốc, tra lịch sử theo bài. QA chỉ mở lịch sử sau khi khóa bước 1.
+– `marketing-layout-13` · Đã xong · v1.3: Tách skil, data/seo và reports/seo. Xác minh hai gốc khi tiếp nhận. C1 giữ sửa trực tiếp sau sao lưu, C6 kiểm độc lập rồi đối chiếu và xác minh hoặc sửa, C9.4 quản lý lịch sử. → Phiên thường kiểm tra hai gốc, tra lịch sử theo bài. QA chỉ mở lịch sử sau khi khóa bước 1.
 
 – `seo-lich-su-01-31` · Đã xong · Khôi phục 31 đợt, 761 bản gốc cho 302 bài. Đã sửa hiển thị tiếng Việt trong mô tả khôi phục đợt 28. Chưa nghiệm thu QA. → Phiên thường tra session resume. 281 bản chờ QA độc lập, 21 bản đã đổi cần đối chiếu. QA chỉ mở lịch sử sau vòng một.
 
@@ -54,11 +56,9 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 – `seo-query-notation` · Đã xong · Đã khôi phục dấu trừ truy vấn nhóm 18 theo dòng 72 GSC, khớp mã băm dữ liệu ban đầu. → Dùng nguyên văn truy vấn nguồn.
 
-– `marketing-markdown` · Đã xong · Bổ sung tổng quan bộ kỹ năng, chuẩn hóa danh sách tài liệu và bỏ ký tự xuống dòng cuối Markdown. → Dùng quy ước này cho tài liệu và bản xem tự sinh.
-
 ## Bàn giao theo việc đang mở
 
-– `seo-batch-001` : [readme.md](reports/seo/seo-batch-001/readme.md) · [index.md](skil/seo/work/seo-batch-001/index.md)
+– `seo-batch-001` : [README.md](reports/seo/seo-batch-001/README.md) · [index.md](skil/seo/work/seo-batch-001/index.md)
 
 – `seo-batch-001` tac-gia-tac-pham-nguoi-doc: [brief.md](skil/seo/work/seo-batch-001/tac-gia-tac-pham-nguoi-doc/brief.md) · [phieu-qa.md](skil/seo/work/seo-batch-001/tac-gia-tac-pham-nguoi-doc/phieu-qa.md) · [tac-gia-tac-pham-nguoi-doc.md](skil/seo/work/seo-batch-001/tac-gia-tac-pham-nguoi-doc/tac-gia-tac-pham-nguoi-doc.md)
 

@@ -8,7 +8,7 @@ Semrush tắt. Dùng brief, tệp được giao, nguồn kiểm chứng công kh
 
 – `skil/seo/skills/nhavan-editorial-voice/SKILL.md`
 
-– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.1.md` (mẫu Astro ở mục 5)
+– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.2.md` (mẫu Astro ở mục 5)
 
 – `skil/seo/skills/astro-content-guard/SKILL.md`
 
@@ -18,7 +18,7 @@ Semrush tắt. Dùng brief, tệp được giao, nguồn kiểm chứng công kh
 
 Ưu tiên `refresh-existing` kể cả với bài có vai trò trụ cột. Nhận toàn lô, tự chia theo ngữ cảnh, không chạy thử hay đợi duyệt nhóm con.
 
-1. Ghép theo tên tệp, tiêu đề, ý định và loại nội dung. [ĐÃ XÁC MINH: người dùng “từ /article > /van > /bai-viet như hiện tại”] Hai tiền tố cũ là lịch sử, không phải ba bài cạnh tranh. Giữ slug thật; không khẳng định trạng thái HTTP từ tên tệp. Hồ sơ `author` không phải bài `van`. Không đồng nhất tên gần giống.
+1. Ghép theo tên tệp, tiêu đề, ý định và loại nội dung. [ĐÃ XÁC MINH: Người dùng “từ /article > /van > /bai-viet như hiện tại”] Hai tiền tố cũ là lịch sử, không phải ba bài cạnh tranh. Giữ slug thật; không khẳng định trạng thái HTTP từ tên tệp. Hồ sơ `author` không phải bài `van`. Không đồng nhất tên gần giống.
 2. Với từng bài, ghi cụm, vai trò (bài chính, nhánh, ví dụ), câu hỏi riêng, nội dung giữ, phần sửa và liên kết hai chiều có lý do. Chỉ đổi liên kết sau khi đối chiếu đích thực. Không biến truy vấn kiểm tra chỉ mục thành từ khóa. Nếu tệp thiếu hoặc sai ý định, ghi `HOLD` và báo chủ biên, không dựng bài thay thế cùng tên. Chỉ dùng `pillar-academic` mới khi có yêu cầu viết mới rõ ràng và đã loại trùng.
 3. Tách bài có dấu hiệu lệch chủ đề để duyệt thủ công. Không xóa, chuyển hướng, đổi slug, noindex, gộp mất bản gốc hoặc tự quyết định bỏ bài dựa trên tag, CTR hay lịch sử URL. Giữ giọng, tác giả, chuyên mục, ngày đăng và tài nguyên. Tra nguồn công khai, ghi căn cứ trong JSON. Không chèn hyperlink ngoài. Không thay đổi thông tin thương hiệu.
 4. Chạy `session start` theo readme gốc trước khi sửa. Kiểm tra SHA ngay trước khi ghi. Sửa trực tiếp từng tệp, không tạo nháp. Bảo toàn ảnh và metadata ngoài phạm vi. Thiếu nguồn thì điều chỉnh hoặc loại bỏ nhận định; không bịa để lấp chỗ trống.
@@ -28,3 +28,5 @@ Tự kiểm toàn văn, validator, nguồn, diff và SHA. Chạy `session finish
 ## Prompt gọi nhanh
 
 > Pha 3. Sửa trực tiếp danh sách được giao theo quy chuẩn mới nhất. Sao lưu, đối chiếu và ghi phiên theo readme.
+
+Sau dấu hai chấm trong văn bản trình bày, viết hoa chữ đầu tiên, kể cả khi có dấu mở trích dẫn, liên kết hoặc ký hiệu nhấn mạnh. Ví dụ: _Một câu chuyện._ Giữ nguyên cú pháp kỹ thuật, mã, khóa YAML, URL, email, đường dẫn và định danh. Không sửa nguyên văn nguồn để ép kiểu chữ; nếu cần, chuyển sang lời dẫn gián tiếp có căn cứ.

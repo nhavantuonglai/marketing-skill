@@ -19,3 +19,5 @@ Ghi phạm vi, URL, lý do, phiên bản trước/sau, người duyệt và các
 – [ ] Diff sạch cache, bí mật và dữ liệu ngoài phạm vi; có bản hoàn tác.
 
 – [ ] Bàn giao URL thay đổi và mốc đo cho luồng IndexNow sau triển khai, không gửi trùng.
+
+– [ ] Viết hoa chữ đầu sau dấu hai chấm trong văn bản trình bày.
