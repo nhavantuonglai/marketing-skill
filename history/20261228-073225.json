@@ -1,0 +1,494 @@
+{
+  "session_id": "20261228-073225",
+  "kind": "recovered",
+  "round": 19,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 19",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "anh-sang-vu-tru.md": {
+      "before": "779059beb74bcd036f19fe78f860b8ab86c2afb99f1969e1708a34fba4b3c815",
+      "report": "dot-19/kiem-chung-dot-19.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Ánh sáng từ Big Bang hay từ các ngôi sao nhiều hơn?",
+        "Vùng chỉnh sửa": 2
+      },
+      "after": "33911ecce49109f6f2334778ea9af0c083358098d8a36acbce49bc9aded5e1e1",
+      "delta": [
+        [
+          284,
+          1,
+          [
+            "Theo mô hình giãn nở chuẩn, nhiệt độ nền vi sóng giảm khi bước sóng của các photon tăng lên. Với nhiệt độ hiện tại khoảng 2,725 K và hằng số Hubble khoảng 67,4 kilômét trên giây trên mỗi megaparsec, mức giảm ước tính hiện nay là 0,19 nanokelvin mỗi năm. Đây là tốc độ suy ra từ mô hình, không phải chênh lệch mà máy đo đã trực tiếp ghi nhận giữa hai năm liên tiếp.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "Phổ bức xạ trải trên nhiều tần số. Khi vũ trụ giãn nở, đỉnh phổ dịch dần về tần số thấp hơn. Không có một thời điểm mà toàn bộ photon đồng loạt chuyển từ vi sóng sang sóng vô tuyến. Bản thân vi sóng đã là một phần của dải sóng vô tuyến.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "dai-ngan-ha-tre-tho.md": {
+      "before": "cc132e19eb78e8b615825a90668ece8965973b11b850c93f1259ccd821a8d7d9",
+      "report": "dot-19/kiem-chung-dot-19.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Kính James Webb hé lộ thiên hà sơ khai tựa Dải Ngân Hà",
+        "Vùng chỉnh sửa": 8
+      },
+      "after": "50aeb081698d320d54af26d336bd0aa7c7fdf808a7f9647eefd2fc98f4497c28",
+      "delta": [
+        [
+          59,
+          1,
+          [
+            "Trong vùng trời khảo sát của chương trình JADES, có hai nguồn sáng gần nhau đến mức dễ lẫn ánh sáng của nguồn này với nguồn kia. Một trong hai là thiên hà JADES-GS-z14-0.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Hai nguồn chỉ cách nhau khoảng 0,4 giây cung trên ảnh. Tuy nhiên, thiên hà ở tiền cảnh có độ dịch đỏ khoảng 3,45, thấp hơn nhiều so với thiên hà ở phía sau. Khoảng cách nhỏ trên ảnh không có nghĩa là chúng nằm cạnh nhau trong không gian.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "Điều làm phép đo trở nên khó hơn là ánh sáng từ thiên hà tiền cảnh cũng suy giảm ở gần vùng bước sóng mà nhóm nghiên cứu dùng để nhận diện thiên hà xa. Chỉ nhìn màu sắc của hai nguồn rất dễ dẫn đến nhầm lẫn.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "Nhóm nghiên cứu dùng ảnh có độ phân giải cao để ước tính phần ánh sáng của nguồn ở gần rồi kiểm tra phổ của nguồn ở xa. Nhờ vậy, họ có thể đánh giá xem đặc điểm trên phổ có thực sự thuộc về thiên hà mà họ muốn tìm hay không.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Năm 2024, nhóm Stefano Carniani công bố độ dịch đỏ ước tính của JADES-GS-z14-0 là 14,32 dựa trên phổ từ Webb. Khi nhận diện được vạch phát xạ của oxy bằng hệ thống kính ALMA, nhóm Sander Schouws đo được giá trị chính xác hơn là 14,1793.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Theo mô hình vũ trụ học chuẩn, ánh sáng đó lên đường khi vũ trụ chưa đầy 300 triệu năm tuổi. Đây là tuổi của vũ trụ vào lúc phát sáng. Nó không cho biết thiên hà đã hình thành được bao lâu trước khi phát ra ánh sáng ấy.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Trong cùng công trình, nhóm Carniani còn báo cáo độ dịch đỏ 13,90 của JADES-GS-z14-1. Việc quan sát được hai thiên hà sáng từ thời kỳ sớm như vậy đặt ra câu hỏi về tốc độ tích lũy khí và hình thành sao trong những thiên hà đầu tiên.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Các thiên hà lùn ở xa thường quá mờ để có thể nhận ra trong một lần phơi sáng thông thường. Giới hạn ấy phụ thuộc vào thời gian thu ánh sáng, bước sóng và độ sáng của nền trời. Vì vậy, một thiên hà không hiện lên trong ảnh của một đợt khảo sát vẫn có thể xuất hiện trong ảnh sâu hơn.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "ngoi-sao-dau-tien.md": {
+      "before": "26ff15898f958fefbe97e10455b310a31ddb3a3b884b6dc8d637d5245e1a6009",
+      "report": "dot-19/kiem-chung-dot-19.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Những ngôi sao đầu tiên trong vũ trụ là gì?",
+        "Vùng chỉnh sửa": 15
+      },
+      "after": "23d5a0b11a70f21ab4c4ee1520e71e0faf8f184b1c7cd139b93f4aed4c17d580",
+      "delta": [
+        [
+          19,
+          3,
+          [
+            "_Khi nhìn ra xa, ta thấy những ngôi sao của quá khứ. Làm sao biết một ngôi sao thuộc thế hệ đầu tiên hay chỉ là ngôi sao xa nhất mà kính thiên văn của ta vừa phát hiện?_\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "Tháng 5 năm 2025, nhóm Rohan Naidu công bố kết quả đo phổ thiên hà MoM-z14 bằng kính James Webb. Với độ dịch đỏ 14,44, ánh sáng mà ta thu được đã rời thiên hà khi vũ trụ khoảng 280 triệu năm tuổi.\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "Một dấu hiệu quan trọng là tín hiệu giảm mạnh về phía bước sóng ngắn hơn khoảng 1,88 micromét. Hydro trung hòa trên đường truyền hấp thụ hoặc tán xạ mạnh ánh sáng ở phía bước sóng ngắn của vạch Lyman alpha. Sự giãn nở của vũ trụ đưa dấu hiệu này từ vùng tử ngoại sang vùng hồng ngoại mà Webb quan sát được.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Nhóm nghiên cứu còn báo cáo năm vạch phát xạ với tín hiệu tương đối yếu. Đối chiếu vị trí các vạch với chỗ tín hiệu suy giảm mạnh trên phổ giúp họ xác định độ dịch đỏ. Không có một mức kéo giãn tối đa nào mà ánh sáng phải chạm tới rồi mới biến mất khỏi một bộ lọc.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "MoM-z14 cho ta thấy một thiên hà rất sớm, nhưng liệu mọi ngôi sao trong đó có thuộc thế hệ đầu tiên không? Trong phổ tổng hợp của thiên hà, nhóm nghiên cứu nhận ra dấu hiệu phát xạ của nitơ. Ở một thiên hà xa khác là JADES-GS-z14-0, dữ liệu từ ALMA cho thấy có oxy trong khí.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Các nhà thiên văn thường gọi những nguyên tố nặng hơn heli là _kim loại_. Phát hiện nitơ hay oxy cho thấy một phần khí trong những thiên hà này từng được làm giàu bằng sản phẩm của các phản ứng hạt nhân trong sao.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Tuy nhiên, một vạch phát xạ từ khí không phải là bản kê thành phần hóa học của từng ngôi sao. Ánh sáng ta thu được có thể đến từ nhiều vùng, mỗi vùng có một lịch sử hình thành sao khác nhau.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Ta có thể kết luận rằng đã có sao tạo ra những nguyên tố ấy trước thời điểm quan sát. Muốn loại trừ khả năng một số ngôi sao nguyên thủy vẫn còn hiện diện trong cùng thiên hà, ta cần thêm bằng chứng.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Ở đây có hai cách dùng từ _đầu tiên_. Một cách chỉ ngôi sao ra đời sớm nhất theo thời gian. Cách kia chỉ những sao sinh ra từ khí chưa được các thế hệ sao trước làm giàu bằng nguyên tố nặng. Những đám khí như thế không nhất thiết tạo sao đồng thời ở khắp nơi.\r\n"
+          ]
+        ],
+        [
+          207,
+          1,
+          [
+            "Các mô phỏng thường cho thấy khí nguyên thủy có thể tạo ra những ngôi sao nặng hơn nhiều so với Mặt Trời. Nhưng một đám khí cũng có thể vỡ thành nhiều phần rồi tạo thành một nhóm sao. Khối lượng mỗi sao còn phụ thuộc vào lượng khí nó tiếp tục hút được và ảnh hưởng của bức xạ từ các sao lân cận. Vì vậy, chưa thể coi một khối lượng trung bình duy nhất là kết quả đã đo được cho toàn bộ sao Dân số III.\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "Vòng đời của một sao Dân số III tùy thuộc nhiều vào khối lượng ban đầu. Sao rất nặng có thể sống chỉ vài triệu năm. Nếu những sao có khối lượng dưới khoảng 0,8 lần khối lượng Mặt Trời cũng hình thành từ khí nguyên thủy, một số có thể còn tồn tại đến ngày nay.\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "Không phải ngôi sao nặng nào cũng kết thúc bằng một vụ nổ sáng rực. Một số có thể sụp đổ thành lỗ đen mà không đẩy được nhiều vật chất ra ngoài. Những sao phóng được vật chất đã qua phản ứng hạt nhân vào môi trường xung quanh mới trực tiếp góp phần làm giàu khí ở đó.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "Các mô hình thường khảo sát sự hình thành sao Dân số III ở độ dịch đỏ khoảng 30 trở xuống. Đây là khoảng thời gian thuận lợi cho quá trình tạo sao ở nhiều vùng trong mô phỏng. Nó không xác định ngày ra đời của ngôi sao đầu tiên trong toàn bộ phần vũ trụ ta có thể quan sát.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Muốn tìm ngôi sao ra đời sớm nhất, ta lại phải xét những vùng hiếm hoi có mật độ ban đầu cao hơn hẳn mức trung bình. Một mô phỏng khảo sát thể tích nhỏ có thể bỏ sót những vùng ấy. Một mô phỏng bao quát thể tích rất lớn lại khó theo dõi chi tiết quá trình khí nguội và vỡ thành từng đám nhỏ.\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "Ngay cả khi dự đoán được lúc một vùng khí bắt đầu hình thành sao, ta vẫn còn một khó khăn quan sát. Kính thiên văn thường thu được ánh sáng chung của cả thiên hà. Xác định phổ của một ngôi sao nguyên thủy trong đó khó hơn nhiều so với xác định độ dịch đỏ của thiên hà.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài, ngắt đoạn"
+    },
+    "nhiet-do-vu-tru.md": {
+      "before": "125a92adaffd63f903df0d6f8c7f4136e919b0d32cd1dae6e6ecb9212ebfcd63",
+      "report": "dot-19/kiem-chung-dot-19.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Nhiệt độ vũ trụ thay đổi theo thời gian",
+        "Vùng chỉnh sửa": 7
+      },
+      "after": "505e420c4f82e4f30c5082a58badbdc0faef33f05f69257bbe6081c36944105c",
+      "delta": [
+        [
+          19,
+          3,
+          [
+            "_Nền vi sóng vũ trụ hiện có nhiệt độ khoảng 2,73 K. Làm sao biết bức xạ ấy từng nóng hơn khi vũ trụ còn trẻ?_\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Nếu hướng máy thu về một vùng trời xa các nguồn sáng mạnh, ta vẫn thu được bức xạ vi sóng đến từ mọi hướng. Phổ của nó rất gần phổ của một vật đen ở nhiệt độ 2,73 K. Đó là nhiệt độ của trường bức xạ. Khí giữa các thiên hà, bụi và các ngôi sao không nhất thiết có cùng nhiệt độ ấy.\r\n"
+          ]
+        ],
+        [
+          203,
+          1,
+          [
+            "Năm 2009, Dale Fixsen tổng hợp các phép đo nhiệt độ nền vi sóng và thu được 2,72548 K với độ bất định 0,00057 K. Khi viết gọn thành 2,73 K, ta đang làm tròn một kết quả đo chứ không nêu một hằng số chính xác.\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "Độ bất định của nhiệt độ trung bình và độ chênh nhiệt độ giữa các hướng nhìn là hai điều khác nhau. Đại lượng thứ nhất cho biết độ chính xác của phép ước tính. Đại lượng thứ hai giúp ta lập bản đồ những bất đồng đều rất nhỏ trong vũ trụ sơ khai.\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Trong công trình công bố năm 2011, nhóm Pasquier Noterdaeme phân tích năm hệ hấp thụ carbon monoxide trong phổ các chuẩn tinh. Ba hệ là phát hiện mới, hai hệ đã được báo cáo trước đó. Vì vậy, đây là một bước mở rộng mẫu quan sát, không phải lần đầu tiên người ta dùng phân tử này để khảo sát nhiệt độ nền vi sóng.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Mô hình chuẩn dự đoán nhiệt độ nền vi sóng ở độ dịch đỏ z bằng nhiệt độ hiện nay nhân với một cộng z. Chẳng hạn, ở độ dịch đỏ bằng 2, nhiệt độ dự đoán vào khoảng 8,18 K, gấp ba lần hiện nay.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "Kết quả quan sát phù hợp với dự đoán trong phạm vi sai số. Điều được kiểm tra ở đây là quan hệ giữa nhiệt độ bức xạ và độ dịch đỏ. Các giả thuyết khác của mô hình vũ trụ vẫn cần những phép thử riêng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài, ngắt đoạn"
+    },
+    "thien-ha-lon-nhat.md": {
+      "before": "be69dbb0555e6f1097f6a69d891322565f8ff175500829923816917401446431",
+      "report": "dot-19/kiem-chung-dot-19.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Thiên hà lớn nhất trong vũ trụ rộng đến mức nào?",
+        "Vùng chỉnh sửa": 14
+      },
+      "after": "678d7f6a5fb533fabf42c5d189996b6826723530cdfd3efdc531558d37b4adaf",
+      "delta": [
+        [
+          179,
+          1,
+          [
+            "### Đo kích thước thiên hà IC 1101 ở đâu\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Một trường hợp cho thấy khó khăn khi xếp hạng các thiên hà theo kích thước là IC 1101, thiên hà sáng nhất trong cụm Abell 2029. Ta có thể xác định tâm của nó trên ảnh, nhưng đi từ tâm ra xa đến đâu thì nên dừng lại?\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Ánh sáng sao ở vùng ngoài thưa dần rồi hòa vào ánh sáng của những sao nằm giữa các thiên hà trong cụm. Nếu hai nhóm quan sát chọn hai ngưỡng độ sáng bề mặt khác nhau, họ có thể báo cáo hai đường kính khác nhau ngay cả khi cùng dùng một bức ảnh.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Câu hỏi về khối lượng cũng đòi hỏi xác định ta đang cân cái gì. Khối lượng các sao trong phần sáng của IC 1101, khối lượng gồm cả vật chất tối trong một bán kính nhất định và khối lượng của cả cụm Abell 2029 là ba đại lượng khác nhau.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "Một cách tránh phải chọn một đường biên sắc nét là đo độ sáng bề mặt từ tâm ra ngoài rồi tìm mô hình mô tả được sự thay đổi đó. Từ mô hình, ta ước tính tổng lượng ánh sáng và bán kính chứa một nửa lượng ánh sáng ấy trên ảnh.\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "Chẳng hạn, một phân tích năm 2011 dùng một hàm Sérsic cho toàn bộ phân bố ánh sáng của IC 1101 và thu được bán kính chứa nửa ánh sáng là 439 kiloparsec, tương đương khoảng 1,43 triệu năm ánh sáng. Gấp đôi con số ấy cho ta đường kính của vùng chứa nửa ánh sáng, chứ không phải đường kính ngoài cùng của thiên hà.\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "Trong nghiên cứu năm 2017, nhóm Bililign Dullo dùng ảnh từ kính Hubble để phân tích riêng nhiều thành phần, kể cả quầng sao bên ngoài. Họ nhận ra một vùng lõi có độ sáng thấp hơn dự kiến nếu kéo dài phân bố ánh sáng ở phía ngoài vào tận tâm. Bán kính đặc trưng của lõi này vào khoảng 4,2 kiloparsec.\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "Liệu còn có thiên hà nào lớn hơn IC 1101 không? Muốn tìm câu trả lời, ta cần đo cùng một đại lượng trên một mẫu thiên hà đủ rộng.\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "Nếu chọn bán kính chứa nửa ánh sáng, ta phải quyết định có tính cả quầng sao khuếch tán hay không. Nếu chọn đường kính tại một độ sáng bề mặt nhất định, ta lại cần những ảnh đủ sâu để nhận ra vùng mờ ấy ở tất cả thiên hà đem so sánh.\r\n"
+          ]
+        ],
+        [
+          201,
+          1,
+          [
+            "Không có phép đo nào ở trên chứng minh rằng IC 1101 đã đạt giới hạn kích thước mà một thiên hà có thể có. Điều nổi bật của nó là lượng ánh sáng ở vùng ngoài lớn đến mức cách tính phần ánh sáng này ảnh hưởng rõ rệt tới kết quả.\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "Để hình dung quy mô của IC 1101, hãy lấy đường kính vùng chứa nửa ánh sáng trong mô hình một thành phần vừa nêu. Con số gần 2,9 triệu năm ánh sáng ấy cùng bậc với khoảng cách từ Ngân Hà đến thiên hà Tiên Nữ.\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Phép so sánh này đặt một kích thước trên ảnh bên cạnh một khoảng cách giữa hai tâm thiên hà. Nó không có nghĩa là giữa hai đầu của đoạn thẳng ấy, mật độ sao ở đâu cũng cao như trong vùng trung tâm Ngân Hà.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Nếu muốn biết bầu trời đêm sẽ ra sao từ một hành tinh trong IC 1101, ta cần biết hành tinh ấy ở đâu, gần những sao nào và bị bao nhiêu bụi che khuất. Chỉ riêng kích thước của thiên hà không cho phép suy ra độ sáng bầu trời hay tần suất các sao đi sát nhau.\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "Đuôi thủy triều của thiên hà Con Nòng Nọc và quầng sao mờ của IC 1101 cho thấy hai cách vật chất có thể trải ra rất xa vùng sáng trung tâm. Một cấu trúc càng mờ thì việc nói rõ ta nhận ra nó bằng cách nào càng quan trọng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    },
+    "vien-vong-james-webb.md": {
+      "before": "4992da081351fa19d37ecc622c8cbe8e19b40c4472606c23f9b6c4151318d6b5",
+      "report": "dot-19/kiem-chung-dot-19.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Kính James Webb đã thay đổi ngành vũ trụ học thế nào?",
+        "Vùng chỉnh sửa": 11
+      },
+      "after": "77a0b7a76b2792fa1667d3d7efb848022700ddf91da2ef2732cb3d2e304e610c",
+      "delta": [
+        [
+          82,
+          1,
+          [
+            "Ngay cả kính thiên văn cũng phát ra bức xạ nhiệt. Để phần bức xạ ấy không lấn át tín hiệu hồng ngoại từ những thiên thể mờ, Webb dùng một tấm chắn nắng gồm năm lớp. Các thiết bị hồng ngoại gần hoạt động ở khoảng 39 K nhờ tản nhiệt thụ động. Riêng thiết bị hồng ngoại trung MIRI cần thêm máy làm lạnh bằng heli để xuống khoảng 7 K.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Webb thu ánh sáng trong dải bước sóng từ khoảng 0,6 đến 28,5 micromét. Dải này bắt đầu ở phần ánh sáng nhìn thấy được rồi trải sang hồng ngoại gần và hồng ngoại trung. Khi quan sát một thiên hà rất xa, Webb có thể thu ở vùng hồng ngoại cả ánh sáng vốn được phát ra ở vùng tử ngoại.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "### Hai phép đo độ dịch đỏ của thiên hà JADES-GS-z14-0\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Năm 2024, nhóm Stefano Carniani công bố kết quả phân tích phổ của thiên hà JADES-GS-z14-0. Trên bầu trời, thiên hà này chỉ cách một thiên hà tiền cảnh khoảng 0,4 giây cung. Vì thế, trước khi giải thích phổ của nguồn ở xa, nhóm nghiên cứu phải kiểm tra xem nguồn ở gần góp bao nhiêu ánh sáng vào tín hiệu thu được.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Dựa vào phổ từ thiết bị NIRSpec của Webb, nhóm nghiên cứu ước tính độ dịch đỏ là 14,32. Giá trị này có nghĩa là bước sóng quan sát được dài gấp khoảng 15,32 lần bước sóng lúc phát. Kết quả ban đầu có độ bất định khá lớn vì nhóm phải xác định vị trí một chỗ suy giảm mạnh của tín hiệu trên phổ.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Một phép đo độc lập dùng hệ thống kính ALMA ở Chile đã xác định được vạch phát xạ của oxy bị ion hóa hai lần. Khi biết bước sóng của vạch ấy trong phòng thí nghiệm, các nhà thiên văn có thể đối chiếu trực tiếp với bước sóng thu được từ thiên hà.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Nhóm Sander Schouws thu được độ dịch đỏ 14,1793 với độ bất định 0,0007. Con số này nằm trong khoảng bất định của phép đo trước. Phát hiện vạch oxy còn cho biết khí trong thiên hà đã được bổ sung nguyên tố do các thế hệ sao tạo ra từ khi vũ trụ chưa đầy 300 triệu năm tuổi.\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Trường hợp thiên hà UHZ1 cho thấy giá trị của việc kết hợp hai đài quan sát. Webb cung cấp dữ liệu hồng ngoại về thiên hà. Đài quan sát Chandra thu được tín hiệu tia X mà nhóm nghiên cứu năm 2023 giải thích là bức xạ từ vật chất nóng đang rơi vào một lỗ đen.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Từ đặc điểm của bức xạ tia X và các giả định về tốc độ bồi tụ, nhóm nghiên cứu ước tính khối lượng lỗ đen vào khoảng 10 đến 100 triệu lần khối lượng Mặt Trời. Khoảng ước tính rộng này cho thấy ta chưa thể đưa ra một tỷ số chính xác khi so sánh nó với lỗ đen ở trung tâm Ngân Hà.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Theo phân tích ban đầu, khối lượng ước tính của lỗ đen cùng bậc với tổng khối lượng sao trong thiên hà chủ. Nếu đúng, tỷ lệ ấy khiến các nhà thiên văn chú ý đến giả thuyết lỗ đen đã có khối lượng lớn ngay từ khi mới hình thành.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Một khả năng là một đám khí lớn sụp đổ trực tiếp, tạo ra một lỗ đen ban đầu nặng hơn nhiều so với tàn dư của một ngôi sao thông thường. Tín hiệu quan sát được là căn cứ để so sánh các kịch bản hình thành, chứ bản thân nó không ghi lại cảnh đám khí sụp đổ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    }
+  }
+}

@@ -1,10 +1,10 @@
 ---
 name: fact-check
-description: Kiểm chứng từng mệnh đề trên nháp và phiếu nguồn trong phiên QA độc lập.
+description: Kiểm độc lập trước, đối chiếu hồ sơ phiên sau.
 ---
 # Pha 4 · Kiểm chứng
 
-1. Ghi slug, phiên bản nháp, mã thoát validator và tổng cờ. Đối chiếu từng mệnh đề có thể kiểm tra, kể cả phần cũ chưa gắn cờ. Phân biệt sự kiện với diễn giải văn học.
+1. Trước khi đọc lịch sử, ghi SHA, dòng, phát hiện, căn cứ độc lập, mã validator. Phân biệt sự kiện với diễn giải văn học. Kiểm cả phần không có cờ.
 2. Với tên người, tác phẩm, niên đại và trích dẫn, yêu cầu đúng chủ thể, ấn bản, trang hoặc đoạn nguồn được giao. Với số liệu, so mẫu, đơn vị, địa bàn, kỳ và mẫu số. Với lời kể, cần ghi chép gốc, bối cảnh và quyền sử dụng. Danh mục tài liệu không tự chứng minh mệnh đề.
-3. Ghi `dòng nháp | mệnh đề | nguồn và vị trí | khớp / mâu thuẫn / thiếu / diễn giải | cách sửa hoặc chứng cứ cần thêm`. Không tự mở nguồn ngoài, không lấy nháp làm chứng cứ cho chính nó. Không đưa dữ liệu riêng vào báo cáo.
-4. Thiếu bằng chứng bắt buộc hoặc không chạy được công cụ: BLOCKED. Có lỗi cần sửa: REVISE. Chỉ PASS khi kiểm thủ công đạt, validator trả 0 và không còn cờ chưa giải quyết. Ghi báo cáo mới theo slug, dùng `blocked`, `active` hoặc `done` tương ứng cho việc QA riêng. Không sửa nháp, không coi PASS là quyền xuất bản.
+3. Sau `session first` mới dùng `session review`. Đối chiếu mệnh đề, nguồn, vị trí, bản gốc, mức khớp, lý do và cách sửa. Không lấy chính bài làm nguồn. Không đưa thông tin riêng vào báo cáo.
+4. Chốt theo nhavan-qa bằng `session decide`. Thiếu căn cứ hoặc mâu thuẫn cần thảo luận thì blocked. Có lỗi thì revise. Không coi QA đạt là quyền xuất bản.

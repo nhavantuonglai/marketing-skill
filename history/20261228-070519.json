@@ -1,0 +1,634 @@
+{
+  "session_id": "20261228-070519",
+  "kind": "recovered",
+  "round": 15,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 15",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "chua-troi-da-chet.md": {
+      "before": "001bb3520a55c9c36c767337943b4328e10809f00fc69c475c25212043fac4e5",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nietzsche muốn nói gì khi tuyên bố Chúa đã chết?",
+        "Vùng sửa": 1
+      },
+      "after": "f1d3b63cb55d3361ee47e078e42ae9dbd177994f67d900f5737a827d5f5d6f12",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Trong _Khoa học vui tươi_, Nietzsche trở lại với ý tưởng này ở nhiều đoạn. Ở mục 108, hình ảnh cái bóng còn in trong hang gợi ra sức sống dai dẳng của một niềm tin. Đến mục 125, người điên cầm đèn đi giữa ban ngày và tìm Chúa ngay giữa những người không tin vào Chúa.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Những người có mặt ở chợ bật cười. Còn người điên hỏi con người sẽ tự an ủi bằng cách nào trước việc chính mình đã làm. Sự khác biệt giữa hai phản ứng ấy giúp giải thích vì sao câu _Chúa đã chết_ không thể được hiểu trọn vẹn nếu tách khỏi cảnh kể.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "hieu-ro-chinh-minh.md": {
+      "before": "b161db0689005913659dc749848c35fa93289cea8d792d7a662dd517f14d988d",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Biết mình là ai chưa đủ để trở thành chính mình",
+        "Vùng sửa": 2
+      },
+      "after": "2a29f304c118358fcf73455cd2cef694591089d8cfaf1741e56f1ff2c09f663a",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "Trong đối thoại _Protagoras_ của Plato, Socrates nhắc đến hai lời khuyên ở Delphi là _Hãy biết mình_ và _Đừng làm gì quá mức_. Đọc hai lời khuyên cạnh nhau, ta có thể hiểu việc biết mình còn bao gồm nhận ra giới hạn của bản thân.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Trong _Protagoras_, Socrates kể rằng các bậc hiền triết đã dâng những lời ngắn gọn ấy lên thần Apollo tại Delphi. Ở đây Socrates là người thuật lại một truyền thống. Đoạn văn không cho phép kết luận ông là người đầu tiên nói ra câu _Hãy biết mình_.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Khi chuyển từ lời khuyên ở Delphi sang các cuộc đối thoại của Socrates, ta có thể đặt một câu hỏi cụ thể hơn. Làm thế nào để nhận ra mình đang lầm tưởng rằng mình biết một điều?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "khac-ky-phat-giao.md": {
+      "before": "702ef5923489667980375f44170ac644b32db42100ed08c7486feaee85706fa1",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Khắc kỷ và Phật giáo có phải triết lý không lành mạnh?",
+        "Vùng sửa": 2
+      },
+      "after": "ee20c4a64ac062ee339e8c86c35519f86537d2ef6b3bbd731bb66e567b4266bd",
+      "delta": [
+        [
+          124,
+          1,
+          [
+            "Khi một người tìm đến tôn giáo trong lúc đau khổ, điều gì giúp họ chịu đựng hoàn cảnh và điều gì có thể khiến họ né tránh nó? Để trả lời, cần phân biệt hai việc thường đi cùng nhau là tìm sự an ủi và tìm cách thay đổi điều gây ra đau khổ.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Trong phần dẫn nhập _Góp phần phê phán triết học pháp quyền của Hegel_, Marx gọi [tôn giáo](https://nhavan.vn/bai-viet/nguoi-tre-truong-thanh) là thuốc phiện của nhân dân. Ngay trước đó, ông mô tả nỗi khổ tôn giáo vừa là biểu hiện của đau khổ hiện thực vừa là sự phản kháng chống lại đau khổ ấy. Nếu chỉ giữ lại hình ảnh thuốc phiện, người đọc dễ bỏ qua nửa sau của lập luận.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Một câu hỏi thực tế là sau khi tìm được sự an ủi, người ta có thể trở lại giải quyết vấn đề cụ thể hay không. Việc một người cầu nguyện hoặc ngồi thiền chưa đủ để kết luận họ đang né tránh.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "khong-the-tra-loi.md": {
+      "before": "2410eb9a5e861d2c67a09a237db65fe8fbf691595fb1553f72430154e6f06ac5",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Vì sao câu hỏi không có câu trả lời lại đáng giá?",
+        "Vùng sửa": 2
+      },
+      "after": "7c5c73a214f672c868e58c4642ec0ab18d2e4083b52b8e39d584223b3977d06c",
+      "delta": [
+        [
+          149,
+          1,
+          [
+            "Trong _Phaedrus_, Socrates bàn với Phaedrus về khả năng dẫn dắt tâm hồn bằng lời nói. Người nói cần hiểu người nghe và biết kiểu lập luận nào thích hợp với từng người. Đó là bối cảnh bàn về thuật hùng biện, không phải tên riêng Plato đặt cho mọi cách dạy bằng câu hỏi.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Khi đem ý này vào lớp học, ta có thể thử hỏi hai học sinh cùng một câu rồi lắng nghe lý do phía sau mỗi câu trả lời. Câu hỏi tiếp theo sẽ khác nhau nếu một em chưa hiểu khái niệm còn em kia hiểu khái niệm nhưng chưa tìm được ví dụ.\r\n"
+          ]
+        ],
+        [
+          209,
+          1,
+          [
+            "Trong _Lời biện hộ của Socrates_, chính Chaerephon là người đến Delphi hỏi có ai khôn ngoan hơn Socrates không. Nghe kể lại lời đáp của nữ tư tế, Socrates tìm gặp những người được xem là thông thái để hiểu lời sấm. Ông kể lại hành trình đó khi giải thích trước tòa vì sao mình thường xuyên chất vấn người khác.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "kiet-tac-sieu-hinh.md": {
+      "before": "3ea00aeae55a9fa11d06a469ea7138546a4576148993d0520719156d21b6dfed",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "10 cuốn sách triết học mở rộng góc nhìn",
+        "Vùng sửa": 2
+      },
+      "after": "deaf5b12d77715c46d4a89dcf9ca0de70b01ee4930de2d2a2b86c9ebe1189226",
+      "delta": [
+        [
+          40,
+          1,
+          [
+            "Trong _Lời biện hộ của Socrates_ do Plato viết, Socrates giải thích vì sao ông không thể nhận lời sống yên ổn bằng cách thôi chất vấn mình và người khác. Theo ông, một đời sống không được suy xét thì không đáng sống. Đặt trong phiên tòa, lời ấy cho thấy cái giá ông sẵn lòng trả để tiếp tục tự vấn.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Mười cuốn sách dưới đây là mười dịp để thử cách đọc ấy. Với mỗi cuốn, hãy chọn một điều bạn vẫn cho là hiển nhiên rồi xem tác giả đưa ra lý do gì để bảo vệ hoặc bác bỏ nó.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "tam-de-munchhausen.md": {
+      "before": "38c91345ffcbfc793a02a6caff8d40977304f12226bfaca2a29634973bed20b0",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tam đề Münchhausen và nghệ thuật tư duy trong bất định",
+        "Vùng sửa": 1
+      },
+      "after": "da1f9d17bf784752c1d5f7f12b4d2cadb9514797673fcd8fbab9cf535cf13907",
+      "delta": [
+        [
+          193,
+          1,
+          [
+            "Trong _Tư duy nhanh và chậm_, Daniel Kahneman phổ biến cách phân biệt hai kiểu xử lý thông tin. _Hệ thống 1_ là tên gọi tắt cho những quá trình nhanh, ít tốn công sức. _Hệ thống 2_ chỉ những quá trình chậm hơn, đòi hỏi chú ý và nỗ lực. Hai tên gọi này giúp mô tả hoạt động tư duy, không phải tên hai cơ quan giải phẫu riêng biệt trong não.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "tam-tri-luong-tu.md": {
+      "before": "04bf6c8f5b5a3b9c0628906af4ab69fefe95f1bcd39e0a12361351fd1919db2e",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tâm trí và lượng tử, bí ẩn xung đột chưa lời giải",
+        "Vùng sửa": 1
+      },
+      "after": "add6a4c6ee86669b360951814e5fe6fd3c1953b1bbdea45d257a73b74e0b6083",
+      "delta": [
+        [
+          81,
+          1,
+          [
+            "Trong phần thứ tư của _Luận văn về phương pháp_ công bố năm 1637, Descartes nhận ra rằng ngay khi hoài nghi mọi điều, ông vẫn đang tư duy và vì thế không thể hoài nghi sự tồn tại của chính mình trong lúc ấy. Đó là bối cảnh của mệnh đề _Tôi tư duy, vậy tôi tồn tại_.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Nhận ra mình đang tư duy là một bước. Lập luận rằng tâm trí và thân thể là hai thực thể phân biệt lại là bước khác trong triết học Descartes. Bản thân mệnh đề trên không giải thích cơ chế tương tác giữa chúng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "thao-tung-nhan-thuc.md": {
+      "before": "84a10a83a6258f47df84bf84d663cc05fab8a660ea98f8f3c162c758ca897340",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Liệu AI có bị thao túng hay không?",
+        "Vùng sửa": 1
+      },
+      "after": "3551c3e1ba5c9097c81e101b52ceea8bdcd1f164ac8f3e2b22298206e55c13f0",
+      "delta": [
+        [
+          53,
+          1,
+          [
+            "Daniel Kahneman, nhà tâm lý học được trao giải thưởng về khoa học kinh tế năm 2002, dùng hai tên gọi để mô tả sự khác nhau giữa trực giác và suy xét có chủ đích. _Hệ thống 1_ giúp ta nhận ra nhanh một khuôn mẫu quen thuộc. Trực giác ấy có thể hữu ích nhưng đôi khi khiến ta nhầm sự quen thuộc của một thông tin với độ xác thực của nó.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "thien-chua-ton-tai.md": {
+      "before": "620d97db79e8581d4cd56e77d7c872c3ef4aaf26345d14b38324904a09e2751b",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Kitô giáo và tiến hóa có hòa giải được không?",
+        "Vùng sửa": 2
+      },
+      "after": "6f01ea6f7bc7bd5e091cc4bdd00b050dff6a995a750a1662513060a76aab83a2",
+      "delta": [
+        [
+          32,
+          1,
+          [
+            "Thomas Aquinas sinh khoảng năm 1225 và mất năm 1274. Trong phần đầu của _Tổng luận thần học_, ông tách câu hỏi Thiên Chúa có hiện hữu hay không khỏi câu hỏi có thể nói gì về bản tính của Thiên Chúa. Thứ tự ấy giúp người đọc nhận ra mỗi lập luận nhằm trả lời vấn đề nào.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Trong vấn đề thứ hai của phần một _Tổng luận thần học_, Aquinas trình bày năm đường hướng lập luận về sự hiện hữu của Thiên Chúa. Sang vấn đề thứ ba, ông chuyển sang xem xét tính đơn nhất theo nghĩa không do các thành phần hợp lại.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Ở điều thứ tư của vấn đề này, Aquinas hỏi bản chất và sự hiện hữu có phải là một nơi Thiên Chúa hay không. Có thể thấy sự khác nhau giữa hai khái niệm khi ta phân biệt việc hiểu một sự vật là gì với việc biết nó có thực sự tồn tại.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Theo lập luận của Aquinas, nếu sự hiện hữu của một vật khác với bản chất của nó thì phải giải thích do đâu vật ấy hiện hữu. Ông cho rằng một nguyên nhân đầu tiên không thể nhận sự hiện hữu từ nguyên nhân khác.\r\n"
+          ]
+        ],
+        [
+          96,
+          3,
+          [
+            "Từ các tiền đề ấy, Aquinas kết luận rằng nơi Thiên Chúa, bản chất và sự hiện hữu không tách biệt. Đây là kết luận trong hệ thống siêu hình học của ông. Người đọc có thể xem xét riêng cả các tiền đề lẫn bước suy luận nối chúng với kết luận.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài, ngắt đoạn"
+    },
+    "tiep-nhan-cai-moi.md": {
+      "before": "4c90f1fd5effe5b3ccbc0bb029af74522a20c61a57fbb012bcc47112c2e6e868",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "AI và bài học tiếp nhận cái mới từ lịch sử",
+        "Vùng sửa": 3
+      },
+      "after": "ba9e9aaba68a81ad64156b88ee635d4d2b5ef213705e58bb5cb9590c827eb224",
+      "delta": [
+        [
+          141,
+          1,
+          [
+            "Một văn bản thường được nhắc đến khi bàn về nỗi lo trước công nghệ mới là _Phaedrus_ của Plato. Khi Plato viết đối thoại này, chữ viết đã được dùng từ lâu. Câu chuyện do nhân vật Socrates kể là một cách đặt vấn đề về trí nhớ, không phải tường thuật của người chứng kiến chữ viết ra đời.\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Trong câu chuyện, thần Theuth giới thiệu chữ viết với vua Thamus như một phương thuốc cho trí nhớ và sự khôn ngoan. Thamus lại cho rằng chữ viết chỉ giúp người ta nhớ lại nhờ dấu hiệu bên ngoài. Ông lo người đọc có thể biết đến nhiều điều mà chưa thực sự hiểu chúng.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "Sau câu chuyện ấy, Socrates so sánh văn bản với tranh vẽ. Khi người đọc hỏi thêm, những chữ đã viết không thể tự điều chỉnh lời giải thích cho phù hợp với người hỏi. Đây là một giới hạn của văn bản khi so với đối thoại trực tiếp.\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "Mặt khác, một văn bản có thể đến tay người không có mặt trong cuộc đối thoại ban đầu. Nhờ đó, nhiều thế hệ có thể đọc lại cùng một lập luận rồi đặt những câu hỏi khác nhau.\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "Ngay cả ở đây, ta biết lời phê bình chữ viết của nhân vật Socrates là nhờ Plato đã viết nó ra. Văn bản giúp lưu giữ lời kể nhưng vẫn có thể gặp lỗi sao chép, thất lạc hoặc được hiểu khác đi khi chuyển sang ngôn ngữ khác.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "tranh-luan-triet-hoc.md": {
+      "before": "db195f5c39c9aa8e4bcc8e03b3c65ee88054880bfbde600fcad442a60cb9396e",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "3 tranh luận triết học về thần kinh thế kỷ XX",
+        "Vùng sửa": 1
+      },
+      "after": "fe60957a4c3dad30f4b93f916ff454f1b2765d622f288ad9bdfd8525b2978cfe",
+      "delta": [
+        [
+          86,
+          1,
+          [
+            "Triết gia đồng thời là nhà khoa học nhận thức lỗi lạc Daniel Dennett đã lập luận một cách thuyết phục rằng sự tự do và trách nhiệm đạo đức không đòi hỏi phải có một phép màu phá vỡ định luật vật lý, mà chúng nảy sinh trực tiếp từ việc một cá nhân có khả năng đánh giá thông tin và hành động theo chính động cơ của bản thân, thay vì bị ép buộc bởi các thế lực bên ngoài.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "triet-ly-pythagore.md": {
+      "before": "55b3c2ee8073ab453c90933e46544676a314ab6717ad2f13c13dbdc3ee3e4613",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Triết lý ẩn giấu sau định lý Pythagore",
+        "Vùng sửa": 13
+      },
+      "after": "05efd8f7e7cb01d6795765ae59825a3252010a59780618778696dcaac8ce037a",
+      "delta": [
+        [
+          33,
+          1,
+          [
+            "Trong đối thoại _Timaeus_ của Plato, nhân vật Timaeus dùng những tam giác vuông để giải thích cấu tạo các mặt của bốn khối đa diện đều. Qua bốn khối này, ông hình dung sự khác nhau giữa đất, nước, khí và lửa.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "Pythagoras sống trước Plato. Việc cả hai truyền thống đều coi trọng toán học gợi ra một câu hỏi về ảnh hưởng tư tưởng, nhưng không đủ để quy mọi lập luận của nhân vật Timaeus cho Pythagoras. Không có tác phẩm nào do chính Pythagoras viết để ta đối chiếu.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Có thể so sánh cách ghép các hình với việc dùng mô hình để giải thích một cấu trúc phức tạp. Tuy vậy, những tam giác trong _Timaeus_ thuộc một cách giải thích tự nhiên của người Hy Lạp cổ đại. Không thể đồng nhất việc ghép mặt đa diện với cơ chế liên kết hóa học ngày nay.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Hãy hình dung ta ghép những đa giác đều giống nhau dọc theo các cạnh để tạo một khối đa diện đều lồi. Trước hết, hãy đếm số mặt gặp nhau tại một đỉnh. Sau đó mới đếm số mặt cần để khép kín toàn bộ khối.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Tại mỗi đỉnh phải có ít nhất ba mặt gặp nhau và tổng các góc của những mặt ấy tại đỉnh phải nhỏ hơn 360 độ. Mỗi góc của tam giác đều bằng 60 độ. Vì thế, ở một đỉnh có thể gặp ba, bốn hoặc năm tam giác đều. Sáu tam giác đã trải kín một vòng trên mặt phẳng.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Ba trường hợp ấy tương ứng với khối tứ diện đều, khối bát diện đều và khối hai mươi mặt đều. Chúng lần lượt có 4, 8 và 20 mặt. Chẳng hạn, ba tam giác gặp nhau ở đỉnh trên của một tứ diện, còn tam giác thứ tư khép kín đáy.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Với hình vuông, ba góc cộng lại bằng 270 độ. Với ngũ giác đều, ba góc cộng lại bằng 324 độ. Vì thế có thể ghép ba mặt quanh mỗi đỉnh của khối lập phương hoặc khối mười hai mặt đều. Toàn bộ hai khối này lần lượt cần 6 hình vuông và 12 ngũ giác đều.\r\n"
+          ]
+        ],
+        [
+          119,
+          1,
+          [
+            "Từ lục giác đều trở đi, mỗi góc đều lớn hơn hoặc bằng 120 độ. Chỉ ba mặt đã cho tổng góc ít nhất 360 độ. Đó là lý do không còn trường hợp nào khác thỏa mãn điều kiện ở đỉnh.\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "Trong _Timaeus_, Plato dành bốn trong năm khối cho bốn yếu tố. Đất ứng với khối lập phương, lửa với khối tứ diện đều, khí với khối bát diện đều và nước với khối hai mươi mặt đều.\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "Khối còn lại là khối mười hai mặt đều. Đoạn 55c nói đến việc dùng hình này cho toàn thể vũ trụ. Không nên từ đó suy ra rằng trong chính đoạn này Plato đã gán nó cho một chất thứ năm là ether.\r\n"
+          ]
+        ],
+        [
+          125,
+          3,
+          [
+            "Vì sao những hình khác nhau lại gợi ra những tính chất khác nhau? Trong cách hình dung của Timaeus, mặt đáy vuông gợi sự ổn định của đất, còn những đỉnh nhọn của tứ diện gợi khả năng xuyên qua vật khác của lửa. Đó là cách nhân vật dùng hình học để lý giải kinh nghiệm cảm giác.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Plato giới thiệu Timaeus là người thành Locri ở miền nam nước Ý. Trước thời Plato, Pythagoras đã rời đảo Samos đến Croton, cũng thuộc miền nam nước Ý. Sự gần gũi về địa lý giúp ta hình dung môi trường trao đổi tư tưởng, nhưng không xác định được nhân vật Timaeus đã tiếp nhận từng ý tưởng từ đâu.\r\n"
+          ]
+        ],
+        [
+          227,
+          1,
+          [
+            "### Phát biểu một định lý và chứng minh định lý ấy\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Có ba câu hỏi lịch sử dễ bị gộp làm một. Ai biết mối liên hệ giữa các cạnh tam giác vuông? Ai đã chứng minh mối liên hệ đó? Và bản chứng minh nào còn được lưu truyền để ta kiểm tra từng bước?\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Tên gọi _định lý Pythagore_ không tự trả lời được hai câu hỏi đầu. Các nguồn về Pythagoras được viết ở những thời điểm khác nhau và không lưu lại một bản chứng minh do chính ông soạn. Ta có thể khảo sát một văn bản còn lại là bộ _Cơ sở_ của Euclid mà không phải giả định Euclid đã chép lại lập luận của Pythagoras.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "Ở mệnh đề 47 quyển I, Euclid phát biểu định lý bằng diện tích. Trong một tam giác vuông, hình vuông dựng trên cạnh huyền có diện tích bằng tổng diện tích hai hình vuông dựng trên hai cạnh góc vuông.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Với một tam giác có hai cạnh góc vuông dài 3 và 4 đơn vị, hai hình vuông nhỏ có diện tích 9 và 16 đơn vị diện tích. Tổng là 25, bằng diện tích hình vuông cạnh 5. Ví dụ này minh họa định lý. Muốn chứng minh cho mọi tam giác vuông, ta cần một lập luận không phụ thuộc vào ba số đã chọn.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Ký hiệu đại số hiện đại giúp ghi lại quan hệ ấy ngắn gọn. Dùng một cách ký hiệu khác không làm thay đổi nội dung của định lý. Điều cần phân biệt là phát biểu kết quả với việc trình bày một chuỗi suy luận dẫn đến kết quả đó.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "### Hai tam giác đồng dạng trong cách chứng minh của Euclid\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "Trong quyển VI của _Cơ sở_, hãy đọc mệnh đề 8 trước mệnh đề 31. Mệnh đề 8 nói về phép dựng đường cao từ đỉnh góc vuông xuống cạnh huyền. Đường cao ấy chia tam giác ban đầu thành hai tam giác vuông nhỏ hơn.\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "Mỗi tam giác nhỏ có một góc vuông và một góc nhọn chung với tam giác ban đầu. Vì vậy, cả hai đều đồng dạng với tam giác ban đầu và đồng dạng với nhau.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Mệnh đề 31 sử dụng kết quả đó để mở rộng định lý về diện tích. Trên ba cạnh của tam giác vuông, ta có thể dựng ba hình đồng dạng theo cùng một cách. Diện tích hình trên cạnh huyền bằng tổng diện tích hai hình trên hai cạnh góc vuông.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Lấy ba nửa hình tròn có đường kính là ba cạnh làm ví dụ. Diện tích mỗi nửa hình tròn bằng bình phương đường kính nhân với cùng một hệ số. Vì hệ số giống nhau ở cả ba hình, quan hệ giữa các diện tích vẫn được giữ nguyên.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Mặt khác, nếu tiếp tục hạ đường cao trong mỗi tam giác nhỏ, ta có thể lặp lại phép chia và thu được các tam giác đồng dạng ở những tỷ lệ ngày càng nhỏ. Đây là tính chất của một phép dựng hình học.\r\n"
+          ]
+        ],
+        [
+          251,
+          25,
+          [
+            "Liệu vật chất cũng có thể chia nhỏ mãi theo cách ấy hay không lại là câu hỏi khác. Bản thân chứng minh của Euclid không cho biết cấu tạo vật chất. Chính bước chuyển từ hình vẽ đến một cách hình dung thế giới mới là vấn đề triết học cần bàn.\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "Có thể kiểm tra mức độ hiểu bài bằng cách thay hình vuông trên mỗi cạnh bằng một tam giác đều. Lúc này, độ dài mỗi cạnh của tam giác đều chính là độ dài cạnh tương ứng của tam giác vuông ban đầu.\r\n"
+          ]
+        ],
+        [
+          287,
+          1,
+          [
+            "Nếu người học giải thích được vì sao tổng diện tích vẫn đúng, họ đã nhận ra vai trò của sự đồng dạng. Nếu ta tùy ý dựng ba hình có hình dạng khác nhau, không còn lý do để ba diện tích cùng phụ thuộc vào bình phương độ dài cạnh theo một hệ số chung.\r\n"
+          ]
+        ],
+        [
+          289,
+          9,
+          [
+            "Hình vuông vẫn là một lựa chọn thuận tiện khi giảng dạy vì diện tích của nó bằng ngay bình phương độ dài cạnh. Đó cũng là hình Euclid dùng trong quyển I trước khi nêu kết quả tổng quát hơn ở quyển VI.\r\n"
+          ]
+        ],
+        [
+          313,
+          1,
+          [
+            "Một giai thoại kể rằng Pythagoras đã làm lễ hiến tế khi tìm ra một kết quả hình học. Có dị bản kể đến cả trăm con bò. Đọc những lời kể muộn này, ta có thể thấy người đời sau đề cao phát hiện toán học đến mức nào. Chúng không phải biên bản của một buổi lễ mà người kể đã trực tiếp chứng kiến.\r\n"
+          ]
+        ],
+        [
+          315,
+          7,
+          [
+            "Câu chuyện cũng không giúp xác định Pythagoras đã dùng cách chứng minh nào. Muốn hiểu vì sao một chứng minh lại được coi trọng, hãy bắt đầu từ khác biệt giữa đo đạc và suy luận.\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "Người đo đạc có thể kiểm tra rất nhiều tam giác mà vẫn chỉ có kết quả cho những trường hợp đã đo. Một chứng minh hình học đi theo con đường khác. Người chứng minh chỉ sử dụng những điều kiện chung của cả lớp hình đang xét.\r\n"
+          ]
+        ],
+        [
+          327,
+          1,
+          [
+            "Trong phép dựng đường cao vừa nêu, ta không cần biết tam giác lớn đến đâu hay hai cạnh góc vuông có độ dài bằng nhau hay không. Hai cặp góc bằng nhau đã đủ để suy ra sự đồng dạng. Vì thế, lập luận vẫn dùng được khi đổi kích thước hoặc hình dáng tam giác vuông.\r\n"
+          ]
+        ],
+        [
+          329,
+          11,
+          [
+            "Đó là một cách đọc ý nghĩa của giai thoại hiến tế. Điều đáng mừng không chỉ là có thêm một kết quả đúng mà còn là hiểu vì sao nó đúng. Cách đọc này không đòi hỏi phải xem mọi chi tiết trong truyền thuyết là sự kiện lịch sử.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "xa-lanh-quyet-doan.md": {
+      "before": "af7fd1be40ea29db0d9d81d79fb406ef0fb545b6d2498036fd1f9f81b3fb5f3c",
+      "report": "dot-15/kiem-chung-dot-15.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Vượt qua sự xa lánh bằng cách quyết đoán hơn",
+        "Vùng sửa": 2
+      },
+      "after": "efd1346a860499b6a1f3b5ffc7d7313c7bda8f8139bd3baf1ab37aa9e35b3db9",
+      "delta": [
+        [
+          77,
+          1,
+          [
+            "Một cách đi vào vấn đề xa lánh ở Albert Camus là đọc lại mục 125 của _Khoa học vui tươi_. Trong đó, Nietzsche để nhân vật người điên tuyên bố _Chúa đã chết_ giữa một đám đông vốn đã không tin vào Chúa. Điều khiến nhân vật lo lắng là con người sẽ dựa vào đâu để định hướng khi những điểm tựa cũ mất hiệu lực.\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Có thể đọc cảnh này như một câu hỏi về hệ quả của việc mất niềm tin. Đó cũng là một điểm để so sánh với Camus, dù hai tác giả không nhất thiết đưa ra cùng một câu trả lời.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    }
+  }
+}

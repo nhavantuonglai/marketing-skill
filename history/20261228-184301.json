@@ -1,0 +1,669 @@
+{
+  "session_id": "20261228-184301",
+  "kind": "recovered",
+  "round": 27,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 27",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "7000-buoc-chan.md": {
+      "before": "2b01adc4ad7225f85a3478b40b8d94fd9ff5885cf137a42f999d034b88b89293",
+      "report": "dot-27/kiem-chung-dot-27.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "7.000 bước mỗi ngày có thay thế được 10.000 bước?",
+        "Vùng chỉnh sửa": 58
+      },
+      "after": "07ffb7b2f4bf341bb35d7d4de46053a2ca2be116e7ff3297a1f27c80f6175b75",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Trong nhiều nghiên cứu theo dõi cộng đồng, người đi ít hơn 10.000 bước mỗi ngày vẫn có thể có nguy cơ tử vong thấp hơn người ít vận động hơn họ.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Vậy vì sao có đề xuất lấy 7.000 bước làm mục tiêu? Muốn hiểu con số này, ta cần biết các nhà nghiên cứu đã so sánh những ai, trong bao lâu và theo dõi kết quả sức khỏe nào.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Một người đang đi 2.000 bước mỗi ngày và một người đã quen đi 9.000 bước có thể rút ra những bài học khác nhau từ cùng một nghiên cứu.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Bài viết dưới đây lần lại nguồn gốc mốc 10.000 bước và cập nhật các kết quả nghiên cứu công bố đến năm 2025.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Năm 1965, hãng Yamasa ở Nhật Bản bán một máy đếm bước chân mang tên _Manpo-kei_, có nghĩa là máy đếm 10.000 bước.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Trong bài báo năm 2019, nhóm nghiên cứu của I-Min Lee nêu tên thương mại này như một nguồn gốc có thể có của mục tiêu 10.000 bước. Họ cũng lưu ý rằng nguồn gốc chính xác của mục tiêu ấy chưa rõ.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Tên sản phẩm cho ta một mốc lịch sử. Nó không cho ta biết ở bước thứ bao nhiêu thì sức khỏe bắt đầu được cải thiện.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Điểm hấp dẫn của một con số tròn là ta rất dễ nhớ. Chỉ cần nhìn màn hình, ta biết hôm nay mình còn cách mục tiêu bao xa.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Nhưng một con số thuận tiện cho việc theo dõi chưa chắc đã là một ngưỡng có ý nghĩa y khoa.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Chẳng hạn, nếu hôm qua đi 9.950 bước và hôm nay đi 10.050 bước, ta đã chuyển từ chưa đạt sang đạt mục tiêu trên máy.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Chưa có lý do để cho rằng nguy cơ mắc bệnh cũng thay đổi đột ngột chỉ vì ta vừa vượt qua vạch ấy.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Muốn đánh giá lợi ích của việc đi bộ, cần xem xét cả mức vận động ban đầu, thời gian duy trì thói quen và sức khỏe của người đi.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Với người ít vận động, đi bộ thêm một quãng ngắn mỗi ngày là một cách bắt đầu. Không cần chờ đến khi đi đủ 10.000 bước mới tính những quãng đi ấy vào tổng thời gian hoạt động.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Năm 2021, Amanda Paluch và cộng sự công bố trên _JAMA Network Open_ một phân tích thuộc nghiên cứu CARDIA về số bước đi và tử vong do mọi nguyên nhân ở tuổi trung niên.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Phân tích gồm 2.110 người, tuổi trung bình khi đo bước chân là 45,2. Trong thời gian theo dõi trung bình 10,8 năm, 72 người qua đời.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Người tham gia được đề nghị đeo máy đo gia tốc trong bảy ngày ở đợt khảo sát ban đầu. Gần 11 năm là thời gian theo dõi tình trạng sống còn, không phải thời gian liên tục đeo máy đếm bước.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Nhóm nghiên cứu chia người tham gia theo số bước trung bình mỗi ngày. Nhóm thứ nhất đi dưới 7.000 bước, nhóm thứ hai đi từ 7.000 đến dưới 10.000 bước và nhóm thứ ba đi từ 10.000 bước trở lên.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Đây là ba nhóm theo số bước, không phải ba mức tốc độ đi bộ. Người tham gia cũng không được phân ngẫu nhiên vào ba chế độ tập luyện.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Sau khi hiệu chỉnh một số khác biệt giữa các nhóm, tỉ số nguy cơ tức thời về tử vong so với nhóm dưới 7.000 bước là 0,28 ở nhóm giữa và 0,45 ở nhóm cao nhất. Đó là các ước tính tương đối, không phải số phần trăm người chắc chắn tránh được tử vong nhờ đi bộ.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Không thể từ hai ước tính này kết luận rằng đi 7.000 bước tốt hơn đi 10.000 bước. Cả hai nhóm đều được so với nhóm ít đi nhất, và mỗi ước tính có một khoảng bất định.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Người có sức khỏe tốt có thể đi được nhiều hơn ngay từ đầu. Dù đã điều chỉnh nhiều yếu tố, nghiên cứu quan sát khó loại trừ hoàn toàn khả năng sức khỏe ban đầu góp phần tạo ra khác biệt.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Một tổng quan công bố năm 2025 cho phép đặt câu hỏi ở quy mô lớn hơn. Tổng hợp 14 nghiên cứu về tử vong do mọi nguyên nhân, các tác giả ước tính ở mức 7.000 bước mỗi ngày, nguy cơ tương đối thấp hơn khoảng 47% so với mức 2.000 bước.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Tại sao con số này khác với kết quả CARDIA? Ngoài khác biệt về người tham gia, một bên so hai mức cụ thể, còn bên kia so các nhóm bao gồm cả một khoảng số bước.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Về tốc độ đi, nhóm CARDIA không thấy mối liên hệ có ý nghĩa thống kê giữa hai chỉ số cường độ họ khảo sát và tử vong sau khi đã tính đến tổng số bước.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Điều này không chứng minh rằng đi chậm và đi nhanh đem lại lợi ích như nhau đối với mọi mặt sức khỏe. Chẳng hạn, muốn biết sức bền thay đổi ra sao, ta phải đo sức bền.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Một người đi chậm vẫn có thể ghi nhận các quãng đi trong ngày. Với người khác, đi nhanh hơn trên cùng quãng đường có thể là cách tăng cường độ tập.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Vì vậy, số bước và cường độ trả lời hai câu hỏi khác nhau. Ta đã đi bao nhiêu và đã phải gắng sức đến mức nào?\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Một nghiên cứu do I-Min Lee và cộng sự công bố năm 2019 trên _JAMA Internal Medicine_ tập trung vào phụ nữ lớn tuổi.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Nhóm phân tích gồm 16.741 phụ nữ, tuổi trung bình 72. Họ đeo máy đo gia tốc trong một tuần và được theo dõi trung bình 4,3 năm.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Các tác giả chia mẫu thành bốn nhóm theo số bước trung bình mỗi ngày rồi so sánh tỉ lệ tử vong giữa các nhóm.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Hai con số thường được nhắc đến là khoảng 2.700 và 4.400 bước. Đây là các mức đại diện cho hai nhóm đi ít nhất, không phải hai đơn thuốc vận động.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "So với nhóm khoảng 2.700 bước, nhóm khoảng 4.400 bước có tỉ số nguy cơ tử vong sau hiệu chỉnh là 0,59. Nói cách khác, mức chênh lệch tương đối ước tính là 41%.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Khi số bước tăng, đường biểu diễn nguy cơ tử vong giảm dần rồi thoải hơn ở khoảng 7.500 bước mỗi ngày trong mẫu phụ nữ này.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Đường biểu diễn thoải dần không có nghĩa đi nhiều hơn sẽ làm hỏng khớp hay khiến tim suy kiệt. Nghiên cứu này không xác định một giới hạn an toàn tối đa.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Một phân tích tổng hợp 15 nhóm nghiên cứu công bố năm 2022 cho thấy đường biểu diễn bắt đầu thoải dần ở khoảng 6.000 đến 8.000 bước với người từ 60 tuổi và khoảng 8.000 đến 10.000 bước với người dưới 60 tuổi.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "Các khoảng trên mô tả xu hướng của nhiều người. Muốn đặt mục tiêu cho bản thân, ta còn có thể tham khảo hướng dẫn về thời lượng và cường độ vận động.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Hướng dẫn năm 2020 của Tổ chức Y tế Thế giới không đặt một chỉ tiêu số bước chung cho tất cả người trưởng thành.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Mỗi tuần, người trưởng thành nên vận động aerobic cường độ vừa từ 150 đến 300 phút, hoặc cường độ mạnh từ 75 đến 150 phút, hoặc phối hợp hai mức với thời lượng tương đương. Hướng dẫn còn khuyến nghị tập tăng sức mạnh các nhóm cơ chính ít nhất hai ngày mỗi tuần.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Không có dấu hiệu cho thấy cơ thể phải đếm đủ 7.000 bước mới bắt đầu đáp ứng với vận động. Ngay khi bước đi, nhu cầu năng lượng của cơ đã thay đổi.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Đối với huyết áp, ta có thể tham khảo các thử nghiệm so sánh một chương trình đi bộ với nhóm đối chứng. Một tổng quan Cochrane năm 2021 kết luận rằng đi bộ có lẽ giúp giảm huyết áp tâm thu.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Mức thay đổi trung bình trong nghiên cứu không dự báo chính xác kết quả của từng người. Duy trì vận động có thể góp phần giảm nguy cơ tim mạch nhưng không loại bỏ hoàn toàn nguy cơ hình thành cục máu đông, nhồi máu cơ tim hay đột quỵ.\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "Vận động thường xuyên còn có liên quan đến nguy cơ mắc đái tháo đường típ 2 thấp hơn. Mục tiêu số bước chỉ phản ánh một phần hoạt động thể chất, vì các buổi bơi hay đạp xe có thể tạo ra rất ít bước trên đồng hồ.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Đi bộ cũng là một hình thức vận động chịu trọng lượng cơ thể. Tuy vậy, đi bộ và tập sức mạnh không thay thế hoàn toàn cho nhau.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Ở người cao tuổi, hướng dẫn của Tổ chức Y tế Thế giới còn nhấn mạnh những bài tập kết hợp sức mạnh và thăng bằng ít nhất ba ngày mỗi tuần để duy trì chức năng vận động và phòng ngã.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Với người bị thoái hóa khớp, câu hỏi thiết thực là hình thức và mức vận động nào phù hợp với khả năng hiện tại.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Hướng dẫn của Viện Y tế và Chăm sóc Xuất sắc Quốc gia Anh khuyến nghị lựa chọn bài tập theo nhu cầu từng người, chẳng hạn tập mạnh cơ quanh khớp và tập sức bền. Không có một số bước cố định bảo đảm ai cũng hết đau.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Ngoài khả năng đi xa hơn hay leo cầu thang dễ hơn, một số người còn nhận thấy tâm trạng thay đổi sau khi ra ngoài đi bộ.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Các nghiên cứu về hoạt động thể chất ghi nhận lợi ích đối với sức khỏe tinh thần. Tuy nhiên, chỉ nhìn số bước không thể biết nồng độ chất dẫn truyền thần kinh trong não của một người đã thay đổi bao nhiêu.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Với người thường xuyên bỏ cuộc vì một mục tiêu quá xa, hạ mục tiêu xuống mức có thể duy trì là một cách thử lại.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Máy đếm bước ước tính chuyển động từ tín hiệu cảm biến. Một con số trên màn hình không cho biết đầy đủ địa hình, mức gắng sức hay lý do người đeo phải nghỉ giữa đường.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Nếu ứng dụng cho phép đổi mục tiêu, người dùng có thể bắt đầu từ mức đi bộ thường ngày của mình thay vì giữ nguyên con số cài sẵn.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Ta có thể hình dung một ứng dụng so sánh số bước trong nhiều tuần rồi đề xuất điều chỉnh. Đây là một cách thiết kế có thể có, không phải chức năng đã được kiểm chứng trên mọi đồng hồ.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Để đánh giá một gợi ý như vậy, cần biết ứng dụng đã dùng dữ liệu nào và khuyến nghị của nó đã được thử trên những người có đặc điểm giống người dùng hay chưa.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Đối với người làm quy hoạch, câu hỏi có thể bắt đầu từ một việc rất nhỏ. Nếu muốn đi thêm vài trăm bước mỗi ngày, người dân có vỉa hè liền mạch và chỗ qua đường an toàn hay không?\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Khi có đường đi an toàn, người dân có thêm cơ hội kết hợp vận động với việc đi học, đi làm hoặc mua sắm. Hiệu quả của từng thay đổi cần được đánh giá tại nơi thực hiện.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Mốc 10.000 bước có một lịch sử thương mại đáng chú ý. Điều quyết định giá trị của nó với từng người lại là điểm xuất phát và mục tiêu của người ấy.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Nếu hiện chỉ đi được vài nghìn bước, ta không cần đợi đến ngày đạt 7.000 bước mới có lý do để tiếp tục. Nếu đã quen đi 10.000 bước và thấy phù hợp, các nghiên cứu trên cũng không buộc ta phải giảm xuống.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Điều đáng nhớ nhất là 7.000 bước có thể là một mục tiêu thực tế cho nhiều người. Đó không phải ranh giới giữa có và không có lợi ích sức khỏe.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "bat-dau-moi-thu.md": {
+      "before": "6799a268dd2595a1b23dcd81bfe7cebb46a392feffea71834f35e41e27c24c06",
+      "report": "dot-27/kiem-chung-dot-27.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Muốn bắt đầu, đừng chỉ nói bạn sẽ làm",
+        "Vùng chỉnh sửa": 3
+      },
+      "after": "346daf55e6cb968549b9335339704930e09527e9e8607aec21548a1406df1f77",
+      "delta": [
+        [
+          97,
+          1,
+          [
+            "Trong các thí nghiệm thường được gọi là _thử nghiệm kẹo dẻo_, trẻ có thể nhận một phần thưởng ngay hoặc chờ để nhận phần thưởng lớn hơn. Một số nghiên cứu ban đầu nhận thấy trẻ chờ lâu hơn thường đạt kết quả học tập tốt hơn về sau. Nhưng thời gian chờ của một đứa trẻ không phải thước đo đáng tin cậy cho toàn bộ tương lai của em.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Trong nghiên cứu công bố năm 2018, Tyler Watts và cộng sự nhận thấy mối liên hệ với thành tích học tập ở tuổi 15 yếu đi đáng kể sau khi tính đến hoàn cảnh gia đình, môi trường ở nhà và năng lực nhận thức ban đầu. Một thí nghiệm nhỏ khác cho thấy trẻ chờ lâu hơn khi người lớn trước đó đã giữ lời.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Từ đó, tôi rút ra một gợi ý cho mình. Thay vì chỉ trách bản thân thiếu kiên nhẫn, tôi có thể đặt ra một việc nhỏ, định trước lúc xem lại kết quả và giữ đúng lời hẹn ấy.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "chanh-niem-di-dao.md": {
+      "before": "5f72e0f5d69aaebcdf84ee38419c1bc20d4efbf2147cf0bf4f9dc94bf5292baa",
+      "report": "dot-27/kiem-chung-dot-27.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Đi dạo một mình, hành động triết học sâu sắc bạn đã thử?",
+        "Vùng chỉnh sửa": 7
+      },
+      "after": "f503c872b28062ccaa7120ffcab1acbe1182b228b7c74b9baa0ad180ff8b8272",
+      "delta": [
+        [
+          20,
+          1,
+          [
+            "_Đi bộ có thể giúp ta vận động nhiều hơn và bớt căng thẳng. Nhưng nếu mải nhìn đồng hồ để đếm bước, ta còn để ý được bao nhiêu điều trên đường?_\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Mười nghìn bước là một mục tiêu quen thuộc, không phải điều kiện để một cuộc đi dạo có ích. Một quãng đường ngắn vẫn có thể cho ta thời gian ở một mình và nhìn lại những điều vừa xảy ra trong ngày.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Đi bộ đều đặn có thể góp phần hạ huyết áp. Tuy nhiên, từ lợi ích trung bình trong các nghiên cứu đến kết quả của mỗi người còn có khoảng cách.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Điều tương tự cũng đúng với trí nhớ. Tổ chức Y tế Thế giới xem duy trì hoạt động thể chất là một trong những cách có thể giúp giảm nguy cơ sa sút trí tuệ.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Giảm nguy cơ không đồng nghĩa với bảo đảm ngăn được bệnh Alzheimer. Và ngay cả khi chưa biết một cuộc đi dạo hôm nay có ảnh hưởng gì đến trí nhớ nhiều năm sau, ta vẫn có thể thấy nó đáng giá ngay lúc này.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Một nghiên cứu năm 2017 dùng dữ liệu điện thoại thông minh để so sánh mức vận động ở nhiều quốc gia. Con số trung bình trong một mẫu người dùng ứng dụng không nhất thiết đại diện cho mọi cư dân, nhất là khi điện thoại không theo họ trong từng bước đi.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Với người làm việc nhiều giờ bên màn hình, cơ hội ra ngoài còn tùy vào thời gian nghỉ và môi trường xung quanh. Có khi quãng đường duy nhất ta đi được trong buổi sáng là từ bàn làm việc đến chỗ lấy nước.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "hoc-tap-tam-ly.md": {
+      "before": "530d91aee7182f1cbac715b24892a28da61fb2de3198b7a12ef1ba5e1fbd2f9b",
+      "report": "dot-27/kiem-chung-dot-27.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Dạy tâm lý học trên giảng đường có phải là lãng phí thời gian?",
+        "Vùng chỉnh sửa": 2
+      },
+      "after": "26a8febb9f000ab56438ac037e33a4e9f84377f56de61f140dd3bc0177a16602",
+      "delta": [
+        [
+          279,
+          1,
+          [
+            "Khi dùng tư liệu thí nghiệm để giảng dạy, ta còn phải nghĩ đến danh dự và quyền riêng tư của người tham gia. Chẳng hạn, hồ sơ thí nghiệm nhà tù Stanford cho thấy những người đóng vai quản giáo đã nhận chỉ dẫn về cách đối xử với tù nhân. Nếu chỉ chiếu cảnh họ hành động mà bỏ qua lời chỉ dẫn, người xem có thể đánh giá sai cả tình huống lẫn con người.\r\n"
+          ]
+        ],
+        [
+          281,
+          1,
+          [
+            "Các hội đồng đạo đức nghiên cứu ở Hoa Kỳ phải xem xét việc giảm thiểu rủi ro, tương quan giữa rủi ro và lợi ích cũng như biện pháp bảo vệ đời tư. Không có lệnh cấm chung đối với mọi nghiên cứu về sự vâng lời. Năm 2009, Jerry Burger công bố một nghiên cứu lặp lại một phần thí nghiệm Milgram với điểm dừng sớm hơn để bảo vệ người tham gia.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "nghien-cuu-holocaust.md": {
+      "before": "d6ad5285903b034eff8a5a30b72a9c745e3170ef7ab4de6ff3b9fd03986a9a71",
+      "report": "dot-27/kiem-chung-dot-27.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Phương pháp nghiên cứu có trách nhiệm về Holocaust",
+        "Vùng chỉnh sửa": 1
+      },
+      "after": "36f08f1c985822a4933fc45e617a99187ba0741e6d40b623e67a89a49ea76db6",
+      "delta": [
+        [
+          246,
+          1,
+          [
+            "Có thể đặt cách giải thích này cạnh hai nghiên cứu thường được viện dẫn về quyền lực. Stanley Milgram khảo sát mức độ người tham gia làm theo chỉ dẫn của người có thẩm quyền. Trong thí nghiệm nhà tù Stanford năm 1971, chỉ dẫn mà nhóm nghiên cứu dành cho những người đóng vai quản giáo khiến ta khó tách ảnh hưởng của việc nhận vai khỏi tác động của người tổ chức. Không thể dùng riêng hai thí nghiệm này để kết luận về động cơ của từng thủ phạm trong Holocaust.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "su-that-co-the.md": {
+      "before": "cd84412a1ed5d3a4dee31a876f4f9068cca9015ec0d4c3e2b51399f4672a2cc9",
+      "report": "dot-27/kiem-chung-dot-27.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "10 sự thật kỳ lạ về cơ thể con người",
+        "Vùng chỉnh sửa": 11
+      },
+      "after": "cce8ddc751955202d358d6bb7a8da7c0063e29ec3f918b7285b650f76e3bae6b",
+      "delta": [
+        [
+          330,
+          1,
+          [
+            "Liệu ta có nhất thiết phải đi đủ 10.000 bước mỗi ngày? Nguồn gốc chính xác của mục tiêu ấy chưa rõ, nhưng có một dấu mốc đáng chú ý trong lịch sử máy đếm bước.\r\n"
+          ]
+        ],
+        [
+          332,
+          1,
+          [
+            "Năm 1965, hãng Yamasa ở Nhật Bản bán thiết bị _Manpo-kei_, nghĩa là máy đếm 10.000 bước. Một cái tên dễ nhớ không phải bằng chứng về ngưỡng vận động tối thiểu.\r\n"
+          ]
+        ],
+        [
+          334,
+          1,
+          [
+            "Trong nghiên cứu công bố năm 2019 trên hơn 16.000 phụ nữ lớn tuổi, nhóm đi khoảng 4.400 bước mỗi ngày có tỉ lệ tử vong thấp hơn nhóm đi khoảng 2.700 bước. Đây là mối liên hệ trong một nhóm người cụ thể, không phải chỉ tiêu cho mọi lứa tuổi.\r\n"
+          ]
+        ],
+        [
+          336,
+          1,
+          [
+            "Một ví dụ khác là bột ngọt, hay natri glutamat. Glutamat góp phần tạo vị _umami_ và cũng có sẵn trong những thực phẩm như cà chua và phô mai.\r\n"
+          ]
+        ],
+        [
+          338,
+          1,
+          [
+            "Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ xem việc bổ sung bột ngọt vào thực phẩm là an toàn trong điều kiện sử dụng thông thường. Một số người nhạy cảm có thể gặp triệu chứng nhẹ, thoáng qua khi dùng từ 3 gam trở lên mà không ăn kèm thức ăn. Lượng bột ngọt thêm vào một khẩu phần thông thường thấp hơn nhiều.\r\n"
+          ]
+        ],
+        [
+          344,
+          1,
+          [
+            "Giấc ngủ góp phần củng cố trí nhớ. Tuy vậy, mức độ ghi nhớ sau khi ngủ còn phụ thuộc vào loại thông tin đã học và cách kiểm tra. Không phải mọi ký ức ngắn hạn đều tự động trở thành ký ức dài hạn sau một đêm.\r\n"
+          ]
+        ],
+        [
+          346,
+          1,
+          [
+            "Một ví dụ cần cập nhật là liệu pháp testosterone. Thử nghiệm TRAVERSE công bố năm 2023 trên 5.246 nam giới từ 45 đến 80 tuổi bị suy sinh dục và có bệnh tim mạch hoặc nguy cơ tim mạch cao không ghi nhận mức tăng có ý nghĩa của tiêu chí gộp gồm tử vong do tim mạch, nhồi máu cơ tim không tử vong hoặc đột quỵ không tử vong ở nhóm dùng gel testosterone so với giả dược.\r\n"
+          ]
+        ],
+        [
+          348,
+          1,
+          [
+            "Kết quả ấy không thể suy rộng cho việc tự dùng testosterone để chống lão hóa. Nhóm dùng testosterone trong thử nghiệm ghi nhận nhiều trường hợp rung nhĩ, tổn thương thận cấp và thuyên tắc phổi hơn. Năm 2025, cơ quan quản lý dược phẩm Hoa Kỳ yêu cầu bỏ nội dung cảnh báo đóng khung về tăng nguy cơ biến cố tim mạch và cập nhật cảnh báo về tăng huyết áp.\r\n"
+          ]
+        ],
+        [
+          350,
+          1,
+          [
+            "Trong di truyền học, sao chép và tái tổ hợp không loại trừ nhau. ADN được nhân đôi trước khi tế bào bước vào giảm phân. Khi các nhiễm sắc thể tương đồng trao đổi đoạn, chúng tạo nên những tổ hợp biến thể mới. Việc sao chép ADN ở vi khuẩn cũng có thể phát sinh sai sót.\r\n"
+          ]
+        ],
+        [
+          352,
+          1,
+          [
+            "Tái tổ hợp giúp tạo nên sự đa dạng di truyền nhưng không bảo đảm mỗi người có một bộ gen hoàn toàn khác mọi người từng sống. Chẳng hạn, hai người sinh đôi cùng trứng phát triển từ cùng một hợp tử và có bộ gen rất giống nhau.\r\n"
+          ]
+        ],
+        [
+          368,
+          1,
+          [
+            "Khi đọc kết quả của một thử nghiệm như TRAVERSE, ta cần biết người tham gia là ai, họ được điều trị vì lý do gì và nhà nghiên cứu đã theo dõi biến cố nào. Đó cũng là những câu hỏi đáng đặt ra trước lời hứa về một phương pháp cải thiện sức khỏe cho tất cả mọi người.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    }
+  }
+}

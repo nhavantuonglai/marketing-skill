@@ -1,0 +1,522 @@
+{
+  "session_id": "20261228-074141",
+  "kind": "recovered",
+  "round": 21,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 21",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "chan-troi-ca-nhan.md": {
+      "before": "bcf314b520ed42fb7984b0728c6833b1ff9b5ff0cc68a833a327660a610cd51a",
+      "report": "dot-21/kiem-chung-dot-21.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Chân trời cá nhân và ranh giới vô hình định hình chúng ta",
+        "Vùng chỉnh sửa": 3
+      },
+      "after": "dba96614a68d5ac7b2a65f040602b396d3c08c215acd450aa1af3aca725da881",
+      "delta": [
+        [
+          123,
+          1,
+          [
+            "Có thể minh họa sự thay đổi này bằng một ví dụ gợi từ cách Wittgenstein bàn về việc tuân theo quy tắc trong _Những nghiên cứu triết học_. Người mới học cờ có thể phải nhẩm cách đi của từng quân. Khi đã thành thạo, họ nhìn ngay ra một nước chiếu mà không cần đọc thầm luật đi của quân xe.\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "Ở mục 293 của _Những nghiên cứu triết học_, Ludwig Wittgenstein mời ta hình dung mỗi người có một chiếc hộp. Không ai nhìn được vào hộp của người khác. Mọi người đều gọi thứ trong hộp mình là _con bọ_ và cho rằng mình biết con bọ là gì nhờ nhìn vào chiếc hộp ấy.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "Bây giờ thử giả sử mỗi hộp chứa một thứ khác nhau, hoặc có chiếc hộp hoàn toàn trống. Nếu mọi người vẫn dùng từ _con bọ_ như cũ, thứ được giấu kín trong từng hộp không quyết định cách dùng chung của từ đó. Ví dụ này không buộc ta phủ nhận sự tồn tại của những cảm giác riêng tư.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "cuoc-song-vi-dai.md": {
+      "before": "1e77bc2de47637bea96b148c4a31cd8888be9530fdd6a44977fcffbaa4a03ba7",
+      "report": "dot-21/kiem-chung-dot-21.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Spinoza dạy chúng ta gì về cuộc sống vĩ đại?",
+        "Vùng chỉnh sửa": 7
+      },
+      "after": "1d4dbfd23f3a55340354b50633f07263b7e543120019653a1bfbf4ccaba14e6f",
+      "delta": [
+        [
+          18,
+          1,
+          [
+            "Ngày 27 tháng 7 năm 1656, cộng đồng Do Thái Sephardic ở Amsterdam ban lệnh khai trừ Baruch Spinoza. Ông khi ấy mới 23 tuổi.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Mười bốn năm sau, năm 1670, Spinoza công bố ẩn danh _Luận thuyết thần học và chính trị_. Những quan điểm trong sách có thể giúp ta hình dung điều gì từng khiến ông xung đột với cộng đồng. Tuy nhiên, khi lệnh khai trừ được ban ra, cuốn sách còn chưa xuất bản.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Văn bản khai trừ lên án những điều bị coi là dị giáo nhưng không liệt kê đầy đủ từng quan điểm hay từng hành vi khiến Spinoza bị kết án. Vì thế, khi kể lại cuộc đời ông, ta cần phân biệt điều được ghi trong văn bản năm 1656 với những gì ta suy ra từ các tác phẩm về sau.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Trong _Luận thuyết thần học và chính trị_, Spinoza đề nghị đọc Kinh Thánh bằng cách khảo sát ngôn ngữ, hoàn cảnh ra đời và quá trình lưu truyền văn bản. Một câu hỏi ông đặt ra là liệu có thể quy toàn bộ năm sách đầu của Kinh Thánh cho Moses hay không.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Những kết luận ấy khiến nhiều độc giả đương thời xem Spinoza là người vô thần. Muốn hiểu vì sao cách gọi này gây tranh cãi, ta cần xem chính ông dùng từ _Thượng Đế_ theo nghĩa nào.\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Trong _Đạo đức học_, Spinoza nói đến một thực thể duy nhất mà ông gọi là _Thượng Đế hay Tự nhiên_. Đối với ông, con người biết được hai thuộc tính của thực thể ấy là tư duy và quảng tính. Nếu đồng nhất Tự nhiên ở đây với riêng thế giới vật chất, ta sẽ bỏ mất vai trò của tư duy trong hệ thống của ông.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Ở đầu _Luận thuyết về cải thiện trí năng_, Spinoza kể rằng kinh nghiệm khiến ông nghi ngờ giá trị của những điều người ta vẫn theo đuổi trong đời sống thường ngày. Ông muốn tìm một điều thiện có thể đem lại niềm vui bền lâu. Đây là một trước tác sớm còn dang dở, được in trong tập di cảo năm 1677 sau khi ông mất.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "hy-vong-tuyet-vong.md": {
+      "before": "638fe269ebdf99eb096e7583ae5c306483546cb14de334982df69438e6039471",
+      "report": "dot-21/kiem-chung-dot-21.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Thomas Aquinas dạy hy vọng trong tuyệt vọng",
+        "Vùng chỉnh sửa": 3
+      },
+      "after": "fe443f003f1375705273f39236ca0225cc2c6c184b59e75c0af1a9b9a92ea0cd",
+      "delta": [
+        [
+          73,
+          1,
+          [
+            "Trong quyển II của _Đạo đức học Nicomachus_, Aristotle mô tả đức hạnh về tính cách như một khuynh hướng lựa chọn mức trung dung phù hợp với ta, do lý trí xác định theo cách người khôn ngoan thực hành sẽ phán đoán. Mức trung dung ấy không nhất thiết nằm đúng giữa hai con số.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Aristotle cũng không cho rằng chỉ cần có đức hạnh là đời sống tốt đẹp đã được bảo đảm. Trong quyển I của _Đạo đức học Nicomachus_, ông lưu ý rằng để thực hiện nhiều việc tốt, ta còn cần những điều kiện bên ngoài như bạn bè và phương tiện vật chất.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Ở đây, Thomas Aquinas đặt một câu hỏi khác. Ông phân biệt hạnh phúc con người có thể đạt được bằng năng lực tự nhiên với hạnh phúc trọn vẹn vượt quá năng lực ấy. Trong khuôn khổ thần học của ông, sự phân biệt này giúp giải thích vai trò của đức tin, đức cậy và đức mến.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "nguy-bien-y-thuc.md": {
+      "before": "631431fb06b46b5925e0c558ed7209ccb8f2e2c69d2216d40fe31b5fd9bab7d5",
+      "report": "dot-21/kiem-chung-dot-21.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Nhà hát Descartes và ngụy biện về cái tôi đang suy nghĩ",
+        "Vùng chỉnh sửa": 1
+      },
+      "after": "b36587e5f934cf07b3a0458ae92d0c08e27a18e8008fb3c4c49fb56ade67a682",
+      "delta": [
+        [
+          160,
+          1,
+          [
+            "Hình ảnh _ngôn ngữ đi nghỉ_ xuất hiện ở mục 38 của _Những nghiên cứu triết học_. Ở đó, Wittgenstein bàn về điều xảy ra khi ta tách việc gọi tên khỏi những tình huống sử dụng từ ngữ quen thuộc. Áp dụng gợi ý ấy vào vấn đề đang xét, ta có thể hỏi liệu cách nói _nhìn vào bên trong mình_ có nhất thiết đòi hỏi một người quan sát thứ hai ở trong đầu hay không.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "triet-hoc-toan-hoc.md": {
+      "before": "f7552cbccae08356d1ce2b6822220a5386d3a6f2e07bb4ec73e47754961d3b4b",
+      "report": "dot-21/kiem-chung-dot-21.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Giao thoa toán học và triết học qua Turing",
+        "Vùng chỉnh sửa": 9
+      },
+      "after": "db9fc779595b82928a99f29eb85ae47bc29c749883bc88e6a535d03e54b4b934",
+      "delta": [
+        [
+          89,
+          1,
+          [
+            "Khi đang nghiên cứu kỹ thuật hàng không ở Manchester, Wittgenstein ngày càng quan tâm đến nền tảng của toán học. Theo lời khuyên của Gottlob Frege, năm 1911 ông đến Cambridge để học với Bertrand Russell.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Ở Cambridge, ngoài những cuộc thảo luận với Russell, Wittgenstein còn có quan hệ gần gũi với nhà triết học George Edward Moore, thường được biết đến qua tên viết tắt G. E. Moore.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Công trình của Wittgenstein xuất hiện bằng tiếng Đức năm 1921 dưới nhan đề _Logisch-Philosophische Abhandlung_. Năm 1922, ấn bản song ngữ Đức và Anh ra đời với nhan đề Latin _Tractatus Logico-Philosophicus_.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Trong lời tựa, Wittgenstein cho rằng về căn bản ông đã giải quyết những vấn đề đặt ra trong sách. Nhưng ngay sau đó ông lại lưu ý rằng khi giải quyết được những vấn đề ấy, ta mới thấy mình đã làm được ít đến mức nào.\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Sự trở lại này còn đánh dấu việc ông xem xét lại một số giả định trong cuốn sách từng giúp mình lấy bằng tiến sĩ. Chẳng hạn, các mệnh đề đơn giản nhất có thật sự độc lập với nhau như ông từng nghĩ không?\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Những bản thảo và bài giảng trong thập niên 1930 cho thấy Wittgenstein tiếp tục suy nghĩ về cách ta học một quy tắc, làm một phép tính và nhận ra một bước trong chứng minh. Nhiều ý tưởng của ông trong giai đoạn này được biết đến qua các văn bản do người khác biên tập sau khi ông mất.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Trong các trước tác về toán học sau khi trở lại Cambridge, Wittgenstein thường bắt đầu bằng những việc người học toán thực sự làm. Một em bé học đếm như thế nào? Dựa vào đâu ta bảo rằng em đã hiểu quy tắc để có thể tự viết tiếp một dãy số?\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "Đó là một hướng đặt câu hỏi khác với việc tìm một hệ tiên đề từ đó có thể suy ra các định lý. Một hệ tiên đề có thể rất hữu ích cho nhà toán học, trong khi người nghiên cứu triết học vẫn muốn biết ta học cách sử dụng hệ ký hiệu ấy ra sao.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Từ sự đa dạng của các hoạt động ấy, Wittgenstein đặt vấn đề về kỳ vọng rằng một nền tảng duy nhất sẽ giải đáp mọi thắc mắc triết học về toán học. Điều này không đồng nghĩa với việc bác bỏ giá trị của từng chứng minh hình thức.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "triet-hoc-vo-nghia.md": {
+      "before": "3ed1d873d1ca39db6f21801e4c4b7513dd864df03594ef1286ecb7838d2de40f",
+      "report": "dot-21/kiem-chung-dot-21.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Triết học chỉ là một mớ vô nghĩa?",
+        "Vùng chỉnh sửa": 13
+      },
+      "after": "b95f70d468fc11d12e6eac6d77eee9f8492c298982259938b9f591be491dbf2b",
+      "delta": [
+        [
+          43,
+          1,
+          [
+            "Ludwig Wittgenstein từng đặt câu hỏi liệu nhiều vấn đề triết học có nảy sinh từ việc ta hiểu sai cách ngôn ngữ hoạt động hay không. Câu hỏi ấy trở đi trở lại trong _Tractatus Logico-Philosophicus_ và _Những nghiên cứu triết học_. Ở cả hai cuốn, ông vẫn dành cho triết học công việc làm sáng tỏ các vấn đề.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Ở mục 4.024 của _Tractatus_, Wittgenstein phân biệt hiểu một mệnh đề với biết nó có đúng hay không. Hiểu một mệnh đề là biết sự việc sẽ như thế nào nếu mệnh đề ấy đúng. Ta có thể hiểu lời báo trời đang mưa ở một thành phố xa dù chưa có cách kiểm tra thời tiết ở đó.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Ví dụ ấy cho thấy vì sao không nên đồng nhất ý nghĩa của một câu với việc ta đã kiểm chứng nó. Một câu sai vẫn có thể cho ta hiểu rất rõ người nói muốn mô tả điều gì.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Ta thử áp dụng cách đặt câu hỏi này vào một ví dụ khác. Khi một người mở ngăn kéo rồi bảo bên trong _không có gì_, người ấy có đang gọi tên một vật đặc biệt là _hư vô_ không?\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Trong tình huống thông thường, người nghe có thể hiểu ngay rằng ngăn kéo trống. Muốn kiểm tra lời nói ấy, ta nhìn vào ngăn kéo. Ta không đi tìm thêm một vật có tên là _không có gì_.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Ví dụ về ngăn kéo là một cách minh họa của bài viết. Nó cho thấy hình thức bề ngoài của một cụm từ có thể gợi cho ta một câu hỏi sai hướng. Nó chưa giải quyết mọi vấn đề mà các triết gia từng đặt ra về hư vô.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Khi bàn về đạo đức và ý nghĩa đời sống ở phần cuối _Tractatus_, Wittgenstein theo đuổi một vấn đề khác. Liệu việc liệt kê tất cả những điều xảy ra trên thế giới đã cho ta biết điều gì có giá trị tuyệt đối hay chưa?\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "Ở mục 6.52, ông nhận xét rằng ngay cả khi mọi câu hỏi khoa học có thể đặt ra đều đã được giải đáp, các vấn đề của đời sống vẫn chưa được chạm tới. Sẽ là một bước suy diễn quá xa nếu từ đó kết luận rằng những vấn đề ấy không đáng để ta quan tâm.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Ở mục 4.112 của _Tractatus_, Wittgenstein gọi triết học là một hoạt động nhằm làm sáng tỏ tư tưởng về mặt logic. Kết quả ông mong đợi là những mệnh đề đã được làm rõ, thay vì một tập hợp mới những mệnh đề triết học.\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Ở mục 4.111, Wittgenstein phân biệt triết học với các khoa học tự nhiên. Ông muốn người đọc nhìn ra sự khác nhau về loại công việc mà hai bên thực hiện. Đoạn này không xếp hạng các ngành theo mức độ đáng tin cậy.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Sự khác nhau ấy hiện rõ khi hai người bất đồng. Một người cho rằng phép đo chưa đủ chính xác. Người kia ngờ rằng hai bên dùng cùng một từ để chỉ hai đại lượng khác nhau. Cải thiện dụng cụ giúp giải quyết vấn đề thứ nhất. Làm rõ khái niệm có thể giải quyết vấn đề thứ hai.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Ở mục 4.113, Wittgenstein cho rằng triết học vạch giới hạn cho phạm vi có thể tranh luận của khoa học tự nhiên. Đọc liền với mục trước, ta có thể hiểu công việc ấy là làm rõ đâu là điều một mệnh đề thực sự khẳng định để biết các bên đang tranh luận về điều gì.\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "Trong các mục 6.371 và 6.372 của _Tractatus_, Wittgenstein phê phán quan niệm rằng chỉ cần nêu các định luật tự nhiên là đã giải thích xong các hiện tượng. Đó là nhận xét về giới hạn của một lối giải thích. Nó không phải kết quả khảo sát cho thấy các nhà khoa học đều tin mình không thể sai.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "tro-thanh-chinh-minh.md": {
+      "before": "c21baaa911452da4de58b6ebbe150fe4947c45acb88c511e5a187a8648976854",
+      "report": "dot-21/kiem-chung-dot-21.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Buông bản ngã giả để sống đúng với chính mình",
+        "Vùng chỉnh sửa": 1
+      },
+      "after": "ace1ca9ef11f9bfedf972faecc99371d66e7466c4fadd4079fc32e84e47c2963",
+      "delta": [
+        [
+          203,
+          1,
+          [
+            "Trong bài thuyết trình _Thuyết hiện sinh là một thuyết nhân bản_, Jean-Paul Sartre cho rằng cuộc đời không có sẵn một ý nghĩa trước khi ta sống nó. Chính những lựa chọn và hành động của ta góp phần tạo nên ý nghĩa ấy. Đọc theo hướng này, việc trở thành chính mình đòi hỏi ta xem lại cả những cam kết được lặp đi lặp lại mỗi ngày.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tu-bo-tu-tuong.md": {
+      "before": "8e2ec8564e2e68fa78f9dc55f5f4e42761de6f09189fe389c000cbfd9442f8cb",
+      "report": "dot-21/kiem-chung-dot-21.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Năm nhà tư tưởng vĩ đại đã từ bỏ chính ý tưởng của mình",
+        "Vùng chỉnh sửa": 18
+      },
+      "after": "00b1fbf5bc87928003f590de3997768c94a882fac1849b981a34569ff2c98107",
+      "delta": [
+        [
+          251,
+          1,
+          [
+            "Năm 1921, Ludwig Wittgenstein công bố bản tiếng Đức của công trình về sau thường được gọi là _Tractatus Logico-Philosophicus_. Nhan đề Latin này xuất hiện trên ấn bản song ngữ năm 1922. Một câu hỏi xuyên suốt cuốn sách là làm sao một mệnh đề có thể mô tả một tình huống trong thế giới.\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Trong lời tựa, Wittgenstein vừa bày tỏ niềm tin rằng những vấn đề ông đặt ra về căn bản đã được giải quyết, vừa thừa nhận kết quả ấy cho thấy có rất ít điều được hoàn tất. Hai nhận xét đứng cạnh nhau khiến ta khó đọc lời tựa như một tuyên bố đơn thuần về chiến thắng của lý trí.\r\n"
+          ]
+        ],
+        [
+          275,
+          1,
+          [
+            "Trong bài điểm sách năm 1923, Frank Ramsey bàn đến một khó khăn liên quan đến màu sắc. Bản thân Wittgenstein đã nêu ví dụ này ở mục 6.3751 của _Tractatus_. Một điểm trong trường nhìn không thể vừa hoàn toàn đỏ vừa hoàn toàn xanh trong cùng một lúc và theo cùng một nghĩa.\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "Điều gây tranh cãi là làm thế nào giải thích sự loại trừ ấy. Trong _Tractatus_, Wittgenstein gọi đó là một điều bất khả về logic. Nhưng ông cũng cho rằng các mệnh đề sơ cấp độc lập với nhau.\r\n"
+          ]
+        ],
+        [
+          279,
+          1,
+          [
+            "Nếu hai câu mô tả màu ở cùng một điểm đều là mệnh đề sơ cấp độc lập thì tại sao câu này đúng lại khiến câu kia sai? Nếu chúng chưa phải những mệnh đề sơ cấp, ta phải phân tích chúng tiếp như thế nào?\r\n"
+          ]
+        ],
+        [
+          281,
+          1,
+          [
+            "Một cách thử là thay màu sắc bằng các giá trị trên một thang đo. Hai câu gán cho cùng một vật hai chiều dài khác nhau vào cùng lúc cũng loại trừ nhau, miễn là ta dùng cùng một đơn vị và cùng một cách đo.\r\n"
+          ]
+        ],
+        [
+          283,
+          1,
+          [
+            "Vấn đề không nằm ở chỗ thiếu ký hiệu để viết ra hai câu. Điều cần giải thích là quan hệ giữa những câu dùng chung một thang đo. Ví dụ tưởng đơn giản ấy buộc ta xem xét lại giả định ban đầu về tính độc lập.\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "Trong lời tựa _Những nghiên cứu triết học_, Wittgenstein nhìn nhận mình đã mắc những sai lầm nghiêm trọng trong cuốn sách trước. Ông nhắc tới sự giúp đỡ của những lời phê bình từ Frank Ramsey trong các cuộc trao đổi giữa hai người.\r\n"
+          ]
+        ],
+        [
+          287,
+          1,
+          [
+            "Điều đáng chú ý là ông từng muốn xuất bản những suy nghĩ cũ và mới cạnh nhau. Ông cho rằng người đọc có thể thấy rõ hướng đi mới hơn khi đặt nó trên nền những điều ông từng viết.\r\n"
+          ]
+        ],
+        [
+          289,
+          1,
+          [
+            "Từ bỏ một luận điểm vì thế không nhất thiết làm những năm tháng theo đuổi nó trở nên vô ích. Đôi khi chính cách trình bày thật rành mạch một quan điểm lại giúp người viết về sau nhìn ra chỗ khó của nó.\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "Trong cùng lời tựa, Wittgenstein đặc biệt cảm ơn Piero Sraffa, nhà kinh tế học người Ý đã liên tục phê bình những ý tưởng của ông trong nhiều năm. Một giai thoại về hai người thường được dùng để minh họa cho ảnh hưởng ấy.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "Theo giai thoại, giữa lúc hai người bàn về quan hệ giữa một mệnh đề và điều nó biểu đạt, Sraffa đưa tay quệt dưới cằm rồi hỏi phải tìm hình thức logic của cử chỉ ấy ở đâu.\r\n"
+          ]
+        ],
+        [
+          297,
+          1,
+          [
+            "Một người quen với cử chỉ này có thể hiểu ngay thái độ của người đối diện. Người khác nhìn thấy chính động tác ấy mà không biết nó có nghĩa gì. Mô tả hướng chuyển động của bàn tay chưa đủ để giải thích vì sao hai người hiểu khác nhau.\r\n"
+          ]
+        ],
+        [
+          299,
+          1,
+          [
+            "Giai thoại minh họa một khó khăn của việc giải thích ý nghĩa. Còn lời tựa do Wittgenstein viết cho thấy ảnh hưởng của Sraffa trải qua nhiều năm trao đổi. Không có lý do để quy cả bước chuyển tư tưởng ấy cho một khoảnh khắc duy nhất.\r\n"
+          ]
+        ],
+        [
+          301,
+          1,
+          [
+            "Wittgenstein trở lại Cambridge năm 1929. Trong những năm tiếp theo, ông xem xét nhiều trường hợp sử dụng ngôn ngữ khác nhau, từ gọi tên một đồ vật đến ra lệnh, đặt câu hỏi hay kể một câu chuyện.\r\n"
+          ]
+        ],
+        [
+          303,
+          1,
+          [
+            "_Những nghiên cứu triết học_ được xuất bản năm 1953, hai năm sau khi ông qua đời. Đọc cuốn sách bên cạnh _Tractatus_, ta vừa thấy sự thay đổi trong cách ông khảo sát ngôn ngữ, vừa thấy một mối bận tâm ông vẫn giữ là làm sáng tỏ những nhầm lẫn trong tư duy.\r\n"
+          ]
+        ],
+        [
+          305,
+          1,
+          [
+            "Có thể nhận ra sự thay đổi ấy ngay trong những ví dụ ông chọn. Thay vì bắt đầu bằng cấu trúc chung của một mệnh đề, ông mời người đọc hình dung những người đang cùng làm một công việc.\r\n"
+          ]
+        ],
+        [
+          309,
+          1,
+          [
+            "Ở mục 43, Wittgenstein lưu ý rằng trong nhiều trường hợp, dù không phải tất cả, ta có thể giải thích nghĩa của một từ bằng cách nó được dùng trong ngôn ngữ. Điều kiện ông đặt ở đầu câu rất quan trọng. Ông không đưa ra một định nghĩa buộc mọi trường hợp phải tuân theo.\r\n"
+          ]
+        ],
+        [
+          313,
+          1,
+          [
+            "Ở mục 116, ông đề nghị đưa các từ từ cách sử dụng siêu hình trở về cách sử dụng thường ngày. Chẳng hạn, trước khi hỏi bản chất của _biết_ là gì, ta có thể xem khi nào một người nói mình biết đường về nhà và khi nào người ấy nói mình biết một định lý.\r\n"
+          ]
+        ],
+        [
+          315,
+          1,
+          [
+            "Điều khiến tôi chú ý ở Wittgenstein là ông sẵn lòng để người đọc đối chiếu những lập luận mới với chính những trang sách đã làm nên tên tuổi mình. Nhờ thế, người đọc có thể tự đánh giá ông đã sửa được gì và còn để ngỏ điều gì.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    }
+  }
+}

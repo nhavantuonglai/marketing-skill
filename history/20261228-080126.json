@@ -1,0 +1,459 @@
+{
+  "session_id": "20261228-080126",
+  "kind": "recovered",
+  "round": 25,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 25",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "thoa-thuan-tu-do.md": {
+      "before": "f770a919c08e628a96de837533e796b709048dd41710221c0c845533fc258243",
+      "report": "dot-25/kiem-chung-dot-25.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Niềm tin vào ý chí tự do có cơ sở không?",
+        "Vùng chỉnh sửa": 3
+      },
+      "after": "387a1c7f67577ad9c6d9db9b95965c621bf99f442ca1903672968f5c7ebcfc17",
+      "delta": [
+        [
+          121,
+          1,
+          [
+            "Rào cản thứ hai là quy mô của mạng lưới thần kinh. Trong nghiên cứu công bố năm 2009, nhóm Frederico Azevedo ước tính trung bình có khoảng 86 tỷ tế bào thần kinh trong các bộ não nam giới trưởng thành mà họ khảo sát. Con số này không cho biết mỗi tế bào kết nối với bao nhiêu tế bào khác.\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "Ngay cả khi đã lập được bản đồ kết nối, ta vẫn cần biết các khớp thần kinh hoạt động như thế nào. Ở một khớp thần kinh hóa học, tác dụng của chất dẫn truyền còn phụ thuộc vào loại thụ thể trên tế bào tiếp nhận.\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "Mức độ khó của bài toán mô phỏng vì thế tùy thuộc vào những chi tiết ta muốn giữ lại. Mô hình hóa hoạt động trung bình của một nhóm tế bào và theo dõi từng phân tử tại từng khớp thần kinh là hai yêu cầu khác nhau. Nguyên lý bất định về vị trí và động lượng tự nó không đặt ra một giới hạn cụ thể cho khả năng dự đoán hành vi con người.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "thuc-vat-dau-kho.md": {
+      "before": "3ce10c584d929377108887d4e5c0105bbaf1bda9848b983643035c03c2e2757c",
+      "report": "dot-25/kiem-chung-dot-25.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Thực vật cảm nhận đau đớn và dạy ta điều gì?",
+        "Vùng chỉnh sửa": 52
+      },
+      "after": "6bf8c675f4409c80aca655381e3feab4fabb0b6fa8c3536a7e2ad72f461eaa29",
+      "delta": [
+        [
+          19,
+          1,
+          [
+            "_Khi chạm nhẹ vào lá, ta có thể làm thay đổi mức hoạt động của nhiều gen trong cây. Nhưng từ một phản ứng đo được ở tế bào đến cảm giác đau là cả một khoảng cách. Làm sao ta biết một sinh vật đang đau?_\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Khi đau, ta có thể chỉ cho người khác biết chỗ đau mà vẫn khó diễn tả chính xác điều mình cảm thấy. Nghiên cứu những sinh vật khác đặt ra một khó khăn nữa. Ta quan sát được phản ứng của chúng, nhưng liệu phản ứng ấy cho ta biết đến đâu về trải nghiệm bên trong?\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Ở thực vật, ta có thể đo tín hiệu điện, sự thay đổi nồng độ các chất trong tế bào và tốc độ sinh trưởng sau một kích thích. Những phép đo ấy giúp ta hiểu cách cây tự bảo vệ. Tự chúng chưa chứng minh rằng cây cảm thấy đau.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "Thực vật là một trường hợp đáng suy ngẫm vì cây có thể phát hiện và đáp lại tác động cơ học dù không có tế bào thần kinh. Khi đem cây ra so sánh với con người, ta cần phân biệt khả năng nhận biết một kích thích với trải nghiệm chủ quan về kích thích ấy.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "### Cây phản ứng với tiếp xúc và thay đổi biểu hiện gen như thế nào\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "Một con ruồi chạm vào lông cảm ứng trên lá cây bắt ruồi Venus có thể khiến hai thùy lá khép lại. Chuyển động này nhanh đến mức ta có thể quan sát trực tiếp.\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Ở cây cải nhỏ _Arabidopsis thaliana_, một số phản ứng khó thấy hơn. Muốn phát hiện chúng, người nghiên cứu phải so sánh các mẫu mô sau khi cây chịu kích thích cơ học.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Có thể đo lượng ARN được tạo ra từ một gen hoặc theo dõi những biến đổi hóa học ở protein có sẵn. Đây là hai cách khác nhau để khảo sát phản ứng của tế bào.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Điều đáng chú ý là hai mẫu lá có cùng trình tự ADN vẫn có thể chứa lượng ARN rất khác nhau. Một gen hoạt động mạnh hơn không có nghĩa là trình tự của gen đó đã bị viết lại.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Trong một nghiên cứu công bố năm 2018, Kai Wang và cộng sự dùng tăm bông chạm vào cây _Arabidopsis_ trong 40 giây. Họ khảo sát sự thay đổi của các nhóm phosphate gắn trên protein sau kích thích.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Nhóm nghiên cứu xác định được một protein có tên TREPH1 góp phần vào phản ứng chậm vươn ngồng khi cây chịu kích thích cơ học lặp lại.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Vươn ngồng là giai đoạn thân mang hoa bắt đầu vươn cao. Trì hoãn giai đoạn này khác với việc cây kiệt sức rồi chết.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Một nghiên cứu khác xem xét lượng bản sao ARN ở thời điểm 30 phút sau kích thích. Với một số gen, lượng ARN tăng lên, trong khi ở những gen khác, đáp ứng thay đổi theo số lần cây bị chạm.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Mốc 30 phút ở đây là thời điểm lấy số đo. Nó không có nghĩa là người nghiên cứu đã liên tục vuốt cây trong nửa giờ.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Trong một khảo sát của Dennis Lee và cộng sự, hơn 2,5% số gen được khảo sát có mức biểu hiện tăng sau tiếp xúc. Nhiều gen trong nhóm này cũng tăng biểu hiện khi cây được đưa vào bóng tối.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Tỉ lệ đo được phụ thuộc vào cách kích thích, thời điểm lấy mẫu và tiêu chuẩn nhận biết thay đổi. Điều các thí nghiệm trên cho thấy là cây điều chỉnh hoạt động của gen. Chúng không cho thấy một phần bộ gen của cây đã biến đổi trình tự.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "### Từ tín hiệu trong tế bào đến câu hỏi về cảm giác\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Nếu dùng từ _cảm nhận_ để chỉ khả năng phát hiện tiếp xúc và đáp lại, ta có thể nói cây cảm nhận được tác động cơ học. Nhưng liệu cây còn có một trải nghiệm đi kèm với phản ứng ấy hay không?\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Trở lại với cây bắt ruồi Venus, ta có thể theo dõi cả chuyển động của lông cảm ứng lẫn những xung điện xuất hiện trước khi bẫy đóng.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Bẫy thường khép khi nhận hai điện thế hoạt động đủ gần nhau về thời gian. Hai xung ấy không nhất thiết đến từ hai lông khác nhau. Năm 2020, nhóm Jan Burri còn cho thấy trong một số điều kiện, chỉ một lần làm cong một lông cảm ứng cũng có thể tạo đủ hai xung.\r\n"
+          ]
+        ],
+        [
+          119,
+          1,
+          [
+            "Điều gì sẽ xảy ra nếu ta làm gián đoạn quá trình truyền tín hiệu từ lông cảm ứng sang phần còn lại của lá?\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "Trong thí nghiệm với hơi ether, các nhà nghiên cứu nhận thấy kích thích vẫn có thể làm thay đổi tín hiệu canxi ở lông cảm ứng, trong khi tín hiệu điện không còn lan đi như bình thường để làm bẫy khép lại.\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "Khi đưa cây trở lại không khí sạch, khả năng đáp ứng có thể phục hồi. Thí nghiệm giúp phân biệt nơi tiếp nhận kích thích với quá trình truyền tín hiệu để khởi động bẫy.\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "Việc một chất gây mê tác động lên cả cây lẫn động vật không chứng minh rằng cây từng có ý thức rồi mất ý thức. Ta có thể giải thích những thay đổi đo được ở bẫy bằng hoạt động của các kênh ion trong tế bào thực vật.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Với một cái tát đủ mạnh, ngoài những thụ thể giúp ta nhận ra tiếp xúc, các đầu tận cùng thần kinh nhạy với kích thích có khả năng gây hại cũng có thể hoạt động.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Trong y học, _nociception_ là quá trình hệ thần kinh mã hóa những kích thích có khả năng gây tổn thương. Theo nghĩa này, ta không thể gọi phản ứng của lá cây là _nociception_ chỉ vì cây cũng truyền tín hiệu điện.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Ở người, phản xạ rụt tay khỏi một vật nóng có thể khởi phát trước khi ta kịp nhận biết rõ cơn đau. Quan sát một phản xạ chưa cho biết người ấy đau đến mức nào.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Hiệp hội Quốc tế Nghiên cứu Đau phân biệt quá trình thần kinh này với đau, một trải nghiệm khó chịu về cảm giác và cảm xúc có liên quan hoặc tương tự trải nghiệm liên quan đến tổn thương mô thực sự hoặc tiềm tàng.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Một cái tát có thể gây đau ngay cả khi da không rách. Mức độ tổn thương nhìn thấy cũng không cho ta biết đầy đủ điều người bị tát phải chịu đựng.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Một câu hỏi thú vị là động vật có thể học cách tránh điều từng gây hại nhanh đến đâu và ký ức ấy kéo dài bao lâu.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Ngay ở ruồi giấm, các nhà nghiên cứu cũng ghi nhận được trí nhớ dài hạn sau khi cho ruồi học mối liên hệ giữa một mùi và kích thích bất lợi. Không thể suy từ vòng đời ngắn rằng một loài không cần ghi nhớ nguy hiểm.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Ở người, ta có thể nhớ một hoàn cảnh từng gây đau rồi đổi cách hành động khi gặp lại hoàn cảnh tương tự.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Trí nhớ ấy có thể giúp ta tránh nguy hiểm, nhưng nó không bảo đảm ta không bao giờ lặp lại sai lầm. Đôi khi ta còn né tránh cả những tình huống nay đã an toàn.\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "Nỗi đau cấp tính có thể cảnh báo một mối nguy. Khi đau kéo dài, nó cũng có thể cản trở giấc ngủ, vận động và sinh hoạt ngay cả khi vai trò cảnh báo ban đầu đã qua.\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "Ta cần phân biệt quá trình thần kinh mã hóa kích thích có hại, trải nghiệm đau và sự khổ sở mà một người phải chịu. Ba điều này có thể đi cùng nhau nhưng không phải lúc nào cũng thay đổi theo cùng một mức độ.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Chẳng hạn, sau khi mất một cánh tay hay một chân, một số người vẫn cảm thấy đau ở phần chi đã mất. Y học gọi đó là _đau chi ma_.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "Người bệnh có thể mô tả cảm giác bỏng rát ở những ngón chân không còn nữa. Vị trí cảm thấy đau không nhất thiết là nơi đang phát sinh tín hiệu thần kinh.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Các cơ chế được nghiên cứu bao gồm hoạt động ở đầu dây thần kinh còn lại, biến đổi ở tủy sống và thay đổi cách não xử lý tín hiệu. Đau chi ma không chứng minh rằng mọi tín hiệu từ ngoại biên đều vắng mặt.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Theo chiều ngược lại, hoạt động của dây thần kinh cảm giác chưa đủ để xác định một người có đang đau hay không. Điều này đặc biệt quan trọng khi người bệnh không thể nói hoặc đáp lại. Sự im lặng không cho phép ta kết luận rằng họ không đau.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Một người bị thương giữa lúc nguy hiểm có thể chỉ nhận ra cơn đau khi đã đến nơi an toàn. Từ việc họ vẫn chạy được, ta không thể suy ra vết thương nhẹ hay xác định chính xác lúc nào họ bắt đầu đau.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Khi nghiên cứu trên động vật, ta có thể quan sát một con vật tránh dồn sức lên chân bị thương hoặc thay đổi cách kiếm ăn. Những dấu hiệu này có giá trị, dù không cho ta biết trọn vẹn con vật đang trải qua điều gì.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Khó khăn ấy càng rõ khi ta muốn hiểu một chứng bệnh đã làm thay đổi ý nghĩa cuộc sống của một người ra sao.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Một phép thử có thể cho biết con vật rụt chân ở mức kích thích nào. Nếu từ đó kết luận rằng một phương pháp điều trị sẽ giúp người bệnh trở lại làm việc và ngủ yên mỗi đêm, ta đã đi xa hơn điều phép thử đo được.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "Ở phòng khám, những điều quan trọng ấy có thể hiện ra qua một câu hỏi giản dị. Từ khi bắt đầu đau, có việc gì trước đây vẫn làm mà nay người bệnh phải bỏ dở?\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "Một nhạc sĩ bị viêm khớp tay có thể sợ mất khả năng chơi đàn. Một vận động viên gãy chân có thể lo mình không kịp trở lại mùa giải sau. Cùng một mức đau mà điều mỗi người sợ đánh mất lại khác nhau.\r\n"
+          ]
+        ],
+        [
+          281,
+          1,
+          [
+            "Trong chăm sóc giảm nhẹ, điều trị triệu chứng thể chất đi cùng với việc tìm hiểu những khó khăn tâm lý, xã hội và tinh thần của người bệnh cùng gia đình.\r\n"
+          ]
+        ],
+        [
+          283,
+          1,
+          [
+            "Chẳng hạn, thuốc có thể giúp một người bớt đau để ngủ được. Nỗi lo ai sẽ chăm sóc con mình trong thời gian điều trị lại cần một cuộc trò chuyện và những hỗ trợ khác.\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "Đó là lý do khi hỏi thuốc đã giúp được gì, ta còn cần nghe người bệnh nói về giấc ngủ, những việc họ làm lại được và những lo lắng vẫn còn.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "Điểm chung dễ nhận thấy ở nhiều sinh vật là khả năng phát hiện biến đổi của môi trường và đáp lại những tác động có thể gây hại.\r\n"
+          ]
+        ],
+        [
+          297,
+          1,
+          [
+            "Ở cây bắt ruồi Venus, ta thấy bẫy khép lại. Ở _Arabidopsis_, ta đo được thay đổi trong hoạt động của gen sau khi chạm. Cả hai đều cho ta biết cây phản ứng với kích thích cơ học.\r\n"
+          ]
+        ],
+        [
+          299,
+          1,
+          [
+            "Muốn đi từ đó đến kết luận rằng cây biết đau, ta còn thiếu bằng chứng về trải nghiệm chủ quan. Ngay ở người, hoạt động của các dây thần kinh cảm giác cũng không đủ để thay cho lời kể của người đang đau.\r\n"
+          ]
+        ],
+        [
+          307,
+          1,
+          [
+            "Theo bác sĩ Eric Cassell, một người có thể khổ sở khi những gì họ coi là thiết yếu đối với cuộc đời mình bị đe dọa. Nỗi khổ ấy có thể bao gồm đau thể chất nhưng còn vượt ra ngoài cơn đau.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    },
+    "triet-hoc-bat-tu.md": {
+      "before": "ce45082cc2d748fd5f8e77e59004acfe80a6e85a9b14243b631be24cf0758c62",
+      "report": "dot-25/kiem-chung-dot-25.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "5 vấn đề triết học về tính bất tử",
+        "Vùng chỉnh sửa": 3
+      },
+      "after": "fc2c647793249c4c97be54599ed1d2351768bccd0358335d8b73c5674fd6e596",
+      "delta": [
+        [
+          18,
+          1,
+          [
+            "Albert Camus từng từ chối nhãn _nhà hiện sinh_. Có thể diễn đạt một ý trong _Con người nổi loạn_ của ông như sau. _Sự hào phóng thật sự đối với tương lai nằm ở việc dâng hiến tất cả cho hiện tại._ Nhưng điều gì sẽ xảy ra nếu hiện tại kéo dài vô hạn, hoặc mãi mãi? Ý tưởng về sự bất tử, mặc dù hấp dẫn, lại mang đến một mê cung các [vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) triết học. Vì vậy, hãy cùng xem xét năm thách thức tư duy về sự tồn tại vĩnh cửu và khám phá những phức tạp sâu sắc của một cuộc sống không có điểm kết thúc.\r\n"
+          ]
+        ],
+        [
+          328,
+          1,
+          [
+            "Thừa nhận giới hạn của lý trí trước cái chết chưa hẳn dẫn đến bi quan. Trở lại với ý của Camus ở đầu bài, ta có thể tự hỏi mình đang dành điều gì cho hiện tại khi mải chờ đợi một tương lai chưa chắc sẽ đến.\r\n"
+          ]
+        ],
+        [
+          350,
+          1,
+          [
+            "Từ câu hỏi về sự bất tử, tôi lại nghĩ đến một điều gần gũi hơn. Nếu biết thời gian của mình có hạn, liệu ta có còn để một lời cảm ơn hay một cuộc gặp quan trọng chờ đến ngày mai?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    }
+  }
+}

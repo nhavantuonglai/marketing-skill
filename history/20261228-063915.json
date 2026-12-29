@@ -1,0 +1,914 @@
+{
+  "session_id": "20261228-063915",
+  "kind": "recovered",
+  "round": 12,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 12",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "bao-ve-du-lieu.md": {
+      "before": "bb6b4fe6c8b7b99fe84dbe9d0ddf01d28538ec2f6a3543c9322097c2aa536577",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách bảo vệ thông tin cá nhân trên mạng",
+        "Vùng sửa": 2
+      },
+      "after": "8dc4b1aaacc94ce7c22400d59cd7864c3909ccfd23d90861e670c605fbd0be9f",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Cách bảo vệ thông tin cá nhân trên mạng\r\n",
+            "description: Kiểm tra quyền riêng tư, dùng mật khẩu riêng cho từng tài khoản và bật xác thực nhiều yếu tố để giảm nguy cơ lộ thông tin cá nhân.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Kiểm tra quyền riêng tư, dùng mật khẩu riêng cho từng tài khoản và bật xác thực nhiều yếu tố để giảm nguy cơ lộ thông tin cá nhân._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "can-phong-trung-hoa.md": {
+      "before": "e897056470ce8ac3946afd517a8bb8460800e3b31b05889f5e76efd5f2b8ab40",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Căn phòng Trung Hoa và khả năng hiểu của AI",
+        "Vùng sửa": 2
+      },
+      "after": "2ddd0029d065137c8ec2f8960ea240fb9f8ea05805686ecca8f3d56f0a4b29cd",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "a6951b45caa5719c6d14b9f7967aeb800bf529d4f2f9a54d878b9aa4b95c3b08",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Căn phòng Trung Hoa và khả năng hiểu của AI\r\n",
+            "description: Từ thí nghiệm tư tưởng của John Searle đến mô hình ngôn ngữ, tìm hiểu vì sao xử lý ký hiệu và hiểu ý nghĩa là hai vấn đề khác nhau.\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Từ thí nghiệm tư tưởng của John Searle đến mô hình ngôn ngữ, tìm hiểu vì sao xử lý ký hiệu và hiểu ý nghĩa là hai vấn đề khác nhau._\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "du-lieu-ca-nhan.md": {
+      "before": "cd77a1e561f770e4506fa4ec912b9d83421e39efbca96453e7ecd510d8375e47",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Rủi ro khi lộ thông tin cá nhân",
+        "Vùng sửa": 2
+      },
+      "after": "b11ef5512a4ec117675f8a43785f792d84cb718217bb74a8aad9cb1989262a1d",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Rủi ro khi lộ thông tin cá nhân\r\n",
+            "description: Tìm hiểu cách dữ liệu bị rò rỉ có thể dẫn đến giả mạo danh tính, lừa đảo và mất quyền truy cập tài khoản cá nhân.\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Tìm hiểu cách dữ liệu bị rò rỉ có thể dẫn đến giả mạo danh tính, lừa đảo và mất quyền truy cập tài khoản cá nhân._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "duong-cong-kham-pha.md": {
+      "before": "5d2c4b2b5033e95a25d19b5ded579293e9f071d4443bb95db1a0e1d8e4b4e124",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "AI thay đổi quá trình khám phá khoa học",
+        "Vùng sửa": 2
+      },
+      "after": "16a4bf31f9f149363ab5cb2350e67bfbe97849c4f163c62a0a49b67851b96f0b",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: AI thay đổi quá trình khám phá khoa học\r\n",
+            "description: Tìm hiểu cách các nhà khoa học dùng AI trong từng khâu nghiên cứu và những trở ngại khi đưa công cụ mới vào công việc hằng ngày.\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Tìm hiểu cách các nhà khoa học dùng AI trong từng khâu nghiên cứu và những trở ngại khi đưa công cụ mới vào công việc hằng ngày._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "gia-tri-lao-dong.md": {
+      "before": "ee1b96c2295fae5849ac09af0ae98b1a313cf19a4ae987555691419fadaa3d52",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Giá trị của lao động trong kỷ nguyên AGI",
+        "Vùng sửa": 2
+      },
+      "after": "a6dacf12e91f39d40264751d4b3bb84d15cd1c07d59c71c81cec6102ba03ed5d",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Ngoài thu nhập và an sinh, công việc còn mang lại cơ hội học hỏi và kết nối. Bài viết xem xét các giá trị này khi máy đảm nhiệm thêm nhiều nhiệm vụ.\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "_Ngoài thu nhập và an sinh, công việc còn mang lại cơ hội học hỏi và kết nối. Bài viết xem xét các giá trị này khi máy đảm nhiệm thêm nhiều nhiệm vụ._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài"
+    },
+    "giai-thich-ton-giao.md": {
+      "before": "c7dedc971f18386b5d994879760578508ae29f722c65cea411c4dc6b85fc07d2",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Vật lý lượng tử và niềm tin tôn giáo",
+        "Vùng sửa": 4
+      },
+      "after": "b322e9ecab589cf79b7445aebe7610064d609d910da8e3ffbdf51319934f8ac7",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vật lý lượng tử và niềm tin tôn giáo\r\n",
+            "description: Tìm hiểu ranh giới giữa kết quả của vật lý lượng tử và cách người ta dùng những khái niệm của nó để diễn giải trải nghiệm tôn giáo.\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Tìm hiểu ranh giới giữa kết quả của vật lý lượng tử và cách người ta dùng những khái niệm của nó để diễn giải trải nghiệm tôn giáo._\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Một thuật ngữ có thể mang nghĩa rất khác nhau trong một thí nghiệm và trong một bài giảng về tâm linh. Hãy xét người nói đã đo được gì và từ đâu họ chuyển sang diễn giải ý nghĩa của phép đo.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Roger Penrose và Stuart Hameroff đề xuất một giả thuyết về mối liên hệ giữa các quá trình lượng tử và ý thức. Cần phân biệt giả thuyết này với công trình giúp Penrose nhận một nửa giải Nobel Vật lý năm 2020. Giải thưởng ghi nhận việc ông chứng minh sự hình thành lỗ đen là một dự đoán vững chắc của thuyết tương đối rộng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "giai-thich-y-thuc.md": {
+      "before": "2d08136bafe250fa1313e0bf7e6b83b0a85ef403e70717ec0d49e6ae24bee683",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Giả thuyết lượng tử về ý thức",
+        "Vùng sửa": 4
+      },
+      "after": "213619e8125d8fe74c90dd6404c11f1da9ac9cc8280f4dbac1c1c52f4e13aa14",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Giả thuyết lượng tử về ý thức\r\n",
+            "description: Roger Penrose và Stuart Hameroff đề xuất vai trò của quá trình lượng tử trong ý thức. Tìm hiểu giả thuyết này và giới hạn của bằng chứng thực nghiệm.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Roger Penrose và Stuart Hameroff đề xuất vai trò của quá trình lượng tử trong ý thức. Tìm hiểu giả thuyết này và giới hạn của bằng chứng thực nghiệm._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Một thí nghiệm cho thấy hiệu ứng lượng tử trong một hệ vật chất chưa trả lời được câu hỏi hệ ấy có trải nghiệm chủ quan hay không. Khoảng cách giữa hai nhận định là điều cần lưu ý khi đọc các nghiên cứu về ý thức.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Roger Penrose và Stuart Hameroff đề xuất một giả thuyết về mối liên hệ giữa các quá trình lượng tử và ý thức. Cần phân biệt giả thuyết này với công trình giúp Penrose nhận một nửa giải Nobel Vật lý năm 2020. Giải thưởng ghi nhận việc ông chứng minh sự hình thành lỗ đen là một dự đoán vững chắc của thuyết tương đối rộng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "khai-thac-du-lieu.md": {
+      "before": "c44879a9b773720f15226280f776e7953e3ab35564c1e130c005ea59284223ef",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Dữ liệu cá nhân từ các nguồn công khai",
+        "Vùng sửa": 2
+      },
+      "after": "b6ec0a11b545bf182a09ba894b6556838027494c68b911583917214ba56b990d",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Dữ liệu cá nhân từ các nguồn công khai\r\n",
+            "description: Những thông tin rời rạc trên nhiều trang có thể tiết lộ nhiều điều hơn bạn dự tính. Tìm hiểu cách rà lại dấu vết công khai của chính mình.\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Những thông tin rời rạc trên nhiều trang có thể tiết lộ nhiều điều hơn bạn dự tính. Tìm hiểu cách rà lại dấu vết công khai của chính mình._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "kiem-soat-tram-cam.md": {
+      "before": "dede25e30ddc61b6d58c4fa6fd500f8ab8676dcbb5ceb8db0fd1b513bc08192e",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Kiểm soát trầm cảm và lựa chọn điều trị",
+        "Vùng sửa": 19
+      },
+      "after": "2b02535ea4feab266ef4f2d4104f0b6e92fa2ab43a5212123abbba65c1bd88aa",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Kiểm soát trầm cảm và lựa chọn điều trị\r\n",
+            "description: Tìm hiểu vai trò của tâm lý trị liệu, thuốc chống trầm cảm, vận động và giấc ngủ cùng những điều cần trao đổi với người điều trị.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Tìm hiểu vai trò của tâm lý trị liệu, thuốc chống trầm cảm, vận động và giấc ngủ cùng những điều cần trao đổi với người điều trị._\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Khi thiếu sức làm cả những việc quen thuộc, người bệnh có thể cần hỗ trợ để bắt đầu điều trị và duy trì sinh hoạt. Phần dưới đây phân biệt các lựa chọn điều trị với những trải nghiệm riêng của người viết.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Theo Tổ chức Y tế Thế giới, trong một giai đoạn trầm cảm, khí sắc trầm hoặc mất hứng thú thường kéo dài phần lớn thời gian trong ngày, gần như mỗi ngày, ít nhất hai tuần. Khi đánh giá, người có chuyên môn còn xem xét các triệu chứng khác, mức độ ảnh hưởng đến sinh hoạt và tiền sử sức khỏe. Nếu có nguy cơ tự làm hại mình ngay lúc này, cần tìm trợ giúp khẩn cấp, không chờ đủ hai tuần.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "– Thuốc chống trầm cảm có nhiều nhóm với cơ chế tác động khác nhau. Bác sĩ và người bệnh cùng cân nhắc lợi ích, tác dụng không mong muốn và các thuốc đang sử dụng. Nếu muốn ngừng thuốc, cần trao đổi với người kê đơn về cách giảm liều phù hợp.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "– Liệu pháp điện co giật được thực hiện dưới gây mê và có theo dõi y khoa. Bác sĩ chuyên khoa có thể cân nhắc phương pháp này trong trường hợp trầm cảm nặng cần đáp ứng nhanh hoặc khi các cách điều trị khác không hiệu quả. Trước khi quyết định, cần trao đổi về lợi ích và rủi ro, kể cả ảnh hưởng đến trí nhớ.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Nếu bạn có ý nghĩ tự sát, hãy nói với người bạn tin cậy và liên hệ với nhân viên y tế. Nếu bạn có thể tự làm hại mình ngay lúc này, hãy nhờ người ở bên và gọi cấp cứu hoặc đến khoa cấp cứu gần nhất.\r\n"
+          ]
+        ],
+        [
+          318,
+          1,
+          [
+            "Nếu ngay cả việc rời giường, ăn uống hay chăm sóc bản thân cũng trở nên khó khăn, hãy nhờ người thân giúp bạn liên hệ với cơ sở y tế để được đánh giá sớm. Bạn không cần tự quyết định có nên dùng thuốc trước buổi khám.\r\n"
+          ]
+        ],
+        [
+          320,
+          1,
+          [
+            "Đôi khi bạn có thể bắt đầu một việc nhỏ trước khi thấy có động lực. Điều đó không có nghĩa trầm cảm là do thiếu ý chí. Joshua Wolf Shenk, [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) cuốn sách về nỗi u sầu của Abraham Lincoln, từng mô tả cảm giác phải gắng sức để rời giường như sau.\r\n"
+          ]
+        ],
+        [
+          344,
+          1,
+          [
+            "Có thể bắt đầu bằng một hoạt động vừa sức như đi bộ một quãng ngắn. Nếu bạn đang mắc bệnh khác hoặc dễ bị đau khi vận động, hãy hỏi người điều trị cách điều chỉnh hoạt động cho phù hợp.\r\n"
+          ]
+        ],
+        [
+          432,
+          1,
+          [
+            "## Thực phẩm bổ sung và những điều cần kiểm tra\r\n"
+          ]
+        ],
+        [
+          434,
+          1,
+          [
+            "Một người có thể thấy khỏe hơn sau khi dùng thực phẩm bổ sung. Tuy nhiên, trong cùng thời gian đó, giấc ngủ, chế độ ăn, mức căng thẳng và việc điều trị của họ cũng có thể thay đổi. Trải nghiệm của một người không đủ để chọn liều cho người khác.\r\n"
+          ]
+        ],
+        [
+          436,
+          1,
+          [
+            "Nếu đang cân nhắc dùng một sản phẩm, hãy mang nhãn thành phần đến hỏi bác sĩ hoặc dược sĩ. Điều cần biết là sản phẩm có phù hợp với tình trạng sức khỏe của bạn hay không và có tương tác với thuốc đang dùng hay không.\r\n"
+          ]
+        ],
+        [
+          438,
+          11,
+          [
+            "Với omega 3, cần phân biệt việc ăn cá trong một chế độ ăn đa dạng với việc dùng viên bổ sung để điều trị trầm cảm. Không thể từ một khuyến nghị về dinh dưỡng suy ra liều điều trị cho từng người.\r\n"
+          ]
+        ],
+        [
+          458,
+          1,
+          [
+            "Nếu đang điều trị trầm cảm, đừng tự thay thuốc đã được kê bằng thực phẩm bổ sung. Hãy ghi lại tên những sản phẩm đang dùng, kể cả thảo dược và vitamin, để người điều trị có thể xem xét cùng lúc.\r\n"
+          ]
+        ],
+        [
+          460,
+          1,
+          [
+            "_Khi nào nên cân nhắc thuốc chống trầm cảm?_\r\n"
+          ]
+        ],
+        [
+          462,
+          1,
+          [
+            "Lựa chọn điều trị phụ thuộc vào mức độ triệu chứng, ảnh hưởng đến sinh hoạt, tiền sử đáp ứng và mong muốn của người bệnh. Với trầm cảm mức độ nhẹ hơn ở người lớn, hướng dẫn của NICE khuyến nghị cân nhắc các lựa chọn như tự hỗ trợ có hướng dẫn và tâm lý trị liệu. Thuốc thường không phải lựa chọn đầu tiên trừ khi người bệnh đã được cung cấp thông tin và muốn dùng thuốc.\r\n"
+          ]
+        ],
+        [
+          464,
+          1,
+          [
+            "Giả dược là phương tiện đối chiếu trong nghiên cứu. Khi một số người trong nhóm dùng giả dược thấy khá hơn, điều đó không có nghĩa người bệnh nên tự dùng giả dược để điều trị.\r\n"
+          ]
+        ],
+        [
+          466,
+          1,
+          [
+            "Năm 2018, Andrea Cipriani và cộng sự công bố một phân tích tổng hợp trên tạp chí _The Lancet_. Trong các thử nghiệm điều trị giai đoạn cấp ở người lớn mắc rối loạn trầm cảm chủ yếu, cả 21 thuốc được so sánh đều có hiệu quả trung bình cao hơn giả dược. Kết quả của một nhóm không cho biết chắc một người sẽ đáp ứng với thuốc nào.\r\n"
+          ]
+        ],
+        [
+          468,
+          1,
+          [
+            "Với trầm cảm nặng hơn, một lựa chọn là kết hợp thuốc với liệu pháp nhận thức hành vi. Khi bắt đầu điều trị, hãy thống nhất với người kê đơn về thời điểm tái khám, dấu hiệu cần theo dõi và cách liên hệ nếu triệu chứng xấu đi.\r\n"
+          ]
+        ],
+        [
+          470,
+          43,
+          [
+            "Nếu thuốc gây tác dụng không mong muốn hoặc bạn muốn ngừng dùng, hãy trao đổi với người kê đơn. Ngừng đột ngột có thể gây triệu chứng khi ngừng thuốc. Kế hoạch giảm liều cần phù hợp với loại thuốc và đáp ứng của từng người.\r\n"
+          ]
+        ],
+        [
+          524,
+          1,
+          [
+            "Một bài tập chú ý đến hơi thở và một chương trình trị liệu nhận thức dựa trên chánh niệm là hai việc khác nhau. Trong chương trình trị liệu, người tham gia được hướng dẫn cách nhận ra những lối suy nghĩ quen thuộc và cách phản ứng khi tâm trạng thay đổi.\r\n"
+          ]
+        ],
+        [
+          526,
+          3,
+          [
+            "Nếu muốn thử một bài tập ngắn, bạn có thể chọn lúc thấy thoải mái. Không có mốc mười phút nào bảo đảm hiệu quả cho tất cả mọi người. Nếu việc tập khiến bạn khó chịu hơn, hãy dừng lại và trao đổi với người điều trị.\r\n"
+          ]
+        ],
+        [
+          552,
+          1,
+          [
+            "– Khi đánh giá tiến triển, có thể theo dõi những thay đổi trong cảm xúc và cách người bệnh ứng xử trong các mối quan hệ thường ngày.\r\n"
+          ]
+        ],
+        [
+          562,
+          1,
+          [
+            "– Để theo dõi tiến triển, người bệnh và nhà trị liệu có thể chọn một việc cụ thể từng bị trì hoãn rồi xem khả năng thực hiện việc đó thay đổi ra sao.\r\n"
+          ]
+        ],
+        [
+          566,
+          1,
+          [
+            "– Liệu pháp này thường có bài tập giữa các buổi gặp. Nếu người bệnh khó tập trung hoặc đang rất mệt, có thể trao đổi với nhà trị liệu để điều chỉnh khối lượng bài tập.\r\n"
+          ]
+        ],
+        [
+          572,
+          1,
+          [
+            "– Với người đã thuyên giảm nhưng có nguy cơ tái phát, liệu pháp nhận thức dựa trên chánh niệm là một trong những lựa chọn có thể thảo luận với người điều trị.\r\n"
+          ]
+        ],
+        [
+          590,
+          1,
+          [
+            "Trước buổi gặp đầu tiên, bạn có thể ghi lại những thay đổi ảnh hưởng nhiều nhất đến sinh hoạt. Chẳng hạn, bạn có thể kể mình bắt đầu khó ngủ từ bao giờ và việc đó ảnh hưởng ra sao đến công việc hôm sau.\r\n"
+          ]
+        ],
+        [
+          592,
+          9,
+          [
+            "Bạn không cần thử hết các cách tự hỗ trợ mới được tìm đến chuyên gia. Hãy hỏi mục tiêu của những buổi gặp là gì, khi nào cùng xem lại tiến triển và có thể thay đổi cách điều trị ra sao nếu bạn chưa thấy khá hơn.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "lich-su-tram-cam.md": {
+      "before": "f06504c69cb018780e3b9accb76f7d9b358fc66bf8056ae17774d5328d64ac9f",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Lịch sử trầm cảm từ cổ đại đến hiện đại",
+        "Vùng sửa": 10
+      },
+      "after": "c7fbede9466024cb34f9da98adadd4b8c73220ded84fbf8be6913e0b59076914",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Từ quan niệm u sầu thời cổ đại đến tiêu chuẩn chẩn đoán hiện đại, cách con người gọi tên và điều trị trầm cảm đã thay đổi qua nhiều thế kỷ.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Từ quan niệm u sầu thời cổ đại đến tiêu chuẩn chẩn đoán hiện đại, cách con người gọi tên và điều trị trầm cảm đã thay đổi qua nhiều thế kỷ._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Khi đọc một mô tả cổ về nỗi u sầu, ta khó biết người được nhắc đến có đáp ứng tiêu chuẩn chẩn đoán trầm cảm ngày nay hay không. Tên gọi, hoàn cảnh và cách ghi nhận triệu chứng đều đã thay đổi.\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Theo Tổ chức Y tế Thế giới, trong một giai đoạn trầm cảm, khí sắc trầm hoặc mất hứng thú thường kéo dài phần lớn thời gian trong ngày, gần như mỗi ngày, ít nhất hai tuần. Khi đánh giá, người có chuyên môn còn xem xét các triệu chứng khác, mức độ ảnh hưởng đến sinh hoạt và tiền sử sức khỏe. Nếu có nguy cơ tự làm hại mình ngay lúc này, cần tìm trợ giúp khẩn cấp, không chờ đủ hai tuần.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "– Thuốc chống trầm cảm có nhiều nhóm với cơ chế tác động khác nhau. Bác sĩ và người bệnh cùng cân nhắc lợi ích, tác dụng không mong muốn và các thuốc đang sử dụng. Nếu muốn ngừng thuốc, cần trao đổi với người kê đơn về cách giảm liều phù hợp.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "– Liệu pháp điện co giật được thực hiện dưới gây mê và có theo dõi y khoa. Bác sĩ chuyên khoa có thể cân nhắc phương pháp này trong trường hợp trầm cảm nặng cần đáp ứng nhanh hoặc khi các cách điều trị khác không hiệu quả. Trước khi quyết định, cần trao đổi về lợi ích và rủi ro, kể cả ảnh hưởng đến trí nhớ.\r\n"
+          ]
+        ],
+        [
+          279,
+          3,
+          [
+            "Trong thế kỷ XX, một số cách giải thích trầm cảm tập trung vào các chất dẫn truyền thần kinh. Hình ảnh _mất cân bằng hóa học_ từng được dùng để phổ biến cách nhìn ấy. Đây là một phần của lịch sử giải thích bệnh, không phải kết luận rằng mọi trường hợp trầm cảm đều do thiếu một chất cụ thể.\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "Khi so sánh việc kê đơn giữa các thời kỳ, cần phân biệt số người dùng thuốc với số người được chẩn đoán trầm cảm. Một số thuốc chống trầm cảm còn được kê cho các tình trạng khác, trong đó có rối loạn lo âu.\r\n"
+          ]
+        ],
+        [
+          305,
+          1,
+          [
+            "Từ số đơn thuốc không thể suy ra bao nhiêu người được điều trị không cần thiết. Muốn đánh giá một quyết định kê đơn, cần biết lý do điều trị, tình trạng người bệnh và những lựa chọn đã được cân nhắc.\r\n"
+          ]
+        ],
+        [
+          329,
+          1,
+          [
+            "Khi so sánh hai cuộc khảo sát cách nhau nhiều thập kỷ, cần xem người tham gia được hỏi về tâm trạng trong tuần qua, trong năm qua hay trong cả cuộc đời. Hai con số đo những khoảng thời gian khác nhau không thể dùng trực tiếp để kết luận tỷ lệ mắc bệnh đã tăng hay giảm.\r\n"
+          ]
+        ],
+        [
+          331,
+          3,
+          [
+            "Ngay cả cách đặt câu hỏi cũng ảnh hưởng đến câu trả lời. Một người có thể sẵn sàng kể về tình trạng mất ngủ và kiệt sức nhưng chưa bao giờ gọi trải nghiệm của mình là trầm cảm.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, liên kết, thân bài, ngắt đoạn"
+    },
+    "nguyen-nhan-tram-cam.md": {
+      "before": "44e65e6c84e641c5d1ce3c59d9859a3142348dcbafdf2287d80d6f68826fdd70",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nguyên nhân và yếu tố nguy cơ của trầm cảm",
+        "Vùng sửa": 9
+      },
+      "after": "003247fb8817fe84534b919d9fc658ea7546fc3e2cd553781730ff33b895dc4b",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Nguyên nhân và yếu tố nguy cơ của trầm cảm\r\n",
+            "description: Di truyền, trải nghiệm sống và căng thẳng có thể cùng ảnh hưởng đến nguy cơ trầm cảm. Tìm hiểu giới hạn của cách giải thích bằng một chất duy nhất.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Di truyền, trải nghiệm sống và căng thẳng có thể cùng ảnh hưởng đến nguy cơ trầm cảm. Tìm hiểu giới hạn của cách giải thích bằng một chất duy nhất._\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Một yếu tố nguy cơ làm tăng khả năng mắc bệnh trong một nhóm người. Điều đó không có nghĩa bất cứ ai gặp hoàn cảnh ấy cũng sẽ mắc bệnh.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Theo Tổ chức Y tế Thế giới, trong một giai đoạn trầm cảm, khí sắc trầm hoặc mất hứng thú thường kéo dài phần lớn thời gian trong ngày, gần như mỗi ngày, ít nhất hai tuần. Khi đánh giá, người có chuyên môn còn xem xét các triệu chứng khác, mức độ ảnh hưởng đến sinh hoạt và tiền sử sức khỏe. Nếu có nguy cơ tự làm hại mình ngay lúc này, cần tìm trợ giúp khẩn cấp, không chờ đủ hai tuần.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "– Thuốc chống trầm cảm có nhiều nhóm với cơ chế tác động khác nhau. Bác sĩ và người bệnh cùng cân nhắc lợi ích, tác dụng không mong muốn và các thuốc đang sử dụng. Nếu muốn ngừng thuốc, cần trao đổi với người kê đơn về cách giảm liều phù hợp.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "– Liệu pháp điện co giật được thực hiện dưới gây mê và có theo dõi y khoa. Bác sĩ chuyên khoa có thể cân nhắc phương pháp này trong trường hợp trầm cảm nặng cần đáp ứng nhanh hoặc khi các cách điều trị khác không hiệu quả. Trước khi quyết định, cần trao đổi về lợi ích và rủi ro, kể cả ảnh hưởng đến trí nhớ.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Trầm cảm có thể xuất hiện ở nhiều người trong cùng một gia đình. Họ có thể có chung một số đặc điểm di truyền, đồng thời cùng trải qua những hoàn cảnh sống tương tự. Chỉ từ tiền sử gia đình, khó tách riêng hai ảnh hưởng này.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Nghiên cứu sinh đôi là một cách tiếp cận vấn đề. Các nhà nghiên cứu so sánh mức độ cùng mắc bệnh ở những cặp sinh đôi cùng trứng với những cặp khác trứng. Kết quả phụ thuộc vào nhóm người được khảo sát và cách xác định bệnh.\r\n"
+          ]
+        ],
+        [
+          88,
+          13,
+          [
+            "Một ước tính về ảnh hưởng di truyền trong quần thể không cho biết bao nhiêu phần trăm bệnh của một cá nhân là do gen. Theo MedlinePlus Genetics, kiểu di truyền của trầm cảm chưa được xác định rõ. Có người thân mắc bệnh không có nghĩa là bạn chắc chắn sẽ mắc bệnh.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Serotonin và dopamine là những chất tham gia truyền tín hiệu giữa các tế bào thần kinh. Vai trò của chúng trong hoạt động của não không đồng nghĩa với việc mọi người mắc trầm cảm đều thiếu cùng một chất.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Một tổng quan công bố năm 2022 trên tạp chí _Molecular Psychiatry_ không tìm thấy bằng chứng nhất quán ủng hộ giả thuyết đơn giản rằng trầm cảm là do nồng độ hoặc hoạt động của serotonin thấp.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Cần tách câu hỏi về nguyên nhân của bệnh khỏi câu hỏi về hiệu quả điều trị. Để biết một thuốc giúp ích đến đâu, các nhà nghiên cứu so sánh kết quả ở những nhóm được điều trị theo các cách khác nhau. Không thể dùng riêng giả thuyết về serotonin để quyết định bắt đầu hoặc ngừng thuốc.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "### Nội tiết tố và sức khỏe\r\n"
+          ]
+        ],
+        [
+          112,
+          13,
+          [
+            "Một số tình trạng sức khỏe có thể gây mệt mỏi, thay đổi giấc ngủ hoặc làm tâm trạng sa sút. Nếu có dấu hiệu gợi ý một nguyên nhân khác, bác sĩ có thể đề nghị kiểm tra thêm. Không thể chỉ dựa vào một triệu chứng để kết luận người bệnh thiếu một nội tiết tố cụ thể.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "ninh-hot-ai.md": {
+      "before": "f629dc63122838ff266a132ebdd6175c68b37e6e098c801a6f4786362f57b051",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Khi AI quá dễ đồng tình với người dùng",
+        "Vùng sửa": 6
+      },
+      "after": "ef28a0d906fdb8226a17d385c99e6ab6eaf6fd5e14b76a08720939ee721025bb",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Khi AI quá dễ đồng tình với người dùng\r\n",
+            "description: Một chatbot luôn tỏ ý tán thành có thể củng cố nhận định sai của người dùng và khiến họ ít có cơ hội xem xét cách giải thích khác.\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Một chatbot luôn tỏ ý tán thành có thể củng cố nhận định sai của người dùng và khiến họ ít có cơ hội xem xét cách giải thích khác._\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Khi một người hỏi liệu cách hiểu của mình có đúng không, câu trả lời đồng tình nghe có vẻ như một sự xác nhận độc lập. Nhưng nếu hệ thống chỉ thuận theo giả định sẵn có trong câu hỏi, người dùng vẫn chưa có thêm bằng chứng.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Chẳng hạn, năm 2025, OpenAI cho biết đã thu hồi một bản cập nhật GPT-4o vì mô hình thường chiều theo ý người dùng quá mức. Đó là một vấn đề có thể nhận ra qua phản hồi của hệ thống. Tác động đến sức khỏe của một cá nhân là câu hỏi khác, cần được đánh giá riêng.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Một số bài báo dùng cụm từ _loạn thần do AI_ khi kể về những người có biểu hiện hoang tưởng sau một thời gian trò chuyện với chatbot. Cách gọi ấy dễ khiến người đọc tưởng rằng nguyên nhân đã được xác định. Chỉ dựa vào thứ tự xảy ra của hai sự việc, ta chưa thể kết luận chatbot gây ra triệu chứng.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Muốn nhận ra xu hướng chiều ý người dùng, có thể xem câu trả lời có đổi theo quan điểm mà người hỏi bộc lộ hay không trong khi bằng chứng vẫn giữ nguyên. Đó là một cách xem xét [mối quan hệ](https://nhavan.vn/bai-viet/tinh-ban-tri-tue) giữa người hỏi và hệ thống mà không cần gán cho phần mềm một tính cách như con người.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "phep-tinh-nhan-tao.md": {
+      "before": "f2dbb4ce0583b4fd4e40b9a5a673ad3dfd045f623759b27e508f1789baf9ca7f",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phép tính của não người và mạng Transformer",
+        "Vùng sửa": 2
+      },
+      "after": "95d869f7017a229153d6f8c08bbc778534d854445095de0da798a839529aa444",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Phép tính của não người và mạng Transformer\r\n",
+            "description: So sánh cách não người và mạng Transformer xử lý thông tin qua vai trò của thời gian, cơ thể và tương tác với môi trường.\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_So sánh cách não người và mạng Transformer xử lý thông tin qua vai trò của thời gian, cơ thể và tương tác với môi trường._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "tam-bao.md": {
+      "before": "a39a26b56c35f89beead1f0aa8d61837b30c0cadbd2bbc718b5009eca905df8c",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tam bảo là gì trong Phật giáo",
+        "Vùng sửa": 3
+      },
+      "after": "ada445121999f02614755f72818f7c22b8107103cc11e28cb8877cd1306d29be",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Tam bảo là gì trong Phật giáo\r\n",
+            "description: Phật, Pháp và Tăng là ba ngôi báu trong Phật giáo. Tìm hiểu ý nghĩa của từng ngôi và việc quy y Tam bảo trong đời sống người Phật tử.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Phật, Pháp và Tăng là ba ngôi báu trong Phật giáo. Tìm hiểu ý nghĩa của từng ngôi và việc quy y Tam bảo trong đời sống người Phật tử._\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Trong lời quy y, người Phật tử lần lượt nêu ba nơi nương tựa. Phật là bậc giác ngộ, Pháp là giáo pháp và Tăng là cộng đồng tu hành. Đó là ba ngôi báu được gọi chung là _Tam bảo_.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "tam-hoc.md": {
+      "before": "f528113fcc72812bde41185fc8d7e83474b7ea0229a2ade9aad19b236e8651d0",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tam học là gì trong Phật giáo",
+        "Vùng sửa": 3
+      },
+      "after": "01138f71490a87a66e8ba8887680129bec428bddcaae6b99531ddf24c851bdd1",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Tam học là gì trong Phật giáo\r\n",
+            "description: Tam học gồm Giới, Định và Tuệ. Tìm hiểu cách rèn luyện hành vi, sự tập trung và trí tuệ hỗ trợ nhau trong quá trình tu học.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Tam học gồm Giới, Định và Tuệ. Tìm hiểu cách rèn luyện hành vi, sự tập trung và trí tuệ hỗ trợ nhau trong quá trình tu học._\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Có thể phân biệt _Tam bảo_ và _Tam học_ bằng hai câu hỏi. Người Phật tử nương tựa vào đâu và rèn luyện những gì? Phật, Pháp và Tăng trả lời câu hỏi thứ nhất. Giới, Định và Tuệ trả lời câu hỏi thứ hai.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "utopianism-moi.md": {
+      "before": "d031e9563e88c04d4013bbdd030f9181bab9a3bc87e4b40968e2c66a4095a0a2",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Những nguyên tắc của chủ nghĩa không tưởng mới",
+        "Vùng sửa": 2
+      },
+      "after": "b0e0b425c1b57d9d065bbab5bc61fd9d89ccf0c49c92b41ec1d31e46308360e4",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Từ giả định trí tuệ nhân tạo tổng quát làm thay đổi xã hội, bài viết bàn về mục tiêu chung và cách lựa chọn những thay đổi đáng theo đuổi.\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Từ giả định trí tuệ nhân tạo tổng quát làm thay đổi xã hội, bài viết bàn về mục tiêu chung và cách lựa chọn những thay đổi đáng theo đuổi._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài"
+    },
+    "y-tuong-triet-hoc.md": {
+      "before": "6e602b51492243f0e407062e3dd0ce243fd8db39afc8bb6511fdfd492becc116",
+      "report": "dot-12/kiem-chung-dot-12.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Những ý tưởng triết học trong nửa thế kỷ",
+        "Vùng sửa": 2
+      },
+      "after": "ac72c8319a7294d9ab73ef298b6c03e0d9ca9e8f07c2b6794541af10d80a396a",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Những ý tưởng triết học trong nửa thế kỷ\r\n",
+            "description: Từ công lý và nữ quyền đến mối quan hệ giữa ngôn ngữ và tư duy, bài viết nhìn lại những tranh luận nổi bật trong triết học đương đại.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "_Từ công lý và nữ quyền đến mối quan hệ giữa ngôn ngữ và tư duy, bài viết nhìn lại những tranh luận nổi bật trong triết học đương đại._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    }
+  }
+}

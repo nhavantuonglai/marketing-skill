@@ -1,0 +1,2328 @@
+{
+  "session_id": "20261228-062010",
+  "kind": "recovered",
+  "round": 8,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 8",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "bieu-cam.md": {
+      "before": "a50871c2d002c308cdb3fbb694f08adf9fd03702476ff03f4cac921cf1a1a8e4",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Văn biểu cảm và hai cách biểu đạt cảm xúc",
+        "Vùng sửa": 2
+      },
+      "after": "01f6be337689a352f1dde948cdbc4725d20d639d79c4d3eec1b194cd22cc253e",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: Văn biểu cảm và hai cách biểu đạt cảm xúc\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Một chi tiết đúng chỗ có thể bộc lộ cảm xúc mà không cần nhiều lời bình. Chẳng hạn, câu _Mẹ vẫn để sáng ngọn đèn ngoài hiên mỗi tối tôi về muộn_ gợi sự quan tâm qua một thói quen.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Nếu viết _Mẹ như ngọn đèn trong đêm tối_, người viết dùng phép so sánh có từ _như_. Còn trong câu _Ngọn đèn của đời tôi vừa bước sang tuổi sáu mươi_, người viết dùng hình ảnh ngọn đèn để gọi mẹ. Đó là ẩn dụ nếu văn cảnh đã cho biết người được nói tới là mẹ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, thân bài"
+    },
+    "cach-viet-tieu-thuyet.md": {
+      "before": "e6576dc29fdf6a2d38449b78edd799777f9fe9511c22f2b65017cec28e0e44db",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách viết tiểu thuyết và xây dựng cốt truyện",
+        "Vùng sửa": 2
+      },
+      "after": "a221c371546a6ff0dc4d25a2b1a98699b57b7fd571d58ef934b847a2d0867e3c",
+      "delta": [
+        [
+          54,
+          1,
+          [
+            "Trong _Aspects of the Novel_, E. M. Forster phân biệt câu chuyện với cốt truyện bằng hai cách kể về cùng một cặp biến cố. Đây là một ví dụ trong [lý luận văn học](https://nhavan.vn/bai-viet/tu-dien-van-chuong) về sự khác biệt giữa trật tự thời gian và quan hệ nhân quả.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Nếu chỉ kể nhà vua qua đời rồi hoàng hậu cũng mất, người nghe biết việc nào xảy ra trước. Khi kể thêm rằng hoàng hậu mất vì đau buồn sau cái chết của nhà vua, người kể đã nêu nguyên nhân nối hai biến cố.\r\n"
+          ]
+        ],
+        [
+          58,
+          3,
+          [
+            "Điều quan trọng là mối liên hệ giữa các sự kiện, không phải sự có mặt của từ _vì_. Người viết có thể giữ kín nguyên nhân cho đến cuối truyện, để độc giả lần theo các dấu hiệu đã có từ đầu.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Một cách thử dựng truyện ba hồi là dành khoảng một phần tư bản thảo cho phần mở, một nửa cho quá trình phát triển xung đột và phần còn lại cho kết thúc. Đây là tỷ lệ để thử khi lập dàn ý. Nếu nhân vật đã đứng trước lựa chọn quan trọng ngay đầu truyện, không cần kéo dài phần giới thiệu để đạt tỷ lệ đó.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "cai-thien-viet-lach.md": {
+      "before": "83d922d7f9f6860a7764bc06c7942d55c5d2394449b13d8144b2cfd368dbc4ed",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "3 bước cải thiện kỹ năng viết",
+        "Vùng sửa": 2
+      },
+      "after": "17d4786206c03d257db57063d50679559efb35e483605e64e6f037bc598637f1",
+      "delta": [
+        [
+          219,
+          1,
+          [
+            "Một bản nháp chưa cần giải quyết mọi vấn đề cùng lúc. Hãy đọc lượt đầu để kiểm tra ý chính và trình tự, rồi mới đọc lượt sau để sửa câu. Chỉnh thật kỹ một đoạn trước khi biết có giữ nó hay không thường khiến người viết ngại cắt bỏ đoạn ấy.\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "Tác giả chuyển từ đoạn này sang đoạn khác bằng cách nào? Hãy đánh dấu một từ được nhắc lại, một câu hỏi được đặt ra hoặc một ý kiến bị phản bác. Sau đó, gấp sách và thử diễn đạt lại mối liên hệ giữa hai đoạn bằng lời của mình.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "cam-nang-viet-sach.md": {
+      "before": "bb29f4686d38166a8966bb9a9c6b2a1f14af543c15c158be736253c49bbbf2ae",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách viết sách và xuất bản sách đầu tay",
+        "Vùng sửa": 2
+      },
+      "after": "1c9a3402aa899129a9ad10a52c10cb610ae8d11669e311770457bc0cfc8a18fc",
+      "delta": [
+        [
+          316,
+          1,
+          [
+            "Khi đọc đề nghị xuất bản, hãy xác định khoản tác giả được nhận tính trên giá bìa, doanh thu thuần hay một khoản cố định. Hai hợp đồng cùng ghi một tỷ lệ phần trăm vẫn có thể cho kết quả khác nhau nếu căn cứ tính tiền hoặc số bản được thanh toán khác nhau.\r\n"
+          ]
+        ],
+        [
+          348,
+          1,
+          [
+            "Bìa sách giúp người đọc nhận ra tên sách, tên tác giả và phần nào hình dung thể loại. Hãy thử xem bìa ở kích thước ảnh thu nhỏ trên cửa hàng trực tuyến. Nếu tên sách khó đọc, có thể điều chỉnh cỡ chữ và độ tương phản trước khi quyết định in.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "cau-truc-doan-van.md": {
+      "before": "28121eb44b7c550e76ba8b37b734390b071901ca7d3be8e227dffbf88228a607",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cấu trúc đoạn văn và cách viết câu chủ đề",
+        "Vùng sửa": 3
+      },
+      "after": "a206de0b148de277dc14cca49e8a43037b59e249be5e9eb3ab5e9f74098dbb36",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Cấu trúc đoạn văn và cách viết câu chủ đề\r\n",
+            "description: Đoạn văn là một phần của văn bản gồm một hoặc nhiều câu cùng triển khai một ý. Tìm hiểu cách viết đoạn văn diễn dịch, quy nạp và theo mô hình PEE.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Giả sử bạn cần giải thích vì sao nên giữ cùng một thiết lập khi so sánh hai bản quét phim. Với cách diễn dịch, hãy nêu nguyên tắc trước. _Muốn so sánh hai bản quét, cần biết mỗi bản đã được chỉnh như thế nào._ Sau đó, lấy ví dụ một bản được tăng tương phản còn bản kia giữ nguyên.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "Với cách quy nạp, hãy đảo thứ tự. _Hai bản quét từ cùng một âm bản có vùng tối khác nhau. Một bản đã được tăng tương phản, bản còn lại chưa chỉnh. Vì vậy, trước khi quy sự khác biệt cho cuộn phim, cần đối chiếu thiết lập của hai lần quét._ Người đọc gặp tình huống trước rồi mới đi đến nhận xét chung.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "gui-ban-thao-sach.md": {
+      "before": "0f06e075495959d4e361b3641c2d13f72948d0cb88dd85b4eb73fe15ff04aca8",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách gửi bản thảo cho nhà xuất bản",
+        "Vùng sửa": 2
+      },
+      "after": "093d27f92b1c9173627594f7b10c8df473721cbae5b915ef3bddb7a88bc760ae",
+      "delta": [
+        [
+          46,
+          1,
+          [
+            "Mỗi đơn vị có cách nhận và xét bản thảo riêng. Trước khi gửi, hãy kiểm tra họ yêu cầu toàn văn hay một số chương mẫu, có cần bản tóm tắt hay không và nhận hồ sơ qua địa chỉ nào.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Mỗi nhà xuất bản có tôn chỉ và phạm vi xuất bản riêng. Hãy xem danh mục gần đây của đơn vị để nhận ra nhóm độc giả họ đang phục vụ. Khi giới thiệu bản thảo, bạn có thể chỉ ra cuốn sách phù hợp với mảng nào và bổ sung điều gì cho những đầu sách đã có.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "huong-dan-tan-van.md": {
+      "before": "f55f459024076a07df61ca9170eafe5eab94ae7fbf7269b56f6a6d7a70f51d33",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tản văn là gì và cách viết tản văn hay",
+        "Vùng sửa": 7
+      },
+      "after": "c63ff5d47197313c61445f9826ee1a97c776ceb6b3e32510d86ba8ee2326d3c6",
+      "delta": [
+        [
+          58,
+          1,
+          [
+            "Trong bút ký _Ai đã đặt tên cho dòng sông?_ của Hoàng Phủ Ngọc Tường, hành trình của sông Hương gắn với địa lý, lịch sử và văn hóa Huế. Trong tùy bút _Người lái đò Sông Đà_ của Nguyễn Tuân, hành trình vượt thác lại cho thấy cách người viết quan sát một nghề.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Không có số chữ cố định để phân biệt hai thể loại trên với tản văn. Khi đọc một bài ngắn, hãy xem người viết tổ chức chất liệu quanh hành trình khảo sát, quanh một sự việc hay quanh dòng cảm xúc do một chi tiết gợi ra.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Khi [luyện viết](https://nhavan.vn/bai-viet/cai-thien-viet-lach), bạn có thể bắt đầu bằng cách phân biệt tản văn với truyện ngắn giàu chất trữ tình. _Hai đứa trẻ_ của Thạch Lam thuộc tập truyện _Nắng trong vườn_. Dù ít biến cố, truyện vẫn có những nhân vật cụ thể và một việc họ chờ đợi là chuyến tàu đêm.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Với Nguyễn Ngọc Tư, hãy đặt _Tạp văn Nguyễn Ngọc Tư_ bên cạnh tập truyện _Cánh đồng bất tận_. Cùng một vùng đất, cùng giọng kể quen thuộc mà người đọc lại dõi theo những điều khác nhau. Ở truyện, ta muốn biết chuyện gì xảy đến với hai chị em Nương và Điền. Khi đọc tạp văn, ta có thể quan tâm hơn đến cách một cảnh đời gợi ra suy nghĩ của người viết.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Một bài tản văn vẫn có thể kể chuyện. Điều cần xem xét là câu chuyện ấy được phát triển thành một cốt truyện riêng hay được đưa vào để mở rộng một liên tưởng.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Khi kể chuyện riêng, hãy giữ lại một chi tiết mà người khác có thể nhận ra trong đời sống của họ. Một chiếc ghế thừa bên mâm cơm có khi nói được nhiều về nỗi nhớ hơn cả đoạn văn giải thích rằng người viết đang cô đơn.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Muốn nghe nhạc điệu trong văn xuôi, hãy đọc thành tiếng một đoạn _Thương nhớ mười hai_ của Vũ Bằng. Đánh dấu những chỗ lời kể dừng lại để gọi tên một món ăn hoặc một mùa trong năm, rồi xem cảm xúc thay đổi thế nào khi câu văn lại kéo dài.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Một cách luyện tiết chế cảm xúc là thử bỏ câu giải thích cuối đoạn. Nếu cảnh vật, hành động và lời nói đã đủ để người đọc nhận ra nỗi nhớ, câu gọi tên nỗi nhớ có thể là thừa. Nếu bỏ câu ấy mà quan hệ giữa các chi tiết trở nên khó hiểu, hãy viết lại chỗ chuyển ý.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "– Bước thứ năm – Đọc lại và sửa nhịp văn. Nếu có thể, hãy để bản thảo qua một đêm rồi đọc thành tiếng. Đánh dấu những chỗ hụt hơi hoặc phải đọc lại mới hiểu. Có câu cần tách, có câu chỉ cần đổi vị trí của một cụm từ.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "– Tiêu chí thứ năm – Xem quan hệ giữa kể chuyện, bộc lộ cảm xúc và bàn luận. Hãy đánh dấu đoạn kể dài nhất rồi thử rút ngắn. Nếu mạch liên tưởng bị đứt, hãy trả lại chi tiết cần thiết. Tỷ lệ số chữ dành cho mỗi phần không tự quyết định thể loại của bài viết.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ke-truyen-ngu-ngon.md": {
+      "before": "afdd92e6b35e144b28ee0bf4750a7dc44d8473700e6a558a12cf0d8207f78bca",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Truyện ngụ ngôn phản ánh gì về con người",
+        "Vùng sửa": 3
+      },
+      "after": "29617a0171d3ac4590c0d37e180867d23b7148a66c2a9814d0b1b8ce44940bd0",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Truyện ngụ ngôn phản ánh gì về con người\r\n",
+            "description: Tìm hiểu cách truyện ngụ ngôn dùng tình huống, nhân vật và lời kể để đặt câu hỏi về hoàn cảnh, tính cách và sự phán xét của người đọc.\r\n"
+          ]
+        ],
+        [
+          14,
+          1,
+          [
+            "_Tìm hiểu cách truyện ngụ ngôn dùng tình huống, nhân vật và lời kể để đặt câu hỏi về hoàn cảnh, tính cách và sự phán xét của người đọc._\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Trong tâm lý học xã hội, _lỗi quy kết cơ bản_ chỉ khuynh hướng đề cao quá mức tính cách của người khác khi giải thích hành vi của họ, đồng thời đánh giá thấp hoàn cảnh. Khi đọc ngụ ngôn, hãy thử hỏi điều gì trong truyện cho thấy [động lực](https://nhavan.vn/bai-viet/dong-luc-noi-so) của nhân vật. Nếu hoàn cảnh thay đổi, cách giải thích ban đầu còn đứng vững không?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "khai-niem-van-hoc.md": {
+      "before": "e3c0807bb7283adfa976e80436eea93972695aa199a12738ffa5a3856a68b0a3",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Về khái niệm văn học",
+        "Vùng sửa": 3
+      },
+      "after": "3b090eaf0a08a7ba7569279bfd0cc18aec314d732799b3599003227a70082100",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Cách hiểu khái niệm văn học thay đổi theo lịch sử. Tìm hiểu mối quan hệ giữa văn chương và đời sống qua những cách dùng từ lãng mạn.\r\n"
+          ]
+        ],
+        [
+          11,
+          1,
+          [
+            "_Cách hiểu khái niệm văn học thay đổi theo lịch sử. Tìm hiểu mối quan hệ giữa văn chương và đời sống qua những cách dùng từ lãng mạn._\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Nhưng chắc là phải có lí do nào đó thì quỷ Mephisto của Goethe mới ghi vào cuốn album của cậu sinh viên lỡ vận những lời của con rắn – quỷ cám dỗ trong kinh Cựu ước: _Rồi các ngươi cũng sẽ giống như các vị thần biết được điều thiện và điều ác,_ tiếp theo những lời ấy, nó đưa ra giải thích của mình (câu 2049 – 2050): Folg nur dem alten Spruch und meiner Muhme, der Schlange, Dir wird gewiß einmal bei deiner Gottähnlichkeit bange (Hãy noi theo lời ngọc vàng của rắn, tổ mẫu của ta Và cuối cùng hãy đánh mất ảnh hình của Chúa)(1).\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài"
+    },
+    "kiet-tac-nhat-ban.md": {
+      "before": "de18fc325a72901d17417bbb59740bdc40ec0288ec3718fe236ac2edc5a4afaa",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "6 cuốn sách định hình triết học Nhật Bản",
+        "Vùng sửa": 3
+      },
+      "after": "f92e24b68c29fb030718b3067160adcdb3e43fd83c2eacb9d8e32421c06e0f79",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Sáu tác phẩm gợi mở những chuyển biến của tư tưởng Nhật Bản từ thần thoại cổ, truyền thống Phật giáo đến triết học hiện đại.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Sáu tác phẩm gợi mở những chuyển biến của tư tưởng Nhật Bản từ thần thoại cổ, truyền thống Phật giáo đến triết học hiện đại._\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Điều 1 của Hiến pháp Nhật Bản có hiệu lực năm 1947 xác định Thiên hoàng là biểu tượng của Nhà nước và sự thống nhất của nhân dân. Địa vị ấy bắt nguồn từ ý chí của nhân dân, chủ thể nắm chủ quyền. Điều khoản này quy định địa vị hiến định của Thiên hoàng. Muốn tìm hiểu câu chuyện về nguồn gốc thần thoại của hoàng gia, cần trở lại các văn bản cổ và lịch sử diễn giải chúng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, liên kết, thân bài"
+    },
+    "kiet-tac-phuong-tay.md": {
+      "before": "4adf0602044f764143b046ca924d8c720d765fc61ff3d429b48d62f9b8bc2447",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "7 văn bản triết học phương Tây",
+        "Vùng sửa": 3
+      },
+      "after": "d0896220bd8f41296f8c1d8dcf9cf93c41104cc282e1368b43b52b1c9eafc19e",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: 7 văn bản triết học phương Tây\r\n",
+            "description: Từ đối thoại Lưỡng Hà đến triết học Hy Lạp và La Mã, bảy văn bản gợi những câu hỏi về tri thức, đức hạnh và cách sống.\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Từ đối thoại Lưỡng Hà đến triết học Hy Lạp và La Mã, bảy văn bản gợi những câu hỏi về tri thức, đức hạnh và cách sống._\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "_Đối thoại của sự bi quan_ là một văn bản bằng tiếng Akkad của vùng Lưỡng Hà. Tên [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) không được biết chắc. Văn bản còn lại qua nhiều bản chép, trong đó có những bản thuộc truyền thống Assyria và Babylonia.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Điều khiến cuộc đối thoại đáng đọc là cách một người có thể tìm được lý lẽ thuyết phục cho cả hai quyết định trái ngược. Người đọc có thể theo dõi từng lần người chủ đổi ý rồi xem người hầu lập luận thế nào.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "kiet-tac-trung-quoc.md": {
+      "before": "e80ade66e4897820c257943a21452735cfb2e80e41e81afab13ca67927a4354d",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "5 tác phẩm triết học Trung Hoa",
+        "Vùng sửa": 3
+      },
+      "after": "098d0a8808a7d54051225401488561e1f026bcbace0a77a67163499b2792de17",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: 5 tác phẩm triết học Trung Hoa\r\n",
+            "description: Đọc Kinh Dịch, Đạo Đức Kinh, Luận Ngữ, Mạnh Tử và Binh pháp Tôn Tử để tìm hiểu các cách nhìn về con người và trật tự xã hội.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "_Đọc Kinh Dịch, Đạo Đức Kinh, Luận Ngữ, Mạnh Tử và Binh pháp Tôn Tử để tìm hiểu các cách nhìn về con người và trật tự xã hội._\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Cần phân biệt hai mốc trong những năm cuối nhà Thanh. Triều đình bãi bỏ chế độ khoa cử năm 1905. Cách mạng Tân Hợi nổ ra năm 1911. Việc chấm dứt các kỳ thi theo lối cũ làm thay đổi mục đích học kinh điển, nhưng người ta vẫn tiếp tục đọc và chú giải _Kinh Dịch_.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "ky-luat-viet-lach.md": {
+      "before": "a505bb54b25ea68d25ce6a2b9d12e9f92018bfb93d20c0e44e4c3e417a96efe2",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Thói quen viết lách để hoàn thành bản thảo",
+        "Vùng sửa": 4
+      },
+      "after": "57890d2579265551a24beae0204a98091b8c93c3714ba4e5713b1f6b738bbf48",
+      "delta": [
+        [
+          43,
+          1,
+          [
+            "Cảm hứng và kỷ luật không có một tỷ lệ chung cho mọi người viết. Nếu muốn biết điều gì giúp mình hoàn thành bản thảo, hãy ghi lại giờ bắt đầu, phần việc đã làm và điều khiến buổi viết bị gián đoạn.\r\n"
+          ]
+        ],
+        [
+          91,
+          3,
+          [
+            "Một trở ngại thường gặp là người viết vừa đặt câu đầu tiên đã muốn sửa cho thật hay. Hãy thử tách việc viết nháp khỏi việc biên tập. Trong lượt đầu, bạn chỉ cần có một cảnh đủ rõ để biết nhân vật đang làm gì và điều gì sẽ xảy ra tiếp theo.\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "Ngoài giờ bắt đầu, hãy chọn một đơn vị để theo dõi công việc. Khi viết nháp, bạn có thể đếm số từ mới. Khi biên tập, số cảnh đã sửa hoặc số dẫn chứng đã đối chiếu thường hữu ích hơn.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Sau một tuần, hãy xem khối lượng nào mình có thể lặp lại mà vẫn đủ thời gian đọc và sửa. Một ngày cắt được một đoạn thừa có thể là một ngày làm việc tốt dù bản thảo ngắn đi.\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "Ví dụ, nếu viết được 500 từ mỗi ngày trong 180 ngày, bạn sẽ có 90.000 từ trước khi biên tập. Đây là phép tính để lập kế hoạch, không phải độ dài bắt buộc của một cuốn tiểu thuyết.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "ky-nang-bien-tap.md": {
+      "before": "88d8b3bde33eca342a2097735db248c5abb7bafa124ae24414042c8c3b0f5e94",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Kỹ năng biên tập và cách sửa bản thảo",
+        "Vùng sửa": 2
+      },
+      "after": "3e7d4ac63e7d5256d2a9cfdc2ff95ebb227019d31080ca3c1d9b28e9bc9b9d8c",
+      "delta": [
+        [
+          62,
+          1,
+          [
+            "Thời gian dành cho biên tập phụ thuộc vào tình trạng bản thảo. Nếu một chương phải thay đổi thứ tự các cảnh, hãy làm việc ấy trước khi sửa từng câu. Để ước lượng thời gian cho cả cuốn, bạn có thể thử biên tập một chương rồi ghi lại phần việc đã thực hiện.\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Không có một tỷ lệ câu bị động tối đa phù hợp với mọi bài viết. Hãy xem câu cần làm nổi bật người thực hiện hay đối tượng chịu tác động. _Hội đồng chọn ba bản thảo_ nhấn vào người chọn. _Ba bản thảo được chọn_ đưa kết quả lên trước.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Cũng không nên đếm mọi câu có chữ _được_ là câu bị động. Trong _Tôi đọc được bản thảo này_, từ _được_ đứng sau động từ và cho biết khả năng thực hiện việc đọc.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ky-nang-ke-chuyen.md": {
+      "before": "83513488823d0f8a3e3a45faad75b6dd04cde16057e965bfad802ada72504485",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Kỹ năng kể chuyện qua nhân vật và xung đột",
+        "Vùng sửa": 1
+      },
+      "after": "dc5ef82dc3a631f4b9c9f2269f4f41a029399d86031b90844d061dfb0e0a98ef",
+      "delta": [
+        [
+          60,
+          1,
+          [
+            "Một câu chuyện có thể giúp người đọc nhớ các sự kiện theo trình tự. Hãy thử kể chuyện một thư viện mở cửa buổi tối sau khi nhận được đề nghị của bạn đọc. Người nghe có thể nhớ ai đề nghị, thư viện đã làm gì và điều gì xảy ra tiếp theo.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Nhớ được diễn biến không có nghĩa là nhớ đúng số liệu. Nếu bài viết cho biết số lượt mượn sách đã tăng, người kể vẫn phải nêu hai khoảng thời gian được so sánh và nguồn của con số.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Để kiểm tra hiệu quả của cách kể, hãy nhờ người đọc tóm tắt câu chuyện rồi hỏi riêng về số liệu. Nếu họ nhớ nhân vật nhưng quên mốc so sánh, có thể đưa mốc ấy vào một câu ngắn hoặc một bảng nhỏ.\r\n"
+          ]
+        ],
+        [
+          66,
+          7,
+          [
+            "Cũng cần phân biệt thứ tự kể với quan hệ nhân quả. Số lượt mượn tăng sau khi thư viện mở cửa buổi tối chưa đủ chứng minh giờ mở cửa là nguyên nhân duy nhất. Có thể thư viện vừa nhập thêm sách hoặc đang vào mùa thi.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "ky-nang-nghien-cuu.md": {
+      "before": "a46b301e34a5c450c5fb099b79a328f5e7d49824b5a2d73036818f95a82f37f8",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Kỹ năng nghiên cứu và kiểm chứng tài liệu",
+        "Vùng sửa": 2
+      },
+      "after": "e6b25273b131f01936fac6dead8cc70b0434c1880292e74ecf9b84e8f2cb6cd8",
+      "delta": [
+        [
+          92,
+          1,
+          [
+            "### Dữ liệu và độ tin cậy của bài viết\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Google dùng khái niệm E-E-A-T để nói về kinh nghiệm, chuyên môn, thẩm quyền và độ tin cậy. Theo tài liệu hướng dẫn của Google Search Central, bản thân E-E-A-T không phải một yếu tố xếp hạng riêng lẻ.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Một liên kết đến trang của cơ quan nhà nước hay trường đại học chỉ giúp kiểm chứng nếu tài liệu ở đó thực sự hỗ trợ điều bạn viết. Hãy mở tài liệu, tìm đúng đoạn liên quan và kiểm tra thời điểm công bố.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Ví dụ, một báo cáo đếm số lượt đến thư viện không cho biết có bao nhiêu cá nhân khác nhau đã đến. Dù lấy từ báo cáo chính thức, câu viết vẫn sai nếu người viết đổi _lượt_ thành _người_.\r\n"
+          ]
+        ],
+        [
+          100,
+          13,
+          [
+            "Khi lưu tài liệu, hãy ghi thêm nhận định mà bạn dùng tài liệu để chứng minh và số trang hoặc tên mục chứa dữ kiện. Nếu có hai nguồn cho kết quả khác nhau, hãy đối chiếu đối tượng khảo sát, thời gian và cách tính trước khi chọn số liệu.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "### Ứng dụng phương pháp ghi chú Zettelkasten để liên kết tri thức\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài, ngắt đoạn"
+    },
+    "ky-nang-viet-tieu-de.md": {
+      "before": "52939db98a43a41ee38b9c1ff80ab3f06e719f64ae93e7d338ad563a7dcc7d41",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "3 công thức viết tiêu đề hay và ví dụ",
+        "Vùng sửa": 2
+      },
+      "after": "f8106c98a70ee1bf1a96bbe21b224a591595be8de56d753eb1cf7c604d92a302",
+      "delta": [
+        [
+          50,
+          1,
+          [
+            "Trong bài nghiên cứu về sự tò mò công bố năm 1994, George Loewenstein giải thích rằng người ta có thể thấy tò mò khi nhận ra khoảng cách giữa điều mình biết và điều mình muốn biết. Khi viết tiêu đề, hãy cho người đọc đủ thông tin để nhận ra câu hỏi mà bài viết sẽ trả lời.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Trong bài nghiên cứu công bố năm 1979, Daniel Kahneman và Amos Tversky đề xuất thuyết triển vọng để giải thích cách con người lựa chọn trong điều kiện rủi ro. Một ý quan trọng là người ta đánh giá được và mất so với một điểm tham chiếu.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Trong nhiều tình huống, cảm giác mất một khoản tiền mạnh hơn niềm vui có thêm một khoản tương đương. Điều này thường được gọi là _tâm lý ngại mất mát_.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Áp dụng vào tiêu đề là một giả thuyết cần thử với độc giả cụ thể. Tiêu đề cảnh báo rủi ro không mặc nhiên hiệu quả hơn tiêu đề nêu lợi ích. Chỉ nên dùng lời cảnh báo khi bài viết chỉ ra được rủi ro và cách xử lý.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ly-thuyet-tiep-nhan.md": {
+      "before": "f0534a720ca20f96c11467864f42602bdf84b5ebfd22d6256bd48fd4b6d2fb8d",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Lý thuyết tiếp nhận của Wolfgang Iser",
+        "Vùng sửa": 3
+      },
+      "after": "3b8c209b33a49b0cd72309c8e0ce4d627e1613c29bb4a8df8d9b3eb45856359d",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tìm hiểu người đọc hàm ẩn, khoảng trống văn bản và vai trò của người đọc trong lý thuyết tiếp nhận của Wolfgang Iser.\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Tìm hiểu người đọc hàm ẩn, khoảng trống văn bản và vai trò của người đọc trong lý thuyết tiếp nhận của Wolfgang Iser._\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Ở Đức, mỹ học tiếp nhận gắn với trường phái Konstanz và hai đại diện là Hans Robert Jauss và Wolfgang Iser. Jauss chú ý đến những thay đổi trong cách công chúng đón nhận tác phẩm qua các thời kỳ. Iser tập trung vào hoạt động đọc và những gợi dẫn trong văn bản. Phê bình phản ứng người đọc ở Mỹ, trong đó có công trình của Stanley Fish, có những mối quan tâm gần gũi nhưng không đồng nhất với trường phái Konstanz.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài"
+    },
+    "mieu-ta.md": {
+      "before": "84f1f69b03b55013068656f1bf75949628587f1c6f94f67fec2e7c72f86af114",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Văn miêu tả và cách tả người tả cảnh",
+        "Vùng sửa": 2
+      },
+      "after": "21bae27ec84d1dd17b8885ce33302fa7edb024371b011dd65e95d4428c3ba375",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: Văn miêu tả và cách tả người tả cảnh\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Muốn học cách [khắc họa nhân vật](https://nhavan.vn/bai-viet/xay-dung-nhan-vat) qua động tác, hãy đọc cảnh vượt thác trong tùy bút _Người lái đò Sông Đà_ của Nguyễn Tuân. Trong truyện ngắn _Chiếc thuyền ngoài xa_ của Nguyễn Minh Châu, lại có thể quan sát cách người nghệ sĩ nhiếp ảnh tên Phùng nhìn con thuyền từ xa rồi chứng kiến cảnh gia đình hàng chài khi thuyền vào bờ. Khoảng cách thay đổi khiến điều người quan sát nhận thấy cũng thay đổi.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, thân bài"
+    },
+    "mo-bai-cuon-hut.md": {
+      "before": "c948d97349467d85413d60179a4b55590a67621e351531f281c5b7d8914639c7",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách viết mở bài và kết bài qua ví dụ",
+        "Vùng sửa": 1
+      },
+      "after": "ee760622cb74f0809e8586f46232271b7fc3ca2827c2e89db3211753ef501303",
+      "delta": [
+        [
+          144,
+          1,
+          [
+            "Thử mở bài bằng câu hỏi _Vì sao một đoạn văn đúng ngữ pháp vẫn khiến người đọc hiểu nhầm?_ Câu hỏi có ích khi đoạn ngay sau đó đưa ra một trường hợp cụ thể và cho người đọc thấy hai cách hiểu.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Nếu chọn mở bằng số liệu, hãy cho biết số liệu đến từ đâu và mẫu số là gì. Ví dụ giả định, trong 20 bản thảo của một lớp viết, có 17 bản không ghi nguồn cho câu trích dẫn đầu tiên.\r\n"
+          ]
+        ],
+        [
+          148,
+          7,
+          [
+            "Tỷ lệ ở lớp này là 85 phần trăm. Viết _17 trong 20 bản thảo của lớp_ giúp độc giả hình dung quy mô khảo sát. Nếu bỏ mất phạm vi và nói 85 phần trăm người viết không ghi nguồn, ta đã biến một phép tính đúng thành một kết luận thiếu căn cứ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "ngon-ngu-bao-chi.md": {
+      "before": "21383c7bb4ba107c7d8509b2f2834e58116f0326fc115b9bee388547af6e7af1",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phong cách ngôn ngữ báo chí và ví dụ",
+        "Vùng sửa": 2
+      },
+      "after": "c72b8d0fc6a1ed1221fdeb1d29af460ced8e4f56b3b343ac433f585ff1ca1ecd",
+      "delta": [
+        [
+          241,
+          1,
+          [
+            "Ví dụ giả định về một tin địa phương. _Sáng 12 tháng 5, thư viện xã An Bình mở lại phòng đọc thiếu nhi sau hai tháng sửa chữa. Phòng đọc phục vụ miễn phí từ thứ ba đến chủ nhật._\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "Câu đầu cho biết sự việc, thời điểm và địa điểm. Câu sau cung cấp thông tin mà các gia đình cần để sắp xếp việc đến thư viện. Nếu nguyên nhân sửa chữa không phải trọng tâm, người viết có thể dành chi tiết đó cho đoạn sau.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Khi đưa số liệu vào tin, hãy nêu nguồn và kỳ so sánh. Giả sử sổ bạn đọc ghi nhận 120 lượt vào tháng 6 và 100 lượt vào tháng 5. Có thể viết _Theo sổ bạn đọc của thư viện, số lượt đến phòng đọc tháng 6 tăng 20 phần trăm so với tháng 5._\r\n"
+          ]
+        ],
+        [
+          247,
+          3,
+          [
+            "Sổ này ghi lượt đến. Một người có thể đến nhiều lần, vì vậy không thể thay _lượt đến_ bằng _số người_ nếu chưa có dữ liệu riêng về từng bạn đọc.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Nếu chưa biết vì sao số lượt đến tăng, đừng vội quy kết quả ấy cho việc sửa phòng. Muốn đưa ra một lời giải thích, phóng viên có thể hỏi người phụ trách thư viện, ghi rõ ai đưa ra nhận xét và đối chiếu với những thay đổi khác như lịch nghỉ hè.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "ngon-ngu-chinh-luan.md": {
+      "before": "85aac5729f773527aff6399d91c615e2f60efd40134a379d15d66ec9968d6f69",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phong cách ngôn ngữ chính luận và ví dụ",
+        "Vùng sửa": 1
+      },
+      "after": "6c28dfd4031a959f7cfab63fa146ebf1de6c3f4757888acdd4e71024e662800f",
+      "delta": [
+        [
+          125,
+          1,
+          [
+            "Khi viết về lòng kiên trì, có thể dẫn hai dòng đầu bài thơ _Khuyên thanh niên_ của Hồ Chí Minh rồi phân tích cách đặt trở ngại của công việc bên cạnh sức bền của người làm. Cần chỉ rõ đây là dẫn chứng từ thơ được đưa vào bài chính luận.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ngon-ngu-hanh-chinh.md": {
+      "before": "9d40cf9f7a0b201b036e699fd8c9c8bac61e168096782344f52ff56b530d45b6",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phong cách ngôn ngữ hành chính và ví dụ",
+        "Vùng sửa": 8
+      },
+      "after": "52e00a08d0e30936da1ab93b851ad53d76405a63a9ad0dc3f3a0b662f2973a35",
+      "delta": [
+        [
+          297,
+          1,
+          [
+            "Khi kiểm tra thể thức văn bản hành chính của cơ quan nhà nước, có thể tra Điều 8 và Điều 9 Nghị định số 30/2020/NĐ-CP về công tác văn thư, sau đó đối chiếu với Phụ lục I về thể thức và kỹ thuật trình bày. Tùy loại văn bản, cần kiểm tra thêm thẩm quyền ban hành và quy định chuyên ngành có liên quan.\r\n"
+          ]
+        ],
+        [
+          301,
+          1,
+          [
+            "Ba tình huống sau là bài tập về cách dùng từ và tổ chức nội dung. Tên người, cơ quan, thời gian và kinh phí trong ví dụ đều là giả định. Các đoạn trích chỉ minh họa phần lời văn, không trình bày đầy đủ thể thức của văn bản để ban hành.\r\n"
+          ]
+        ],
+        [
+          303,
+          1,
+          [
+            "### Công văn đề nghị phối hợp\r\n"
+          ]
+        ],
+        [
+          305,
+          1,
+          [
+            "_Kính gửi Sở Văn hóa và Thể thao_\r\n"
+          ]
+        ],
+        [
+          307,
+          3,
+          [
+            "Trung tâm Văn hóa An Bình dự kiến tổ chức chương trình nghệ thuật _Thành phố trong ký ức_ vào tối 30 tháng 4 tại nhà văn hóa. Trung tâm đề nghị Sở phối hợp chuẩn bị chương trình.\r\n"
+          ]
+        ],
+        [
+          315,
+          1,
+          [
+            "Trung tâm đề nghị Sở xem xét hỗ trợ ba nội dung sau.\r\n"
+          ]
+        ],
+        [
+          323,
+          1,
+          [
+            "Trung tâm mong nhận được phản hồi trước ngày 10 tháng 4 để hoàn thiện kế hoạch và phân công nhân sự.\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "Đoạn đầu nêu việc cần phối hợp. Ba đề nghị được tách thành từng mục để cơ quan nhận công văn có thể trả lời từng việc. Phần cuối nêu thời hạn và lý do cần phản hồi.\r\n"
+          ]
+        ],
+        [
+          327,
+          1,
+          [
+            "### Quyết định thành lập tổ công tác\r\n"
+          ]
+        ],
+        [
+          329,
+          1,
+          [
+            "Trong quyết định thực tế, người soạn phải xác định đúng người có thẩm quyền ký và kiểm tra từng căn cứ pháp lý. Bài tập này chỉ minh họa cách viết các điều khoản sau phần căn cứ.\r\n"
+          ]
+        ],
+        [
+          331,
+          1,
+          [
+            "Điều 1. Thành lập Tổ kiểm kê sách của Trung tâm Văn hóa An Bình gồm tổ trưởng là người phụ trách thư viện và hai thành viên là nhân viên phòng đọc.\r\n"
+          ]
+        ],
+        [
+          333,
+          1,
+          [
+            "Điều 2. Tổ kiểm kê có nhiệm vụ đối chiếu số sách trên giá với sổ theo dõi, lập danh mục chênh lệch và báo cáo Giám đốc Trung tâm trước ngày 30 tháng 6.\r\n"
+          ]
+        ],
+        [
+          335,
+          1,
+          [
+            "Điều 3. Quyết định này có hiệu lực kể từ ngày ký. Tổ kiểm kê kết thúc nhiệm vụ sau khi Giám đốc Trung tâm tiếp nhận báo cáo.\r\n"
+          ]
+        ],
+        [
+          337,
+          1,
+          [
+            "Điều 4. Người phụ trách thư viện và các thành viên nêu tại Điều 1 chịu trách nhiệm thi hành quyết định này.\r\n"
+          ]
+        ],
+        [
+          339,
+          1,
+          [
+            "Trong ví dụ, mỗi điều giải quyết một việc. Khi đọc lại, hãy kiểm tra xem ai thực hiện, sản phẩm phải nộp là gì và khi nào công việc kết thúc.\r\n"
+          ]
+        ],
+        [
+          341,
+          1,
+          [
+            "### Biên bản cuộc họp\r\n"
+          ]
+        ],
+        [
+          343,
+          1,
+          [
+            "_Cuộc họp triển khai kế hoạch vệ sinh môi trường dịp Tết Nguyên đán 2026_\r\n"
+          ]
+        ],
+        [
+          345,
+          27,
+          [
+            "Thời gian bắt đầu là 14 giờ ngày 10 tháng 11 năm 2025 tại phòng họp Ủy ban nhân dân phường An Bình.\r\n"
+          ]
+        ],
+        [
+          425,
+          3,
+          [
+            "Khi hoàn thiện biên bản, người ghi cần đối chiếu ý kiến của từng người với phần kết luận và dành chỗ ký cho chủ tọa, thư ký theo mẫu áp dụng. Một đề xuất trong phần thảo luận chỉ trở thành nhiệm vụ được giao khi cuộc họp đã thống nhất hoặc người có thẩm quyền kết luận.\r\n"
+          ]
+        ],
+        [
+          451,
+          1,
+          [
+            "Khi gặp một biểu mẫu được lưu từ nhiều năm trước, hãy kiểm tra số hiệu và tình trạng hiệu lực của văn bản ban hành mẫu. Chẳng hạn, để xem cách ghi số và ký hiệu của công văn, có thể tra Phụ lục I của Nghị định số 30/2020/NĐ-CP thay vì chép lại phần đầu của một công văn cũ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài, ngắt đoạn"
+    },
+    "ngon-ngu-khoa-hoc.md": {
+      "before": "a9d521914a6d3135cd20e70275e1c76c27ea751ce9acf63865f6afd737fa85b2",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phong cách ngôn ngữ khoa học qua ví dụ",
+        "Vùng sửa": 3
+      },
+      "after": "7399400d46ad80d586281d99cebd14fc9db419639e033c6b837df11cdc60d7cb",
+      "delta": [
+        [
+          49,
+          1,
+          [
+            "Trong vật lý, khối lượng và trọng lượng là hai đại lượng khác nhau. Khối lượng có đơn vị đo là kilôgam. Trọng lượng là lực nên có đơn vị đo là niutơn. Một vật được đưa từ Trái Đất lên Mặt Trăng có thể giữ nguyên khối lượng trong khi trọng lượng giảm.\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Câu _Chúng tôi đối chiếu hai bản in_ cho biết ai thực hiện công việc. Câu _Hai bản in được đối chiếu_ đưa đối tượng khảo sát lên đầu. Cả hai cách viết đều có thể dùng trong văn bản khoa học. Muốn người đọc kiểm tra kết quả, điều quan trọng là nêu rõ hai bản in nào đã được dùng và cách đối chiếu ra sao.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "Nhất quán về thuật ngữ không có nghĩa là dùng một tên chung cho mọi khái niệm gần nhau. Chẳng hạn, _tế bào gốc_ là tên gọi rộng hơn _tế bào gốc đa năng_. Đổi từ tên của cả nhóm sang tên một phân nhóm mà không giải thích sẽ làm thay đổi phạm vi của nhận định.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ngon-ngu-nghe-thuat.md": {
+      "before": "35a88b7b179c3d67d1e0834f313efe5b2ff3122763e1c68e8f4c64757c4b64ec",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phong cách ngôn ngữ nghệ thuật và ví dụ",
+        "Vùng sửa": 13
+      },
+      "after": "616b45e0a66c47e7199831ced8a6754f0d6218867f2f3c188dc953a233821616",
+      "delta": [
+        [
+          83,
+          1,
+          [
+            "Trong khổ đầu _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử, ánh nắng trên hàng cau và sắc xanh của vườn cùng hiện ra qua cái nhìn của người đang ngắm cảnh. Từ _mướt_ vừa gợi vẻ tươi non của cây lá vừa cho ta nghe được sự thích thú trong lời người ngắm.\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "Trong _Vội vàng_, Xuân Diệu gọi vẻ đẹp của tháng giêng bằng một từ thường dùng để nói về vị. Khi mùa xuân được hình dung như một thứ có thể nếm được, niềm vui trước đất trời trở thành một cảm giác rất gần với cơ thể người đọc.\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "Trong khổ thứ hai của _Đây thôn Vĩ Dạ_, gió và mây đi hai ngả, dòng nước được gợi tả bằng một từ chỉ tâm trạng. Trong văn xuôi, ta cũng có thể gặp chất trữ tình ở cảnh hai chị em Liên chờ tàu trong _Hai đứa trẻ_ của Thạch Lam. Đây là truyện ngắn. Chất trữ tình có thể hiện diện ở cả truyện ngắn lẫn [tản văn](https://nhavan.vn/bai-viet/huong-dan-tan-van).\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Truyện ngắn _Chí Phèo_ của Nam Cao mở đầu bằng một tiếng chửi. Người kể lần lượt thu hẹp đối tượng bị chửi từ trời, đời đến cả làng Vũ Đại. Cứ sau mỗi lần đối tượng được gọi tên, người đọc lại chờ xem có ai đáp lời hay không.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Điều khiến cảnh này đáng nhớ là sự im lặng của những người nghe. Chỉ bằng cách sắp xếp lời chửi và phản ứng của dân làng, Nam Cao đã gợi ra tình cảnh một người muốn có kẻ đối đáp mà không được.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "Trong bài _Thuyền và biển_ của Xuân Quỳnh, thuyền và biển có thể hiểu nhau, nhớ nhau và đau khổ khi xa nhau. Đến cuối bài, lời em nói với anh giúp người đọc nhận ra câu chuyện tình yêu trong những hình ảnh ấy.\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "Trong tùy bút _Người lái đò Sông Đà_ của Nguyễn Tuân, đá dưới lòng sông được tả như những kẻ biết bày trận. Từ ngữ quân sự khiến việc đưa thuyền qua thác hiện ra như một cuộc đấu trí.\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "Không phải hình ảnh nào cũng có một nghĩa tượng trưng cố định. Muốn giải thích ý nghĩa của thuyền trong một tác phẩm, hãy xem thuyền gắn với ai, xuất hiện vào lúc nào và được miêu tả bằng những từ nào.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Hãy so sánh hai câu tự đặt. _Đoàn tàu như một con rắn bạc trườn qua thung lũng_ đặt đoàn tàu bên cạnh con rắn qua từ _như_. Nếu đoạn trước đã nhắc đến đoàn tàu, câu _Con rắn bạc trườn qua thung lũng_ có thể dùng hình ảnh con rắn để gọi đoàn tàu. Đó là ẩn dụ.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Không nên coi mọi chi tiết tả thực là ẩn dụ. Trong _Vợ nhặt_ của Kim Lân, cảnh Tràng đưa người vợ mới về xóm ngụ cư trước hết cho thấy phản ứng của những người hàng xóm giữa nạn đói. Muốn bàn thêm về nghĩa biểu tượng, người viết cần có căn cứ từ cách chi tiết được đặt trong truyện.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "Trong _Dế Mèn phiêu lưu ký_ của Tô Hoài, Dế Mèn tự kể chuyện mình, có lúc khoe khoang và có lúc ân hận về việc đã làm. Nhà văn giữ lại nhiều đặc điểm của loài dế nhưng trao cho nhân vật khả năng nhìn lại và đánh giá hành vi như một con người.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Điệp ngữ là sự lặp lại có chủ ý của từ hoặc cụm từ. Trong đoạn Kiều ở lầu Ngưng Bích của Nguyễn Du, cụm _buồn trông_ mở đầu bốn cặp lục bát liên tiếp. Sau mỗi lần lặp, cảnh vật lại khác, từ cánh buồm xa đến tiếng sóng ngay quanh chỗ Kiều ngồi.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Có thể dùng cả nhân hóa lẫn điệp ngữ trong cùng một đoạn. Ví dụ tự đặt là _Gió gõ cửa phòng tôi. Gió gõ cửa từng nhà._ Động tác gõ cửa khiến gió có dáng vẻ của một vị khách. Cụm _gió gõ cửa_ lặp lại giúp người đọc hình dung tiếng động lan dọc con phố.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "### Phân biệt nghịch ngữ và nói mỉa\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Nghịch ngữ đặt những yếu tố tưởng như trái ngược cạnh nhau. Trong _Số đỏ_ của Vũ Trọng Phụng, nhan đề chương _Hạnh phúc của một tang gia_ ghép niềm vui với cảnh nhà có tang. Đọc tiếp, ta nhận ra vì sao nhiều người trong gia đình lại vui trước cái chết của cụ cố tổ.\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Nói mỉa có thể dựa vào sự trái ngược giữa lời nói và tình huống. Một người đến khi cuộc họp đã tan mà được chào bằng câu _Anh đến thật đúng giờ_ sẽ hiểu đó là lời trách. Ở đây, bản thân cụm _đúng giờ_ không chứa hai ý mâu thuẫn.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "ngon-ngu-sinh-hoat.md": {
+      "before": "2c1e691bcb7e5b1ad9146b609ed4e727cf1bbd415edf40c342eb6933cee384fc",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phong cách ngôn ngữ sinh hoạt qua ví dụ",
+        "Vùng sửa": 2
+      },
+      "after": "c93fff0f1c5a6644ddc7a8ca6747b7409d200e8b1afdebbac5725d3d4278da3b",
+      "delta": [
+        [
+          93,
+          1,
+          [
+            "Cách xưng hô tùy thuộc vào tuổi tác, quan hệ và tình huống. Một người có thể xưng _mình_ với bạn học, xưng _em_ với thầy cô và xưng _con_ khi về nhà. Chỉ nghe một đại từ trong một câu, ta khó xác định người nói đến từ vùng nào.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Để tìm hiểu sắc thái địa phương, có thể so sánh cách gọi _mẹ_, _má_, _u_ và _mạ_ trong những cuộc trò chuyện gia đình. Hãy ghi người nói, người nghe và nơi diễn ra cuộc trò chuyện thay vì coi một cách gọi là quy tắc cho cả vùng.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Tục ngữ cũng có thể đi vào lời nói hằng ngày. Khi một người động viên bạn đang tập viết bằng câu _Có công mài sắt, có ngày nên kim_, câu tục ngữ thực hiện chức năng của một lời khích lệ.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Hãy thử diễn đạt cùng một thông tin giả định về lịch nghỉ của trường bằng ba cách.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Thông báo của trường. _Học sinh toàn trường nghỉ học ngày 15 tháng 5 để nhà trường kiểm tra hệ thống điện. Các lớp học trở lại ngày 16 tháng 5._\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Bản tin. _Theo thông báo của Trường An Bình, học sinh nghỉ một ngày vào 15 tháng 5 để trường kiểm tra hệ thống điện._\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Lời nói giữa hai bạn học. _Ngày mai lớp mình nghỉ đấy. Cậu nhớ thứ sáu đi học lại nhé._\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "Trong lời nói giữa bạn bè, _ngày mai_ có nghĩa rõ nếu hai người biết hôm nay là ngày nào. Trong thông báo và bản tin, ngày tháng cụ thể giúp cả người đọc muộn cũng xác định được lịch.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ngu-phap.md": {
+      "before": "87badda4736a47139e968128ac01ae3ae79c27fde991d1d68075f4fca0e3a809",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Ngữ pháp tiếng Việt và các từ loại cơ bản",
+        "Vùng sửa": 7
+      },
+      "after": "4bce052b5979a2b8c528e14732560827d9cb6f047e0c98895336e96ec530cc4d",
+      "delta": [
+        [
+          124,
+          1,
+          [
+            "Một số động từ biểu thị tình cảm hoặc trạng thái như _yêu_, _ghét_ và _nhớ_. Trong câu _Tôi nhớ bạn_, từ _nhớ_ nêu trạng thái, còn _bạn_ cho biết người được nhớ.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Không thể phân loại một từ chỉ bằng cách thử đặt _hãy_ hay _đừng_ trước nó. Ta vẫn nói _Đừng buồn_ để an ủi hoặc _Hãy yêu lấy bản thân_ để khuyên nhủ. Câu cầu khiến có thể dùng để khuyên và động viên chứ không chỉ để ra lệnh.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Động từ và tính từ đều có thể làm vị ngữ trong tiếng Việt. Trong _Lan đọc sách_, từ _đọc_ chỉ hoạt động và có bổ ngữ _sách_. Trong _Lan rất chăm_, từ _chăm_ chỉ đặc điểm và được bổ sung mức độ bằng từ _rất_.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Hãy kết hợp nhiều dấu hiệu khi xác định từ loại. Riêng khả năng đi sau _rất_ chưa đủ để kết luận một từ là tính từ, bởi ta vẫn có thể nói _Tôi rất nhớ bạn_.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Cần phân biệt vị trí của tính từ trong cụm danh từ với vị trí của vị ngữ trong câu. Trong _một ngôi nhà cao_, từ _cao_ bổ sung đặc điểm cho danh từ. Trong _Ngôi nhà này rất cao_, cả cụm _rất cao_ làm vị ngữ.\r\n"
+          ]
+        ],
+        [
+          274,
+          1,
+          [
+            "Hãy xét ví dụ tự đặt sau. _Lá vàng rơi đầy mặt phố. Trên nền trời, đàn chim nhạn bay về phương nam như một dòng chữ đang trôi._ Trong hai câu này, đâu là lời tả trực tiếp và đâu là hình ảnh so sánh?\r\n"
+          ]
+        ],
+        [
+          278,
+          1,
+          [
+            "Lá rơi là một hiện tượng tự nhiên. Chỉ riêng động từ _rơi_ chưa tạo ra phép nhân hóa. Trong câu thứ hai, từ _như_ nối hình dáng đàn chim với dòng chữ. Đây là phép so sánh.\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "Thử thay câu đầu bằng _Mấy chiếc lá vàng rủ nhau xuống phố_. Cụm _rủ nhau_ gán cho lá một cách ứng xử của con người. Lúc này ta mới có căn cứ để nói đến nhân hóa.\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "Xét thêm một ví dụ tự đặt. _Chiều buông như một tấm màn nhung đen. Gió nhẹ thì thầm những lời ru của đêm._ Hai câu cùng tả lúc chiều xuống nhưng gợi hình ảnh và âm thanh bằng hai cách khác nhau.\r\n"
+          ]
+        ],
+        [
+          284,
+          3,
+          [
+            "Hình ảnh chiều buông _như một tấm màn nhung đen_ là so sánh. Cụm _gió nhẹ thì thầm_ lại là nhân hóa vì gió được gán cho cách nói nhỏ của người. Hai biện pháp cùng góp phần gợi sự yên tĩnh lúc trời tối.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "qua-trinh-sang-tac.md": {
+      "before": "846ca689e8a66e2764afff7a6e42af45ec2eeaeadb168c60d3175c290ad656d8",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nghề nhà văn và quá trình sáng tác văn học",
+        "Vùng sửa": 17
+      },
+      "after": "abd8448306478893afd205af16296894a4db0cf682a158af9f5c1fd2257a075d",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tìm hiểu quá trình sáng tác văn học từ lúc quan sát và ghi chép đến khi chọn ngôi kể và sửa bản thảo qua các ví dụ về Nam Cao và Nguyễn Du.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Chẳng hạn, khi đọc _Lão Hạc_, ta biết nhiều việc qua lời ông giáo. Có lúc ông giáo và người đọc cùng hiểu lầm ý định của lão. Thay vì đoán nhà văn muốn từng độc giả cảm thấy gì, hãy xem chi tiết nào đã làm cho nhận định ban đầu của mình thay đổi.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Chẳng hạn, trong _Lão Hạc_, Nam Cao để ông giáo kể lại cả những gì mình chứng kiến lẫn những điều nghe người khác kể. Hãy tách hai nguồn thông tin ấy ra. Ta sẽ thấy kinh nghiệm sống đi vào truyện qua một người kể có hiểu biết giới hạn và có lúc phán đoán sai.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Đọc để học nghề cũng là đọc có đối chiếu. Chẳng hạn, khi đặt _Truyện Kiều_ bên cạnh _Kim Vân Kiều truyện_ của Thanh Tâm Tài Nhân, hãy chọn cùng một biến cố rồi xem mỗi tác phẩm dành bao nhiêu chỗ cho hành động và bao nhiêu chỗ cho tâm trạng.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Một ý tưởng có thể trở lại khi bạn đang làm việc khác. Nếu chợt hình dung ra cảnh mở đầu, hãy ghi vài chữ về nơi chốn, người có mặt và việc đang xảy ra. Khi trở lại bàn viết, bạn sẽ có một cảnh cụ thể để thử thay vì chỉ có tên đề tài.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Có người ghi lại một ý tưởng ngay khi nó xuất hiện. Bạn có thể thử cách này bằng một bài tập nhỏ. Chọn một hình ảnh vừa bắt gặp, ghi điều mình nhìn thấy trước, rồi ghi cảm xúc nó gợi ra. Khi đọc lại, hãy quyết định phần nào đáng giữ cho bản thảo.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Mục tiêu trước mắt là hoàn thành một bản nháp. Muốn thử tác dụng của ngôi kể, hãy chọn cảnh bé Thu nhận cha trong _Chiếc lược ngà_ của Nguyễn Quang Sáng. Viết lại vài câu theo lời bé Thu rồi đối chiếu với cách bác Ba kể chuyện. Đây là bài tập của người đọc, không phải lịch sử hình thành bản thảo.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Khi sửa bản nháp, có thể thay đổi cả thứ tự kể. Thử đưa một thông tin từ cuối truyện lên đầu rồi đọc lại. Nếu biết trước bí mật của nhân vật, người đọc sẽ dõi theo điều gì?\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Trong _Lão Hạc_, chẳng hạn, Binh Tư biết lão xin bả chó nhưng không biết lão định dùng nó vào việc gì. Nếu kể ngay mục đích của lão, người đọc sẽ không còn trải qua lúc hoang mang cùng ông giáo.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Nam Cao từng dạy học. Trong _Sống mòn_, đời sống ở một trường tư là hoàn cảnh để nhân vật Thứ bộc lộ những mâu thuẫn giữa hoài bão và chuyện cơm áo. Biết đôi nét về nghề nghiệp của nhà văn giúp người đọc nhận ra chất liệu quen thuộc, nhưng không thể vì thế mà đồng nhất Thứ với Nam Cao.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Ở _Lão Hạc_, hãy chú ý đến lúc ông giáo nghe Binh Tư kể chuyện lão xin bả chó. Ông giáo thất vọng vì tưởng người hàng xóm mà mình kính trọng đã đổi tính. Phải đến khi chứng kiến cái chết của lão, ông mới hiểu khác đi.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Chỗ đáng học ở đây là cách phân phối thông tin. Nam Cao để người kể thay đổi nhận định ngay trước mắt người đọc. Sự thay đổi ấy buộc ta xem lại chính cách mình đánh giá một người qua lời kể của người khác.\r\n"
+          ]
+        ],
+        [
+          156,
+          3,
+          [
+            "Khi sửa truyện, bạn có thể ghi bên cạnh mỗi cảnh hai điều. Nhân vật biết gì vào lúc này? Người đọc biết nhiều hơn hay ít hơn nhân vật?\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Có thể tìm hiểu công việc sáng tạo của Nguyễn Du qua những điểm khác biệt giữa văn bản nguồn và _Truyện Kiều_. Muốn biết tác giả đã viết trong bao lâu hoặc sửa qua bao nhiêu bản, lại cần những tư liệu khác như bản thảo và ghi chép đương thời.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Nguyễn Du dựa vào cốt truyện của _Kim Vân Kiều truyện_ do Thanh Tâm Tài Nhân viết bằng văn xuôi chữ Hán để sáng tác một truyện thơ Nôm. Việc chuyển sang lục bát làm thay đổi cả cách kể chuyện lẫn cách diễn tả lời nhân vật.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Khi phân tích đoạn Kiều ở lầu Ngưng Bích, hãy thử đọc liền những câu mở bằng _buồn trông_. Mỗi lần cụm từ trở lại, tầm nhìn và âm thanh quanh Kiều lại thay đổi. Đọc theo cách ấy, ta có thể chỉ ra hiệu quả của việc tổ chức lời thơ ngay trên văn bản.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Có thể bắt đầu từ một câu hỏi về _Vội vàng_ của Xuân Diệu. Cảm giác vội vã được tạo ra ở những chỗ nào? Bốn dòng đầu có độ dài bằng nhau. Ở đoạn cuối, một dòng chỉ có ba tiếng lại đứng trước những dòng dài nối tiếp.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Thử chép các động từ ở hai đoạn thành hai cột. Lúc đầu, người nói muốn ngăn nắng và gió làm phai màu, bay hương. Về sau, người nói lại muốn đón nhận mọi vẻ đẹp cùng một lúc.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "So sánh hai cột, ta thấy nỗi lo về thời gian đã đổi cách biểu hiện. Cảm xúc không chỉ nằm ở những lời tự bạch mà còn ở cách nhà thơ chọn động từ và thay đổi nhịp câu.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Với Chế Lan Viên, hãy thử lập một bảng [hình ảnh thơ](https://nhavan.vn/bai-viet/hinh-anh-tho) từ tập _Điêu tàn_ xuất bản năm 1937. Chọn những hình ảnh gợi tháp Chàm và phế tích rồi ghi lại cảnh vật hiện ra bên cạnh chúng.\r\n"
+          ]
+        ],
+        [
+          190,
+          5,
+          [
+            "Điều gì trong cảnh có thể quan sát được ngoài đời? Điều gì chỉ hiện ra trong tưởng tượng của người nói? Phân biệt hai lớp ấy giúp ta hiểu vì sao cùng một cảnh tháp cũ lại có thể gợi cả một thế giới đã mất.\r\n"
+          ]
+        ],
+        [
+          278,
+          1,
+          [
+            "Khi đọc _Truyện Kiều_, ta có thể quan sát cách Nguyễn Du tổ chức một đoạn thơ. Không thể từ độ trau chuốt của câu chữ mà suy ra số năm ông dành để hoàn thành tác phẩm. Với bản thảo của chính mình, bạn có thể lưu từng bản có ghi ngày và so sánh xem lần sửa nào thực sự giúp câu chuyện rõ hơn.\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "Không vội vàng còn có nghĩa là biết đợi khi một trải nghiệm riêng chưa đủ rõ để viết. Thử ghi lại một kỷ niệm ngay trong ngày rồi đọc lại sau một thời gian. Chi tiết nào còn khiến bạn băn khoăn? Đó có thể là chỗ để bắt đầu viết lại.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài, ngắt đoạn"
+    },
+    "than-phan-dan-ong.md": {
+      "before": "af7fa6d4101a62788ca4ca2032413604a933ae62a8a6737f439e476fa7cfb135",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Hình tượng người đàn ông trong văn học Việt",
+        "Vùng sửa": 4
+      },
+      "after": "3c0696d67490ff90137581be631626b437c98e85697981fd87c9d16f39b49cd2",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Hình tượng người đàn ông trong văn học Việt\r\n",
+            "description: Từ lão Hạc đến Việt và ông Thuấn, văn học Việt Nam đặt người đàn ông trước những lựa chọn về gia đình, trách nhiệm và chiến tranh.\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Từ lão Hạc đến Việt và ông Thuấn, văn học Việt Nam đặt người đàn ông trước những lựa chọn về gia đình, trách nhiệm và chiến tranh._\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Lão Hạc lại tìm cách giữ mảnh vườn cho con ngay cả khi bản thân đã lâm vào cảnh đói. Trước khi chết, lão nhờ ông giáo trông nom vườn và gửi tiền để lo ma chay. Đặt hai việc ấy cạnh nhau, ta thấy lão vừa lo cho con vừa sợ trở thành gánh nặng của hàng xóm.\r\n"
+          ]
+        ],
+        [
+          273,
+          1,
+          [
+            "Tnú trong truyện ngắn _Rừng xà nu_ của Nguyễn Trung Thành và Việt trong _Những đứa con trong gia đình_ của Nguyễn Thi đều cầm súng, nhưng câu chuyện về họ được kể theo hai cách. Cụ Mết kể cho dân làng nghe cuộc đời Tnú. Còn trong truyện của Nguyễn Thi, nhiều việc trong gia đình hiện về qua những lần Việt tỉnh lại giữa chiến trường.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "than-phan-phu-nu.md": {
+      "before": "5c184136d9328b5b01ff4fbe9f35bc53e2c05b718b42ad569d1604f96cde3904",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Thân phận người phụ nữ trong văn học Việt Nam",
+        "Vùng sửa": 6
+      },
+      "after": "f222e6565443a75ccf85ed5312d2424670092cd587ba4cef981125de4b6647cf",
+      "delta": [
+        [
+          93,
+          1,
+          [
+            "Trong [Truyện Kiều](https://nhavan.vn/bai-viet/tiep-nhan-van-hoc) của Nguyễn Du, còn có tên là _Đoạn trường tân thanh_, hai chữ tài và mệnh được đặt ở thế đối nghịch ngay từ đầu. Tài đàn đem lại cho Kiều niềm vui trong buổi gặp Kim Trọng, nhưng cũng có lúc nàng bị ép đàn cho người khác nghe. Cùng một tài năng, ý nghĩa của nó thay đổi theo việc Kiều có được tự lựa chọn hay không.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Một cảnh ngộ khác là nỗi chờ đợi của người vợ có chồng ra trận. Đặng Trần Côn viết _Chinh phụ ngâm_ bằng chữ Hán. Trong bản diễn Nôm phổ biến, người chinh phụ hết đi ngoài hiên lại buông rèm rồi cuốn rèm. Những động tác lặp lại khiến người đọc cảm thấy một ngày chờ tin kéo dài đến thế nào.\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Trong _Chuyện người con gái Nam Xương_ thuộc _Truyền kỳ mạn lục_ của Nguyễn Dữ, Vũ Nương chăm mẹ chồng và nuôi con khi Trương Sinh đi lính. Nàng chỉ bóng mình trên vách để dỗ con. Đứa trẻ nhớ lời mẹ và kể lại theo cách hiểu của nó. Chính điều từng giúp đứa trẻ khuây khỏa khi vắng cha lại khiến người mẹ bị nghi oan.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Loan trong _Đoạn tuyệt_ và Nhung trong _Lạnh lùng_ là hai nhân vật của Nhất Linh. Mai trong _Nửa chừng xuân_ là nhân vật của Khái Hưng. Cả ba đều phải lựa chọn trước những đòi hỏi của gia đình và dư luận, nhưng mỗi người gặp một trở lực riêng.\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "Trong thơ Tố Hữu, có thể đọc _Mẹ Tơm_ và _Mẹ Suốt_ để thấy những công việc khác nhau của người phụ nữ trong chiến tranh. Trong truyện ngắn _Mảnh trăng cuối rừng_ của Nguyễn Minh Châu, Nguyệt hiện lên qua lời kể của người lái xe tên Lãm. Truyện ký _Người mẹ cầm súng_ của Nguyễn Thi lại kể về cuộc đời của chị Nguyễn Thị Út, thường gọi là Út Tịch.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Trong _Bến không chồng_, Dương Hướng đặt câu chuyện của Hạnh và Nghĩa ở làng Đông. Hai người muốn đến với nhau bất chấp mối thù giữa hai dòng họ. Khi chiến tranh đi qua, áp lực phải có con nối dõi tiếp tục đè nặng lên cuộc hôn nhân của họ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "thanh-ngu-sau-sac.md": {
+      "before": "1769d43390e1961d760f8eaf0504b04a723a581351e2e7d59a00ccbf162dda25",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "6 thành ngữ và cách hiểu qua văn hóa",
+        "Vùng sửa": 3
+      },
+      "after": "8cafbf91b2fc31d0c6fb5c271731ece2c1fa57eeb889f78d04d9ce269ec1e8be",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: 6 thành ngữ và cách hiểu qua văn hóa\r\n",
+            "description: Những cách nói trong đời sống ở nhiều quốc gia cho thấy vì sao cần xét hoàn cảnh giao tiếp khi dịch một thành ngữ.\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "_Những cách nói trong đời sống ở nhiều quốc gia cho thấy vì sao cần xét hoàn cảnh giao tiếp khi dịch một thành ngữ._\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Một [câu hỏi](https://nhavan.vn/bai-viet/song-cung-cau-hoi) cần đặt ra khi dịch lời chúc này là người nghe sẽ hiểu nó như thế nào. Một bản dịch sát nghĩa có thể giữ được hình ảnh bộ râu mà vẫn chưa cho biết câu ấy thường được nói với ai và trong dịp nào.\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "Cần phân biệt nghĩa của lời chúc với giả thuyết về [lịch sử](https://nhavan.vn/bai-viet/dau-vi-tinh-yeu) của nó. Việc bắt gặp một bộ râu trên tranh chân dung Thành Cát Tư Hãn chưa đủ để kết luận câu chúc bắt nguồn từ vị vua này. Cũng không thể dựa vào riêng câu ấy để suy ra quan niệm của mọi người Mông Cổ về nam tính.\r\n"
+          ]
+        ],
+        [
+          157,
+          13,
+          [
+            "Có thể thử đặt hai cách dịch cạnh nhau. Một cách giữ hình ảnh bộ râu để người đọc thấy điều lạ trong lời chúc. Cách kia chỉ chuyển chức năng giao tiếp sang một lời chúc sức khỏe. Cách thứ hai dễ hiểu hơn nhưng đánh mất nét hài hước mà hình ảnh ban đầu có thể gợi ra.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài, ngắt đoạn"
+    },
+    "trao-doi-von-tu.md": {
+      "before": "3ed133c93215217797db48b410e6870c744dba3e3f8124d3244ec76e6a396a83",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách trau dồi vốn từ tiếng Việt qua ngữ cảnh",
+        "Vùng sửa": 1
+      },
+      "after": "539d3ae5ef5a4d01b5cd8b1767a3648640d64719958c3dcfb3f05d4aeef7a186",
+      "delta": [
+        [
+          27,
+          1,
+          [
+            "Trong mệnh đề 5.6 của _Tractatus Logico-Philosophicus_, Ludwig Wittgenstein đặt giới hạn ngôn ngữ của mình trong quan hệ với giới hạn thế giới của mình. Với người tập viết, có thể bắt đầu từ một câu hỏi hẹp hơn. Khi chỉ có từ _nhìn_, bạn làm thế nào để phân biệt một cái liếc vội với ánh mắt chăm chú?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tu-dien-van-chuong.md": {
+      "before": "373de18ca88af172cfdd7deeedc8a8b8e059a3146a7b5e7e7acb3b60eede7662",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Từ điển thuật ngữ văn học và tự sự học",
+        "Vùng sửa": 9
+      },
+      "after": "d609da5ccb364801063f9c42aca0b2b48e431c8fef4d7cc54e961b9af5a517be",
+      "delta": [
+        [
+          57,
+          1,
+          [
+            "– Du ký ghi lại một hành trình qua những nơi người viết đã đến. _Thượng kinh ký sự_ của Hải Thượng Lãn Ông Lê Hữu Trác kể chuyến ra kinh đô chữa bệnh. Những ghi chép về đường đi, cảnh vật và sinh hoạt trong phủ chúa cho thấy một chuyến đi có thể đem lại chất liệu cho cả văn chương và sử học.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "– Nhật ký ghi lại sự việc và suy nghĩ theo thời gian. _Nhật ký Đặng Thùy Trâm_ được xuất bản năm 2005, nhiều năm sau khi những trang viết ra đời. _Nhật ký trong tù_ của Hồ Chí Minh là nhật ký bằng thơ chữ Hán, viết trong thời gian bị giam ở Quảng Tây từ năm 1942 đến năm 1943. Năm viết và năm in sách là hai thông tin khác nhau.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Có thể đọc _Tạp văn Nguyễn Ngọc Tư_ bên cạnh tập truyện _Cánh đồng bất tận_ của cùng tác giả. Cả hai đều gợi đời sống Nam Bộ. Để phân biệt thể loại, hãy xem điều gì nối các đoạn văn với nhau, những biến cố trong đời nhân vật hay dòng liên tưởng của người viết.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "– Siêu hư cấu là cách một tác phẩm hư cấu khiến người đọc chú ý đến việc câu chuyện đang được viết, kể hoặc đọc như thế nào. Chẳng hạn, trong phần hai của _Don Quixote_, một số nhân vật đã biết những chuyến phiêu lưu được in trong phần một. Thủ pháp này xuất hiện từ trước văn học hậu hiện đại.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "– Phê bình văn học là hoạt động phân tích, diễn giải và đánh giá tác phẩm hoặc hiện tượng văn học. Trong _Thi nhân Việt Nam_ của Hoài Thanh và Hoài Chân, có thể đọc lời bình cùng với những bài thơ được chọn để xem nhận xét về phong cách một nhà thơ dựa vào đâu.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "– Kể trước và báo trước là hai cách xử lý thời gian cần phân biệt. Với _prolepsis_, người kể chuyển đến một sự việc xảy ra sau thời điểm đang kể. Với _foreshadowing_, một chi tiết gợi khả năng có biến cố về sau mà chưa kể biến cố ấy. Lời dự cảm về số phận Kiều có thể được đọc như một dấu hiệu báo trước.\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "– Nhân vật chức năng được nhận diện qua công việc mà nhân vật đảm nhiệm trong diễn biến truyện. Trong _Hình thái học truyện cổ tích_, Vladimir Propp phân biệt 31 chức năng với bảy phạm vi hành động. Một nhân vật có thể đảm nhiệm nhiều chức năng. Khái niệm _nhân vật phẳng_ lại liên quan đến mức độ phức tạp trong cách xây dựng tính cách.\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "– Biểu tượng nghệ thuật là hình ảnh cụ thể gợi thêm những ý nghĩa vượt ra ngoài sự vật được tả. Trong _Thuyền và biển_ của Xuân Quỳnh, thuyền có thể rời bến và biển có thể nổi sóng. Đến khi lời thơ chuyển sang em và anh, người đọc nhận ra trong những chuyển động ấy cả tâm trạng của đôi lứa lúc gần gũi và khi xa cách.\r\n"
+          ]
+        ],
+        [
+          449,
+          1,
+          [
+            "– Diễn từ là bài nói được chuẩn bị cho một dịp cụ thể. Khi đọc các [diễn từ Nobel Văn học](https://nhavan.vn/bai-viet/dien-tu-van-hoc), cần phân biệt tác giả với người trình bày. Năm 2007, Nicholas Pearson đọc diễn từ thay Doris Lessing. Diễn từ của Harold Pinter năm 2005 được ghi hình trước rồi trình chiếu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "tu-duy-viet-van.md": {
+      "before": "dd54166330723fe8f6fe8859feaf2bc69e4b938eca42ece06f1e7285ee6f7dda",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách lập dàn ý bài viết với 3 mô hình tư duy",
+        "Vùng sửa": 1
+      },
+      "after": "3815b87fd98f33bc33790c0a55297b092d2478bb241115d10517a57b979a2563",
+      "delta": [
+        [
+          105,
+          1,
+          [
+            "Hãy thử dành mười phút ghi các ý thô mà chưa cần sắp xếp. Đây là thời lượng gợi ý cho một bài tập. Nếu đề tài đòi hỏi thêm tài liệu, hãy đánh dấu những chỗ chưa có căn cứ thay vì cố điền cho đủ.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Khi đọc lại, thử viết câu hỏi chính ở đầu trang. Ý nào giúp trả lời câu hỏi ấy thì giữ lại. Ý nào chỉ mở sang một vấn đề khác thì chuyển vào phần ghi chú.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tu-su.md": {
+      "before": "7d1a281f7d074722aa0dd26083579d6a285494140e192d7d657f536b85f0a2b4",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tự sự là gì và cách chọn ngôi kể",
+        "Vùng sửa": 3
+      },
+      "after": "127c9a29f9298ecab24de3828a96ebb76b1f5eeda2ec5d7a74041faa3a81e97e",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: Tự sự là gì và cách chọn ngôi kể\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Bài văn mở đầu bằng sự tương phản giữa những chuyến đi ít đọng lại trong trí nhớ và chuyến đi khiến người kể thay đổi. Đến cuối bài, việc ngồi im trên đường về cho thấy người kể đang nghĩ lại về những điều vừa chứng kiến.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Hình ảnh ruộng bậc thang trải dài như những bức tranh khổng lồ là một phép so sánh. Muốn phân tích sự thay đổi của người kể, hãy đặt niềm vui của lũ trẻ khi nhận bút vở cạnh cảm giác xấu hổ của người từng bỏ đi những đồ dùng còn tốt.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Điểm đáng chú ý là sự thay đổi từ lời tự trách sang hành động cụ thể. Sau cuộc trò chuyện với cô giáo, người kể tập đọc kỹ, viết hằng ngày và gửi bài để được góp ý. Những việc làm ấy cho thấy nhân vật đã hiểu khác đi về tài năng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, thân bài"
+    },
+    "tuc-ngu.md": {
+      "before": "85a676666e53159ab074f2abcba1ce6e0e9eb378a639b3cbd1d96825d4c32d24",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tục ngữ là gì và cách nhận biết",
+        "Vùng sửa": 18
+      },
+      "after": "1aa505133187ebf7ae24b3655773e5463ca692d924d418f5b3b45d5619527027",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Tục ngữ là gì và cách nhận biết\r\n",
+            "description: Tìm hiểu cách tục ngữ đúc kết kinh nghiệm qua vần, nhịp và các vế đối nhau, cùng cách Nguyễn Trãi vận dụng tục ngữ trong thơ.\r\n"
+          ]
+        ],
+        [
+          12,
+          1,
+          [
+            "_Tìm hiểu cách tục ngữ đúc kết kinh nghiệm qua vần, nhịp và các vế đối nhau, cùng cách Nguyễn Trãi vận dụng tục ngữ trong thơ._\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Nhịp điệu của tục ngữ có thể xuất hiện giữa những vế có số âm tiết không đều nhau. như: _Cơm treo, mèo nhịn đói,_ _Ăn xôi chúa, ngọng miệng,_ _Xấu như ma, vinh hoa cũng đẹp,_ _Tết phô ra, xấu xa đậy lại,_ _Được ích, khúc khích ngồi cười,_ _Bắc cầu mà nói, ai bắc cầu mà lội…_ Song trong đa số các trường hợp, nhịp điệu của tục ngữ xuất hiện giữa các vé có số âm tiết đều nhau: _Người sống, đống vàng,_ _Hay thì khen, hèn thì chê,_ _Đói cho sạch, rách cho thơm,_ _Người đẹp vì lụa, lúa tốt về phân,_ _Thóc lúa về nhà, lợn gà ra chợ,_ _Muốn chắc ở nhà gạch, muốn sạch quét chổi cùn_ _Lạc đường nắm đuôi chó. lạc ngõ nắm đuôi trâu,_ _Chết trước được mồ được mả, chết sau nằm ngả nằm nghiêng,_ _Gái chưa chồng hay đi chợ, trai chưa vợ hay đứng đường,_ _Giàu trong làng trái duyên khôn ép, khó nước người phải kiệp cũng theo,_ _Đàn bà không biết nuôi heo đàn bà nhác, [đàn ông](https://nhavan.vn/bai-viet/chua-hieu-phu-nu) không biết nuộc lạt đàn ông hư._\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Khi hai vế dài hơn, mỗi vế lại có thể chia thành những nhịp nhỏ. Chẳng hạn, trong _Gần mực thì đen, gần đèn thì rạng_, mỗi vế có bốn tiếng và có thể ngắt sau tiếng thứ hai. Hai tiếng _gần_ cùng đứng ở đầu vế giúp người nghe nhận ra cấu trúc song song.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Muốn biết một câu có gần với nhịp lục bát hay không, cần đếm tiếng và kiểm tra cả vần. Hai vế có sáu và tám tiếng mới chỉ cho biết độ dài. Còn phải xem tiếng cuối vế sáu bắt vần với tiếng nào của vế tám.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Khi xét nhịp điệu, cần phân biệt âm vực với cách chia thanh bằng và thanh trắc trong thơ tiếng Việt. Thanh ngang và thanh huyền thuộc nhóm bằng. Thanh sắc, hỏi, ngã và nặng thuộc nhóm trắc. Trong câu _Gần mực thì đen, gần đèn thì rạng_, tiếng _đen_ mang thanh bằng, còn tiếng _rạng_ mang thanh trắc.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Có thể nhận ra thế cân đối ngay trong cách sắp xếp các tiếng. Chẳng hạn, trong _Mẹ tròn con vuông_, hai tiếng _mẹ_ và _con_ đứng ở đầu hai nhịp. Hai tiếng _tròn_ và _vuông_ đứng ở cuối. Trong _Hay thì khen, hèn thì chê_, hai tiếng _khen_ và _chê_ cũng được đặt vào những vị trí tương ứng.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Trong _Đi hỏi già, về nhà hỏi trẻ_, hai động từ _đi_ và _về_ mở ra hai hoàn cảnh. Hai tiếng _già_ và _trẻ_ lại đặt hai đối tượng cần hỏi ở cuối mỗi vế. Cách đặt từ vào những vị trí tương ứng tạo thế cân đối dù số tiếng hai vế không bằng nhau.\r\n"
+          ]
+        ],
+        [
+          106,
+          23,
+          [
+            "## Yếu tố vần trong tục ngữ\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Vần có thể nối hai vế với nhau. Trong _Đàn ông cắm chà, đàn bà làm tổ_, tiếng _chà_ ở cuối vế trước bắt vần với tiếng _bà_ trong vế sau. Cũng có khi vần nằm ngay trong một vế, như _bói_ và _nói_ trong _Thầy bói nói dựa_.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Nếu hai tiếng bắt vần đứng sát nhau như _khen_ và _hèn_ trong _Hay thì khen, hèn thì chê_, ta có vần liền. Nếu giữa hai tiếng có một hay nhiều tiếng khác, ta có vần cách. Trong _Gió thổi là chổi trời_, tiếng _là_ đứng giữa _thổi_ và _chổi_.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Cũng có thể xét vị trí của vần trong từng vế. Trong _Thuận vợ thuận chồng, tát bể Đông cũng cạn_, tiếng _chồng_ ở cuối vế đầu bắt vần với tiếng _Đông_ ở giữa vế sau. Đây là một ví dụ về vần lưng.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Ngay trong tục ngữ, cũng thấy có nhiều câu ở dạng câu thơ lục bát hoặc song thất với lối gieo vần như vậy. Cho nên, rất có cơ sở, khi ta nói rằng, cũng như yếu tố nhịp điệu, yếu tố vần trong tục ngữ đã báo hiệu cho sự xuất hiện của các thể văn vần dân tộc, đặc biệt là thể lục bát và song thất lục bát.\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "Song dù sao thì tục ngữ vẫn chủ yếu là lời nói chứ không phải là lời thơ, nên trước hết cần phải xem sự phong phú của vần điệu trong tục ngữ như là một đặc điểm của lối nói dân tộc, lối nói mà nhân dân ta vẫn gọi là lối nói uần uè.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Thử thay _chổi_ bằng _cây quét_ trong _Gió thổi là chổi trời_. Hình ảnh quét dọn vẫn còn, nhưng vần nối _thổi_ với _chổi_ biến mất và câu dài thêm một tiếng. Đọc hai cách nói thành tiếng, ta dễ nhận ra vần và nhịp cùng góp phần làm nên sức gợi của câu tục ngữ.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Lối nói như vậy gọi là lối nói ẩn dụ. Nếu ở lối nói tỉ dụ, phạm vi đối tượng nhận thức mà câu tục ngữ nói tới chỉ hạn chế ở chính đối tượng nhận thức mà nó đã nói rõ ra, thì ở lối nói ẩn dụ, phạm vi đối tượng nhận thức mà câu tục ngữ ám chỉ lại rất rộng, vì một lẽ rất đơn giản là bản thân câu tục ngữ đó khi chưa được áp dụng vào một trường hợp cụ thể nào của cuộc sống, thì không hề nói rõ ra đối tượng nhận thức đó cụ thể là đối tượng nhận thức nào.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "## Tục ngữ trong thơ ca\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "Khi đi vào thơ, tục ngữ có thể đổi chữ, đổi nhịp mà vẫn giữ được lối lập luận quen thuộc. Muốn xác định chỗ tác giả vận dụng tục ngữ, cần đặt câu thơ bên cạnh câu nói dân gian và chỉ ra cả phần giống lẫn phần khác.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Trong _Trần tình_ bài 4 của Nguyễn Trãi, hình ảnh nước ở bầu gợi lại vế đầu của câu _Ở bầu thì tròn, ở ống thì dài_. Trong _Bảo kính cảnh giới_ bài 21, hình ảnh chiếc bầu trở lại ngay đầu bài. Cuối bài, hai hình ảnh mực và đèn đưa người đọc về với lời răn _Gần mực thì đen, gần đèn thì rạng_.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Ở giữa bài 21, Nguyễn Trãi đặt chuyện chơi cùng người dại bên cạnh chuyện kết bạn với người khôn. Hai dòng có kết cấu tương ứng, vì thế lời khuyên về cách chọn bạn cũng dễ nhớ như một câu tục ngữ.\r\n"
+          ]
+        ],
+        [
+          244,
+          23,
+          [
+            "Khi tìm cách vận dụng lời ăn tiếng nói dân gian trong [Truyện Kiều](https://nhavan.vn/bai-viet/tiep-nhan-van-hoc) của Nguyễn Du, hãy chú ý thêm người đang nói. Cùng một lời khuyên, ý nghĩa có thể thay đổi tùy vào việc người nói thật lòng muốn giúp hay đang tìm cách thuyết phục người khác làm theo ý mình.\r\n"
+          ]
+        ],
+        [
+          270,
+          3,
+          [
+            "Trong báo cáo chính trị tại Đại hội đại biểu toàn quốc lần thứ hai của Đảng vào tháng 2 năm 1951, Hồ Chí Minh nhắc đến cách ví cuộc kháng chiến của [Việt Nam](https://nhavan.vn/bai-viet/di-san-trung-hoa) với cảnh _châu chấu đá voi_. Hình ảnh ấy gợi sự chênh lệch lực lượng lúc đầu.\r\n"
+          ]
+        ],
+        [
+          276,
+          7,
+          [
+            "Điều đáng chú ý là cách người nói kể tiếp câu chuyện. Con châu chấu nhỏ bé vẫn đối diện với con voi, nhưng kết cục được hình dung khác đi. Hai từ _nay_ và _mai_ chuyển sự chú ý từ tương quan lực lượng trước mắt sang khả năng thay đổi về sau.\r\n"
+          ]
+        ],
+        [
+          288,
+          7,
+          [
+            "Trong _Bảo kính cảnh giới_ bài 21, Nguyễn Trãi không chỉ mượn hình ảnh quen thuộc ở hai đầu bài. Ông còn dùng lối đối giữa dại và khôn, giữa điều xấu và điều tốt để triển khai [tư tưởng](https://nhavan.vn/bai-viet/nghi-ngo-nhan-thuc) về ảnh hưởng của môi trường sống. Ở đây, nhà thơ học từ tục ngữ cả cách nghĩ lẫn cách tổ chức lời nói.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "van-hoc-co-dai.md": {
+      "before": "ef777644bb8d7fa5c24dae7983d17fde683bca461c84198ee3a2c0acd39519e7",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Văn học cổ đại Việt Nam và thời Bắc thuộc",
+        "Vùng sửa": 2
+      },
+      "after": "8c08239061b702618dbfee38c41842f8e3a2c93bcb50398bd76a070ce356ee8c",
+      "delta": [
+        [
+          307,
+          1,
+          [
+            "Một văn bản thường được nhắc đến khi khảo sát Phật giáo thời Giao Châu là _Lý hoặc luận_, tương truyền của Mâu Tử. Tác phẩm được viết bằng chữ Hán theo lối hỏi đáp. Người hỏi nêu những điều có vẻ khó dung hòa giữa việc theo Phật với các quan niệm quen thuộc của nhà Nho. Người đáp lại dùng chính những điển tích mà người hỏi coi trọng để lập luận.\r\n"
+          ]
+        ],
+        [
+          309,
+          1,
+          [
+            "Cần phân biệt thời đại được kể trong lời tựa với thời điểm văn bản có hình thức như ta đọc ngày nay. Niên đại và tác quyền của _Lý hoặc luận_ còn được bàn luận. Giá trị của văn bản đối với người học văn nằm ngay ở cách tổ chức cuộc đối thoại giữa những hệ tư tưởng khác nhau.\r\n"
+          ]
+        ],
+        [
+          405,
+          1,
+          [
+            "Khi đối chiếu với _Nam quốc sơn hà_, cần lưu ý rằng những truyền thuyết về bài thơ gắn với thời kỳ đất nước đã giành lại quyền tự chủ. Bài thơ thường được nhắc đến cùng phòng tuyến Như Nguyệt trong cuộc kháng chiến chống Tống thời Lý. Mối liên hệ ấy không đủ để xác định chắc chắn tác giả hoặc xếp bài thơ vào văn học thời Bắc thuộc.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "van-hoc-nhan-hoc.md": {
+      "before": "96b330bf169e52bbb7641eaec1f4326e35e5a88fae61ace1f8f202eddc2037a6",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Hình tượng con người trong văn học Việt Nam",
+        "Vùng sửa": 3
+      },
+      "after": "b5d6fba1d917404235cf9ef431a535bf5f8deafd9cf95cc3f8e358765aa6c82a",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tìm hiểu hình tượng con người trong văn học Việt Nam qua mối quan hệ giữa đời sống cộng đồng, ý thức cá nhân và lựa chọn của nhân vật.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Chí Phèo và lão Hạc đều tự kết liễu đời mình, nhưng hoàn cảnh và động cơ khác nhau. Chí đến nhà Bá Kiến sau khi bị Thị Nở từ chối. Lão Hạc đã gửi ông giáo tiền lo ma chay và nhờ trông nom mảnh vườn cho con trước khi tìm đến cái chết. Hai kết thúc ấy đòi hỏi hai cách lý giải về tình thế của người nông dân.\r\n"
+          ]
+        ],
+        [
+          262,
+          1,
+          [
+            "Cảm hứng sử thi không loại trừ những chi tiết rất riêng của từng người lính. Trong _Những đứa con trong gia đình_ của Nguyễn Thi, Việt bị thương và lạc đồng đội. Những lúc tỉnh lại, anh nhớ má, nhớ chị Chiến và cả những lần hai chị em tranh phần với nhau. Chính những ký ức gia đình giúp người đọc hiểu điều gì đã đưa Việt ra trận.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài"
+    },
+    "van-hoc-van-hoa.md": {
+      "before": "951f2730acb2d97449200988fdad419b8a1d63be6bd56b807ef09e2afa8108be",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Bản sắc văn hóa dân tộc trong văn học Việt Nam",
+        "Vùng sửa": 2
+      },
+      "after": "45a3117e838e27663ed00b4e95eb585a6b63e83a03adaaed0df37d72ff35cce4",
+      "delta": [
+        [
+          229,
+          1,
+          [
+            "Trong _Chinh phụ ngâm_ của Đặng Trần Côn, người vợ chờ chồng có dịp bộc bạch nỗi cô đơn và khát vọng đoàn tụ. Trong _Chuyện người con gái Nam Xương_ của Nguyễn Dữ, Vũ Nương lại phải thanh minh trước lời buộc tội của chồng. Cùng viết về cảnh vợ chồng xa cách, hai tác phẩm đặt ra những câu hỏi khác nhau về hạnh phúc và quyền được lắng nghe của người phụ nữ.\r\n"
+          ]
+        ],
+        [
+          333,
+          1,
+          [
+            "Trong bài _Một thời đại trong thi ca_ mở đầu phần khảo luận về Thơ mới của _Thi nhân Việt Nam_, Hoài Thanh dùng sự đối chiếu giữa chữ _tôi_ và chữ _ta_ để giải thích một chuyển biến trong ý thức cá nhân. Cuốn sách do Hoài Thanh và Hoài Chân biên soạn, xuất bản năm 1942. Cần phân biệt người viết bài khảo luận với hai người cùng đứng tên cuốn sách.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "van-nhan-giai-pham.md": {
+      "before": "057d391d3c1d67c99597ee448a28b2bee2bbf0f55467d46a72b2d325f4b4058f",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nhân Văn Giai Phẩm và bối cảnh năm 1956",
+        "Vùng sửa": 2
+      },
+      "after": "7cd42772c65cef82f4f250a2af353231ec28cbbf865f6bd799cea4a66c3bb8d7",
+      "delta": [
+        [
+          152,
+          1,
+          [
+            "Để tìm hiểu công chúng của _Nhân Văn_, có thể bắt đầu từ những bức thư, ý kiến và bài tranh luận được tòa soạn chọn đăng. Những tư liệu ấy cho biết một số độc giả quan tâm đến vấn đề gì. Muốn xác định số người mua báo, cần có thêm số liệu phát hành của từng kỳ.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Báo _Nhân Văn_ đã phát hành năm số tại Hà Nội trong năm 1956. Báo đình bản vào tháng 12 năm ấy. Khi lập danh mục, cần phân biệt các số báo đã đến tay độc giả với những tài liệu mới được chuẩn bị cho số tiếp theo.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "vi-nghe-thuat.md": {
+      "before": "a330b931be01976c50f77b8282db4801a50e5c3f008b20002e1255a95097bfde",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nghệ thuật vị nghệ thuật là gì",
+        "Vùng sửa": 4
+      },
+      "after": "fb4b40d4f04c9a007e51c8a6022967ac1b2611658c37cf6f1f5c374c025104b2",
+      "delta": [
+        [
+          109,
+          1,
+          [
+            "Từ năm 1935, các bài báo của Hải Triều, Thiếu Sơn, Hoài Thanh và những người cùng tham gia tranh luận đặt ra một câu hỏi cụ thể. Khi đánh giá một tác phẩm, người phê bình nên bắt đầu từ giá trị nghệ thuật hay tác động xã hội của nó? Cách chia thành hai phía giúp theo dõi cuộc tranh luận, nhưng không thể thay cho việc đọc lập luận của từng người.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "_Thi nhân Việt Nam_ của Hoài Thanh và Hoài Chân xuất bản năm 1942. Khi đọc cuốn sách, có thể đặt một bài thơ được tuyển cạnh lời bình để xem người phê bình chú ý đến chữ nào, nhịp nào và từ đó nhận ra nét riêng của nhà thơ ra sao.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Một văn bản gần với thời điểm diễn ra cuộc tranh luận hơn là _Văn chương và hành động_ của Hoài Thanh, Lê Tràng Kiều và Lưu Trọng Lư. Ngay nhan đề đã gợi một vấn đề cần làm rõ. Bảo vệ sự tự do của người viết có đồng nghĩa với việc người ấy đứng ngoài đời sống xã hội hay không?\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Trong _Nỗi buồn chiến tranh_ của Bảo Ninh, những năm tháng chiến đấu trở lại qua ký ức của Kiên. Có khi một âm thanh trong hiện tại đưa nhân vật trở về chiến trường. Trình tự kể vì thế chịu sự chi phối của trí nhớ và cảm xúc, khác với trình tự các trận đánh trong một bản quân sử.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "vi-nhan-sinh.md": {
+      "before": "d47184996315589fb6c181b7b353f2ed41a732f3ef2dd105083b041c573c9c3d",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nghệ thuật vị nhân sinh là gì",
+        "Vùng sửa": 3
+      },
+      "after": "5abdbc651482de58b44b3d1fcc47bfe18d467fb85f80f87303e3dc0ad776ea24",
+      "delta": [
+        [
+          83,
+          1,
+          [
+            "Hải Triều đặt câu hỏi về mối liên hệ giữa nghệ thuật và hoàn cảnh xã hội đã sản sinh ra nó. Theo cách nhìn ấy, muốn đánh giá một tác phẩm, người phê bình cần xem tác phẩm nói đến cuộc sống của ai, đứng về phía ai và có tác động thế nào đối với người đọc.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Đội ngũ tác giả tiên phong như Nam Cao (1915 – 1951), Ngô Tất Tố, Nguyên Hồng (1918 – 1982) và Vũ Trọng Phụng (1912 – 1939) đã biến văn chương thành những bản cáo trạng đanh thép.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Trong truyện ngắn _Giăng sáng_ của Nam Cao, Điền từng muốn tìm đến vẻ đẹp của trăng để quên cảnh túng quẫn. Nhưng chính lúc ấy, anh lại nghe thấy tiếng khổ sở của những người sống quanh mình.\r\n"
+          ]
+        ],
+        [
+          155,
+          3,
+          [
+            "Suy nghĩ về nghệ thuật ở cuối truyện gắn với sự đổi thay trong cách nhìn của Điền. Khi dùng đoạn này làm dẫn chứng, cần chỉ ra người đang suy nghĩ và tình huống khiến nhân vật thay đổi, thay vì tách một câu ra làm lời phát biểu trực tiếp của Nam Cao.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "viet-sach-kiem-tien.md": {
+      "before": "c6fdaf43a9c1478a5fb99a09489cbf1a8537b1693eafe1461bf2c492dbb41e5e",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Viết sách kiếm tiền và cách tính nhuận bút",
+        "Vùng sửa": 4
+      },
+      "after": "535a532ccf32baac554c68dafd5ce97b43f7540ec654628818cb579631931de9",
+      "delta": [
+        [
+          45,
+          1,
+          [
+            "Nhuận bút là khoản tiền tác giả được hưởng khi tác phẩm được sử dụng theo thỏa thuận. Với sách in, trước hết cần xem hợp đồng quy định cách tính nhuận bút ra sao và có điều khoản ứng trước hay không.\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Khoản ứng trước là số tiền tác giả nhận vào những thời điểm hai bên thỏa thuận. Hợp đồng có thể chia khoản này thành nhiều lần, chẳng hạn khi ký, khi nghiệm thu bản thảo và khi sách ra mắt.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Nếu khoản ứng được đối trừ vào nhuận bút, cần so sánh số đã ứng với tiền nhuận bút tích lũy của tác giả, không phải với tổng doanh thu bán sách. Giả sử tác giả đã nhận 10 triệu đồng và đến kỳ đối soát được tính 12 triệu đồng nhuận bút. Nếu không có khoản điều chỉnh khác, số còn phải trả là 2 triệu đồng.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Việc doanh số thấp và việc tác giả không giao bản thảo là hai tình huống khác nhau. Khi xem điều khoản hoàn trả, hãy kiểm tra trường hợp nào làm phát sinh nghĩa vụ và khoản nào được đối trừ.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Để ước tính nhuận bút theo số bản, hãy tìm ba thông tin trong hợp đồng. Đó là tỷ lệ hưởng, giá trị dùng làm căn cứ tính trên mỗi bản và số bản đủ điều kiện thanh toán.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Nếu hợp đồng tính theo bản bán được, số bản in không thể dùng thay cho số bản bán. Nếu tính trên doanh thu thuần, hãy kiểm tra các khoản được khấu trừ trước khi nhân với tỷ lệ hưởng.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Một cuốn sách có thể tiếp tục mang lại nhuận bút qua những lần tái bản. Đó là khoản thu từ việc khai thác tác phẩm theo hợp đồng. Chỉ khi tiền thu được tiếp tục sinh lợi và phần lợi ấy được nhập vào vốn để tính lãi mới có cơ sở nói đến lãi kép.\r\n"
+          ]
+        ],
+        [
+          61,
+          3,
+          [
+            "Khi lập kế hoạch tài chính, hãy tính trước số tiền có thể nhận theo hợp đồng đã ký. Nên lập riêng một phương án cho trường hợp sách được tái bản, thay vì tính khoản thu chưa chắc chắn ấy vào ngân sách hiện tại.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "xay-dung-nhan-vat.md": {
+      "before": "6fd7875a603884bdfd4226bf96fa3e936a92cae4312d62ea1947bb0d7f066cc0",
+      "report": "dot-8/kiem-chung-dot-8.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách xây dựng nhân vật trong tiểu thuyết",
+        "Vùng sửa": 1
+      },
+      "after": "47454d8a3cdcf0735c1766d1e507ea4e2ada5d64fccc95c40f1715b415920888",
+      "delta": [
+        [
+          74,
+          1,
+          [
+            "Trong _Aspects of the Novel_ xuất bản năm 1927, E. M. Forster phân biệt _nhân vật phẳng_ và _nhân vật tròn_. Cách gọi hai chiều và ba chiều là lối minh họa về sau, không phải cặp thuật ngữ ông dùng trong sách.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Nhân vật phẳng thường được tổ chức quanh một ý hoặc một nét tính cách nổi bật. Người đọc dễ nhận ra nhân vật mỗi khi họ xuất hiện. Đây có thể là một lợi thế trong truyện có đông người hoặc trong một tình huống gây cười.\r\n"
+          ]
+        ],
+        [
+          78,
+          3,
+          [
+            "Với nhân vật tròn, Forster đề nghị xem nhân vật có thể khiến người đọc bất ngờ một cách thuyết phục hay không. Một quyết định khác thường có thể làm người đọc ngạc nhiên ở lần đọc đầu nhưng trở nên hợp lý khi nhìn lại các chi tiết trước đó.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    }
+  }
+}

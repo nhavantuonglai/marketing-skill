@@ -1,12 +1,14 @@
 # Tiếp nhận marketing-skill
 
-Mốc `9c7945aab3c5` · 2026-12-29T11:15:01+00:00 · 21 sự kiện. Bản xem tự sinh từ [nhật ký](history/events.jsonl).
+Mốc `d0c5ca949996` · 2026-12-29T12:38:53+00:00 · 26 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: Đã xóa chú thích Python, sửa phép trừ ở validator và khôi phục định dạng bản xem theo readme. Kiểm tra chung đã bao gồm cú pháp Python. → Dùng check trước bàn giao.
+Lần ghi cuối: Khôi phục 31 đợt, 761 bản gốc cho 302 bài. Đã sửa hiển thị tiếng Việt trong mô tả khôi phục đợt 28. Chưa nghiệm thu QA. → Phiên thường tra session resume. 281 bản chờ QA độc lập, 21 bản đã đổi cần đối chiếu. QA chỉ mở lịch sử sau vòng một.
 
-Đã phân loại sơ bộ 1,223 bài; 5 bài có lịch sử xử lý riêng. 1,264 dòng từ khóa theo nguồn.
+Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
-[Quy trình và menu](readme.md) · [SEO](skill-marketing/seo/SKILL.md) · [Cụm](skill-marketing/seo/data/index.md) · [Theo dõi bài](tracking/content.csv)
+[Quy trình và menu](readme.md) · [SEO](skill-marketing/seo/SKILL.md) · [Cụm](skill-marketing/seo/data/index.md) · [Lịch sử bài](history/history.txt)
+
+Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp cũ chỉ để đối chiếu, không thay thế trạng thái bản hiện hành.
 
 ## Đang làm, chờ duyệt và bị chặn
 
@@ -34,6 +36,10 @@ Lần ghi cuối: Đã xóa chú thích Python, sửa phép trừ ở validator 
 
 ## Đã xong gần nhất
 
+– `seo-lich-su-01-31` · Đã xong · Khôi phục 31 đợt, 761 bản gốc cho 302 bài. Đã sửa hiển thị tiếng Việt trong mô tả khôi phục đợt 28. Chưa nghiệm thu QA. → Phiên thường tra session resume. 281 bản chờ QA độc lập, 21 bản đã đổi cần đối chiếu. QA chỉ mở lịch sử sau vòng một.
+
+– `seo-doi-chieu-31` · Đã xong · C1–C10 đã duyệt: v1.2 thay v1.1. Sửa trực tiếp toàn lô, sao lưu tracking theo phiên, lịch sử bài trong history. QA độc lập trước khi xem lịch sử. Chuẩn hóa meta, dấu câu và kiểm chứng ngoài bài. Giữ nguồn bất biến. → Phiên thường tra session resume. Phiên QA mới chốt vòng một trước khi mở lịch sử.
+
 – `marketing-tool-check` · Đã xong · Đã xóa chú thích Python, sửa phép trừ ở validator và khôi phục định dạng bản xem theo readme. Kiểm tra chung đã bao gồm cú pháp Python. → Dùng check trước bàn giao.
 
 – `seo-batch-001-format` · Đã xong · Đối chiếu các thay đổi dấu câu đã có trong bốn nháp và bỏ xuống dòng cuối tệp. → Giữ trạng thái chờ QA của từng bài.
@@ -49,8 +55,6 @@ Lần ghi cuối: Đã xóa chú thích Python, sửa phép trừ ở validator 
 – `seo-google` · Đã xong · Google 29/12/2026: 22 nhóm, 757 truy vấn đã lọc và 507 từ khóa Planner. Semrush MCP tắt. → Cập nhật số liệu trước khi đánh giá hiệu suất mới.
 
 – `seo-skills` · Đã xong · SEO nhavan.vn: chốt v1.1, giữ bản nguồn, bổ sung nghiên cứu từ khóa và kiểm chứng; ưu tiên sửa bài gốc. → Chọn một pha qua SEO/SKILL.md.
-
-– `marketing-flow` · Đã xong · Đóng gói quy trình tiếp nhận, menu, tra cứu và nhật ký chung. → Dùng readme.md và status.md tại cùng phiên bản.
 
 ## Bàn giao theo việc đang mở
 

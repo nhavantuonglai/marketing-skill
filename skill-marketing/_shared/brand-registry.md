@@ -6,7 +6,7 @@ Ngày 2026-12-29 • `locked/verified` theo từng trường đã duyệt A1–E
 |---|---|---|
 | A1 | Khóa tên đầy đủ/ngắn, phương châm, người sáng lập, định danh, năm, tiền thân, mô hình, sứ mệnh, lĩnh vực, độc giả, font như bên dưới | [ĐÃ XÁC MINH: người dùng “A1: Duyệt toàn bộ.”] |
 | B7 | Cho dùng nội bộ, giới thiệu công khai và Person đối với trường phù hợp đã xác minh. B3/B4 ưu tiên tuyệt đối. Không chuyển mọi dữ kiện thành thuộc tính schema, không gán mặc định cho mọi bài. | [ĐÃ XÁC MINH: người dùng “B7: C”] |
-| E1 | Vận hành `skill-marketing/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.1.md`. v1.0 chỉ lưu trữ. | [ĐÃ XÁC MINH: người dùng “tạo tệp v1.1 mới để cập nhật cải tiến, và sẽ sử dụng tệp này làm rule biên tập nội dung”] |
+| E1 cập nhật | Bản vận hành mới nhất đã duyệt `skill-marketing/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.2.md`. Các bản thấp hơn chỉ lưu trữ. Chỉ nâng phiên bản khi có phê duyệt và đồng bộ điều phối, bộ kiểm tra cùng mẫu. | [ĐÃ XÁC MINH: chủ biên 29/12/2026 “cập nhật v1.2: đồng ý, áp dụng thêm rule là luôn lấy bản cập nhật mới nhất để chạy, còn các bản cũ (v1.0, v1.1...) chỉ giữ để lưu trữ”] |
 
 | Trường | Giá trị và phạm vi | Bằng chứng |
 |---|---|---|

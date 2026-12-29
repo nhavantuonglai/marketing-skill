@@ -15,8 +15,8 @@ from uuid import uuid4
 ROOT = Path(__file__).resolve().parent
 SEO = 'skill-marketing/seo'
 DATA = SEO + '/data'
-LOG = 'history/events.jsonl'
-VIEWS = {'status.md', 'tracking/content.csv', DATA + '/index.md'}
+LOG = 'events.jsonl'
+VIEWS = {'status.md', DATA+'/content.csv', DATA + '/index.md','history/history.txt'}
 STATES = {'planned': 'Chưa làm', 'active': 'Đang làm', 'review': 'Chờ duyệt',
           'blocked': 'Bị chặn', 'hold': 'Tạm gác', 'done': 'Đã xong'}
 KINDS = ('skill', 'data', 'brief', 'draft', 'qa', 'report', 'decision', 'workflow', 'task')
@@ -33,7 +33,7 @@ def require(ok, message):
 def managed(name):
     parts = Path(name).parts
     return (bool(parts) and name not in VIEWS and name != LOG
-            and parts[0] not in ('.git', '.seo-cache', '.marketing-local')
+            and parts[0] not in ('.git', '.seo-cache', '.marketing-local','tracking')
             and not any(p in ('..', '__pycache__') or p.startswith('.env') for p in parts)
             and not name.endswith(('.pyc', '.pyo', '.tmp')))
 
@@ -49,7 +49,7 @@ def local(name):
 
 def digest(name):
     raw = (ROOT / name).read_bytes()
-    if Path(name).suffix in {'.md', '.csv', '.py', '.json', '.jsonc', '.txt'} and not name.endswith('source-promt-seo.txt'):
+    if name in ('.editorconfig','.gitignore','.gitattributes') or (Path(name).suffix in {'.md', '.csv', '.py', '.json', '.jsonc', '.txt'} and not name.endswith('source-promt-seo.txt')):
         raw = raw.replace(b'\r\n', b'\n')
     return hashlib.sha256(raw).hexdigest()
 
@@ -93,6 +93,11 @@ def differences(rows):
             else:
                 tracked[name] = value
     current = {n: digest(n) for n in files()}
+    prompt=SEO+'/references/source-promt-seo.txt'
+    if current.get(prompt)=='f0b55ea3bd9daa61b6b255baa1f3d7fe2d5a338e26a13320c6c5ecb5c83a4138' and tracked.get(prompt)=='7439a9665600395ae593e31e1b619844a79312852ce10d907bc807a422f7cd6d':
+        print('Lưu ý: prompt lưu trữ checkout LF, đã kiểm đúng bản CRLF theo SHA-256. Không sửa nguồn.')
+        require(hashlib.sha256((ROOT/prompt).read_bytes().replace(b'\n',b'\r\n')).hexdigest()==tracked[prompt], 'Sai nguồn')
+        current[prompt]=tracked[prompt]
     return sorted(n for n in current.keys() | tracked.keys() if current.get(n) != tracked.get(n))
 
 
@@ -203,10 +208,11 @@ def render(rows):
     status = ['# Tiếp nhận marketing-skill', '',
               f"Mốc `{last['event']}` · {last['at']} · {len(rows)} sự kiện. Bản xem tự sinh từ [nhật ký]({LOG}).",
               '', f"Lần ghi cuối: {last['summary']} → {last['next']}", '',
-              f"Đã phân loại sơ bộ {len(entries):,} bài; {len(set(entries) & set(by_item))} bài có lịch sử xử lý riêng. "
+              f"Đã phân loại sơ bộ {len(entries):,} bài; {len(set(entries) & set(by_item))} bài có sự kiện quản trị riêng. "
               f"{sum(len(rs) for k, _, rs in indexes if k=='keywords'):,} dòng từ khóa theo nguồn.",
-              '',f'[Quy trình và menu](readme.md) · [SEO]({SEO}/SKILL.md) · [Cụm]({DATA}/index.md) · [Theo dõi bài](tracking/content.csv)',
-              '', '## Đang làm, chờ duyệt và bị chặn', '']
+              '',f'[Quy trình và menu](readme.md) · [SEO]({SEO}/SKILL.md) · [Cụm]({DATA}/index.md) · [Lịch sử bài](history/history.txt)',
+              '', 'Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp cũ chỉ để đối chiếu, không thay thế trạng thái bản hiện hành.', '',
+              '## Đang làm, chờ duyệt và bị chặn', '']
     current = {e['event'] for e in [*latest.values(), *by_item.values()]}
     recent = [e for e in reversed(rows) if e['event'] in current]
     status += [line(e) for e in recent if e['state'] in ('active','review','blocked')] or ['– Không có.']
@@ -222,8 +228,9 @@ def render(rows):
         if links:
             status.append(f"– `{e['id']}` {' '.join(e['items'])}: " + ' · '.join(links))
     body = re.sub(r'\n+(?=– )', '\n\n', '\n'.join(status))
-    return {'status.md': presentation(body).rstrip(),
-            DATA+'/index.md': presentation('\n'.join(idx)).rstrip(), 'tracking/content.csv':buf.getvalue()}
+    import sessions
+    return {'status.md': presentation(body).rstrip(), 'history/history.txt':sessions.index(rows),
+            DATA+'/index.md': presentation('\n'.join(idx)).rstrip(), DATA+'/content.csv':buf.getvalue()}
 
 
 def replace(name, text):
@@ -326,6 +333,9 @@ def resolution(a, rows):
 
 
 def main():
+    if sys.argv[1:2]==['session']:
+        import sessions
+        return sessions.main(sys.argv[2:])
     parser = argparse.ArgumentParser(description='Tiếp nhận và ghi lịch sử marketing-skill ngoại tuyến.')
     sub = parser.add_subparsers(dest='cmd',required=True)
     for command in ('status','check','changes','rebuild'):
@@ -393,6 +403,8 @@ def main():
         require(not stale,'Bản xem cần rebuild: '+', '.join(stale))
         require(not diffs,'Ghi nhận các thay đổi bằng record trước khi bàn giao.')
         check_style()
+        import sessions
+        sessions.check(rows)
         print('OK · nhật ký, dữ liệu và bản xem khớp.')
         return
     lock = ROOT/'history/.write.tmp'

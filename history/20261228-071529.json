@@ -1,0 +1,487 @@
+{
+  "session_id": "20261228-071529",
+  "kind": "recovered",
+  "round": 16,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 16",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "chiem-dong-palestine.md": {
+      "before": "d83d39b55ca8c79a16f3ca51d1eb12993ddfe4dbfc031fb34c7a0ccf87d64306",
+      "report": "dot-16/kiem-chung-dot-16.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cuộc sống và quyền lợi của người Palestine từ 1967 đến nay",
+        "Vùng sửa": 4
+      },
+      "after": "6105c2a8fbde3d7f0da9cd4d9553575d04a237872dc4ec7004939fdd6d179e8c",
+      "delta": [
+        [
+          52,
+          1,
+          [
+            "Thứ hai là sự phân chia thẩm quyền tại Bờ Tây theo thỏa thuận Oslo II năm 1995. Ba khu vực A, B và C khác nhau về cách phân công trách nhiệm dân sự, giữ gìn trật tự công cộng và bảo đảm an ninh.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Tuyên bố nguyên tắc năm 1993 đặt ra khuôn khổ tự quản lâm thời. Việc phân chia Bờ Tây thành các khu vực A, B và C được quy định trong thỏa thuận Oslo II năm 1995. Cần đọc những quy định ấy theo từng giai đoạn tái bố trí lực lượng.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Tại khu vực A, khi việc tái bố trí quân đội Israel ở từng địa bàn hoàn tất theo thỏa thuận, phía Palestine đảm nhận trách nhiệm về an ninh nội bộ và trật tự công cộng. Đó là sự phân công được ghi trong văn bản. Việc thực thi trên thực địa là một vấn đề riêng.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Ở khu vực B, hai trách nhiệm này được phân định khác. Cảnh sát Palestine giữ trật tự công cộng đối với người Palestine. Israel giữ trách nhiệm an ninh cao hơn nhằm bảo vệ người Israel và đối phó với nguy cơ khủng bố. Nói toàn bộ công việc an ninh đều do một bên đảm nhiệm sẽ bỏ qua vai trò của bên kia.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Theo Điều XI của Oslo II, khu vực C gồm những phần của Bờ Tây nằm ngoài khu vực A và B. Phạm vi trên bản đồ cần được hiểu theo thời điểm, bởi văn bản còn dự kiến những đợt tái bố trí tiếp theo.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Thỏa thuận dự kiến chuyển giao dần thẩm quyền cho phía Palestine, ngoại trừ những vấn đề dành cho đàm phán về quy chế lâu dài. Để đánh giá mức độ thực hiện, cần xem quyền nào đã được chuyển giao, tại địa bàn nào và vào thời điểm nào.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "do-thai-trung-co.md": {
+      "before": "6f0829a809941159c1ece4326504df21c45a45a62830f42e7d7ea099a15210a7",
+      "report": "dot-16/kiem-chung-dot-16.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Người Do Thái châu Âu từ thời Trung cổ đến Cận đại",
+        "Vùng sửa": 1
+      },
+      "after": "e2564f025c527de3f2a40b72454251aa0193bd3aa55599f3d763dfcab02cf160",
+      "delta": [
+        [
+          248,
+          1,
+          [
+            "Rabbenu Gershom ben Judah, được tôn xưng _Meor HaGolah_ (Light of the Exile – Ánh sáng của lưu đày), thiết lập học viện Talmud tại Mainz vào cuối thế kỷ X. Ông không chỉ là học giả xuất sắc mà còn là nhà lập pháp: Các sắc lệnh (takkanot) của Rabbenu Gershom cấm đa thê (một vợ), cấm đọc thư riêng của người khác, bảo vệ người ly dị khỏi việc tái hôn cưỡng bức, và quy định về bảo vệ người cải đạo muốn trở về Do Thái giáo – tất cả trở thành luật chuẩn trong cộng đồng Ashkenazi.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "du-doan-y-thuc.md": {
+      "before": "0bc01a3ba0afd342a29e0d27c3937491ba3cd0aad110ab18dfb0fe0a12a823ba",
+      "report": "dot-16/kiem-chung-dot-16.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Các triết gia dự đoán hình thức ý thức tối hậu thế nào?",
+        "Vùng sửa": 2
+      },
+      "after": "7012490bb689130f6b4a7393432cca3b8083ff7a63d7c685e239e8a59c1fc972",
+      "delta": [
+        [
+          198,
+          1,
+          [
+            "### Từ hiện tượng tập trung thần kinh ở đầu đến hình ảnh mạng lưới điện tín\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "James Dwight Dana là nhà địa chất, khoáng vật học và động vật học người Mỹ. Ông sinh năm 1813 và mất năm 1895. Trong các công trình ở thế kỷ XIX, Dana dùng khái niệm _cephalization_ khi bàn về cách phân loại động vật.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Ở nhiều động vật có đối xứng hai bên, các cơ quan cảm giác và mô thần kinh tập trung ở phần đầu. Khi con vật di chuyển về phía trước, phần này thường tiếp xúc trước với những thay đổi của môi trường. Đó là một cách hình dung lợi ích của sự tập trung ấy.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Từ quan sát này đến ý tưởng cho rằng mọi sinh vật đều tiến tới chỗ có một bộ não duy nhất là một bước suy diễn. Các loài có lịch sử tiến hóa khác nhau. Không thể dùng mức độ tập trung của hệ thần kinh làm thước đo chung để xếp toàn bộ sinh giới từ thấp đến cao.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Cũng cần phân biệt việc tiến hóa không có sẵn đích đến với nhận định mọi quá trình tiến hóa đều ngẫu nhiên. Đột biến không phát sinh theo nhu cầu thích nghi của từng cá thể. Chọn lọc tự nhiên lại có thể khiến những biến thể có lợi cho sinh sản trong một môi trường trở nên phổ biến hơn.\r\n"
+          ]
+        ],
+        [
+          208,
+          3,
+          [
+            "Khi chuyển sang chuyện điện tín, ta có thể giữ lại một câu hỏi về tổ chức. Thông tin từ nhiều nơi được tập hợp và xử lý ở đâu? Đó là một phép so sánh giữa hai hệ thống, không phải bằng chứng rằng mạng lưới điện tín tiến hóa theo cùng quy luật với hệ thần kinh.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "nobel-toi-te.md": {
+      "before": "dffc72f67cca8b90cf4ecbdbcb3fca63b5ad101a6d56abd20a1f4ca24b5ddf92",
+      "report": "dot-16/kiem-chung-dot-16.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Những giải Nobel gây tranh cãi trong lịch sử",
+        "Vùng sửa": 14
+      },
+      "after": "d32283032b9e4a9993722de7753901db839503723e606b8f43c306b8cd1d7773",
+      "delta": [
+        [
+          63,
+          1,
+          [
+            "Giải Nobel Y Sinh năm 1926 ghi nhận Johannes Fibiger vì công trình mà lời tuyên dương gọi là _Spiroptera carcinoma_. Tuy nhiên, ông nhận giải vào năm 1927. Cách giải thích nguyên nhân gây bệnh trong công trình ấy về sau bị bác bỏ.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Có hai quyết định liên tiếp dễ bị lẫn. Năm 1925 không có người nhận Nobel Y Sinh. Theo hồ sơ của Quỹ Nobel, tiền giải thưởng năm ấy được chuyển vào quỹ đặc biệt của lĩnh vực này.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Năm 1926, giải được bảo lưu đến năm sau theo quy chế. Do đó, việc Fibiger nhận giải năm 1927 không có nghĩa ông nhận giải của năm 1925 hoặc giải mang niên hiệu 1927.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Một tên tuổi thường được đặt cạnh Fibiger trong lịch sử nghiên cứu ung thư là nhà bệnh học Nhật Bản Katsusaburō Yamagiwa. Khi nhắc đến công trình của ông, cần ghi nhận cả người cùng đứng tên là Kōichi Ichikawa.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Danh sách người nhận Nobel cho biết quyết định cuối cùng của hội đồng. Riêng danh sách ấy không cho biết từng ứng viên được thảo luận ra sao hay vì sao một người không được chọn.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Vì vậy, có hai câu hỏi cần tách riêng. Những kết luận khoa học nào đứng vững trước các nghiên cứu về sau? Và những tài liệu nào cho phép ta giải thích cách hội đồng cân nhắc các ứng viên?\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Có thể đặt vấn đề thiên lệch trong việc ghi nhận các nhà khoa học ngoài châu Âu. Muốn đi từ câu hỏi ấy đến một kết luận về động cơ của hội đồng trong trường hợp cụ thể, cần đối chiếu thêm hồ sơ đánh giá và những tư liệu cùng thời.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Ở đây, sự khác biệt đáng chú ý nằm ở số phận của hai cách giải thích khoa học. Kết luận của Fibiger về vai trò của ký sinh trùng không được các nghiên cứu sau đó xác nhận.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Trong khi đó, công trình của Yamagiwa và Ichikawa trở thành một mốc trong lịch sử nghiên cứu các tác nhân hóa học gây ung thư. Đây là đóng góp chung của hai tác giả.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Nhìn lại hai công trình, ta có thể tiếc rằng đóng góp của Yamagiwa và Ichikawa đã không được vinh danh. Tuy vậy, không có cách đơn giản nào để quy số người được cứu nhờ các chính sách phòng bệnh sau này cho riêng một phát hiện ban đầu.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Điều khiến lựa chọn năm 1926 đáng bàn là khoảng cách giữa mức độ tin cậy mà một giải thưởng lớn gợi ra và sức thuyết phục của bằng chứng khi được xem xét lại.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Trên trang giới thiệu Fibiger, tổ chức Nobel hiện ghi rõ rằng cách ông giải thích vai trò của ấu trùng giun đã không đứng vững. Người đọc có thể tìm thấy nhận xét này ngay dưới phần ghi lý do trao giải ban đầu.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Hai phần của hồ sơ trả lời hai câu hỏi khác nhau. Vì sao hội đồng khi ấy trao giải cho Fibiger? Những gì người ta biết về sau đã thay đổi cách đánh giá kết luận ấy ra sao?\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Giữ lại lời tuyên dương cũ giúp ta biết chính xác điều gì từng được công nhận. Nhưng nếu chỉ trích dẫn lời tuyên dương ấy, ta sẽ bỏ sót thông tin quan trọng nhất đối với người đang tìm hiểu nguyên nhân gây bệnh.\r\n"
+          ]
+        ],
+        [
+          115,
+          3,
+          [
+            "Câu hỏi đáng đặt ra cho một tổ chức trao giải là khi bằng chứng thay đổi, họ nên giải thích sự thay đổi ấy ở đâu và rõ đến mức nào để người đọc không hiểu lầm?\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "Với Fibiger, có thể ghi nhận việc tổ chức Nobel đã giải thích lại kết quả mà vẫn cho rằng độc giả cần biết thêm vì sao bằng chứng ban đầu từng có sức thuyết phục đến thế.\r\n"
+          ]
+        ],
+        [
+          273,
+          1,
+          [
+            "Nobel Y Sinh năm 1949 được chia đều cho hai công trình độc lập. Walter Rudolf Hess được vinh danh vì nghiên cứu vai trò điều phối hoạt động nội tạng của não trung gian. Phần giải dành cho bác sĩ người Bồ Đào Nha António Egas Moniz mới là đối tượng của cuộc tranh luận dưới đây.\r\n"
+          ]
+        ],
+        [
+          283,
+          1,
+          [
+            "Lời tuyên dương năm 1949 ghi nhận điều mà hội đồng khi ấy đánh giá là giá trị điều trị của phương pháp _leucotomy_ đối với một số tình trạng loạn thần. Cần đọc nhận định đó trong bối cảnh y học lúc bấy giờ, thay vì coi nó là khuyến nghị điều trị hiện nay.\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "Trong tài liệu về lịch sử tâm thần học, người đọc còn gặp thuật ngữ _lobotomy_. Khi so sánh kết quả được báo cáo, cần xem tác giả đang nói về hình thức can thiệp nào. Những thay đổi nghiêm trọng về nhân cách là một trong các hậu quả được chính trang Nobel nhắc tới khi nhìn lại phương pháp này.\r\n"
+          ]
+        ],
+        [
+          329,
+          1,
+          [
+            "Theo phần giải đáp của tổ chức Nobel, một giải đã trao không thể bị thu hồi. Quy định này áp dụng chung, không phải một quyết định riêng nhằm bảo vệ Moniz. Việc tên ông vẫn có trong hồ sơ năm 1949 không đồng nghĩa với sự xác nhận giá trị y khoa của phương pháp ấy hiện nay.\r\n"
+          ]
+        ],
+        [
+          331,
+          1,
+          [
+            "Trên trang Nobel có một bài viết của bác sĩ Bengt Jansson công bố ngày 29 tháng 10 năm 1998. Tác giả nhìn lại các lựa chọn điều trị có vào thời Moniz. Khi đọc lập luận của Jansson, ta cũng cần đặt câu hỏi về cái giá mà người bệnh phải trả khi nhân cách và khả năng sống độc lập của họ thay đổi sau can thiệp.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài, ngắt đoạn"
+    },
+    "phan-chia-palestine.md": {
+      "before": "3b58bc2e8d393aa687adc6aaa517da35e038688d545e4359658234ea27463258",
+      "report": "dot-16/kiem-chung-dot-16.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Kế hoạch phân chia Palestine 1947 đã thất bại như thế nào?",
+        "Vùng sửa": 1
+      },
+      "after": "1b4142797db783a614a84dcecb21cb0c99cdfc4e8f9893d8a58d9f6ec482425d",
+      "delta": [
+        [
+          138,
+          1,
+          [
+            "Phản ứng của người Ả Rập Palestine và các quốc gia Ả Rập với Nghị quyết 181 là sự từ chối toàn diện và ngay lập tức. Higher Arab Committee, cơ quan lãnh đạo chính trị Palestine do Amin al-Husseini đứng đầu, tuyên bố kế hoạch phân chia là bất công và bất hợp pháp. Lập luận của họ tập trung vào một số điểm cơ bản.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "phong-trao-zionism.md": {
+      "before": "1da52897f5de1c913a2406e3359367aff5faae2d68162c74ea9571ca1faa1039",
+      "report": "dot-16/kiem-chung-dot-16.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Hành trình từ khát vọng không tưởng đến nhà nước Israel",
+        "Vùng sửa": 1
+      },
+      "after": "30158021b75b0d61e0c78c91a7145e5698da356580e715e6f4ea941c717ce3fd",
+      "delta": [
+        [
+          280,
+          1,
+          [
+            "Mufti Jerusalem Amin al-Husseini là nhân vật trung tâm và gây tranh cãi nhất trong lịch sử kháng cự Palestine thời kỳ này. Là lãnh đạo chính trị và tôn giáo cao nhất của người Palestine, ông đóng vai trò quan trọng trong việc phối hợp phong trào kháng cự, nhưng cũng đưa ra những quyết định chiến thuật gây hại nghiêm trọng – trong đó nặng nề nhất là việc ông sang Đức năm 1941 và gặp Hitler, thu âm các bài phát thanh tuyên truyền cho Phát xít nhằm vào thế giới Ả Rập.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tham-hoa-nobel.md": {
+      "before": "09a80afeba6ed457599e297ad3b5c35a890416aadebbb0ddda1345f5601c60ab",
+      "report": "dot-16/kiem-chung-dot-16.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Những giải Nobel hòa bình tệ nhất từng được trao",
+        "Vùng sửa": 3
+      },
+      "after": "44a88e1cad2abeba071218aeb58e4c1057d84ba51bb29e795c75ecf6cfd211bd",
+      "delta": [
+        [
+          55,
+          1,
+          [
+            "Thông cáo của Ủy ban Nobel Na Uy nêu lý do trao giải là những nỗ lực kiến tạo hòa bình ở Trung Đông. Mỗi người nhận một phần ba giải thưởng. Không có cách chia một nửa cho phía Israel và một nửa cho phía Palestine như đôi khi người ta suy đoán từ việc có hai bên đàm phán.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Cần phân biệt danh sách người nhận giải với phần chữ ký trên Tuyên bố nguyên tắc ngày 13 tháng 9 năm 1993. Shimon Peres ký thay mặt Chính phủ Israel, còn Mahmoud Abbas ký thay mặt Tổ chức Giải phóng Palestine. Hình ảnh được nhớ đến nhiều nhất tại buổi lễ lại là cái bắt tay giữa Yitzhak Rabin và Yasser Arafat.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Thời điểm trao giải cũng đáng lưu ý. Khi ủy ban công bố quyết định năm 1994, các bên chưa ký Oslo II. Thỏa thuận tạm thời về Bờ Tây và Dải Gaza này được ký ngày 28 tháng 9 năm 1995.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Vì thế, điều có thể tranh luận ở đây là có nên vinh danh những người mở đường cho một tiến trình mà kết quả lâu dài vẫn chưa rõ hay không.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Tranh luận quanh Arafat cho thấy hai cách đánh giá khác nhau. Một cách đặt trọng tâm vào trách nhiệm của nhà lãnh đạo đối với những hành động trước đó. Cách kia xem xét vai trò của ông trong việc đưa tổ chức của mình vào đàm phán. Việc ủy ban ghi nhận nỗ lực hòa bình không giải quyết thay cho người đọc câu hỏi về trách nhiệm trong quá khứ.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Với cả ba nhân vật, công lao trong đàm phán và trách nhiệm đối với những quyết định khác trong sự nghiệp chính trị cần được xem xét riêng. Bản thân Tuyên bố nguyên tắc cũng dành những vấn đề khó nhất như biên giới, Jerusalem và người tị nạn cho các cuộc đàm phán về sau.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "ton-giao-portable.md": {
+      "before": "235568320a17e624ff97fd8c3960fb350fca11e661af97ce48617d0295ed42d5",
+      "report": "dot-16/kiem-chung-dot-16.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Vì sao Do Thái giáo trở thành quê hương tinh thần giữa lưu đày?",
+        "Vùng sửa": 1
+      },
+      "after": "0959e9981ad1026cc201bb782df10839562ae9d9fda1e4dcb800a3a21a75cbe5",
+      "delta": [
+        [
+          183,
+          1,
+          [
+            "Trong truyền thống luật Do Thái, _responsa_ là những lời giải đáp của học giả trước các câu hỏi cụ thể. Một cách khác để xử lý vấn đề mới là đặt ra các quy định cho cộng đồng, thường gọi là _takkanot_. Chẳng hạn, truyền thống Ashkenazi gắn tên Gershom ben Judah với quy định cấm đa thê và quy định đòi hỏi sự đồng thuận của cả hai bên khi ly hôn.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "van-hoc-can-dai.md": {
+      "before": "a3702370de73cb3165f79dbc4df0411a2c0747b69ce479d1d0a92768d0a35358",
+      "report": "dot-16/kiem-chung-dot-16.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Thể loại và trào lưu văn học cận đại Việt Nam",
+        "Vùng sửa": 1
+      },
+      "after": "60a541cb1dc48b0ba8b8755eab9d9f519afecc752a74923a9e3c1613b8b4ae13",
+      "delta": [
+        [
+          334,
+          1,
+          [
+            "Vào những thập niên đầu thế kỷ XX, tiểu thuyết và truyện ngắn đưa vào văn xuôi nhiều chi tiết của đời sống thường ngày. Ở Nam Bộ, một cây bút tiêu biểu cho bước chuyển ấy là Hồ Biểu Chánh. Ông sinh năm 1885, mất năm 1958. Trong tiểu thuyết của ông, cách nhân vật trò chuyện với nhau và những việc họ phải lo toan trong gia đình đều mang dấu ấn của xã hội Nam Bộ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "xung-dot-israel.md": {
+      "before": "e319b11264cb57b6b4589865a8374779dfa73a77f61ef418d4b0155604d18753",
+      "report": "dot-16/kiem-chung-dot-16.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Lịch sử Israel từ độc lập đến xung đột không hồi kết",
+        "Vùng sửa": 4
+      },
+      "after": "dd945b69b54124920064cac34631b161176aed19e5bd3cd60720b1beee021fb3",
+      "delta": [
+        [
+          336,
+          1,
+          [
+            "Sau các cuộc đàm phán bí mật tại Na Uy, Israel và Tổ chức Giải phóng Palestine ký Tuyên bố nguyên tắc về các thỏa thuận tự quản lâm thời tại Washington ngày 13 tháng 9 năm 1993. Phần chữ ký của văn bản ghi Shimon Peres đại diện Chính phủ Israel và Mahmoud Abbas đại diện Tổ chức Giải phóng Palestine. Còn hai người bắt tay trong bức ảnh nổi tiếng tại Nhà Trắng là Yitzhak Rabin và Yasser Arafat.\r\n"
+          ]
+        ],
+        [
+          338,
+          1,
+          [
+            "Tuyên bố năm 1993, thường gọi là Oslo I, đặt ra giai đoạn chuyển tiếp kéo dài năm năm kể từ khi Israel rút khỏi Dải Gaza và khu vực Jericho. Theo Điều V, đàm phán về quy chế lâu dài phải bắt đầu chậm nhất vào đầu năm thứ ba của giai đoạn ấy. Hạn bắt đầu đàm phán khác với thời điểm các bên thực sự đạt được thỏa thuận.\r\n"
+          ]
+        ],
+        [
+          340,
+          1,
+          [
+            "Thỏa thuận tạm thời ký tại Washington ngày 28 tháng 9 năm 1995, thường gọi là Oslo II, phân chia Bờ Tây thành các khu vực A, B và C. Trong khu vực A, phía Palestine đảm nhận an ninh nội bộ và trật tự công cộng sau khi quân đội Israel tái bố trí. Tại khu vực B, cảnh sát Palestine phụ trách trật tự công cộng đối với người Palestine, còn Israel giữ trách nhiệm an ninh cao hơn để bảo vệ người Israel và đối phó với nguy cơ khủng bố.\r\n"
+          ]
+        ],
+        [
+          342,
+          1,
+          [
+            "Thứ nhất, vấn đề các khu định cư được dành cho đàm phán về quy chế lâu dài. Vì thế, việc ký Tuyên bố nguyên tắc chưa giải quyết tranh chấp về các khu định cư. Khi so sánh số người định cư qua các năm, cần kiểm tra xem các số liệu có cùng tính cả Đông Jerusalem hay không.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    }
+  }
+}

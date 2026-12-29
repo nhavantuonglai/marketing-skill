@@ -1,0 +1,501 @@
+{
+  "session_id": "20261228-071822",
+  "kind": "recovered",
+  "round": 17,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 17",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "trong-luong-khoi-luong.md": {
+      "before": "3949d39402ea0daf907d0e9fda10a7d9b33938238215b19f453a6f63dfd06393",
+      "report": "dot-17/kiem-chung-dot-17.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phân biệt trọng lượng và khối lượng thế nào?",
+        "Vùng sửa": 6
+      },
+      "after": "26c0ee74dabd48c2297e3f642608d11cb4f4c5bc3df68bb1ed2dcf645eb38549",
+      "delta": [
+        [
+          146,
+          1,
+          [
+            "Giả sử ta mang cùng một thỏi vàng từ nơi này sang nơi khác. Khối lượng của nó không đổi, nhưng một lực kế đủ nhạy có thể cho thấy sự khác nhau về trọng lượng giữa hai nơi.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Với chiếc cân dùng lực để suy ra khối lượng, người đo cần tính đến gia tốc trọng trường nơi đặt cân. Đó là lý do một thiết bị chính xác có thể cần được hiệu chỉnh khi chuyển đến địa điểm mới.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Khi đọc kết quả, đơn vị giúp ta nhận ra đại lượng đang được báo cáo. Một thỏi vàng có khối lượng một kilôgam có trọng lượng gần 9,8 niutơn ở sát mặt đất.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "### Trọng lượng biểu kiến và cảm giác khi mặt sàn đỡ cơ thể\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Để so sánh ba tình huống, hãy giả sử khối lượng của phi hành gia và bộ đồ luôn là 60 kg. Ta muốn biết một chiếc cân lò xo đặt dưới chân người ấy sẽ chịu lực ép bao nhiêu.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Trên trạm vũ trụ đang bay quanh Trái Đất, cả người và cân đều rơi tự do gần như cùng nhau. Nếu không có dây giữ hoặc lực đẩy khác, người ấy không thể chỉ đặt chân lên cân rồi đứng yên trên đó như ở nhà.\r\n"
+          ]
+        ],
+        [
+          250,
+          3,
+          [
+            "Trong điều kiện lý tưởng, lực ép bằng không. Trên trạm thật vẫn có những gia tốc nhỏ do nhiều nguyên nhân như lực cản của khí quyển rất loãng và chuyển động của các thiết bị. Vì vậy, người ta thường dùng thuật ngữ _vi trọng lực_.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Khi tàu bay quanh Mặt Trăng với động cơ tắt, người và cân cũng có thể cùng rơi tự do. Dù lực hút của Mặt Trăng khác lực hút của Trái Đất, số chỉ của cân trong hai trường hợp đều có thể gần bằng không.\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "Đến khi tàu hạ cánh và phi hành gia đứng trên bề mặt Mặt Trăng, tình huống thay đổi. Lúc này mặt đất qua chiếc cân phải đỡ người ấy để họ không tiếp tục rơi.\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "Gia tốc trọng trường ở bề mặt Mặt Trăng bằng khoảng một phần sáu giá trị ở bề mặt Trái Đất. Với khối lượng 60 kg, lực ép lên cân chỉ khoảng 98 niutơn thay vì gần 588 niutơn như khi đứng yên trên Trái Đất.\r\n"
+          ]
+        ],
+        [
+          262,
+          5,
+          [
+            "Cùng một người, cùng một chiếc cân, nhưng khi đang bay quanh Mặt Trăng và khi đã đặt chân lên đó, số chỉ khác nhau. Muốn giải thích sự khác biệt, ngoài lực hấp dẫn, ta còn phải biết người và cân có đang cùng rơi tự do hay không.\r\n"
+          ]
+        ],
+        [
+          270,
+          1,
+          [
+            "Hãy trở lại chiếc thang máy, lần này với cửa đóng kín. Nếu cảm thấy sàn đỡ chân như lúc đứng trên mặt đất, liệu bạn có thể khẳng định mình vẫn ở trên Trái Đất?\r\n"
+          ]
+        ],
+        [
+          272,
+          1,
+          [
+            "Một cabin ở xa các thiên thể, được động cơ đẩy với gia tốc thích hợp, cũng có thể tạo ra lực đỡ như thế. Chỉ nhìn số chỉ của cân ở một vị trí, bạn không phân biệt được hai tình huống.\r\n"
+          ]
+        ],
+        [
+          274,
+          3,
+          [
+            "Nếu có thể thả hai vật cách nhau đủ xa và theo dõi chúng thật chính xác, bạn sẽ có thêm thông tin. Gần Trái Đất, hướng rơi của chúng hơi hội tụ về phía tâm Trái Đất. Sự thay đổi khoảng cách giữa các vật rơi tự do là một biểu hiện của hiệu ứng thủy triều.\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "Đó là lý do nguyên lý tương đương phải được phát biểu với điều kiện cục bộ. Trong một vùng đủ nhỏ và một khoảng thời gian đủ ngắn, ta có thể bỏ qua hiệu ứng thủy triều khi so sánh hai thí nghiệm.\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "Một dự đoán có thể kiểm tra là các vật thử có thành phần khác nhau sẽ rơi với cùng gia tốc trong cùng một trường hấp dẫn nếu loại trừ các lực khác. Vệ tinh MICROSCOPE đã so sánh hai vật thử làm từ hợp kim khác nhau, một loại chứa titan và một loại chứa bạch kim.\r\n"
+          ]
+        ],
+        [
+          284,
+          1,
+          [
+            "Trong kết quả cuối cùng công bố năm 2022, nhóm nghiên cứu không phát hiện sự vi phạm nguyên lý tương đương yếu trong giới hạn độ nhạy của phép đo. Giá trị của thí nghiệm nằm ở việc thu hẹp mức chênh lệch còn có thể lọt qua phép đo.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "vu-tru-mo-rong.md": {
+      "before": "12750ab5c0d10d0d333269e26308e0054250e5844e82e9363c5f164ff478c882",
+      "report": "dot-17/kiem-chung-dot-17.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Vũ trụ mở rộng có phá vỡ tốc độ ánh sáng không?",
+        "Vùng sửa": 9
+      },
+      "after": "398e8f3a8e4ac655c58b01a35205d82097afb88a9f2f5b3458e3702acfd73446",
+      "delta": [
+        [
+          56,
+          1,
+          [
+            "### Vì sao một vũ trụ phẳng vẫn có thể giãn nở\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Giả sử ta vẽ một tam giác rất lớn, mỗi đỉnh là một thiên hà cùng chuyển động theo dòng giãn nở. Có hai câu hỏi khác nhau về tam giác này. Tổng ba góc của nó bằng bao nhiêu? Độ dài các cạnh của nó thay đổi thế nào theo thời gian?\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Câu hỏi thứ nhất liên quan đến độ cong của không gian tại một thời điểm. Câu hỏi thứ hai liên quan đến sự giãn nở. Trong mô hình vũ trụ đồng nhất và đẳng hướng có không gian phẳng, tổng ba góc vẫn bằng 180 độ dù cả ba cạnh cùng dài ra.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Mô hình chuẩn dùng trong phân tích dữ liệu Planck là một ví dụ. Ở đó, không gian ba chiều có thể phẳng trong khi hệ số tỷ lệ dùng để tính khoảng cách giữa các thiên hà thay đổi theo thời gian.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Vì thế, khi rời phòng thí nghiệm để nhìn ra toàn bộ vũ trụ, điều ta cần xét lại là cách so sánh các phép đo ở những nơi xa nhau. Ta không cần giả định không gian ba chiều phải cong mới giải thích được sự giãn nở.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Thuyết tương đối hẹp cho ta cách so sánh vận tốc trong một miền đủ nhỏ để có thể bỏ qua ảnh hưởng của độ cong không thời gian. Còn khi theo dõi ánh sáng suốt hàng tỷ năm, ta phải tính đến sự biến đổi của vũ trụ dọc đường đi.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Trong thuyết tương đối rộng, hình học của không thời gian liên hệ với sự phân bố vật chất và năng lượng. Khi lập mô hình vũ trụ trên quy mô lớn, ta có thể dùng thời gian đo bởi những đồng hồ cùng chuyển động theo dòng giãn nở, được đồng bộ theo mô hình.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Chẳng hạn, để hỏi hai thiên hà cách nhau bao xa hôm nay, ta xét vị trí của cả hai ở cùng thời điểm theo cách tính ấy. Muốn biết khoảng cách tăng nhanh thế nào, ta lặp lại phép tính ở một thời điểm gần đó.\r\n"
+          ]
+        ],
+        [
+          74,
+          5,
+          [
+            "Kết quả này khác với vận tốc mà một người quan sát đo được khi một vật đi ngang qua mình. Chỉ trong phép đo tại chỗ ta mới có thể trực tiếp so sánh chuyển động của vật với một tia sáng cũng đi qua đó.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Khi nói đến khoảng cách của một thiên hà, ta phải biết nhà thiên văn đang trả lời câu hỏi nào. Muốn dùng độ sáng của thiên hà để suy ra khoảng cách, ta cần biết nó phát sáng mạnh đến đâu. Muốn dùng góc mà thiên hà chiếm trên bầu trời, ta cần biết kích thước thật của nó.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Trong một vũ trụ giãn nở, hai cách làm này dẫn đến hai đại lượng khác nhau là _khoảng cách độ sáng_ và _khoảng cách đường kính góc_. Chúng liên hệ với nhau qua độ dịch đỏ. Cả hai đều hữu ích khi đưa dự đoán của mô hình ra đối chiếu với quan sát.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Còn nếu muốn biết ánh sáng đã truyền trong bao lâu, ta hỏi về một khoảng thời gian. Nhân thời gian ấy với tốc độ ánh sáng không nhất thiết cho ra khoảng cách hiện nay đến nguồn phát.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Để ước tính khoảng cách hiện nay, ta dùng độ dịch đỏ quan sát được cùng một mô hình cho biết vũ trụ đã giãn nở như thế nào từ lúc phát sáng đến nay. Kết quả là một suy luận từ tín hiệu cũ, vì ta chưa nhận được ánh sáng mà thiên hà phát lúc này.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Chẳng hạn, nhóm Andrew Bunker dùng phổ do kính James Webb thu được để xác định độ dịch đỏ của thiên hà GN-z11 là 10,603. Nếu quy độ dịch đỏ này cho sự giãn nở vũ trụ, tỷ số giữa bước sóng thu được và bước sóng lúc phát là 11,603.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Điều đáng chú ý ở GN-z11 là ta có thể nhận ra nhiều vạch phát xạ trong phổ của nó. Nhờ đó, các nhà thiên văn có thể kiểm tra xem những vạch khác nhau có cùng cho một giá trị dịch đỏ hay không.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Muốn nhìn xa hơn nữa về quá khứ bằng ánh sáng, ta gặp một giới hạn khác. Trước khi phần lớn electron tự do kết hợp với hạt nhân thành nguyên tử trung hòa, ánh sáng liên tục bị tán xạ. Bức xạ nền vi sóng ta quan sát được chủ yếu đến từ thời vũ trụ khoảng 380 000 năm tuổi.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Thấy ánh sáng của một thiên hà hôm nay có bảo đảm rằng nếu gửi đi một tín hiệu, ta sẽ liên lạc được với nó không? Tia sáng vừa tới kính thiên văn đã lên đường từ rất lâu. Tín hiệu ta gửi đi lại phải vượt qua một khoảng cách đang thay đổi trong tương lai.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Đường đi của tín hiệu phụ thuộc vào vũ trụ sẽ giãn nở ra sao. Trong mô hình có hằng số vũ trụ dương chi phối về lâu dài, có những thiên hà cùng đi theo dòng giãn nở mà tín hiệu phát từ đây hôm nay sẽ không bao giờ tới được.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Ranh giới ứng với giới hạn liên lạc một chiều ấy gọi là _chân trời sự kiện vũ trụ_. Muốn tính vị trí của nó, ta phải giả định một lịch sử giãn nở trong tương lai. Chỉ biết giá trị hằng số Hubble hôm nay là chưa đủ.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Một ranh giới khác là mặt cầu Hubble. Ở đó, tốc độ lùi xa do giãn nở bằng tốc độ ánh sáng. Mặt cầu này có thể thay đổi theo thời gian. Ánh sáng ta nhận hôm nay có thể đã xuất phát từ một nơi nằm ngoài mặt cầu Hubble lúc phát.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Vì vậy, khi nghe nói một thiên hà lùi xa nhanh hơn ánh sáng, ta chưa thể kết luận rằng nó sẽ mãi mãi khuất khỏi tầm quan sát.\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "## Tầm quan sát có giới hạn cho ta biết gì về toàn thể vũ trụ\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Vũ trụ có tuổi hữu hạn và ánh sáng cần thời gian để truyền đi. Vì thế, tại mỗi thời điểm, ta chỉ có thể nhận được tín hiệu từ một phần vũ trụ. Giới hạn này gắn với vị trí và thời điểm quan sát của chúng ta.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Một người quan sát ở thiên hà khác cũng có vùng quan sát được của riêng mình. Hai vùng ấy có thể chồng lên nhau mà không trùng khít. Không người nào vì thế mà trở thành trung tâm của toàn thể vũ trụ.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Ta cũng không thể từ kích thước của vùng quan sát được mà kết luận toàn bộ không gian là hữu hạn hay vô hạn. Câu hỏi về hình dạng và quy mô của toàn thể vũ trụ còn phụ thuộc vào những tính chất vượt ra ngoài vùng ta đã khảo sát.\r\n"
+          ]
+        ],
+        [
+          222,
+          3,
+          [
+            "Điều ta biết về một thiên hà xa xôi luôn có mốc thời gian đi kèm. Ánh sáng cho biết thiên hà ấy từng như thế nào. Mô hình giãn nở giúp ta suy ra khoảng cách hiện nay. Còn khả năng liên lạc với nó phụ thuộc vào tương lai của chính vũ trụ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "vuot-qua-anh-sang.md": {
+      "before": "69f2b1833ffdeda02a2031a1aaf26809d00aaf2e16c5e4a5293a8d75fe77dc0a",
+      "report": "dot-17/kiem-chung-dot-17.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tại sao vũ trụ giãn nở không phá vỡ tốc độ ánh sáng?",
+        "Vùng sửa": 8
+      },
+      "after": "c6f71e8c7ef8650cfaf96b629ff6f4f510cf6fe125d5267c7123e94bf641ad1b",
+      "delta": [
+        [
+          56,
+          1,
+          [
+            "Hãy lấy thiên hà GN-z11 làm ví dụ. Qua ánh sáng của nó, ta biết được đôi điều về vũ trụ từ thuở rất sớm. Nhưng nếu hôm nay ta gửi một tín hiệu ánh sáng về phía thiên hà ấy, liệu tín hiệu có bao giờ tới đích?\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "### Đo vận tốc tại chỗ và so sánh khoảng cách trên quy mô vũ trụ\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Giả sử ta biết khoảng cách giữa hai thiên hà hôm nay và muốn suy ra khoảng cách giữa chúng một tỷ năm trước. Ngay cả khi cả hai cùng chuyển động theo dòng giãn nở, ta vẫn cần biết trong khoảng thời gian ấy vũ trụ đã thay đổi kích thước tương đối bao nhiêu.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Một điểm dễ lẫn là _phẳng_ và _không giãn nở_ diễn tả hai tính chất khác nhau. Trong mô hình vũ trụ phẳng dùng để phân tích dữ liệu Planck, khoảng cách giữa hai thiên hà cùng đi theo dòng giãn nở vẫn tăng theo thời gian.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Hãy hình dung một mạng ô vuông trên mặt phẳng. Ở hai thời điểm, cạnh mỗi ô lần lượt dài một và hai đơn vị. Mọi góc vuông vẫn là góc vuông dù khoảng cách giữa hai nút bất kỳ đã tăng gấp đôi.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Mạng ô vuông giúp hình dung việc thay đổi tỷ lệ. Nó không cho biết tỷ lệ thay đổi nhanh hay chậm. Trong vũ trụ học, muốn trả lời câu hỏi ấy, ta cần một mô hình về vật chất, năng lượng và sự tiến triển của không thời gian.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Trên quy mô nhỏ, một người quan sát quán tính vẫn đo được cùng một tốc độ ánh sáng trong chân không. Không vật có khối lượng nghỉ khác không nào có thể được gia tốc từ dưới tốc độ ánh sáng đến đúng tốc độ ấy bằng một năng lượng hữu hạn.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Khi hai thiên hà cách nhau hàng tỷ năm ánh sáng, không thể đặt một máy đo tại chỗ để cả hai cùng đi ngang qua nó. Thay vào đó, ta có thể tính khoảng cách giữa chúng tại những thời điểm liên tiếp theo thời gian vũ trụ.\r\n"
+          ]
+        ],
+        [
+          94,
+          3,
+          [
+            "Đại lượng ta sắp tính chính là tốc độ thay đổi khoảng cách ấy.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "### Ba giới hạn thường bị nhầm khi quan sát vũ trụ\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Hãy bắt đầu bằng câu hỏi về quá khứ. Từ khi vũ trụ bắt đầu giãn nở trong mô hình đang xét, tín hiệu từ xa nhất có thể tới ta hôm nay xuất phát ở đâu? Ranh giới tính theo cách ấy gọi là _chân trời hạt_.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Câu hỏi thứ hai chỉ liên quan đến hiện tại. Ở khoảng cách nào tốc độ lùi xa do giãn nở bằng tốc độ ánh sáng? Với ví dụ dùng giá trị 70 ở trên, lấy gần 300 000 chia cho 70, ta được bán kính mặt cầu Hubble xấp xỉ 4 300 megaparsec.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Mặt cầu Hubble không phải giới hạn của kính thiên văn. Một tia sáng đi về phía ta có thể có khoảng cách tới ta tăng lên lúc đầu. Nếu về sau mặt cầu Hubble mở rộng vượt qua vị trí của tia sáng ấy, khoảng cách có thể bắt đầu giảm.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Câu hỏi thứ ba hướng về tương lai. Tín hiệu phát đi hôm nay có thể tới những thiên hà nào nếu ta chờ đủ lâu? Trong mô hình mà sự giãn nở tiếp tục tăng tốc do hằng số vũ trụ, có một giới hạn gọi là _chân trời sự kiện_.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Ngay cả khi tín hiệu có thể đi tới đích, ta vẫn phải xét riêng đường về. Trong thời gian chờ tín hiệu tới nơi, khoảng cách giữa hai bên đã thay đổi. Khả năng liên lạc một chiều không bảo đảm ta sẽ nhận được hồi âm.\r\n"
+          ]
+        ],
+        [
+          210,
+          3,
+          [
+            "Điều này giúp trả lời câu hỏi về GN-z11. Tín hiệu ta thấy hôm nay đã lên đường khi khoảng cách còn nhỏ hơn nhiều. Theo mô hình vũ trụ chuẩn với hằng số vũ trụ dương, vị trí hiện nay của thiên hà ấy nằm ngoài chân trời sự kiện của chúng ta.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Năm 2023, nhóm Andrew Bunker công bố phép đo phổ của GN-z11 cho độ dịch đỏ 10,603. Năm 2024, nhóm Stefano Carniani công bố phổ của hai thiên hà có độ dịch đỏ còn lớn hơn, với các giá trị ước tính ban đầu là 14,32 và 13,90.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Những phép đo này cho thấy vì sao khi nhắc đến một kỷ lục quan sát, ta nên ghi cả thời điểm công bố và phương pháp xác định khoảng cách.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Dù kính thiên văn có thu được ánh sáng mờ đến đâu, điều nó giúp ta mở rộng vẫn là hiểu biết về quá khứ. Còn để biết tín hiệu phát hôm nay sẽ đi được bao xa, ta phải xét sự giãn nở trong tương lai.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Khi đọc một con số lớn hơn tốc độ ánh sáng, hãy hỏi khoảng cách nào đang thay đổi và ai đang đo nó. Trong trường hợp hai thiên hà xa nhau, ta đang so sánh khoảng cách giữa hai nơi theo thời gian vũ trụ.\r\n"
+          ]
+        ],
+        [
+          228,
+          3,
+          [
+            "Ở mỗi điểm trên đường đi, ánh sáng vẫn truyền với tốc độ quen thuộc trong chân không đối với người quan sát quán tính tại đó. Chính sự phân biệt giữa phép đo tại chỗ và khoảng cách trên quy mô vũ trụ giúp ta hiểu vì sao vẫn có thể thấy ánh sáng từ những thiên hà lùi xa nhanh hơn ánh sáng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài, ngắt đoạn"
+    }
+  }
+}

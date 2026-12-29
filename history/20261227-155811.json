@@ -1,0 +1,791 @@
+{
+  "session_id": "20261227-155811",
+  "kind": "recovered",
+  "round": 3,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 3",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "bieu-cam.md": {
+      "before": "488570f0b4734b6e4c9020993ceef98237e68bdf8c5b21b7295dc5e5a7c6ee9d",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "f9bcd38f0d5dac5ee4bc0781560527548c8e4da3fc20ed518497e8e6c43a4339",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "cach-viet-tieu-thuyet.md": {
+      "before": "a88c1ca66a9661b13ad7b5a0d5f405438df141ad2b920edf673720300a2a7c34",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "e6576dc29fdf6a2d38449b78edd799777f9fe9511c22f2b65017cec28e0e44db",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "cai-thien-viet-lach.md": {
+      "before": "d75ace43e6cb3c7092307e3af6fbc46f5ca22b979a316f1e49e02aaaab93c1d4",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "32c29210ce51225ab2e384013d5842adb04c770cdd1f50cc283015e69bf1a4b8",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "cam-nang-viet-sach.md": {
+      "before": "45573b62b01015a2a103c651bce9bc2dbdab94745a17eb3376e1e7fa3bbde320",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "bb29f4686d38166a8966bb9a9c6b2a1f14af543c15c158be736253c49bbbf2ae",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "cau-truc-doan-van.md": {
+      "before": "56d71e2b87d4ea7525b12f99a28f8ae7a5c1643ed4404823e512df3e998d0201",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "aedb4ea37ceddcb452c1dbc46c3073dc22f722ce0b08e79241ae900ce682d3b4",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "cau-tu.md": {
+      "before": "aa13328f5e62e4913a16192f51fd23e10ac977376b18c38a883f7e9975f437e9",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "08222fd27f29a7475fa546bddd2eeea1cbb8d839b4a40f24ba0d09f3d942b860",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "doc-hieu-tho.md": {
+      "before": "daff878e69e30ddfd5e5a0dd3bfbc39395a025e77188b6bf71f89e047beafbf1",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "8402bb274f5df482497f0481b18e1251bd3e591ab9a4165b325219333c6db47e",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "giong-dieu-tho.md": {
+      "before": "7bc13520c7fbfbd406f511e2a612ea8a3b3689a23f014995c8e7c330cb4d1242",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "0c6a84462b76d2f66577a16750a5601137fd4f6e18591b9e66a147aa6b664636",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "gui-ban-thao-sach.md": {
+      "before": "19f4f9137d10a0b247dcc200f31a4dd09c0fc4494124b5c12e379e5a0a02b3a5",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "60ca1f882e9dec15fff3966edf566c70a1aa1994152d26b47e72461984ec53b6",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "hinh-anh-tho.md": {
+      "before": "dfc6fc152696d1bc68baa84f3abb6d6f72890f54782ec92a1b8279a8a7bbe3a1",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "aded6f7bca2d121ec497d75bd1635da60e76ffb26556bc42fd5c00f4eaca54d3",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ho-tro-viet-lach.md": {
+      "before": "55b114822704ccd1295ea0fd8160e5a97b4d9046632e6d9dd60d29d90d7dacb3",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "5f8d84f3d613b0978850bb5e8ec3e0bdc5c72fcad444672af21d567bba48e6b6",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "hoi-nha-van.md": {
+      "before": "c016eca2805f55c65e20b9bc1972bacbeb71c00b851d5ac00d6a50235abedf03",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "e64a3bf580d1a4ffe8c5cd01dd5335fedc6ab08706fc9330273eb4166cc3bfa3",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "huong-dan-tan-van.md": {
+      "before": "89d9a3a0003164533bee98750476bcc01728bbf8768fb9c916a8def7c89142a9",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "fe1db43dac4f344598bfb5e8d8d607c51e4e762c86d54a7f816eef7ce8147556",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ky-luat-viet-lach.md": {
+      "before": "246f9b9d5429d48ee9f7703771fcd1ea7f4c45f1c857d6bf973a5c81b6c688ef",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "db76918fba9b54c9c0cd33e7a847f6cd363f087897f501727195e65fd909997d",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ky-nang-bien-tap.md": {
+      "before": "b0ba130353240a26ae62aa7367f855dc3468aafb16104abafa164f2103cf226f",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "68cab28ff89df2ecbc1509e2d4787ceeb5b667947f9fc3f8d10cc71320b3de2e",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ky-nang-ke-chuyen.md": {
+      "before": "50fe4accf49dc5a3b48d01ac6d6ee6e46220dccc5d78eb1eaf9a2ec5b2a50d6c",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "9b93810fb4028faecc923bfcec6eff65ded2e4a8c82104a1e66750ad3762cd84",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ky-nang-nghien-cuu.md": {
+      "before": "9560a4ceca933113eba7e05faf1a8ff15cf35a545a0a5144d84047f825cfcdab",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "a46b301e34a5c450c5fb099b79a328f5e7d49824b5a2d73036818f95a82f37f8",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ky-nang-viet-tieu-de.md": {
+      "before": "6f7264a9be1b15e3b59c16b9c7c2d9cde453816223471b9983865879a252210b",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "ea0e8e29a3f3826922cf3c0ffb10f6612a51b7efd0136a0081e3ef553ff8dc44",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "mieu-ta.md": {
+      "before": "873dff6e590eceac6d1a9972b5d8efe4cbd97050c099826602b1866057f607e5",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "9dc12cda63374134fff835f0f3a79e1d3126ea1e051eb3c928b6654cff1886e3",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "mo-bai-cuon-hut.md": {
+      "before": "662063e4970a3704e5301dc2a3ad1046d116e25edc6ae6cadebf96d73b5421eb",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "4dbc1041285099f6b659a1f836efc001187badabb63e80b9f8896fef3acd8ea1",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nghi-luan-tho.md": {
+      "before": "4595f6f3cb9db26abc42f803c66f53166d92225ae41f439e8a6d52e9114ee45e",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "28bcdec8727647ee4131b605d3e06ef034090d06a3d939ada84e4d2b975ce317",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nghi-luan-van-hoc.md": {
+      "before": "9b8bcd88edacccc3737f82e88597574c149474ed0cc03afe9c423df4a5564635",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "30aa49a5f7f5776a695f8f2c61b61c6fbba3a18e5ef763493e416e0d43f6ec87",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nghi-luan.md": {
+      "before": "f24094273843e0b8a3a3a10b40b28a4a181452604148af1c98f6f456bb1a5a80",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "41154308af00adf683d759f02f4fdedce8a5deab996d2776101d4b469f64dca9",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ngon-ngu-bao-chi.md": {
+      "before": "99e3237e2f8ceb0f0cc55ad7f2d537ba927f5e8f00450c454fc783371da31a92",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "0e37edfee9ad4d95515197d6a78f6b31dd1494b9d143764173b891785c103dc9",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ngon-ngu-chinh-luan.md": {
+      "before": "b89117928dbf0567c371139c9a6eb5231a06898380ec120da54e03f54d4a36a9",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "ea4f756f0dd672415f6dd8c3ef0a716b9f9b0d79f63f44500f0c85897470fa1a",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ngon-ngu-hanh-chinh.md": {
+      "before": "b16e478d303d53ef99a59bf4c0788b40841ec344a6c7fb03f30d0f1e650dfac3",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "e99b76dd3d09bbadef6ce24ef004e81a2dce377b6ca06ad0b3ae74ec7aa5fd11",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ngon-ngu-khoa-hoc.md": {
+      "before": "0d36d3b96f3673c44347d23de641e1498e84032b81eb2556ff89c844bb54d789",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "10890fe7c80b363a69502ea72dbd7f4b7c7413c2af595ca9c9bd78f2ddee1078",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ngon-ngu-nghe-thuat.md": {
+      "before": "2a08a597032fc08577b401691cc33298d21790acc3d8417f6cc05a3545d10f15",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "8d0a48dce9b2d92834872d7826a75243474bfccdc2c3c753e773cfbec7034a7f",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ngon-ngu-sinh-hoat.md": {
+      "before": "ff8256cd84655fcd2bdf696355914260281c90e2836589c6f7df4c010e7917a8",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "6967b4ab1b58a26461bb30abb87d9051166f331fabe8ae20e398477c17c967ff",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nha-van-noi-tieng.md": {
+      "before": "edbbac1242c1273e6e2e969044f54b17b1dd836d9064186779f25478776deac4",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "8e40ad2bad486ff0eb797703aff2599c2ed8f13f88a51dcd4aaeb6987698fe1b",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nha-van-thoi-xua.md": {
+      "before": "0a0b7674e6b1f88899aec7bb40eab1d217a3f4de3ae249cbbf4b9d6a05d500df",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "bb2809cf3035c38a726c32f5c72dafd6a357183becb919c888b1a21109224c53",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nha-van-viet-nam.md": {
+      "before": "30b932c906a0e32a9b333cf4737988ded3e25acb41d1bae76eafe6f98152d08f",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-163651",
+        "sha256": "41ebb5be82e0f48962257a1139768502604fe086d7c2a86409f1006cea5f4627",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nhac-tinh-tho.md": {
+      "before": "3d474bf86f2beee8c5e88e4779cff4d2f50a479d921b70540b5d514f651177c9",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "df2bb785135fa04d75a66a4e79df42e0724ccd9aff13464db7f6bb3a64fbefd4",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "phan-tich-doan-tho.md": {
+      "before": "8fc8b0af58c6768137a11cb5da8375d3e5c90caa40ca9e3b7bda81ba2c37e3b9",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "01e75cb6502ca58d85583ad34d7a366bdcbdea78c37a31ef142cae6fb7a4f716",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "phan-tich-tho.md": {
+      "before": "ecb9649874960bd16eb649d02fe51e8c0ae73a584a3788382452daa4ecd55674",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "b3bcee50b6433300c916b16a29bbfa87bfd05c1d022fefd330afa9f7d98f215d",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "qua-trinh-sang-tac.md": {
+      "before": "689ef1cf85f1548a30e0da61f11685919eea5b96f4cc2385ba12510a64e55198",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "ec884fce07525d45b4a17416610a22638c073c174dd3641fa0f077c12580b4e7",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tac-gia-tac-pham-nguoi-doc.md": {
+      "before": "2f9003fe5de12ce8f0c20ec497cf50d2a8166260bea93ca2a03fd1c8184a809a",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "2c148ad961ffc357d11e42c69943e65c998df67f8d9ca7b8ea3fb6fe4a08f29a",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tho-moi.md": {
+      "before": "82248274ed16b98eebfac03312bc76921c339b449254b972380e01a9bc24ece9",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "06e9a3b85be926d0641e66b9bd044c1af9c8f95f3b6b016b5bb343ed32c676d3",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tho-tru-tinh.md": {
+      "before": "4e31da01bb6febb3552fd1fbe4a0efca0e263e7540d9209854e34193e80597aa",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "0cc7562c63c280a4e5180c1f202b7f76de6575827ecb56b583c211da6b892f56",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tiep-nhan-van-hoc.md": {
+      "before": "723d9d2b99cca8de5cbddcfa140d15a751271cf2fd03fc41144f0c1ea4a9e428",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "6c2b6989c3399432d71167d83a7983171129f24d5e33ca4f124ff5dfaa6b4526",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "trao-doi-von-tu.md": {
+      "before": "4e5705df21d1ba9527cae947590b4bd32b8ef385cc63b32222f5967733293925",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "e9440e92a522c66a3e940fffb01940c4a27ee903cd9209054c470260e9c34653",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tru-tinh.md": {
+      "before": "0a6a4ad5636ec468e9bc8e7296cf11b242d71953cf34171b2c5adc2bf24a05c4",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "6ab54af42be92455d8ced789b2441f7dc386b98109ecef92ecbd7f2734a72b68",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tu-dien-van-chuong.md": {
+      "before": "aa56ddfccc0333d928ce7a94907d35890779483e003774b9172fbf8a49bb643d",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "762ade3e6f604efe26250d818c4b7156313eea8046cce0dd12ac23cb0c1ecb7f",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tu-duy-viet-van.md": {
+      "before": "8058b84d63ee531137fe9376a716a7546ce527fbb5d5917bca302812150c04d3",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "dd54166330723fe8f6fe8859feaf2bc69e4b938eca42ece06f1e7285ee6f7dda",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tu-su.md": {
+      "before": "a566a466caf99a13ada15e68b127220a2c2a0855f333f9c93f8d7869baeb20bc",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "adddac964678fc67336c4f92ca3cc9015cbc8bdda4e8af215130a50b96e8830f",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ty-le-vang-dan-trang.md": {
+      "before": "5d9f602be1500ec8848edbb2ffbd139d6251fe6c5e4e9e1f965e638ee1ac73a2",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "afa5ce7952bd0f4991c991a593b840da82e1240a136f665a70c5e46511820a9c",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-can-dai.md": {
+      "before": "74d3a1ed9cdba94b281d6822cb72efd9a8001b648612481cbec441680df9cff3",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "d34fbc19b0a4fade47c03f8f364bf6949b971bb074d04a81a7f1f4385bc2a1c4",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-co-dai.md": {
+      "before": "5ebf92415b93d35deaf5af183c187464711f1bc88b33eb59f2541ab34956aa46",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "ef777644bb8d7fa5c24dae7983d17fde683bca461c84198ee3a2c0acd39519e7",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-hien-dai.md": {
+      "before": "9bcddd226bb51642b8d669aa8efdeee00ecf830c95ed49c4558c7b13d8ae9f19",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "a3e30bc0258ece0e2d22e16bcd506dbcbd1873c899f1a2867b8037b4fad8ed45",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-khang-chien.md": {
+      "before": "328d24368db2b86916e70282119cdb852c3382170912aaf48a8e4b77a171d2ed",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "666632a697afb9ca037409e100171a6ba0dec33fb419ab2de4804de56db96f90",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-lich-su.md": {
+      "before": "a6ec9739b752c03567c3e47029a6e97bf11b5a5941880cba163a8c0cfba55f20",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "ef6b86cf38f954d5d3988c13ddfca518fcae65d7880a35612ac5dcdc89265731",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-nhan-hoc.md": {
+      "before": "496fd55f7624f3a9ba75a0dcf42c9345625892c97416875005dadd86ba4155ef",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "b516ecee2bca2cd36fc76dc7fcabafc2b2accc701059ab5045eb7efd7c914af3",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-phan-chien.md": {
+      "before": "5fdbcc7591ca0bc310461dcbbb1b83db79ac80adc753b87e6eda3d3e1bd37fb5",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "346275fbcfc3f8933337208e90b2f9b9be2461e6aa60a6618cdd9c9886c87ede",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-trung-dai.md": {
+      "before": "1745b7bb4b6d6a243ec1931e018694f67e1c509bdbdd94d9cd78f0912ca5fff9",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "eaeb93bf0aa0ce7e57731e3b9f298580a1cfb88b30fbf0177241743a75014610",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-van-hoa.md": {
+      "before": "7487dd450f01bed592d3a051b846e5204cadac4b053cb42998b96634472d946a",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "2a7b60aac4519f528fbeeb7e0d8664e95962307e3b9643d2252944c54558bb4c",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-su-triet-bat-phan.md": {
+      "before": "1294e8f1f72892abcb9b2573fa9b193655bc3314b0a628be89878dd942feefe6",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "56720ee7c44434a55cc16a32b127d33860b0d4077fb92b8db4c2e3a2525ace7b",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "viet-sach-kiem-tien.md": {
+      "before": "b495734cdcaa2f34dc2dc37ca5e6244aaa3d70a4a9f6a23f6855b3b7e9af4ab6",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "ba0165ba8bc3e6268378e4bab6dc6f3fcad8bc458add991e0c3398f1ed5be645",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "xay-dung-nhan-vat.md": {
+      "before": "c9d937ec7ed878f33ce4192732a513f8d6788428f8a670a865e6cacf74c6ddd8",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "8bf4efa234af631e6ae462f36280746e31abcbbe54fb28cb238b54b068f758fc",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "xu-huong-van-hoc.md": {
+      "before": "c5e28ae05bbe191a83ba80a5a243dd5785c316439d54961bf5e99e089d903d66",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "42f2a1cdb308af5faced3a9acf7e074b0e4b1c035c76e0f43d0fef4444d60ceb",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "yeu-van-hoc-nga.md": {
+      "before": "bd86563493d9d6f8c10d53474486732d0cf6edd7a1f8e3cb57f537eb53477316",
+      "report": "dot-3/seo.csv",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": "Tiêu đề và liên kết",
+      "observation": {
+        "against": "20261227-161733",
+        "sha256": "0b3b8abafc4fb9e1f91ca6bfb24c86c4f267b7e09727647b98c8bf6600a93476",
+        "difference": "tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    }
+  }
+}

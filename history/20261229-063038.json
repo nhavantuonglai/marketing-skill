@@ -1,0 +1,3026 @@
+{
+  "session_id": "20261229-063038",
+  "kind": "recovered",
+  "round": 29,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 29",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "bai-toan-learning-with-errors.md": {
+      "before": "2eaad880076e5adedbca9d4f95a2e400890a1c20a27162c5fc270cf814930f2f",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "91c1e2114d5ba04390e659358f9e382c307f6a3b466fd1348f11ed8f9f75930e",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Learning With Errors là gì và vì sao lại gọi là học có nhiễu? Phân biệt LWE, Module-LWE và tên tiêu chuẩn ML-KEM khi đọc tài liệu mật mã.\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Trong cách nói hằng ngày, nếu bảo một người _học có lỗi_, ta dễ nghĩ người đó đã học sai. Ở đây, điều đáng chú ý lại nằm ở những thông tin mà người học nhận được.\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "Hãy hình dung một cuốn sổ ghi các lần đo chiều dài của cùng một chiếc bàn. Các con số có thể xê dịch đôi chút. Sự xê dịch ấy giúp ta hình dung chữ _nhiễu_ trong tên gọi. Ví dụ chiếc bàn chỉ minh họa nghĩa của từ, không mô tả toàn bộ bài toán.\r\n"
+          ]
+        ],
+        [
+          41,
+          1,
+          [
+            "Công trình năm 2005 của Oded Regev về LWE được trao giải Gödel năm 2018. Còn tên ML-KEM xuất hiện gần hai thập kỷ sau, trong tiêu chuẩn do Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ công bố năm 2024.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "Hai mốc thời gian ấy cũng phân biệt hai loại tài liệu. Một bài nghiên cứu phát biểu một bài toán toán học. Một tiêu chuẩn như FIPS 203 quy định các thao tác và định dạng dữ liệu để những chương trình khác nhau có thể làm việc với nhau.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Năm 2024, cùng ngày công bố ML-KEM, NIST còn công bố tiêu chuẩn chữ ký số ML-DSA phát triển từ CRYSTALS-Dilithium. Một cơ chế giúp hai bên thiết lập bí mật chung, còn cơ chế kia dùng để ký và kiểm tra chữ ký.\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "Nếu trở lại tên gọi _Learning With Errors_, chữ dễ gây hiểu lầm nhất có lẽ vẫn là _errors_. Phần nhiễu là một đặc điểm của dữ liệu trong mô hình toán học. Lỗi lập trình trong một ứng dụng lại là chuyện khác.\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "Khi một tài liệu nhắc đến LWE, hãy xem tác giả đang nói về bài toán ban đầu của Regev, một biến thể như Module-LWE hay một tiêu chuẩn ứng dụng cụ thể. Ba tên gọi ấy không thay thế cho nhau.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài"
+    },
+    "ban-thao-voynich.md": {
+      "before": "2bd167f24a73335e15610f4738431a6d3bccbd60062531db47666a792c7f3f0d",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "d0e71748d3301a87aa610cb763403ea61eca2f166fa641199a4c428308676509",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "_Chưa ai xác định được bản thảo Voynich viết bằng ngôn ngữ nào. Thậm chí, ta còn chưa biết những nhóm ký hiệu cách nhau bằng khoảng trắng có phải là những từ theo nghĩa quen thuộc hay không._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Bản thảo hiện được lưu giữ tại [Thư viện Beinecke của Đại học Yale](https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript) với ký hiệu _MS 408_. Tên gọi quen thuộc của nó gắn với nhà buôn sách Wilfrid Voynich, người mua bản thảo năm 1912.\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Chẳng hạn, bên cạnh một hình cây có những dòng ngắn nom như chú thích. Nếu đó là tên cây, ta có thể hy vọng tìm lại tên ấy ở một trang khác có hình lá hoặc rễ tương tự.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "Nhưng hai người nhìn cùng một bức vẽ chưa chắc đã nhận ra cùng một loài cây. Một cách đọc dựa hoàn toàn vào tên cây mà người dịch đoán trước vì thế rất khó kiểm tra.\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Một hướng nghiên cứu khác bắt đầu từ những gì ai cũng có thể đếm. Nhóm ký hiệu nào hay đứng đầu dòng? Những nhóm nào thường xuất hiện cạnh nhau?\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "Đếm được các lần lặp chưa cho ta một bản dịch. Bù lại, nó cho phép hai người chưa thống nhất về cách đọc vẫn đối chiếu được kết quả của nhau.\r\n"
+          ]
+        ],
+        [
+          41,
+          1,
+          [
+            "Trước khi đi vào những con số ấy, ta hãy lần theo dấu vết của những người từng giữ cuốn sách.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Phòng thí nghiệm ở Đại học Arizona đã đo lượng carbon phóng xạ còn lại trong các mẫu da thuộc lấy từ bản thảo. Kết quả đưa niên đại của những tấm da về khoảng năm 1404 đến năm 1438.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Nhưng một tấm da không phải là một dòng chữ. Phép đo cho ta biết tuổi của vật liệu làm trang sách, chứ không trực tiếp cho biết ngày người chép đặt bút. Muốn tìm hiểu lớp chữ và tranh vẽ, các nhà nghiên cứu còn phải xem xét mực, màu và nét bút.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Có người còn tìm nguồn gốc của bản thảo ở châu Mỹ. Giả thuyết này dựa một phần vào sự giống nhau giữa vài cây trong tranh và những loài thực vật ở Trung Mỹ. Nhận diện một hình cây và đọc được phần chữ bên cạnh nó, tuy nhiên, là hai việc khác nhau.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Nếu cho rằng những hình cây này bắt nguồn từ châu Mỹ sau chuyến đi của Columbus năm 1492, ta phải giải thích vì sao người vẽ lại dùng những tấm da có niên đại sớm hơn nhiều thập kỷ. Còn một câu hỏi khác khó trả lời hơn. Chỉ dựa vào hình dáng của vài chiếc lá, ta có thể nhận ra chính xác một loài cây hay không?\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "Ta có thể mở một trang Voynich và chỉ ra chỗ một nhóm ký hiệu xuất hiện lần thứ hai. Ta chưa thể chỉ vào nhóm ký hiệu ấy và nói chắc nó có nghĩa là gì.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Ngay cả khi một nhóm chữ cứ trở lại trên những trang vẽ cây, vẫn còn nhiều cách hiểu. Nó có thể là tên cây, tên một bộ phận của cây hoặc một từ thường dùng khi mô tả hình dáng.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Một cách đọc đáng tin phải giải thích được vì sao cùng nhóm chữ ấy còn xuất hiện ở những chỗ khác. Người nghiên cứu có thể dành riêng một số trang, đặt ra quy tắc từ những trang còn lại rồi thử đọc phần đã để dành.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Nhờ vậy, một lời giải có thể được người khác kiểm tra. Nếu cứ gặp chữ khó lại phải nghĩ thêm một quy tắc mới, ta chưa biết mình đang đọc bản thảo hay đang kể câu chuyện của chính mình.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Vẻ hấp dẫn của cuốn sách nằm cả ở khoảng cách ấy. Ta nhận ra bàn tay người viết qua từng nét bút, còn tiếng nói của họ thì vẫn ở ngoài tầm nghe.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "bao-mat-sieu-du-lieu.md": {
+      "before": "9045ead9b6bfb919e0c62bc28cf390b96f48efd764c3f74d6dccb057d7b72ce2",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "719de922a2bb0ec4b125fa734801369bf95add3507d6786b3f4d819a4e742bb4",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Siêu dữ liệu tin nhắn tiết lộ điều gì?\r\n",
+            "description: Metadata là gì? Giờ gửi, tần suất liên lạc và địa chỉ IP cho ta biết gì về một cuộc trò chuyện khi nội dung tin nhắn đã được mã hóa đầu cuối?\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "Tuy vậy, từ chỗ nhìn thấy một liên lạc đến chỗ biết hai người đã nói gì vẫn còn một khoảng cách. Có thể thấy rõ điều ấy qua một ví dụ.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Giả sử trong bảng kê cuộc gọi có một dòng ghi số điện thoại của một phòng khám, giờ bắt đầu là 9 giờ 12 phút và thời lượng là ba phút. Những dữ kiện mô tả cuộc gọi ấy là siêu dữ liệu.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Ta biết một cuộc gọi đã diễn ra. Ta chưa biết người gọi đặt lịch khám cho mình, hỏi giờ làm việc hay đổi lịch hẹn giúp người thân.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Nếu nhiều cuộc gọi cùng hướng về một số điện thoại trong một buổi sáng, ta còn có thể nhận ra giờ cao điểm của phòng khám. Cùng một bảng kê, câu hỏi này dễ trả lời hơn câu hỏi ai đang mắc bệnh.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Tương tự, việc một người thường xuyên gọi đến văn phòng luật sư không cho biết họ là thân chủ, đồng nghiệp hay người nhà của luật sư.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Với một nhà báo, ngay cả việc để lộ mối liên hệ cũng có thể ảnh hưởng đến người cung cấp tin. Người quan sát không cần biết nội dung cuộc gọi mới có thể gây tổn hại.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Vì thế, khi nhìn vào một sơ đồ liên lạc, ta cần phân biệt đâu là dữ liệu ghi nhận trực tiếp và đâu là cách giải thích của người đọc sơ đồ.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Trong thiết kế [Sealed Sender](https://signal.org/blog/sealed-sender/) của [Signal](https://nhavan.vn/bai-viet/giao-thuc-signal-protocol), mục tiêu là giảm thông tin mà dịch vụ cần biết về người gửi khi chuyển một tin nhắn. Điều đó không làm biến mất mọi dữ liệu về thời điểm hay kết nối mạng.\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Quy định về việc thu thập và cung cấp dữ liệu thay đổi theo từng nước, từng loại dịch vụ và căn cứ của yêu cầu. Muốn biết một cơ quan có thể nhận được gì, còn phải xem dịch vụ thực sự lưu những dữ liệu nào.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Trong ví dụ về phòng khám, người đọc bảng kê không cần nghe trộm cuộc gọi để biết số điện thoại nào được gọi và vào lúc nào.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "Đổi sang ứng dụng nhắn tin, thông tin quan sát được sẽ khác. Nhà mạng có thể thấy thiết bị kết nối với một dịch vụ mà không biết người dùng đang nhắn cho ai trên dịch vụ đó.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Người nhận lại biết ai vừa gửi tin cho mình nhưng không nhất thiết biết địa chỉ mạng của người gửi. Không thể lấy những gì một bên nhìn thấy để suy ra mọi bên đều biết như nhau.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Muốn biết một ứng dụng bảo vệ siêu dữ liệu đến đâu, hãy hỏi nó cần thông tin gì để giao tin, thông tin nào được giữ lại và được giữ trong bao lâu.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Một cuốn sổ chỉ ghi giờ gọi không kể được toàn bộ câu chuyện. Nhưng với người cần giữ kín cả việc hai bên từng liên lạc, một dòng trong cuốn sổ ấy đã là điều đáng quan tâm.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "co-gioi-bi-mat.md": {
+      "before": "435792d13481c1790a73779a89dab1e03660ed48135cc9f09385a580c04d835b",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "7d866215615dd53413db7fd42d153907a7aa5a04aec65d6779c8c3b0726a9a4a",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Vì sao Arthur Scherbius muốn cơ giới hóa việc viết thư mật? Từ đĩa mã đến máy Enigma, câu chuyện bắt đầu với nhu cầu giữ kín điện tín thương mại.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Máy Enigma ngày nay thường được nhớ đến qua câu chuyện của [những nhà toán học Ba Lan và Anh](https://nhavan.vn/bai-viet/cong-pha-enigma). Nhưng trong những năm đầu, người ta còn phải thuyết phục khách hàng rằng việc giữ kín một bức điện đáng để họ bỏ tiền mua cả một cỗ máy.\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "Phát minh của Marconi như trêu ngươi quân đội, những người nhìn nó với một cảm giác lẫn lộn vừa thèm muốn vừa lo lắng. Lợi thế chiến thuật của sóng vô tuyến đã quá rõ ràng: nó cho phép liên lạc trực tiếp giữa 2 điểm bất kỳ mà không cần dây nối giữa chúng. Việc đặt đường dây như vậy thường là phi thực tế, đôi khi không thể thực hiện được. Trước kia, một viên chỉ huy hải quân trên cảng không thể liên lạc với tàu của mình, nó có thể bặt vô âm tín hàng tháng liên tục, nhưng sóng vô tuyến sẽ giúp anh ta điều phối cả một hạm đội bất kể các tàu đang ở đâu. Tương tự, sóng vô tuyến cũng giúp cho các tướng lĩnh chỉ huy các chiến dịch, giữ liên lạc liên tục với các tiểu đoàn mà không phụ thuộc vào sự di chuyển của họ. Sở dĩ tất cả các điều này đều có thể thực hiện được là nhờ bản chất của sóng vô tuyến, nó phát ra theo mọi hướng và đến được người nhận dù ở bất kỳ đâu.\r\n",
+            "\r\n",
+            "Tuy nhiên, tính chất lan truyền rộng khắp này của sóng vô tuyến cũng lại là điểm yếu nhất của nó trong quân sự, bởi vì thông tin cũng sẽ đến tay kẻ thù như đến tay người nhận định trước. Do vậy, một sự mã hóa đáng tin cậy là rất cần thiết. Nếu kẻ thù có thể dò bắt được mọi tín hiệu vô tuyến thì các nhà tạo mã phải tìm ra một phương cách ngăn chặn việc giải mã các tín hiệu này.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Việc phá được mật mã ADFGVX có thể coi là hiện tượng tiêu biểu của khoa mật mã trong suốt Thế chiến I. Mặc dù đây là một loại mật mã mới khá mạnh, song chúng cũng chỉ là một dạng biến thể hoặc tổ hợp của các loại mật mã đã bị hóa giải ở thế kỷ XIX. Tuy một số loại mật mã đó ban đầu đã mang lại sự an toàn, song cũng chẳng được lâu vì các nhà giải mã đều lần lượt phá được hết. Vấn đề lớn nhất của các nhà giải mã đó là phải xử lý một dung lượng thông tin liên lạc khổng lồ. Trước khi phát minh ra sóng vô tuyến, các bức thư chặn bắt được là những của quý hiếm và các nhà giải mã chỉ phải xử lý từng cái một.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Tuy nhiên, trong Thế chiến I, số lượng thông tin liên lạc bằng sóng vô tuyến là cực kỳ lớn, và cứ mỗi một bức thư chặn bắt được lại tạo ra một luồng các văn bản mật mã ổn định mà các nhà giải mã phải xử lý. Người ta ước tính rằng quân Pháp đã chặn bắt được hàng trăm triệu từ qua thông tin liên lạc của quân Đức trong suốt cuộc Đại chiến.\r\n",
+            "\r\n",
+            "Trong số những nhà giải mã thuộc thời kỳ chiến tranh thì người Pháp là có hiệu quả nhất. Khi bước vào cuộc chiến, họ đã là một đội ngũ giải mã mạnh nhất châu Âu, hậu quả của sự thất bại nhục nhã của quân Pháp trong cuộc chiến tranh giữa Pháp và Phổ. Napoleon III, với mong muốn phục hồi lại uy tín đang tàn tạ, đã xâm lược nước Phổ vào năm 1870, song ông đã không lường trước được sự liên minh giữa quân Phổ ở phía Bắc và các bang của Đức ở phía Nam. Dưới sự chỉ huy của Otto von Bismarck, quân Phổ đã nghiền nát quân Pháp, thôn tính các tỉnh Alsace và Loraine và chấm dứt sự thống trị của Pháp ở châu Âu.\r\n",
+            "\r\n",
+            "Sau đó, sự đe dọa triền miên của nước Đức liên bang dường như đã thúc đẩy các nhà giải mã Pháp phải làm chủ những kỹ năng cần thiết để cung cấp cho nước Pháp những thông tin tình báo chi tiết về các kế hoạch của kẻ thù.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Montgomery và de Grey đã gửi một phần bức điện được giải mã cho Đô đốc, Ngài William Hall, Giám đốc Cục tình báo hải quân, với mong muốn ông sẽ chuyển thông tin này cho phía Mỹ, nhờ đó có thể lôi kéo họ tham gia cuộc chiến. Tuy nhiên, Đô đốc Hall chỉ đơn giản cất nó vào két sắt và yêu cầu các nhà giải mã tiếp tục hoàn thiện nốt những phần còn bỏ trống. Ông do dự không muốn chuyển cho phía Mỹ bức điện chưa được giải mã hoàn chỉnh, vì e rằng còn có những thông tin quan trọng vẫn chưa được giải mã. Thực ra, ông cũng có một mối lo ngại khác lẩn quất trong đầu. Nếu nước Anh đưa bức điện Zimmermann đã được giải mã cho phía Mỹ thì những người Mỹ sẽ phản ứng lại bằng cách công khai chỉ trích kế hoạch xâm lược của Đức, và người Đức sẽ rút ra ngay kết luận rằng phương pháp mã hóa của họ đã bị hóa giải.\r\n",
+            "\r\n",
+            "Điều này sẽ khiến họ phải phát triển một hệ thống mật mã mới mạnh hơn, do đó sẽ làm mất đi một kênh tình báo quan trọng. Vả lại, Hall cũng hiểu rằng cuộc tấn công tổng lực bằng tàu ngầm sẽ diễn ra chỉ trong vòng 2 tuần nữa, mà chỉ nội điều đó thôi cũng đủ để khiến Tổng thống Wilson tuyên bố chiến tranh với Đức. Do đó không việc gì mà phải làm phương hại đến một nguồn tin tình báo giá trị, khi mà kết cục mong muốn dù thế nào cũng sẽ xảy ra.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Trong vòng 2 tuần kể từ khi Montgomery và de Grey lần đầu tiên báo cáo với Hall, họ đã hoàn thành việc giải mã. Thêm vào đó, Hall đã tìm ra cách khiến quân Đức không nghi ngờ gì về việc bí mật của họ đã bị phát lộ. Ông biết rằng von Bernstorff, Đại sứ Đức tại Washington, sẽ chuyển bức điện cho von Eckhardt, Đại sứ Đức tại Mexico, sau khi đã có một vài thay đổi nhỏ.\r\n",
+            "\r\n",
+            "Chẳng hạn, von Bernstorff sẽ bỏ đi những chỉ thị riêng cho ông ta và thay đổi địa chỉ. Von Eckhardt sau đó sẽ chuyển bức điện đã sửa đổi và đã được giải mã này cho Tổng thống Mexico. Nếu Hall bằng cách nào đó có được bức điện gửi đến Mexico thì nó có thể được công bố và người Đức sẽ cho rằng nó đã bị đánh cắp từ chỗ Chính phủ Mexico, chứ không phải bị người Anh chặn bắt được trên đường gửi tới Mỹ và giải mã nó. Hall liên lạc với điệp viên của mình ở Mexico, với biệt danh là Mr. H, và người này sẽ có nhiệm vụ đột nhập Cục Điện báo Mexico, để lấy chính xác thứ mà Hall cần – đó là bức điện Zimmermann gửi chính phủ Mexico.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Năm 1918, kỹ sư người Đức Arthur Scherbius đăng ký sáng chế cho một mẫu máy mã hóa dùng đĩa quay. Hai năm sau, ông cùng Richard Ritter lập hãng Scherbius & Ritter. Giữa đủ thứ sản phẩm của hãng, từ tua bin đến gối sưởi, Scherbius đặc biệt say mê ý tưởng đưa công việc của người viết mật thư vào một cỗ máy. Từ mẫu thử ấy, chiếc Enigma dần thành hình.\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "Một người muốn gửi đi một bức thư bí mật. Trước khi việc mã hóa bắt đầu, người này phải quay các đĩa mã hóa đến một vị trí khởi động nhất định. Có 17.576 cách sắp đặt có thể và vì vậy có 17.576 vị trí xuất phát khả dĩ. Sự thiết đặt ban đầu các đĩa mã hóa sẽ quyết định bức thư sẽ được mã hóa như thế nào. Chúng ta có thể hình dung máy Enigma qua hệ thống mã hóa tổng quát, và cách sắp đặt ban đầu sẽ quyết định các chi tiết chính xác của việc mã hóa. Nói cách khác, cách sắp đặt đầu tiên sẽ cung cấp cho ta khóa mã. Cách sắp đặt đầu tiên thường được quy định từ sổ mã, trong đó liệt kê khóa mã cho mỗi ngày và luôn có sẵn cho tất cả những ai tham gia vào hệ thống thông tin liên lạc. Việc phân phối sổ mã đòi hỏi phải có thời gian và sức lực, song vì chỉ có một khóa mã dùng cho một ngày nên có thể chỉ cần gửi đi một sổ mã có chứa 28 khóa mã, 4 tuần một lần. Đem so sánh, nếu quân đội sử dụng mật mã sổ tay dùng một lần thì cứ mỗi bức thư lại cần một khóa mã mới, vì vậy việc phân phối khóa mã sẽ là một nhiệm vụ khó khăn hơn nhiều. Một khi các đĩa mã hóa được thiết đặt theo yêu cầu hằng ngày trong sổ mã, người gửi có thể bắt đầu tiến hành mã hóa. Người này đánh vào chữ cái đầu tiên của bức thư, xem chữ cái nào xuất hiện trên bảng đèn và ghi lại nó, đó chính là chữ cái đầu tiên trong văn bản mật mã.\r\n",
+            "\r\n",
+            "Sau đó, đĩa mã hóa thứ nhất tự động quay đi một vị trí, người gửi đánh vào chữ cái thứ 2 và tiếp tục như vậy. Khi anh ta đã hoàn thành xong văn bản mật mã, chuyển nó cho điện báo viên và người này sẽ truyền bức thư đến người nhận định trước.\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Máy mã hóa của ông được đựng trong hộp nhỏ với kích thước chỉ cỡ 34 x 28 x 15 cm, song lại nặng tới 12 kg. Hình ảnh minh họa là một chiếc máy Enigma với nắp ngoài mở, sẵn sàng để sử dụng. Ta có thể nhìn thấy bàn phím dùng để đánh vào các chữ cái của văn bản thường và bên trên nó là bảng đèn nơi hiện lên các chữ cái mật mã. Phía dưới bàn phím là bảng ổ nối; có hơn sáu cặp chữ cái được hoán đổi nhờ bảng ổ nối này, vì máy Enigma này là thế hệ sau, đã được cải tiến đôi chút so với thiết kế ban đầu mà tôi vừa mô tả ở trên. Hình ảnh minh họa là một máy Enigma với nắp bên trong mở, để lộ thêm các chi tiết mà đặc biệt là 3 đĩa mã hóa.\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Thật không may là giá quá cao của máy đã làm e ngại nhiều khách hàng tiềm năng. Giới kinh doanh thì cho rằng họ không đủ tiền bạc để trang trải cho sự an toàn của Enigma, còn Scherbius thì cho rằng họ không có đủ tiền bạc là do không có nó. Ông đưa ra lý lẽ rằng một bức thư quan trọng sống còn bị bắt được bởi đối thủ cạnh tranh có khi còn làm cho công ty mất cả cơ nghiệp, nhưng chẳng mấy doanh nhân đếm xỉa tới lời ông nói. Quân đội Đức cũng không mấy mặn mà, vì họ đã lãng quên những thiệt hại do mật mã không an toàn của mình gây ra trong Thế chiến I.\r\n",
+            "\r\n",
+            "Chẳng hạn, họ đã bị lừa để tin rằng bức điện tín Zimmermann đã bị điệp viên Mỹ đánh cắp ở Mexico và vì vậy họ cho rằng sai lầm là ở chỗ an ninh của Mexico. Họ vẫn không hề ý thức được rằng bức điện trong thực tế đã bị Anh chặn bắt được và giải mã, và rằng sự thất bại của Zimmermann chính là sự thất bại của mật mã Đức.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài, ngắt đoạn"
+    },
+    "cong-pha-enigma.md": {
+      "before": "7e759c989ef3cc632d7aefb2ec8b355604a25e0393f63d8266cabaf163e97372",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "255cd1317419964261375f151001460df7d46eb435627b4e5543c4a41184939a",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: Ai đã góp phần giải mã Enigma?\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "_Trước khi Alan Turing đến Bletchley Park, ba nhà toán học Ba Lan đã dành nhiều năm nghiên cứu Enigma. Đó là Marian Rejewski, Jerzy Różycki và Henryk Zygalski. Mùa hè năm 1939, họ chia sẻ thành quả với các đồng nghiệp Anh và Pháp._\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Tốc độ từ bỏ hy vọng hóa giải Enigma của các nhà giải mã Đồng minh rõ ràng là ngược hẳn lại với sự kiên nhẫn của họ ngay thập kỷ trước của Thế chiến I. Đứng trước nguy cơ thất bại, các nhà giải mã Đồng minh đã làm việc ngày đêm để xâm nhập mật mã của Đức. Có vẻ như nỗi sợ hãi đã là động lực chính và hiểm họa là một trong những cơ sở cho việc giải mã thành công. Tương tự, cũng chính là nỗi sợ hãi và hiểm họa đã kích thích các nhà tạo mã Pháp vào cuối thế kỷ XIX, khi phải đối mặt với mối đe dọa ngày càng tăng của người Đức.\r\n",
+            "\r\n",
+            "Tuy nhiên, sau Thế chiến I, quân Đồng minh không còn sợ ai nữa. Người Đức đã bị tê liệt bởi thất bại và quân Đồng minh đang ở vị thế trội hơn, và do vậy họ dường như đánh mất hết nhiệt huyết của mình đối với mật mã. Các nhà giải mã của quân Đồng minh đã thu hẹp dần về số lượng và giảm dần về chất lượng.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Điều này đồng nghĩa với việc người gửi và người nhận thống nhất với nhau một khóa mã chính. Sau đó, thay vì sử dụng khóa mã chính này để mã hóa tất cả các bức thư thì họ chỉ sử dụng để mã hóa một khóa mã mới cho mỗi bức thư và mã hóa phần nội dung chính theo khóa mã mới. Nếu người Đức không sử dụng khóa mã thư thì tất cả – có lẽ là phải đến hàng ngàn thông tin với hàng triệu chữ cái – được gửi đi với cùng khóa mã ngày.\r\n",
+            "\r\n",
+            "Tuy nhiên, nếu khóa mã ngày chỉ được sử dụng để truyền khóa mã thư thì nó chỉ mã hóa một lượng nhỏ chữ cái. Nếu có 1.000 khóa mã thư được gửi đi trong một ngày thì khóa mã ngày chỉ mã hóa 6.000 chữ cái. Và vì mỗi khóa mã thư được lựa chọn ra một cách ngẫu nhiên và chỉ được sử dụng để mã hóa một bức thư thì nó mã hóa một lượng rất ít chữ cái, có lẽ chỉ vào khoảng vài trăm ký tự.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Mỗi ngày, anh lại nghiên cứu các khóa mã thư đã được mã hóa, chính là sáu chữ cái đầu tiên trong tất cả các bức thư chặn bắt được, và sử dụng thông tin đó để lập bảng các mối quan hệ. Điều này cho phép anh tìm ra các vòng liên kết, và số các liên kết trong mỗi vòng.\r\n",
+            "\r\n",
+            "Ví dụ, khi phân tích các chữ cái thứ nhất và thứ tư có thể tìm ra bốn vòng liên kết với số liên kết là 3, 9, 7 và 7. Phân tích chữ cái thứ hai và năm cũng cho bốn vòng với số liên kết là 2, 3, 9 và 12. Phân tích chữ cái thứ ba và sáu cho năm vòng liên kết với số liên kết là 5, 5, 5, 3 và 8. Như vậy, mặc dù Rejewski không biết khóa mã ngày song anh biết rằng nó tạo ra ba tập hợp các vòng liên kết với số vòng và số liên kết trong mỗi vòng như sau: 4 vòng từ chữ cái thứ 1 và thứ 4, với 3, 9, 7 và 7 liên kết 4 vòng từ chữ cái thứ hai và thứ 5, với 2, 3, 9 và 12 liên kết 5 vòng từ chữ cái thứ 3 và thứ 6, với 5, 5, 5, 3 và 8 liên kết Giờ thì Rejewski có thể đối chiếu với bảng tổng hợp của mình, trong đó có chứa mọi cách sắp đặt các đĩa mã hóa được lập theo loại vòng mà nó tạo ra. Nhờ có các số liệu trong bảng tổng hợp, gồm số vòng và số các liên kết trong ở mỗi vòng, anh ngay lập tức biết được cách sắp đặt các đĩa mã hóa của khóa mã ngày. Như vậy, các vòng cũng tựa như dấu vân tay, một bằng chứng cho biết sự định hướng và sự sắp đặt của các đĩa mã hóa. Rejewski làm việc như một viên thám tử tìm dấu vân tay ở hiện trường vụ án và sau đó sử dụng cơ sở dữ liệu để truy tìm kẻ nghi vấn.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Trung tâm của Bletchley Park là một tòa lâu đài lớn được xây dựng vào thế kỷ XIX theo kiểu Tudor-Gothic thời Victoria do Ngài Herbert Leon tài trợ. Tòa lâu đài, với thư viện, phòng ăn tối và phòng khiêu vũ lộng lẫy, là nơi điều hành trung tâm đối với toàn bộ hoạt động ở Bletchley. Chỉ huy ở đây là Alastair Denniston, giám đốc GC&CS, có văn phòng làm việc ở tầng một nhìn ra vườn, một quang cảnh mà chẳng mấy chốc đã bị làm hỏng bởi một loạt các nhà tạm mọc lên ở đó. Những căn nhà làm bằng gỗ tạm thời này được dùng cho các hoạt động giải mã khác nhau.\r\n",
+            "\r\n",
+            "Chẳng hạn, Nhà số 6 chuyên tấn công mạng lưới thông tin dùng Enigma của quân đội Đức. Nhà số 6 chuyển các bản giải mã đến cho Nhà số 3, tại đây các chuyên gia tình báo sẽ dịch thư từ và tìm cách khai thác thông tin. Nhà số 8 tập trung vào Enigma hải quân và họ chuyển các bản giải mã qua Nhà số 4 để dịch và thu thập thông tin tình báo. Ban đầu, Bletchley Park chỉ có khoảng 2 trăm nhân viên, nhưng trong vòng năm năm thì tòa lâu đài và các nhà tạm đã chứa đến bảy ngàn người cả nam lẫn nữ.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Sau khi đọc bài báo của Turing, các nhà toán học đã thất vọng rằng con quái vật của Gôdel đã không bị thuần phục nhưng, như là một niềm an ủi, Turing lại mang đến cho họ một bản thiết kế chi tiết của chiếc máy tính hiện đại có thể lập trình được. Turing đã biết đến công trình của Babbage và máy Turing vạn năng có thể xem như một sự hồi sinh của Máy Sai phân số 2.\r\n",
+            "\r\n",
+            "Trong thực tế, Turing đã tiến xa hơn nhiều, ông đã mang lại cho sự tính toán một cơ sở lý thuyết chắc chắn, làm cho máy tính đó có một tiềm năng không thể tưởng tượng được cho đến nay. Đó mới chỉ là vào những năm 1930 và công nghệ vẫn chưa tồn tại để biến máy Turing vạn năng trở thành hiện thực. Song, Turing không hề thất vọng vì lý thuyết của mình đã đi trước cả những gì khả thi về mặt công nghệ. Ông chỉ muốn có được sự thừa nhận từ bên trong cộng đồng toán học, những người đã thực sự tán thưởng bài báo của ông như là một trong những đột phá quan trọng nhất của thế kỷ. Lúc đó ông mới chỉ có 26 tuổi.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Turing đã rất yêu quý những năm ở Cambridge. Ngoài những thành công trong khoa học, ông còn được sống trong một môi trường đầy sự động viên và độ lượng. Đồng tính được chấp nhận rộng rãi trong trường đại học này và điều đó có nghĩa là ông được thoải mái trong các mối quan hệ mà không phải lo sợ có người biết và người khác nói gì. Tuy ông không có một mối quan hệ kéo dài và nghiêm túc nào, song ông dường như hài lòng với cuộc sống của mình.\r\n",
+            "\r\n",
+            "Sau đó, vào năm 1939, sự nghiệp khoa học của Turing đã dừng lại một cách đột ngột. Trường Mật mã của Chính phủ đã mời ông đến làm một nhà giải mã tại Bletchley và ngày 4 tháng 9 năm 1939, một ngày sau khi Neville Chamberlain tuyên bố chiến tranh với Đức, Turing đã chuyển từ khuôn viên sang trọng của trường Cambridge đến Quán trọ Crown ở Shenley Brook End.\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "Một khi sổ mã đã được chiếm một cách bí mật thì việc sử dụng các tin tức tình báo thu được cũng phải được thực hiện thận trọng hơn. Chẳng hạn, việc giải mã Enigma cho biết rất nhiều vị trí của tàu ngầm, song sẽ thật không thông minh nếu tấn công tất cả các tàu ngầm đó, vì một sự thành công tăng lên bất ngờ không lý giải nổi của quân Anh sẽ báo động cho quân Đức rằng các thông tin của họ đã bị giải mã.\r\n",
+            "\r\n",
+            "Chính vì vậy, quân Đồng minh đã cho phép một số tàu ngầm chạy thoát và tấn công những tàu ngầm khác, chỉ khi một máy bay thám thính đã được lệnh bay tới đó trước, nhờ đó mà biện minh được cho sự tiến đến của các tàu tiêu diệt sau đó vài giờ. Hoặc một lựa chọn khác, quân Đồng minh gửi các bức thư giả mô tả việc nhìn thấy các tàu ngầm Đức nhằm hợp lý hóa cho các cuộc tấn công sau đó.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "Cùng với việc hóa giải mật mã Enigma của Đức, Bletchley Park cũng thành công trong việc giải mã các thông tin của Nhật Bản và Italia. Các thông tin tình báo thu nhận được từ ba nguồn này được đặt mật danh là Ultra, và các hồ sơ Tình báo Ultra có trách nhiệm giúp cho quân Đồng minh có được một lợi thế rõ ràng trên tất cả các vũ đài trọng yếu của cuộc chiến. Ở Bắc Phi, Ultra đã hỗ trợ cho việc tiêu diệt các đường tiếp tế của Đức và thông báo cho quân Đồng minh về tình trạng lực lượng của Tướng Rommel, giúp cho Quân đoàn 8 đánh bại đội quân tiên phong của Đức. Ultra cũng đã cảnh báo về sự xâm lược của Đức vào Hy Lạp, giúp cho đội quân Anh ứng phó kịp, nên không bị thiệt hại nặng nề.\r\n",
+            "\r\n",
+            "Trong thực tế, Ultra đã cung cấp những báo cáo chính xác về tình hình của kẻ thù trên toàn vùng Địa Trung hải. Những thông tin này lại càng đặc biệt có giá trị khi mà quân Đồng minh đổ bộ vào Italia và Sicily năm 1943.\r\n"
+          ]
+        ],
+        [
+          292,
+          1,
+          [
+            "Trong suốt cuộc chiến tranh, các nhà giải mã Bletchley đã biết rằng việc giải mã của họ có tầm quan trọng sống còn, và cuộc tới thăm của Churchill càng khẳng định thêm quan điểm này. Song các nhà giải mã không bao giờ được cho biết các chi tiết của chiến dịch hay được biết những thông tin giải mã của họ đã được sử dụng như thế nào. Chẳng hạn, các nhà giải mã không hề được cho biết thông tin nào về ngày D và họ đã lập kế hoạch tổ chức một buổi khiêu vũ vào ngay buổi tối hôm trước cuộc đổ bộ.\r\n",
+            "\r\n",
+            "Điều này khiến viên chỉ huy Travis, Giám đốc Bletchley và là người duy nhất ở đó biết được tin cơ mật về ngày D, lo lắng. Ông ta không thể yêu cầu Ban Khiêu vũ của Nhà số 6 hủy bỏ sự kiện này vì điều đó sẽ chẳng khác gì một gợi ý rõ ràng rằng một cuộc tấn công lớn đang tới gần và như vậy là vi phạm quy tắc an ninh. Buổi khiêu vũ vẫn được phép tiến hành. Tình cờ, do thời tiết xấu, nên cuộc đổ bộ đã bị hoãn lại 24 giờ, nhờ đó mà các nhà giải mã đã có đủ thời gian để lại sức sau cuộc vui thâu đêm. Vào ngày đổ bộ, quân kháng chiến Pháp đã phá hủy phương tiện viễn thông trên đất liền, buộc quân Đức phải liên lạc bằng vô tuyến, điều này đã giúp cho Bletchley có cơ hội để chặn bắt và giải mã thêm nhiều thông tin hơn. Vào thời điểm có tính bước ngoặt này của cuộc chiến, Bletchley đã có thể cung cấp một bức tranh còn chi tiết hơn nữa về các chiến dịch quân sự của Đức.\r\n"
+          ]
+        ],
+        [
+          312,
+          1,
+          [
+            "Sau bản án, Turing mất quyền tiếp cận những tài liệu mật. Ông phải trải qua một đợt điều trị bằng hormone. Ngày 7 tháng 6 năm 1954, ông qua đời vì ngộ độc xianua, khi mới 41 tuổi. Cuộc điều tra khi ấy kết luận ông tự sát. Bên giường ông có một quả táo ăn dở. [Quả táo ấy chưa từng được xét nghiệm tìm xianua](https://www.surreycc.gov.uk/culture-and-leisure/history-centre/marvels/alan-turing), dù về sau nó trở thành chi tiết được kể đi kể lại nhiều nhất trong những câu chuyện về cái chết của ông.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, liên kết, thân bài, ngắt đoạn"
+    },
+    "giao-thuc-crystals-kyber.md": {
+      "before": "4e2e849fe5fc4c965eea4cd8cc655735ed84e49cc4a876a8943e0d284faecd12",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "324629d51f0f73021274f44827c0b30dbb0fb970b84e601a09f9bde1bc17f7f1",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: CRYSTALS-Kyber và ML-KEM khác nhau ở đâu?\r\n"
+          ]
+        ],
+        [
+          297,
+          1,
+          [
+            "### Cách đọc ba bộ tham số của ML-KEM\r\n"
+          ]
+        ],
+        [
+          299,
+          1,
+          [
+            "[FIPS 203](https://csrc.nist.gov/pubs/fips/203/final) quy định ba bộ tham số. Con số đứng sau tên ML-KEM không phải là độ dài tính bằng byte của khóa công khai hay của bí mật chung.\r\n"
+          ]
+        ],
+        [
+          301,
+          1,
+          [
+            "Nếu muốn biết một thiết bị phải công bố bao nhiêu dữ liệu, hãy nhìn vào hàng khóa công khai. Với ML-KEM-768, khóa này dài 1.184 byte.\r\n"
+          ]
+        ],
+        [
+          303,
+          1,
+          [
+            "Phía bên kia dùng khóa công khai để đóng gói khóa và gửi lại một bản mã dài 1.088 byte. Đây là bản mã của bước thiết lập khóa, chưa phải bức thư hay tệp ảnh người dùng muốn gửi.\r\n"
+          ]
+        ],
+        [
+          305,
+          1,
+          [
+            "Ở cả ba cột, bí mật chung đều dài 32 byte. Sự khác biệt về dung lượng nằm ở các khóa dùng để đóng gói, mở gói và ở bản mã trao đổi giữa hai bên.\r\n"
+          ]
+        ],
+        [
+          307,
+          1,
+          [
+            "Bảng dưới đây dùng tên và kích thước trong FIPS 203. Tên Kyber trong các tài liệu cũ cho biết nguồn gốc thiết kế, không bảo đảm hai phiên bản phần mềm có thể trao đổi dữ liệu với nhau.\r\n"
+          ]
+        ],
+        [
+          309,
+          1,
+          [
+            "| Tham số | ML-KEM-512 | ML-KEM-768 | ML-KEM-1024 |\r\n"
+          ]
+        ],
+        [
+          312,
+          7,
+          [
+            "| Nhóm an toàn theo NIST | 1 | 3 | 5 |\r\n",
+            "| Tổng số byte của khóa công khai và bản mã | 1568 | 2272 | 3136 |\r\n",
+            "| Tổng số byte của khóa công khai và khóa riêng | 2432 | 3584 | 4736 |\r\n",
+            "| Kích thước khóa công khai tính bằng byte | 800 | 1184 | 1568 |\r\n",
+            "| Kích thước khóa riêng tính bằng byte | 1632 | 2400 | 3168 |\r\n",
+            "| Kích thước bản mã tính bằng byte | 768 | 1088 | 1568 |\r\n",
+            "| Kích thước bí mật chung tính bằng byte | 32 | 32 | 32 |\r\n"
+          ]
+        ],
+        [
+          320,
+          1,
+          [
+            "Chẳng hạn, nếu chỉ cộng khóa công khai và bản mã ở cột giữa, ta được 2.272 byte. Khóa riêng không phải gửi đi. Tổng này chưa tính tiêu đề gói tin, chữ ký hoặc các thành phần khác của giao thức.\r\n"
+          ]
+        ],
+        [
+          322,
+          1,
+          [
+            "Khi so sánh các ứng dụng, cần xem chúng dùng bộ tham số nào và phiên bản giao thức nào. Một tên gọi chung như Kyber chưa đủ để suy ra dung lượng của cả phiên liên lạc.\r\n"
+          ]
+        ],
+        [
+          324,
+          1,
+          [
+            "Chẳng hạn, con số 1.568 byte ở cột cuối là kích thước của bản mã trong ML-KEM-1024. Nó không có nghĩa từng tin nhắn gửi cho bạn bè phải dài thêm 1.568 byte.\r\n"
+          ]
+        ],
+        [
+          326,
+          1,
+          [
+            "Trong PQXDH, phần dữ liệu này gắn với việc mở phiên. Các tin tiếp theo trong phiên được xử lý theo cơ chế cập nhật khóa của ứng dụng.\r\n"
+          ]
+        ],
+        [
+          328,
+          1,
+          [
+            "Khi đọc bảng, ta cũng cần phân biệt kích thước dữ liệu với nhóm an toàn do NIST quy định.\r\n"
+          ]
+        ],
+        [
+          330,
+          1,
+          [
+            "Kích thước có thể kiểm tra trực tiếp bằng cách đếm số byte. Chẳng hạn, ở ML-KEM-512, khóa công khai dài 800 byte và bản mã dài 768 byte.\r\n"
+          ]
+        ],
+        [
+          332,
+          1,
+          [
+            "Các số 1, 3 và 5 ở hàng nhóm an toàn lại là nhãn phân loại. Chúng không chỉ số byte, số lần chạy thuật toán hay số năm sử dụng.\r\n"
+          ]
+        ],
+        [
+          334,
+          1,
+          [
+            "Nếu cần dự trù dung lượng lưu trên thiết bị, hãy nhìn vào hàng kích thước khóa. Nếu cần tính lưu lượng trao đổi, hãy xem những trường nào thực sự được gửi qua mạng.\r\n"
+          ]
+        ],
+        [
+          336,
+          1,
+          [
+            "Việc chọn cột nào để đối chiếu phụ thuộc vào bộ tham số mà phiên bản giao thức quy định.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, đề mục, liên kết, thân bài"
+    },
+    "giao-thuc-hkdf.md": {
+      "before": "915241614037ac48b709a9e51e4ff3c628b64522e602370533c25715a63c6d81",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "009ae78cd90233194453c67638e567665b4dfe4a19fbaf52f0b4cc0074b8faec",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: HKDF là gì và dẫn xuất khóa như thế nào?\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Giả sử Alice và Bob cùng mở một cuộc trò chuyện. Nếu cả hai chỉ yêu cầu HKDF tạo một khóa dài 32 byte từ cùng dữ liệu, họ sẽ nhận cùng một dãy byte. Gọi một bản là _khóa gửi_ và bản kia là _khóa nhận_ sau khi tính xong không làm chúng khác nhau.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Muốn tách hai chiều liên lạc, giao thức có thể dùng hai nhãn ngữ cảnh khác nhau ngay trong bước Expand. Cả Alice lẫn Bob đều phải hiểu nhãn nào chỉ chiều từ Alice đến Bob.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "HKDF dùng HMAC để thực hiện các bước tính này. Trước khi trở lại ví dụ, ta hãy xem HMAC nhận gì và cho ra kết quả gì.\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "Bước Expand nhận khóa trung gian, thông tin ngữ cảnh và độ dài đầu ra cần lấy. Độ dài này được tính bằng byte.\r\n"
+          ]
+        ],
+        [
+          201,
+          1,
+          [
+            "Theo [RFC 5869](https://www.rfc-editor.org/rfc/rfc5869.html), một lần Expand cho ra tối đa 255 lần độ dài đầu ra của hàm băm. Với SHA-256, mỗi khối dài 32 byte nên giới hạn là 8.160 byte. Nếu ứng dụng cần 48 byte, nó lấy đủ khối đầu tiên và 16 byte đầu của khối tiếp theo.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, liên kết, thân bài"
+    },
+    "giao-thuc-pqxdh.md": {
+      "before": "c527d4c529b54bded4fe4ae17c744c91ad9f501010c46806259b53782848a878",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "221cdc6218b79844402772f8c6a330b5ed4cd7f7ca8735471c0896e1544760fe",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: PQXDH bổ sung gì cho X3DH khi người nhận đang ngoại tuyến? Vì sao bảo vệ bí mật chung và xác thực người liên lạc là hai việc khác nhau?\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Khi Bob mở điện thoại, tin nhắn đầu tiên của Alice có thể đã nằm trên máy chủ từ vài giờ trước. Bob cần biết phải dùng những khóa nào đã lưu trên máy mình để bắt đầu cuộc trò chuyện.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Trong đặc tả, mỗi loại khóa có tên và ký hiệu riêng. Có khóa dùng để nhận diện thiết bị, có khóa được công bố trước để Alice gửi tin ngay cả khi Bob vắng mặt.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Ngoài những khóa quen thuộc của X3DH, Bob còn công bố khóa dùng cho cơ chế đóng gói khóa hậu lượng tử. Alice gửi kèm bản mã của bước đóng gói trong thông điệp mở đầu.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Khi đọc bảng ký hiệu, hãy để ý sự khác nhau giữa bản mã này và phần nội dung tin nhắn. Bob cần xử lý phần thứ nhất trước khi có thể đọc phần thứ hai.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Ta sẽ lần lượt gặp các tham số dùng chung, các khóa của từng thiết bị và dữ liệu đi cùng lời chào đầu tiên.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "[Đặc tả PQXDH](https://signal.org/docs/specifications/pqxdh/) dùng tên PQKEM cho cơ chế đóng gói khóa hậu lượng tử. Trong bài giới thiệu năm 2023, Signal nêu lựa chọn CRYSTALS-Kyber. Đến tháng 8 năm 2024, NIST mới công bố tiêu chuẩn ML-KEM phát triển từ Kyber.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Khi một khóa bí mật dùng một lần đã hoàn thành nhiệm vụ, thiết bị cần xóa khóa đó theo quy định của giao thức. Việc này không tự xóa bản rõ của tin nhắn mà người dùng đã lưu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, liên kết, thân bài"
+    },
+    "giao-thuc-signal-protocol.md": {
+      "before": "21222da2f318a60c4e2005417c2bbc4b52962a1b3f89ad033d00211959e48be2",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "a830d1958171b5fc72dbe95b6f7856f90be580ee4a99b9823f5d197065ac24ff",
+      "delta": [
+        [
+          47,
+          1,
+          [
+            "Giả sử bạn nhắn cho một người bạn vừa xuống tàu và chưa có mạng. Ứng dụng có thể gửi lời hẹn ngay vì điện thoại người kia đã công bố trước một số khóa công khai.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Khi người bạn lên mạng và trả lời, hai máy đã có một phiên liên lạc. Ứng dụng cập nhật khóa trong phiên ấy thay vì làm lại toàn bộ thủ tục làm quen cho mỗi câu trả lời.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Nếu người bạn liên kết thêm máy tính, tên trong danh bạ của bạn vẫn vậy. Nhưng từ phía ứng dụng, bây giờ có thêm một thiết bị cần nhận tin.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Ba thời điểm ấy giải thích vì sao trong một cuộc trò chuyện ta gặp nhiều loại khóa. Có khóa gắn với thiết bị, có khóa giúp mở phiên và có khóa chỉ dùng cho một tin.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Trong [mật mã bất đối xứng](https://nhavan.vn/bai-viet/ma-khoa-cong-khai), thiết bị có thể công bố một khóa và giữ kín khóa riêng tương ứng. Ở bước mở phiên, người gửi cần phân biệt khóa dùng để nhận diện thiết bị với những khóa đã được chuẩn bị cho các cuộc trò chuyện mới.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "X3DH cho phép mở phiên khi hai thiết bị không cùng trực tuyến. Trong [tài liệu của Signal](https://signal.org/docs/), bạn còn gặp PQXDH ở chính bước này. Hai tên gọi mô tả những cách thiết lập phiên khác nhau.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "giao-thuc-x3dh.md": {
+      "before": "c46fc24e484e0d489ee9b6a501f5dc2ec944eedc568cee958c944814c23376b0",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "b2989d89369b322b5989fa3a75e0dbcc061525f9d9a8f595cf61ae1f3b9f8076",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: X3DH mở phiên khi người nhận ngoại tuyến\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "Chữ ký giúp người gửi kiểm tra khóa công bố trước có khớp với khóa định danh đã nhận hay không. Việc xác nhận khóa định danh thực sự thuộc về người mình muốn liên lạc vẫn là một câu hỏi riêng.\r\n"
+          ]
+        ],
+        [
+          327,
+          1,
+          [
+            "Số khóa dùng một lần trên máy chủ sẽ giảm dần mỗi khi có người lấy một gói khóa để bắt đầu phiên mới.\r\n"
+          ]
+        ],
+        [
+          329,
+          1,
+          [
+            "Thiết bị của Đan Nguyên có thể kiểm tra định kỳ và bổ sung khóa khi cần. [Đặc tả X3DH](https://signal.org/docs/specifications/x3dh/) không bắt điện thoại chạy nền liên tục để theo dõi số lượng khóa còn lại.\r\n"
+          ]
+        ],
+        [
+          331,
+          1,
+          [
+            "Khóa công bố trước có chữ ký cũng được thay theo định kỳ. Thiết bị có thể giữ khóa riêng cũ thêm một thời gian để xử lý những tin mở phiên đã gửi trước lúc thay khóa nhưng đến muộn.\r\n"
+          ]
+        ],
+        [
+          333,
+          1,
+          [
+            "Nếu máy chủ đã hết khóa dùng một lần thì sao? Theo X3DH, máy chủ vẫn trả các khóa còn lại trong gói. Bên gửi có thể mở phiên mà không có thành phần tùy chọn ấy.\r\n"
+          ]
+        ],
+        [
+          477,
+          1,
+          [
+            "Khi Alice nhấn gửi, điện thoại của Bob có thể vẫn đang tắt. Alice đã có đủ thông tin để chuẩn bị tin đầu tiên, còn Bob chưa hề xử lý tin ấy.\r\n"
+          ]
+        ],
+        [
+          479,
+          1,
+          [
+            "Đến khi lên mạng, máy Bob dùng các khóa riêng tương ứng với những khóa công khai mà Alice đã chọn. Nếu hai bên thu được cùng bí mật và tin đầu tiên được xác thực thành công, Bob có thể đọc lời chào.\r\n"
+          ]
+        ],
+        [
+          481,
+          1,
+          [
+            "Đến đây, X3DH đã làm xong phần việc của mình. Cách cập nhật khóa cho những tin trả lời tiếp theo thuộc về giao thức sử dụng kết quả của X3DH.\r\n"
+          ]
+        ],
+        [
+          483,
+          1,
+          [
+            "Vì vậy, khi một tài liệu nói X3DH cho phép nhắn tin ngoại tuyến, hãy hiểu rằng hai người không phải có mặt cùng lúc. Mỗi thiết bị vẫn cần kết nối để gửi hoặc nhận dữ liệu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, liên kết, thân bài"
+    },
+    "le-chiffre-indechiffrable.md": {
+      "before": "9d8040e3c03b6870286befc9674f50a2fe006ab68a95fcdd0d9cbc7cb25d58e0",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "ad464cbf5edacba39a0b020c23a79bdc29e0ad31ec2bbd52359a9107840f5316",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: Vì sao mật mã Vigenère từng được tin dùng?\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "_Người Pháp từng gọi mật mã Vigenère là le chiffre indéchiffrable, nghĩa là mật mã không thể giải được. Có một điều trớ trêu khác trong tên gọi ấy. Người mô tả phương pháp mà ngày nay ta quen gọi là Vigenère lại là một người Ý._\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Năm 1553, Giovan Battista Bellaso công bố cuốn _La cifra del Sig. Giovan Battista Bellaso_. Hơn ba mươi năm sau, nhà ngoại giao Pháp Blaise de Vigenère xuất bản chuyên luận của mình. Để hiểu vì sao tên tuổi của những người này gắn với cùng một câu chuyện, ta cần trở lại nước Ý thời Phục hưng.\r\n"
+          ]
+        ],
+        [
+          41,
+          1,
+          [
+            "Mặc dù đã tình cờ chạm được vào một đột phá quan trọng bậc nhất trong suốt hơn một ngàn năm, song Alberti lại không phát triển ý tưởng của mình thành một hệ thống mã hóa hoàn chỉnh. Nhiệm vụ này đã rơi vào tay một nhóm những trí thức khác nhau, nhưng tất cả họ đều dựa trên ý tưởng ban đầu của ông. Người đầu tiên phải kể đến là Johannes Trithemius, Cha tu viện trưởng người Đức sinh năm 1462, sau đó là Giovanni Porta, một nhà khoa học người Italia sinh năm 1535 và cuối cùng là Blaise de Vigenère, một nhà ngoại giao người Pháp, sinh năm 1523. Vigenère bắt đầu làm quen với các bài viết của Alberti, Trithemius và Porta khi ông được cử sang Rôm làm công tác ngoại giao nhiệm kỳ 2 năm, lúc đó ông mới 26 tuổi. Lúc đầu, sự quan tâm của ông đến khoa học mật mã chỉ đơn thuần có tính thực hành và gắn liền với công việc ngoại giao của ông.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "Sau đó, vào tuổi 39, Vigenère quyết định rằng ông đã kiếm đủ tiền để có thể rời bỏ con đường công danh và tập trung vào việc nghiên cứu. Chỉ lúc đó, ông mới nghiên cứu kỹ các ý tưởng của Alberti, Trithemius và Porta, biến chúng thành một dạng mật mã mới chặt chẽ và mạnh hơn.\r\n",
+            "\r\n",
+            "Tên Vigenère dần trở thành tên quen dùng cho phương pháp mà Bellaso đã mô tả trước đó. Bản thân Vigenère cũng đề xuất một hệ thống khác, dùng chính một phần thông điệp làm khóa. Sức mạnh của mật mã Vigenère là ở chỗ nó không chỉ sử dụng một mà là 26 bảng chữ cái mật mã khác nhau để mã hóa thông tin. Bước đầu tiên trong quá trình mã hóa là vẽ một bảng gọi là hình vuông Vigenère như trình bày trong bảng minh họa, trong đó bảng chữ cái thường được tiếp nối bằng 26 bảng chữ cái mật mã, mỗi bảng lại dịch chuyển đi một chữ cái so với bảng chữ cái đứng ngay trước nó. Như vậy, dòng 1 biểu thị bảng chữ cái mật mã với độ dịch chuyển Ceasar là 1, tức là nó có thể được dùng để thực hiện một mã dịch chuyển Ceasar, trong đó, mỗi chữ cái trong bảng chữ cái thường được thay thế bằng chữ cái đứng ngay sau nó. Tương tự, dòng 2 biểu thị bảng chữ cái mật mã với độ dịch chuyển Ceasar là 2 và cứ tiếp tục như vậy. Dòng trên cùng của hình vuông, viết ở dạng chữ thường, biểu thị các chữ cái trong văn bản thường. Bạn có thể mã hóa mỗi chữ cái trong văn bản thường theo một trong 26 bảng chữ cái mật mã bất kỳ. Chẳng hạn, nếu sử dụng bảng mật mã số 2, thì chữ cái _a_ được mã hóa thành _C,_ nhưng nếu dùng bảng mật mã số 12 thì _a_ được mã hóa thành _M._\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Chuyên luận _Traicté des chiffres_ của Vigenère ra đời năm 1586. Cũng trong năm ấy, những lá thư của Mary Stuart gửi Anthony Babington rơi vào tay Thomas Phelippes. Người ta có thể tự hỏi liệu số phận của Nữ hoàng Scotland có đổi khác nếu thư ký của bà biết đến cuốn sách này. Đó vẫn là một câu hỏi của người đời sau.\r\n"
+          ]
+        ],
+        [
+          209,
+          1,
+          [
+            "Giả sử từ khóa mã thực sự gồm có 5 chữ cái, bước tiếp theo là tìm ra các chữ cái thực của từ khóa. Lúc này, chúng ta ký hiệu từ khóa mã là L1-L2-L3-L4-L5, trong đó L1 biểu thị chữ cái thứ nhất và cứ tiếp tục như vậy. Quá trình mã hóa sẽ bắt đầu với việc mã hóa chữ cái thứ nhất trong văn bản thường theo chữ cái thứ nhất trong từ khóa là L1. L1 xác định một dòng trong hình vuông Vigenère, nghĩa là cung cấp một bảng chữ cái mã dùng để thay thế cho chữ cái đầu tiên trong văn bản thường.\r\n",
+            "\r\n",
+            "Tuy nhiên, đến khi mã hóa chữ cái thứ 2, người mã hóa sẽ phải sử dụng L2 để xác định một dòng khác trong hình vuông Vigenère, tức là cung cấp một bảng chữ cái mã khác. Chữ cái thứ 3 sẽ được mã hóa theo L3, chữ cái thứ 4 theo L4 và thứ 5 theo L5. Mỗi chữ cái trong từ khóa sẽ cung cấp một bảng chữ cái mật mã khác nhau cho việc mã hóa. Tuy nhiên, đến chữ cái thứ 6 trong văn bản thường sẽ quay trở lại mã hóa theo L1, chữ cái thứ 7 theo L2 và cứ tiếp tục vòng lặp như vậy. Nói cách khác, mật mã dùng nhiều bảng chữ cái ở đây gồm 5 bảng chữ cái mật mã, mỗi bảng chịu trách nhiệm mã hóa 1/5 văn bản gốc và điều quan trọng nhất là chúng ta đã biết làm thế nào để giải mã đối với bảng mật mã dùng một bảng chữ cái.\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "Vậy tại sao Babbage lại không công bố việc hóa giải thành công một loại mật mã có tính chất sống còn như vậy? Chắc có lẽ ông vốn có thói quen không bao giờ kết thúc các dự án và không công bố những khám phá của mình, và đây cũng chỉ là một ví dụ nữa về thái độ không mấy dấn thân của ông.\r\n",
+            "\r\n",
+            "Tuy nhiên, cũng có một cách giải thích khác. Khám phá của ông xuất hiện ngay sau khi nổ ra Cuộc chiến tranh Crimê và có một thuyết cho rằng mật mã Vigenère là một lợi thế rõ ràng của người Anh trước kẻ thù người Nga của họ. Cũng có thể là Tình báo Anh đã yêu cầu Babbage giữ bí mật kết quả của ông, nhờ đó đã giúp họ đi trước phần còn lại của thế giới 9 năm trời. Nếu đúng là như vậy thì nó cũng phù hợp với truyền thống bưng bít những thành quả giải mã vì an ninh quốc gia đã tồn tại từ lâu, một tập quán vẫn còn tiếp tục trong thế kỷ XX.\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "Một ví dụ khác về sự quen thuộc của công chúng với mật mã đó là sự sử dụng rộng rãi việc mã hóa bằng lỗ châm kim. Nhà viết sử người cổ Hy Lạp là Aeneas đã khuyến nghị chuyển thư tín bí mật bằng cách dùng kim châm những lỗ nhỏ dưới các chữ cái nhất định trong một trang văn bản, mà bề ngoài tưởng như là vô hại, nó nhìn giống như có một số chấm nhỏ dưới một số chữ cái trong đoạn văn mà bạn đang đọc. Nhưng xem kỹ ra, đây lại là lá thư bí mật mà người nhận định trước có thể đọc được dễ dàng.\r\n",
+            "\r\n",
+            "Tuy nhiên, nếu người ngoài nhìn thoáng qua, họ có thể không nhận thấy những lỗ châm kim và do đó không biết đó là một bức thư bí mật. 2.000 năm sau, những người Anh viết thư cũng đã sử dụng chính phương pháp này, không phải để bảo vệ bí mật mà là để tránh phải trả cước phí. Trước khi sử dụng hệ thống bưu phí vào giữa những năm 1800, gửi một bức thư đi cứ 100 dặm tốn một siling, vượt quá khả năng chi trả của hầu hết người dân. Tuy nhiên, báo chí thì lại được gửi miễn cước phí và điều này đã tạo khe hở cho những thần dân tằn tiện của nữ hoàng Victoria. Thay vì viết và gửi thư, người ta sử dụng lỗ châm kim để viết thư trên trang nhất của tờ báo. Sau đó họ gửi báo qua bưu điện mà không phải trả một xu nào.\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "Moriss đã bảo vệ chiếc hộp một cách đầy trách nhiệm, chờ Beale quay trở lại lấy, song người đàn ông da sạm đen đầy bí ẩn ấy đã không bao giờ quay trở lại Lynchburg. Ông đã biến mất mà không một lời giải thích, và không bao giờ có ai còn trông thấy ông nữa. 10 năm sau, Moriss lẽ ra đã có thể theo chỉ dẫn của lá thư và mở hộp nhưng ông dường như vẫn lưỡng lự không muốn phá khóa. Lá thư của Beale có nhắc tới một bức thư khác sẽ được gửi tới cho Moriss vào tháng 6 năm 1832 để giải thích cách giải mã những giấy tờ bên trong chiếc hộp.\r\n",
+            "\r\n",
+            "Tuy nhiên, bức thư đã không bao giờ đến và có lẽ vì vậy mà Moriss cảm thấy là sẽ chẳng ích lợi gì khi mở chiếc hộp nếu như ông không thể giải mã được những gì có bên trong nó. Cuối cùng, vào năm 1845, sự tò mò của Moriss đã chiến thắng và ông đã phá khóa. Trong chiếc hộp là 3 tờ giấy với các ký tự đã được mã hóa và một bức thư Beale viết bằng tiếng Anh thông thường.\r\n"
+          ]
+        ],
+        [
+          351,
+          1,
+          [
+            "Một thuyết khác giải thích về sức mạnh không thể phá nổi của Beale đó là tác giả cuốn sách đã thay đổi chúng một cách có cân nhắc trước khi cho xuất bản. Có lẽ tác giả chỉ muốn buộc chìa khóa mã, mà rõ ràng là nó đang ở trong tay người bạn của Beale ở St. Louis, phải lộ diện. Nếu ông xuất bản chính xác bản mật mã thì người bạn đó có thể giải được mã, rồi đi chiếm đoạt kho vàng, và những nỗ lực của tác giả sẽ chẳng được đền đáp gì.\r\n",
+            "\r\n",
+            "Tuy nhiên, nếu bản mật mã bị thay đổi đi thì người bạn đó cuối cùng cũng sẽ nhận ra rằng ông ta phải cần đến sự giúp đỡ của tác giả và sẽ liên lạc với nhà xuất bản Ward và người này sẽ thông báo cho tác giả. Tác giả sau đó có thể trao bản mật mã chính xác để đổi lấy một phần của kho báu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, thân bài, ngắt đoạn"
+    },
+    "lich-su-mat-ma.md": {
+      "before": "19513e949e33a82b118c5c01a3004d84eb26a7cfe34a459fe0d924e64e8b5ad6",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "0e4cbd0a0f381a4f3790f2569357eac0be0e23e420839cb9094d1a5ad03249cf",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: Lịch sử mật mã học từ Sparta đến Internet\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Ngày 8 tháng 6 năm 2021, [Europol](https://www.europol.europa.eu/media-press/newsroom/news/800-criminals-arrested-in-biggest-ever-law-enforcement-operation-against-encrypted-communication) công bố kết quả chiến dịch Trojan Shield. Hơn 800 người bị bắt. Một trong những đầu mối quan trọng nhất của cuộc điều tra nằm ngay trên điện thoại mà những người tham gia đường dây vẫn dùng để liên lạc.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Họ mua những chiếc máy cài sẵn ứng dụng ANOM vì tin rằng chỉ người ở hai đầu cuộc trò chuyện mới đọc được tin nhắn.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Điều người mua không biết là FBI đã cùng cảnh sát Australia vận hành chính mạng liên lạc ấy. Các nhà điều tra nhận được bản sao của những thông điệp đi qua hệ thống.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Nếu người đưa thư cũng là người cung cấp giấy, phong bì và con dấu thì ta phải tin người ấy đến mức nào?\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Theo Europol, các cơ quan điều tra đã xem xét hơn 27 triệu tin nhắn. Câu chuyện đặt ra một vấn đề đã có từ rất lâu trước khi điện thoại ra đời. Một bức thư đi từ tay người viết đến tay người nhận qua những ai?\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Trong trường hợp ANOM, chính cách tổ chức dịch vụ đã cho phép người ngoài đọc được tin. Vì thế, chỉ biết tên thuật toán mã hóa chưa đủ để đánh giá một hệ thống liên lạc.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, liên kết, thân bài"
+    },
+    "ma-khoa-cong-khai.md": {
+      "before": "44da25d38a96f5f651ceafe71b7457109c69bbbe2e9a0aa09e97813f23e912f8",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "6f87028fc67e65dc01e532a3342b7fb3ddbc6ab91ac04be6cffed656a0dbaa9b",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Chiếc khóa mở trong câu chuyện là khóa công khai của Bob. Chìa để mở hộp là khóa riêng mà Bob giữ. Alice vẫn cần biết chiếc khóa mình nhận đúng là của Bob. Nếu người mang khóa đến đã đưa nhầm thì sao?\r\n",
+            "\r\n",
+            "Bây giờ thử đổi câu hỏi. Bob muốn biết thư có đúng do Alice viết hay không. Lần này, Alice dùng khóa ký riêng của mình để ký thư. Bob dùng khóa công khai tương ứng của Alice để kiểm tra chữ ký. Một lá thư có thể mang chữ ký mà bất cứ ai cũng đọc được.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Mật mã Lorenz được sử dụng để mã hóa các thông tin liên lạc giữa Hitler và các tướng lĩnh của ông ta. Việc mã hóa được thực hiện bởi máy Lorenz SZ40, vận hành tương tự như máy Enigma song phức tạp hơn nhiều và nó đã đặt ra một thách thức lớn hơn cho các nhà giải mã ở Bletchley. Tuy nhiên, 2 nhà giải mã của Bletchley là John Tiltman và Bill Tutte đã tìm ra điểm yếu trong cách sử dụng mật mã Lorenz, một sơ hở mà Bletchley có thể tận dụng và nhờ đó mà họ đọc được các thư tín của Hitler.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Sử dụng máy tính để mã hóa, xét trong phạm vi lớn, cũng rất giống với các dạng mã hóa truyền thống. Thực tế thì chỉ có 3 khác biệt đáng kể giữa mã hóa bằng máy tính và mã hóa cơ học vốn là cơ sở của những loại mật mã như Enigma. Sự khác biệt thứ nhất là máy mã hóa cơ học bị hạn chế bởi khả năng chế tạo trên thực tế, trong khi máy tính có thể bắt chước một máy mã trên lý thuyết với độ phức tạp cực lớn.\r\n",
+            "\r\n",
+            "Chẳng hạn, máy tính có thể lập trình bắt chước hoạt động của hàng trăm đĩa mã hóa, một số đĩa quay theo chiều kim đồng hồ, một số quay ngược lại, số đĩa khác lại biến mất cứ sau mỗi 10 chữ cái, và số đĩa khác nữa lại quay ngày càng nhanh trong quá trình mã hóa. Một máy cơ học kiểu như vậy là không thể chế tạo được trong thực tế, song máy tính tương đương với nó có thể tạo được mật mã có độ an toàn cao.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Trong suốt những năm 1960, máy tính trở nên mạnh hơn và đồng thời cũng rẻ hơn. Các hãng kinh doanh ngày càng có khả năng chi phí cho máy tính và sử dụng chúng để mã hóa các thông tin quan trọng của mình như chuyển tiền hay những cuộc thương thảo bí mật.\r\n",
+            "\r\n",
+            "Tuy nhiên, khi ngày càng nhiều hãng mua máy tính và khi việc mã hóa trong giới kinh doanh lan rộng thì các nhà tạo mã lại phải đối mặt với những vấn đề mới, những khó khăn không tồn tại khi khoa học mật mã chỉ dành riêng cho chính phủ và quân đội. Một trong những lo ngại cơ bản đó là vấn đề về tiêu chuẩn hóa. Một công ty có thể sử dụng hệ thống mã hóa riêng để bảo đảm an toàn cho thông tin nội bộ của mình song không thể gửi một thông tin bí mật đến cho một tổ chức bên ngoài trừ phi người nhận cũng sử dụng cùng hệ thống mã hóa đó. Cuối cùng, vào ngày 15 tháng 5 năm 1973, Cục Tiêu chuẩn Quốc gia Hoa Kỳ đã lên kế hoạch giải quyết vấn đề này, và chính thức yêu cầu đề xuất một hệ thống mã hóa chuẩn cho phép giới kinh doanh có thể trao đổi bí mật với nhau.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Hãy tưởng tượng rằng Alice và Bob sống trong cùng một đất nước nơi mà hệ thống bưu điện là hoàn toàn phi đạo đức, những nhân viên bưu điện có thể đọc bất cứ thông tin nào không được bảo đảm. Một hôm, Alice muốn gửi một bức thư rất riêng tư cho Bob. Cô bỏ thư vào một hộp sắt, đóng lại và bảo vệ nó bằng khóa móc và chìa khóa. Cô gửi hộp có khóa móc ở bưu điện và giữ lại chìa khóa.\r\n",
+            "\r\n",
+            "Tuy nhiên, khi cái hộp đến chỗ Bob, anh không thể mở được nó ra vì không có chìa khóa. Alice có tính đến chuyện bỏ chìa khóa vào một cái hộp khác, khóa lại và gửi đến cho Bob, song không có chìa khóa thì Bob cũng không thể mở được chiếc hộp thứ 2 và vì vậy không thể lấy được chìa khóa để mở hộp thứ nhất. Chỉ có một cách là Alice đánh một chiếc chìa khóa nữa và đưa trước cho Bob khi họ gặp nhau lúc uống cà phê. Cho đến đây, tôi đã kể lại một câu chuyện cũ chỉ có điều là theo một kịch bản mới. Tránh việc phân phối chìa khóa mã dường như là một điều không thể về mặt logic – chắc chắn rồi, vì nếu Alice muốn khóa thứ gì đó trong hộp mà chỉ có Bob mới mở được thì cô ấy phải đưa cho anh ta một chìa khóa khác. Trao đổi chìa khóa là một phần không thể thiếu trong việc mã hóa – hay là không phải như vậy?\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Bob và Alice đã trao đổi thông tin đủ để giúp họ thiết lập nên một chìa khóa mã, song thông tin này lại không đủ với Eve để tính toán ra chìa khóa mã. Cũng tương tự như sơ đồ của Hellman, hãy tưởng tượng một mật mã bằng cách nào đó dùng màu sắc làm chìa khóa mã. Trước hết, chúng ta giả định rằng mọi người, trong đó có cả Alice, Bob và Eve, đều có một lọ dung tích 3 lít chứa một lít sơn màu vàng. Nếu Alice và Bob muốn thống nhất chìa khóa mã, mỗi người đổ thêm vào lọ của mình một lít màu bí mật. Alice có thể đổ một ít màu tím trong khi Bob có thể đổ thêm vào màu đỏ sẫm. Mỗi người sau đó gửi lọ hỗn hợp của mình cho nhau. Cuối cùng, Alice đổ thêm vào hỗn hợp của Bob màu bí mật của cô còn Bob đổ vào hỗn hợp của Alice màu bí mật của anh. Cả 2 lọ lúc này sẽ có cùng một màu, vì chúng đều có chứa một lít màu vàng, một lít màu tím và một lít màu đỏ sẫm. Đây chính là màu chính xác của cái lọ đã được pha thêm 2 lần và được sử dụng làm chìa khóa mã. Alice không biết Bob đã đổ thêm màu gì và Bob cũng vậy, song cuối cùng họ đều thu được cùng một màu. Trong khi đó Eve lại rất bối rối. Ngay cả khi cô bắt được những cái lọ trung gian, cô cũng không thể tìm ra màu của cái lọ cuối cùng, chính là chìa khóa mã đã được thống nhất. Cô có thể nhìn thấy màu của cái lọ hỗn hợp của màu vàng và màu mà Alice đã thêm vào trên đường gửi đến chỗ Bob, và cũng có thể nhìn thấy màu của cái lọ hỗn hợp màu vàng và màu bí mật mà Bob đã thêm vào trên đường gửi đến chỗ Alice, song để tìm ra chìa khóa mã, cô cần phải biết màu bí mật ban đầu của Alice và Bob.\r\n",
+            "\r\n",
+            "Tuy nhiên, Eve không thể tìm ra nếu chỉ nhìn vào lọ hỗn hợp. Ngay cả nếu cô có lấy mẫu từ một trong các màu sơn hỗn hợp, cô cũng không thể tách màu ra để tìm được màu bí mật, vì hỗn hợp sơn là hàm số một chiều.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Sơ đồ trao đổi chìa khóa mã Diffie-Hellman-Merkle, như được gọi ngày nay, đã giúp Alice và Bob có thể thiết lập một bí mật qua trao đổi công khai. Đó là một trong những khám phá khác thường nhất trong lịch sử khoa học và buộc các cơ quan mật mã phải viết lại các quy tắc mã hóa. Diffie, Hellman và Merkle đã chứng minh công khai những khám phá của họ tại Hội nghị Máy tính Quốc gia vào tháng 6 năm 1976, và đã làm cho cử tọa là các chuyên gia mật mã phải kinh ngạc.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Một năm sau, họ đã được nhận bằng phát minh sáng chế. Từ nay, Alice và Bob không phải gặp nhau để trao đổi chìa khóa mã nữa. Thay vào đó, Alice có thể gọi cho Bob trên điện thoại, trao đổi một cặp số với Bob, rồi cùng nhau thiết lập một chìa khóa mã và sau đó tiến hành mã hóa.\r\n",
+            "\r\n",
+            "Tuy trao đổi chìa khóa mã Diffie-Hellman-Merkle là một bước nhảy vượt bậc, song hệ thống vẫn chưa hoàn hảo vì vẫn còn có những bất tiện. Hãy tưởng tượng rằng Alice sống ở Hawaii, và cô muốn gửi thư điện tử cho Bob ở Instanbul. Bob có thể đang ngủ, song điểm thú vị của e-mail, đó là Alice có thể gửi thư vào bất cứ lúc nào và nó vẫn đợi trên máy tính của Bob khi anh tỉnh giấc.\r\n",
+            "\r\n",
+            "Tuy nhiên, nếu Alice muốn mã hóa thư của mình thì cô phải thống nhất chìa khóa mã với Bob, và để tiến hành trao đổi thì thích hợp nhất là Alice và Bob phải cùng trên mạng, vì thiết lập một chìa khóa mã đòi hỏi sự trao đổi thông tin 2 chiều. Muốn vậy, Alice phải đợi Bob thức dậy. Một cách khác, Alice có thể chuyển phần của mình trước rồi đợi trả lời của Bob sau 12 tiếng, lúc ấy chìa khóa sẽ được thiết lập và Alice có thể, nếu cô chưa ngủ, mã hóa và gửi thư đi. Dù theo cách nào thì hệ thống trao đổi chìa khóa mã của Hellman vẫn làm chậm tính tức thời của thư điện tử.\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Rivest là một nhà khoa học về máy tính với khả năng hấp thu những ý tưởng mới rất khác thường và ứng dụng chúng vào những chỗ không chắc thành công. Ông luôn theo dõi sát những bài báo khoa học mới nhất, chính chúng đã tạo cho ông cảm hứng tìm ra một loạt những ứng viên kỳ lạ và tuyệt vời cho hàm số một chiều là trung tâm của mật mã bất đối xứng.\r\n",
+            "\r\n",
+            "Tuy nhiên, mỗi ứng viên lại có những thiếu sót khác nhau. Shamir, một nhà khoa học máy tính khác, lại có một trí tuệ sắc sảo và một khả năng nhìn xuyên thấu những thứ vụn vặt để tập trung vào cốt lõi của vấn đề. Ông cũng thường nghĩ ra những ý tưởng về tạo mật mã bất đối xứng, song những ý tưởng của ông cuối cùng vẫn có những sơ hở. Adleman, một nhà toán học với khả năng chịu đựng cực lớn, chặt chẽ và kiên nhẫn, người có trách nhiệm rất lớn là phát hiện ra những sai sót trong các ý tưởng của Rivest và Shamir, bảo đảm rằng họ không lãng phí thời gian theo đuổi những phương hướng sai lầm. Rivest và Shamir mất một năm theo đuổi những ý tưởng mới, và Adleman mất một năm để hạ gục chúng. Cả 3 người phần nào đã bắt đầu mất hy vọng, song họ không nhận ra rằng quá trình thất bại liên tiếp đó là một phần tất yếu trong nghiên cứu của họ, nó đã dần dần lái họ rời xa lãnh địa toán học khô cằn và hướng đến một vùng đất màu mỡ hơn. Trong quá trình đó, những nỗ lực của họ đã được đền bù.\r\n"
+          ]
+        ],
+        [
+          297,
+          1,
+          [
+            "Mặc dù ý tưởng của Cocks là một trong những bí mật lớn nhất của GCHQ song nó lại khổ vì đã đi trước thời đại. Cocks đã khám phá ra một hàm số toán học cho phép sử dụng được mật mã chìa khóa công khai, song việc thực hiện hệ thống vẫn còn rất khó khăn. Mã hóa bằng mật mã chìa khóa công khai đòi hỏi máy tính phải mạnh hơn nhiều so với mã hóa bằng mật mã đối xứng như DES. Vào đầu những năm 1970, máy tính vẫn còn tương đối thô sơ và không thể thực hiện được quá trình mã hóa với chìa khóa công khai trong một khoảng thời gian hợp lý.\r\n",
+            "\r\n",
+            "Vì vậy, GCHQ rơi vào tình thế không thể khai thác được mật mã này. Cocks và Ellis đã chứng minh được điều rõ ràng không thể là có thể, song không ai tìm ra cách nào để thực hiện được nó trong thực tế.\r\n"
+          ]
+        ],
+        [
+          305,
+          1,
+          [
+            "Nỗi day dứt duy nhất của Williamson đó là GCHQ không lấy được bằng phát minh về mật mã chìa khóa công khai. Khi Cocks và Williamson lần đầu tiên làm nên khám phá của mình, có một sự thỏa thuận trong ban giám đốc GCHQ là việc cấp bằng phát minh là không thực hiện được vì 2 lý do. Thứ nhất, việc cấp bằng sẽ có nghĩa là phải công bố chi tiết công việc của họ, điều này mâu thuẫn với mục đích của GCHQ. Thứ 2, vào đầu những năm 1970, việc các thuật toán toán học có được cấp bằng phát minh hay không còn chưa rõ ràng.\r\n",
+            "\r\n",
+            "Tuy nhiên, khi Diffie và Hellman thử nộp hồ sơ xin cấp bằng phát minh vào năm 1976, rõ ràng là họ đã được cấp. Lúc đó, Williamson đã muốn công khai và ngăn chặn việc đăng ký của Diffie và Hellman, song ông đã bị các nhà quản lý cao cấp chặn lại, họ không có tầm nhìn đủ xa để thấy trước được cuộc cách mạng kỹ thuật số và tiềm năng của mật mã chìa khóa công khai. Cho đến đầu những năm 1980, các vị lãnh đạo của Williamson mới bắt đầu hối tiếc về quyết định của mình, vì sự phát triển của máy tính và thời kỳ đầu của Internet đã chứng tỏ rằng RSA và trao đổi chìa khóa mã Diffie-HellmaMerkle đều là những sản phẩm thương mại cực kỳ thành công. Năm 1996, Công ty An toàn Dữ liệu RSA, chịu trách nhiệm về sản phẩm RSA, đã được bán với giá 200 triệu dollar.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "mat-ma-duong-cong.md": {
+      "before": "2fdbd730d7e9650f00955f5f8729e981811508a1e039cc88afdc68c1d0d89bbb",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "16d99ee258288de1987778626b76385240d09795ac98c0444bc02498f094bcbc",
+      "delta": [
+        [
+          106,
+          1,
+          [
+            "Khi hai điện thoại dùng [ECDH](https://www.rfc-editor.org/rfc/rfc7748.html), mỗi máy giữ một khóa riêng và nhận khóa công khai của máy kia. Qua phép tính trên máy mình, hai bên có thể thu được cùng một giá trị bí mật.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Nhưng nếu điện thoại chỉ nhận được một dãy byte, làm sao biết dãy ấy thuộc về ai? Việc gắn khóa với danh tính phải do giao thức bao quanh ECDH giải quyết.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "### ECDH và việc xác nhận chủ nhân của khóa\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Hãy hình dung bạn nhận được một tấm danh thiếp. Đọc đúng số điện thoại in trên đó và xác nhận tấm thiếp do chính người bạn cần gặp đưa cho mình là hai việc khác nhau. Với khóa công khai cũng vậy.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Cách xử lý bộ nhớ phụ thuộc vào hệ điều hành, ngôn ngữ lập trình và thư viện đang dùng. Hãy kiểm tra tài liệu về vòng đời của khóa thay vì mặc nhiên cho rằng đóng cửa sổ ứng dụng là mọi bản sao đều biến mất.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Khi đọc một đặc tả dùng ECC, có thể bắt đầu bằng hai câu hỏi. Khóa này phục vụ việc thỏa thuận bí mật chung hay kiểm tra chữ ký? Bên nhận dựa vào đâu để xác nhận chủ nhân của khóa?\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Nếu gặp X25519, ta đang đọc về một hàm dùng trong thỏa thuận khóa. Nếu gặp Ed25519, ta đang đọc về chữ ký. Tên gọi gần nhau nhưng công việc của chúng khác nhau.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    },
+    "mat-ma-luong-tu.md": {
+      "before": "b2cd533fbaafaf089db7f17574f0435d0e868a050caaa581c6c07d49e57159b6",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "c8624d70dc8e0ccd173d1f2460351d508d68bfdaa35666d4b388a97439386b1f",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: Mật mã lượng tử và cách chia sẻ khóa\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Trong câu chuyện tiếp theo, vật lý lượng tử xuất hiện hai lần. Lần đầu, nó gợi cho người ta ý tưởng chế tạo một loại máy tính mới. Lần sau, chính những tính chất của ánh sáng lại gợi ra cách để hai người ở xa nhau cùng có một dãy số bí mật.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Kết quả kỳ lạ này thách thức lẽ phải thông thường. Không có cách nào lý giải được hiện tượng này thông qua các định luật của vật lý cổ điển, mà cụ thể là các định luật truyền thống mà chúng ta đã tìm ra để giải thích hành vi của các vật trong cuộc sống hằng ngày. Vật lý học cổ điển có thể giải thích quỹ đạo của các hành tinh hay đường đi của một viên đạn, song không thể mô tả một cách đầy đủ thế giới của những vật thực sự bé như đường đi của một phôtôn. Để giải thích hiện tượng phôtôn, các nhà vật lý phải viện đến lý thuyết lượng tử, lý thuyết được dùng để mô tả hành vi của các vật ở cấp độ vi mô.\r\n",
+            "\r\n",
+            "Tuy nhiên, ngay cả các nhà lý thuyết lượng tử cũng không thể nhất trí trong việc giải thích thí nghiệm này. Họ có xu hướng tách thành 2 phe đối lập nhau, mỗi phe có cách giải thích riêng của mình.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Các máy tính thông thường vận hành ở cấp độ tương đối vĩ mô, cấp độ mà ở đó, các định luật lượng tử và định luật cổ điển là hầu như không thể phân biệt được. Vì vậy sẽ không thành vấn đề khi các nhà khoa học nói chung suy nghĩ về các máy tính thông thường thông qua vật lý học cổ điển.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Tuy nhiên, ở cấp độ vi mô, 2 hệ thống quy luật là hoàn toàn khác nhau, và ở cấp độ này chỉ các định luật của vật lý học lượng tử mới là chính xác. Ở cấp độ vi mô, các định luật lượng tử bộc lộ những điều kỳ quặc thực sự của chúng và một máy tính được tạo dựng để tận dụng những quy luật này sẽ hành xử theo một cách hoàn toàn khác. Sau cuộc hội thảo, Deutsch trở về nhà và bắt đầu viết lại lý thuyết về máy tính dưới ánh sáng của cơ học lượng tử. Trong một bài báo công bố năm 1985, ông đã mô tả hệ máy tính lượng tử của mình vận hành theo các định luật của vật lý học lượng tử. Đặc biệt là ông đã giải thích máy tính lượng tử của ông khác với một máy tính thông thường như thế nào.\r\n",
+            "\r\n",
+            "Hãy tưởng tượng rằng bạn có 2 phiên bản của một vấn đề. Để trả lời cả 2 bằng máy tính thông thường, bạn sẽ phải đưa vào phiên bản thứ nhất và đợi câu trả lời, sau đó mới đưa vào phiên bản thứ 2 và đợi trả lời. Nói cách khác, một máy tính thông thường chỉ có thể xử lý một vấn đề một lần và nếu có một số vấn đề thì nó phải xử lý chúng một cách lần lượt.\r\n",
+            "\r\n",
+            "Tuy nhiên, với một máy tính lượng tử, 2 vấn đề có thể được tổ hợp lại thành một chồng chất của 2 trạng thái và nhập đồng thời vào máy tính – tự máy tính sẽ đưa vào một chồng chất của 2 trạng thái, mỗi trạng thái cho một vấn đề. Hoặc, theo cách diễn giải nhiều vũ trụ, thì máy sẽ đi vào 2 vũ trụ khác nhau và trả lời mỗi phiên bản của một vấn đề trong mỗi vũ trụ khác nhau. Bất chấp cách giải thích là như thế nào, máy tính lượng tử có thể xử lý 2 vấn đề cùng một lúc bằng việc tận dụng các định luật của vật lý học lượng tử.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Để giải bài toán này với máy tính thường, người sử dụng sẽ phải chấp nhận thực hiện theo cách sau. Người thực hiện nạp số 1 vào và sau đó để máy tính kiểm tra. Khi máy tính hoàn tất việc tính toán cần thiết, nó sẽ thông báo là số đó có thỏa mãn tiêu chí đặt ra hay không. Số 1 không thỏa mãn, vì vậy, người sử dụng lại nạp vào số 2 và đợi máy tính tính ra một kết quả khác và cứ tiếp tục như vậy, cho đến khi cuối cùng con số thích hợp được tìm thấy. Kết quả là số 69, vì 692 = 4,761 và 693 = 328,509, và các số này thực sự chứa đủ 10 chữ số, mỗi chữ số xuất hiện một lần và chỉ một lần.\r\n",
+            "\r\n",
+            "Trong thực tế, số 69 là số duy nhất thỏa mãn điều kiện này. Rõ ràng là quá trình này rất mất thời gian, vì máy tính thường chỉ kiểm tra được mỗi lần một số. Nếu máy tính phải mất 1 giây để kiểm tra một số thì nó phải mất 69 giây để tìm ra kết quả. Ngược lại, một máy tính lượng tử sẽ tìm ra đáp số chỉ trong 1 giây.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Sự chồng chất đạt được bằng cách sau. Hãy tưởng tượng là chúng ta có thể quan sát được một trong các hạt và nó quay theo hướng tây. Để thay đổi chiều quay của nó, chúng ta sẽ phải cung cấp một xung năng lượng đủ mạnh để kích cho hạt đó quay theo hướng đông. Nếu chúng ta cung cấp một xung yếu, thì khi chúng ta may mắn, hạt sẽ thay đổi chiều quay của nó, và khi chúng ta không may, hạt sẽ vẫn tiếp tục quay theo hướng tây. Cho đến đây, hạt đã được quan sát rõ ràng và chúng ta có thể theo dõi quá trình quay của nó.\r\n",
+            "\r\n",
+            "Tuy nhiên, nếu hạt đang quay theo hướng tây và được đặt vào trong hộp, ngoài tầm quan sát của chúng ta, và nó được cung cấp một xung năng lượng yếu, thì chúng ta không biết được chiều quay của nó có thay đổi hay không. Nghĩa là hạt ở tình trạng chồng chất của sự quay theo hướng đông và quay theo hướng tây, giống như con mèo ở tình trạng chồng chất của chết và sống. Bằng cách lấy 7 hạt quay theo hướng tây, đặt chúng vào trong hộp và cung cấp một xung năng lượng yếu cho mỗi hạt, thì cả 7 hạt sẽ đều ở tình trạng chồng chất.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Việc khai thác các hiệu ứng lượng tử có thể dẫn đến máy tính lượng tử với sức mạnh không thể tưởng tượng nổi. Không may là khi Deutsch sáng tạo ra hệ máy tính lượng tử của mình vào giữa những năm 1980, không một ai biết làm thế nào để chế tạo được một máy tính như thế trong thực tế.\r\n",
+            "\r\n",
+            "Chẳng hạn, các nhà khoa học không thể thực sự chế tạo ra bất cứ thứ gì có thể tính toán với các hạt quay ở tình trạng chồng chất trạng thái. Một trong những rào cản lớn nhất là vẫn duy trì sự chồng chất các trạng thái trong suốt quá trình tính toán. Một tình trạng chồng chất tồn tại chỉ khi nó không được quan sát, song quan sát theo nghĩa chung nhất bao gồm bất kỳ một sự tương tác nào với bất kỳ thứ gì ở bên ngoài đối với tình trạng chồng chất đó. Một nguyên tử riêng lẻ lang thang tương tác với một trong các hạt quay sẽ khiến cho sự chồng chất rơi vào một trạng thái và làm cho việc tính toán lượng tử hoàn toàn thất bại.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Hãy trở lại với Alice và Bob. Họ muốn có chung một chiếc chìa khóa trước khi gửi bức thư đầu tiên. Nếu hai người chưa từng gặp nhau, làm sao biết được liệu có ai khác cũng đã nhìn thấy chiếc chìa khóa ấy? Một ý tưởng về tiền giấy đã đưa các nhà vật lý đến với câu hỏi tưởng như chẳng liên quan này.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Chính khả năng chặn lại một số phôtôn nhất định này đã giải thích sự hoạt động của các kính râm Polaroid. Thực tế, bạn có thể chứng minh tác dụng của tấm lọc Polaroid bằng cách thí nghiệm với một cặp kính râm này. Trước hết, hãy tháo ra một mắt kính và nhắm mắt này lại để bạn chỉ nhìn bằng mắt kia qua mắt kính còn lại. Không có gì ngạc nhiên là xung quanh trông tối sầm lại vì mắt kính chặn lại rất nhiều phôtôn lẽ ra phải đi vào mắt bạn. Lúc này, tất cả các phôtôn đi vào mắt bạn đều có cùng phân cực.\r\n",
+            "\r\n",
+            "Sau đó, lấy mắt kính đã tháo ra đặt phía trước mắt kính bạn đang đeo rồi xoay từ từ. Tại một vị trí trong quá trình quay này, mắt kính di động không ảnh hưởng tới lượng ánh sáng đi vào mắt bạn vì sự định hướng của nó trùng với sự định hướng của mắt kính cố định – tất cả các phôtôn đi qua mắt kính di động cũng sẽ đi qua mắt kính cố định. Nếu giờ bạn quay mắt kính di động đi 90°, tất cả sẽ biến thành màu đen. Ở vị trí này, sự phân cực của mắt kính di động vuông góc với phân cực của mắt kính cố định, nên bất kỳ phôtôn nào qua được mắt kính di động đều bị chặn lại bởi mắt kính cố định. Nếu bạn quay 45°, bạn sẽ đạt đến trạng thái trung gian, trong đó các mắt kính phần nào đó không thẳng hàng với nhau và một nửa phôtôn đi qua mắt kính di động sẽ đi qua mắt kính cố định.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Để hiểu được việc đo phân cực của các phôtôn khó khăn như thế nào, chúng ta cần xét xem sẽ phải xoay xở như thế nào để thực hiện một phép đo như vậy. Chỉ có một cách duy nhất để biết được điều gì đó về phân cực của các phôtôn, đó là sử dụng một tấm lọc Polaroid. Để đo phân cực của phôtôn trong một bẫy ánh sáng nhất định, kẻ làm giả lựa chọn một tấm Polaroid và định hướng nó theo một phương nhất định, chẳng hạn như thẳng đứng. Nếu phôtôn đi ra từ bẫy ánh sáng cũng phân cực thẳng đứng thì nó sẽ đi qua tấm Polaroid và kẻ làm giả giả định một cách chính xác rằng nó là một phôtôn phân cực thẳng đứng. Nếu phôtôn đi ra có phân cực nằm ngang thì nó sẽ không qua tấm polaroid thẳng đứng và kẻ làm tiền giả biết được phôtôn đó phân cực ngang.\r\n",
+            "\r\n",
+            "Tuy nhiên, nếu phôtôn đi ra phân cực chéo, nó có thể hoặc không thể đi qua tấm lọc, và dù là trường hợp nào thì kẻ làm tiền giả cũng không thể xác định được bản chất thật của nó. Một phôtôn như vậy có thể đi qua tấm lọc Polaroid thẳng đứng, trong trường hợp đó kẻ làm giả lại giả định sai rằng đó là một phôtôn phân cực thẳng đứng, hoặc cũng phôtôn đó nhưng không đi qua tấm lọc, thì hắn lại tưởng nhầm đấy là phôtôn phân cực ngang. Có một cách khác, nếu kẻ làm giả lựa chọn đo phôtôn trong một bẫy ánh sáng khác bằng cách đặt tấm lọc nằm chéo thì có thể xác định đúng các phôtôn phân cực chéo, song lại sai khi xác định các phôtôn phân cực ngang hoặc thẳng đứng.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Một kẻ làm tiền giả ngây thơ có thể nghĩ rằng nếu mình không thể đo được phân cực của các phôtôn trong các bẫy ánh sáng thì ngân hàng cũng không thể. Hắn có thể thử sản xuất các đồng dollar bằng cách cho vào các bẫy ánh sáng một chuỗi các phân cực tùy ý. Tuy nhiên, ngân hàng vẫn có thể xác định được đồng dollar nào là thật. Ngân hàng nhìn vào số sêri, sau đó tra cứu danh sách mật của mình để xem phôtôn nào trong mỗi bẫy ánh sáng. Vì ngân hàng đã biết trước phân cực nào ở trong mỗi bẫy ánh sáng nên nó có thể đặt đúng hướng tấm Polaroid để thực hiện phép đo một cách chính xác. Nếu tờ giấy bạc là giả, các phân cực tùy tiện của kẻ làm giả sẽ dẫn đến phép đo không đúng và tờ bạc giả sẽ bị loại ra.\r\n",
+            "\r\n",
+            "Chẳng hạn, nếu ngân hàng sử dụng một tấm lọc có định hướngđể đo phôtôn có hướng dao động, song lại thấy tấm lọc chặn phôtôn lại, chứng tỏ kẻ làm giả đã đặt sai phôtôn vào bẫy. Tuy nhiên, nếu tờ giấy bạc hóa ra là thật thì ngân hàng sẽ đặt lại vào các bẫy ánh sáng các phôtôn thích hợp rồi đưa trở lại lưu thông.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Do vậy, cô không thể hiểu được đầy đủ cách truyền đi của Alice. Một cách khác để suy xét dễ dàng hơn tình trạng lưỡng nan của Eve đó là giả sử rằng cô có 2 kiểu máy dò Polaroid để tùy ý sử dụng. Máy dò + có thể đo được các phôtôn phân cực ngang và thẳng đứng với độ chính xác hoàn hảo song lại không thể đo được chính xác các phôtôn phân cực chéo, và dễ hiểu sai rằng chúng là các phôtôn phân cực ngang hoặc thẳng đứng.\r\n",
+            "\r\n",
+            "Mặt khác, máy dò ´ có thể đo được các phôtôn phân cực chéo với độ chính xác hoàn hảo song lại không thể đo các phôtôn phân cực ngang và thẳng đứng một cách chắc chắn và dễ hiểu sai chúng là các phôtôn phân cực chéo. Chẳng hạn, nếu Eve sử dụng máy dò × để đo phôtôn đầu tiên, cô sẽ hiểu nhầm hướng phân cực của nó.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Tất nhiên, Alice có thể mã hóa danh sách các sơ đồ này bằng cách sử dụng mật mã chìa khóa công khai như RSA, và sau đó chuyển đến Bob. Tuy nhiên, hãy tưởng tượng rằng giờ đây chúng ta đang sống trong thời đại mà RSA đã bị phá vỡ, có thể là sau khi sáng chế ra máy tính lượng tử mạnh. Vì vậy, hệ thống của Bennett và Brassard phải độc lập và không phụ thuộc vào RSA. Trong hàng tháng trời, Bennett và Brassard đã cố xoay xở tìm kiếm một cách phân phối chìa khóa mã.\r\n",
+            "\r\n",
+            "Sau đó, vào năm 1984, một lần cả 2 đang đứng trên sân ga Croton-Harmon, ở gần Phòng thí nghiệm Thomas J. Watson của hãng IBM. Họ đợi tàu đưa Brassard trở lại Montreal, và giết thời gian bằng cách tán gẫu về những gian nan và phiền phức của Alice, Bob và Eve. Vì tàu đến sớm vài phút, lẽ ra họ đã vẫy chào tạm biệt mà không có thêm bất cứ tiến triển nào về vấn đề phân phối chìa khóa mã. Nhưng thay vì, trong một khoảnh khắc xuất thần, họ đã tạo ra mật mã lượng tử, một loại mật mã an toàn nhất đã từng được phát minh.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Sau khi đối chiếu một phần kết quả, Alice và Bob còn phải ước lượng mức sai lệch, sửa những chỗ không khớp và rút ngắn chuỗi còn lại để hạn chế thông tin mà người ngoài có thể biết. Nếu sai lệch quá lớn, họ bỏ kết quả của lần trao đổi ấy.\r\n",
+            "\r\n",
+            "Muốn dùng khóa cho sổ tay dùng một lần, hai người cần một chuỗi ngẫu nhiên được giữ kín, dài bằng thông điệp và chỉ dùng đúng một lần. Còn bây giờ, hãy thử nhìn cuộc trao đổi từ phía Eve.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Nhiều năm sau khi bài báo về tiền lượng tử bị từ chối, ý tưởng của Wiesner đã gợi ra một cách phân phối khóa. Khi ấy sống ở Israel, Wiesner đã yên lòng rằng thành quả của ông đang được ghi nhận: _Nhìn lại, tôi tự hỏi tại sao tôi không thể làm gì hơn. Người ta phê phán tôi là kẻ trốn chạy vì đã không nỗ lực hơn để ý tưởng của mình được công bố – tôi cho rằng theo nghĩa nào đó họ đúng – song tôi lúc đó mới chỉ là một nghiên cứu sinh trẻ tuổi và chưa tự tin lắm. Bất luận thế nào, lúc đó dường như không ai có hứng thú với tiền lượng tử._\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Sau nhiều giờ vật lộn, vào khoảng 3 giờ sáng, Bennett đã chứng kiến sự trao đổi mật mã lượng tử đầu tiên. Alice và Bob thực hiện việc gửi và nhận phôtôn, họ trao đổi về các sơ đồ phân cực mà Alice đã sử dụng, họ loại bỏ các phôtôn mà Bob đã đo bằng máy dò sai và thống nhất một sổ tay dùng một lần chứa các phôtôn còn lại. _Không còn nghi ngờ gì nữa, nó đã hoạt động,_ Bennett nhớ lại, _chỉ có điều là các ngón tay của chúng tôi còn vụng về chế tạo nó mà thôi._ Khoảng cách giữa hai đầu thiết bị chỉ chừng 30 cm. Vậy mà trên quãng đường ngắn ngủi ấy, Alice và Bob đã làm được một việc trước đó mới chỉ có trên giấy. Họ dùng từng tín hiệu ánh sáng để thỏa thuận một chuỗi bit.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Một nhóm nghiên cứu ở Phòng thí nghiệm Quốc gia Los Alamos tại New Mexico chọn cách truyền tín hiệu qua không khí. Thử nghiệm trên quãng đường một kilômét là một bước trong hành trình tìm hiểu liệu hai trạm có thể chia sẻ khóa mà không cần nối với nhau bằng sợi quang hay không.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Các chuyên gia an ninh giờ đây đang băn khăn không biết sẽ phải mất bao lâu để mật mã lượng tử trở thành một công nghệ thực tiễn. Hiện tại, việc có mã hóa lượng tử chưa mang lại lợi thế thực sự nào, vì mật mã RSA đã cho phép chúng ta có thể mã hóa không phá vỡ nổi rồi.\r\n",
+            "\r\n",
+            "Tuy nhiên, nếu máy tính lượng tử trở thành hiện thực thì RSA và tất cả các mật mã hiện đại khác sẽ trở nên vô dụng và mã hóa lượng tử sẽ trở nên cần thiết. Vậy là cuộc chạy đua vẫn còn tiếp tục. Vấn đề thực sự quan trọng đó là liệu mã hóa lượng tử có đến kịp thời để cứu chúng ta thoát khỏi mối đe dọa của máy tính lượng tử hay không, hay sẽ có một khoảng thời gian ngăn cách giữa việc tạo ra máy tính lượng tử và sự xuất hiện của mã hóa lượng tử. Đến lúc này thì mã hóa lượng tử đang là công nghệ tiến bộ hơn. Thí nghiệm của người Thụy Sĩ với đường dây cáp quang chứng minh rằng có thể thiết lập một hệ thống cho phép liên lạc an toàn giữa các thiết chế tài chính trong phạm vi một thành phố. Thực tế, hiện đã có thể thiết lập một liên kết mã hóa lượng tử giữa Nhà Trắng và Lầu Năm góc. Mà cũng có thể thực sự đã có một liên kết như vậy ở đó rồi cũng nên.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, thân bài, ngắt đoạn"
+    },
+    "mat-ma-nu-hoang.md": {
+      "before": "7246589dc245d59e870605002481cea4bd84eb7c2df30746d049bae070deab91",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "2ebcf8452e208eca3526b0b9f7f3d68c651e88d08cb98c0cbabef80780c42013",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "## Vì sao thư của Mary Stuart trở thành chứng cứ?\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Năm 1586, Anthony Babington gửi cho Mary Stuart một lá thư nói đến kế hoạch giải thoát bà và sát hại Elizabeth I. Khi vụ án được đưa ra xét xử, điều hệ trọng đối với Mary là người ta sẽ hiểu thế nào về lời hồi âm của bà.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Một buổi sáng tháng 10 năm 1586, Nữ hoàng Mary bước vào phòng xử án chật ních người tại Lâu đài Fotheringhay. Những năm tù đày và sự hành hạ của căn bệnh phong thấp đã có những ảnh hưởng nhất định nhưng trông bà vẫn rất tôn quý, điềm tĩnh và uy nghi một cách không thể phủ nhận. Được dìu bởi người thầy thuốc của mình, bà đi qua các quan tòa, các vị chức sắc và những người chứng kiến, rồi tiến đến ngai vàng được đặt ở giữa căn phòng hẹp và dài. Mary đã tưởng chiếc ngai vàng đó như là một cử chỉ tôn kính đối với bà, nhưng bà đã lầm. Ngai vàng đó tượng trưng cho Nữ hoàng Elizabeth vắng mặt, kẻ thù và cũng là người xét xử Mary. Mary đã được người ta nhã nhặn dẫn đi khỏi ngai vàng về phía đối diện của căn phòng, tới chỗ ngồi của bị cáo, một chiếc ghế bọc nhung màu đỏ thẫm.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Để giữ bí mật chìa khóa mã, một hệ thống mật mã an toàn phải có một số lượng chìa khóa mã tiềm tàng lớn. Chẳng hạn, nếu người gửi sử dụng mã dịch chuyển Caesar để mã hóa văn bản, thì sự mã hóa đó tương đối yếu vì chỉ có 25 chìa khóa mã tiềm tàng. Đứng ở góc độ kẻ thù, nếu họ bắt được thư và nghi ngờ thuật toán sử dụng là mã Caesar thì họ chỉ phải kiểm tra 25 khả năng.\r\n",
+            "\r\n",
+            "Tuy nhiên, nếu người gửi sử dụng thuật toán thay thế tổng quát hơn, cho phép bảng chữ cái mật mã là một sự sắp xếp bất kỳ của bảng chữ cái thường, thì sẽ có 400.000.000.000. 000.000.000.000.000 chìa khóa mã tiềm tàng để lựa chọn. Một trong số đó được thể hiện trong hình ảnh minh họa. Ở góc độ kẻ thù, nếu bức thư bị chặn được và thuật toán cũng đã được biết thì vẫn còn một nhiệm vụ khủng khiếp nữa đó là kiểm tra tất cả các chìa khóa mã khả dĩ. Nếu một điệp viên đối phương mỗi giây đồng hồ có thể kiểm tra được một trong số 400.000.000.000.000.000. 000.000.000 khả năng thì sẽ phải mất một khoảng thời gian lớn gấp 1 tỉ lần tuổi của vũ trụ mới kiểm tra được hết tất cả và giải mã được bức thư.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Chính tính đơn giản và vững chắc khó phá vỡ này của mã thay thế đã khiến cho nó có vị trí thống trị trong nghệ thuật thư tín bí mật trong suốt thiên niên kỷ thứ nhất saucông nguyên. Những người tạo mật mã có nhiệm vụ phát triển một hệ thống bảo đảm cho thông tin liên lạc được an toàn, do vậy họ không có nhu cầu phải phát triển tiếp, nếu không thấy cần thiết. Gánh nặng bây giờ đè lên vai những người phá mã, họ có nhiệm vụ phải phá cho được mã thay thế. Liệu có cách nào cho đối phương đọc được một bức thư mã hóa như thế hay không? Rất nhiều học giả cổ đại cho rằng mã thay thế là không thể phá nổi, bởi một số lượng khổng lồ các chìa khóa mã tiềm năng, và trong nhiều thế kỷ, điều này dường như là sự thật.\r\n",
+            "\r\n",
+            "Tuy nhiên, các nhà giải mã cuối cùng cũng đã tìm ra một phương pháp nhanh gọn cho quá trình tìm kiếm tất cả các chìa khóa mã khả dĩ một cách triệt để. Thay vì phải mất hàng tỉ năm mới phá nổi một mật mã thì với phương pháp này chỉ tính bằng phút. Khám phá này được thực hiện ở phương Đông và đòi hỏi một sự kết hợp tuyệt diệu những đóng góp của ngôn ngữ học, thống kê học và tôn giáo.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Nhưng sự đánh giá của Mary đã mắc sai lầm nghiêm trọng. Elizabeth chẳng mang lại điều gì cho Mary ngoại trừ một nhà tù khác. Lý do chính thức đưa ra cho sự bắt bớ này liên quan đến việc giết Darnley, nhưng lý do thực sự là ở chỗ Mary là mối đe dọa đối với Elizabeth, vì những người Thiên chúa giáo ở Anh coi Mary mới thực sự là nữ hoàng của nước Anh. Qua bà của mình, Margaret Tudor, người chị kế của vua Henry VIII, Mary thực sự có quyền lấy lại ngai vàng, nhưng đứa con sống sót cuối cùng của Henry là Elizabeth I dường như có quyền ưu tiên hơn.\r\n",
+            "\r\n",
+            "Tuy nhiên, theo những người Thiên chúa giáo, Elizabeth không thích hợp vì bà là con gái của Anne Boleyn, người vợ thứ 2 của Henry sau khi ông ta ly dị Catherine của xứ Aragon, bất chấp cả Đức Giáo hoàng. Người Thiên chúa giáo ở Anh không chấp nhận sự ly dị này, họ không xác nhận cuộc hôn nhân sau của Henry với Anne Boleyn, và lại càng không chấp nhận Elizabeth, con gái của họ, là Nữ hoàng. Họ coi Elizabeth như là một đứa con hoang tiếm ngôi.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "Khi Phelippes giải mã được bức thư của Babington gửi cho Mary, trong đó có đề xuất rõ ràng việc ám sát Elizabeth, ông ta ngay lập tức gửi bức thư đáng sợ này cho ông chủ của mình. Ngay lúc này Walsingham đã có thể bắt Babington, nhưng cái mà ông ta muốn còn lớn hơn việc xử tội chỉ một ít kẻ nổi loạn. Ông ta đợi thời cơ với hy vọng rằng Mary sẽ đáp lại và ủng hộ cho âm mưu này, nhờ đó mà có thể xử tội cả bà ta. Thực ra, Walsingham đã muốn Nữ hoàng Mary của Scotland chết từ lâu, song ông ta cũng ý thức được sự miễn cưỡng của Elizabeth trong việc trừng phạt người chị em họ của mình.\r\n",
+            "\r\n",
+            "Tuy nhiên, nếu ông ta có thể chứng minh rằng Mary hậu thuẫn cho một âm mưu đe dọa mạng sống của Elizabeth thì chắc chắn là Nữ hoàng sẽ cho phép xử tội kẻ thù theo Thiên chúa giáo của mình. Hy vọng của Walsingham đã sớm được đáp ứng.\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "Vào ngày 8 tháng 2 năm 1587, tại Đại sảnh của Lâu đài Fotheringhay, 300 khán giả đã tụ tập để chứng kiến buổi xử trảm. Walsingham cương quyết làm giảm tối đa ảnh hưởng của Mary như là một người tuẫn tiết vì đạo, ông ta đã ra lệnh phải đốt cháy bệ chém, quần áo của Mary và tất cả những gì liên quan đến cuộc hành hình để tránh việc tạo ra bất kỳ một dấu tích linh thiêng nào. Ông ta cũng dự định tổ chức tang lễ thật to cho con rể mình, Ngài Philip Sidney vào tuần sau đó. Sidney, một nhân vật anh hùng và rất nổi tiếng đã chết trong trận giao tranh với những người Thiên chúa giáo ở Hà Lan và Walsingham tin rằng một lễ diễu hành hoành tráng sẽ làm át đi sự thương cảm đối với Mary.\r\n",
+            "\r\n",
+            "Tuy nhiên, Mary cũng xác quyết rằng vẻ ngoài cuối cùng của bà phải đầy vẻ thách thức, cơ hội để một lần nữa khẳng định đức tin của bà với Thiên chúa giáo và khích lệ những người đi theo bà.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài, ngắt đoạn"
+    },
+    "ngau-nhien-may-tinh.md": {
+      "before": "32690bc69c1334b39b54e6d0ef8ef2a0d3ed4c8dbfe95a898a241a1e8243236b",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "30401d97788a47c74b46acd59db539c4c7c03d89a4ad843ed3733ff42bfe9842",
+      "delta": [
+        [
+          40,
+          1,
+          [
+            "Bây giờ hãy thử một việc đơn giản hơn. Ta muốn mô phỏng năm lần gieo xúc xắc trên máy tính và gửi thí nghiệm ấy cho một người bạn.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Nếu chỉ gửi năm kết quả, người bạn có thể đọc lại ván chơi. Nếu gửi cả cách sinh số và trạng thái ban đầu, người ấy còn có thể chạy lại thí nghiệm.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Ta gọi giá trị dùng để khởi tạo bộ sinh là _seed_. Có thể hình dung nó như dấu trang đặt trong một cuốn sách rất dài.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Hai người mở đúng cuốn sách ở cùng một dấu trang và cùng đọc năm dòng tiếp theo sẽ thấy những dòng giống nhau.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Điều kiện _đúng cuốn sách_ rất quan trọng. Cùng một seed chưa chắc cho cùng kết quả nếu hai chương trình dùng hai bộ sinh khác nhau.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Thay seed bằng giờ trên đồng hồ có thể làm các lần chạy cho kết quả khác nhau. Điều đó không biến một bộ sinh giả ngẫu nhiên thành nguồn ngẫu nhiên vật lý.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Một bộ sinh giả ngẫu nhiên dùng quy tắc xác định để chuyển từ trạng thái này sang trạng thái kế tiếp. Ta có thể kiểm tra quy tắc ấy bằng một ví dụ số học.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Tính lặp lại có ích hay bất lợi tùy thuộc vào việc người dùng đang muốn làm.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Trong ví dụ này, ta nhân số đang có với 1.103.515.245, cộng thêm 12.345, rồi lấy phần dư khi chia cho 2.147.483.648. Phần dư trở thành số dùng ở lượt tiếp theo.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Đây là một ví dụ về bộ sinh đồng dư tuyến tính, thường viết tắt là LCG. Ta chọn các hằng số cụ thể để người đọc có thể tự kiểm tra từng phép tính. Đây không phải công thức của hàm random mặc định trong Python.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Bắt đầu từ 12, ta nhận được 13.242.195.285 trước khi chia. Trừ đi sáu lần 2.147.483.648, ta còn 357.293.397. Đó là kết quả đầu tiên.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Làm thêm ba lượt rồi ghi lại, ta được dãy sau.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "357.293.397 → 1.937.462.122 → 753.467.483 → 2.125.664.504\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Nếu người bạn cũng bắt đầu từ 12 và dùng đúng quy tắc trên, người ấy có thể đối chiếu kết quả sau từng dấu mũi tên.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Giờ ta thay số khởi đầu bằng 999 và giữ nguyên mọi phép tính.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "752.630.676 → 1.550.100.029 → 296.717.874 → 834.598.787\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Hai dãy khác nhau ngay từ lượt đầu. Nhưng nếu chỉ quan tâm đến mặt xúc xắc, ta phải chuyển các số lớn này về sáu kết quả có thể có.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Nhiều số khác nhau có thể cùng ứng với một mặt xúc xắc. Vì vậy, hai ván cùng ra mặt sáu ở lượt đầu chưa chắc đã bắt đầu với cùng một seed.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Nếu một đồng nghiệp không tái hiện được kết quả, hãy đối chiếu từng lượt thay vì chỉ so điểm cuối ván.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Chẳng hạn, một chương trình có thể đã lấy thêm một số để chọn người chơi trước. Từ đó hai chương trình đọc lệch nhau một lượt dù cùng dùng một seed.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Khi lưu thí nghiệm, ta cần ghi cả tên bộ sinh, phiên bản chương trình và thứ tự lấy mẫu. Chỉ ghi seed đôi khi chưa đủ.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Đối với mô phỏng, việc người khác tính lại được toàn bộ dãy chính là điều ta mong muốn. Đối với một mã cần giữ bí mật, yêu cầu lại khác.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Sự khác biệt nằm ở mục đích sử dụng. Một thí nghiệm có thể công bố seed kèm kết quả để người khác kiểm tra. Một ứng dụng cần giá trị bí mật phải dùng nguồn ngẫu nhiên phù hợp với mục đích bảo mật.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Hai lần lấy mẫu này cho hai giá trị khác nhau. Chừng đó chưa đủ để kết luận về chất lượng của bộ sinh.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Trong Python, mô đun [secrets](https://docs.python.org/3/library/secrets.html) lấy số ngẫu nhiên từ nguồn do hệ điều hành cung cấp. Với một mã có sáu chữ số, hai lần lấy mẫu vẫn có thể trùng nhau. Khó đoán và không bao giờ trùng là hai yêu cầu khác nhau.\r\n"
+          ]
+        ],
+        [
+          384,
+          1,
+          [
+            "Hãy trở lại với ván bài thứ ba ở đầu bài. Nếu muốn một người khác nhìn thấy đúng tình huống khiến chương trình báo lỗi, bạn cần cho họ cách trở lại thời điểm ngay trước khi chia bài.\r\n"
+          ]
+        ],
+        [
+          386,
+          1,
+          [
+            "Hãy lưu phiên bản chương trình, tên bộ sinh, giá trị khởi tạo và các thao tác đã thực hiện. Với một chương trình phức tạp, lưu cả trạng thái bộ sinh tại thời điểm cần kiểm tra có thể thuận tiện hơn.\r\n"
+          ]
+        ],
+        [
+          388,
+          1,
+          [
+            "Với một lớp học, giáo viên có thể cho cả lớp dùng cùng một seed để đối chiếu từng kết quả trước khi để mỗi nhóm chạy một lần khác nhau.\r\n"
+          ]
+        ],
+        [
+          390,
+          1,
+          [
+            "Với một nghiên cứu, chạy lại được một lần tính giúp kiểm tra cách làm. Thử thêm những giá trị khởi tạo khác giúp xem kết luận có phụ thuộc quá nhiều vào một lần lấy mẫu hay không.\r\n"
+          ]
+        ],
+        [
+          392,
+          1,
+          [
+            "Còn khi tạo mã khôi phục tài khoản, ta không muốn một người lạ có thể diễn lại quá trình tạo mã. Đây là lúc cần đến nguồn ngẫu nhiên dành cho bảo mật.\r\n"
+          ]
+        ],
+        [
+          394,
+          1,
+          [
+            "Nếu điều quan trọng nhất là không có hai hồ sơ cùng mã, hãy kiểm tra tính duy nhất tại nơi lưu hồ sơ.\r\n"
+          ]
+        ],
+        [
+          396,
+          1,
+          [
+            "Ba nhu cầu ấy dễ bị đánh đồng vì trên màn hình chúng đều chỉ hiện ra một dãy chữ số.\r\n"
+          ]
+        ],
+        [
+          398,
+          1,
+          [
+            "Trước khi chọn hàm, có một câu hỏi đáng đặt ra. Nếu ngày mai máy tính cho lại đúng kết quả hôm nay, bạn sẽ thấy nhẹ nhõm hay lo ngại?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "nhan-tin-bao-mat.md": {
+      "before": "ce643b7d9cd12a9c02a2e45b739c5735a8ac041194098d5900590299720bc674",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "b0afc964ed1ec0d59ac6625cb72e0e414cf72c3ca4ad41c7ffed3afa9bdc686f",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: So sánh bảo mật tin nhắn trên Signal, WhatsApp, Telegram và iMessage. Xem khi nào tin được mã hóa đầu cuối và cách kiểm tra bản sao lưu trước khi đổi máy.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "| Ứng dụng | Khi nhắn riêng | Điều cần xem khi đổi máy |\r\n",
+            "|---|---|---|\r\n",
+            "| Signal | Mã hóa đầu cuối mặc định | Có bản sao lưu an toàn và khóa khôi phục hay chưa |\r\n",
+            "| WhatsApp | Mã hóa đầu cuối mặc định cho tin cá nhân | Bản sao lưu có bật mã hóa đầu cuối không |\r\n",
+            "| Telegram | Chỉ Secret Chat dùng mã hóa đầu cuối cho tin nhắn riêng | Secret Chat gắn với thiết bị tạo cuộc trò chuyện |\r\n",
+            "| iMessage | Mã hóa đầu cuối giữa các thiết bị dùng iMessage | Kiểm tra Tin nhắn trong iCloud và cách bảo vệ bản sao lưu |\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "Bảng này nói về tin nhắn cá nhân giữa người dùng. Khi liên hệ với doanh nghiệp hoặc dùng dịch vụ tự động, bạn còn cần biết ai có quyền đọc và lưu tin ở phía nhận.\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Nếu sắp đổi điện thoại, hãy xem cột cuối trước khi xóa máy cũ. Có ứng dụng cho phép tiếp tục nhận tin mới ngay cả khi bạn không còn cách nào khôi phục tin cũ.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Nếu dùng chung máy tính, câu hỏi đầu tiên lại là máy nào vẫn đăng nhập và có thể hiện nội dung thông báo.\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Signal vẫn yêu cầu số điện thoại khi đăng ký. Nhưng cung cấp số cho dịch vụ và để người đang trò chuyện nhìn thấy số của bạn là hai việc khác nhau.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Bạn có thể chia sẻ tên người dùng để người khác bắt đầu cuộc trò chuyện mà không phải đưa cho họ số điện thoại của mình.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Trong phần quyền riêng tư, hãy xem riêng hai lựa chọn. Ai có thể nhìn thấy số điện thoại và ai có thể tìm bạn bằng số ấy? Việc đổi cài đặt không xóa số đã có trong danh bạ của người khác.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Signal công bố chính sách hạn chế những dữ liệu được giữ trên máy chủ. Khi đánh giá một tính năng, cần phân biệt dữ liệu dịch vụ cần để chuyển tin với lịch sử trò chuyện nằm trên máy của người dùng.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Với tùy chọn [Signal Secure Backups](https://signal.org/blog/introducing-secure-backups/), người dùng có thể tạo bản sao lưu mã hóa đầu cuối. Muốn khôi phục từ bản sao này, bạn cần khóa khôi phục do thiết bị tạo. Signal không giữ hộ khóa đó.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Hẹn giờ xóa tin là một chức năng khác. Nó giúp giới hạn thời gian tin còn hiện trong cuộc trò chuyện nhưng không ngăn người nhận chụp lại nội dung.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "_Sealed Sender_ nhằm giảm thông tin về người gửi mà máy chủ cần biết khi giao tin. Tính năng này không đặt giờ xóa tin và cũng không thay thế bản sao lưu.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Hãy lấy ví dụ một gia đình có người dùng iPhone, người dùng điện thoại Android. Cả nhà nhắn tin qua WhatsApp nhưng mỗi người có thể đang lưu lịch sử trò chuyện theo một cách khác nhau.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Tin đi từ máy này sang máy kia được mã hóa đầu cuối. Sau khi tin đã đến nơi, ứng dụng trên mỗi máy lại xử lý việc lưu và khôi phục theo cài đặt của chính người dùng máy đó.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Vì thế, khi giúp người thân đổi máy, bạn cần xem ba chỗ riêng biệt là thông tin liên hệ, danh sách thiết bị liên kết và cài đặt sao lưu.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Ngoài nội dung, dịch vụ còn cần dữ liệu để vận hành tài khoản và chuyển tin. Phần dưới đây sẽ phân biệt những thông tin ấy với chính lời nhắn của người gửi.\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Khi cần xác nhận một liên hệ, hai người có thể đối chiếu mã bảo mật qua một kênh mà họ tin cậy. Cách này đặc biệt hữu ích khi một người vừa đổi máy và người kia nhận được một yêu cầu bất thường.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Từ năm 2021, WhatsApp cung cấp tùy chọn mã hóa đầu cuối cho bản sao lưu trên Google Drive hoặc iCloud. Hãy kiểm tra trạng thái của chính bản sao lưu trong phần cài đặt trò chuyện.\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "Nếu bạn chỉ nhìn thông báo mã hóa trong cửa sổ trò chuyện, bạn mới biết cách tin được bảo vệ khi hai người trao đổi. Thông báo ấy không trả lời câu hỏi ai có thể khôi phục lịch sử tin từ đám mây.\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "### WhatsApp thu thập những dữ liệu nào ngoài nội dung tin?\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Muốn so sánh WhatsApp với Signal, hãy thử tách một bức ảnh bạn gửi thành hai câu hỏi. Ai có thể xem ảnh? Dịch vụ biết gì về chiếc điện thoại đã gửi ảnh?\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Theo [chính sách quyền riêng tư của WhatsApp](https://faq.whatsapp.com/820124435853543), dữ liệu về thiết bị và kết nối có thể gồm kiểu máy, phiên bản hệ điều hành, múi giờ và địa chỉ IP. Những thông tin này khác với nội dung của bức ảnh.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "Một địa chỉ IP có thể được dùng chung cho nhiều điện thoại trong cùng một gia đình. Vì vậy, biết địa chỉ IP chưa đủ để chỉ ra ai là người cầm máy.\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "Ngược lại, nếu trong ảnh có địa chỉ nhà hay biển số xe, người nhận có thể thấy các chi tiết đó ngay khi mở ảnh. Ẩn địa chỉ IP không giúp che những gì đã có trong hình.\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "Giả sử bạn gửi hình hóa đơn cho một cửa hàng. Sau khi nhận tin, cửa hàng có thể cần lưu hóa đơn để xử lý đơn hàng. Việc lưu này thuộc về quy trình của bên nhận.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Trước khi gửi, hãy xem cửa hàng có cần toàn bộ ảnh hay chỉ cần mã đơn hàng. Nếu chỉ cần mã, bạn có thể gửi riêng dòng đó.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Nếu muốn biết ứng dụng thu thập những trường dữ liệu nào, hãy xem chính sách áp dụng tại nơi bạn sử dụng dịch vụ. Còn muốn biết cửa hàng giữ hóa đơn bao lâu, bạn cần hỏi chính cửa hàng.\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "Hai câu hỏi này có hai người trả lời khác nhau. Đó cũng là lý do một dòng thông báo mã hóa trong cửa sổ trò chuyện không thể thay cho cả hai chính sách.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Hãy thử mở một cuộc trò chuyện có từ tháng trước trên chiếc máy tính vừa đăng nhập Telegram. Nếu đó là trò chuyện đám mây, bạn có thể đọc lại lịch sử đã đồng bộ.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Với nhiều người, chính sự tiện lợi này là lý do chọn Telegram. Nó cũng giải thích vì sao người dùng cần phân biệt hai cách lưu và chuyển tin.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Nếu cần gửi một tin riêng cho một người, hãy kiểm tra loại cuộc trò chuyện trước khi nhập nội dung.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "### Vì sao lịch sử trò chuyện xuất hiện trên máy mới?\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Với trò chuyện đám mây, Telegram lưu tin trên hạ tầng của dịch vụ để các thiết bị đã đăng nhập có thể đồng bộ.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Kết nối từ ứng dụng đến máy chủ được mã hóa. Đây là cách bảo vệ khác với việc chỉ hai thiết bị tham gia cuộc trò chuyện nắm khóa đọc nội dung.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "Vì thế, khi bạn đăng nhập trên máy tính dùng chung, hãy nhớ kiểm tra và kết thúc phiên đăng nhập sau khi dùng.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Secret Chat chỉ dành cho hai người và gắn với thiết bị đã tạo cuộc trò chuyện. Khi đăng nhập Telegram trên máy tính, bạn có thể thấy các cuộc trò chuyện đám mây nhưng không thấy lịch sử Secret Chat đã mở trên điện thoại.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Đó là điều đáng lưu ý khi chuẩn bị đổi máy. Nếu muốn trò chuyện nhóm, bạn cũng không thể chuyển cả nhóm sang chế độ Secret Chat.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Theo mục 5.2 trong [chính sách quyền riêng tư](https://telegram.org/privacy), Telegram có thể thu thập một số siêu dữ liệu như địa chỉ IP và thông tin thiết bị để phòng chống lạm dụng. Nếu được thu thập, các dữ liệu này có thể được giữ tối đa 12 tháng.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Ẩn số điện thoại với người dùng khác là một lựa chọn riêng. Nó không thay đổi cách Telegram bảo vệ nội dung của cuộc trò chuyện đám mây.\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "### MTProto và hai loại trò chuyện trên Telegram\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "MTProto là tên giao thức Telegram sử dụng. Chỉ biết một cuộc trò chuyện dùng MTProto chưa đủ để kết luận cuộc trò chuyện ấy có mã hóa đầu cuối.\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "Để hình dung sự khác nhau, hãy đặt cạnh nhau một tin gửi trong nhóm gia đình và một tin gửi qua Secret Chat cho một thành viên của nhóm.\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "Tin trong nhóm được đồng bộ qua dịch vụ đám mây. Các thành viên có thể đọc trên những thiết bị đã đăng nhập, tùy theo quyền xem lịch sử của nhóm.\r\n"
+          ]
+        ],
+        [
+          195,
+          1,
+          [
+            "Tin gửi qua Secret Chat đi tới thiết bị đã tham gia cuộc trò chuyện bí mật. Mở Telegram trên một thiết bị khác không tự chuyển cuộc trò chuyện ấy sang máy mới.\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "Tính năng hẹn giờ xóa lại giải quyết một việc khác. Nó quy định tin tồn tại trong bao lâu chứ không quyết định ai có khóa đọc tin.\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "Nếu người nhận đã đọc và ghi lại nội dung, việc xóa tin trên ứng dụng không thể thu hồi bản ghi riêng đó.\r\n"
+          ]
+        ],
+        [
+          201,
+          1,
+          [
+            "Với một nhóm làm việc, hãy thống nhất trước nội dung nào có thể đưa vào nhóm và điều gì cần trao đổi riêng.\r\n"
+          ]
+        ],
+        [
+          203,
+          1,
+          [
+            "### Dịch vụ giữ những thông tin nào?\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "Telegram công bố riêng các điều khoản về tin nhắn đám mây, trò chuyện bí mật và dữ liệu phục vụ việc chống lạm dụng.\r\n"
+          ]
+        ],
+        [
+          207,
+          1,
+          [
+            "Một tài khoản có thể đồng thời sử dụng cả hai kiểu trò chuyện. Do đó, không thể lấy chính sách của Secret Chat để mô tả toàn bộ lịch sử tin của tài khoản ấy.\r\n"
+          ]
+        ],
+        [
+          209,
+          1,
+          [
+            "Khi kiểm tra tài khoản, hãy mở danh sách phiên đăng nhập và tìm những thiết bị bạn không còn sử dụng.\r\n"
+          ]
+        ],
+        [
+          211,
+          1,
+          [
+            "Kết thúc một phiên giúp ngăn thiết bị ấy tiếp tục truy cập tài khoản. Thao tác này không bảo đảm mọi tệp đã tải về máy đều biến mất.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "Trước khi gửi tài liệu, hãy xem cả danh sách người nhận lẫn cách tài liệu có thể được lưu sau khi họ mở nó.\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "Nếu một tin nhắn vẫn hiện trên máy Mac sau khi bạn cất điện thoại, có thể cả hai thiết bị đều đã được đăng ký để nhận tin. Chỉ quan sát điều đó chưa đủ để biết bản sao lưu trên iCloud được bảo vệ thế nào.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Trên cùng một điện thoại, ta cần xem cả dịch vụ đã chuyển tin, các thiết bị được phép nhận tin và cách dữ liệu được lưu trên iCloud.\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "### iMessage xác minh người liên lạc như thế nào?\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Khi một người dùng iMessage trên cả iPhone và máy Mac, một tin gửi cho người ấy có thể đến cả hai máy. Mỗi thiết bị có thông tin khóa riêng.\r\n"
+          ]
+        ],
+        [
+          227,
+          1,
+          [
+            "Để gửi tin, ứng dụng cần tìm đúng [khóa công khai](https://nhavan.vn/bai-viet/ma-khoa-cong-khai) của các thiết bị nhận. Người gửi thường chỉ thấy tên liên hệ và không phải tự quản lý từng khóa.\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Năm 2024, Apple công bố [PQ3 cho iMessage](https://security.apple.com/blog/imessage-pq3/). Tài liệu về các đời iMessage trước đó không mô tả đầy đủ cách các thiết bị hỗ trợ PQ3 trao đổi tin với nhau.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Apple đã công bố mô tả kỹ thuật của PQ3 và các phân tích độc lập về mô hình giao thức. Đọc những tài liệu này khác với việc kiểm tra toàn bộ mã nguồn đang chạy trên một chiếc điện thoại.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "Một điểm đáng chú ý của PQ3 là khóa được cập nhật cả trong quá trình trò chuyện. Vì vậy, hình dung hai người dùng mãi một khóa cố định từ tin đầu đến tin cuối là không chính xác.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Với người dùng, một câu hỏi thường thiết thực hơn là làm sao biết mình đang nói chuyện với đúng người.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Apple cung cấp tính năng [iMessage Contact Key Verification](https://support.apple.com/en-us/118246) để những người có nhu cầu xác minh cao hơn nhận cảnh báo và đối chiếu mã với nhau.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Chẳng hạn, hai người có thể gặp trực tiếp, mở thông tin của cuộc trò chuyện và so sánh mã xác minh trên hai thiết bị.\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "Việc đối chiếu chỉ có ý nghĩa khi mỗi người biết chắc ai đang đưa cho mình mã ở đầu bên kia.\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "Nếu nhận cảnh báo bất thường, hãy xác nhận lại qua một cách liên lạc đã biết trước khi gửi thông tin riêng tư.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Một việc khác là kiểm tra danh sách thiết bị gắn với tài khoản Apple. Máy tính đã cho người khác mượn có thể vẫn đang nhận tin của bạn.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Xác minh liên hệ trả lời câu hỏi về người ở đầu bên kia. Còn muốn biết tin cũ sẽ đi đâu khi mất điện thoại, ta phải xem cách đặt cấu hình iCloud.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "### Bản sao lưu iCloud và tin nhắn ngoài iMessage\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Hãy phân biệt việc đồng bộ Tin nhắn trong iCloud với việc sao lưu thiết bị lên iCloud. Đồng bộ giúp tin xuất hiện trên các thiết bị của bạn. Sao lưu giúp khôi phục dữ liệu khi cần.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Khi dùng chế độ bảo vệ tiêu chuẩn và bật cả hai chức năng, [bản sao lưu iCloud](https://support.apple.com/en-us/102651) chứa một bản sao khóa dùng cho Tin nhắn trong iCloud. Nhờ đó, người dùng có thể khôi phục tin nhắn khi mất thiết bị.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "Khi bật chế độ bảo vệ dữ liệu nâng cao, bản sao lưu và khóa này đều được mã hóa đầu cuối. Người dùng cần chuẩn bị phương thức khôi phục tài khoản.\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Trước khi xóa điện thoại cũ, hãy kiểm tra thiết bị tin cậy và cách khôi phục mà bạn còn sử dụng được.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "Một câu hỏi khác thường xuất hiện khi người nhận không dùng iMessage. Bong bóng màu xanh lá có nghĩa là tin đã đi qua dịch vụ nào?\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "Trên iPhone, cả RCS lẫn SMS và MMS đều có thể hiện màu xanh lá. Màu sắc ấy không đủ để kết luận tin có được mã hóa đầu cuối hay không.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "SMS và MMS không có mã hóa đầu cuối. Với [RCS](https://support.apple.com/en-us/104972), khả năng này còn phụ thuộc vào thiết bị, phần mềm và nhà mạng của những người tham gia. Hãy xem chỉ báo mã hóa của cuộc trò chuyện.\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "Dù tin được chuyển bằng dịch vụ nào, một người đang cầm chiếc máy đã mở khóa vẫn có thể nhìn thấy nội dung trên màn hình.\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "### Khi muốn hạn chế việc chia sẻ số điện thoại\r\n"
+          ]
+        ],
+        [
+          279,
+          1,
+          [
+            "Nếu cả hai người đều dùng Signal, bạn có thể gửi tên người dùng thay cho số điện thoại để bắt đầu trò chuyện.\r\n"
+          ]
+        ],
+        [
+          281,
+          1,
+          [
+            "Trước khi chia sẻ tên ấy, hãy kiểm tra ai có thể thấy số của bạn trong phần quyền riêng tư. Nếu hai người đã trao đổi số từ trước, cài đặt mới cũng không xóa thông tin bên kia đã biết.\r\n"
+          ]
+        ],
+        [
+          283,
+          1,
+          [
+            "Điều kiện thực tế là người bên kia cũng cần dùng Signal. Với một nhóm đông người, hãy xác nhận mọi thành viên có thể dùng ứng dụng trước khi chuyển cuộc trò chuyện.\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "### Khi nhóm gia đình dùng WhatsApp\r\n"
+          ]
+        ],
+        [
+          287,
+          1,
+          [
+            "Nếu mọi người đã quen dùng WhatsApp, việc hữu ích trước khi đổi máy là kiểm tra cách sao lưu của từng người.\r\n"
+          ]
+        ],
+        [
+          289,
+          1,
+          [
+            "Mã hóa đầu cuối của cuộc trò chuyện cá nhân không tự đặt cùng một cấu hình sao lưu cho hai đầu liên lạc.\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "Hãy kiểm tra cả thiết bị liên kết, nhất là máy tính từng dùng để mở WhatsApp trong lúc điện thoại đang sạc hoặc hết pin.\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "Nếu một người bị mất máy, cả nhóm nên xác nhận lại qua kênh quen thuộc khi có yêu cầu bất thường từ tài khoản ấy.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "### Khi cần đồng bộ lịch sử trên Telegram\r\n"
+          ]
+        ],
+        [
+          297,
+          1,
+          [
+            "Trò chuyện đám mây thuận tiện cho nhóm thường xuyên đổi thiết bị hoặc cần xem lại tài liệu chung.\r\n"
+          ]
+        ],
+        [
+          299,
+          1,
+          [
+            "Đổi lại, kiểu trò chuyện này không có mã hóa đầu cuối. Đây là điều cần cân nhắc trước khi đưa tài liệu riêng của một thành viên vào nhóm.\r\n"
+          ]
+        ],
+        [
+          301,
+          1,
+          [
+            "Nếu chỉ muốn trao đổi riêng giữa hai người trên hai thiết bị cụ thể, bạn có thể mở Secret Chat.\r\n"
+          ]
+        ],
+        [
+          303,
+          1,
+          [
+            "Nếu cả nhóm cần mã hóa đầu cuối, hãy chọn một dịch vụ có tính năng ấy cho nhóm. Secret Chat không chuyển một nhóm Telegram thành nhóm mã hóa đầu cuối.\r\n"
+          ]
+        ],
+        [
+          305,
+          1,
+          [
+            "### Khi dùng iMessage trên nhiều thiết bị\r\n"
+          ]
+        ],
+        [
+          307,
+          1,
+          [
+            "Nếu cả gia đình dùng iMessage trên nhiều thiết bị Apple, hãy kiểm tra những máy đang nhận tin, cách bảo vệ iCloud và phương thức khôi phục trước khi đổi điện thoại.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, đề mục, liên kết, thân bài"
+    },
+    "rao-can-ngon-ngu.md": {
+      "before": "1cd1f8a575c0c4f0c386ed4ff35c2a527339b1b0f2688e538e1841249a729336",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "b1482f2d9a281d6bfc07b1b6563acc67078dd1ed96183a5a93cfb996300a0bd4",
+      "delta": [
+        [
+          51,
+          1,
+          [
+            "Trước khi khóa huấn luyện bắt đầu, Quân đoàn Hải quân phải khắc phục một vấn đề đã gây phương hại cho một loại mật mã duy nhất khác cũng dựa trên một phương ngữ Mỹ. Ở miền bắc nước Pháp, trong suốt Thế chiến I, Đại úy E. W. Horner thuộc đại đội D, trung đoàn bộ binh 141, đã ra lệnh tuyển mộ tám người thuộc bộ lạc Choctaw làm điện báo viên. Dĩ nhiên là không kẻ thù nào hiểu được ngôn ngữ của họ và vì vậy tiếng Choctaw đã mang lại những thông tin liên lạc an toàn.\r\n",
+            "\r\n",
+            "Tuy nhiên, hệ thống mã hóa này lại có sơ hở cơ bản vì ngôn ngữ Choctaw không có các thuật ngữ quân sự hiện đại tương đương. Vì vậy, một từ kỹ thuật nào đó trong một bức thư có thể được dịch thành một cụm từ Choctaw mơ hồ khiến cho người nhận có thể hiểu sai.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Thành công của mật mã Navajo phần lớn dựa trên thực tế đơn giản là tiếng mẹ đẻ của người này là hoàn toàn vô nghĩa với bất kỳ ai không quen thuộc với nó. Trên nhiều phương diện thì nhiệm vụ mà những nhà giải mã Nhật Bản phải đương đầu cũng tương tự như với các nhà khảo cổ học tìm cách giải mã một ngôn ngữ đã bị quên lãng từ lâu, có thể được viết trong một văn tự đã quá cổ xưa. Nếu có gì khác chăng thì đó là thử thách của các nhà khảo cổ học khắc nghiệt hơn rất nhiều.\r\n",
+            "\r\n",
+            "Chẳng hạn, nếu người Nhật Bản còn có được một dòng chảy liên tục các từ Navajo mà họ phải tìm cách giải mã thì thông tin sẵn có cho các nhà khảo cổ học đôi khi chỉ là một vài tấm đất sét. Hơn nữa, các nhà giải mã khảo cổ thường không có ý niệm gì về bối cảnh cũng như nội dung của một văn bản cổ, vốn là những đầu mối mà các nhà giải mã quân sự thường dựa vào để giúp họ phá vỡ một mật mã.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Việc giải mã các văn tự cổ không nằm trong cuộc chiến diễn ra liên tục giữa các nhà tạo mã và giải mã, vì mặc dù cũng có những nhà giải mã với tư cách là các nhà khảo cổ học song không có các nhà tạo mã. Nói rõ hơn là, trong đa số trường hợp giải mã về ngôn ngữ, người viết không hề có chủ tâm che giấu ý nghĩa của văn tự. Vì vậy, phần còn lại của chương này, trình bày về vấn đề giải mã khảo cổ, sẽ hơi lạc ra khỏi chủ đề chính của cuốn sách một chút.\r\n",
+            "\r\n",
+            "Tuy nhiên, các nguyên tắc của giải mã khảo cổ về cơ bản cũng tương tự như trong giải mã quân sự truyền thống. Thực sự thì, rất nhiều nhà giải mã quân sự đã bị cuốn hút trước thách thức của một văn tự cổ chưa được vén màn bí mật. Điều này có thể là vì việc giải mã khảo cổ tạo nên một sự thay đổi dễ chịu so với việc giải mã quân sự, nó đem lại một câu đố thuần túy về trí tuệ hơn là một thách thức quân sự. Nói cách khác, động cơ là vì tò mò, ham hiểu biết hơn là vì thù địch.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Mùa hè năm 1798, khi Napoléon Bonaparte đưa quân sang Ai Cập, cùng đi với ông có một đoàn học giả làm nhiệm vụ đo đạc, vẽ bản đồ và sao chép các văn khắc. Nhưng những người tình cờ tìm thấy phiến đá mà họ hằng mong đợi lại là lính Pháp.\r\n",
+            "\r\n",
+            "Tháng 7 năm 1799, trong lúc sửa sang một pháo đài gần thị trấn Rashid ở châu thổ sông Nile, toán lính bắt gặp một phiến đá chi chít chữ. Người châu Âu gọi thị trấn này là Rosetta. Tên đất từ đó thành tên đá.\r\n",
+            "\r\n",
+            "Với người nghiên cứu văn tự cổ, phần chữ Hy Lạp có một giá trị đặc biệt. Họ đã biết sắc lệnh kể chuyện gì, nhắc tới vị vua nào. Giờ đây họ có thể đi tìm tên vị vua ấy ở hai phần chữ Ai Cập trên cùng phiến đá.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Homer đã thuật lại cuộc Chiến tranh thành Troy, chiến thắng lẫy lừng của quân Hy Lạp ở Troy và những kỳ công tiếp theo của người anh hùng Odysseus, những sự kiện được cho là diễn ra vào thế kỷ thứ 12 trước Công nguyên. Một số học giả thế kỷ XIX đã bác bỏ giả thuyết đó và coi các sử thi của Homer chẳng qua chỉ là huyền thoại, song vào năm 1872 nhà khảo cổ người Đức, Heinrich Schliemann đã khám phá ra vị trí của thành Troy, ở gần bờ biển phía đông Thổ Nhĩ Kỳ, và đột nhiên những câu chuyện thần thoại của Homer trở thành lịch sử. Vào giữa những năm 1872 và 1900, các nhà khảo cổ đã khám phá thêm nhiều bằng chứng về một thời kỳ thịnh vượng tiền Văn minh Hy Lạp, trước thời đại Hy Lạp cổ điển của Pythagoras, Plato và Aristotle khoảng 600 năm. Thời kỳ tiền Văn minh Hy Lạp kéo dài từ năm 2800 đến 1100 trước Công nguyên, và nó đã đạt tới đỉnh cao trong suốt bốn thế kỷ cuối cùng. Trên lục địa Hy Lạp mà trung tâm là Mycenae, các nhà khảo cổ học đã tìm thấy cả một mảng rộng lớn những đồ tạo tác và kho báu.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Tuy nhiên, Ngài Arthur Evans đã rất băn khoăn khi thấy các nhà khảo cổ không tìm được bất kỳ dạng chữ viết nào. Ông không thể chấp nhận việc một xã hội phát triển cao đến như thế mà lại có thể hoàn toàn mù chữ, và quyết định chứng minh rằng nền văn minh Mycenae phải có một dạng chữ viết nào đó.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Sau khi gặp nhiều nhà buôn đồ cổ ở Athen, Ngài Arthur cuối cùng cũng đã tình cờ bắt gặp một số mẩu đá được chạm khắc. Dễ dàng nhận ra đó là những con dấu có niên đại từ thời tiền Văn minh Hy lạp. Những ký hiệu trên các con dấu đó có vẻ như chỉ là các biểu tượng chứ không phải là chữ viết thực, tương tự như hệ thống các ký hiệu trên các huy hiệu.\r\n",
+            "\r\n",
+            "Tuy nhiên, sự phát hiện này đã thúc đẩy ông tiếp tục truy tìm. Các con dấu này được cho là có xuất xứ từ đảo Crete, mà cụ thể là ở Knossos, nơi mà theo truyền thuyết có cung điện của Vua Minoa, trung tâm của một đế chế thống trị toàn bộ vùng biển Aege. Ngài Arthur bèn lên đường đến đảo Crete và tiến hành khai quật vào năm 1900. Những kết quả thu được cũng ngoạn mục như tốc độ mau lẹ của chúng. Ông đã khám phá ra phần còn lại của một cung điện huy hoàng, với một hệ thống chằng chịt các hành lang và được trang hoàng bằng rất nhiều tấm bích họa vẽ những người đàn ông trẻ tuổi nhảy lên những con bò đực hung dữ. Evans xét đoán rằng môn thể thao cưỡi bò này phần nào có liên quan tới thần thoại về Nhân Ngưu, một con quái vật đầu bò có thân hình là của chàng thanh niên vạm vỡ, và ông cho rằng sự phức tạp của các lối đi trong cung điện là lấy cảm hứng từ câu chuyện về mê cung của con Nhân Ngưu này.\r\n",
+            "\r\n",
+            "Ngày 31 tháng 3, Ngài Arthur đã bắt đầu khai quật một kho báu mà ông mong đợi nhất. Đầu tiên chỉ là một tấm đất sét có chữ viết trên đó, rồi vài ngày sau là một cái rương bằng gỗ chứa đầy những tấm tương tự và sau nữa là những đống bản thảo còn hơn cả sự mong đợi của ông. Tất cả những bản khắc đất sét này xưa kia đã được phơi nắng cho khô, chứ không phải nung bằng lửa, vì vậy chúng có thể được sử dụng lại đơn giản bằng cách nhúng nước. Qua nhiều thế kỷ, mưa gió đã có thể làm tan rữa các tấm đất sét này và chúng có thể đã biến mất vĩnh viễn.\r\n",
+            "\r\n",
+            "Tuy nhiên, dường như cung điện ở Knossos đã bị lửa thiêu rụi, các tấm đất sét được nung chín và nhờ vậy mà chúng đã được bảo vệ trong suốt ba ngàn năm. Tất cả được giữ gìn tốt đến mức có thể phân biệt được cả dấu vân tay của người viết.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Arthur Evans là người ủng hộ tích cực thuyết cho rằng Linear B không phải là dạng chữ viết tiếng Hy Lạp, và ông đinh ninh là nó biểu thị ngôn ngữ Crete bản xứ. Ông tin tưởng rằng có những bằng chứng khảo cổ chắc chắn khẳng định lý lẽ của mình.\r\n",
+            "\r\n",
+            "Chẳng hạn, những khám phá của ông trên đảo Crete cho thấy đế chế của Vua Minoa, còn được biết tới là đế chế Minoa, tiến bộ hơn rất nhiều so với nền văn minh Mycenae trên lục địa. Đế chế Minoa không phải là một lãnh địa của đế chế Mycenae, mà là một thế lực thù địch, thậm chí còn có phần lấn át. Thần thoại về con Nhân Ngưu đã ủng hộ cho quan điểm này. Câu chuyện thần thoại này đã mô tả việc Vua Minoa yêu cầu người Athen cống nạp cho mình các nam thanh nữ tú để hiến tế cho Nhân Ngưu. Nói tóm lại, Evans kết luận rằng người Minoa đã rất thành công khi họ vẫn bảo tồn được tiếng mẹ đẻ của mình, không để cho ngôn ngữ kẻ thù của họ đồng hóa.\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "Các bản khắc Linear B đã phủ nhận tất cả những tuyên bố của Ngài Arthur Evans và các thế hệ tiếp nối ông. Trước hết, một thực tế đơn giản là Linear B là tiếng Hy Lạp. Thứ hai, nếu người Minoa trên đảo Crete viết tiếng Hy Lạp và có lẽ là nói tiếng Hy Lạp, thì điều này sẽ buộc các nhà khảo cổ học phải xem xét lại quan điểm của họ về lịch sử Minoa. Giờ đây, dường như thế lực thống trị trên khu vực này lại là Mycenae, và Crete của người Minoa, những người phải nói thứ tiếng của những người láng giềng mạnh hơn họ, lại là quốc gia yếu thế hơn.\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "Tuy nhiên, có bằng chứng cho thấy trước năm 1450 trước Công nguyên, Minoa thực sự là một lãnh thổ độc lập với ngôn ngữ riêng của họ. Vào khoảng năm 1450 trước Công nguyên, Linear B đã thay thế Linear A, mặc dù 2 dạng chữ viết này trông rất giống nhau, song vẫn chưa có ai giải mã được Linear A. Vì vậy, Linear A có thể đại diện cho một ngôn ngữ hoàn toàn khác biệt với Linear B. Có vẻ như vào khoảng năm 1450 trước Công nguyên, người Mycenae đã chinh phục được Minoa, áp đặt ngôn ngữ của họ và biến đổi Linear A thành Linear B, để nó thực hiện chức năng như một dạng chữ viết của tiếng Hy Lạp.\r\n",
+            "\r\n",
+            "Cùng với việc làm rõ thêm bức tranh lịch sử rộng lớn, việc giải mã Linear B còn bổ sung thêm một số chi tiết. Ví dụ như các cuộc khai quật ở Pylos đã không khám phá ra bất kỳ đồ vật quý giá nào trong cung điện xa hoa, cuối cùng đã bị lửa thiêu hủy.\r\n",
+            "\r\n",
+            "Điều này khiến người ta ngờ rằng cung điện này đã bị cố ý đốt cháy bởi những kẻ tấn công sau khi đã lấy sạch đi những thứ có giá trị. Mặc dù các tấm Linear B ở Pylos không mô tả một cách cụ thể cuộc tấn công nào như vậy, song họ có bóng gió nói đến sự chuẩn bị cho một cuộc xâm lược. Một tấm mô tả việc thành lập một đội quân đặc biệt để bảo vệ bờ biển, một tấm khác mô tả việc trưng dụng các đồ trang sức bằng đồng để chế tạo đầu giáo mác. Tấm thứ ba, nguệch ngoạc hơn so với 2 tấm kia, mô tả việc sửa soạn cụ thể cho nghi lễ đền thờ, có thể có liên quan đến cả việc hiến tế con người. Hầu hết các tấm Linear B đều được xếp đặt ngăn nắp, cho thấy người viết bắt đầu với một bản nháp thô rồi sau đó sẽ hủy đi. Tấm viết nguệch ngoạc có những khoảng trống lớn, những dòng bỏ trống một nửa và chữ viết tràn cả sang mặt bên kia. Một sự giải thích hợp lý đó là tấm này ghi lại lời cầu khẩn thánh thần ngăn chặn cuộc xâm lược, song trước khi tấm này được chép lại thì cung điện đã bị tàn phá.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "rieng-tu-tot-dep.md": {
+      "before": "365065af919973d390a71d5409e439e76188c2fec5f6729d1e89c8cf1946ae7a",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "b1acaef5e735640f3fc494f98b4aa47c785fda99ebacb5a1ec2581b20b3ea8f2",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "## PGP giữ kín một lá thư điện tử như thế nào?\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Khi Alice gửi thư cho Bob bằng PGP, phần mềm tạo một khóa phiên để mã hóa nội dung thư. Phần mềm dùng [khóa công khai](https://nhavan.vn/bai-viet/ma-khoa-cong-khai) của Bob để bảo vệ khóa phiên ấy. Bob dùng khóa riêng của mình để lấy lại khóa phiên rồi mới đọc thư.\r\n",
+            "\r\n",
+            "PGP là tên phần mềm gắn với Phil Zimmermann. [OpenPGP](https://www.rfc-editor.org/rfc/rfc9580.html) là tiêu chuẩn mô tả cách tổ chức thông điệp và khóa để nhiều chương trình có thể trao đổi thư với nhau.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "Trong quá khứ, nếu chính phủ muốn xâm phạm đến bí mật riêng tư của những công dân bình thường, thì nó phải tốn công để chặn bắt, hơ hơi nước để bóc và đọc thư, hay nghe và chép lại những cuộc đối thoại trên điện thoại.\r\n",
+            "\r\n",
+            "Điều này cũng tương tự như việc bắt cá bằng lao và dây, mỗi lần chỉ bắt được một con. May mắn thay cho tự do và dân chủ, kiểu quản lý cần nhiều nhân công này là phi thực tế trên quy mô lớn. Ngày nay, thư điện tử đang dần thay thế cho thư viết trên giấy truyền thống và chẳng bao lâu nữa sẽ trở thành chuẩn mực cho mọi người, và giờ đây nó không phải là thứ gì mới mẻ nữa. Không giống như thư viết trên giấy, thư điện tử quá dễ chặn bắt và quét tìm những từ then chốt đáng chú ý. Việc này có thể thực hiện được dễ dàng, thường xuyên, tự động và không bị phát hiện trên quy mô lớn.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Về lý thuyết, khi RSA được phát minh vào năm 1977, nó như là một liều thuốc giải cho kịch bản độc tài đạo đức giả, bởi vì giờ đây các cá nhân cũng có thể tự tạo các chìa khóa mã công khai và chìa khóa mã riêng, sau đó gửi và nhận thư từ một cách tuyệt đối an toàn. Tuy nhiên, trong thực tế, vẫn còn một vấn đề lớn, đó là vì quá trình mã hóa RSA thực sự đòi hỏi phải có những máy tính mạnh hơn rất nhiều so với khi dùng các dạng mật mã đối xứng, như DES.\r\n",
+            "\r\n",
+            "Vì vậy, trong những năm 1980, chỉ có chính phủ, quân đội và các hãng lớn mới có những máy tính đủ mạnh để chạy RSA. Vì vậy không có gì đáng ngạc nhiên khi mà Công ty An toàn Dữ liệu RSA, một công ty thực hiện việc thương mại hóa RSA, đã chủ tâm phát triển các sản phẩm mã hóa của họ chỉ cho các thị trường này.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Trong suốt cuối những năm 1980, làm việc tại gia ở Boulder, Colorado, Zimmermann dần dần ghép xong toàn bộ gói phần mềm mã hóa của ông. Thành công chủ yếu của ông là tăng tốc độ mã hóa RSA. Thông thường, nếu Alice muốn sử dụng RSA để mã hóa thư gửi cho Bob, cô phải tìm chìa khóa công khai của anh và sau đó lắp vào hàm số một chiều của RSA.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "Ngược lại, Bob giải mã thư bằng cách sử dụng chìa khóa riêng để đảo ngược hàm số một chiều RSA. Cả 2 quá trình đều đòi hỏi những thao tác toán học rất lớn nên việc mã hóa và giải mã, đối với những bức thư dài, sẽ phải mất vài phút trên một máy tính cá nhân. Nếu Alice gửi đi 100 bức thư mỗi ngày, thì cô sẽ không đủ thời gian để mã hóa từng cái một. Để tăng tốc độ mã hóa và giải mã, Zimmermann đã sử dụng một mẹo khá tinh xảo là sử dụng mã hóa RSA bất đối xứng kết hợp với mã hóa đối xứng truyền thống. Mã hóa đối xứng truyền thống có thể an toàn ngang với mã hóa bất đối xứng nhưng thực hiện nhanh hơn, song mã hóa đối xứng lại vấp phải vấn đề về phân phối chìa khóa mã, nó phải được chuyển từ người gửi đến người nhận một cách an toàn. Đây chính là chỗ mà RSA xuất hiện để giải cứu, vì có thể sử dụng RSA để mã hóa chìa khóa mã đối xứng.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "Zimmermann đã hình dung ra một kịch bản như sau. Nếu Alice muốn gửi một bức thư mã hóa cho Bob, cô bắt đầu mã hóa nó bằng một mật mã đối xứng. Zimmermann khuyến nghị sử dụng một mật mã có tên là IDEA, tương tự như DES. Để mã hóa bằng IDEA, Alice cần phải lựa chọn một chìa khóa mã, song để Bob có thể giải mã được thư, Alice bằng cách nào đó phải chuyển chìa khóa mã cho Bob. Để giải quyết vấn đề này, Alice tìm chìa khóa mã công khai RSA của Bob, và sử dụng nó để mã hóa chìa khóa mã IDEA.\r\n",
+            "\r\n",
+            "Vì vậy, Alice phải gửi 2 thứ cho Bob: bức thư được mã hóa bằng mật mã đối xứng IDEA và chìa khóa mã của IDEA đã được mã hóa bằng mật mã RSA bất đối xứng. Ở đầu kia, Bob sử dụng chìa khóa mã riêng để giải mã chìa khóa mã của IDEA, và sau đó sử dụng chìa khóa này để giải mã thư. Việc này xem ra hơi lòng vòng song lợi thế của nó là bức thư, có thể chứa một lượng lớn thông tin, được mã hóa nhanh chóng bằng mật mã đối xứng, và chỉ có chìa khóa mã của IDEA, chứa một lượng nhỏ thông tin, là được mã hóa bằng mật mã bất đối xứng chậm hơn. Zimmermann dự định sẽ đưa sự kết hợp giữa RSA và IDEA vào sản phẩm PGP, nhưng giao diện thân thiện với người sử dụng có nghĩa là họ sẽ không phải dính dáng gì đến các chi tiết kỹ thuật cụ thể của những gì đang diễn ra.\r\n",
+            "\r\n",
+            "Sau khi giải quyết được phần lớn vấn đề tốc độ, Zimmermann còn muốn kết hợp một loạt những đặc tính tiện ích khác vào PGP. Chẳng hạn, trước khi sử dụng thành phần RSA trong PGP, Alice cần tạo ra chìa khóa riêng của mình và chìa khóa công khai. Việc tạo chìa khóa mã không phải là chuyện tầm thường vì nó đòi hỏi phải tìm được một cặp số nguyên tố lớn.\r\n",
+            "\r\n",
+            "Tuy nhiên, Alice chỉ việc ngọ nguậy chuột theo một cách bất kỳ nào đó và chương trình PGP sẽ tiến hành tạo chìa khóa riêng và chìa khóa công khai cho cô – sự di chuyển của chuột tạo ra một nhân tố ngẫu nhiên mà PGP tận dụng để đảm bảo mỗi người sử dụng có một cặp số nguyên tố riêng, và vì vậy chìa khóa công khai và chìa khóa riêng của họ là duy nhất. Sau đó Alice chỉ việc công bố chìa khóa mã công khai của mình.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Trong thực tế, nếu Alice muốn gửi thư tình cho Bob, cô có 2 lựa chọn. Hoặc cô mã hóa thư bằng chìa khóa công khai của Bob để đảm bảo an toàn, hoặc cô mã hóa bằng chìa khóa riêng của mình để khẳng định quyền tác giả.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Tuy nhiên, nếu cô kết hợp cả 2 lựa chọn, cô sẽ vừa bảo đảm được an toàn vừa khẳng định được quyền tác giả. Có nhiều cách nhanh hơn để đạt được điều này, song ở đây là một cách mà Alice có thể gửi thư tình của mình. Cô bắt đầu bằng việc mã hóa thư với chìa khóa riêng, sau đó mã hóa lại lần nữa bằng chìa khóa công khai của Bob. Chúng ta có thể hình dung bức thư được bao bọc bằng một vỏ ốc mỏng manh bên trong, biểu thị việc mã hóa bằng chìa khóa mã riêng của Alice, và một vỏ ốc cứng bên ngoài, biểu thị mã hóa bằng chìa khóa công khai của Bob. Bản mật mã cuối cùng chỉ Bob mới có thể giải mã vì chỉ anh mới có chìa khóa riêng cần thiết để phá vỡ vỏ ốc cứng bên ngoài. Sau khi giải mã vỏ bên ngoài, Bob có thể giải mã một cách dễ dàng vỏ ốc bên trong bằng cách sử dụng chìa khóa công khai của Alice – vỏ ốc bên trong không nhằm bảo vệ bức thư mà chỉ để chứng minh là bức thư do Alice gửi, chứ không phải của một kẻ mạo danh nào.\r\n",
+            "\r\n",
+            "Tới giai đoạn này, việc gửi một bức thư mã hóa bằng PGP vẫn còn khá phức tạp. Mật mã IDEA được dùng để mã hóa thư, RSA được sử dụng để mã hóa chìa khóa mã của IDEA, và phải thực hiện một bước mã hóa khác nữa nếu đòi hỏi phải có chữ ký số hóa.\r\n",
+            "\r\n",
+            "Tuy nhiên, Zimmermann đã phát triển sản phẩm của ông theo cách mà tất cả mọi thứ đều tự động, nên Alice và Bob không phải lo lắng gì về vấn đề toán học. Để gửi thư cho Bob, Alice chỉ cần đơn giản viết thư điện tử của mình và sử dụng lựa chọn PGP từ thực đơn trên màn hình máy tính. Sau đó cô đánh vào tên của Bob, PGP sẽ tìm chìa khóa công khai của Bob và tự động thực hiện các bước mã hóa. Đồng thời, PGP cũng thực hiện trò ma mãnh cần thiết để ký tên số hóa bên dưới bức thư. Khi nhận được thư đã mã hóa, Bob sẽ sử dụng lựa chọn PGP và PGP sẽ giải mã bức thư và xác minh tác giả. Không có gì trong PGP là mới mẻ cả – Diffie và Hellman đã có ý tưởng về chữ ký số hóa và các nhà tạo mã khác cũng đã sử dụng sự kết hợp giữa mật mã đối xứng và bất đối xứng để tăng tốc độ mã hóa – song Zimmermann là người đầu tiên kết hợp tất cả trong một sản phẩm mã hóa dễ sử dụng và đủ khả năng chạy trên một máy tính cá nhân trung bình.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Đầu tiên, PGP chỉ lan truyền giữa những người say mê mật mã. Về sau, nó được đông đảo những người say Internet tải về. Rồi các tạp chí về máy tính đưa những tin ngắn và sau đó là những bài báo dài hàng trang về hiện tượng PGP. Dần dần PGP bắt đầu lan tới mọi ngóc ngách xa xôi nhất của cộng đồng kỹ thuật số. Chẳng hạn, những nhóm hoạt động vì quyền con người khắp thế giới bắt đầu sử dụng PGP để mã hóa tài liệu của họ, để ngăn chặn thông tin không bị rơi vào tay những chế độ bị cáo buộc là lạm dụng quyền con người. Zimmermann bắt đầu nhận được nhiều thư điện tử ca ngợi sáng tạo của ông. _Có những nhóm chống đối ở Myanmar,_ Zimmermann kể, _đang sử dụng các trại huấn luyện trong rừng sâu. Họ nói rằng nó đã giúp khích lệ tinh thần ở đó, vì trước khi PGP xuất hiện, các tài liệu bị chặn bắt sẽ dẫn đến sự bắt bớ, tra khảo và hành hình cả gia đình._ Trong số thư Zimmermann nhận được có bức thư điện tử của một người ở Latvia. _Phil, tôi muốn để ông biết rằng: mong là đừng bao giờ xảy ra, nhưng nếu chế độ độc tài thâu tóm nước Nga thì PGP của ông sẽ phổ biến khắp từ Baltic đến Viễn Đông và sẽ giúp đỡ những người thuộc chủ nghĩa dân chủ nếu cần. Xin cảm ơn ông._\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Ngoài việc mã hóa thông tin liên lạc, bọn tội phạm và khủng bố còn mã hóa kế hoạch và sổ sách ghi chép của chúng nhằm che giấu bằng chứng. Người ta đã phát hiện thấy một số tài liệu đã được mã hóa bằng RSA của giáo phái Aum Shinrikyo, giáo phái chịu trách nhiệm về vụ tấn công bằng khí độc vào tàu điện ngầm ở Nhật năm 1995. Ramsey Yousef, một trong những tên khủng bố có liên quan đến vụ đánh bom Trung tâm Thương mại Thế giới, đã lưu giữ các kế hoạch hành động khủng bố trong tương lai được mã hóa trong máy tính xách tay của hắn. Bên cạnh các tổ chức khủng bố quốc tế, nhiều tên tội phạm bình thường khác cũng lợi dụng việc mã hóa.\r\n",
+            "\r\n",
+            "Chẳng hạn, một tổ chức đánh bạc phi pháp ở Mỹ đã mã hóa sổ sách kế toán của chúng trong 4 năm. Được ủy quyền bởi Nhóm công tác về Tội phạm có tổ chức thuộc Trung tâm Thông tin Chiến lược Quốc gia, năm 1997, một nghiên cứu của Dorothy Denning và William Baugh đã ước tính rằng có 500 trường hợp phạm tội trên thế giới có liên quan đến việc mã hóa, và dự đoán rằng con số này sẽ tăng gần gấp đôi mỗi năm.\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Thông thường, độ an toàn của việc mã hóa phụ thuộc vào kích thước của chìa khóa mã. Ở Mỹ, không có sự hạn chế về kích thước chìa khóa mã song các công ty phần mềm Mỹ vẫn chưa được phép xuất khẩu các sản phẩm Web có mã hóa mạnh. Vì vậy, các trình duyệt đã được xuất khẩu sang phần còn lại của thế giới chỉ có thể xử lý được các chìa khóa mã ngắn, và do đó chỉ mang lại độ an toàn trung bình.\r\n",
+            "\r\n",
+            "Trong thực tế, nếu Alice ở London muốn mua sách của một công ty ở Chicago, thì giao dịch qua Internet của cô ít an toàn hơn khoảng 1 tỉ tỉ tỉ lần so với giao dịch của Bob ở New York khi mua sách của cùng công ty. Giao dịch của Bob là an toàn tuyệt đối vì trình duyệt của anh hỗ trợ việc mã hóa với chìa khóa mã lớn hơn trong khi giao dịch của Alice có thể bị giải mã bởi một tên tội phạm nào đó. May mắn là chi phí của thiết bị cần để giải mã các chi tiết thẻ tín dụng của Alice lớn hơn rất nhiều giá trị giới hạn trên thẻ tín dụng thông thường nên nó không hiệu quả về chi phí. Tuy nhiên, khi lượng tiền chảy qua Internet tăng lên thì cuối cùng nó sẽ trở nên có lợi với bọn tội phạm khi giải mã được chi tiết các thẻ tín dụng. Nói gọn lại, thì nếu thương mại Internet bị de dọa thì người tiêu dùng trên khắp thế giới sẽ phải có được độ an toàn thích hợp và các hãng sẽ không chấp nhận thứ mã hóa què quặt.\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "Chính phủ Hoa Kỳ cũng sử dụng clipper và capstone cho chính những thông tin liên lạc của mình, và buộc các công ty có liên quan đến công việc của chính phủ phải chấp nhận Tiêu chuẩn mã hóa giao kèo của Mỹ. Những hãng khác và các cá nhân được tự do sử dụng các dạng mã hóa khác, song chính phủ hy vọng rằng clipper và capstone sẽ dần trở thành một dạng mã hóa được ưa thích khắp cả nước.\r\n",
+            "\r\n",
+            "Tuy nhiên, chính sách này đã không thực hiện được. Ý tưởng về giao kèo chìa khóa mã chỉ thu được vài sự ủng hộ bên ngoài chính phủ. Những người theo chủ nghĩa tự do công dân không thích ý tưởng các cơ quan Liên bang sở hữu chìa khóa mã của tất cả mọi người – họ so sánh nó với chìa khóa thông thường và hỏi lại rằng người ta sẽ cảm thấy như thế nào nếu chính phủ có chìa khóa vào cửa tất cả các ngôi nhà. Các chuyên gia mã hóa chỉ ra rằng chỉ cần một nhân viên không thật thà cũng có thể ngầm hủy hoại toàn bộ hệ thống bằng cách bán chìa khóa mã giao kèo cho người trả giá cao nhất. Và các hãng lo ngại về độ tin cậy. Chẳng hạn, một hãng châu Âu ở Mỹ có thể sợ rằng thư từ của họ sẽ bị chặn bắt bởi các quan chức thương mại Mỹ nhằm có được những bí mật có thể đưa những đối thủ của Mỹ đến bờ vực cạnh tranh.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Không ai có thể dự đoán được vai trò của TTP trong tương lai, và không ai có thể đoán trước một cách chắc chắn chính sách mật mã sẽ ra sao sau 10 năm nữa. Tuy nhiên, tôi ngờ rằng trong tương lai gần, phe ủng hộ mã hóa sẽ thắng bước đầu trong cuộc tranh cãi, chủ yếu là bởi vì không quốc gia nào lại muốn có các quy định về mã hóa ngăn cấm thương mại điện tử.\r\n",
+            "\r\n",
+            "Tuy nhiên, nếu chính sách này hóa ra là sai lầm thì luôn có thể đảo ngược lại luật. Nếu có một loạt những hành động bạo lực khủng bố và các nhà hành pháp có thể chứng minh được rằng việc nghe lén sẽ ngăn chặn được chúng thì các chính phủ sẽ nhanh chóng có được sự đồng tình với chính sách giao kèo chìa khóa mã. Tất cả những người sử dụng mã hóa mạnh sẽ bị buộc phải gửi chìa khóa mã của mình vào một đại lý giao kèo, và sau đó những ai gửi thư mã hóa bằng một chìa khóa mã không giao kèo sẽ là phạm luật. Nếu việc xử phạt hành động mã hóa không giao kèo là đủ nghiêm khắc thì các nhà hành pháp có thể lấy lại quyền kiểm soát. Sau này, nếu chính phủ định lạm dụng độ tin cậy của hệ thống giao kèo chìa khóa mã thì công chúng sẽ đòi hỏi tự do mã hóa trở lại và con lắc sẽ lệch về hướng ngược lại. Nói tóm lại, không có lý do gì mà chúng ta không thể thay đổi chính sách của mình cho phù hợp với môi trường chính trị, kinh tế và xã hội. Nhân tố quyết định sẽ là người mà xã hội lo sợ nhất – tội phạm hay chính phủ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "tan-cong-thiet-bi-dau-cuoi.md": {
+      "before": "2089574397967ca4673ecbc3fa875801f108c9eb141749d86291852546464529",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "ba64fc440602e5d7831754c1573a69e874f8887b5d5322c33ef24a7b0de41317",
+      "delta": [
+        [
+          342,
+          1,
+          [
+            "## Ai có thể đọc tin khi điện thoại đã nhận được?\r\n"
+          ]
+        ],
+        [
+          344,
+          1,
+          [
+            "Trở lại chiếc điện thoại đặt trên bàn họp. Nếu điều bạn ngại là người bên cạnh nhìn thấy tên người gửi và dòng đầu của tin, hãy thử khóa màn hình rồi nhờ một người quen gửi tin thử.\r\n"
+          ]
+        ],
+        [
+          346,
+          1,
+          [
+            "Nếu nội dung vẫn hiện ra, bạn có thể ẩn phần xem trước khi máy đang khóa. Sau đó thử lại để biết người đứng cạnh còn nhìn thấy những gì.\r\n"
+          ]
+        ],
+        [
+          348,
+          1,
+          [
+            "Nếu tin cũng xuất hiện trên chiếc máy tính cũ ở nhà, thay đổi thông báo trên điện thoại chưa giải quyết được vấn đề. Bạn cần xem lại danh sách thiết bị liên kết trong ứng dụng.\r\n"
+          ]
+        ],
+        [
+          350,
+          1,
+          [
+            "Nếu lo mất điện thoại, hãy kiểm tra cách khóa máy và cách khôi phục tài khoản. Cả hai việc nên làm khi bạn vẫn còn cầm máy trong tay.\r\n"
+          ]
+        ],
+        [
+          352,
+          1,
+          [
+            "Với người có nguy cơ bị theo dõi bằng phần mềm gián điệp có chủ đích, các bước trên chưa đủ để kết luận thiết bị an toàn. Trên thiết bị Apple, [chế độ phong tỏa](https://support.apple.com/en-us/105120) là một lựa chọn chuyên biệt có thể hạn chế một số chức năng thường dùng.\r\n"
+          ]
+        ],
+        [
+          354,
+          1,
+          [
+            "Những việc này bổ sung cho mã hóa đầu cuối. Một việc bảo vệ nội dung trong lúc chuyển tin, việc kia giới hạn người có thể xem tin khi nó đã đến nơi.\r\n"
+          ]
+        ],
+        [
+          356,
+          1,
+          [
+            "Phép thử với chiếc điện thoại trên bàn chỉ mất một phút. Nó cũng cho ta câu trả lời cụ thể hơn dòng chữ _đã mã hóa_ về điều người ngồi bên cạnh thực sự nhìn thấy.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    },
+    "thuat-toan-aead.md": {
+      "before": "e438c5a6500628f7159b07e8c0d44ad7d1b22a2b3ed0a8c0eb8da0ef5aed6553",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "327b8943e75b1ecfed0629fb148ecab668859aea924edae45b61295b57d30b23",
+      "delta": [
+        [
+          52,
+          1,
+          [
+            "Một cái tên khác cũng hay xuất hiện trên màn hình cài đặt bảo mật là AES. Vậy AES và AEAD có phải hai phương án để người dùng chọn một trong hai?\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Hãy trở lại với gói tin có tiêu đề ở đầu bài. Người gửi muốn giữ kín nội dung thư và muốn bên nhận biết nếu ai đó đã sửa mã phiên ở phần tiêu đề.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Nếu chỉ đọc dòng giới thiệu _dùng AES_, ta chưa thể biết ứng dụng có kiểm tra mã phiên ấy hay không. AES là tên một thuật toán mã khối.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "[AEAD](https://www.rfc-editor.org/rfc/rfc5116.html) mô tả công việc cần thực hiện. Một cơ chế như AES-GCM dùng AES và đồng thời cung cấp khả năng xác thực dữ liệu. Vì thế, một ứng dụng có thể dùng cả AES lẫn AEAD.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Trong ví dụ này, ứng dụng phải đưa mã phiên vào phần dữ liệu liên kết khi gửi. Bên nhận dùng đúng phần dữ liệu ấy để kiểm tra.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Nếu kiểm tra thất bại, ứng dụng không được đưa nội dung cho người đọc như thể đó là một bức thư hợp lệ.\r\n"
+          ]
+        ],
+        [
+          322,
+          1,
+          [
+            "Ở phía nhận, ứng dụng phải phân biệt rõ hai kết quả. Hoặc việc kiểm tra thành công và thông điệp được chấp nhận, hoặc việc kiểm tra thất bại và ứng dụng báo lỗi. Trong trường hợp sau, ứng dụng không được chuyển một phần bản rõ vừa xử lý cho người dùng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "thuat-toan-double-ratchet.md": {
+      "before": "70a1e5c500064f0d7c7ced6c6ebd2ac90e1a3061016b715454c7a44e43a8ab53",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "283805f0ef9ff8e1a4b3692a2ff54c2f9f6dd2c3979e6f64f5f25ddefed0c186",
+      "delta": [
+        [
+          51,
+          1,
+          [
+            "Trên máy Alice, chuỗi gửi cấp khóa cho những tin cô viết. Trên máy Bob, chính các tin ấy lại thuộc chuỗi nhận. Vì vậy, khi đọc sơ đồ, ta cần biết sơ đồ được vẽ từ phía ai.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Khi Bob trả lời, ứng dụng dùng chuỗi của chiều ngược lại. Số tin Bob gửi không nhất thiết bằng số tin Alice gửi.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Chuỗi gốc giúp hai thiết bị tạo các chuỗi mới khi có thêm kết quả thỏa thuận khóa. Đó là lý do trong tài liệu về [nhắn tin bảo mật](https://nhavan.vn/bai-viet/nhan-tin-bao-mat), ta thường thấy một chuỗi gốc bên cạnh hai chuỗi gửi và nhận.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Hãy theo dõi một chiều trước. Mỗi khi Alice gửi thêm một tin, điều gì thay đổi trên máy cô?\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "Giả sử Alice gửi lần lượt ba tin trên cùng một chuỗi. Bob đã đọc tin thứ nhất thì tin thứ ba đến trước tin thứ hai.\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "Máy Bob tạm giữ khóa của tin thứ hai trong lúc tạo khóa cho tin thứ ba. Khi tin thứ hai đến, máy lấy đúng khóa đã giữ lại để mở tin rồi xóa khóa ấy.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "Số thứ tự trong tiêu đề giúp thiết bị biết tin nào còn thiếu. Khi chuyển sang chuỗi mới, thiết bị còn cần biết chuỗi trước có bao nhiêu tin.\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "Kho lưu khóa không thể tăng mãi. [Đặc tả](https://signal.org/docs/specifications/doubleratchet/) giới hạn số bước mà thiết bị chấp nhận bỏ qua trong một chuỗi. Vì vậy, việc đọc được tin đến muộn còn tùy vào khóa nào vẫn được giữ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "thuat-toan-eddsa.md": {
+      "before": "0dc86bc392eb822e68bc3d0770218b2d0a0c66728d07549a57ce5208cc91ed2e",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "e8ff389c891a20ddfefc94a90589b271ea4f54e68d78bcb1be98611920fc44c2",
+      "delta": [
+        [
+          47,
+          1,
+          [
+            "Trong gói khóa gửi cho người muốn bắt đầu cuộc trò chuyện, có thể có một khóa công khai kèm theo chữ ký. Người gửi tin cần kiểm tra chữ ký ấy trước khi dùng khóa.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Hai lần xuất hiện của từ _khóa_ ở đây dễ gây nhầm. Có khóa là đối tượng được ký. Lại có khóa công khai mà thiết bị dùng để kiểm tra chữ ký.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Tên [XEdDSA](https://signal.org/docs/specifications/xeddsa/) cho biết cách tạo và kiểm tra chữ ký khi khóa được biểu diễn theo dạng Montgomery. Khi đọc tiếp, ta sẽ còn gặp khái niệm [phân tách miền](https://nhavan.vn/bai-viet/giao-thuc-hkdf), tức cách đánh dấu dữ liệu dùng cho những mục đích khác nhau.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Trước hết, ta hãy xem vì sao cùng một đối tượng toán học lại có thể được mô tả bằng những hệ tọa độ khác nhau.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "thuat-toan-sesame.md": {
+      "before": "b06109f964f1e15313ab4248467a0523aa233012305e3c4ae878dcb1646d8b6f",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "d15afd458bdbdddcf69d94962e635b1eee898b9aa940605bba455be2648050ac",
+      "delta": [
+        [
+          45,
+          1,
+          [
+            "Trong tài liệu Sesame, từ _hoạt động_ dễ làm người đọc liên tưởng đến chấm xanh báo một người đang trực tuyến. Ở đây nó chỉ phiên mà ứng dụng sẽ chọn để gửi tin cho một thiết bị cụ thể.\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Điện thoại của Bob có thể đang tắt mà Alice vẫn có một phiên hoạt động dành cho chiếc điện thoại ấy.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Giả sử Alice và Bob cùng đổi điện thoại. Mỗi người mở ứng dụng và gửi lời chào trước khi nhận được tin của bên kia.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Hai lời chào đi ngang qua nhau. Trên mỗi máy, ứng dụng vừa khởi tạo một phiên để gửi tin, rồi lại nhận được một tin thuộc phiên mà bên kia đã tạo.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Nếu chỉ giữ phiên mới nhất theo đồng hồ của từng máy, hai bên có thể chọn khác nhau. Chưa kể một tin gửi từ trước lúc đổi phiên vẫn có thể còn đang trên đường đến.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "[Sesame](https://signal.org/docs/specifications/sesame/) giữ một bản ghi cho mỗi thiết bị ở phía bên kia. Trong đó có thể có một phiên đang dùng để gửi và một số phiên cũ.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Khi nhận và giải mã thành công tin thuộc một phiên cũ còn được lưu, ứng dụng có thể chọn lại phiên ấy làm phiên hoạt động. Phiên vừa dùng trước đó chuyển sang danh sách không hoạt động.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Như vậy, thay đổi phiên gửi không buộc ứng dụng quên ngay cách đọc những tin đến muộn.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "thuat-toan-shor.md": {
+      "before": "9b9e0b92ebf6e1cb37e1649377fc3f778433a31a65b908efad561280c9213809",
+      "report": "dot-29/mat-ma-29/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "3cc8ec3b0c3fa6d525c07fb925db22392cd2ee197c598dec78de37810553877d",
+      "delta": [
+        [
+          243,
+          1,
+          [
+            "Chẳng hạn, năm 2023 [IBM](https://www.ibm.com/quantum/blog/quantum-roadmap-2033) giới thiệu Condor với 1.121 qubit vật lý và phiên bản Heron đầu tiên với 133 qubit. Đếm số qubit chỉ cho biết một phần câu chuyện. Còn phải xét chất lượng phép tính và thời gian thiết bị có thể duy trì trạng thái cần thiết.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Khi đọc thông báo về một bộ xử lý mới, cần xem nhà sản xuất đang đếm qubit vật lý trên chip hay qubit logic đã được bảo vệ bằng cơ chế sửa lỗi. Hai con số không thể dùng thay cho nhau.\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "Ba số hiệu FIPS 203, FIPS 204 và FIPS 205 thường xuất hiện cùng nhau vì các văn bản được công bố trong cùng một ngày. Tuy vậy, chúng trả lời hai nhu cầu khác nhau.\r\n"
+          ]
+        ],
+        [
+          287,
+          1,
+          [
+            "Một ứng dụng nhắn tin cần thiết lập bí mật chung giữa các thiết bị. Còn người tải một bản cập nhật phần mềm muốn biết bản cập nhật có đúng do nhà phát hành ký hay không. Trường hợp thứ hai là công việc của chữ ký số.\r\n"
+          ]
+        ],
+        [
+          331,
+          1,
+          [
+            "## Ba mốc thời gian khi đọc về điện toán lượng tử\r\n"
+          ]
+        ],
+        [
+          333,
+          1,
+          [
+            "Năm 1994, Peter Shor công bố một kết quả lý thuyết có ảnh hưởng lớn đến lịch sử điện toán lượng tử và mật mã [khóa công khai](https://nhavan.vn/bai-viet/ma-khoa-cong-khai).\r\n"
+          ]
+        ],
+        [
+          335,
+          1,
+          [
+            "Ngày công bố một công trình toán học không phải là ngày có một thiết bị đủ sức thực hiện mọi phép tính mà công trình đó mô tả.\r\n"
+          ]
+        ],
+        [
+          339,
+          1,
+          [
+            "Năm 2023, IBM giới thiệu Condor và Heron. Đó là mốc về phần cứng, gắn với những bộ xử lý cụ thể và những phép đo cụ thể.\r\n"
+          ]
+        ],
+        [
+          341,
+          1,
+          [
+            "Năm 2024, NIST công bố ba tiêu chuẩn mật mã hậu lượng tử đầu tiên. Đó lại là một mốc về tiêu chuẩn hóa.\r\n"
+          ]
+        ],
+        [
+          343,
+          1,
+          [
+            "Một thư viện phần mềm có thể hỗ trợ chuẩn mới trước khi mọi ứng dụng dùng thư viện ấy cập nhật. Hai người sử dụng cùng một dịch vụ cũng có thể đang chạy hai phiên bản khác nhau.\r\n"
+          ]
+        ],
+        [
+          345,
+          1,
+          [
+            "Vì vậy, ngày công bố tiêu chuẩn chưa cho biết ngày một cuộc trò chuyện cụ thể bắt đầu dùng tiêu chuẩn đó.\r\n"
+          ]
+        ],
+        [
+          347,
+          1,
+          [
+            "Khi gặp một bản tin về máy tính lượng tử, hãy xem tin đang nói về một phát hiện toán học, một thí nghiệm trên thiết bị hay một thay đổi đã đến tay người sử dụng.\r\n"
+          ]
+        ],
+        [
+          349,
+          1,
+          [
+            "Đặt ba mốc ấy cạnh nhau, ta thấy vì sao một công trình ra đời năm 1994 vẫn được nhắc đến trong những cuộc thảo luận về phần mềm nhiều thập kỷ sau.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    }
+  }
+}

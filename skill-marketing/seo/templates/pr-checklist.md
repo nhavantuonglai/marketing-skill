@@ -6,9 +6,9 @@ Ghi phạm vi, URL, lý do, phiên bản trước/sau, người duyệt và các
 
 – [ ] Build Astro thành công; đúng collection, kiểu dữ liệu, tags một dòng và ngày xuất bản cũ.
 
-– [ ] Slug đã index không đổi, 200, canonical nhavan.vn đúng, robots và sitemap nhất quán.
+– [ ] Slug đã index không đổi, canonical nhavan.vn đúng, robots và sitemap nhất quán.
 
-– [ ] Một H1; title cuối dưới 65, description 150–160, heading và liên kết đúng.
+– [ ] Một H1; title gốc tối đa 46 và bản kết xuất tối đa 65, description 150–160, heading và liên kết đúng.
 
 – [ ] Ảnh HTTPS nhavan.org có thật, alt phù hợp, kiểm hiển thị di động.
 

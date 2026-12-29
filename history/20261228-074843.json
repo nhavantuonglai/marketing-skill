@@ -1,0 +1,473 @@
+{
+  "session_id": "20261228-074843",
+  "kind": "recovered",
+  "round": 22,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 22",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "giao-duc-thieu-sot.md": {
+      "before": "67108dc4f04c90abfabc108e648f6fe3859ea0ab28f19fa5bbed9b2c41f6a863",
+      "report": "dot-22/kiem-chung-dot-22.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Dạy khoa học ở nhà trường đã bỏ lỡ điều gì?",
+        "Vùng chỉnh sửa": 5
+      },
+      "after": "45bbc191422f458012e3e8539c4cf8f6bc75a53e09e412fa18a371f38a2cd3f7",
+      "delta": [
+        [
+          165,
+          1,
+          [
+            "Năm 1633, Galileo bị Tòa án Dị giáo ở Rome xét xử. Hơn ba thập niên sau, một biến cố khác lại làm gián đoạn việc học ở Cambridge. Khi trường phải đóng cửa vì dịch hạch, Isaac Newton đã đi đâu và ông tiếp tục nghiên cứu bằng cách nào?\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Mùa hè năm 1665, Newton trở về quê ở Lincolnshire. Trong thời gian rời Cambridge, ông nghiên cứu nhiều vấn đề về toán học, ánh sáng và chuyển động. Đến năm 1687, ông mới công bố bộ _Principia_, trong đó trình bày định luật vạn vật hấp dẫn.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Câu chuyện quả táo có một nguồn đáng để học sinh tự đọc. Trong hồi ký viết năm 1752, William Stukeley kể rằng Newton từng nhắc đến cảnh một quả táo rơi khi giải thích điều gì khiến ông thắc mắc về hướng của trọng lực. Stukeley thuật lại một cuộc trò chuyện nhiều năm sau sự việc. Ông không kể rằng quả táo rơi trúng đầu Newton hay toàn bộ định luật được tìm ra ngay hôm ấy.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "Ta có thể trả lời bằng cách nhìn vào những bản thảo Newton để lại. Bên cạnh toán học và vật lý, ông dành nhiều thời gian cho giả kim thuật, thần học và việc khảo cứu Kinh Thánh.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Những văn bản này cho phép ta hỏi niềm tin tôn giáo đã ảnh hưởng thế nào đến cách Newton hiểu trật tự tự nhiên. Đó là câu hỏi cụ thể hơn và cũng dễ kiểm tra bằng tư liệu hơn việc đoán tính cách của ông từ một giai thoại.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "niem-tin-khoa-hoc.md": {
+      "before": "3e19e18cb2bd915750071905c16786ba83e697f089839da083bd80fc0af071fe",
+      "report": "dot-22/kiem-chung-dot-22.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Tôn giáo và khoa học có thể song hành?",
+        "Vùng chỉnh sửa": 5
+      },
+      "after": "1f1e56a2152ffc3540decf3c752af8d8f7430b4fc0e124f498d8c7c4ea833e40",
+      "delta": [
+        [
+          61,
+          1,
+          [
+            "Ngay trong giới thiên văn đương thời cũng có nhiều cách giải thích những điều nhìn thấy qua kính. Mô hình của Tycho Brahe giữ Trái Đất đứng yên, cho Mặt Trời quay quanh Trái Đất và cho các hành tinh khác quay quanh Mặt Trời.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "Bởi vậy, khi Galileo quan sát các pha của Sao Kim, ông có bằng chứng chống lại mô hình Ptolemy truyền thống nhưng chưa loại trừ được mô hình của Tycho. Việc xem một quan sát phân biệt được những giả thuyết nào là câu hỏi khoa học. Việc tòa án có quyền buộc một người từ bỏ một quan điểm hay không lại là câu hỏi về quyền lực.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "Một trường hợp khác là phiên tòa xét xử giáo viên John Scopes tại Tennessee năm 1925. Đạo luật của bang nhắm đến việc dạy trong các trường được nhà nước tài trợ rằng con người có nguồn gốc từ những loài động vật bậc thấp hơn, trái với câu chuyện sáng tạo trong Kinh Thánh.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Năm 1927, Tòa án Tối cao Tennessee giữ nguyên lập trường rằng đạo luật phù hợp với hiến pháp bang nhưng hủy bản án đối với Scopes. Lý do là khoản phạt 100 đô la lẽ ra phải do bồi thẩm đoàn quyết định, trong khi người ấn định số tiền lại là thẩm phán.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Hai phần của phán quyết dễ bị lẫn với nhau. Việc Scopes được hủy án không đồng nghĩa với việc điều luật bị bãi bỏ. Cũng không thể dùng kết quả của phiên tòa làm phép thử cho một giả thuyết sinh học.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "niem-vui-tham-lang.md": {
+      "before": "ba6d77a5cc1058ac42f93a445b581a7ab2738901cf7ed3f0257eef980be3643e",
+      "report": "dot-22/kiem-chung-dot-22.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Niềm vui thầm lặng của việc không dành cho tất cả mọi người",
+        "Vùng chỉnh sửa": 1
+      },
+      "after": "c0fd8d1a4a73e00551e0e846d03924071a5c93fb127cfd3e611d196ef1976e57",
+      "delta": [
+        [
+          74,
+          1,
+          [
+            "Galileo là một trường hợp khiến ta khó đồng nhất lời nói công khai với niềm tin riêng. Năm 1633, dưới sức ép của Tòa án Dị giáo ở Rome, ông đã chính thức từ bỏ quan điểm bị kết án. Lời tuyên bố trong hoàn cảnh ấy cho ta biết tòa đòi hỏi điều gì ở ông, nhưng khó cho ta biết ông thực sự nghĩ gì khi rời phòng xử.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "su-lieu-thien-van.md": {
+      "before": "598b285b56615f4446be25b80dc36581c88fb95410708dde4cee4403bb3c56a3",
+      "report": "dot-22/kiem-chung-dot-22.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Thiên văn học hiện đại biết được gì từ sử liệu phương Đông?",
+        "Vùng chỉnh sửa": 26
+      },
+      "after": "abb933bcdaae920e569ac7f5d325df77ddce2388af87d6fa55acf4e68dcf5013",
+      "delta": [
+        [
+          16,
+          1,
+          [
+            "_Năm 1572, Tycho Brahe là một trong những người quan sát một điểm sáng mới trên bầu trời. Hơn năm thế kỷ trước đó, sử liệu Trung Quốc đã ghi nhận một khách tinh ở hướng chòm Kim Ngưu. Làm thế nào để biết những vị khách trên bầu trời xưa đã để lại dấu tích gì cho kính thiên văn ngày nay?_\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Ta biết điểm sáng Tycho Brahe quan sát năm 1572 là một siêu tân tinh loại Ia. Trong khi đó, khách tinh năm 1054 để lại một sao neutron ở tâm Tinh vân Con Cua. Cả hai từng hiện lên như những ngôi sao mới, nhưng hai vụ nổ có nguồn gốc vật lý khác nhau.\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Trong sử liệu Trung Quốc, _khách tinh_ trước hết là cách gọi một điểm sáng lạ xuất hiện trên bầu trời. Muốn biết một trường hợp cụ thể là tân tinh, siêu tân tinh hay một hiện tượng khác, ta còn phải xem vị trí, thời gian nhìn thấy và mô tả chuyển động của nó.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Trường hợp năm 1054 cho thấy vì sao một ghi chép cũ có giá trị đối với vật lý thiên văn. Một vụ nổ siêu tân tinh có thể xảy ra khi lõi một sao nặng sụp đổ. Một cơ chế khác là vụ nổ nhiệt hạch ở sao lùn trắng. Dấu vết còn lại sau vụ nổ giúp phân biệt hai khả năng ấy.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Ta có thể bắt đầu từ một tinh vân còn quan sát được rồi tìm trong sử sách một sự kiện phù hợp. Cũng có thể đi theo chiều ngược lại, từ vị trí một khách tinh được chép trong sử sách đến việc tìm tàn tích trên bầu trời ngày nay.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "### Từ khách tinh năm 1054 đến Tinh vân Con Cua\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Trong chòm Kim Ngưu có một đám khí mà ngày nay ta gọi là Tinh vân Con Cua. Vị trí của nó gần nơi các nhà thiên văn Trung Quốc mô tả một khách tinh xuất hiện năm 1054. Để kiểm tra mối liên hệ này, ta cần biết đám khí đã giãn nở trong bao lâu.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Một cách ước tính là so sánh ảnh chụp cách nhau nhiều năm để đo sự dịch chuyển của các sợi khí. Nếu giả sử mỗi sợi chuyển động đều, ta có thể lần ngược đường đi để tìm thời điểm chúng từng ở gần nhau. Kết quả phụ thuộc vào giả định về vận tốc của khí qua thời gian.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Ngày nay, Tinh vân Con Cua được nhận diện là tàn tích của vụ nổ năm 1054. Ngôi sao ban đầu không biến mất hoàn toàn. Phần lõi còn lại là một sao neutron quay nhanh mà ta quan sát được dưới dạng sao xung.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Sao xung liên tục truyền năng lượng cho môi trường xung quanh. Ảnh tia X từ Chandra cho thấy những cấu trúc gần sao xung thay đổi theo thời gian. Vì thế, đám khí hiện nay không đơn thuần là một đám mảnh vỡ trôi đều kể từ ngày nổ.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Khoảng thời gian một thiên thể còn nhìn thấy bằng mắt thường giúp giới hạn những giả thuyết về độ sáng của nó. Tuy nhiên, hai mốc xuất hiện và biến mất không tạo thành một đường cong ánh sáng liên tục và không đủ để xác định chính xác khối lượng của ngôi sao trước khi nổ.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Ở đây, ghi chép lịch sử cho ta một mốc thời gian độc lập để kiểm tra mô hình chuyển động của khí. Theo chiều ngược lại, sao xung và tinh vân giúp giải thích bản chất của điểm sáng mà người quan sát thế kỷ XI đã thấy.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Khi so sánh một mô tả bằng chữ với một hình vẽ cổ, trước tiên cần xác định niên đại và cách định vị thiên thể trong từng nguồn. Một hình sao đặt cạnh hình trăng lưỡi liềm tự nó chưa đủ để nhận diện vụ nổ năm 1054.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Những chi tiết hữu ích nhất là vị trí so với các sao đã biết, ngày quan sát và việc còn nhìn thấy điểm sáng vào ban ngày hay chỉ vào ban đêm. Mỗi chi tiết giúp thu hẹp một phần các khả năng.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Dù có những chuỗi ghi chép kéo dài qua nhiều triều đại, bầu trời không được quan sát liên tục. Mây, ánh sáng ban ngày và việc thất lạc văn bản đều có thể tạo khoảng trống trong tư liệu còn lại.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Khi lập danh mục khách tinh, người nghiên cứu còn phải quyết định hai bản chép gần giống nhau là hai quan sát độc lập hay hai phiên bản của cùng một lời tường thuật. Đếm số đoạn văn và đếm số sự kiện vì thế có thể cho những kết quả khác nhau.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Không phải khách tinh nào cũng có thể ghép với một tàn tích đã biết. Có trường hợp sử liệu khoanh được cả một vùng trời rộng, trong khi ảnh hiện đại cho thấy nhiều nguồn phát xạ cùng nằm trong vùng đó.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Điều quan trọng là giữ lại cả khoảng bất định về vị trí lẫn lý do chọn từng ứng viên. Một phát hiện mới có thể khiến người nghiên cứu phải quay lại đọc bản chép cũ.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Năm 1181, người quan sát ở Trung Quốc và Nhật Bản ghi nhận một khách tinh ở vùng trời thuộc chòm Tiên Hậu ngày nay. Các văn bản cho biết điểm sáng gần như đứng yên so với các sao xung quanh và còn nhìn thấy trong khoảng 185 ngày.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Các bản chép không cho sẵn một cặp tọa độ hiện đại. Người nghiên cứu phải xác định những nhóm sao được nhắc tới trong từng văn bản, rồi tìm vùng trời phù hợp với nhiều mô tả nhất.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Trong nhiều năm, một ứng viên được chú ý là tàn tích 3C 58 có sao xung ở bên trong. Nhưng việc tìm thấy sao xung không tự xác định được năm xảy ra vụ nổ. Nhiều ước tính tuổi của 3C 58 khiến mối liên hệ với năm 1181 bị nghi ngờ.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Năm 2021, nhóm Andreas Ritter đề xuất một ứng viên khác là tinh vân Pa 30 cùng ngôi sao nóng ở tâm. Vị trí của tinh vân phù hợp với vùng trời được mô tả trong sử liệu. Phép đo phổ cho thấy khí chuyển động với tốc độ khoảng 1 100 kilômét trên giây.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Từ kích thước và tốc độ giãn nở, nhóm nghiên cứu ước tính vụ nổ đã xảy ra cách nay khoảng một thiên niên kỷ. Những nghiên cứu tiếp theo đối chiếu thêm vị trí, độ sáng của khách tinh và chuyển động của các sợi khí. Các bằng chứng này ủng hộ Pa 30 hơn 3C 58.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Sự thay đổi ứng viên kéo theo một thay đổi trong cách giải thích vụ nổ. Một giả thuyết được nghiên cứu hiện nay là vụ nổ nhiệt hạch loại Iax đã không phá hủy hoàn toàn sao lùn trắng. Nếu vậy, thiên thể nóng còn lại ở tâm Pa 30 khác về bản chất với sao neutron ở tâm Tinh vân Con Cua.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Bài học từ năm 1181 là một bản chép cũ có thể giúp kiểm tra nhiều giả thuyết kế tiếp nhau. Chính vì ngày quan sát đã được lưu lại, ta mới có thể hỏi tuổi suy ra từ chuyển động của mỗi tinh vân có phù hợp với sự kiện hay không.\r\n"
+          ]
+        ],
+        [
+          362,
+          1,
+          [
+            "Từ Tinh vân Con Cua đến Pa 30, điều quý giá trong một bản chép về khách tinh đôi khi chỉ là một mốc thời gian hoặc tên một nhóm sao ở gần. Đặt cạnh phổ và hình ảnh hiện đại, những chi tiết ấy giúp ta kiểm tra cả tuổi lẫn nguồn gốc của một tàn tích.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    },
+    "thanh-to-bui-sao.md": {
+      "before": "140e63cf076ff1e8a7d94adabfa2347bb89ba404773aced7b7806d219b375154",
+      "report": "dot-22/kiem-chung-dot-22.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Loài người được tạo nên từ bụi sao",
+        "Vùng chỉnh sửa": 2
+      },
+      "after": "c2a3ca3cd5770bad7da5ba077b13c77fcd0d7a6f025f3a6f49b14a469d1863b8",
+      "delta": [
+        [
+          82,
+          1,
+          [
+            "Khi quan sát vùng phân cách giữa phần sáng và phần tối trên Mặt Trăng, Galileo nhận ra những đốm sáng và bóng tối thay đổi theo góc chiếu của Mặt Trời. Ông giải thích chúng bằng địa hình có núi và chỗ trũng. Quan sát ấy đặt ra một khó khăn cho quan niệm rằng bề mặt các thiên thể đều là những mặt cầu nhẵn hoàn hảo.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Nhìn thấy bóng núi trên Mặt Trăng là một chuyện. Chứng minh rằng chuyển động của Mặt Trăng và sự rơi của vật gần mặt đất có thể được giải thích bằng cùng một định luật lại là chuyện khác. Bước thứ hai đòi hỏi cả quan sát lẫn một lý thuyết định lượng về hấp dẫn.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "tien-bo-an-toan.md": {
+      "before": "551949ababeddb10c41440b788e3739635e4bdcf39f8f8d1e697735ddf52d9ff",
+      "report": "dot-22/kiem-chung-dot-22.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Triết học có làm thế giới an toàn hơn khoa học?",
+        "Vùng chỉnh sửa": 15
+      },
+      "after": "4216bb3aee93b2423e35039f2060b3bcada2f77a94dcfdc3fa0c8e8ba3c789bd",
+      "delta": [
+        [
+          85,
+          1,
+          [
+            "Năm 1543, cuốn _Về chuyển động quay của các thiên thể_ của Nicolaus Copernicus được in tại Nürnberg. Trong mô hình trình bày ở đó, Trái Đất vừa quay quanh trục vừa chuyển động quanh Mặt Trời. Nhờ thế, Copernicus có thể giải thích một phần chuyển động biểu kiến của các thiên thể bằng chuyển động của chính người quan sát.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Copernicus đã cho lưu hành một bản trình bày ngắn về các ý tưởng của mình từ nhiều năm trước. Trong số những người góp phần đưa công trình đầy đủ của ông đến nhà in có nhà toán học Georg Joachim Rheticus.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Khoảng cách giữa lúc hình thành ý tưởng và lúc xuất bản cuốn sách thường được giải thích bằng nỗi lo gặp phản ứng bất lợi. Tuy nhiên, khó suy ra từ độ phức tạp của các phép tính rằng tác giả cố ý viết cho thật khó để tránh sự chú ý của giới tu sĩ.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Có một chi tiết giúp ta phân biệt ý định của tác giả với cách người khác giới thiệu tác phẩm. Nhà thần học Andreas Osiander đã thêm một lời tựa không ký tên, theo đó các giả thuyết thiên văn chỉ cần giúp tính toán phù hợp với quan sát, không nhất thiết phải mô tả đúng thực tại.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Đó không phải lời của Copernicus. Rheticus và Tiedemann Giese đều phản đối việc thêm lời tựa này. Nếu đọc nó như lời tự biện hộ của tác giả, ta sẽ gán cho ông chính quan điểm mà những người gần gũi với công trình đã lên tiếng bác bỏ.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Trường hợp Giordano Bruno lại đặt ra câu hỏi khác. Khi một người đồng thời đưa ra những quan điểm khác thường về vũ trụ, thần học và bản tính con người, liệu ta có thể quy bản án dành cho ông về một luận điểm duy nhất?\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Bruno tiếp nhận một số ý tưởng của Copernicus nhưng đi xa hơn. Nếu vũ trụ là vô hạn như ông hình dung, việc tìm một điểm duy nhất làm trung tâm cho toàn thể vũ trụ sẽ mất ý nghĩa.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Trong quá trình xét xử, Bruno còn bị chất vấn về những vấn đề thần học như bản tính của Chúa Kitô và giáo lý Ba Ngôi. Nếu chỉ kể câu chuyện về nhiều thế giới, ta sẽ bỏ sót một phần quan trọng của vụ án.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Bruno bị bắt ở Venice năm 1592 rồi được chuyển đến Rome năm 1593. Sau nhiều năm xét xử, Tòa án Dị giáo kết án ông và giao ông cho nhà chức trách thế tục.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Ngày 17 tháng 2 năm 1600, Bruno bị thiêu tại Campo de’ Fiori ở Rome. Những tài liệu còn lại không cho phép kết luận rằng ông bị xử tử chỉ vì ủng hộ thuyết nhật tâm.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Đến đầu thế kỷ XVII, kính thiên văn đem lại cho Galileo những bằng chứng mới. Các vệ tinh Sao Mộc cho thấy có những thiên thể quay quanh một tâm khác Trái Đất. Các pha của Sao Kim không phù hợp với cách sắp xếp hành tinh trong mô hình Ptolemy truyền thống.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Tuy nhiên, mô hình của Tycho Brahe cũng cho phép Sao Kim quay quanh Mặt Trời trong khi Trái Đất đứng yên. Vì thế, các pha của Sao Kim chưa đủ để phân biệt mô hình ấy với mô hình Copernicus.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Năm 1633, sau khi xuất bản cuốn đối thoại về hai hệ thống thế giới, Galileo bị Tòa án Dị giáo ở Rome xét xử. Tòa tuyên bố ông bị nghi ngờ nghiêm trọng về tội dị giáo và buộc ông chính thức từ bỏ quan điểm bị kết án.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Galileo sống những năm cuối đời trong cảnh quản thúc. Dù vậy, ông vẫn tiếp tục làm việc. Năm 1638, cuốn sách về hai khoa học mới của ông được in tại Hà Lan, trong đó có những nghiên cứu về chuyển động và sức bền vật liệu.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Bản án hạn chế đáng kể những gì Galileo có thể công khai bảo vệ. Việc ông phải tìm đường xuất bản ở nước ngoài cho thấy một hình thức cụ thể của sức ép đó. Cũng chính việc cuốn sách đến được tay độc giả cho thấy sự trao đổi học thuật vẫn tiếp diễn.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    }
+  }
+}

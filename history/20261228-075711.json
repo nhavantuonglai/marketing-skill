@@ -1,0 +1,606 @@
+{
+  "session_id": "20261228-075711",
+  "kind": "recovered",
+  "round": 24,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 24",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "nang-luong-lam-phat.md": {
+      "before": "b9fa2ec8ecd87be4c3b54046bf85fe54bfcf729ff97df0d045792cf6f8c07496",
+      "report": "dot-24/kiem-chung-dot-24.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Lạm phát vũ trụ có vi phạm bảo toàn năng lượng?",
+        "Vùng chỉnh sửa": 83
+      },
+      "after": "52dd2c2727cd94ed48dd8a59a84803789487525edd787db781ef2474f4920e4e",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "_Nếu một vùng không gian lớn dần mà mật độ năng lượng trong đó gần như không đổi, năng lượng trong vùng ấy tăng lên bằng cách nào?_\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Đó là câu hỏi ta gặp khi tìm hiểu giai đoạn lạm phát của vũ trụ. Muốn trả lời, trước hết phải xác định ta đang tính năng lượng của cái gì và trong một vùng có ranh giới ra sao.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "## Bảo toàn năng lượng trong một vũ trụ đang giãn nở\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Trong phòng thí nghiệm, một phép kiểm tra thường bắt đầu bằng việc xác định hệ đang xét và những gì có thể đi qua ranh giới của hệ. Kết quả đo luôn kèm theo sai số. Việc hai số đo phù hợp trong giới hạn ấy khác với việc chứng minh chúng bằng nhau đến vô hạn chữ số.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Giả sử ta chọn một vùng có các cạnh cùng giãn theo vũ trụ. Nếu chiều dài mỗi cạnh tăng gấp đôi thì thể tích tăng gấp tám. Với mật độ năng lượng không đổi, năng lượng trong vùng ấy cũng tăng gấp tám.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Kết quả này phù hợp với phương trình bảo toàn năng lượng và động lượng tại mỗi nơi trong thuyết tương đối rộng. Đại lượng còn thiếu trong phép tính trực giác của ta là áp suất.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Một câu hỏi khác là có thể cộng năng lượng của mọi vùng, kể cả phần liên quan đến hấp dẫn, để được một con số duy nhất bất biến theo thời gian hay không. Câu trả lời còn phụ thuộc vào hình học của không thời gian.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Trong cơ học, có một cách tìm đại lượng bảo toàn mà không cần giải trước toàn bộ chuyển động của hệ. Ta thử thay đổi cách mô tả hệ và xét xem phép biến đổi nào giữ nguyên tác dụng.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "### Đối xứng nào dẫn đến định luật bảo toàn\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Năm 1918, Emmy Noether công bố công trình _Các bài toán biến phân bất biến_. Hai định lý trong đó xét những loại đối xứng khác nhau. Để hiểu ví dụ về năng lượng trong cơ học, ta có thể bắt đầu từ định lý thứ nhất.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Hãy hình dung ta dời toàn bộ một thí nghiệm sang bên phải. Nếu có thể dời một khoảng nhỏ tùy ý và tiếp tục thay đổi khoảng ấy một cách liên tục, ta có một họ phép biến đổi liên tục.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Đại lượng cần xét là _tác dụng_, được tính bằng cách lấy tích phân hàm Lagrange theo thời gian trong bài toán cơ học. Ta hỏi phép biến đổi có giữ nguyên tác dụng hay chỉ làm nó thay đổi bởi một số hạng ở biên thích hợp hay không.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Khi điều kiện đối xứng được thỏa mãn, định lý cho ta một đại lượng giữ nguyên dọc theo chuyển động tuân theo phương trình của hệ.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Tính liên tục ở đây rất quan trọng. Chẳng hạn, phép đảo chiều thời gian là một phép biến đổi rời rạc. Nó khác với việc dời mốc bắt đầu thí nghiệm đi một khoảng thời gian tùy ý.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Trong thuyết tương đối hẹp, các phép tịnh tiến theo thời gian và ba phương không gian gắn với bốn thành phần của tứ động lượng. Đổi từ hệ quán tính này sang hệ quán tính khác có vận tốc tương đối không đổi là một phép biến đổi khác hẳn việc cho một hệ tăng tốc.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Đối xứng có liên quan trực tiếp đến năng lượng là đối xứng tịnh tiến theo thời gian. Ta có thể hình dung việc dời cả thí nghiệm sang ngày mai mà không thay đổi các điều kiện vật lý chi phối nó.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "### Khi hình học của vũ trụ thay đổi theo thời gian\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Một hệ có thể thay đổi trạng thái mà vẫn bảo toàn năng lượng. Quả lắc đi từ biên này sang biên kia liên tục đổi vị trí và vận tốc. Nếu bỏ qua ma sát và giữ các thông số của con lắc cố định, cơ năng của nó vẫn không đổi.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Vấn đề trở nên khác đi nếu trong khi quả lắc đung đưa, có người rút ngắn dây. Muốn hiểu cơ năng của quả lắc thay đổi ra sao, ta phải tính đến thao tác ấy.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Trong một mô hình vũ trụ giãn nở điển hình, hình học ở hai thời điểm không liên hệ với nhau bằng một phép tịnh tiến thời gian giữ nguyên toàn bộ hình học. Ta không thể mặc nhiên dùng cách lập tổng năng lượng bảo toàn quen thuộc của một hệ cô lập trong không thời gian phẳng.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Đến đây, ta có thể trở lại với cách kiểm tra bảo toàn năng lượng trong một thí nghiệm cụ thể.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Nếu hai vế không khớp, việc đầu tiên là kiểm tra sai số, phần năng lượng đi qua biên và những thành phần chưa đo được.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Chẳng hạn, trong một va chạm hạt, một hạt thoát ra mà không để lại tín hiệu trong máy dò sẽ khiến tổng năng lượng ghi nhận được thấp hơn năng lượng ban đầu. Phần thiếu có thể là manh mối về chính hạt ấy.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Trong ví dụ ném một quả bóng gần mặt đất, ta có thể cộng động năng và thế năng hấp dẫn để tìm cơ năng. Nếu sức cản không khí đáng kể, một phần cơ năng chuyển thành nội năng của bóng và không khí.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Trong thuyết tương đối rộng, định luật cục bộ liên hệ sự biến thiên của mật độ năng lượng với dòng năng lượng, động lượng và ứng suất. Nó vẫn có hiệu lực ngay trong một vũ trụ đang giãn nở.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Ta thử theo dõi một photon từ lúc phát đến lúc thu. Muốn so sánh hai phép đo năng lượng, cần biết người phát và người thu chuyển động ra sao và đồng hồ của họ chạy như thế nào.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Trước hết, hãy đặt một nguồn sáng dưới chân tháp và một máy thu trên đỉnh. Cả hai đứng yên so với tháp. Để đơn giản, ta coi trường hấp dẫn quanh tháp là tĩnh.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Máy thu ở trên đo được tần số thấp hơn tần số nguồn phát ở dưới. Đây là hiện tượng dịch chuyển đỏ do hấp dẫn.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Năng lượng photon mà mỗi người đo được bằng hằng số Planck nhân với tần số đo tại chỗ. Hai đồng hồ giống nhau đặt ở hai độ cao khác nhau chạy với nhịp khác nhau khi đem so sánh.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Nếu đổi chỗ nguồn phát và máy thu, người ở chân tháp sẽ đo được tần số cao hơn tần số phát ở đỉnh tháp.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Trong hình học tĩnh, ta vẫn có thể xác định một năng lượng bảo toàn dọc theo đường đi của ánh sáng nhờ đối xứng thời gian. Đại lượng này khác với năng lượng mà từng người đứng yên tại những độ cao khác nhau đo bằng đồng hồ của mình.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Vì vậy, không có một ranh giới ở mép Hệ Mặt Trời, Dải Ngân Hà hay Nhóm Địa phương mà cứ vượt qua đó là định luật bảo toàn năng lượng cục bộ ngừng có hiệu lực.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Bây giờ hãy xét hai thiên hà xa nhau, cùng chuyển động theo dòng giãn nở trung bình của vũ trụ. Ta tạm bỏ qua chuyển động riêng của các thiên hà và chênh lệch trường hấp dẫn tại hai đầu.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Trong mô hình vũ trụ đồng nhất và đẳng hướng, ta dùng một hệ số tỉ lệ để mô tả khoảng cách giữa các điểm có tọa độ đồng chuyển cố định.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Khoảng cách giữa hai điểm như thế tăng gấp đôi khi hệ số tỉ lệ tăng gấp đôi. Một hệ liên kết như Hệ Mặt Trời không phải là tập hợp các điểm giữ nguyên tọa độ đồng chuyển.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Tỉ số giữa bước sóng thu được và bước sóng phát ra bằng tỉ số giữa hệ số tỉ lệ lúc thu và lúc phát.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Chẳng hạn, nếu hệ số tỉ lệ tăng gấp đôi trên đường truyền, người thu đo được bước sóng dài gấp đôi và tần số bằng một nửa tần số phát.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Trong quan sát thực tế, chuyển động riêng và trường hấp dẫn gần nguồn hoặc máy thu cũng có thể góp phần vào độ dịch chuyển phổ.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Vậy một nửa năng lượng trong ví dụ trên đã đi đâu? Ta đang so sánh hai phép đo do những người ở hai nơi và hai thời điểm khác nhau thực hiện.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Không có đòi hỏi nào rằng ở đâu đó phải có một vật nhận đúng phần chênh lệch giữa hai phép đo ấy. Muốn xét cả một vùng chứa bức xạ, ta có thể tính trực tiếp năng lượng trong vùng biến đổi ra sao khi thể tích tăng.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Cách tính đó cũng cho thấy tại sao bức xạ và năng lượng chân không lại có diễn biến trái ngược nhau.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Ta chọn một vùng có thể tích tăng theo lập phương của hệ số tỉ lệ. Để dễ so sánh, hãy xét riêng từng thành phần không trao đổi năng lượng với các thành phần khác.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Với vật chất lạnh có áp suất không đáng kể, số hạt bền trong vùng gần như không đổi. Khi thể tích tăng gấp tám, mật độ năng lượng nghỉ giảm còn một phần tám.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Với bức xạ tự do, ngoài sự pha loãng về số lượng photon trên mỗi đơn vị thể tích còn có sự giảm năng lượng của từng photon. Khi hệ số tỉ lệ tăng gấp đôi, mật độ năng lượng bức xạ giảm còn một phần mười sáu.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Nếu năng lượng tối có dạng hằng số vũ trụ, mật độ năng lượng của thành phần ấy giữ nguyên. Trong nhiều mô hình lạm phát, mật độ năng lượng của trường gây lạm phát cũng thay đổi rất chậm nhưng không nhất thiết bất biến tuyệt đối.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Để thấy rõ sự khác nhau, hãy trở lại vùng có thể tích tăng gấp tám. Ban đầu ta quy ước năng lượng mỗi thành phần trong vùng ấy là một đơn vị.\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Vật chất lạnh còn xấp xỉ một đơn vị. Bức xạ còn nửa đơn vị. Riêng năng lượng chân không ứng với hằng số vũ trụ tăng lên tám đơn vị.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Cả ba kết quả đều suy ra từ cùng một phương trình. Khi một vùng đồng chuyển tăng thể tích một lượng rất nhỏ, biến thiên năng lượng của chất lưu trong vùng bằng áp suất nhân với phần thể tích tăng thêm rồi đổi dấu.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Áp suất của bức xạ bằng một phần ba mật độ năng lượng của nó. Áp suất dương nên năng lượng bức xạ trong vùng giảm khi thể tích tăng.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Với hằng số vũ trụ, áp suất bằng số đối của mật độ năng lượng. Dấu âm của áp suất làm cho biến thiên năng lượng mang dấu dương khi vùng ấy giãn nở.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Ở đây không cần giả định rằng bức xạ chuyển phần năng lượng giảm đi cho năng lượng tối. Mỗi thành phần trong ví dụ đều tuân theo phương trình riêng.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Điều ta vừa tính có ý nghĩa rõ ràng. Đó là năng lượng của một thành phần xác định trong vùng hữu hạn, đo theo những người cùng chuyển động với chất lưu vũ trụ.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Nếu mở rộng vùng ấy đến toàn bộ không gian, ta gặp thêm những câu hỏi. Không gian có thể có thể tích vô hạn. Ngay cả khi thể tích hữu hạn, ta vẫn cần nói rõ cách tính phần năng lượng gắn với trường hấp dẫn.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Đây là lý do cần phân biệt năng lượng trong một vùng đồng chuyển với tổng năng lượng bảo toàn của toàn bộ vũ trụ.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "## Có thể định nghĩa năng lượng toàn cục trong những trường hợp nào\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Trong một không thời gian dừng, đối xứng theo thời gian cho phép ta tìm một đại lượng bảo toàn dọc theo quỹ đạo của hạt chuyển động tự do.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Một cách khác là xét hệ cô lập có hình học tiến gần đến không thời gian phẳng ở rất xa. Khi ấy, điều kiện ở xa giúp ta xác định năng lượng của cả hệ. Không thể tự động áp dụng điều kiện đó cho mô hình vũ trụ đồng nhất.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Trong bài toán hai vật của cơ học Newton, thế năng hấp dẫn phụ thuộc vào khoảng cách giữa hai vật. Ta có thể chọn mốc thế năng ở vô cực.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Nếu hai vật chuyển động ra xa nhau mà không chịu tác động bên ngoài, thế năng tăng và động năng giảm.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Trong thuyết tương đối rộng, hình học bên ngoài một thiên thể hình cầu, không quay, cô lập có thể được mô tả bằng nghiệm Schwarzschild trong vùng chân không.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Ở bên ngoài chân trời, tính tĩnh của hình học này cho phép ta so sánh năng lượng tại những vị trí khác nhau theo một quy tắc chung.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Với mô hình vũ trụ giãn nở, ta phải quay lại câu hỏi ban đầu. Ranh giới của vùng mà ta cộng năng lượng có chuyển động cùng vật chất hay không?\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Một vùng đồng chuyển và phần vũ trụ mà ánh sáng đã kịp tới chỗ ta từ thuở sơ khai có ranh giới khác nhau.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Nếu ranh giới di chuyển qua vật chất, phép tính còn phải kể đến năng lượng đi qua ranh giới. Bởi vậy, kết quả về vùng đồng chuyển không thể áp dụng nguyên xi cho toàn bộ vũ trụ quan sát được.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "### Có thể khai thác phần năng lượng tăng thêm hay không\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Nếu thể tích tăng làm năng lượng chân không trong một vùng tăng, liệu ta có thể dùng phần tăng thêm đó để vận hành một cỗ máy?\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Một cỗ máy phải có cơ chế trao đổi năng lượng với môi trường. Nhân mật độ năng lượng với một thể tích lớn hơn chưa cho ta cơ chế ấy.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Hãy thử thay vùng đồng chuyển bằng một chiếc hộp cứng đặt trong phòng thí nghiệm. Các thành hộp được giữ ở khoảng cách gần như cố định nhờ lực liên kết của vật liệu.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Khi hệ số tỉ lệ của vũ trụ tăng gấp đôi, thể tích chiếc hộp không tự tăng gấp tám. Ta không thể lấy con số đã tính cho vùng đồng chuyển để dự đoán năng lượng thu được trong hộp.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Nếu chủ động di chuyển thành hộp, ta phải tính cả tương tác giữa thành hộp và những gì ở hai bên nó.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Như vậy, việc tính năng lượng trong một vùng lớn dần và việc trích công từ một thiết bị là hai bài toán khác nhau.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Còn nếu đảo chiều quá trình và để vùng đồng chuyển co lại thì sao?\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Trong cùng mô hình, bức xạ sẽ dịch về phía xanh. Năng lượng của mỗi photon do người đồng chuyển đo được tăng lên.\r\n"
+          ]
+        ],
+        [
+          230,
+          1,
+          [
+            "Năng lượng chân không ứng với hằng số vũ trụ trong vùng ấy lại giảm vì thể tích giảm trong khi mật độ giữ nguyên.\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "Ta có thể kiểm tra cả hai dự đoán bằng hệ thức giữa năng lượng, áp suất và thể tích.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Gọi E là năng lượng trong vùng, V là thể tích vật lý và p là áp suất. Với một chất lưu hoàn hảo đồng nhất không trao đổi năng lượng với thành phần khác, phương trình bảo toàn cục bộ cho ta _dE = −p dV_.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "Nếu gọi ε là mật độ năng lượng thì _E = εV_. Với năng lượng chân không có _p = −ε_, thay vào phương trình trên cho ta _V dε = 0_. Vì vậy, mật độ giữ nguyên ngay cả khi thể tích thay đổi.\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "Với bức xạ có _p = ε/3_, cùng một phép tính cho thấy năng lượng trong vùng tỉ lệ nghịch với căn bậc ba của thể tích.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Đây là hai hệ quả có thể đối chiếu với mô hình tiến hóa của vũ trụ. Không cần thêm một kho năng lượng giả định bên ngoài vũ trụ để cân bằng hai vế.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Trở lại câu hỏi về lạm phát, trong giai đoạn trường biến đổi chậm, áp suất gần bằng số đối của mật độ năng lượng. Bởi thế, thể tích một vùng đồng chuyển có thể tăng rất nhanh trong khi mật độ năng lượng chỉ giảm chút ít.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Năng lượng trong vùng tăng mà phương trình bảo toàn cục bộ vẫn được thỏa mãn. Khi lạm phát kết thúc và trường truyền năng lượng cho các hạt khác, ta còn phải tính đến sự trao đổi giữa các thành phần.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Điều không được bảo đảm trong một không thời gian biến đổi là sự tồn tại của một tổng năng lượng toàn cục duy nhất, bảo toàn theo cách quen thuộc của cơ học cổ điển.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Hai câu hỏi tưởng như một vì thế có hai câu trả lời. Ta tính được năng lượng trong vùng đã chọn thay đổi bao nhiêu. Còn muốn nói đến năng lượng của toàn thể vũ trụ, trước hết phải xác định được đại lượng nào thực sự có nghĩa trong hình học đang xét.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    }
+  }
+}

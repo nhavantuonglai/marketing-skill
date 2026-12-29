@@ -1,0 +1,2438 @@
+{
+  "session_id": "20261229-064353",
+  "kind": "recovered",
+  "round": 30,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 30",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "bieu-cam.md": {
+      "before": "01f6be337689a352f1dde948cdbc4725d20d639d79c4d3eec1b194cd22cc253e",
+      "report": "dot-30/01-van-ban/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "19552a3d27e6146a26d0ca10acc68d6f72de430fe666d5d5fd253afe1948c76f",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Nếu chỉ viết _Trên mâm có năm đôi đũa_, ta mới biết số người có thể ngồi vào mâm. Chữ _thừa_ làm câu văn đổi khác. Có một người từng ngồi ở đó, và bàn tay dọn cơm vẫn nhớ phần của người ấy.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Để viết về bà, bạn có thể bắt đầu từ một việc mình vẫn làm theo thói quen. Mỗi lần đi chợ, bạn có còn dừng ở hàng quà bà thích không?\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Hãy thử kể lại khoảnh khắc dừng chân ấy mà chưa dùng chữ _nhớ_. Đọc lại một lượt rồi quyết định có cần gọi tên cảm xúc ở cuối đoạn hay không.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "cau-truc-doan-van.md": {
+      "before": "a206de0b148de277dc14cca49e8a43037b59e249be5e9eb3ab5e9f74098dbb36",
+      "report": "dot-30/01-van-ban/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "c511f55c7dc8dca6a3419a5db617d20894c0a246ed799a8e24468fc015a70daf",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "_Đoạn văn có thể chỉ gồm một câu. Khi đoạn có nhiều câu, điều giữ chúng ở bên nhau là một ý chung. Câu chủ đề giúp người đọc nhận ra ý ấy._\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Thử đọc lại đoạn trên theo chiều ngược lại. _Bác thợ khóa kéo cửa sắt. Bên kia đường, cô hàng xôi mở nắp thúng. Con phố đã thức giấc._ Bây giờ, người đọc nghe tiếng cửa, thấy hơi xôi rồi mới gặp nhận xét bao quát cả con phố.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Nếu chen thêm câu _Bác thợ khóa có hai con đang học đại học_, ta vẫn đang nói về bác thợ khóa. Nhưng câu mới không giúp người đọc hình dung con phố vừa thức giấc. Cùng nhắc đến một người chưa chắc đã là cùng triển khai một ý.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "mieu-ta.md": {
+      "before": "21bae27ec84d1dd17b8885ce33302fa7edb024371b011dd65e95d4428c3ba375",
+      "report": "dot-30/01-van-ban/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "ed965fde7e2d8e8d5c29ca8ff71d9c5569bbe3bf7c4a170fab055b3a96e3187d",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: Văn miêu tả và cách tả người, tả cảnh\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Đứng ở cửa lớp, bạn nhìn rõ bụi phấn trên nền gạch. Từ tầng ba nhìn xuống, bạn dễ nhận ra cả khoảng sân đang trống dần. Cùng một tiếng trống, hai chỗ đứng cho ta hai đoạn tả khác nhau.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Nếu chuyển sang tả người, hãy dõi theo bạn nhỏ còn đứng dưới gốc phượng. Bạn ấy nhón chân, ngửa cổ nhìn quả cầu rồi ngoái lại phía lớp. Chỉ vài cử động cũng đủ cho người đọc hình dung sự dùng dằng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, thân bài"
+    },
+    "nghi-luan-tho.md": {
+      "before": "7b26ccd0d002b9f1b8dc42725ca81b10d4bc8c9d2d1d01286cbfbdac3f291fc5",
+      "report": "dot-30/01-van-ban/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "fd80e17f0ad2f13c71c9ea9b4a660b7de805314741405dbacee474a52eae23fc",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "## Đề nghị luận thơ yêu cầu bạn làm gì?\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Hãy đặt cạnh nhau hai đề cùng nói về nỗi nhớ. Đề thứ nhất yêu cầu phân tích hình ảnh gợi nỗi nhớ trong khổ cuối. Đề thứ hai yêu cầu nhận xét sự thay đổi của nỗi nhớ từ đầu đến cuối bài.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Với đề thứ nhất, hãy đọc kỹ từng chi tiết trong khổ cuối. Với đề thứ hai, bạn cần ít nhất hai điểm để đối chiếu. Nếu cả bài làm chỉ trích khổ cuối, dù lời bình có tinh tế, bạn vẫn chưa cho thấy cảm xúc đã thay đổi ra sao.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "nghi-luan-van-hoc.md": {
+      "before": "e04523158c446f8284458cfbf0a2cf8d3db83f816f5a64d39c2d46f64d38d40b",
+      "report": "dot-30/01-van-ban/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "c4cecfb5b8e16c91eb138e1f22148016b5edd1f3bd22d65594afdfa1ad1ef179",
+      "delta": [
+        [
+          32,
+          1,
+          [
+            "_Nghị luận văn học là trình bày và bảo vệ một cách hiểu về tác phẩm hoặc một vấn đề văn học. Người viết cần chỉ ra chi tiết nào trong văn bản khiến mình hiểu như vậy._\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Giả sử trong một truyện ngắn, người cha sửa lại cánh cổng vào đúng ngày con hẹn về. Nếu chỉ kể ông đã làm gì, ta mới nhắc lại một sự việc.\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "Khi liên hệ việc sửa cổng với ngày hẹn, ta có thể đọc ra sự mong ngóng mà người cha không nói thành lời. Cách hiểu ấy còn cần được thử lại với phần còn lại của truyện. Nếu ngày nào ông cũng sửa cổng thì sao?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "nghi-luan.md": {
+      "before": "134cf25e24a132ca4fb17d8893e9050e86f7be1d4eb45cd3f93c5c0a5f6ac4de",
+      "report": "dot-30/01-van-ban/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "2b0dab6d1c98dea496538f712c823698450edd5551002343a54dcb291d22f3ed",
+      "delta": [
+        [
+          19,
+          1,
+          [
+            "_Văn nghị luận dùng lý lẽ và bằng chứng để thuyết phục người đọc về một quan điểm. Luận điểm là điều người viết muốn người đọc chấp nhận sau khi cân nhắc những căn cứ ấy._\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Cùng viết về giờ đọc sách, một bạn kể chuyện mình tìm được cuốn truyện yêu thích trong thư viện. Một bạn khác đề nghị nhà trường dành thời gian cho học sinh tự chọn sách. Bài thứ hai cần trả lời thêm một câu hỏi.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Vì sao nên dành riêng một giờ ở trường nếu học sinh đã có thể đọc ở nhà? Câu trả lời cho người còn phân vân thường là nơi ta tìm được lý lẽ đầu tiên.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ngu-phap.md": {
+      "before": "4bce052b5979a2b8c528e14732560827d9cb6f047e0c98895336e96ec530cc4d",
+      "report": "dot-30/01-van-ban/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "d752d65f8ad4e2442fb5959ab431e7f40f631352db9406c55019efd2fc329f3f",
+      "delta": [
+        [
+          16,
+          1,
+          [
+            "_Trong câu Mẹ mở cửa, mẹ là danh từ và làm chủ ngữ. Sang câu Tôi gọi mẹ, từ ấy vẫn là danh từ nhưng không còn làm chủ ngữ._\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Danh từ_ cho biết từ thuộc loại nào. _Chủ ngữ_ cho biết từ hoặc cụm từ đảm nhiệm việc gì trong một câu cụ thể. Hai câu hỏi ấy rất dễ bị lẫn khi ta chỉ nhìn vào vị trí đầu câu.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Thử đọc câu _Con đường nhỏ chạy dọc bờ sông_. Ta có thể nhận ra danh từ _đường_, tính từ _nhỏ_ và động từ _chạy_. Nhưng con đường có chạy như một đứa trẻ chạy trên sân không?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "trao-doi-von-tu.md": {
+      "before": "539d3ae5ef5a4d01b5cd8b1767a3648640d64719958c3dcfb3f05d4aeef7a186",
+      "report": "dot-30/01-van-ban/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "3fe114315909581553ac51c005d071c02855ee4a357bdee79e31be111da87a6e",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "## Khi nào một từ mới trở thành vốn từ của mình?\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "_Đứa bé rảo bước về nhà_ cho thấy nó đi nhanh hơn. Nếu đổi thành _lững thững_, người đọc có thể tự hỏi vì sao trời sắp mưa mà nó vẫn chẳng vội. Đổi một từ cũng có thể làm nảy ra một tình huống truyện.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Muốn nhớ một từ vừa gặp, hãy ghi cả câu đã giúp bạn hiểu nó. Hôm sau, thử đặt từ ấy vào một cảnh khác. Nếu vẫn phải chép lại cả câu cũ mới dùng được từ, bạn đã nhận ra nó khi đọc nhưng chưa chắc đã dùng được khi viết.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "tu-su.md": {
+      "before": "127c9a29f9298ecab24de3828a96ebb76b1f5eeda2ec5d7a74041faa3a81e97e",
+      "report": "dot-30/01-van-ban/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "de8f1348bf204d272e18201cd6c0a4a15c816955273dcc49ac960afc3dfb8aeb",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Nếu người kể là đứa trẻ, ta có thể biết nó đã chờ bố từ lúc tan học. Nhưng đứa trẻ chưa chắc biết vì sao bố để xe bên đường rồi đi mất.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Bây giờ hãy để người bố kể. Ông biết mình đã đi đâu, nhưng nếu không nhìn thấy con, ông chỉ có thể đoán nó đã làm gì trong lúc chờ.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Tác giả có thể viết cả hai phiên bản. Người xưng _tôi_ trong mỗi bản lại là một nhân vật khác nhau. Chọn ngôi kể cũng là chọn phần nào của sự việc người đọc sẽ biết trước.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ngon-ngu-bao-chi.md": {
+      "before": "c72b8d0fc6a1ed1221fdeb1d29af460ced8e4f56b3b343ac433f585ff1ca1ecd",
+      "report": "dot-30/02-ngon-ngu/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "3a14bdcbddeb28d3db0eca27af5860bee65088201c29dd47573277d18b7a0965",
+      "delta": [
+        [
+          17,
+          1,
+          [
+            "_Phong cách ngôn ngữ báo chí thể hiện ở cách chọn và trình bày thông tin thời sự cho công chúng. Cùng một sự kiện, bản tin và phóng sự có thể bắt đầu rất khác nhau._\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "Giả sử thư viện huyện sắp mở cửa buổi tối. Bạn đọc muốn đến mượn sách sau giờ làm cần biết điều gì trước tiên?\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Bản tin có thể mở như sau. _Từ ngày 1 tháng 6, thư viện huyện mở cửa đến 21 giờ từ thứ hai đến thứ sáu._\r\n",
+            "\r\n",
+            "Với phóng sự, người viết có thể đưa ta đến tận phòng đọc. _Bảy giờ tối, cô thủ thư bật thêm dãy đèn sát cửa sổ. Mấy người thợ vẫn mặc nguyên áo công trường ngồi xuống bên chồng báo mới._\r\n",
+            "\r\n",
+            "Một lời dẫn cho ta giờ mở cửa. Lời dẫn kia khiến ta muốn biết ai đã đợi thư viện mở thêm giờ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "ngon-ngu-chinh-luan.md": {
+      "before": "6c28dfd4031a959f7cfab63fa146ebf1de6c3f4757888acdd4e71024e662800f",
+      "report": "dot-30/02-ngon-ngu/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "fb81c43a830b4f447eb7e9e32e8f53de245ea3b97ba18dea320f2d4bff6e6e87",
+      "delta": [
+        [
+          17,
+          1,
+          [
+            "_Phong cách ngôn ngữ chính luận thể hiện một quan điểm về vấn đề chung của xã hội. Người viết dùng lý lẽ và bằng chứng để công chúng có thể cân nhắc quan điểm ấy._\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "Một bài báo đưa tin về quyết định của hội đồng và một bài bình luận phản đối quyết định ấy có thể cùng xuất hiện trên một tờ báo. Nơi đăng chưa đủ để ta nhận diện phong cách ngôn ngữ.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Khi rèn [khả năng viết lách](https://nhavan.vn/bai-viet/cai-thien-viet-lach), bạn có thể bắt đầu bằng việc viết lại cùng một sự việc theo hai mục đích khác nhau.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Hội đồng đã thông qua đề án_ thông báo một sự việc. _Người dân cần được tham gia giám sát đề án_ nêu một quan điểm. Muốn bảo vệ quan điểm đó, người viết có thể chỉ ra những khoản chi mà người dân trực tiếp đóng góp và giải thích vì sao họ cần được biết tiền đã chi vào việc gì.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ngon-ngu-hanh-chinh.md": {
+      "before": "52e00a08d0e30936da1ab93b851ad53d76405a63a9ad0dc3f3a0b662f2973a35",
+      "report": "dot-30/02-ngon-ngu/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "1cea8f37ba80a9270392cc629b700138b476c13f0fc177947ddfe7f6b29404c9",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "Ngay cả khi biết hạn nộp, người đọc vẫn có thể phải gọi điện hỏi. Hồ sơ gồm những gì? Nộp cho ai? Gửi thư điện tử có được chấp nhận không?\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Thử cách viết cụ thể hơn trong một thông báo giả định. _Học sinh đăng ký dự thi nộp phiếu có chữ ký của phụ huynh tại văn phòng trường trước 17 giờ ngày 15 tháng 5 năm 2026._\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Đọc xong, học sinh biết mình có thuộc diện phải nộp hay không và cần mang gì đến đâu. Đó là phép thử hữu ích khi sửa một thông báo hành chính.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ngon-ngu-khoa-hoc.md": {
+      "before": "7399400d46ad80d586281d99cebd14fc9db419639e033c6b837df11cdc60d7cb",
+      "report": "dot-30/02-ngon-ngu/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "5d0dc1d05403eced836e13f2046e2512681537d80cf8382c79bd093c07b1fec6",
+      "delta": [
+        [
+          17,
+          1,
+          [
+            "_Phong cách ngôn ngữ khoa học đòi hỏi khái niệm được dùng nhất quán, cách trình bày có căn cứ và kết luận phù hợp với những gì đã quan sát._\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "Hãy xét một ví dụ giả định. _Sau bảy ngày, chiều cao trung bình của các cây ở nhóm A tăng 3 cm, còn ở nhóm B tăng 2 cm._\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Ta có thể nói mức tăng trung bình của nhóm A lớn hơn 1 cm trong thời gian theo dõi. Ta chưa biết từng cây ở nhóm A có cao hơn từng cây ở nhóm B hay không.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Nếu chỉ viết _cây lớn nhanh hơn_, người đọc còn phải đoán ta đang so chiều cao, số lá hay khối lượng. Một thuật ngữ chính xác ở đây hữu ích hơn cả một câu dài giải thích rằng cây phát triển tốt.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ngon-ngu-nghe-thuat.md": {
+      "before": "616b45e0a66c47e7199831ced8a6754f0d6218867f2f3c188dc953a233821616",
+      "report": "dot-30/02-ngon-ngu/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "e02a559107b9794ccd745721a34e0217cb58ba998056aaaf45229d126e21920c",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "Đặt câu ấy vào cảnh một đứa trẻ chờ cha. Mỗi lần tiếng gõ nổi lên, nó lại ngẩng đầu nhìn ra cửa. Lúc này, tiếng mưa còn gợi cả tiếng gõ mà đứa trẻ mong nghe.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Nếu căn phòng có một người vừa đi xa về và đang ngủ ngon, tiếng gõ đều trên mái lại có thể gợi sự yên ổn. Hình ảnh không tự mang theo một cảm xúc cố định.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Khi đọc một câu văn giàu hình ảnh, hãy thử tìm chi tiết ở ngay bên cạnh khiến bạn chọn cách hiểu này thay vì cách hiểu khác.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ngon-ngu-sinh-hoat.md": {
+      "before": "c93fff0f1c5a6644ddc7a8ca6747b7409d200e8b1afdebbac5725d3d4278da3b",
+      "report": "dot-30/02-ngon-ngu/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "611437d22f7e8908dabe52f41cf9b231f3d2a80082f1611b0ada114dadf85534",
+      "delta": [
+        [
+          19,
+          1,
+          [
+            "Trước khi ra khỏi nhà, bạn có thể dặn em _Nhớ khóa cửa sau nhé_. Nếu em đang ngủ, bạn viết mấy chữ ấy lên mảnh giấy đặt cạnh chìa khóa.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Từ lời nói sang mảnh giấy, phương tiện đã đổi nhưng quan hệ giữa hai người và việc cần làm vẫn vậy. Lời nhắn viết tay ấy vẫn mang phong cách ngôn ngữ sinh hoạt.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "## Vì sao lời nói hằng ngày thường lược bớt thông tin?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "cau-tu.md": {
+      "before": "5c8343aabd5d7faaa1105e8ce20d9e00f1142f9252784705e591299b82269830",
+      "report": "dot-30/03-doc-tho/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "5143d0135f1317d14f946aa96fced9c385b566d6f6307fccc83b08e0bda5d01e",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "Thử đảo hai cảnh. Nếu người con ngồi vào ghế ở đầu bài rồi để lại chiếc ghế trống ở cuối bài, cảm giác sau cùng sẽ khác. Bài thơ vẫn có từng ấy sự vật, nhưng đường đi của cảm xúc đã đổi.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Khi xác định cấu tứ, hãy ghi vắn tắt điều thay đổi giữa đầu và cuối bài. Sau đó, tìm một hình ảnh, một lời gọi hoặc một khoảng lặng đã dẫn đến thay đổi ấy. Chỉ chia bài thơ thành mấy phần rồi đặt tên từng phần chưa giải thích được vì sao chúng đi liền với nhau.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "doc-hieu-tho.md": {
+      "before": "1128af5a9db9b5177a055fba280c1607d670e96e492583e10fc76dbd12abd573",
+      "report": "dot-30/03-doc-tho/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "5eb57b6e6f117325d46741510789b1e7526bf26b39f8bf611bb762f4ff6488da",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "## Câu hỏi đọc hiểu thơ yêu cầu tìm hay giải thích?\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "_Chỉ ra hai hình ảnh gợi mùa đông_ và _giải thích vì sao cảnh mùa đông gợi nỗi cô quạnh_ là hai yêu cầu khác nhau. Câu thứ nhất cần chi tiết có trong văn bản. Câu thứ hai cần thêm lời giải thích của người đọc.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Giả sử đoạn thơ có một bếp lửa và một chiếc ghế bỏ trống. Bếp lửa gợi hơi ấm, chiếc ghế lại khiến ta chú ý đến người vắng mặt. Đặt hai chi tiết cạnh nhau giúp ta giải thích cảm giác cô quạnh rõ hơn việc chỉ nhắc đến cái rét.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "giong-dieu-tho.md": {
+      "before": "5677269370488cf006ddeda38f7201c289e67e666d6c9856136903c778dd87c3",
+      "report": "dot-30/03-doc-tho/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "3fd4157d2bb00cf28cd193f9c113849136a6338b7eb95d61f3f98b6f575e990e",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "## Dựa vào đâu để nhận ra giọng điệu thơ?\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Nếu sau câu hỏi là lời nhắc về một lời hẹn đã lỡ, ta có thể nghe ra chút trách móc. Nếu người nói nhắc một trò nghịch cũ rồi bật cười, cũng câu ấy lại gần với một lời trêu. Giọng điệu là cách ta nghe ra thái độ của người nói qua ngôn ngữ bài thơ.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Vì vậy, đừng dừng ở dấu hỏi cuối câu. Hãy đọc liền cả đoạn, chú ý người nói gọi người kia bằng gì, lặp lại từ nào và ngừng lời ở đâu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "hinh-anh-tho.md": {
+      "before": "a338e1d5a55a6fdb083353ef9d9cdf6bc434b6f59301e3fc114762cf6ae7a85a",
+      "report": "dot-30/03-doc-tho/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "d3e8df1681ef0978f75684e3df6e04bc2431f1993496d75cf11dbf721f2cc906",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "Hãy để ý chữ _còn_ trong _ngọn đèn còn sáng_. Nếu chỉ viết _ngọn đèn sáng_, ta biết ở bến có ánh đèn. Thêm chữ _còn_, ta bắt đầu hình dung một quãng thời gian đã trôi qua. Có lẽ những ngọn đèn khác đã tắt.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "## Hình ảnh thơ gợi điều gì ngoài cái ta nhìn thấy?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "nhac-tinh-tho.md": {
+      "before": "73be1cfbd7e6f2d3c72c87177664edaac9bc9bf96a23cb4012f6ef5cfd83c2bb",
+      "report": "dot-30/03-doc-tho/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "2809f9c3f9dfabab498403b655a5260ec9ffd7dbdc0e3a86fce535200ed79778",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Còn nếu đọc _Chiều xuống chậm trên con đường nhỏ. Gió ngoài ngõ đã về từ lâu_, ta nghe thêm tiếng _nhỏ_ vọng sang _ngõ_. Khoảng dừng thuộc về nhịp, còn sự gần gũi giữa hai tiếng góp phần tạo vần.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "## Nhạc tính trong thơ đến từ đâu?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "phan-tich-doan-tho.md": {
+      "before": "5822e07bcfd123ae5e510ce9967788fd3f40c4924c70b90bc03b5cd8a8f0dfbe",
+      "report": "dot-30/03-doc-tho/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "7090ddd2aed2d33ad77323ad6a789a6ab56a73677b5bf93db8e0dca02a44a10b",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Giả sử ba khổ đầu đều là lời người con kể chuyện đi xa. Sang khổ được trích, người con bỗng cất tiếng gọi mẹ. Sự thay đổi từ kể sang gọi có thể trở thành luận điểm mở đầu.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Trong bài làm, bạn chỉ cần nhắc phần trước vừa đủ để người đọc nhận ra bước chuyển ấy. Phần còn lại nên dành cho lời gọi trong đoạn trích, nhịp ngắt và những từ đi cùng nó.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "phan-tich-tho.md": {
+      "before": "fada8f9b1cec3eca0dd2efab3a2a3126c4a46672942d2eae0d30c73b608be849",
+      "report": "dot-30/03-doc-tho/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "8f6a2cd117036f081f084593c7055717bb61bc3caa5d7718e010f3ab2cbf6007",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Thử viết chủ đề thành một câu có thể bị chất vấn. _Bài thơ viết về quê hương_ chưa phân biệt được hai bài trên. _Người trở về nhận ra quê nhà đã đổi khác ngay trong những cảnh vật tưởng như quen thuộc_ thì có.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Bây giờ hãy đọc lại khổ cuối. Nếu ở đó người nói tìm được cảm giác thân thuộc sau một phút ngỡ ngàng, nhận định ban đầu cần được sửa. Đó là lý do nên kiểm tra chủ đề trước khi chốt dàn ý.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tho-moi.md": {
+      "before": "d5037622c48520dd4add38f8f6e2a62cf0b165eb9534d22385d50b11d6cb0305",
+      "report": "dot-30/03-doc-tho/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "600b82bfb61c544ecaa841065e75f096e6695bfcf50fc1759670682846cf50e1",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "## Vì sao Thơ mới không đồng nghĩa với thơ tự do?\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Thơ mới là tên một phong trào trong lịch sử văn học Việt Nam. Thơ tự do chỉ một cách tổ chức câu thơ và nhịp thơ. Một bài viết bằng thể thơ quen thuộc vẫn có thể thuộc phong trào Thơ mới. Ngược lại, một bài thơ tự do viết hôm nay không vì thế mà thuộc phong trào ấy.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "tho-tru-tinh.md": {
+      "before": "fbfa3d9f72a1ffba92b6f2e7121345827b7b3a9ab4d397fb9e0b3b92a7cf4e0e",
+      "report": "dot-30/03-doc-tho/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "acd0e81b4724578d05a32ef75667f56907ef6b9816891ddacbc9909180a53f2b",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "## Ai đang cất tiếng trong bài thơ trữ tình?\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Hãy thử viết tên người đang nói ở một bên trang giấy và tên người được gọi ở bên kia. Có bài chỉ một bên hiện rõ. Trong lời ru, ta có thể nhận ra đứa trẻ qua tiếng gọi mà phải dựa vào cách dỗ dành mới đoán được ai đang ru.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "tru-tinh.md": {
+      "before": "53283606721b22a966fd21ff033a32daa1c9ffca5eb8503f47af5874a6891a16",
+      "report": "dot-30/03-doc-tho/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "df367a9a53fd11253c5ab092d1041edc5dbd098980c656e6ace41ed9bef2ec42",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Thử kể thật gọn chuyến đò ấy. _Đò rời bến. Tôi sang sông._ Rồi thêm một câu. _Qua đến bờ bên kia, tôi vẫn nghe tiếng mẹ gọi con gà lạc ngoài sân._ Chuyến đi đã kết thúc, còn tâm trí người kể vẫn ở bên này sông.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Vì thế, khi gặp câu hỏi về chất trữ tình trong một đoạn văn, hãy tìm chỗ mạch kể chậm lại để một cảm giác, một ký ức hay một ý nghĩ hiện ra.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "## Nhận ra chất trữ tình trong văn xuôi bằng cách nào?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "cach-viet-tieu-thuyet.md": {
+      "before": "a221c371546a6ff0dc4d25a2b1a98699b57b7fd571d58ef934b847a2d0867e3c",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "dc30d57318db23426a996c18e3de3c82f46e1b70e3f920df5ea00deb17667a6a",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Một cô gái muốn giữ căn nhà của mẹ. Cô có đủ tiền chuộc nhà nếu bán chiếc thuyền, nhưng đó lại là kế sinh nhai của em trai. Sáng hôm sau, cô dẫn người mua ra bến. Từ đây, mỗi cuộc gặp giữa hai chị em đều có thêm một điều khó nói.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "## Từ một tình huống đến cốt truyện tiểu thuyết\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Trước khi chọn mô hình, hãy thử viết cảnh người em trở về bến. Nếu anh biết chuyện bán thuyền ngay từ đầu, cảnh này có thể là một cuộc đối chất. Nếu anh chưa biết, một câu hỏi vô tình của người mua cũng đủ làm lộ chuyện.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Hai phiên bản có cùng sự việc nhưng đặt người đọc vào hai thế chờ đợi khác nhau. Một bên chờ xem hai chị em giải quyết ra sao. Bên kia chờ khoảnh khắc người em hiểu chuyện gì vừa xảy ra.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "cai-thien-viet-lach.md": {
+      "before": "17d4786206c03d257db57063d50679559efb35e483605e64e6f037bc598637f1",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "09c84041d774590a0f71df62a481a961f65873e406f6e99837472d95c81d8dd5",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "## Một trang nháp có thể sửa qua ba lượt thế nào?\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Lượt đầu, đọc riêng những lời ghi bên lề. Nếu không kể lại được đường đi của bài từ các dòng ấy, hãy đổi chỗ các đoạn trước khi sửa câu.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Lượt thứ hai, tìm đoạn có nhận xét nhưng thiếu hình ảnh hoặc dẫn chứng. Chẳng hạn, sau câu _Chợ đã vắng_, hãy cho người đọc thấy người bán cá đang cuộn tấm bạt cuối cùng.\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Lượt cuối, đọc thành tiếng. Đánh dấu chỗ bạn phải quay lại để tìm xem chữ _họ_ chỉ ai. Thử gọi đúng tên người ấy rồi đọc lại cả đoạn.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "cam-nang-viet-sach.md": {
+      "before": "1c9a3402aa899129a9ad10a52c10cb610ae8d11669e311770457bc0cfc8a18fc",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "2f4f47cf2e0e65c92dd83aa413788d3125f9bc64f37ce409e71016e1fba49d19",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Chẳng hạn, _một cuốn sách về đọc_ còn rộng đến mức chương nào cũng có thể đưa vào. _Một cuốn sách cho cha mẹ muốn đọc cùng con trước giờ ngủ_ giúp bạn quyết định ngay có cần một chương về cách chọn truyện ngắn hay không.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "## Viết sách cho ai và nên bắt đầu từ đâu?\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Thử đặt hai tên chương cạnh nhau. _Lịch sử sách thiếu nhi_ và _Khi con đòi nghe mãi một câu chuyện_. Với người đang chọn sách cho tối nay, câu hỏi thứ hai có lẽ cấp thiết hơn.\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Ở mỗi giai đoạn, hãy giữ lại một thứ có thể đưa cho người khác đọc. Lúc đầu là lời giới thiệu ngắn, kế đến là mục lục có chú giải, rồi bản thảo hoàn chỉnh và cuối cùng là bản đã sửa theo phản hồi.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "gui-ban-thao-sach.md": {
+      "before": "093d27f92b1c9173627594f7b10c8df473721cbae5b915ef3bddb7a88bc760ae",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "3703aaaa1e9086fee7824c64fd9e06a00d6857da3b39294abbd93dcb11c6be72",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Nếu chỉ đọc tiêu đề thư và hai dòng đầu, biên tập viên có biết bạn đang gửi một tập truyện hay một đề cương sách khảo cứu không? Hãy kiểm tra điều đó trước khi bấm gửi.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "## Nhà xuất bản cần biết gì về bản thảo?\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Giả sử bạn gửi một tập truyện mang tên _Bến cũ_. Dòng tiêu đề thư có thể viết _Gửi bản thảo tập truyện Bến cũ của An Bình_. Phần đầu thư có thể ngắn như sau.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "_Kính gửi Ban biên tập. Tôi xin gửi tập Bến cũ gồm mười truyện ngắn, khoảng 42.000 từ, viết về những gia đình chuyển đi khi bến phà ngừng hoạt động. Theo hướng dẫn nhận bản thảo của quý đơn vị, tôi đính kèm mục lục và hai truyện đầu._\r\n",
+            "\r\n",
+            "Sau lời chào cuối thư, ghi tên và cách liên hệ. Đây là ví dụ giả định, không phải yêu cầu chung về số truyện cần gửi.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài, ngắt đoạn"
+    },
+    "ho-tro-viet-lach.md": {
+      "before": "5bd7ceb579869b2062393266783ea11a805b622e446f985d7e8992f5a02c9ce5",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "cb968db2624caa3a7c8629e72d54cd12f6e4d36de18f201f6fb86393f4c7e692",
+      "delta": [
+        [
+          17,
+          1,
+          [
+            "Giả sử bản nháp ghi _Sau khi thư viện mở cửa buổi tối, số lượt mượn sách tăng_. Bản sửa lại viết _Nhờ mở cửa buổi tối, thư viện đã thu hút thêm nhiều bạn đọc_. Câu sau nghe trôi chảy, nhưng đã đổi hai điều.\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Sau khi_ chỉ thứ tự thời gian. _Nhờ_ khẳng định nguyên nhân. Số lượt mượn cũng không phải số người mượn. Một người có thể mượn nhiều lần.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Đây là lúc bạn có thể nhờ AI làm người đọc thứ hai. Hãy yêu cầu công cụ chỉ ra những nhận định mới xuất hiện trong bản sửa và đặt chúng cạnh câu gốc.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau đó, mở lại bảng thống kê của thư viện. Nếu bảng chỉ ghi lượt mượn, hãy giữ đúng đơn vị ấy. Nếu chưa có căn cứ về nguyên nhân, đừng biến thứ tự thời gian thành lời giải thích.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Phần khó của việc sửa văn đôi khi nằm ở một chữ rất nhỏ. Người viết phải quyết định chữ ấy có được tài liệu của mình bảo đảm hay không.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "huong-dan-tan-van.md": {
+      "before": "c63ff5d47197313c61445f9826ee1a97c776ceb6b3e32510d86ba8ee2326d3c6",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "72b3b0a4f1c2cd174e9e1d2137ca8a3c4304492af6f9e3c0285805d8e802bde5",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "## Từ một chi tiết đời thường đến một trang tản văn\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Chiếc áo mưa ấy có thể dẫn người viết đến một buổi tan học. Sân trường vắng dần, những đứa trẻ được đón trước đã về hết. Trong trí nhớ chỉ còn vạt áo ướt của người vừa đạp xe tới.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Nếu không biết viết tiếp sau cảnh tan học, hãy thử quay về căn bếp. Ai vừa treo chiếc áo ở đó? Có khi chính đứa trẻ năm xưa bây giờ là người đi đón con. Một thay đổi nhỏ về điểm nhìn đã nối được hai quãng đời.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "ky-luat-viet-lach.md": {
+      "before": "57890d2579265551a24beae0204a98091b8c93c3714ba4e5713b1f6b738bbf48",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "f7d2ce8d23462ce64001ab12deb9136ab886b616153f6f6653b466e8bc904c9b",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "## Làm sao trở lại bản thảo sau một ngày bỏ viết?\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Có những buổi người viết ngồi đủ một giờ mà chỉ sửa được một lời thoại. Nếu lời thoại ấy giải được chỗ vướng của cả chương, đếm số chữ mới sẽ khiến ta đánh giá sai buổi làm việc.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Thử chọn ba buổi trong tuần, mỗi buổi hai mươi phút. Buổi đầu viết cảnh người em tìm thấy thư. Buổi sau viết phản ứng của anh. Buổi cuối đọc liền hai cảnh và bỏ những câu giải thích điều người đọc đã hiểu.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Nếu lỡ buổi thứ hai, hãy bắt đầu buổi thứ ba bằng phản ứng của người em. Đừng vừa đòi mình viết bù, vừa ép mình sửa một đoạn chưa có trên giấy.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Hết tuần, xem lại bạn thường vướng lúc mở bản thảo hay lúc chuyển cảnh. Một lịch viết hữu ích giúp bạn nhận ra chỗ cần điều chỉnh ấy.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "ky-nang-bien-tap.md": {
+      "before": "3e7d4ac63e7d5256d2a9cfdc2ff95ebb227019d31080ca3c1d9b28e9bc9b9d8c",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "4da02419f1672c958e6767ce2e4e14c8f83e75f7a583d2a3d25417b97a72afcd",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "## Khi nào nên giữ một chữ tưởng như thừa?\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "## Cách rút gọn câu mà không làm mất nhịp văn\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Thử đọc _Tôi đợi ở cổng. Tôi đợi dưới mái hiên. Tôi đợi đến khi nhà bên tắt đèn._ Nếu gộp thành _Tôi đợi ở cổng rồi dưới mái hiên đến khi nhà bên tắt đèn_, ta giữ được sự việc nhưng mất ba lần người kể phải bắt đầu lại câu nói.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "ky-nang-ke-chuyen.md": {
+      "before": "dc5ef82dc3a631f4b9c9f2269f4f41a029399d86031b90844d061dfb0e0a98ef",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "dcfdccedcbf000ef9b33535d4a8b02e29092ff09475498170cd6ed44728858c3",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "## Điều gì khiến người đọc muốn biết chuyện tiếp theo?\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Nếu ví không có giấy tờ, người khách có thể gửi nó cho nhân viên nhà ga rồi lên tàu. Nhưng nếu trong ví là tấm ảnh duy nhất anh có về người cha bỏ đi từ nhỏ thì sao?\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Giờ đây, đoàn tàu sắp chạy và người vừa đánh rơi ví đang khuất dần sau cổng. Muốn biết người ấy là ai, anh phải chấp nhận lỡ chuyến.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Hãy thử kể lại cảnh trên từ phía người mất ví. Người ấy có biết mình đang bị đuổi theo không? Đổi người kể sẽ làm thay đổi cả điều người đọc lo lắng lẫn thời điểm họ hiểu vì sao chiếc ví quan trọng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "ky-nang-nghien-cuu.md": {
+      "before": "e6b25273b131f01936fac6dead8cc70b0434c1880292e74ecf9b84e8f2cb6cd8",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "77fcba4f2e27d828b50e77620d159d698fa16b4a6b7266867701ef0281e62eb7",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "## Ba bài báo có phải là ba nguồn độc lập?\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Giả sử một bài báo viết _một nửa học sinh đọc sách mỗi tối_. Lần theo chú thích, bạn thấy khảo sát chỉ hỏi những học sinh đã đăng ký thẻ thư viện và tự nguyện trả lời.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Một nửa của nhóm trả lời không nhất thiết là một nửa học sinh toàn trường. Câu có thể dùng là _Trong số học sinh có thẻ thư viện tham gia khảo sát, một nửa cho biết các em đọc sách mỗi tối_.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Trong phiếu ghi nguồn, hãy chép nguyên câu hỏi khảo sát và tên cột chứa kết quả. Hai chi tiết này giúp bạn kiểm tra lại phạm vi của con số ngay cả khi tiêu đề bài báo đã được sửa.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "ky-nang-viet-tieu-de.md": {
+      "before": "f8106c98a70ee1bf1a96bbe21b224a591595be8de56d753eb1cf7c604d92a302",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "b59b9cbe2853b39be636bb7b82212d7bebd3fad1a4b702b90403c538b7b353b6",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "## Tiêu đề hứa điều gì với người đọc?\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Nếu bài chỉ liệt kê ba lỗi câu dài mà không đưa ra cách sửa, tiêu đề _Ba cách rút gọn câu mà vẫn giữ giọng văn_ đang hứa nhiều hơn điều bài viết làm được.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Bạn có thể đổi tên thành _Ba dấu hiệu cho thấy câu văn quá dài_. Hoặc giữ tên cũ và bổ sung ba cặp câu trước và sau khi sửa. Lựa chọn nào hợp hơn tùy vào điều bạn muốn người đọc làm được.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Hãy dùng cùng một bản thảo để thử ba cách đặt tên. Khi chủ đề được giữ nguyên, bạn sẽ thấy rõ mỗi công thức làm nổi bật phần nào và giấu đi phần nào của bài.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "mo-bai-cuon-hut.md": {
+      "before": "ee760622cb74f0809e8586f46232271b7fc3ca2827c2e89db3211753ef501303",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "64c23343e38fb9796e4932bfc5f23f8b218dda48d56689e1cf0b65906456de4e",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "## Mở bài bằng một chi tiết chưa được giải thích\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Nếu viết tiếp ngay rằng _Tôi rất yêu ngôi nhà cũ_, ta giải thích quá sớm mà vẫn chưa cho người đọc biết vì sao cái chốt lại đáng giữ.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Hãy thử kể một đêm bố đi làm về muộn. Trong nhà, đứa con nghe hai tiếng gõ quen thuộc rồi rón rén kéo chốt để mẹ khỏi thức giấc.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Trở lại với cái chốt cửa ở đầu bài, ta có thể kết bằng một câu. _Ở nhà mới có chuông điện, nhưng mỗi lần về muộn bố vẫn gõ hai tiếng._\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Cái chốt không xuất hiện lần thứ hai. Thứ trở lại là âm thanh từng khiến đứa con thức dậy mở cửa. Một đoạn kết có thể nối với mở bài bằng chính mối liên hệ ấy.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "qua-trinh-sang-tac.md": {
+      "before": "abd8448306478893afd205af16296894a4db0cf682a158af9f5c1fd2257a075d",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "6619352a727f63ec2c7db8f0731b4e4baa3eff98b99a5ad8a171435daa503c52",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Nếu người kể là hành khách chạy hụt chuyến, chi tiết đáng nhớ có thể là chiếc dép tuột ở bậc cuối. Nếu người kể đang ở trên tàu, chi tiết ấy có thể là bàn tay vẫn giơ lên ngoài cửa kính khi sân ga đã lùi xa.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Hai bản kể cùng bắt đầu từ một việc. Chỉ đến khi chọn người nhìn và khoảnh khắc dừng lại, người viết mới biết mình muốn giữ điều gì của trải nghiệm ấy.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tu-duy-viet-van.md": {
+      "before": "3815b87fd98f33bc33790c0a55297b092d2478bb241115d10517a57b979a2563",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "a08cfb79c7d95f6f7c47f129759e18f1162e47c8ef488c0805dea9866b9294d8",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "## Xếp các ý theo câu hỏi của người đọc\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Giả sử bạn viết bài hướng dẫn chọn sách cho trẻ mới tập đọc. Bạn định mở đầu bằng danh sách mười cuốn sách rồi mới giải thích thế nào là một cuốn vừa sức. Phụ huynh sẽ dựa vào đâu để chọn trong lúc đọc danh sách ấy?\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Một bài có thể đi theo thứ tự công việc, theo nguyên nhân và hệ quả hoặc theo những câu hỏi mà người đọc lần lượt đặt ra. Với cùng một tập ghi chép, hãy thử viết hai mục lục trước khi chọn cách triển khai.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "xay-dung-nhan-vat.md": {
+      "before": "47454d8a3cdcf0735c1766d1e507ea4e2ada5d64fccc95c40f1715b415920888",
+      "report": "dot-30/04-nghe-viet/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "5f4a2d7845737fd330de33179eb1a9fbe4a360cadbe84aff983f8eafe834ee23",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Người bạn vừa làm vỡ kính phòng học. Khi thầy hỏi, nhân vật của bạn cúi xuống nhặt từng mảnh kính. Cậu không nói dối, nhưng cũng không trả lời. Đến lúc cả lớp bị giữ lại, cậu sẽ làm gì?\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "## Tính cách nhân vật hiện ra qua lựa chọn nào?\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Trong hồ sơ nhân vật, cạnh mỗi nét tính cách hãy ghi một việc có thể quan sát. Bên cạnh _trọng tình bạn_, có thể ghi _chấp nhận ở lại sau giờ học để bạn kịp về đón em_.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Ở cột tiếp theo, ghi cái giá của việc ấy. Nếu chính cậu cũng có người chờ ở nhà, bạn đã có một tình huống để viết thành cảnh.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "tieu-ban.md": {
+      "before": "8138a57eebf7778c0fe6e9453f919a9c72a33e97f501605ae1c06fab67e206d9",
+      "report": "dot-30/05-thuc-hanh/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "5ce48e10e58ac9173b11428e19a1de95ba5ab0b33f7bebe60d29bec446cf2ec2",
+      "delta": [
+        [
+          30,
+          1,
+          [
+            "Muốn giữ một bông hoa làm dấu sách, bạn cần biết cánh có nằm phẳng và màu còn rõ hay không. Muốn nhớ cây ấy mọc ở đâu, bạn còn cần một mảnh giấy ghi ngày, nơi gặp và màu hoa lúc tươi. Hãy ghi ngay khi chọn hoa vì màu có thể đổi sau khi ép.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Với hoa dùng để ép trang trí, nên chọn lúc cánh đã ráo sương và chưa héo vì nắng. Một buổi sáng vừa mưa có thể kém thích hợp hơn buổi chiều khô ráo.\r\n"
+          ]
+        ],
+        [
+          278,
+          1,
+          [
+            "Hãy đọc qua cả bốn bước trước khi đặt hoa xuống giấy. Sau khi ép, một cánh bị gập có thể rất khó vuốt thẳng lại mà không làm rách.\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "Bước 1. Chọn hoa tươi, bề mặt ráo nước và loại bỏ phần đã dập.\r\n"
+          ]
+        ],
+        [
+          284,
+          1,
+          [
+            "Bước 2. Trải hoa giữa hai lớp giấy thấm sạch, chỉnh cánh trước khi đặt tấm ép lên trên.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "Bước 3. Cố định hai tấm phẳng để lực ép phân bố đều. Nếu hoa quá dày, hãy thử với một bông trước khi ép cả mẻ.\r\n"
+          ]
+        ],
+        [
+          288,
+          1,
+          [
+            "Bước 4. Kiểm tra giấy thấm và thay khi ẩm. Chờ cả phần đế hoa khô rồi mới gắn hoa lên thiệp hoặc cất giữ.\r\n"
+          ]
+        ],
+        [
+          296,
+          1,
+          [
+            "Khi chọn mẫu, đừng chỉ nhìn cánh ngoài. Nước có thể còn đọng ở kẽ cánh và quanh đế hoa ngay cả khi phần trên đã ráo. Đợi những chỗ ấy khô bề mặt rồi mới ép.\r\n"
+          ]
+        ],
+        [
+          644,
+          1,
+          [
+            "Khi không khí ẩm, giấy thấm có thể lâu khô hơn. Hãy kiểm tra chính lớp giấy sát bông hoa thay vì suy từ tháng trong năm. Ghi ngày thay giấy và độ dày của từng loại hoa để lần sau bạn có mốc so sánh phù hợp với nơi mình sống.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ty-le-vang-dan-trang.md": {
+      "before": "4a50c39cd9d3a4fc91d2733ff38f2c444bf512ffd9d0c5ef5704a8e2bf696aeb",
+      "report": "dot-30/05-thuc-hanh/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "9546a1917e012985729f55f6e7ef7d378b895ccb63ac1e1bf5392a10864a816d",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Hãy mở một cuốn sách ở giữa, đặt ngón cái lên mép ngoài rồi đọc đến dòng cuối. Nếu phải nhích tay mới nhìn hết chữ, bạn vừa đo được một công dụng của lề sách mà không cần dùng thước.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "## Lề sách rộng có phải là lãng phí giấy?\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Có nhiều cách dựng khung chữ trên trang. Tên gọi chung cho những phép dựng trang cổ điển ấy không đồng nghĩa với tỷ lệ vàng trong toán học. Tỷ lệ vàng xấp xỉ 1,618, còn khổ sách rộng 12 cm và cao 18 cm có tỷ số chiều cao trên chiều rộng là 1,5.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Muốn xem một trang có cân đối không, trước hết hãy phân biệt ba phép đo. Đó là tỷ lệ hai cạnh trang giấy, tỷ lệ hai cạnh khung chữ và tương quan giữa bốn khoảng lề.\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Sau khi đo, hãy mở hai trang đối diện. Phần giấy gần gáy có thể bị khuất vì cách đóng sách. Điều bạn nhìn thấy trên bản in vì thế đôi khi khác hẳn bản dàn trang trên màn hình.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Với một trang rộng 120 mm và cao 180 mm, hãy thử chừa lề trong 13,3 mm, lề trên 20 mm, lề ngoài 26,7 mm và lề dưới 40 mm. Bỏ qua sai số làm tròn, bốn khoảng lề ấy lần lượt có tỷ lệ 2, 3, 4 và 6.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Khung chữ còn rộng 80 mm và cao 120 mm. Diện tích khung là 9.600 mm² trên tổng diện tích trang 21.600 mm², tức bốn phần chín trang, khoảng 44,4%. Chỉ biết tỷ lệ giữa bốn lề thì chưa đủ để tính phần diện tích này.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Khi mở sách, hai lề trong cộng lại rộng gần bằng một lề ngoài. Đó là kết quả đo trên giấy phẳng. Gáy đóng chặt có thể làm khoảng trắng ở giữa trông hẹp hơn.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Có thể dựng lại ví dụ trên bằng lưới chín phần. Chia mỗi chiều trang thành chín phần bằng nhau. Chừa một phần ở phía gáy và phía trên, hai phần ở phía ngoài và phía dưới. Khung chữ chiếm sáu phần theo mỗi chiều.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Tính từ mép trong và mép trên, khung bắt đầu ở vạch một phần chín và kết thúc ở vạch bảy phần chín. Nếu đặt cạnh cuối ở vạch tám phần chín, bạn chỉ còn một phần chín làm lề ngoài và lề dưới.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Khi nói một trang sách có tỷ lệ đẹp, ta nên chỉ rõ mình đang so hai cạnh giấy, hai cạnh khung chữ hay các khoảng lề. Phép dựng cổ điển cho ta một điểm xuất phát để in thử. Người đọc sẽ cầm cuốn sách, lật trang và đọc trong những điều kiện mà hình vẽ trên giấy chưa thể cho biết hết.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "viet-sach-kiem-tien.md": {
+      "before": "535a532ccf32baac554c68dafd5ce97b43f7540ec654628818cb579631931de9",
+      "report": "dot-30/05-thuc-hanh/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "7ca92b3409c74423fddd084fd1b87d5b489f02e1206f83ef03e298aa60f05b04",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "## Viết sách kiếm tiền từ những khoản nào?\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Bây giờ giữ nguyên 500 bản và tỷ lệ 8%, nhưng giả sử hợp đồng tính trên số tiền đơn vị phát hành thực nhận là 60.000 đồng mỗi bản. Nhuận bút trước thuế khi ấy là 4.800 đồng mỗi bản, tổng cộng 2,4 triệu đồng.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Hai ví dụ chênh nhau 1,6 triệu đồng dù con số 8% không đổi. Nếu hợp đồng còn quy định tính theo số bản bán được, bạn cần biết kỳ đối soát kết thúc ngày nào và số sách trả lại được tính ra sao.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Khi đọc điều khoản thanh toán, hãy thử tự tính tiền cho một kỳ giả định. Chỗ nào còn phải đoán là chỗ nên yêu cầu giải thích bằng văn bản trước khi ký.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "dien-tu-van-hoc.md": {
+      "before": "3457f61b2aeff2bbdc17c06a71208ce5d2dcd81d636eba322cb29d0a14136898",
+      "report": "dot-30/06-tac-gia/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "b957fc9dbad0e0b0a7be62e98a63fc191453d630ef6c80e06082fd573fd3b2fe",
+      "delta": [
+        [
+          59,
+          1,
+          [
+            "Nếu muốn biết một nhà văn nghĩ gì về nghề viết, bạn sẽ tìm lời nào trong số những lời được đọc vào dịp trao giải? Bài giới thiệu của Viện Hàn lâm Thụy Điển là cách người trao giải nhìn tác phẩm. Diễn từ Nobel cho ta nghe chính người viết lựa chọn điều họ muốn nói.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "Khi đọc hai diễn từ cạnh nhau, hãy ghi lại hình ảnh mở đầu và câu hỏi mà tác giả trở đi trở lại. Người bắt đầu từ một kỷ niệm riêng có thể đang đi đến một vấn đề chung về ngôn ngữ. Người mở lời bằng lịch sử một dân tộc có thể rốt cuộc lại kể về một tiếng nói trong gia đình.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "hoi-nha-van.md": {
+      "before": "efecbfcc2361fbc5e20c993a263c8727e080c2f618970735b78f21dee921d03b",
+      "report": "dot-30/06-tac-gia/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "8fb6449595cb226f6f8d05bf4f867f2957329edb02fc4d5ec30aea714d8d020b",
+      "delta": [
+        [
+          19,
+          1,
+          [
+            "Vì sao khi tra cứu Chủ tịch Hội Nhà văn Việt Nam khóa X, người đọc gặp cả tên Nguyễn Quang Thiều lẫn Nguyễn Thế Kỷ? Nhà thơ Nguyễn Quang Thiều được bầu ở đầu khóa năm 2020. Việc bầu nhà văn Nguyễn Thế Kỷ diễn ra khi Ban Chấp hành khóa X kiện toàn nhân sự vào năm 2026.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "## Hội Nhà văn Việt Nam thành lập năm nào?\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Hội Nhà văn Việt Nam thành lập năm 1957. Để theo dõi lịch sử của Hội, có thể đọc theo hai mạch. Một mạch là các kỳ đại hội và những người được bầu. Mạch kia là những sinh hoạt nghề nghiệp mà hội viên tham gia giữa hai kỳ đại hội.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "ky-uc-chekhov.md": {
+      "before": "5fe19100ae3c4e97ca61112555798e071e68985c3c3a557c645c0fe3df98a31e",
+      "report": "dot-30/06-tac-gia/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "327dc191589d2f319ffa0f2d6a734581035c28f825e818d7e091a6879559e3ab",
+      "delta": [
+        [
+          19,
+          1,
+          [
+            "## Vì sao Gurov không quên được Anna?\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Khi chia tay Anna ở Yalta, Gurov đã có sẵn một dự đoán về những ngày sắp tới. Anh sẽ trở lại Moskva, vùi mình vào công việc và những cuộc gặp gỡ quen thuộc. Rồi chuyện ở bờ biển sẽ lùi dần vào quá khứ.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Điều lạ là cuộc sống cũ càng trở lại đúng nếp, hình bóng Anna càng rõ. Nếu cứ kể theo thứ tự những lần hai người gặp nhau, ta dễ bỏ qua quãng thời gian họ xa nhau, khi Gurov bắt đầu hiểu điều đã xảy đến với mình.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Trong _Người đàn bà có chó nhỏ_, có một khoảng cách giữa con người đã sống qua câu chuyện ở Yalta và con người đang nhớ lại nó ở Moskva. Ký ức đưa hai người ấy đến gần nhau, cũng khiến Gurov nhận ra mình đã khác.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "nguyen-thanh-long.md": {
+      "before": "61ecf78c73dfe5a5619b4b3023ddd060c93b639dd18b19f50bff75ac5b474b8c",
+      "report": "dot-30/06-tac-gia/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "33fa765fbd00292e4351fa5d254f8809d71dcfb176929cb53b7009456c9831c4",
+      "delta": [
+        [
+          18,
+          1,
+          [
+            "_Nguyễn Thành Long viết truyện ngắn và ký. Trong Lặng lẽ Sa Pa, ông dành cho cuộc gặp bên đường chỉ chừng nửa giờ. Vì sao một chuyến xe dừng lại ít phút đủ để người đọc nhớ một đời sống trên núi?_\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Trước khi anh thanh niên xuất hiện, ta đã nghe bác lái xe kể về anh. Đến khi người họa sĩ gặp anh, người đọc lại nhìn anh qua con mắt của một người đang tìm cách vẽ chân dung.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Đáng chú ý là lúc được đề nghị ngồi làm mẫu, anh thanh niên lại muốn kể về những người khác. Câu chuyện tưởng sắp tập trung vào một gương mặt bỗng mở rộng ra cả những người không có mặt trong cuộc gặp.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "nguyen-thi.md": {
+      "before": "83ae889037fe25c4a99b7ebbb7a12cbc8accc92cf6f49c881be1487dbaa668af",
+      "report": "dot-30/06-tac-gia/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "264db00b8203529edb08f355ea6fc37dc5b8dadf7a9311d2f30f90c51eb5859c",
+      "delta": [
+        [
+          20,
+          1,
+          [
+            "## Nguyễn Thi là ai và vì sao còn có tên Nguyễn Ngọc Tấn?\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Nếu chỉ tìm sách theo tên Nguyễn Thi, bạn có thể bỏ sót hai tập truyện ngắn in ở Hà Nội. Cả _Trăng sáng_ và _Đôi bạn_ đều gắn với bút danh Nguyễn Ngọc Tấn.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Sau khi trở lại chiến trường miền Nam, ông được nhiều người đọc biết đến với bút danh Nguyễn Thi qua _Người mẹ cầm súng_. Đặt hai bút danh cạnh nhau, ta có thể lần theo những chặng viết khác nhau của cùng một tác giả.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "nha-van-noi-tieng.md": {
+      "before": "1c30292a55b5427669959ca98df25dc8b6dc580822e6514334f8dc6752a3f6b9",
+      "report": "dot-30/06-tac-gia/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "e796e9d76a73c2910309764b17a2c9c0ed38f153520eb76ab2fe80747086c198",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Mười tác giả trong bài là mười gợi ý để chọn sách, không phải bảng xếp hạng. Nếu đang tìm một truyện để đọc tối nay, bạn có thể bắt đầu từ câu hỏi mình thích nghe ai kể chuyện.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Bạn muốn nghe một người hàng xóm cố hiểu điều đã xảy ra sau cánh cửa nhà bên, hay muốn theo chân một đứa trẻ kể chuyện gia đình mình? Chỉ riêng lựa chọn ấy đã có thể đưa bạn đến hai cuốn sách khác nhau.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Sau khi đọc, hãy thử kể lại một cảnh từ phía người không được cất tiếng trong cảnh ấy. Có chi tiết nào người kể ban đầu không thể biết? Đó cũng là cách nhận ra cái riêng trong lối kể của từng nhà văn.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "nha-van-thoi-xua.md": {
+      "before": "0536a615095f8d9956b7b5e040331b3f30832c09b7d4c91c5058b3f99c42868c",
+      "report": "dot-30/06-tac-gia/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "5e0c5515ed3e5fc847b0727ee8a57a5accc52d1fde26d9a3ca05349049601804",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "## Từ tác gia trung đại đến nhà văn trước năm 1945\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "_Thời xưa_ là một cách gọi trong giao tiếp, không phải tên một thời kỳ văn học. Nguyễn Trãi viết một bài cáo trong hoàn cảnh khác hẳn Nam Cao viết truyện cho độc giả báo chí. Bởi vậy, khi tra tên một người, hãy xem thêm họ viết vào thời nào và cho ai đọc.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Có thể bắt đầu từ thể loại thay vì năm sinh. Một bài cáo gắn với một việc hệ trọng của đất nước. Một truyện thơ có thể đi theo số phận một người qua nhiều năm. Hai cách viết đòi hỏi hai cách đọc khác nhau.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "nha-van-viet-nam.md": {
+      "before": "63f3f4ae192def77b92eb292331b014f44fbfc5a46acc0ffae93a90e242a7b86",
+      "report": "dot-30/06-tac-gia/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "cac7e4d68f65e11d0ad27dbb38f7268c49eb5a1d1d9966319928ddd9f2d94aa6",
+      "delta": [
+        [
+          20,
+          1,
+          [
+            "Nếu chỉ nhớ tên _Người lái đò Sông Đà_, bạn có thể tra ra Nguyễn Tuân ở phần văn học sau năm 1945. Nhưng nếu tìm _Chữ người tử tù_, bạn sẽ phải trở lại giai đoạn trước đó. Cả hai đều là tác phẩm của một người.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Mỗi dòng trong bảng ghép một tác giả với một tác phẩm tiêu biểu. Cột thời kỳ giúp bạn đặt tác phẩm ấy vào lịch sử văn học, không giới hạn toàn bộ sự nghiệp của tác giả trong một giai đoạn.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "nhap-mon-kinh-dien.md": {
+      "before": "0f7d9396e2a66bcf8471ab8e2bcd6c9899cd594ea78b5476955876cbfb867b2b",
+      "report": "dot-30/06-tac-gia/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "866d75f2a80b72647e80f45ebe387f34c89f0481694d291b95b438a921b2ef00",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: Nên đọc tác phẩm kinh điển nào trước?\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "## Có cần bắt đầu từ một cuốn tiểu thuyết dài?\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Nếu thích một câu chuyện có thể kể lại trong vài câu nhưng còn khiến bạn nghĩ ngợi nhiều ngày, hãy thử _Trại súc vật_ của George Orwell. Nếu muốn theo dõi tình bạn giữa hai người lao động tha hương, bạn có thể chọn _Của chuột và người_ của John Steinbeck.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Còn nếu bạn thích một mối quan hệ được kể qua nhiều lớp ký ức và nhiều giọng kể, _Đồi gió hú_ của Emily Brontë có thể hợp hơn, dù cuốn sách đòi hỏi nhiều thời gian.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Các cuộc tranh luận về việc người trẻ có còn đọc nổi _Đồi gió hú_ thường nhập hai câu hỏi làm một. Người đọc có theo được câu chuyện không? Và họ có muốn dành nhiều buổi tối cho những con người trong câu chuyện ấy không?\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Một người đọc hết cuốn sách có thể không yêu nó. Một người tạm gác sách sau vài chương cũng có thể quay lại vào một lúc khác. Số trang đã đọc chưa đủ để đánh giá năng lực hay thị hiếu của cả một thế hệ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, đề mục, thân bài"
+    },
+    "tu-luc-van-doan.md": {
+      "before": "2539da95ebc1b682b63ca70871633eae2c0f04a43105b8a5ea6ce700b42ab617",
+      "report": "dot-30/06-tac-gia/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "a354493153e750ab4bdfe37fc4da29721a5fd3f18c60ee0e97b4c57e42a81d01",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: Tự Lực văn đoàn gồm những ai?\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Theo di cảo Đời làm báo của Nhất Linh, Tự Lực văn đoàn gồm Nhất Linh, Khái Hưng, Hoàng Đạo, Thạch Lam, Thế Lữ, Tú Mỡ và Xuân Diệu. Vì sao một số danh sách còn có Trần Tiêu?_\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Khi tra cứu, cần xem tài liệu đang kể tên thành viên của văn đoàn hay những người có bài đăng trên báo. Hai danh sách có thể giao nhau nhưng không trùng khít. Trường hợp Trần Tiêu là một lý do để ghi rõ mình đang theo nguồn nào.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, thân bài"
+    },
+    "yeu-van-hoc-nga.md": {
+      "before": "2504ff9c5613bb35269bc671a383ae62a1425bed30d995735214bdd1a840bcae",
+      "report": "dot-30/06-tac-gia/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "48c471adddc1aed0c2c4a155d2900a064cfe7bea0df1f1e28cbf4cd2ba4a5621",
+      "delta": [
+        [
+          3,
+          1,
+          [
+            "title: Đọc văn học Nga nên bắt đầu từ đâu?\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Nếu chỉ có một buổi tối, bạn có thể bắt đầu với _Người đàn bà có con chó nhỏ_ của Anton Chekhov. Khi đọc, thử để ý điều nhân vật tin rằng mình sẽ quên và điều cứ trở lại trong trí nhớ.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Còn với _Chiến tranh và hòa bình_ của Lev Tolstoy hay _Anh em nhà Karamazov_ của Fyodor Dostoevsky, nhiều người vẫn hẹn đến một ngày thật rảnh mới bắt đầu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, thân bài"
+    },
+    "tac-gia-tac-pham-nguoi-doc.md": {
+      "before": "635170e174f929cb2300624e552d87393c25e00939b8e26548dca02332982c26",
+      "report": "dot-30/07-ly-luan/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "00cc8743013c323b1b1e57e5bdf780ba8876c4f1ddaa32dc092eff27921ba48b",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Trong _Lão Hạc_, Nam Cao chọn để ông giáo kể chuyện. Lúc nghe Binh Tư nói lão Hạc xin bả chó, ông giáo thoáng thất vọng về người hàng xóm. Người đọc biết chuyện qua ông nên cũng có thể lầm như ông.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Đến cuối truyện, ta phải nghĩ lại về gói bả chó. Chi tiết đã có từ trước, nhưng ý nghĩa của nó thay đổi khi ta biết thêm điều ông giáo chưa biết lúc nghe Binh Tư kể.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Ở đây có ba việc khác nhau. Nhà văn chọn cách kể, tác phẩm cho ta biết từng sự việc theo một trật tự, còn người đọc nối những điều đã biết và có lúc phải sửa lại phán đoán của mình.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "than-phan-phu-nu.md": {
+      "before": "f222e6565443a75ccf85ed5312d2424670092cd587ba4cef981125de4b6647cf",
+      "report": "dot-30/07-ly-luan/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "0bab5e1d72861eaed3559afcb6c656e25e9d6fe6c48675ec53775f82cf1cbdb7",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "## Vũ Nương và Thúy Kiều có thể tự quyết điều gì?\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Vũ Nương có thể kể lại những năm tháng chồng đi lính, nhưng nàng không biết đứa con đã nói điều gì khiến Trương Sinh nghi ngờ. Người đọc phải đợi đến khi chiếc bóng hiện lên trên vách lần nữa mới thấy vì sao lời phân trần của nàng không thể gỡ mối oan.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Thúy Kiều lại biết khá rõ điều gì đang đe dọa cha và em. Nàng tìm cách cứu gia đình, nhưng ngay sau quyết định bán mình, nàng trở thành người bị xem xét và định giá.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Nếu chỉ gọi cả hai là những người phụ nữ bất hạnh, ta bỏ qua một khác biệt. Vũ Nương không được biết căn cứ của lời buộc tội. Kiều hiểu tình thế mà vẫn có quá ít đường để chọn.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "tiep-nhan-van-hoc.md": {
+      "before": "934615c5d8ebe3013dfbb57c66e0f340ebe612b15b5e383d1d86997b64a1e10b",
+      "report": "dot-30/07-ly-luan/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "a26e8387dbd8da8b92a70cd19ba582d0129599eb548cdd9da7a1c28d5084f21c",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "_Tôi thương Kiều_ nói lên một cảm xúc. _Kiều phải quyết định việc cả đời mình trong khi người khác đang mặc cả giá mua nàng_ chỉ ra điều trong cảnh ấy khiến người đọc xót xa.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Thử trở lại đoạn Mã Giám Sinh mua Kiều. Ai là người xem xét, ai trả giá, ai bị yêu cầu đánh đàn và làm thơ? Trả lời từng câu, ta sẽ thấy vì sao chữ _chọn_ trở nên khó dùng khi nói về quyết định của Kiều.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tu-dien-van-chuong.md": {
+      "before": "d609da5ccb364801063f9c42aca0b2b48e431c8fef4d7cc54e961b9af5a517be",
+      "report": "dot-30/07-ly-luan/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "897d4a42e446961177c725416c99f892ffe88867f20fc599581c81c5671b6245",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "## Tra theo thể loại, người kể hay cách sắp xếp câu chuyện?\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Nếu muốn phân biệt tản văn với tùy bút, hãy tìm nhóm thể ký và văn xuôi trữ tình. Nếu muốn biết vì sao nhân vật đã rời căn phòng mà ta vẫn theo được suy nghĩ của người ở lại, hãy tìm mục điểm nhìn trần thuật.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Với một truyện bắt đầu từ đám tang rồi kể ngược về tuổi thơ của người đã mất, hãy tra thêm mục thời gian trần thuật. Khi ấy, câu hỏi là vì sao tác giả kể việc xảy ra sau trước khi kể việc xảy ra trước.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "van-hoc-nhan-hoc.md": {
+      "before": "b5d6fba1d917404235cf9ef431a535bf5f8deafd9cf95cc3f8e358765aa6c82a",
+      "report": "dot-30/07-ly-luan/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "c3b4d1c62e4799891d52a13f326d37bfb6a14a013031d8681aeeb394d177ebe5",
+      "delta": [
+        [
+          20,
+          1,
+          [
+            "Trong _Chí Phèo_, ta gặp một người vừa đi vừa chửi. Sau trận ốm, cũng con người ấy nằm nghe tiếng người đi chợ, tiếng mái chèo và tiếng chim. Vì sao những âm thanh vẫn có hằng ngày bỗng khiến Chí nhận ra mình đã già?\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Lúc đầu, Chí muốn có người đáp lại, dù chỉ để cãi nhau. Về sau, nghe chuyện mua bán của những người đi chợ, Chí nhớ đến ước mơ có một gia đình. Cái mong muốn được sống cùng người khác hiện ra theo hai cách rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Khi tìm hiểu hình tượng con người, có thể bắt đầu từ một thay đổi nhỏ như thế. Nhân vật được nhìn từ bên ngoài hay được nghe từ bên trong? Họ có thể nói ra điều mình muốn hay người đọc phải nhận ra qua một hành động?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "van-hoc-van-hoa.md": {
+      "before": "45a3117e838e27663ed00b4e95eb585a6b63e83a03adaaed0df37d72ff35cce4",
+      "report": "dot-30/07-ly-luan/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "322b5bb0454e113cd9f06232568a68485b3023971cf3db353de24752cb2d9266",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "## Một lời mời ăn cơm cho biết gì về nếp nhà?\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Giả sử một truyện ngắn kể rằng đứa cháu đã so đũa xong mà vẫn ngồi yên. Đến khi bà từ ngoài vườn vào, nó mới cất tiếng mời cơm. Người kể không giảng giải về phép tắc, nhưng ta vẫn nhận ra trong nhà này ai là người được đợi.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Bây giờ, nếu có một hôm đứa cháu ăn trước, điều gì đã xảy ra? Nó sắp muộn học, đang giận bà hay đã quen với giờ giấc mới? Một nếp sinh hoạt trở nên đáng chú ý trong truyện khi có người làm khác đi.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Từ một bữa cơm, ta có thể hiểu thêm quan hệ giữa các nhân vật. Muốn nói rộng hơn về phong tục của một vùng hay một thời, cần đối chiếu thêm những gia đình khác, những tác phẩm khác và tư liệu về đời sống khi ấy.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "van-su-triet-bat-phan.md": {
+      "before": "2c5cc1f731106e37ccd54a022e35dfdaaf6feaf0e5301a0be046e95fbd5daf27",
+      "report": "dot-30/07-ly-luan/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "4afe8a6b71530ff99883cc7e7234e44e3573bd7ab443a38476a5f04683e552ff",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "## Đọc Bình Ngô đại cáo từ văn, sử và triết\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Trong _Bình Ngô đại cáo_, Nguyễn Trãi nhắc đến những triều đại và những trận đánh. Nếu chỉ chép lại tên đất, tên người và diễn biến các trận đánh, ta giữ được một phần sử liệu nhưng đánh mất cách bài cáo thuyết phục người nghe.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Tư tưởng nhân nghĩa gắn với việc làm cho dân được yên cho ta biết người viết dựa vào đâu để phân định chính nghĩa. Những câu văn đối nhau lại đặt các triều đại của Đại Việt và phương Bắc vào thế song song.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Cũng trong một đoạn văn, ta có thể hỏi ba câu. Tác giả nhắc lại việc gì? Ông dùng lẽ nào để đánh giá việc ấy? Cách đặt câu khiến lập luận có sức nặng ra sao? Đó là một cách hiểu _văn sử triết bất phân_.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "vi-nghe-thuat.md": {
+      "before": "fb4b40d4f04c9a007e51c8a6022967ac1b2611658c37cf6f1f5c374c025104b2",
+      "report": "dot-30/07-ly-luan/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "e2ffd95be356e0384c0222494a41d61d91378da11588f9a0faa1262ac05aa53e",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Thử đọc liền những câu hỏi trong bài thơ, rồi kể lại bằng văn xuôi những gì người nói nghe được. Bản kể còn giữ được tiếng lá, nhưng cái ngập ngừng của một người hỏi mãi mà chưa nghe đáp lại rất dễ mất đi.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Từ đó, ta có thể bàn về giá trị riêng của nhịp thơ. Còn muốn kết luận Lưu Trọng Lư đứng về phía nào trong một cuộc tranh luận, ta cần đọc cả những điều ông trực tiếp phát biểu. Một cách đọc bài thơ chưa đủ để xác định lập trường của nhà thơ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "vi-nhan-sinh.md": {
+      "before": "5abdbc651482de58b44b3d1fcc47bfe18d467fb85f80f87303e3dc0ad776ea24",
+      "report": "dot-30/07-ly-luan/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "6b2eb423aad3f01dbacc36617dcc213156e9caa6d0c3703aa02507939c84c2f2",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Hãy thử để người mua chó kể lại vụ mua bán. Người ấy có thể cho ta biết con chó bị bắt ra sao và giá bao nhiêu. Nhưng liệu người ấy có nghe được lời lão Hạc tự trách mình đã đánh lừa một con chó?\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Chính vì lão tìm đến ông giáo sau cuộc mua bán, ta mới được nghe một người nghèo kể về việc mình làm như một lỗi lầm. Ở đây, chọn người kể cũng là chọn xem nỗi khổ nào của con người có cơ hội được nói ra.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "van-hoc-can-dai.md": {
+      "before": "60a541cb1dc48b0ba8b8755eab9d9f519afecc752a74923a9e3c1613b8b4ae13",
+      "report": "dot-30/08-lich-su/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "4eab9253f7a1ecd62d45529735c25e50f7c7a64e2307a809e04553f77cbd4a29",
+      "delta": [
+        [
+          16,
+          1,
+          [
+            "_Bài viết khảo sát văn học cận đại Việt Nam từ nửa sau thế kỷ XIX đến năm 1945, chú ý sự thay đổi của chữ viết, báo chí và nghề viết văn. Mốc kết thúc có thể khác tùy cách phân kỳ._\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "## Vì sao Thơ mới xuất hiện cả trong phần văn học hiện đại?\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Khi khảo sát sự chuyển tiếp từ xã hội nhà nho sang đời sống báo chí và xuất bản, ta có thể theo dõi quá trình ấy đến năm 1945. Khi khảo sát sự đổi mới của thơ Việt Nam, ta lại có thể xem Thơ mới là một thành tựu của văn học hiện đại.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Hai cách gọi không làm thay đổi năm ra đời của một bài thơ. Chúng cho biết người viết lịch sử văn học đang chú ý đến điều gì. Ở đây, hãy thử theo chân một tác giả từ lúc viết xong bài đến lúc nhận được thư bạn đọc.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "van-hoc-co-dai.md": {
+      "before": "8c08239061b702618dbfee38c41842f8e3a2c93bcb50398bd76a070ce356ee8c",
+      "report": "dot-30/08-lich-su/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "c006e1f5d3c6760905a2d93c7cbb86fa8d9f93a2c054ba4c7e6350fdefdeb000",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "## Có thể biết một truyền thuyết ra đời từ bao giờ?\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Truyện Thánh Gióng đặt câu chuyện vào đời Hùng Vương. Mốc ấy trả lời câu hỏi chuyện được kể là xảy ra khi nào. Nó chưa cho ta biết người đầu tiên kể chuyện sống vào thời nào.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Giữa lần kể đầu tiên và bản chép còn lại có thể có nhiều đời người. Ở mỗi nơi, người kể có thể gắn đường đi của Gióng với một dấu chân, một ao làng hay một bụi tre mà người nghe vẫn nhìn thấy.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Bởi vậy, khi đọc một bản kể, cần tách thời gian trong truyện khỏi thời điểm ghi chép. Nếu gặp hai dị bản khác nhau, hãy xem chúng được ghi ở đâu và trong hoàn cảnh nào trước khi chọn một bản làm căn cứ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "van-hoc-hien-dai.md": {
+      "before": "d4f2dc9e69cb1671135e4fd38d48f29eeeb23618548a3ce335c7dea957c0c068",
+      "report": "dot-30/08-lich-su/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "35ff26b00b0156fb9fe2cbdc06573dfc72f16f33752b17a1654125d9619e9eec",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "## Văn học hiện đại Việt Nam thay đổi thế nào trước và sau 1945?\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Trước năm 1945, độc giả có thể gặp làng quê trong những câu thơ Nguyễn Bính và trong truyện ngắn Nam Cao. Một người nghe ra lời trách móc kín đáo của đôi trai gái. Người khác lại chú ý đến chuyện một người nông dân phải bán con chó mình nuôi.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Sau năm 1945, chiến tranh rồi đời sống thời bình đặt ra những câu hỏi khác cho người viết. Để theo dõi sự chuyển biến ấy, hãy để ý ai được kể chuyện, họ nói thay cho những ai và có điều gì chỉ đến nhiều năm sau họ mới kể lại.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "van-hoc-khang-chien.md": {
+      "before": "54b30d492b888aeec2c4f0117caab82ee41a71ddc924ce86ec35b19559e6d839",
+      "report": "dot-30/08-lich-su/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "606e222ffefe75f19a8fc77ee56a0ff429e9dc0b6748cc404a309a5dd73c452b",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Hình tượng người lính và người ở lại trong văn học kháng chiến chống Mỹ từ 1954 đến 1975 có gì khác với những hồi ức viết sau chiến tranh?\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "## Người lính hiện lên qua lời kể của ai?\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Trong _Bài thơ về tiểu đội xe không kính_ của Phạm Tiến Duật, người ngồi sau tay lái kể chuyện gió, bụi và những trận mưa tạt vào buồng lái. Từ chiếc kính không còn nữa, ta hình dung ra cả tư thế của người lái xe.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Nếu người kể đang ở nhà chờ tin, trận mưa trên đường có thể chỉ hiện ra qua một dòng thư. So sánh hai điểm nhìn, ta nhận ra điều người lính có thể nói đùa với đồng đội đôi khi lại là điều khiến người ở nhà mất ngủ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, đề mục, thân bài"
+    },
+    "van-hoc-lich-su.md": {
+      "before": "b139e602c4d5bc79d619fae95c3a777be72c43f3f9eab7c83bd71b7d597abb48",
+      "report": "dot-30/08-lich-su/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "aa6023be642c4b5acdf48e72e997e6d9d8bc215d09cd7b1456ed74f934ce1070",
+      "delta": [
+        [
+          19,
+          1,
+          [
+            "## Chi tiết nào trong truyện lịch sử có thể dùng làm sử liệu?\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Giả sử một cuốn tiểu thuyết kể chuyện vị tướng nhận lệnh rút quân lúc nửa đêm. Ông đọc lệnh hai lần, gấp tờ giấy lại rồi mới gọi người lính đang chờ ngoài cửa.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Bản chép sử có thể xác nhận cuộc rút quân nhưng không ghi giờ nhận lệnh. Một bức thư có thể giúp xác định giờ ấy mà vẫn không cho biết vị tướng đã đọc tờ lệnh mấy lần.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Khi phân tích sự do dự của nhân vật, ta có thể dẫn chi tiết đọc lại tờ lệnh trong tiểu thuyết. Khi viết về quyết định của vị tướng ngoài đời, ta cần tìm chứng cứ khác. Việc một chi tiết rất hợp tình chưa cho biết nó đã xảy ra.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "van-hoc-phan-chien.md": {
+      "before": "1405c9d48e6f690c321a63009fa79140054505f912e76b85607a9857fa5abd99",
+      "report": "dot-30/08-lich-su/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "84224f048dfbb52ba202780c876756a77c4daae3d851c69ee3de15e5c65af2bb",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "## Một truyện viết sau chiến tranh có nhất thiết là truyện phản chiến?\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Hãy thử đặt hai mốc bên cạnh một truyện về người lính trở về. Một mốc là ngày nhân vật bước xuống sân ga. Mốc kia là năm nhà văn hoàn thành tác phẩm. Có khi hai thời điểm ấy cách nhau hàng chục năm.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Cả hai mốc vẫn chưa cho ta biết tác phẩm nhìn cuộc chiến ra sao. Một truyện có thể kể rất kỹ nỗi đau của người trở về mà vẫn khẳng định quyết định ra đi chiến đấu của anh. Muốn gọi tác phẩm là phản chiến, cần chỉ ra nó phản đối điều gì và bằng cách nào.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "van-hoc-trung-dai.md": {
+      "before": "12885fa912d1a6dc8d8ae1b218396b9be4d5da5ad73b2d6995f43e1447ab8aac",
+      "report": "dot-30/08-lich-su/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "8046abca98df95a10504250e4e22b05713864e88206b830cb3d2e08991892a4d",
+      "delta": [
+        [
+          20,
+          1,
+          [
+            "_Bình Ngô đại cáo_ được Nguyễn Trãi viết bằng chữ Hán. _Truyện Kiều_ được Nguyễn Du viết bằng chữ Nôm theo thể lục bát. Khi đọc cả hai bằng chữ Quốc ngữ hôm nay, ta rất dễ bỏ qua một khác biệt. Bản tiếng Việt của bài cáo là bản dịch, còn bản Kiều phiên từ chữ Nôm vẫn là lời thơ tiếng Việt.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "van-nhan-giai-pham.md": {
+      "before": "7cd42772c65cef82f4f250a2af353231ec28cbbf865f6bd799cea4a66c3bb8d7",
+      "report": "dot-30/08-lich-su/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "49f393c69363f831c399caf3491c811cad8523a184686de3a250fb074af121ac",
+      "delta": [
+        [
+          18,
+          1,
+          [
+            "## Nhân Văn và Giai Phẩm là một hay hai ấn phẩm?\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Khi tra một bài viết năm 1956, hãy ghi cả tên ấn phẩm, số báo hoặc tên tập và ngày phát hành nếu có. Chỉ ghi _đăng trên Nhân Văn Giai Phẩm_ sẽ khiến người đọc không biết phải tìm trong tập sách hay số báo nào.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Cũng cần phân biệt bài viết được công bố lúc cuộc tranh luận đang diễn ra với lời kể của người tham gia nhiều năm sau. Tư liệu thứ nhất cho biết công chúng khi đó đọc được gì. Tư liệu thứ hai có thể giúp hiểu thêm hoàn cảnh của người viết.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "xu-huong-van-hoc.md": {
+      "before": "2f905550aa3e546cf7a583d9e99b2800aeb95e5f05573643df3bf52fdcf56f13",
+      "report": "dot-30/08-lich-su/bao-cao.xlsx",
+      "evidence": "after-file",
+      "state": "qa-required",
+      "after": "93922e37ae7df38570a0732be1f5fc3dfcafc478d7ee221c86a8d53f77bbebb3",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "## Đọc bảng các thời kỳ văn học Việt Nam như thế nào?\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Nếu đang tra _Truyện Kiều_, hãy tìm giai đoạn văn học trung đại và mục truyện thơ Nôm. Nếu muốn biết vì sao một tác phẩm viết bằng chữ Nôm vẫn được nhiều người thuộc lòng, hãy theo dõi thêm con đường tác phẩm đến với công chúng qua lời kể và tiếng ngâm.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Một tác phẩm có thể vừa được chép lại vừa được truyền miệng. Vì thế, khi chuyển từ phần văn học dân gian sang phần văn học viết, ta đang đổi đối tượng khảo sát chứ không đi qua một năm mà từ đó người ta thôi kể chuyện.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    }
+  }
+}

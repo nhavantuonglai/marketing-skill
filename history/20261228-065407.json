@@ -1,0 +1,494 @@
+{
+  "session_id": "20261228-065407",
+  "kind": "recovered",
+  "round": 13,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 13",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "ban-sac-tan-phai.md": {
+      "before": "45de4307c4300a2b357519cbdfda3543667c8eb8ec53ac8def085b8dacba33c1",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Đứt gãy ký ức và xói mòn bản sắc địa phương",
+        "Vùng sửa": 1
+      },
+      "after": "20e77db685b0cf9fd9c5eb0910b662e3d8f9da14f7b1cb36c012406d58778abd",
+      "delta": [
+        [
+          304,
+          1,
+          [
+            "Nguyễn Văn Huyên sinh năm 1905, mất năm 1975. Khi đọc những công trình [nghiên cứu văn hóa](https://nhavan.vn/bai-viet/nguoi-gia-tram-lang) của ông về đời sống làng xã, ta có thể đặt câu hỏi cho hiện tại. Những sinh hoạt được ghi chép khi ấy còn diễn ra ở đâu, ai thực hành và có điều gì đã thay đổi? Một bản ghi chép giúp người đọc biết đến một phong tục. Việc có tiếp tục phong tục ấy và thực hành theo cách nào còn tùy vào lựa chọn của cộng đồng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "dam-ma-voi-vang.md": {
+      "before": "adf00a59aad7b20d06b70a6a368f5c5a039fb4c4988ce10db5cae8c6504fc345",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Công nghiệp hóa tang ma và sự phai nhạt bản sắc truyền thống",
+        "Vùng sửa": 1
+      },
+      "after": "7d6deeca67b48a973f24026560bce385b6118f24d5313472371f7bf6ae9bad10",
+      "delta": [
+        [
+          64,
+          1,
+          [
+            "Ở những nơi bà con lối xóm cùng lo tang lễ, [mối quan hệ](https://nhavan.vn/bai-viet/tinh-ban-tri-tue) cộng đồng hiện ra qua từng việc nhỏ. Người đến thắp nén nhang, người nấu cơm, người thay gia chủ tiếp khách. Cách góp sức tùy theo phong tục địa phương và hoàn cảnh của từng gia đình.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "di-san-diaspora.md": {
+      "before": "16ee67cfa4fd03358d1644fd1bfbaa880d0c61b3dbc65e2cc42772d3a9874792",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Di sản văn hóa của cộng đồng Do Thái xa xứ",
+        "Vùng sửa": 1
+      },
+      "after": "a9a52c23a5652679d73c023199d99c0c91d4f95643ae03f0eea91292a5165a2d",
+      "delta": [
+        [
+          246,
+          1,
+          [
+            "Nhiều nhà sản xuất và chủ hãng phim người Do Thái góp phần định hình Hollywood trong những thập niên đầu thế kỷ XX. Họ có những hành trình di cư khác nhau. Louis B. Mayer lớn lên ở Canada trước khi sang Mỹ. Ông đi từ công việc kinh doanh rạp chiếu bóng đến điều hành hãng phim.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "dut-gay-the-he.md": {
+      "before": "78ac7ff8beee10b74d545ec7e01e6b3145782208170b9806659ef036adaf392f",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Đứt gãy truyền nghề và tri thức bản địa",
+        "Vùng sửa": 2
+      },
+      "after": "4c6804f2efb76c8a6f8fe7a59e9c31bd5f033ebcc1a55868218d62b99c887049",
+      "delta": [
+        [
+          52,
+          1,
+          [
+            "Một điểm khởi đầu để tìm hiểu đời sống của người Việt là công trình _Văn minh Việt Nam_ của Nguyễn Văn Huyên. Trong phạm vi bài viết này, để xem tri thức được truyền từ thế hệ trước sang thế hệ sau như thế nào, ta tạm chia tri thức bản địa thành hai tầng có quan hệ chặt chẽ với nhau.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Trong văn chương truyền khẩu, cùng một câu chuyện có thể được kể theo nhiều cách. Người kể thay đổi lời thoại, lược một chi tiết hoặc kể kỹ hơn khi thấy người nghe thích thú. Muốn tìm hiểu vì sao có các dị bản, cần biết cả người kể, người nghe và hoàn cảnh của từng lần kể.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "lich-su-chu-cai.md": {
+      "before": "c5d936a817e7d994ad7ced4834ce560fa8ce0b40980675e9ba76beea0d16faf7",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Vì sao chữ hoa và chữ thường khác nhau về hình dạng?",
+        "Vùng sửa": 2
+      },
+      "after": "39a4d7f2510aa7b336a4f97729e3a52192ab44e132ea38039d8f3250417c13f1",
+      "delta": [
+        [
+          160,
+          1,
+          [
+            "Tại Mainz vào giữa thế kỷ XV, Johannes Gutenberg phát triển kỹ thuật in bằng chữ rời kim loại ở châu Âu. Trước đó, tại Trung Quốc, Tất Thăng đã dùng chữ rời bằng đất nung từ thế kỷ XI. Điểm quan trọng đối với lịch sử chữ cái là người thợ có thể dùng lại cùng một bộ chữ để sắp nhiều trang khác nhau.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Kỹ thuật ấy giúp các bản in từ cùng một khuôn có hình chữ nhất quán hơn. Nhưng hình dáng chữ vẫn tiếp tục thay đổi khi thợ khắc tạo mẫu mới, thợ đúc làm bộ chữ khác và nhà in chọn kiểu chữ phù hợp với người đọc.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "luat-phap-do-thai.md": {
+      "before": "7de93032616392e1972966566a7e2f46701c3a65900febca4644f8780b71c4cf",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Talmud và kiến trúc luật pháp của người Do Thái",
+        "Vùng sửa": 2
+      },
+      "after": "738eb28036780a223ae83b45d42d2730deab0e9b4bedbe5fe1730bb2153d072d",
+      "delta": [
+        [
+          195,
+          1,
+          [
+            "Trong phần dẫn nhập chương 10 của thiên _Sanhedrin_ thuộc bản chú giải _Mishnah_, Maimonides bàn về cách đọc những lời khó hiểu của các bậc hiền triết. Ông phê phán cả việc buộc mọi lời kể phải đúng theo nghĩa đen lẫn việc lấy chính cách đọc ấy làm lý do để bác bỏ chúng. Có những đoạn cần được hiểu như ngụ ngôn hoặc ẩn dụ.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "Bên cạnh những lời giải đáp cho từng câu hỏi pháp lý, còn có những công trình sắp xếp luật theo chủ đề. Một ví dụ là _Mishneh Torah_ của Maimonides. Bộ sách viết bằng tiếng Hebrew gồm 14 quyển, từ những nguyên tắc nền tảng đến các quy định về nghi lễ và xét xử.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "nghi-le-cong-dong.md": {
+      "before": "a2b159c3a5743d7c49e2b3c1fa8ea1d39d0f98722f3ee08765cdecdbb7c3dfd7",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nghi lễ truyền thống bị sân khấu hóa như thế nào?",
+        "Vùng sửa": 1
+      },
+      "after": "032f135d1e4fe524cb329c0ff902abc5f24c7daac61678d9105dbc59b00af65c",
+      "delta": [
+        [
+          72,
+          1,
+          [
+            "Nhìn từ góc độ [nghiên cứu văn hóa](https://nhavan.vn/bai-viet/nguoi-gia-tram-lang) dân gian, có thể tìm hiểu mức độ gắn kết của một làng qua cách dân làng tổ chức lễ hội. Ai được bàn việc chung, ai giữ vai trò chủ lễ và ai đảm nhận phần chuẩn bị? Nhiều người cùng tham gia chưa có nghĩa là mọi ranh giới về tuổi tác, giới tính và vị thế đều tạm thời biến mất.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "nobel-toi-te.md": {
+      "before": "e9a33cf45e66de6a2e1ded697a14e492f4d05c283855c26fa3b8899becc9d980",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Những giải Nobel gây tranh cãi trong lịch sử",
+        "Vùng sửa": 6
+      },
+      "after": "dffc72f67cca8b90cf4ecbdbcb3fca63b5ad101a6d56abd20a1f4ca24b5ddf92",
+      "delta": [
+        [
+          131,
+          1,
+          [
+            "Trường hợp Nobel Y Sinh năm 1962 đặt ra hai câu hỏi khác nhau. Giải thưởng ghi nhận ai và các bài báo khoa học trước đó đã ghi nhận đóng góp của từng nhóm nghiên cứu như thế nào?\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "Nobel Y Sinh năm 1962 được trao chung cho Francis Crick, James Watson và Maurice Wilkins. Đó là danh sách những người nhận giải, không phải danh sách đầy đủ những người đã góp phần xác định cấu trúc ADN.\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Tại Đại học King ở London, Rosalind Franklin và nghiên cứu sinh Raymond Gosling đã thu được bức ảnh nhiễu xạ tia X của ADN thường gọi là _Ảnh 51_. Theo tư liệu của trường, Maurice Wilkins đã cho James Watson xem bức ảnh này.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "Trên số báo _Nature_ ngày 25 tháng 4 năm 1953, bài đề xuất mô hình của Watson và Crick được đăng cùng các bài của nhóm Wilkins và của Franklin cùng Gosling. Đọc các bài cạnh nhau giúp thấy mối liên hệ giữa mô hình và dữ liệu thực nghiệm.\r\n"
+          ]
+        ],
+        [
+          147,
+          3,
+          [
+            "Ở cuối bài, Watson và Crick có nhắc đến các kết quả và ý tưởng chưa công bố của Wilkins, Franklin và cộng sự. Điều còn đáng bàn là lời ghi nhận ngắn ấy cho người đọc biết đến đâu về vai trò cụ thể của từng người.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Khi đọc hồi ký của Watson, cần phân biệt ấn tượng của người kể về một đồng nghiệp với đánh giá chuyên môn đối với công trình của người ấy. Bài báo do Franklin và Gosling đứng tên cho phép người đọc đối chiếu trực tiếp hai cách nhìn.\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "### Công lao của Rosalind Franklin trong lịch sử nghiên cứu ADN\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Franklin qua đời năm 1958, bốn năm trước khi giải được trao. Chỉ từ danh sách người nhận giải năm 1962, ta không thể kết luận hội đồng sẽ lựa chọn ai nếu bà còn sống.\r\n"
+          ]
+        ],
+        [
+          159,
+          3,
+          [
+            "Để tìm hiểu vai trò của giới tính trong cách giới khoa học ghi nhận công lao, có thể bắt đầu từ những việc có thể kiểm tra được. Ai được tiếp cận dữ liệu, ai được đứng tên bài báo và đóng góp của mỗi người được kể lại ra sao trong những năm sau đó?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "phuc-hung-lang-quen.md": {
+      "before": "feadda44a0bfabdf3a7d1456e3f487379d4e15fc32cc5fe4ac325610b4d199d2",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phục Hưng Bắc Âu bị lãng quên nhưng quan trọng thế nào?",
+        "Vùng sửa": 1
+      },
+      "after": "6c2141c5e24e5403e6ccc1145d604d5a503129bde340cf35447ca375513e7c53",
+      "delta": [
+        [
+          34,
+          1,
+          [
+            "Việc dịch chuyển điểm nhìn từ Nam lên Bắc không chỉ giúp chúng ta khôi phục lại tính toàn vẹn của lịch sử, mà còn mở ra cơ hội để đánh giá lại những di sản khoa học, [tôn giáo](https://nhavan.vn/bai-viet/nguoi-tre-truong-thanh) và nghệ thuật đã trực tiếp định hình nên thế giới hiện đại, từ thuyết nhật tâm của Nicolaus Copernicus (1473 – 1543) cho đến kỹ thuật in ấn của Johannes Gutenberg và phong trào Cải cách Tin Lành do Martin Luther (1483 – 1546) khởi xướng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tham-hoa-nobel.md": {
+      "before": "ee624bcddffc8458169c1b5032d8481723e2599c62501e7fde9c7b519b2038fa",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Những giải Nobel hòa bình tệ nhất từng được trao",
+        "Vùng sửa": 7
+      },
+      "after": "09a80afeba6ed457599e297ad3b5c35a890416aadebbb0ddda1345f5601c60ab",
+      "delta": [
+        [
+          83,
+          1,
+          [
+            "Năm 1973, Ủy ban Nobel Na Uy quyết định trao chung giải Nobel Hòa bình cho Henry Kissinger và Lê Đức Thọ vì đã cùng đàm phán về việc ngừng bắn ở Việt Nam. Hiệp định Paris được ký ngày 27 tháng 1 năm ấy.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "Trong bài phát biểu tại lễ trao giải, đại diện ủy ban nói rõ họ biết hòa bình chưa đến với Việt Nam. Điều ủy ban muốn ghi nhận là bước tiến trong đàm phán giữa hai bên từng đối đầu trên chiến trường.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Chính cách lựa chọn thời điểm ấy đặt ra một câu hỏi. Nên trao giải ngay để khích lệ việc thi hành thỏa thuận hay chờ đến khi có thể đánh giá kết quả của nó?\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Hiệp định tạo điều kiện để Mỹ rút quân và tù binh Mỹ trở về nước. Nhưng giao tranh vẫn tiếp diễn tại miền Nam Việt Nam. Đó là khoảng cách giữa kết quả ngoại giao và những gì người dân trải qua sau ngày ký.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Hai người có tên trong quyết định trao giải đã trả lời khác nhau. Lê Đức Thọ từ chối nhận giải. Theo hồ sơ Nobel, ông cho rằng phía bên kia đã vi phạm thỏa thuận ngừng bắn.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Kissinger nhận giải nhưng không có mặt tại buổi lễ ở Oslo. Đại sứ Mỹ tại Na Uy Thomas R. Byrne thay mặt ông đọc lời phát biểu ngày 10 tháng 12 năm 1973.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Việc một người từ chối còn người kia cử đại diện đến dự lễ thường được nhắc lại trong các cuộc tranh luận về giải thưởng này. Để đánh giá quyết định của ủy ban, cần trở lại với điều giải thưởng ghi nhận và xem thỏa thuận đã được thực hiện ra sao.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "### Hiệp định Paris và câu hỏi về trách nhiệm sau khi trao giải\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Ngày 30 tháng 4 năm 1975, chiến tranh kết thúc tại Sài Gòn. Mốc này cách ngày ký Hiệp định Paris hơn hai năm và cách lễ trao giải ở Oslo chưa đầy một năm rưỡi.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Nếu lấy việc chấm dứt giao tranh làm tiêu chí, kết quả năm 1973 rõ ràng không đáp ứng được kỳ vọng của người dân đang sống giữa chiến tranh. Nếu lấy việc đưa các bên đến một thỏa thuận làm tiêu chí, có thể hiểu vì sao ủy ban chọn hai nhà đàm phán. Tranh luận nằm ở chỗ nên đặt nặng tiêu chí nào.\r\n"
+          ]
+        ],
+        [
+          105,
+          7,
+          [
+            "Với Kissinger, tranh luận còn liên quan đến vai trò của ông trong chính sách đối ngoại Mỹ ngoài Việt Nam. Cần theo dõi đúng thứ tự sự kiện. Cuộc đảo chính lật đổ chính phủ Salvador Allende ở Chile diễn ra ngày 11 tháng 9 năm 1973, trước lễ trao giải ở Oslo vào tháng 12 cùng năm.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Một vấn đề khác là liệu ủy ban có thể thu hồi giải sau khi tình hình thay đổi hay không. Theo phần giải đáp chính thức của tổ chức Nobel, giải đã trao không thể bị thu hồi.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Quy định này giải thích vì sao hồ sơ Nobel vẫn ghi tên cả hai người, kèm chú thích Lê Đức Thọ từ chối nhận giải. Nó không cho biết từng thành viên ủy ban đánh giá thế nào về kết quả đàm phán khi nhìn lại từ năm 1975.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "tiep-nhan-cai-moi.md": {
+      "before": "e66b32967424d71b008636244265eacc8b85217c2041708d410dd7f5a1fee44e",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "AI và bài học tiếp nhận cái mới từ lịch sử",
+        "Vùng sửa": 1
+      },
+      "after": "4c90f1fd5effe5b3ccbc0bb029af74522a20c61a57fbb012bcc47112c2e6e868",
+      "delta": [
+        [
+          155,
+          1,
+          [
+            "Gần hai thiên niên kỷ sau cuộc cách mạng chữ viết, nhân loại bước vào cuộc dịch chuyển thứ hai ở tầng thiết chế của quyền lực tri thức: Sự chuyển đổi từ việc sao chép bản thảo bằng tay sang công nghệ in ấn cơ học. Vào giữa thế kỷ XV, khi Johannes Gutenberg hoàn thiện kỹ thuật đúc khuôn chữ kim loại có thể tháo rời, ông không chỉ phát minh ra một chiếc máy tiết kiệm sức lao động, mà đã châm ngòi cho một sự thay đổi định hình lại [toàn bộ nền văn minh](https://nhavan.vn/bai-viet/nhin-tu-vu-tru) châu Âu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tri-thuc-do-thai.md": {
+      "before": "4c10d3f3b6032a749fab37b0ca47c0482a8c710287b30744875eb2c704bbb6fc",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Trí thức Do Thái và tư tưởng phương Tây",
+        "Vùng sửa": 3
+      },
+      "after": "098927edd2301ef5314614c9bbec6c06aa135ca60ee6abeb88845c98b81a3e65",
+      "delta": [
+        [
+          90,
+          1,
+          [
+            "Einstein được trao Nobel Vật lý năm 1921 vì những đóng góp cho vật lý lý thuyết, đặc biệt là việc phát hiện định luật về hiệu ứng quang điện. Ông nhận giải vào năm 1922. Năm 1933, sau khi Đức Quốc xã lên nắm quyền, ông di cư sang Mỹ. Ngoài vật lý, ông còn viết về chủ nghĩa Zion và vấn đề [hòa bình](https://nhavan.vn/bai-viet/nobel-toi-te).\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Trong lịch sử Hollywood, cần phân biệt người sáng lập một công ty với người điều hành hãng phim sau khi nhiều công ty hợp nhất. Năm 1924, Marcus Loew mua lại Louis B. Mayer Pictures. Louis B. Mayer trở thành người đứng đầu hãng Metro Goldwyn Mayer mới hình thành.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Sự nghiệp của Mayer cho thấy một con đường từ kinh doanh rạp chiếu đến sản xuất và quản lý phim. Khi tìm hiểu đóng góp của các gia đình nhập cư Do Thái đối với điện ảnh Mỹ, cần xét riêng vai trò của họ ở từng khâu này.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "ty-le-vang-dan-trang.md": {
+      "before": "3a358ff19e02046afcc3d3afdeb52f334a762346fe10fd3b49553eb155fe8b80",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tỷ lệ vàng trong dàn trang sách và chia lề",
+        "Vùng sửa": 2
+      },
+      "after": "4a50c39cd9d3a4fc91d2733ff38f2c444bf512ffd9d0c5ef5704a8e2bf696aeb",
+      "delta": [
+        [
+          56,
+          1,
+          [
+            "Để xem nghề in ở châu Âu tiếp nối cách trình bày của sách chép tay ra sao, có thể bắt đầu từ bộ _Kinh Thánh Gutenberg_. Theo Thư viện Quốc hội Mỹ, bộ sách có lẽ được in xong tại Mainz vào cuối năm 1455.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Hãy đặt một trang in bên cạnh một trang chép tay cùng thời và so sánh chiều rộng cột chữ, khoảng cách giữa hai cột và phần lề dành cho trang trí. Sự tương đồng về bố cục có thể quan sát trực tiếp trên trang sách.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Để kết luận người thợ đã chủ ý dùng tỷ lệ vàng, cần thêm bằng chứng về cách họ dựng trang. Một tỷ số gần với tỷ lệ vàng trên một bản sách đã đóng và xén mép chưa đủ xác định dụng ý ban đầu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "van-su-triet-bat-phan.md": {
+      "before": "76ae07aac0494fafeef67deaf8db113570208da4b90950503ec601ca411c24b7",
+      "report": "dot-13/kiem-chung-dot-13.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Văn sử triết bất phân là gì và ví dụ",
+        "Vùng sửa": 1
+      },
+      "after": "2c5cc1f731106e37ccd54a022e35dfdaaf6feaf0e5301a0be046e95fbd5daf27",
+      "delta": [
+        [
+          252,
+          1,
+          [
+            "Di sản của hiện tượng Văn Sử Triết bất phân không dừng lại ở thời trung đại. Trong văn học Việt Nam đương đại, ảnh hưởng của nó tiếp tục biểu hiện rõ nhất trong dòng tiểu thuyết lịch sử, đặc biệt qua những tác phẩm của Nguyễn Xuân Khánh (1933 – 2021) – tác giả của _Hồ Quý Ly_ (2000), _Mẫu Thượng Ngàn_ (2006) và _Đội gạo lên chùa_ (2011).\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    }
+  }
+}

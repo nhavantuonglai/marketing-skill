@@ -103,6 +103,13 @@ def frontmatter(lines, issue, image):
             value = scalar(raw)
             fields[key] = value
             norm = key.lower().replace("_", "").replace("-", "")
+            if norm in ('title','description','metatitle','metadescription','seotitle','seodescription'):
+                if re.search(r'''[:()"'“”‘’]''',value):
+                    issue(n, "Giá trị meta chứa dấu hai chấm, ngoặc hoặc dấu nháy")
+                if re.search(r"(?<!^)(?<! )–|–(?! )",value):
+                    issue(n, "Cần khoảng trắng quanh –")
+            if norm in ('qa','qastatus','qastate','status','workstate','sessionid','tracking','history'):
+                issue(n,'Trạng thái chỉ lưu trong history')
             if key == "pubDatetime":
                 datetime.fromisoformat(value.replace("Z", "+00:00"))
             elif key in ("metadata.noindex", "metadata.nofollow"):
@@ -111,8 +118,8 @@ def frontmatter(lines, issue, image):
             elif key == "image":
                 image(n, value)
             elif norm in ("title", "metatitle", "seotitle"):
-                if not value.strip() or len(value) >= 65:
-                    issue(n, f"Meta Title {len(value)} ký tự, cần 1–64")
+                if not value.strip() or len(value) > 46:
+                    issue(n, f"Meta Title {len(value)} ký tự, cần 1 – 46")
             elif norm in ("description", "metadescription", "seodescription"):
                 if not 150 <= len(value) <= 160:
                     issue(n, f"Meta Description {len(value)} ký tự, cần 150–160")
@@ -121,13 +128,13 @@ def frontmatter(lines, issue, image):
                 issue(n, f"{key} cần chuỗi YAML")
         except ValueError as exc:
             issue(n, f"{key}: {exc}")
-    for key in ("pubDatetime", "title"):
+    for key in ("pubDatetime", "title","description"):
         if key not in fields:
             issue(1, f"thiếu {key}")
     return fields, end + 1
 
 
-def prose(lines, start, image):
+def prose(lines, start, image, issue):
     clean, fence = [], None
     for n, line in enumerate(lines[start:], start + 1):
         if fence:
@@ -154,10 +161,25 @@ def prose(lines, start, image):
     for match in re.finditer(r"!\[([^]]*)\]\[([^]]*)\]", text):
         image(start + 1 + text.count("\n", 0, match.start()),
               refs.get((match[2] or match[1]).casefold(), ""))
+    for match in re.finditer(r'''(?i)<a\b[^>]*?\bhref\s*=\s*["']([^"']+)|<((?:https?:)?//[^>]+)>''',text):
+        target=match[1] or match[2]
+        if re.match(r'(?i)(?:https?:)?//',target) and urlsplit(target).netloc.lower()!='nhavan.vn':
+            issue(start+1+text.count('\n',0,match.start()),"Liên kết ngoài trong HTML hoặc autolink")
     text = TAG.sub(mask, text)
     text = re.sub(r"\{[^{}]*\}", mask, text)
     for n, line in enumerate(text.split("\n"), start + 1):
         line = re.sub(r"!\[[^]]*\](?:\([^)]*\)|\[[^]]*\])", " ", line)
+        if re.match(r'^\s*\[[^]]+\]:',line):
+            continue
+        targets=[refs.get((m[2] or m[1]).casefold(),'') for m in re.finditer(r'\[([^]]+)\](?:\[([^]]*)\])?(?!\()',line)]
+        targets.extend(m[1] for m in re.finditer(r'(?i)((?:https?:)?//[^\s<>)]+|www\.[^\s<>)]+)',line))
+        for target in targets:
+            if re.match(r'(?i)(?:https?:)?//|www\.',target) and urlsplit(target).netloc.lower()!='nhavan.vn':
+                if not (line.lstrip().startswith('image: ') and target.startswith('https://nhavan.org/')):
+                    issue(n,'Không chèn URL ngoài vào văn xuôi')
+        if line.startswith('image: '):
+            image(n,line[7:].strip())
+            continue
         line = LINK.sub(r"\1", line)
         line = FILE_PATH.sub(" ", URL.sub(" ", line))
         yield n, line
@@ -194,7 +216,7 @@ def inspect(path, args):
     previous = 1 if fields.get("title") else 0
     sections, body = [], []
     h2 = h3 = None
-    for n, line in prose(lines, start, image):
+    for n, line in prose(lines, start, image, issue):
         if FLAG in line:
             flags += line.count(FLAG)
             issue(n, FLAG)
@@ -238,8 +260,14 @@ def inspect(path, args):
             issue(n, "dùng … thay ...")
         if "-" in line:
             issue(n, "kiểm tra - hoặc --, dùng – trong văn xuôi")
-        if '"' in line:
-            issue(n, 'ngoặc kép trong văn xuôi, dùng _…_')
+        if re.search(r'''[()"'“”‘’]''',line):
+            issue(n, 'Không dùng ngoặc hoặc dấu nháy trong văn xuôi')
+        if re.search(r'(?<!^)(?<! )–|–(?! )| –  |  –',line):
+            issue(n,'Gạch ngang cần một khoảng trắng mỗi phía, trừ đầu câu')
+        if re.search(r'\*\*|__|(?<!\*)\*[^*\n]+\*',line):
+            issue(n,'Chỉ nhấn bằng _…_')
+        if re.search(r'\[(?:QA[- :\]]|PASS\]|BLOCKED\]|REVISE\])|(?:qa-required|qa-passed)\b',line,re.I):
+            issue(n,'Không đưa trạng thái vào bài')
         if re.search(r"(?<!\w)_[^_\n]+_[.,;:!?…]", line):
             issue(n, "đưa dấu câu vào trong _…_")
         without_centuries = re.sub(r"(?i:thế k[ỷỉ])\s+[IVXLCDM]+\b", "", line)
@@ -247,7 +275,7 @@ def inspect(path, args):
             issue(n, f"kiểm tra thuật ngữ có thông dụng: {token}", True)
     mode = args.mode
     if mode == "auto":
-        mode = "pillar-academic" if total >= 5000 else "refresh-existing"
+        mode = "refresh-existing"
     if mode == "pillar-academic":
         if total < 5000:
             issue(1, "pillar dưới 5.000 chữ; xem xét bổ sung chứng cứ", True)
@@ -278,7 +306,7 @@ def main():
     parser = argparse.ArgumentParser(
         description="Kiểm tra .md/.mdx Astro van, chỉ đọc. YAML đơn giản, không thay thế build.",
         epilog="0: không lỗi (W cần xem); 1: lỗi E; 2: đầu vào hoặc đọc tệp lỗi. "
-               "Đếm chữ thân bài, loại heading và mã. Auto chọn pillar từ 5.000 chữ.")
+               "Đếm chữ thân bài, loại heading và mã. Auto ưu tiên bài hiện có.")
     parser.add_argument("path", type=Path, nargs="+", help="Tệp hoặc thư mục (quét đệ quy)")
     parser.add_argument("--mode", choices=["pillar-academic", "refresh-existing", "auto"], default="auto")
     parser.add_argument("--keyword", help="Cụm chính, không phân biệt hoa thường, không tính biến thể")

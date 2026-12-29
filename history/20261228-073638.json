@@ -1,0 +1,403 @@
+{
+  "session_id": "20261228-073638",
+  "kind": "recovered",
+  "round": 20,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 20",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "ban-sao-so-hoa.md": {
+      "before": "f8f54f11df43daa2d6b048ea5b913e435ade61a19646e09fa2e5387655da9084",
+      "report": "dot-20/kiem-chung-dot-20.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Bản sao kỹ thuật số giúp điều trị tiểu đường",
+        "Vùng chỉnh sửa": 4
+      },
+      "after": "0a5f6dc69c3276d549c7468e16b11c3e0a1ad2d072d166520067debb04594e87",
+      "delta": [
+        [
+          51,
+          1,
+          [
+            "Một tiền lệ thường được nhắc tới khi giải thích _bản sao kỹ thuật số_ là cách NASA dùng thiết bị mô phỏng trong chương trình Apollo. Năm 1970, khi một bình oxy trên Apollo 13 phát nổ, vấn đề là làm sao đưa được ba phi hành gia về với phần thiết bị còn hoạt động.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Phi hành đoàn dùng mô đun Mặt Trăng làm nơi trú tạm và phải tiết kiệm điện trên mô đun chỉ huy. Trước khi trở vào khí quyển, họ cần khởi động lại những hệ thống đã tắt theo một trình tự phù hợp với lượng điện còn lại.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Dưới mặt đất, các phi hành gia và kỹ sư dùng thiết bị mô phỏng mô đun chỉ huy để thử và hoàn thiện trình tự ấy. Người trên tàu sau đó thực hiện các bước đã được kiểm tra với sự hỗ trợ của trung tâm điều khiển.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Điểm tương đồng với bản sao kỹ thuật số ngày nay nằm ở cách dùng thông tin về một thiết bị cụ thể để thử phương án trước khi can thiệp vào thiết bị thật. Không nên từ đó suy ra mô hình Apollo 13 tự học từ dữ liệu hay mọi thay đổi trên tàu đều tự động được tái hiện trong mô phỏng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "chu-ky-phi-hanh-gia.md": {
+      "before": "d434bccf5d4b694cec4e704599d302106c4ae2eefa9e043c72ee49ffc7af1090",
+      "report": "dot-20/kiem-chung-dot-20.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Vì sao phi hành gia Apollo 11 bán chữ ký bảo hiểm",
+        "Vùng chỉnh sửa": 24
+      },
+      "after": "6e1050d6d000ed4ef6646f97f43cf010a25def4ace8ab2ddae09629ccbb117ff",
+      "delta": [
+        [
+          30,
+          1,
+          [
+            "Một phi hành đoàn có thể trở về an toàn mà không hoàn thành mục tiêu hạ cánh. Sự khác biệt giữa hai kết quả này đặc biệt quan trọng khi bàn về bảo hiểm nhân thọ. Điều người bảo hiểm cần ước tính là nguy cơ người được bảo hiểm tử vong trong những hoàn cảnh thuộc phạm vi hợp đồng.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Một tai nạn trước đó cho thấy rủi ro có thể xuất hiện ngay trên mặt đất. Ngày 27 tháng 1 năm 1967, ba phi hành gia Apollo 1 thiệt mạng khi lửa bùng lên trong khoang chỉ huy lúc thử nghiệm trên bệ phóng. Tai nạn này xảy ra hơn hai năm trước khi Apollo 11 mang mẫu đất đá Mặt Trăng về Trái Đất.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Con số một nửa thường được nhắc đến khi nói về đánh giá của Neil Armstrong là cơ hội thực hiện thành công cuộc hạ cánh trong lần thử ấy. Không thể từ đó suy ra ông cho rằng cứ hai phi hành gia lên đường thì một người sẽ không trở về.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Với một chuyến bay chưa từng có tiền lệ, người ta vẫn có thể thử từng thiết bị và ước tính độ tin cậy của nó. Khó khăn là dự đoán điều gì xảy ra khi nhiều thiết bị cùng hoạt động, đặc biệt khi một sự cố có thể kéo theo những sự cố khác.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Người định phí có thể dựa vào kết quả thử nghiệm, nhưng có rất ít chuyến bay tương tự để so sánh dự báo với thực tế. Từ đó nảy sinh một khoảng cách giữa mức phí doanh nghiệp sẵn sàng chào bán và số tiền một gia đình có thể dành cho bảo hiểm.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Theo bài viết của Jonny Thomson về Apollo 11, việc mua thêm bảo hiểm nhân thọ cho chuyến bay là một lựa chọn quá đắt đối với phi hành đoàn. Điều đáng lưu ý là phạm vi bảo vệ trong chuyến bay, bởi một người có hợp đồng bảo hiểm vẫn có thể gặp rủi ro nằm ngoài những gì hợp đồng đó chi trả.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Muốn biết một gia đình sẽ nhận được bao nhiêu nếu xảy ra tai nạn, ta cần biết quyền lợi cụ thể, các điều khoản loại trừ và những chế độ khác mà người ấy được hưởng. Chỉ từ câu chuyện về các bì thư có chữ ký, ta không thể kết luận rằng gia đình của cả ba phi hành gia đều không được hưởng bất kỳ quyền lợi nào.\r\n"
+          ]
+        ],
+        [
+          86,
+          5,
+          [
+            "Có thể hình dung vấn đề qua hai hợp đồng có cùng số tiền bảo hiểm. Một hợp đồng loại trừ chuyến bay thử nghiệm, hợp đồng kia chấp nhận rủi ro ấy với một khoản phí bổ sung. Đối với gia đình sắp tiễn người thân lên đường, khác biệt quan trọng nằm trong điều khoản này.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Một câu hỏi khó hơn là khi nhà nước tổ chức một chuyến bay vì mục tiêu chung, gia đình người nhận nhiệm vụ có nên tự gánh phần chi phí phát sinh từ rủi ro nghề nghiệp hay không?\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Có thể đặt vấn đề ấy bằng cách so sánh phi hành gia với phi công thử nghiệm. Cả hai đều tham gia những công việc mà kinh nghiệm từ các chuyến bay trước chưa đủ để dự đoán hết nguy cơ. Nếu có chế độ bảo vệ bổ sung, căn cứ nào sẽ quyết định ai được hưởng?\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Một quan điểm nhấn mạnh việc áp dụng cùng một chế độ cho những người cùng phục vụ trong khu vực công. Quan điểm khác cho rằng mức bảo vệ phải tính đến nguy cơ cụ thể của từng nhiệm vụ. Hai quan điểm ấy dẫn tới những cách phân bổ chi phí khác nhau.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Nhìn từ phía gia đình, câu hỏi cấp bách lại giản dị hơn. Nếu người thân không trở về, khoản tiền nào có thể dùng ngay để trang trải sinh hoạt và việc học của con cái?\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Theo tôi, một dự án có thể dự trù kinh phí rất chi tiết cho thiết bị mà vẫn bỏ ngỏ câu hỏi người thân của những người vận hành thiết bị ấy sẽ sống ra sao nếu xảy ra tai nạn.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "## Những bì thư có chữ ký và giá trị kinh tế của sự nổi tiếng\r\n"
+          ]
+        ],
+        [
+          120,
+          3,
+          [
+            "Trước ngày phóng, ba thành viên Apollo 11 đã chuẩn bị một số kỷ vật có thể để lại cho gia đình. Giá trị của những vật ấy nằm ở mối liên hệ giữa chữ ký, người ký và thời điểm diễn ra chuyến bay.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "### Vì sao những bì thư có chữ ký được gọi là bì thư bảo hiểm\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Dấu bưu điện giúp gắn những bì thư này với các mốc của chuyến bay. Apollo 11 rời Trái Đất ngày 16 tháng 7 năm 1969. Một bì thư của Buzz Aldrin mang chữ ký của cả ba thành viên lại được đóng dấu ngày 20 tháng 7, ngày mô đun Eagle hạ cánh trên Mặt Trăng.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Nếu cần tiền, gia đình có thể tìm người sưu tầm muốn mua lại bì thư. Nhưng không ai cam kết từ trước sẽ mua vào một ngày nhất định với một mức giá cố định.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Đó là điểm khác biệt giữa một kỷ vật và một hợp đồng bảo hiểm. Với hợp đồng, khi sự kiện thuộc phạm vi bảo hiểm xảy ra và các điều kiện được đáp ứng, bên bảo hiểm có nghĩa vụ chi trả. Còn với bì thư, gia đình phải tự tìm người mua và thỏa thuận giá.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Cách gọi _bì thư bảo hiểm_ nói lên mục đích dự phòng mà người ta gán cho món đồ. Bì thư không phải một hợp đồng phái sinh và giá bán cũng không được ấn định theo kết quả chuyến bay.\r\n"
+          ]
+        ],
+        [
+          140,
+          3,
+          [
+            "Dấu bưu điện còn giúp người sưu tầm kiểm tra thời điểm xử lý thư. Riêng dấu ấy không thể xác thực cả ba chữ ký. Muốn hiểu nguồn gốc của một hiện vật, người mua còn quan tâm đến việc ai đã giữ nó và nó được chuyển qua những tay nào.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Một bì thư có thể có giá trị lớn đối với người sưu tầm. Nhưng từ khả năng bán được một số bì thư đến việc đủ tiền nuôi cả gia đình trong nhiều năm vẫn là một khoảng cách.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Hợp đồng bảo hiểm quy định quyền lợi được chi trả sau khi hồ sơ đáp ứng các điều kiện đã thỏa thuận. Với những bì thư, ngay cả khi đã tìm được người quan tâm, gia đình vẫn phải quyết định bán vào lúc nào và chấp nhận giá bao nhiêu.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Một nguy cơ khác là bụi Mặt Trăng. Những hạt bụi nhỏ, sắc cạnh có thể bám vào quần áo, mài mòn các bề mặt và ảnh hưởng đến độ kín của thiết bị. Các phi hành gia Apollo còn kể lại tình trạng kích ứng sau khi bụi theo bộ đồ vào trong khoang.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Đó là những nguy cơ có thể đối chiếu với trải nghiệm thực tế của các phi hành gia. Còn nếu động cơ đưa Armstrong và Aldrin trở lại quỹ đạo không hoạt động, vấn đề trước mắt sẽ là họ không có phương tiện khác để đến chỗ Michael Collins đang chờ.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Kịch bản hai người bị kẹt lại được nhắc đến trong một tài liệu của Nhà Trắng. Ngày 18 tháng 7 năm 1969, khi Apollo 11 đang trên đường đến Mặt Trăng, William Safire gửi H. R. Haldeman bản ghi nhớ kèm dự thảo lời phát biểu cho tổng thống.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Bản ghi nhớ đề nghị tổng thống gọi điện cho vợ của hai phi hành gia trước khi phát biểu. Tác giả cũng đề nghị một giáo sĩ cử hành nghi thức tương tự lễ thủy táng vào lúc NASA kết thúc liên lạc với họ.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Tài liệu này cho biết Nhà Trắng đã chuẩn bị nói gì nếu không còn hy vọng đưa hai người về. Nó không ấn định lúc nào NASA phải ngừng liên lạc và cũng không phải mệnh lệnh yêu cầu nhân viên điều khiển cắt sóng vô tuyến.\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Đọc đến đây, ta có thể hình dung khoảng cách giữa hai phía của đường truyền. Người dưới mặt đất còn có thể nghe giọng người mắc kẹt nhưng không có cách đưa họ lên quỹ đạo.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Bản dự thảo của William Safire mang nhan đề _In Event of Moon Disaster_. Hai người được nêu tên là Neil Armstrong và Edwin Aldrin. Michael Collins vẫn ở trên quỹ đạo Mặt Trăng trong kịch bản này.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "Trong lời dự thảo, Safire gắn sự hy sinh có thể xảy ra với khát vọng tìm kiếm sự thật và hiểu biết. Ông mở rộng dần phạm vi những người sẽ thương tiếc họ, từ gia đình đến đất nước rồi đến cả thế giới.\r\n"
+          ]
+        ],
+        [
+          268,
+          1,
+          [
+            "Ở câu kết, Safire hình dung mỗi người nhìn lên Mặt Trăng trong những đêm sau sẽ biết rằng có một góc của thế giới khác mãi mãi thuộc về nhân loại. Cách diễn đạt ấy gợi nhớ đến bài thơ _The Soldier_ của Rupert Brooke.\r\n"
+          ]
+        ],
+        [
+          270,
+          1,
+          [
+            "Người lính trong thơ Brooke hình dung nếu mình chết nơi đất khách, một góc cánh đồng xa lạ có mộ mình sẽ mãi mãi là nước Anh. Đây là lời của một người đang hình dung cái chết của chính mình.\r\n"
+          ]
+        ],
+        [
+          272,
+          1,
+          [
+            "Đặt hai văn bản cạnh nhau, ta thấy một thay đổi đáng chú ý. Trong bài thơ, một phần đất xa quê gắn với nước Anh. Trong lời dự thảo của Safire, một phần của thế giới khác lại gắn với toàn thể nhân loại.\r\n"
+          ]
+        ],
+        [
+          296,
+          1,
+          [
+            "Chuyện những bì thư làm tôi chú ý đến một điều rất đời thường. Giữa những ngày chuẩn bị cho chuyến đi chưa từng có tiền lệ, ba phi hành gia vẫn dành thời gian ký lên những món đồ mà gia đình có thể giữ hoặc bán khi cần.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "truyen-cuoi-triet-gia.md": {
+      "before": "c4dfe6e53dbc9cef3b5cca4e7e850f9708a23da04e1f266f66fc074193425b26",
+      "report": "dot-20/kiem-chung-dot-20.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "7 chuyện cười triết học của Slavoj Zizek",
+        "Vùng chỉnh sửa": 1
+      },
+      "after": "417ceaf8a7613851fb164debd212ce5f00ebf1faddf240494cdf7f43a7117970",
+      "delta": [
+        [
+          188,
+          1,
+          [
+            "Ngày 12 tháng 4 năm 1961, Yuri Gagarin trở thành người đầu tiên bay vào vũ trụ trên tàu Vostok 1. Còn hai cuộc trò chuyện dưới đây thuộc một truyện cười chính trị. Trong truyện, người kể đặt cùng một nhân vật trước hai người có lý do trái ngược để giữ bí mật.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "vu-tru-day-cat.md": {
+      "before": "61ea71ca4441b360459aa4ffe6bf131d83688c105f078af673a13b7237938f7b",
+      "report": "dot-20/kiem-chung-dot-20.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Mỗi hạt cát chứa cả một vũ trụ thu nhỏ",
+        "Vùng chỉnh sửa": 3
+      },
+      "after": "665f9294a18dba28a18d49b134daad08a00ad49d29e88753cd56aec8ddbef0e2",
+      "delta": [
+        [
+          72,
+          1,
+          [
+            "Tháng 7 năm 1969, Neil Armstrong và Buzz Aldrin hạ cánh xuống Biển Tĩnh Lặng. Những mẫu vật Apollo 11 đưa về giúp các nhà khoa học nghiên cứu lớp vật liệu rời phủ lên đá gốc của Mặt Trăng. Lớp này thường được gọi là _regolith_, gồm cả bụi mịn, mảnh khoáng vật và những mảnh đá lớn hơn.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Mặt Trăng có một lớp ngoại quyển cực kỳ loãng. Nó không đủ dày để tạo ra gió và những quá trình vận chuyển cát như trong khí quyển Trái Đất. Trên bề mặt Mặt Trăng, các vụ va chạm liên tiếp nghiền vỡ và trộn lẫn vật liệu qua thời gian.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Dưới kính hiển vi, điểm dễ nhận thấy là hình dạng hạt. Nhiều hạt bụi Mặt Trăng có cạnh sắc. Trong khi đó, những hạt cát đã được sóng hoặc gió vận chuyển lâu ngày trên Trái Đất thường tròn hơn. Cát mới vỡ từ đá trên Trái Đất vẫn có thể có góc cạnh.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "xa-hoi-bien-doi.md": {
+      "before": "fbfcd7173638d327c1ff1b68dd6f8ee479e121f802e95112416a9b88cff42bae",
+      "report": "dot-20/kiem-chung-dot-20.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Sáng tạo không gián đoạn để phát triển mà không gây bất ổn",
+        "Vùng chỉnh sửa": 3
+      },
+      "after": "0d92caaa243185f64c8966fe8af47d0877c2c617eb372f9d8953e76f67e12f7f",
+      "delta": [
+        [
+          310,
+          1,
+          [
+            "Ngày 25 tháng 5 năm 1961, trong thông điệp gửi Quốc hội Hoa Kỳ, Tổng thống John F. Kennedy đề nghị đất nước theo đuổi một mục tiêu trước khi thập niên kết thúc. Đó là đưa một người lên Mặt Trăng và đưa người ấy trở về Trái Đất an toàn.\r\n"
+          ]
+        ],
+        [
+          320,
+          1,
+          [
+            "Cụm từ _trở về an toàn_ đặt thêm một yêu cầu kỹ thuật lớn bên cạnh việc hạ cánh. Phi hành gia phải rời bề mặt Mặt Trăng, gặp lại tàu trên quỹ đạo, trở về Trái Đất và vượt qua khí quyển. Mỗi chặng đòi hỏi những nhóm khác nhau cùng làm việc theo một kế hoạch chung.\r\n"
+          ]
+        ],
+        [
+          322,
+          1,
+          [
+            "Trong câu chuyện này, điều tôi gọi là _ý chí thực hiện_ có một biểu hiện cụ thể. Người ta phải biến một mục tiêu còn rất xa thành từng nhiệm vụ có người chịu trách nhiệm, có phương tiện thử nghiệm và có thời hạn hoàn thành.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    }
+  }
+}

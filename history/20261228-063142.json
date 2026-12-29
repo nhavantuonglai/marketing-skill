@@ -1,0 +1,887 @@
+{
+  "session_id": "20261228-063142",
+  "kind": "recovered",
+  "round": 10,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 10",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "giai-ma-giay-co.md": {
+      "before": "fde405277ab5f79d0bf13d0a56966e7b4cf9a1df3acddf08220342f9845c4796",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Đọc các cuộn giấy Herculaneum bằng máy tính",
+        "Vùng sửa": 7
+      },
+      "after": "d1a781526891bfedcc252b258ca8715f88ee2ca7155c2b0d4833d1d7fe5e5b53",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Đọc các cuộn giấy Herculaneum bằng máy tính\r\n",
+            "description: Cuộc thi Vesuvius Challenge cho thấy cách kết hợp ảnh chụp cắt lớp và học máy để đọc chữ trên những cuộn giấy cói đã hóa than ở Herculaneum.\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Cuộc thi Vesuvius Challenge cho thấy cách kết hợp ảnh chụp cắt lớp và học máy để đọc chữ trên những cuộn giấy cói đã hóa than ở Herculaneum._\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Các cuộn giấy cói tìm thấy tại Herculaneum bị hóa than khi núi lửa Vesuvius phun trào năm 79. Nhiều cuộn vẫn giữ được hình dạng nhưng giòn đến mức có thể vỡ khi mở. Chính tình trạng ấy đặt ra bài toán đọc chữ trong các lớp giấy còn cuộn chặt.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Một [vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) có thể kiểm tra ngay từ đầu là liệu trên ảnh quét có dấu hiệu nào giúp phân biệt vùng có mực với bề mặt giấy không có chữ. Nếu nhận ra dấu hiệu ấy ở một mảnh giấy đã mở, nhóm nghiên cứu có thể thử tìm nó ở lớp giấy còn cuộn bên trong.\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "### Từ kết quả năm 2023 đến mục tiêu tiếp theo của Vesuvius Challenge\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Ngày 5 tháng 2 năm 2024, ban tổ chức công bố kết quả giải lớn của Vesuvius Challenge năm 2023. Theo thông báo, các đội thi đã tiến từ chỗ chưa đọc được gì bên trong cuộn giấy đang xét đến chỗ đọc được khoảng 5 phần trăm nội dung của nó.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Cũng trong thông báo ấy, ban tổ chức đặt mục tiêu cho năm 2024 là đọc được 90 phần trăm nội dung của cả bốn cuộn đã quét. Cần phân biệt mục tiêu này với kết quả đã công bố và với quy mô của toàn bộ thư viện ở Herculaneum.\r\n"
+          ]
+        ],
+        [
+          249,
+          5,
+          [
+            "Khi chuyển từ một đoạn ngắn sang cả cuộn giấy, khó khăn nằm ở việc theo dõi liên tục bề mặt từng lớp giấy. Nếu các lớp chạm nhau, một dòng chữ trên ảnh có thể bị ghép nhầm với dòng thuộc lớp bên cạnh.\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "Kết quả từ Herculaneum cho thấy giá trị của việc công bố dữ liệu để nhiều nhóm cùng thử cách đọc. Để kiểm tra một chữ còn nghi ngờ, người đọc có thể trở lại ảnh quét, so sánh với những chữ rõ hơn và xem xét cách dùng từ trong cả câu.\r\n"
+          ]
+        ],
+        [
+          263,
+          3,
+          [
+            "Tốc độ xử lý của máy tính chỉ giải quyết được một phần công việc. Khi giấy bị biến dạng hoặc mất hẳn một mảng, người biên tập văn bản cần đánh dấu phần đọc được và phân biệt nó với phần phục dựng theo ngữ cảnh.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "ngon-ngu-thong-nhat.md": {
+      "before": "8a3318262d4db068a34dad6795557473062fef47fb3dfaef4bc67b04e72493ad",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Esperanto và ước mơ về một ngôn ngữ chung",
+        "Vùng sửa": 6
+      },
+      "after": "5e91ff58fb2d4c1e80cc9eaee2c33219f772eb338724487e1fa450f033cb7468",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Esperanto và ước mơ về một ngôn ngữ chung\r\n",
+            "description: Esperanto ra đời để những người khác tiếng mẹ đẻ có thể trò chuyện với nhau. Tìm hiểu cách tạo từ, chia động từ và quá trình hình thành cộng đồng sử dụng.\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Esperanto ra đời để những người khác tiếng mẹ đẻ có thể trò chuyện với nhau. Tìm hiểu cách tạo từ, chia động từ và quá trình hình thành cộng đồng sử dụng._\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Phần ngữ pháp trong _Fundamento de Esperanto_ gồm 16 quy tắc cơ bản. Một trong những điểm dễ nhận ra là dạng động từ không thay đổi theo ngôi và số của chủ ngữ. Người học có thể dùng cùng một dạng khi nói về mình hoặc về nhiều người.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Chẳng hạn, _mi legas_ nghĩa là tôi đọc, còn _ni legas_ nghĩa là chúng tôi đọc. Khi chuyển sang quá khứ, ta có _mi legis_ và _ni legis_. Đuôi động từ đổi theo thì, còn sự khác nhau giữa một người và nhiều người nằm ở đại từ.\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Muốn ước tính số người sử dụng Esperanto, trước hết cần xác định thế nào là sử dụng. Số người từng đăng ký một khóa học, số người đọc được sách và số người thường xuyên trò chuyện bằng Esperanto là ba đại lượng khác nhau.\r\n"
+          ]
+        ],
+        [
+          227,
+          3,
+          [
+            "Một bức thư viết bằng Esperanto có thể cho thấy người viết từng dùng ngôn ngữ ấy. Để biết họ có thường xuyên sử dụng hay không, cần xem thêm những bức thư khác, thời gian trao đổi và hoàn cảnh giao tiếp.\r\n"
+          ]
+        ],
+        [
+          313,
+          1,
+          [
+            "Chẳng hạn, khi học sinh nhận ra đuôi _as_ trong nhiều động từ ở thì hiện tại, giáo viên có thể yêu cầu các em tìm dấu hiệu chỉ thì trong một ngôn ngữ khác. Muốn biết bài tập này có giúp học nhanh hơn hay không, cần so sánh những nhóm có thời lượng học và điều kiện học tương đương.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài, ngắt đoạn"
+    },
+    "nhat-ky-ifhue-2016.md": {
+      "before": "3531d49493aae8033d4fba9a12c28087a63af0eb6511d1437e63010ccac6a58e",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nhật ký Diễn đàn Tuổi trẻ Kiến tạo 2016",
+        "Vùng sửa": 3
+      },
+      "after": "eff2a7e74c95d5adf63e6fbec7ba7926322a3649380f3e8a6e1687ae8243982d",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Nhật ký ba ngày tham dự Diễn đàn Tuổi trẻ Kiến tạo 2016, từ câu chuyện của các bạn trẻ ở Huế đến những buổi thảo luận về ASEAN.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Nhật ký ba ngày tham dự Diễn đàn Tuổi trẻ Kiến tạo 2016, từ câu chuyện của các bạn trẻ ở Huế đến những buổi thảo luận về ASEAN._\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "_Trải qua vòng đơn và vòng phỏng vấn, cuối cùng tôi cũng có mặt trở lại tại Diễn đàn Tuổi trẻ Kiến tạo 2016. Nói là lại bởi vì năm ngoái, khi Diễn đàn còn chưa đổi tên, tôi cũng đã lăn lộn trong cả 3 ngày ở Diễn đàn, lúc đó Diễn đàn quy mô còn nhỏ lắm, chỉ là những bạn trẻ sinh sống và học tập tại thành phố Huế, các bạn tập hợp lại, cùng đưa ra các vấn đề của Huế để thảo luận và đánh giá. Lần đấy, cũng 3 ngày thảo luận, nhiều vấn đề chúng tôi thấy đấy, giờ được mổ xẻ, phân tích để làm sáng tỏ nhiều hơn. Nhưng lần này, Diễn đàn mở rộng quy mô và nội dung lên rất nhiều, phạm vi không chỉ còn ở thành phố Huế, mà là cả nước. Nội dung không còn xoay quanh Huế, mà là ASEAN. Chính vì sự mở rộng ấy, tôi đã một lần nữa, đăng ký tham gia Diễn đàn năm nay. Chính quyết định ấy, đã đem đến cho tôi 3 ngày tại Diễn đàn vô cùng thú vị và học hỏi được nhiều điều._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài"
+    },
+    "nhat-ky-linh-hon.md": {
+      "before": "dad65ae32162e0385a1fecdc876d9783458ceb18397e8a34121aca63b71b88ef",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nhật ký linh hồn của một hồn ma chờ đầu thai",
+        "Vùng sửa": 2
+      },
+      "after": "012fcfddc153b41ec4a8bd003da01fd065c17648fef228bbf6eb522266a83079",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Một hồn ma chờ ngày đầu thai kể về nơi mình đang sống và lần theo câu hỏi vì sao mình lại có mặt ở đó.\r\n"
+          ]
+        ],
+        [
+          17,
+          3,
+          [
+            "_Một hồn ma chờ ngày đầu thai kể về nơi mình đang sống và lần theo câu hỏi vì sao mình lại có mặt ở đó._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài, ngắt đoạn"
+    },
+    "quy-luat-ngon-ngu.md": {
+      "before": "f5b24249c4faa9349d5ef1c37ec4784a9600a17ca741da26649299bb26393063",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Quy luật ngôn ngữ trong sinh học",
+        "Vùng sửa": 7
+      },
+      "after": "4a968a5157afcef888928080015ad8b0695a6fbad617a22e9c1fa90fb0b686f6",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Quy luật ngôn ngữ trong sinh học\r\n",
+            "description: Từ tần suất của từ trong văn bản đến tín hiệu của động vật, các nhà nghiên cứu kiểm tra xem những quy luật thống kê nào xuất hiện ở cả hai lĩnh vực.\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "_Từ tần suất của từ trong văn bản đến tín hiệu của động vật, các nhà nghiên cứu kiểm tra xem những quy luật thống kê nào xuất hiện ở cả hai lĩnh vực._\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Quy luật Zipf về tần suất và thứ hạng mô tả một xu hướng trong nhiều tập hợp văn bản. Khi xếp các từ theo số lần xuất hiện từ nhiều đến ít, tần suất của một từ thường gần tỷ lệ nghịch với thứ hạng của nó. Mức độ phù hợp còn tùy vào văn bản và cách đếm từ.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Trên đồ thị, một số ít từ có tần suất rất cao, còn rất nhiều từ chỉ xuất hiện vài lần. Dạng phân bố này thường được mô tả gần đúng bằng một hàm lũy thừa.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Giả sử từ đứng đầu một bảng thống kê xuất hiện 600 lần. Theo mô hình tỷ lệ nghịch đơn giản nhất, từ đứng thứ hai sẽ xuất hiện khoảng 300 lần, từ đứng thứ ba khoảng 200 lần và từ đứng thứ mười khoảng 60 lần.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Các con số trên là dự đoán của mô hình. Khi kiểm tra một văn bản cụ thể, ta cần đếm số lần xuất hiện thực tế rồi so sánh. Nếu từ đứng thứ hai xuất hiện 320 lần, ta ghi lại mức chênh lệch thay vì sửa số đếm cho khớp với mô hình.\r\n"
+          ]
+        ],
+        [
+          119,
+          5,
+          [
+            "Một cách giải thích được đề xuất cho sự phân bố này bắt đầu từ nhu cầu của người nói. Dùng lại những từ quen thuộc có thể giúp người nói đỡ mất công lựa chọn từ.\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Người nói và người nghe có thể cùng dựa vào ngữ cảnh để giải quyết sự mơ hồ. Tuy nhiên, chỉ từ hình dạng của đường phân bố, ta chưa thể biết cơ chế nào đã tạo ra nó.\r\n"
+          ]
+        ],
+        [
+          131,
+          3,
+          [
+            "Chẳng hạn, với một văn bản chưa đọc được, ta vẫn có thể đếm số lần lặp lại của các nhóm ký hiệu. Dù bảng tần suất trông giống bảng đếm từ trong một ngôn ngữ đã biết, người nghiên cứu vẫn phải chứng minh cách phân chia các ký hiệu thành từ.\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Trong nghiên cứu giao tiếp ở động vật, trước khi lập bảng tần suất, người quan sát phải quyết định âm thanh nào được tính là một tín hiệu riêng. Nếu hai cách chia cùng một chuỗi âm thanh cho kết quả khác nhau, cần báo cáo cả sự khác biệt ấy.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài, ngắt đoạn"
+    },
+    "ten-goi-thu-vi.md": {
+      "before": "1926ca6ca05215da5451fb91c767149742915a50b13828454b191cbbb71470c0",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "9 nhóm từ chỉ những điều quen thuộc",
+        "Vùng sửa": 3
+      },
+      "after": "d4b02921381a1c3c5194e373ab27b13ead735a5fd4c84299f39556cbaf11972f",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: 9 nhóm từ chỉ những điều quen thuộc\r\n",
+            "description: Mùi đất sau cơn mưa, đầu bọc dây giày và dấu chấm trên chữ i đều có tên riêng trong tiếng Anh. Tìm hiểu nguồn gốc và cách dùng những từ này.\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "_Mùi đất sau cơn mưa, đầu bọc dây giày và dấu chấm trên chữ i đều có tên riêng trong tiếng Anh. Tìm hiểu nguồn gốc và cách dùng những từ này._\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Năm 1964, Isabel Joy Bear và Richard G. Thomas giới thiệu thuật ngữ _petrichor_ trong bài _Nature of Argillaceous Odour_ đăng trên tạp chí _Nature_. Từ này thường dùng để chỉ mùi đất đặc trưng khi mưa rơi sau một thời gian khô ráo.\r\n"
+          ]
+        ],
+        [
+          69,
+          3,
+          [
+            "Tên gọi ghép hai yếu tố gốc Hy Lạp. Một yếu tố có nghĩa là đá, yếu tố kia là _ichor_, chất lỏng được kể là chảy trong huyết quản các vị thần.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài, ngắt đoạn"
+    },
+    "than-thoai-ngon-ngu.md": {
+      "before": "ba86e2273579df3515553d3789aeb60e77a1f9d3aae379f82f58294f727388ac",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Ngôn ngữ qua những câu chuyện thần thoại",
+        "Vùng sửa": 4
+      },
+      "after": "bb51505015200f31aec431ba305e08385c0b4b12c6382e52f126df0550e30f47",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Ngôn ngữ qua những câu chuyện thần thoại\r\n",
+            "description: Từ chuyện Adam đặt tên cho muôn loài đến tháp Babel, các câu chuyện xưa lý giải vì sao con người biết nói và vì sao mỗi cộng đồng lại nói một thứ tiếng.\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "_Từ chuyện Adam đặt tên cho muôn loài đến tháp Babel, các câu chuyện xưa lý giải vì sao con người biết nói và vì sao mỗi cộng đồng lại nói một thứ tiếng._\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Từ việc Adam đặt tên cho muôn loài đến câu chuyện xây tháp Babel, có hai câu hỏi xuyên suốt bài [tiểu luận](https://nhavan.vn/bai-viet/tieu-luan-manh-vun) này. Vì sao con người có thể gọi tên sự vật và vì sao họ không cùng nói một thứ tiếng?\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Trong chương 11 của sách Sáng thế, những người cùng nói một thứ tiếng rủ nhau xây thành và dựng một tòa tháp có đỉnh chạm trời. Khi tiếng nói bị làm cho xáo trộn, họ không còn hiểu nhau nữa.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "Đoạn kể kết thúc bằng việc con người tản đi khắp nơi và ngừng xây thành. Bản văn không kể rằng tòa tháp đổ sập. Điều khiến công việc dở dang là [rào cản ngôn ngữ](https://nhavan.vn/bai-viet/rao-can-ngon-ngu) giữa những người cùng xây dựng.\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Có thể đọc câu chuyện này như một cách hình dung điều gì xảy ra khi một cộng đồng mất đi tiếng nói chung.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "tu-dau-cua-tre.md": {
+      "before": "0dbab81bef069f678f6f4668411249d5066c5740f14f069f35b830cb3918d604",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Từ đầu tiên của trẻ qua các thời kỳ",
+        "Vùng sửa": 3
+      },
+      "after": "3854f1c5e573bec3532fb11c86bb0342492ac682c444b487ba454b6298ee280c",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Từ đầu tiên của trẻ qua các thời kỳ\r\n",
+            "description: Từ giai thoại do Herodotus kể đến những ghi chép về trẻ tập nói, người đọc thấy vì sao khó xác định lúc một âm thanh bắt đầu có nghĩa.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Từ giai thoại do Herodotus kể đến những ghi chép về trẻ tập nói, người đọc thấy vì sao khó xác định lúc một âm thanh bắt đầu có nghĩa._\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Theo lời kể của Herodotus trong quyển hai của _Lịch sử_, nhà vua cho tìm xem dân tộc nào dùng âm _bekos_ để gọi một sự vật. Khi được biết trong tiếng Phrygia từ ấy có nghĩa là bánh mì, ông đi đến kết luận rằng người Phrygia có trước người Ai Cập.\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Giai thoại cho thấy người xưa từng tìm cách trả lời câu hỏi về nguồn gốc dân tộc bằng tiếng nói của trẻ. Nhưng có ba điều khác nhau ở đây. Người lớn nghe thấy một chuỗi âm, họ nhận ra nó giống một từ quen thuộc rồi gán cho nó nghĩa của từ ấy.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Làm sao biết đứa trẻ cũng dùng âm đó với nghĩa là bánh mì? Cần quan sát xem trẻ phát âm ấy trong những tình huống nào, có lặp lại khi thấy bánh mì hay không và có dùng nó để đòi những thứ khác không.\r\n"
+          ]
+        ],
+        [
+          164,
+          7,
+          [
+            "Giả thuyết cho rằng trẻ bắt chước tiếng dê kêu cũng cần bằng chứng. Lời kể không đủ để xác định nguồn gốc của âm thanh ấy, càng không cho phép suy ra tuổi của một dân tộc.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài, ngắt đoạn"
+    },
+    "tuyen-tap-van-2018.md": {
+      "before": "b7c0a769d9ce3ba982a100b24fbb6dd4fa81c4c780cc582498ed035747da36e8",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tuyển tập viết văn 2018",
+        "Vùng sửa": 3
+      },
+      "after": "fcf4f0be1d25a92302d46882d083634a52a39c421691c0e046ee19e0b1dfe0dc",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tuyển tập viết văn 2018 của nhavantuonglai gồm những ghi chép về chuyến công tác cuối năm ở Hà Nội và những suy nghĩ về việc trưởng thành sau đại học.\r\n"
+          ]
+        ],
+        [
+          23,
+          3,
+          [
+            "_Trong tuyển tập viết văn 2018, nhavantuonglai kể về chuyến công tác cuối năm ở Hà Nội và những suy nghĩ về việc trưởng thành sau đại học._\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "## Các bài trong tuyển tập viết văn 2018\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "tuyen-tap-van-2019.md": {
+      "before": "dff5c353b88c44553e541f96ae0725e2a6cabb61727f954d69107688cdb44e8a",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tuyển tập viết văn 2019",
+        "Vùng sửa": 3
+      },
+      "after": "ebb50b0353a713e6c4fae16c2c833d22d5643a1eea887fe5b341c8dc48222212",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tuyển tập viết văn 2019 của nhavantuonglai gồm những ghi chép về quyết định rời Đà Nẵng, nỗi nhớ Huế và những cuộc gặp gỡ.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Trong tuyển tập viết văn 2019, nhavantuonglai kể về quyết định rời Đà Nẵng, nỗi nhớ Huế và những cuộc gặp gỡ._\r\n"
+          ]
+        ],
+        [
+          25,
+          3,
+          [
+            "## Các bài trong tuyển tập viết văn 2019\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "tuyen-tap-van-2020.md": {
+      "before": "5b86f15779ec06b70c917524aa8c83ce24867b7adc8884a29cd7a060e625cc93",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tuyển tập viết văn 2020",
+        "Vùng sửa": 3
+      },
+      "after": "2b92460143e0fe15c2715014b9e8914668e67b8999760d6f67b9b6ffbc525319",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tuyển tập viết văn 2020 của nhavantuonglai gồm những ghi chép về hoa lá cuối xuân ở Huế, ban mai giữa rừng thông và những ngày ở Đà Lạt.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Trong tuyển tập viết văn 2020, nhavantuonglai kể về hoa lá cuối xuân ở Huế, ban mai giữa rừng thông và những ngày ở Đà Lạt._\r\n"
+          ]
+        ],
+        [
+          25,
+          3,
+          [
+            "## Các bài trong tuyển tập viết văn 2020\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "tuyen-tap-van-2021.md": {
+      "before": "3dcbc71fb0571182ea220fe0880f5bb081a22fcb0a8ad47d6f0b746d9b46b872",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tuyển tập viết văn 2021",
+        "Vùng sửa": 3
+      },
+      "after": "6ff740a34d0746ca918b33c825c6f86ecb47bba1b5229e23d53d0833d9a82980",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tuyển tập viết văn 2021 của nhavantuonglai gồm những ghi chép về những cơn mưa giữa thành phố, nỗi buồn và những khoảng ký ức dần biến mất.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Trong tuyển tập viết văn 2021, nhavantuonglai kể về những cơn mưa giữa thành phố, nỗi buồn và những khoảng ký ức dần biến mất._\r\n"
+          ]
+        ],
+        [
+          25,
+          3,
+          [
+            "## Các bài trong tuyển tập viết văn 2021\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "tuyen-tap-van-2022.md": {
+      "before": "c0907fd85fe5257a955679cab8e77034d3b34a39000491993145389595189954",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tuyển tập viết văn 2022",
+        "Vùng sửa": 3
+      },
+      "after": "e6b1609de635619d45d9bea08aaca0d9f257694eb0f93217f067887096cb9312",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tuyển tập viết văn 2022 của nhavantuonglai gồm những ghi chép về khoảng cách giữa các thế hệ và những thay đổi trong nếp sinh hoạt khi đông tới.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Trong tuyển tập viết văn 2022, nhavantuonglai kể về khoảng cách giữa các thế hệ và những thay đổi trong nếp sinh hoạt khi đông tới._\r\n"
+          ]
+        ],
+        [
+          25,
+          3,
+          [
+            "## Các bài trong tuyển tập viết văn 2022\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "tuyen-tap-van-2023.md": {
+      "before": "e1c3825df745ffab2174d186296fa2c78737c069a668f54e54b43f03fddf056b",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tuyển tập viết văn 2023",
+        "Vùng sửa": 3
+      },
+      "after": "d668a5770a0a83fa41bfa2666da2b208f3902fee38c098d63fb300ef15b0d786",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tuyển tập viết văn 2023 của nhavantuonglai gồm những ghi chép về ký ức về ông nội và những điều người cầm máy nghĩ đến trước khi bấm chụp.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Trong tuyển tập viết văn 2023, nhavantuonglai kể về ký ức về ông nội và những điều người cầm máy nghĩ đến trước khi bấm chụp._\r\n"
+          ]
+        ],
+        [
+          25,
+          3,
+          [
+            "## Các bài trong tuyển tập viết văn 2023\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "tuyen-tap-van-2024.md": {
+      "before": "5d22b6f349425e18760dceb21f21c48f8545a2bf27e819d2225e4ca53a1a8d9b",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tuyển tập viết văn 2024",
+        "Vùng sửa": 3
+      },
+      "after": "f9ce394dcc29e10837145f90b8b63767c3bbcfd729b9ac8f65e95184655016be",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tuyển tập viết văn 2024 của nhavantuonglai gồm những ghi chép về chuyện xem phim, những cuộc trò chuyện ở văn phòng và ký ức về khu vườn của ông bà nội.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Trong tuyển tập viết văn 2024, nhavantuonglai kể về chuyện xem phim, những cuộc trò chuyện ở văn phòng và ký ức về khu vườn của ông bà nội._\r\n"
+          ]
+        ],
+        [
+          25,
+          3,
+          [
+            "## Các bài trong tuyển tập viết văn 2024\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "tuyen-tap-van-2025.md": {
+      "before": "1969c6d0a0cb585553269d5ac84c558d9fd45221f0e07fb14643ae80156650f5",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tuyển tập viết văn 2025",
+        "Vùng sửa": 3
+      },
+      "after": "8d66dde89aa0c35d144bec4e91d3c09f5341b5a47069c52cb4810573d34fbb9e",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tuyển tập viết văn 2025 của nhavantuonglai gồm những ghi chép về những ngày gió mùa về và ký ức gặp gỡ bạn bè trong những chuyến đi.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Trong tuyển tập viết văn 2025, nhavantuonglai kể về những ngày gió mùa về và ký ức gặp gỡ bạn bè trong những chuyến đi._\r\n"
+          ]
+        ],
+        [
+          25,
+          3,
+          [
+            "## Các bài trong tuyển tập viết văn 2025\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "tuyen-tap-van-2026.md": {
+      "before": "4f8d1584d62da83c54b8cc2969a2843fc0dae125a00597487b781afdc04b5e2e",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tuyển tập viết văn 2026",
+        "Vùng sửa": 3
+      },
+      "after": "6fa2b5133847e32d474705ac67a1a7e936aa3a81a22e1cd686774013b0f38ecc",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Tuyển tập viết văn 2026\r\n",
+            "description: Tuyển tập viết văn 2026 của nhavantuonglai gồm những ghi chép về những con mèo hoang ở Sài Gòn và lúc chuẩn bị trở về Đà Nẵng.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Trong tuyển tập viết văn 2026, nhavantuonglai kể về những con mèo hoang ở Sài Gòn và lúc chuẩn bị trở về Đà Nẵng._\r\n"
+          ]
+        ],
+        [
+          25,
+          3,
+          [
+            "## Các bài trong tuyển tập viết văn 2026\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "van-tu-phuc-sinh.md": {
+      "before": "f38c7b85536fd66c2e1a39be90caee9988d7821e89607a368db7addb1b9bdde6",
+      "report": "dot-10/kiem-chung-dot-10.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Bí ẩn chữ Rongorongo trên đảo Phục Sinh",
+        "Vùng sửa": 9
+      },
+      "after": "9d99d1874694c5a0fdede3e37a50eca31d46bdaac13fd7de09352665337c2c52",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Bí ẩn chữ Rongorongo trên đảo Phục Sinh\r\n",
+            "description: Phép định tuổi carbon cho biết gì về những tấm gỗ khắc chữ Rongorongo và vì sao tuổi của gỗ có thể khác thời điểm người ta khắc chữ lên đó.\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "_Phép định tuổi carbon cho biết gì về những tấm gỗ khắc chữ Rongorongo và vì sao tuổi của gỗ có thể khác thời điểm người ta khắc chữ lên đó._\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Một nghiên cứu về bốn tấm gỗ lưu giữ tại Rome đã bổ sung dữ liệu cho cuộc tranh luận ấy. Câu hỏi then chốt là khoảng thời gian từ lúc cây bị đốn đến lúc những ký hiệu đầu tiên được khắc lên gỗ.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "Khi so sánh bốn hiện vật, nhóm nghiên cứu nhận thấy mẫu gỗ của tấm D có niên đại sớm hơn hẳn ba mẫu còn lại. Kết quả này đáng chú ý vì nó đưa lịch sử của vật liệu về trước thời điểm người châu Âu đến đảo.\r\n"
+          ]
+        ],
+        [
+          147,
+          9,
+          [
+            "Tuy nhiên, có thể hình dung hai trường hợp. Người thợ khắc chữ lên một tấm ván mới làm, hoặc lấy một mảnh gỗ đã được giữ qua nhiều thế hệ để khắc. Trong hai trường hợp ấy, cùng một kết quả đo carbon có thể đi liền với hai thời điểm khắc chữ rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Câu hỏi về nguồn gốc độc lập của Rongorongo đòi hỏi nhiều loại bằng chứng. Ngoài niên đại vật liệu, cần khảo sát cách sắp xếp ký hiệu và xem những ghi chép sớm nhất kể gì về việc sử dụng chúng.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "Loại gỗ của tấm D khiến nhóm nghiên cứu xem xét nhiều khả năng. Khúc gỗ có thể đã trôi dạt đến đảo hoặc được lấy từ một con tàu châu Âu. Mỗi giả thuyết đòi hỏi những bằng chứng khác nhau về hành trình của vật liệu trước khi người thợ sử dụng nó.\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "Một tấm ván có thể được giữ trong nhiều năm hoặc được dùng vào việc khác trước khi có người khắc chữ lên đó. Đây là điều các nhà khảo cổ phải tính đến khi gặp vật liệu gỗ cũ.\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "Trong nghiên cứu công bố năm 2024, nhóm tác giả ước tính thời điểm đốn cây làm tấm D vào khoảng năm 1493 đến năm 1509 với xác suất 68,3 phần trăm theo mô hình họ sử dụng. Khoảng thời gian này gắn với cây gỗ, không trực tiếp cho biết thời điểm khắc chữ.\r\n"
+          ]
+        ],
+        [
+          201,
+          1,
+          [
+            "Vì thế, niên đại sớm của mẫu gỗ đặt ra một câu hỏi đáng nghiên cứu về lịch sử chữ viết trên đảo. Riêng kết quả ấy chưa đủ để kết luận hệ chữ đã có trước khi người châu Âu đến.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Một ký hiệu có hình chim có thể gợi liên tưởng đến chim biển hoặc nghi lễ trên đảo. Nhưng người khắc cũng có thể dùng hình ấy để ghi một âm hay một từ khác. Muốn kiểm tra cách đọc, cần xem ký hiệu xuất hiện ở vị trí nào trong nhiều chuỗi và cách đọc đề xuất có nhất quán hay không.\r\n"
+          ]
+        ],
+        [
+          299,
+          1,
+          [
+            "Niên đại của tấm D giúp đặt lại câu hỏi về thời điểm xuất hiện chữ Rongorongo. Muốn trả lời, còn phải tìm bằng chứng gắn trực tiếp với việc khắc và sử dụng văn tự.\r\n"
+          ]
+        ],
+        [
+          301,
+          1,
+          [
+            "Nguồn gốc của hệ chữ và cách đọc từng ký hiệu cũng là hai vấn đề khác nhau. Ngay cả khi xác định được thời điểm một văn bản ra đời, người nghiên cứu vẫn phải giải thích các ký hiệu trong đó ghi lại lời nói như thế nào.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài, ngắt đoạn"
+    }
+  }
+}

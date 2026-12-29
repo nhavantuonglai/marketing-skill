@@ -1,0 +1,963 @@
+{
+  "session_id": "20261227-161733",
+  "kind": "recovered",
+  "round": 4,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 4",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "bieu-cam.md": {
+      "before": "f9bcd38f0d5dac5ee4bc0781560527548c8e4da3fc20ed518497e8e6c43a4339",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Văn biểu cảm là gì? Hai cách biểu đạt cảm xúc",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "a50871c2d002c308cdb3fbb694f08adf9fd03702476ff03f4cac921cf1a1a8e4",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "cai-thien-viet-lach.md": {
+      "before": "32c29210ce51225ab2e384013d5842adb04c770cdd1f50cc283015e69bf1a4b8",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "3 bước cải thiện kỹ năng viết",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "83d922d7f9f6860a7764bc06c7942d55c5d2394449b13d8144b2cfd368dbc4ed",
+        "difference": "tiêu đề, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "cau-truc-doan-van.md": {
+      "before": "aedb4ea37ceddcb452c1dbc46c3073dc22f722ce0b08e79241ae900ce682d3b4",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Đoạn văn là gì? Cấu trúc và câu chủ đề",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "28121eb44b7c550e76ba8b37b734390b071901ca7d3be8e227dffbf88228a607",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "cau-tu.md": {
+      "before": "08222fd27f29a7475fa546bddd2eeea1cbb8d839b4a40f24ba0d09f3d942b860",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Cấu tứ trong thơ là gì và cách xác định",
+        "Đề mục bổ sung nội dung": 1
+      },
+      "observation": {
+        "against": "20261227-163651",
+        "sha256": "962a632d806a998ac64d190a2a76ccbf99760ec4de5aad281556de60a694c0c1",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "dien-tu-van-hoc.md": {
+      "before": "50557053ea01e1ef86a80fc6731d892c2a6f653d6c52f4a16714ccb9c910734f",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "20 diễn từ Nobel Văn học từ 1990 đến 2009",
+        "Đề mục bổ sung nội dung": 1
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "ee5cd6e810b954a59eec2b6fee88f6bd41d1ac30e6ba9f348813d574bd95b147",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "doc-hieu-tho.md": {
+      "before": "8402bb274f5df482497f0481b18e1251bd3e591ab9a4165b325219333c6db47e",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Cách đọc hiểu thơ qua chủ đề và mạch cảm xúc",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "5c248464a4a92da18a15317c190ac7091c102c879fa57d362c5cb7d776cb48a0",
+        "difference": "tiêu đề, thân bài"
+      },
+      "summary": "Đối chiếu tiêu đề, thân bài giữa các mốc"
+    },
+    "giong-dieu-tho.md": {
+      "before": "0c6a84462b76d2f66577a16750a5601137fd4f6e18591b9e66a147aa6b664636",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Cách xác định giọng điệu trong thơ",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "7c109858ab3da77446678594632e84f9f9bd0b15d51e9f92a990cfff88be1108",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "gui-ban-thao-sach.md": {
+      "before": "60ca1f882e9dec15fff3966edf566c70a1aa1994152d26b47e72461984ec53b6",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Cách gửi bản thảo cho nhà xuất bản",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "0f06e075495959d4e361b3641c2d13f72948d0cb88dd85b4eb73fe15ff04aca8",
+        "difference": "đề mục"
+      },
+      "summary": "Đối chiếu đề mục giữa các mốc"
+    },
+    "hinh-anh-tho.md": {
+      "before": "aded6f7bca2d121ec497d75bd1635da60e76ffb26556bc42fd5c00f4eaca54d3",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Hình ảnh thơ là gì? Ví dụ và cách phân tích",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "28ced60e960c78498b8149978559b74b1d3684601f65fea4a9d96eca3b7e297c",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "ho-tro-viet-lach.md": {
+      "before": "5f8d84f3d613b0978850bb5e8ec3e0bdc5c72fcad444672af21d567bba48e6b6",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Dùng AI hỗ trợ viết lách và sửa bản thảo",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261229-064353",
+        "sha256": "5bd7ceb579869b2062393266783ea11a805b622e446f985d7e8992f5a02c9ce5",
+        "difference": "mô tả, thân bài"
+      },
+      "summary": "Đối chiếu mô tả, thân bài giữa các mốc"
+    },
+    "hoi-nha-van.md": {
+      "before": "e64a3bf580d1a4ffe8c5cd01dd5335fedc6ab08706fc9330273eb4166cc3bfa3",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Hội Nhà văn Việt Nam và các kỳ đại hội",
+        "Đề mục bổ sung nội dung": 2
+      },
+      "observation": {
+        "against": "20261227-203647",
+        "sha256": "7b7cd14cd79c8cd22772ee01b4e7b333b2bfe4c9be66bda33e1e15584e0e94c2",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "huong-dan-tan-van.md": {
+      "before": "fe1db43dac4f344598bfb5e8d8d607c51e4e762c86d54a7f816eef7ce8147556",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Tản văn là gì và cách viết tản văn hay",
+        "Đề mục bổ sung nội dung": 1
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "f55f459024076a07df61ca9170eafe5eab94ae7fbf7269b56f6a6d7a70f51d33",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ky-luat-viet-lach.md": {
+      "before": "db76918fba9b54c9c0cd33e7a847f6cd363f087897f501727195e65fd909997d",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Thói quen viết lách để hoàn thành bản thảo",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "a505bb54b25ea68d25ce6a2b9d12e9f92018bfb93d20c0e44e4c3e417a96efe2",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "ky-nang-bien-tap.md": {
+      "before": "68cab28ff89df2ecbc1509e2d4787ceeb5b667947f9fc3f8d10cc71320b3de2e",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Kỹ năng biên tập và cách sửa bản thảo",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "88d8b3bde33eca342a2097735db248c5abb7bafa124ae24414042c8c3b0f5e94",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "ky-nang-ke-chuyen.md": {
+      "before": "9b93810fb4028faecc923bfcec6eff65ded2e4a8c82104a1e66750ad3762cd84",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Kỹ năng kể chuyện qua nhân vật và xung đột",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "83513488823d0f8a3e3a45faad75b6dd04cde16057e965bfad802ada72504485",
+        "difference": "tiêu đề, đề mục"
+      },
+      "summary": "Đối chiếu tiêu đề, đề mục giữa các mốc"
+    },
+    "ky-nang-viet-tieu-de.md": {
+      "before": "ea0e8e29a3f3826922cf3c0ffb10f6612a51b7efd0136a0081e3ef553ff8dc44",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "3 công thức viết tiêu đề hay và ví dụ",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "52939db98a43a41ee38b9c1ff80ab3f06e719f64ae93e7d338ad563a7dcc7d41",
+        "difference": "tiêu đề, thân bài"
+      },
+      "summary": "Đối chiếu tiêu đề, thân bài giữa các mốc"
+    },
+    "mieu-ta.md": {
+      "before": "9dc12cda63374134fff835f0f3a79e1d3126ea1e051eb3c928b6654cff1886e3",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Văn miêu tả là gì? Cách tả người và tả cảnh",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "84f1f69b03b55013068656f1bf75949628587f1c6f94f67fec2e7c72f86af114",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "mo-bai-cuon-hut.md": {
+      "before": "4dbc1041285099f6b659a1f836efc001187badabb63e80b9f8896fef3acd8ea1",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Cách viết mở bài và kết bài qua ví dụ",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "c948d97349467d85413d60179a4b55590a67621e351531f281c5b7d8914639c7",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "nghi-luan-tho.md": {
+      "before": "28bcdec8727647ee4131b605d3e06ef034090d06a3d939ada84e4d2b975ce317",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Cách làm bài nghị luận thơ và dàn ý mẫu",
+        "Đề mục bổ sung nội dung": 1
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "cba333a905de6a71eca88a096dfe3e887ef05ca6062e8f1d8a94e9ea0abe2574",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nghi-luan-van-hoc.md": {
+      "before": "30aa49a5f7f5776a695f8f2c61b61c6fbba3a18e5ef763493e416e0d43f6ec87",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Nghị luận văn học là gì? Dàn ý và bài mẫu",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "7da1082c8a73c9dc8dfd0090002582fd05bc52e3b754c558ac7ac673d5462c84",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "nghi-luan.md": {
+      "before": "41154308af00adf683d759f02f4fdedce8a5deab996d2776101d4b469f64dca9",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Văn nghị luận là gì? Luận điểm và dẫn chứng",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "b923fb551b694d0b3477cf6676ea2ed450228989186c50bfd5504ada065f60f4",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "ngon-ngu-bao-chi.md": {
+      "before": "0e37edfee9ad4d95515197d6a78f6b31dd1494b9d143764173b891785c103dc9",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Phong cách ngôn ngữ báo chí và ví dụ",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "21383c7bb4ba107c7d8509b2f2834e58116f0326fc115b9bee388547af6e7af1",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "ngon-ngu-chinh-luan.md": {
+      "before": "ea4f756f0dd672415f6dd8c3ef0a716b9f9b0d79f63f44500f0c85897470fa1a",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Phong cách ngôn ngữ chính luận và ví dụ",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "85aac5729f773527aff6399d91c615e2f60efd40134a379d15d66ec9968d6f69",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "ngon-ngu-hanh-chinh.md": {
+      "before": "e99b76dd3d09bbadef6ce24ef004e81a2dce377b6ca06ad0b3ae74ec7aa5fd11",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Phong cách ngôn ngữ hành chính và ví dụ",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "9d40cf9f7a0b201b036e699fd8c9c8bac61e168096782344f52ff56b530d45b6",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "ngon-ngu-khoa-hoc.md": {
+      "before": "10890fe7c80b363a69502ea72dbd7f4b7c7413c2af595ca9c9bd78f2ddee1078",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Phong cách ngôn ngữ khoa học qua ví dụ",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "a9d521914a6d3135cd20e70275e1c76c27ea751ce9acf63865f6afd737fa85b2",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "ngon-ngu-nghe-thuat.md": {
+      "before": "8d0a48dce9b2d92834872d7826a75243474bfccdc2c3c753e773cfbec7034a7f",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Phong cách ngôn ngữ nghệ thuật và ví dụ",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "35a88b7b179c3d67d1e0834f313efe5b2ff3122763e1c68e8f4c64757c4b64ec",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "ngon-ngu-sinh-hoat.md": {
+      "before": "6967b4ab1b58a26461bb30abb87d9051166f331fabe8ae20e398477c17c967ff",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Phong cách ngôn ngữ sinh hoạt qua ví dụ",
+        "Đề mục bổ sung nội dung": 1
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "2c1e691bcb7e5b1ad9146b609ed4e727cf1bbd415edf40c342eb6933cee384fc",
+        "difference": "mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ngu-phap.md": {
+      "before": "f3c98f338aac2889555230fdc57dc44cef810ab574bb397432c8e9e5dd9e923f",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Ngữ pháp tiếng Việt và các từ loại cơ bản",
+        "Đề mục bổ sung nội dung": 2
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "87badda4736a47139e968128ac01ae3ae79c27fde991d1d68075f4fca0e3a809",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nha-van-noi-tieng.md": {
+      "before": "8e40ad2bad486ff0eb797703aff2599c2ed8f13f88a51dcd4aaeb6987698fe1b",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "10 nhà văn Việt Nam và tác phẩm tiêu biểu",
+        "Đề mục bổ sung nội dung": 2
+      },
+      "observation": {
+        "against": "20261227-163651",
+        "sha256": "813189a9dbaa9185f8d1baa5cccfe0d3e295e184c11b7deb7cba9a14ea2a2002",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nha-van-thoi-xua.md": {
+      "before": "bb2809cf3035c38a726c32f5c72dafd6a357183becb919c888b1a21109224c53",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Các nhà văn nổi tiếng Việt Nam thời xưa",
+        "Đề mục bổ sung nội dung": 2
+      },
+      "observation": {
+        "against": "20261227-163651",
+        "sha256": "a38ae21d0adff4ea48ae1e14011d66115866a71c483fc18beae1f7ed0995c1d4",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nhac-tinh-tho.md": {
+      "before": "df2bb785135fa04d75a66a4e79df42e0724ccd9aff13464db7f6bb3a64fbefd4",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Nhạc tính trong thơ qua vần và nhịp",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "090054f354910dc87ba009e4d98c171d0b60baca66f6fd5701cea7e724570a0b",
+        "difference": "tiêu đề, thân bài"
+      },
+      "summary": "Đối chiếu tiêu đề, thân bài giữa các mốc"
+    },
+    "phan-tich-doan-tho.md": {
+      "before": "01e75cb6502ca58d85583ad34d7a366bdcbdea78c37a31ef142cae6fb7a4f716",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Cách phân tích đoạn thơ qua 5 đề mẫu",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "198fdb7cb11b1257f08b6df17bb83b29594992c6cf3b953680d9dec8c5ad401e",
+        "difference": "mô tả"
+      },
+      "summary": "Đối chiếu mô tả giữa các mốc"
+    },
+    "phan-tich-tho.md": {
+      "before": "b3bcee50b6433300c916b16a29bbfa87bfd05c1d022fefd330afa9f7d98f215d",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Cách phân tích thơ theo chủ đề và lập dàn ý",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "b183a109f5ee87b126539f2d22ecfa8fab5933b9b642bbec75e1bd6f5a6b36f5",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "qua-trinh-sang-tac.md": {
+      "before": "ec884fce07525d45b4a17416610a22638c073c174dd3641fa0f077c12580b4e7",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Nghề nhà văn và quá trình sáng tác văn học",
+        "Đề mục bổ sung nội dung": 1
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "846ca689e8a66e2764afff7a6e42af45ec2eeaeadb168c60d3175c290ad656d8",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tac-gia-tac-pham-nguoi-doc.md": {
+      "before": "2c148ad961ffc357d11e42c69943e65c998df67f8d9ca7b8ea3fb6fe4a08f29a",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Quan hệ giữa tác giả, tác phẩm và người đọc",
+        "Đề mục bổ sung nội dung": 1
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "9812f0fb6761158a0640d0db172483a98e652eebf782a91b0642e829062b0892",
+        "difference": "mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tho-moi.md": {
+      "before": "06e9a3b85be926d0641e66b9bd044c1af9c8f95f3b6b016b5bb343ed32c676d3",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Phong trào Thơ mới từ 1932 đến 1945",
+        "Đề mục bổ sung nội dung": 1
+      },
+      "observation": {
+        "against": "20261227-163651",
+        "sha256": "a74674703866abc0336ee948647f646c6b8a1007bb458d088654a3c498bfd96e",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tho-tru-tinh.md": {
+      "before": "0cc7562c63c280a4e5180c1f202b7f76de6575827ecb56b583c211da6b892f56",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Thơ trữ tình là gì? Đặc trưng và ví dụ",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-163651",
+        "sha256": "fb8149d1fd763a7442eaec9849e8c8c45afa499072ab4d5cbf33385366a73ddb",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "tiep-nhan-van-hoc.md": {
+      "before": "6c2b6989c3399432d71167d83a7983171129f24d5e33ca4f124ff5dfaa6b4526",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Tiếp nhận văn học là gì và các mức độ",
+        "Đề mục bổ sung nội dung": 2
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "9c5eebc335d45d1446c817e462207eddf353f3c608277705297f53cb3bce7249",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tieu-ban.md": {
+      "before": "f9524ed6962aa6c395c7af8929ab0679844435769f33a54601f2ff948c0e9d1b",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Cách làm tiêu bản hoa khô qua 4 bước",
+        "Đề mục bổ sung nội dung": 2
+      },
+      "observation": {
+        "against": "20261229-064353",
+        "sha256": "8138a57eebf7778c0fe6e9453f919a9c72a33e97f501605ae1c06fab67e206d9",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "trao-doi-von-tu.md": {
+      "before": "e9440e92a522c66a3e940fffb01940c4a27ee903cd9209054c470260e9c34653",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Cách trau dồi vốn từ tiếng Việt qua ngữ cảnh",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "3ed133c93215217797db48b410e6870c744dba3e3f8124d3244ec76e6a396a83",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "tu-dien-van-chuong.md": {
+      "before": "762ade3e6f604efe26250d818c4b7156313eea8046cce0dd12ac23cb0c1ecb7f",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Từ điển thuật ngữ văn học và tự sự học",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "373de18ca88af172cfdd7deeedc8a8b8e059a3146a7b5e7e7acb3b60eede7662",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "tu-luc-van-doan.md": {
+      "before": "c16eefed433e54c28ee373ddf8409fd1feec04b4f5a1c2966bcbfd9bae24abbb",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Tự Lực văn đoàn và các thành viên tiêu biểu",
+        "Đề mục bổ sung nội dung": 2
+      },
+      "observation": {
+        "against": "20261227-203647",
+        "sha256": "1ed08a9632a989f5b47a6a5bb5c80f148116094127ea1b7528537fa4905ec6ba",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tu-su.md": {
+      "before": "adddac964678fc67336c4f92ca3cc9015cbc8bdda4e8af215130a50b96e8830f",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Tự sự là gì? Ngôi kể và cách viết văn tự sự",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "7d1a281f7d074722aa0dd26083579d6a285494140e192d7d657f536b85f0a2b4",
+        "difference": "đề mục, thân bài"
+      },
+      "summary": "Đối chiếu đề mục, thân bài giữa các mốc"
+    },
+    "ty-le-vang-dan-trang.md": {
+      "before": "afa5ce7952bd0f4991c991a593b840da82e1240a136f665a70c5e46511820a9c",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Tỷ lệ vàng trong dàn trang sách và chia lề",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-065407",
+        "sha256": "3a358ff19e02046afcc3d3afdeb52f334a762346fe10fd3b49553eb155fe8b80",
+        "difference": "mô tả"
+      },
+      "summary": "Đối chiếu mô tả giữa các mốc"
+    },
+    "van-hoc-can-dai.md": {
+      "before": "d34fbc19b0a4fade47c03f8f364bf6949b971bb074d04a81a7f1f4385bc2a1c4",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Thể loại và trào lưu văn học cận đại Việt Nam",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "bb8a0b86fc5b65c98e0fe1a43a5aae6c8a3dc9546a4d1ff1297b8d566447c054",
+        "difference": "tiêu đề"
+      },
+      "summary": "Đối chiếu tiêu đề giữa các mốc"
+    },
+    "van-hoc-hien-dai.md": {
+      "before": "a3e30bc0258ece0e2d22e16bcd506dbcbd1873c899f1a2867b8037b4fad8ed45",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Văn học Việt Nam hiện đại từ đầu thế kỷ XX",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-163651",
+        "sha256": "785253fe4f75250e2637b3ed0f440d8569f2a0d2ce4324806568d646c90eb9e0",
+        "difference": "mô tả, đề mục"
+      },
+      "summary": "Đối chiếu mô tả, đề mục giữa các mốc"
+    },
+    "van-hoc-khang-chien.md": {
+      "before": "666632a697afb9ca037409e100171a6ba0dec33fb419ab2de4804de56db96f90",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Văn học kháng chiến và hình tượng người lính",
+        "Đề mục bổ sung nội dung": 1
+      },
+      "observation": {
+        "against": "20261227-163651",
+        "sha256": "8f4f4e046dd5863a9d451555c34511da4fc1d7ce5d7dcd949635f5b9048f8578",
+        "difference": "mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-lich-su.md": {
+      "before": "ef6b86cf38f954d5d3988c13ddfca518fcae65d7880a35612ac5dcdc89265731",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Sử liệu và hư cấu trong văn học lịch sử",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "eaf59be405bf8f3a504af89ca72cebd6c05bb5ffd65ad27dbc30aff2b6093206",
+        "difference": "tiêu đề, mô tả"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả giữa các mốc"
+    },
+    "van-hoc-nhan-hoc.md": {
+      "before": "b516ecee2bca2cd36fc76dc7fcabafc2b2accc701059ab5045eb7efd7c914af3",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Hình tượng con người trong văn học Việt Nam",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "96b330bf169e52bbb7641eaec1f4326e35e5a88fae61ace1f8f202eddc2037a6",
+        "difference": "mô tả"
+      },
+      "summary": "Đối chiếu mô tả giữa các mốc"
+    },
+    "van-hoc-phan-chien.md": {
+      "before": "346275fbcfc3f8933337208e90b2f9b9be2461e6aa60a6618cdd9c9886c87ede",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Văn học phản chiến và văn học hậu chiến",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "955f1e263a5993ef9bd7972f6f21d2d55a3c0d94853d30173aefb855c5512ca0",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "van-hoc-van-hoa.md": {
+      "before": "2a7b60aac4519f528fbeeb7e0d8664e95962307e3b9643d2252944c54558bb4c",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Bản sắc văn hóa dân tộc trong văn học Việt Nam",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "951f2730acb2d97449200988fdad419b8a1d63be6bd56b807ef09e2afa8108be",
+        "difference": "mô tả"
+      },
+      "summary": "Đối chiếu mô tả giữa các mốc"
+    },
+    "van-su-triet-bat-phan.md": {
+      "before": "56720ee7c44434a55cc16a32b127d33860b0d4077fb92b8db4c2e3a2525ace7b",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Nội dung và SEO",
+        "Tiêu đề sau": "Văn sử triết bất phân là gì và ví dụ",
+        "Đề mục bổ sung nội dung": 1
+      },
+      "observation": {
+        "against": "20261227-203647",
+        "sha256": "ead0ffe588f69994491f5cbb975bb3c78abd549c847b656873995b05d16081b4",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "viet-sach-kiem-tien.md": {
+      "before": "ba0165ba8bc3e6268378e4bab6dc6f3fcad8bc458add991e0c3398f1ed5be645",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Viết sách kiếm tiền và cách tính nhuận bút",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "c6fdaf43a9c1478a5fb99a09489cbf1a8537b1693eafe1461bf2c492dbb41e5e",
+        "difference": "tiêu đề"
+      },
+      "summary": "Đối chiếu tiêu đề giữa các mốc"
+    },
+    "xay-dung-nhan-vat.md": {
+      "before": "8bf4efa234af631e6ae462f36280746e31abcbbe54fb28cb238b54b068f758fc",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Cách xây dựng nhân vật trong tiểu thuyết",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "6fd7875a603884bdfd4226bf96fa3e936a92cae4312d62ea1947bb0d7f066cc0",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    },
+    "xu-huong-van-hoc.md": {
+      "before": "42f2a1cdb308af5faced3a9acf7e074b0e4b1c035c76e0f43d0fef4444d60ceb",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Văn học Việt Nam qua các thời kỳ lịch sử",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "ebe896b9f0436b930c0df2b635add9424554674c540d78bd7deeba84eb2d8618",
+        "difference": "mô tả"
+      },
+      "summary": "Đối chiếu mô tả giữa các mốc"
+    },
+    "yeu-van-hoc-nga.md": {
+      "before": "0b3b8abafc4fb9e1f91ca6bfb24c86c4f267b7e09727647b98c8bf6600a93476",
+      "report": "dot-4/nhavan-seo-16-thang.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Xử lý": "Trình bày hoặc tiêu đề",
+        "Tiêu đề sau": "Nên bắt đầu đọc văn học Nga từ tác phẩm nào",
+        "Đề mục bổ sung nội dung": 0
+      },
+      "observation": {
+        "against": "20261227-163651",
+        "sha256": "b96793a04266fe705bc202e2f5a1a2a295277a02a30d8df25b5c32f9cb7f9063",
+        "difference": "tiêu đề"
+      },
+      "summary": "Đối chiếu tiêu đề giữa các mốc"
+    }
+  }
+}

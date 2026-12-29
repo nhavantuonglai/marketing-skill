@@ -1,0 +1,266 @@
+{
+  "session_id": "20261227-163651",
+  "kind": "recovered",
+  "round": 5,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 5",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "cau-tu.md": {
+      "before": "962a632d806a998ac64d190a2a76ccbf99760ec4de5aad281556de60a694c0c1",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Cấu tứ trong thơ là gì và cách xác định"
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "00f23d5741a7d5f3b3dd168b29eb63e6921f42f1137707b95053cad1ff2f03aa",
+        "difference": "thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu thân bài, ngắt đoạn giữa các mốc"
+    },
+    "ky-uc-chekhov.md": {
+      "before": "387fe6c50f0382730f2c9a75b88e105026c49143c9ae48c2819f715aa5065fb6",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Ký ức trong truyện ngắn của Anton Chekhov"
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "bde5a81640fbe3b8e0403014079010b681ba0826037e2f39340f5846ac8e46ef",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nguyen-thanh-long.md": {
+      "before": "6319fae052a78a27c69bd66495c31f6832f5eadd2985dff777ca085d0ef04057",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Nguyễn Thành Long và truyện Lặng lẽ Sa Pa"
+      },
+      "observation": {
+        "against": "20261227-203647",
+        "sha256": "6322f445eeeaae1819130223bbbd374afc9f4e7aff4f23154814745913265ee4",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nguyen-thi.md": {
+      "before": "f380b67672304646031bed38d1f7343696c7bc6eb80cb4e00b0d44b58e1e8d7c",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Nguyễn Thi và những tác phẩm tiêu biểu"
+      },
+      "observation": {
+        "against": "20261227-203647",
+        "sha256": "5ca538c6ed691f699e3e8099ccb002c51c7a7ccc6507d134264d7ffaa74fc3cc",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nha-van-noi-tieng.md": {
+      "before": "813189a9dbaa9185f8d1baa5cccfe0d3e295e184c11b7deb7cba9a14ea2a2002",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "10 nhà văn Việt Nam và tác phẩm tiêu biểu"
+      },
+      "observation": {
+        "against": "20261227-203647",
+        "sha256": "20baff4982063eb2a4ff721236365009c7f915b69fd9618390f58184872fdccf",
+        "difference": "thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nha-van-thoi-xua.md": {
+      "before": "a38ae21d0adff4ea48ae1e14011d66115866a71c483fc18beae1f7ed0995c1d4",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Các nhà văn nổi tiếng Việt Nam thời xưa"
+      },
+      "observation": {
+        "against": "20261227-203647",
+        "sha256": "00f0258cb790f99cb88235b0bc0b3b46284037faa24ed3e5fa87143a02e9cffd",
+        "difference": "đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nha-van-viet-nam.md": {
+      "before": "41ebb5be82e0f48962257a1139768502604fe086d7c2a86409f1006cea5f4627",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Nhà văn Việt Nam qua các thời kỳ văn học"
+      },
+      "observation": {
+        "against": "20261227-203647",
+        "sha256": "32e753cf919a37707a47315c70ca44b49e8acbd2069d27692c09e5984cec9b62",
+        "difference": "liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nhap-mon-kinh-dien.md": {
+      "before": "9655b9486da0ba53214e5470e034f60d0d3edc3837e21bf7d9ef5d6e2b3496ba",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Nên đọc tác phẩm văn học kinh điển nào trước"
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "94a1cd6e62034ffda26c07ac494bcefa0cd82ea45f010f0a2b5976ea0f2ec8e3",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "than-phan-phu-nu.md": {
+      "before": "f9ebd51f24651f7413e532b3618d607942478cd0eb0a10b880ef24402baad474",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Thân phận người phụ nữ trong văn học Việt Nam"
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "5c184136d9328b5b01ff4fbe9f35bc53e2c05b718b42ad569d1604f96cde3904",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tho-moi.md": {
+      "before": "a74674703866abc0336ee948647f646c6b8a1007bb458d088654a3c498bfd96e",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Phong trào Thơ mới từ 1932 đến 1945"
+      },
+      "observation": {
+        "against": "20261227-203647",
+        "sha256": "24d6c557d93ec5f03b73f302979c9e94a436084966f10b7e32ef21b4fa19b408",
+        "difference": "thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tho-tru-tinh.md": {
+      "before": "fb8149d1fd763a7442eaec9849e8c8c45afa499072ab4d5cbf33385366a73ddb",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Thơ trữ tình là gì? Đặc trưng và ví dụ"
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "9e7e7d199ce7413da759b057ceab21ce6d5d5cb13a4cb023628795f43c4aaa43",
+        "difference": "liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-hien-dai.md": {
+      "before": "785253fe4f75250e2637b3ed0f440d8569f2a0d2ce4324806568d646c90eb9e0",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Văn học Việt Nam hiện đại từ đầu thế kỷ XX"
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "4ee0c42829bf7625607b13822c74e76945a7cc9ee91b27a82c3bb23a1dd8c65d",
+        "difference": "liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-hoc-khang-chien.md": {
+      "before": "8f4f4e046dd5863a9d451555c34511da4fc1d7ce5d7dcd949635f5b9048f8578",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Văn học kháng chiến và hình tượng người lính"
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "4337d386bb87acf27469bb21ee5a89be70f8208674d6eb1c4aed4bf6bb2dfbe5",
+        "difference": "liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-nhan-giai-pham.md": {
+      "before": "c189d612d39e1ebd1128d958ba2665d9798cf1c1c880dce951b83b03437efe72",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Nhân Văn Giai Phẩm và bối cảnh năm 1956"
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "057d391d3c1d67c99597ee448a28b2bee2bbf0f55467d46a72b2d325f4b4058f",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "vi-nghe-thuat.md": {
+      "before": "9d03e5acd57b72b2a653f64623875ff09a0951dd12d02904f0e25800b8a72fbb",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Nghệ thuật vị nghệ thuật là gì"
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "a330b931be01976c50f77b8282db4801a50e5c3f008b20002e1255a95097bfde",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "vi-nhan-sinh.md": {
+      "before": "5f4a53e6a294542e5ca5b799fac04e85d1bdf7eeab62013189f64b641881cf5c",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Nghệ thuật vị nhân sinh là gì"
+      },
+      "observation": {
+        "against": "20261228-062010",
+        "sha256": "d47184996315589fb6c181b7b353f2ed41a732f3ef2dd105083b041c573c9c3d",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "yeu-van-hoc-nga.md": {
+      "before": "b96793a04266fe705bc202e2f5a1a2a295277a02a30d8df25b5c32f9cb7f9063",
+      "report": "dot-5/seo-dot-5.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề sau": "Nên bắt đầu đọc văn học Nga từ tác phẩm nào"
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "f210712eed7c17bc9cb32e8264391542ecf1a3baf3b4638a5613d5988d748cac",
+        "difference": "liên kết"
+      },
+      "summary": "Đối chiếu liên kết giữa các mốc"
+    }
+  }
+}

@@ -1,0 +1,2900 @@
+{
+  "session_id": "20261227-210630",
+  "kind": "recovered",
+  "round": 7,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 7",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "cau-tu.md": {
+      "before": "00f23d5741a7d5f3b3dd168b29eb63e6921f42f1137707b95053cad1ff2f03aa",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cấu tứ trong thơ là gì và cách xác định",
+        "Vùng sửa": 9
+      },
+      "after": "5c8343aabd5d7faaa1105e8ce20d9e00f1142f9252784705e591299b82269830",
+      "delta": [
+        [
+          43,
+          1,
+          [
+            "Trong _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử, cảnh vườn buổi sớm nhường chỗ cho dòng sông dưới trăng, rồi hình người dần nhòa đi trong sương khói. Từ cảnh nhìn rõ đến bóng dáng khó nhận ra, cách sắp xếp hình ảnh khiến khoảng cách giữa người ngắm và người được nhớ mỗi lúc một lớn.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Chẳng hạn, con thuyền chở trăng trong _Đây thôn Vĩ Dạ_ gắn với câu hỏi về việc có kịp trở về trong đêm hay không. Nếu tách con thuyền khỏi chữ _kịp_, ta dễ bỏ qua cảm giác chờ đợi và nỗi lo lỡ hẹn.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Trong _Quê hương_ của Tế Hanh, chiếc thuyền được miêu tả ở hai thời điểm. Lúc ra khơi, nó lao về phía trước. Khi trở về, nó nằm yên trên bến. Nhờ đặt hai dáng vẻ ấy cạnh nhau, nhà thơ gợi được cả sức mạnh lẫn sự mệt nhọc sau một ngày lao động.\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "Học lý thuyết về cấu tứ, tứ thơ và tượng trưng chỉ là bước đầu, quan trọng hơn là phải áp dụng vào phân tích các tác phẩm cụ thể. Các bạn nên chọn những bài thơ điển hình trong chương trình để thực hành, mỗi bài nên phân tích nhiều lần từ nhiều góc độ khác nhau. Có thể bắt đầu với những bài thơ tương đối đơn giản như _Đất nước_ của Nguyễn Khoa Điềm, _Việt Bắc_ của Tố Hữu, rồi dần dần chuyển sang những bài phức tạp hơn như _Đây thôn Vĩ Dạ,_ _Sóng,_ _Từ ấy._ Khi phân tích, cần viết ra giấy hoặc gõ thành văn bản hoàn chỉnh, không chỉ suy nghĩ trong đầu, vì việc diễn đạt bằng lời văn sẽ giúp tư duy trở nên rõ ràng và logic hơn.\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "Để hiểu sâu về cấu tứ, tứ thơ và tượng trưng, các bạn không nên chỉ giới hạn trong những bài thơ có trong sách giáo khoa mà cần mở rộng vốn đọc. Nên đọc thêm các tập thơ của những nhà thơ lớn như Xuân Diệu (1916 – 1985), Huy Cận, Hàn Mặc Tử, Chế Lan Viên, Tố Hữu, Xuân Quỳnh, Nguyễn Duy, Tế Hanh và nhiều người khác.\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "Phân tích cách Hàn Mặc Tử chuyển cảnh qua ba khổ thơ trong _Đây thôn Vĩ Dạ_. Các câu hỏi ở mỗi khổ cho thấy tâm trạng người nói thay đổi ra sao?\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Gợi ý trả lời. Khổ đầu mở bằng một câu hỏi về việc trở về thôn Vĩ. Tiếp đó là nắng trên hàng cau, màu xanh của vườn và khuôn mặt sau lá trúc. Những [hình ảnh thơ](https://nhavan.vn/bai-viet/hinh-anh-tho) ấy gợi một nơi chốn rất gần gũi.\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "Sang khổ hai, gió và mây đi hai ngả. Câu hỏi về con thuyền chở trăng đặt thêm một giới hạn về thời gian. Điều người nói mong đợi liệu có đến kịp?\r\n"
+          ]
+        ],
+        [
+          225,
+          3,
+          [
+            "Ở khổ cuối, sương khói làm mờ hình người. Câu hỏi khép lại bài thơ chuyển từ chuyện đi hay về sang nỗi băn khoăn về tình cảm. Cả ba khổ đều có câu hỏi, nhưng điều người nói muốn biết đã khác đi.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "## Gợi ý xác định tứ thơ trong Sóng\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "So sánh cách tổ chức lời thơ trong _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử và tám câu mở đầu _Việt Bắc_ của Tố Hữu.\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "Ở _Đây thôn Vĩ Dạ_, ba câu hỏi xuất hiện trong ba khung cảnh khác nhau. Người đọc không nghe thấy một lời đáp rõ ràng. Cảm giác xa cách vì thế kéo dài tới cuối bài.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "Trong _Việt Bắc_, bốn câu đầu là lời hỏi của người ở lại. Bốn câu tiếp cho thấy người ra đi nghe và cảm nhận lời ấy. Cái nắm tay trong phút chia xa có thể được đọc như một lời đáp không thành tiếng.\r\n"
+          ]
+        ],
+        [
+          265,
+          5,
+          [
+            "Cả hai tác giả đều dùng câu hỏi để gợi tình cảm. Điểm khác nằm ở cách tổ chức lời đáp. Một bài để ngỏ nỗi băn khoăn, bài kia đưa người đọc từ lời hỏi sang cử chỉ của người được hỏi.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài, ngắt đoạn"
+    },
+    "dien-tu-van-hoc-1990.md": {
+      "before": "e05d7756f18ee037e33fb17157eb00fd1d7cab09d7e720c09a8a66d0a1e9d495",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 1990 của Octavio Paz",
+        "Vùng sửa": 3
+      },
+      "after": "2ded70204c0832a727ea34eec09fe163856559af8277ed7204499690c9299e06",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "a2dfb88cd4befed6cb0ebcc352316e73e26a0f565cc6550b621bed25bb7d6c96",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 1990 của Octavio Paz\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 1990, Octavio Paz kể về hành trình đi tìm hiện tại và mối liên hệ giữa thơ ca với lịch sử.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 1990, Octavio Paz kể về hành trình đi tìm hiện tại và mối liên hệ giữa thơ ca với lịch sử._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 1990 của Octavio Paz. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-1991.md": {
+      "before": "0ba7e230caf5b1f879ca95024ab2c8c8c3b99a508bb0637ef095e44f0a69655b",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 1991 của Nadine Gordimer",
+        "Vùng sửa": 3
+      },
+      "after": "4a499202129d7f3251305bbb8a5ba39ee0a638b97fa41e871cac46eabc97e386",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "e775fa9e38b381c3fb6cfba448bd101db761da7cdfdf8735222a98821163ba0a",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 1991 của Nadine Gordimer\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 1991, Nadine Gordimer suy ngẫm về việc viết văn, đời sống của nhà văn và trách nhiệm trước xã hội.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 1991, Nadine Gordimer suy ngẫm về việc viết văn, đời sống của nhà văn và trách nhiệm trước xã hội._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 1991 của Nadine Gordimer. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-1992.md": {
+      "before": "9db4845cdd02b8caf4ad1f32622b5aec127dc406df2f151227e939b27c9f2f13",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 1992 của Derek Walcott",
+        "Vùng sửa": 4
+      },
+      "after": "7b049548a6eb7bd79cad3d8ced157df6ddca8d5b8adf125cec94e8539988bc0f",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "b66f56dd69498d5c21abedce7bdc76f451cfdad0496e221177dd92aad94570bd",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, đề mục, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 1992 của Derek Walcott\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 1992, Derek Walcott đi từ một buổi diễn ở Trinidad đến câu chuyện về ký ức và lịch sử quần đảo Antilles.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 1992, Derek Walcott đi từ một buổi diễn ở Trinidad đến câu chuyện về ký ức và lịch sử quần đảo Antilles._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 1992 của Derek Walcott. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "## Quần đảo Antilles và những mảnh vỡ của ký ức sử thi, Derek Walcott\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-1993.md": {
+      "before": "c0a3b1b8795ad508db665dd6256aa31e32fad256eee753736993b1b84adb4ae4",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 1993 của Toni Morrison",
+        "Vùng sửa": 3
+      },
+      "after": "39228c3dfb1e9f2a853e017308e7a6757cba95555dbc2804a2d83dad7a02ee87",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 1993 của Toni Morrison\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 1993, Toni Morrison kể chuyện một bà lão mù và con chim trong tay những người trẻ để bàn về sức sống của ngôn ngữ.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 1993, Toni Morrison kể chuyện một bà lão mù và con chim trong tay những người trẻ để bàn về sức sống của ngôn ngữ._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 1993 của Toni Morrison. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "dien-tu-van-hoc-1994.md": {
+      "before": "eb74f9488a069023bdebe3a3e047b4d6c4290a995e8c6d359a5477ec681cf8d9",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 1994 của Kenzaburo Oe",
+        "Vùng sửa": 3
+      },
+      "after": "db87a351e9298f4958ba3198cab99aa45cb688d722a8b3e4187acdf1006030bd",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "a274fe31b201af4b1ced359021eadf10daa8129ec5f114e0d5d9c39a68e6f64b",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 1994 của Kenzaburo Oe\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 1994, Kenzaburo Oe nhìn lại tuổi thơ trong chiến tranh và những mâu thuẫn của nước Nhật hiện đại.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 1994, Kenzaburo Oe nhìn lại tuổi thơ trong chiến tranh và những mâu thuẫn của nước Nhật hiện đại._\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 1994 của Kenzaburo Oe. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-1995.md": {
+      "before": "1bf0cb11ba82011ee9203671f1117750da644a8cc4e285dc353232267bccaa64",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 1995 của Seamus Heaney",
+        "Vùng sửa": 3
+      },
+      "after": "dd9628dc80e3480f5740a50a4143928e3336660ebcce69b16e65b3e84fb329a5",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "6f10fe679e26a1adcf5d721494edb4d1948f02c778262adc08d10944fc22eec3",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 1995 của Seamus Heaney\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 1995, Seamus Heaney trở về với ký ức tuổi thơ ở Ireland để lý giải điều khiến ông tin vào thơ ca.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 1995, Seamus Heaney trở về với ký ức tuổi thơ ở Ireland để lý giải điều khiến ông tin vào thơ ca._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 1995 của Seamus Heaney. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-1996.md": {
+      "before": "353027ebfed607e238bff607c76d9e5bf3e6d7be932f017a653ff059530fbd6c",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel 1996 của Wisława Szymborska",
+        "Vùng sửa": 3
+      },
+      "after": "07f6f3fd0ee4bb36469b610d6028b10db7644f35d740af655187649e31f86834",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "fec33db68d6c3b94291525ff20ff60a392548b69331b685d1d4fc11a1b984afa",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel 1996 của Wisława Szymborska\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 1996, Wisława Szymborska bàn về sự ngạc nhiên và khả năng thừa nhận mình chưa biết của người làm thơ.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 1996, Wisława Szymborska bàn về sự ngạc nhiên và khả năng thừa nhận mình chưa biết của người làm thơ._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 1996 của Wisława Szymborska. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-1997.md": {
+      "before": "cc6d92eea90f371d85591e6ae1ea21a53fb82f8d4f0c23d8195f374fd69a090e",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 1997 của Dario Fo",
+        "Vùng sửa": 6
+      },
+      "after": "473c66a3f5bbe3ed1ce879ceaa0cc4ec331d8d8076ab1725ef41e190b52653a8",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "07da4ab998ea20fa091b5ffd6cb51785faf1c3be2daa4df7e8657d983094cf9f",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, đề mục, liên kết, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 1997 của Dario Fo\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 1997, Dario Fo dùng tranh và lời kể để nói về những người làm trò dám châm biếm kẻ có quyền.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 1997, Dario Fo dùng tranh và lời kể để nói về những người làm trò dám châm biếm kẻ có quyền._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 1997 của Dario Fo. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Trong _Against Jesters Who Defame and Insult_, người làm trò là người bị buộc tội phỉ báng và xúc phạm. Dario Fo mượn lời của một đạo luật để mở đầu câu chuyện về những người dùng tiếng cười để chỉ trích kẻ có quyền. Các bức vẽ ông giơ lên trong lúc kể cũng là một phần của màn trình diễn.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Đọc diễn từ trên giấy, có lúc ta gặp lời bình về một hình vẽ chưa được miêu tả bằng lời. Đó là lúc nên chú ý tới cách Fo dùng tranh để dẫn chuyện. Người nghe vừa theo dõi lời kể vừa nhìn thấy cách người kể sắp đặt nhân vật trong tranh.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Từ chuyện những người làm trò thời trung đại, Fo trở về với kinh nghiệm làm sân khấu của mình và Franca Rame. Lời cảm ơn dành cho bà ở cuối bài cũng là lời ghi nhận công sức của người cùng ông làm nên những vở diễn.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "## Chống những người làm trò bị buộc tội phỉ báng và xúc phạm, Dario Fo\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-1998.md": {
+      "before": "3ea0d2a61de03e87d0e604ba5f81fb4fc4365521b22446a25f5f4645a855aa86",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 1998 của José Saramago",
+        "Vùng sửa": 3
+      },
+      "after": "41dd6620774884c2c10e3bb657f804c5325d4d049739d1aa93e494556bb9d770",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "d583dc5c34f4f3ac428d40174b32a3bba9e46ff8c3d36350bdfd55124c7b3098",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 1998 của José Saramago\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 1998, José Saramago kể lại cách những nhân vật do ông tạo nên dần trở thành người thầy của chính ông.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 1998, José Saramago kể lại cách những nhân vật do ông tạo nên dần trở thành người thầy của chính ông._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 1998 của José Saramago. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-1999.md": {
+      "before": "f42c70de583fce346e2bd22162dc2801bbd219d7ec89f5bf03396417c1e66abc",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 1999 của Günter Grass",
+        "Vùng sửa": 4
+      },
+      "after": "5046733f0eb2d71fdb54949a7986a7471b5272c59f0ad6806b04873f8daca0ba",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "dd20974aa0374072a7d77ed98db50834b7d77b0e579cc53fcbfee769e39dfd1f",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 1999 của Günter Grass\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 1999, Günter Grass gợi lại sức hấp dẫn của truyện dài đăng nhiều kỳ và lời hẹn còn tiếp với người đọc.\r\n"
+          ]
+        ],
+        [
+          10,
+          2,
+          [
+            "  - gunter grass\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 1999, Günter Grass gợi lại sức hấp dẫn của truyện dài đăng nhiều kỳ và lời hẹn còn tiếp với người đọc._\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 1999 của Günter Grass. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-2000.md": {
+      "before": "5b5439592367790dc0c4c8041068fa70ca038555c12dadaa79f4b09afa66debd",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 2000 của Cao Hành Kiện",
+        "Vùng sửa": 3
+      },
+      "after": "8399420083e80e61a3d68c99c97e421f668b63b8901074c5649ae0671b67789f",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "b6bd0ba9369ce4c8ab299c4ad8381158672bff3450eef9a8a83f92f91daf3db3",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 2000 của Cao Hành Kiện\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 2000, Cao Hành Kiện bàn về tiếng nói cá nhân của nhà văn và lý do văn chương cần được tự do.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 2000, Cao Hành Kiện bàn về tiếng nói cá nhân của nhà văn và lý do văn chương cần được tự do._\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 2000 của Cao Hành Kiện. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-2001.md": {
+      "before": "8731c8aa76b5da8ecb80af11d4c9e0930013bc93f452e88b6ad36579d357768b",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 2001 của V. S. Naipaul",
+        "Vùng sửa": 3
+      },
+      "after": "556f067692d11ee7dc621b988a2fa651e496f25aaabebfe8cab595ba9c3e1839",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "a8f9c96a85753771156babbf9b1c2590d68c77f2713d7bd25094b22bc6754066",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 2001 của V. S. Naipaul\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 2001, V. S. Naipaul lần theo những ký ức ở Trinidad và hành trình tìm chất liệu cho trang viết.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 2001, V. S. Naipaul lần theo những ký ức ở Trinidad và hành trình tìm chất liệu cho trang viết._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 2001 của V. S. Naipaul. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-2002.md": {
+      "before": "8fb58cf02af4b63a02da2fef78ad08757068ac28e8b2fd87deacce5f5bfcd8d4",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 2002 của Imre Kertész",
+        "Vùng sửa": 5
+      },
+      "after": "7d6ee02c18cee376422374ff14f68eec78f501a65826c9f2da24261cfb391042",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "c42ee29579c77c5f0fafcb3a66bc4ee09beeb093dbe728753673c75922ea50d0",
+        "difference": "tiêu đề, mô tả, liên kết, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 2002 của Imre Kertész\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 2002, Imre Kertész nhìn lại trải nghiệm sống sót sau trại tập trung và con đường đến với văn chương.\r\n"
+          ]
+        ],
+        [
+          9,
+          1,
+          [
+            "  - nobel van hoc 2002\r\n"
+          ]
+        ],
+        [
+          13,
+          1,
+          [
+            "  - dien tu nobel van hoc 2002\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 2002, Imre Kertész nhìn lại trải nghiệm sống sót sau trại tập trung và con đường đến với văn chương._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 2002 của Imre Kertész. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-2003.md": {
+      "before": "b700d201a46aea1026e58792348c71f9137354cdd6e9cab111259b1000b120b3",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 2003 của J. M. Coetzee",
+        "Vùng sửa": 3
+      },
+      "after": "de47d4b7bbebe592fcb9d8f6d707f6d97175a0b9a7069fdebcd1be417808609e",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "151439adb72ed7c29f0d70aa439b2f83eb01044cad2b3a14474b655311f8f4f6",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 2003 của J. M. Coetzee\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 2003, J. M. Coetzee kể về Robinson Crusoe và người viết trong một câu chuyện về nguồn gốc của lời kể.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 2003, J. M. Coetzee kể về Robinson Crusoe và người viết trong một câu chuyện về nguồn gốc của lời kể._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 2003 của J. M. Coetzee. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-2004.md": {
+      "before": "949ff8759ab3528ea35d759ece41b9af244637bb9fbe70c0f64104ca7678d601",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel 2004 của Elfriede Jelinek",
+        "Vùng sửa": 4
+      },
+      "after": "3c37703b7e27a1cb266a8ed88c00862e09aa20631dd5fe8acfd32185505ed39e",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "b2e46e45972c34ef16c56451fc6165d7e94914087453cabd0e0cf29bd6229d1b",
+        "difference": "tiêu đề, mô tả, thân bài, ngắt đoạn"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài, ngắt đoạn",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel 2004 của Elfriede Jelinek\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 2004, Elfriede Jelinek đặt câu hỏi về vị trí của người viết bên lề đời sống và sức mạnh của ngôn ngữ.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 2004, Elfriede Jelinek đặt câu hỏi về vị trí của người viết bên lề đời sống và sức mạnh của ngôn ngữ._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 2004 của Elfriede Jelinek. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ],
+        [
+          55,
+          0,
+          [
+            "Diễn từ của Elfriede Jelinek được ghi hình trước và trình chiếu ngày 7 tháng 12 năm 2004 tại Viện Hàn lâm Thụy Điển ở Stockholm.\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-2005.md": {
+      "before": "694db27a4e408189aa4127c6937b2e7fc5a12989889a8ef7ff5a0152ff6bd71d",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 2005 của Harold Pinter",
+        "Vùng sửa": 4
+      },
+      "after": "4b129ec2cc2d9eb1b112506935b66a2727a29c5d5c632241ed12c3a8ff3e5a52",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "878d7901f734fb98d59a2f876515a1834d64d3c8627a39a1abf24208c9ab5c8c",
+        "difference": "tiêu đề, mô tả, thân bài, ngắt đoạn"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài, ngắt đoạn",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 2005 của Harold Pinter\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 2005, Harold Pinter đối chiếu việc tìm kiếm sự thật trên sân khấu với cách quyền lực chính trị sử dụng ngôn ngữ.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 2005, Harold Pinter đối chiếu việc tìm kiếm sự thật trên sân khấu với cách quyền lực chính trị sử dụng ngôn ngữ._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 2005 của Harold Pinter. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ],
+        [
+          52,
+          0,
+          [
+            "\r\n",
+            "Viện Hàn lâm Thụy Điển trình chiếu bản ghi hình diễn từ của Harold Pinter tại Stockholm ngày 7 tháng 12 năm 2005.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-2006.md": {
+      "before": "e0f21c882ab93ab6d3c401665c6e12f97eaedf3b72371ab01b03cc7a1bb044c0",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 2006 của Orhan Pamuk",
+        "Vùng sửa": 3
+      },
+      "after": "bbf252e5607ba7c621f93a67e53444dd86377ddabb25a1253bb814b62d64ffad",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "ef56f2eb50a7a428353aa80dfe586e8efdea0b37f5ce8bbe6b3f616bcab2b03c",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 2006 của Orhan Pamuk\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 2006, Orhan Pamuk kể về chiếc va li đựng bản thảo của cha và những năm tháng một mình viết văn.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 2006, Orhan Pamuk kể về chiếc va li đựng bản thảo của cha và những năm tháng một mình viết văn._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 2006 của Orhan Pamuk. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-2007.md": {
+      "before": "956e326322be7c21827c49c47842e87342f4809b81fcc46501ff028c11c7d0af",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 2007 của Doris Lessing",
+        "Vùng sửa": 6
+      },
+      "after": "7c35421482d4e7471de0471de8b77283f5b811487d2287c76c7148f2547f818a",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "04bb7a341778d309fc0ac8f0fa063d5c545b23378ecaa50a0056d4d436bae6a4",
+        "difference": "tiêu đề, mô tả, thân bài, ngắt đoạn"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài, ngắt đoạn",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 2007 của Doris Lessing\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 2007, Doris Lessing đặt hai trường học ở Zimbabwe và Anh cạnh nhau để nói về cơ hội đọc sách.\r\n"
+          ]
+        ],
+        [
+          9,
+          1,
+          [
+            "  - nobel van hoc 2007\r\n"
+          ]
+        ],
+        [
+          13,
+          1,
+          [
+            "  - dien tu nobel van hoc 2007\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 2007, Doris Lessing đặt hai trường học ở Zimbabwe và Anh cạnh nhau để nói về cơ hội đọc sách._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 2007 của Doris Lessing. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ],
+        [
+          54,
+          0,
+          [
+            "\r\n",
+            "Ngày 7 tháng 12 năm 2007 tại Viện Hàn lâm Thụy Điển ở Stockholm, Nicholas Pearson, nhà xuất bản của Doris Lessing tại Anh, đọc diễn từ thay bà.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-2008.md": {
+      "before": "c53a9c76601e3973512ef02f719d04410c09709cf9eb34194df7c0946bfe41cc",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel 2008 của J. M. G. Le Clézio",
+        "Vùng sửa": 3
+      },
+      "after": "20f8e57e22f90d2f6080aff201ed49371a965e2405e58f6bbed1eb7aacd3d33e",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "e997bedb41cb43c9f03a2888c97f040ebab134b842e11f8b7c240db7f24eac9f",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel 2008 của J. M. G. Le Clézio\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 2008, J. M. G. Le Clézio đặt câu hỏi về ý nghĩa của việc viết trong một thế giới còn nhiều người không có sách để đọc.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 2008, J. M. G. Le Clézio đặt câu hỏi về ý nghĩa của việc viết trong một thế giới còn nhiều người không có sách để đọc._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 2008 của J. M. G. Le Clézio. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-2009.md": {
+      "before": "3773f47f2a66281f02b1697c8191065d62568005dbfae86adff5d20ccf655f45",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel Văn học 2009 của Herta Müller",
+        "Vùng sửa": 3
+      },
+      "after": "a70d1ddd49ff5feeaf0a486fe3222bdde1d6baf4e4eab51a2292f784ef65c1a5",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "c0fd596443734073ce695a26eccb2a399289d483eda661e8a16c60e0a745da19",
+        "difference": "tiêu đề, mô tả, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel Văn học 2009 của Herta Müller\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 2009, Herta Müller từ câu hỏi của mẹ về chiếc khăn tay kể lại đời sống dưới chế độ độc tài ở Romania.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 2009, Herta Müller từ câu hỏi của mẹ về chiếc khăn tay kể lại đời sống dưới chế độ độc tài ở Romania._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 2009 của Herta Müller. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc-2025.md": {
+      "before": "1a1763595691a9693cb6188c85dcb834cefd692a9f6b0c5bd0160c2119b78683",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "version-changed",
+      "report_data": {
+        "Tiêu đề mới": "Diễn từ Nobel 2025 của László Krasznahorkai",
+        "Vùng sửa": 6
+      },
+      "after": "5670f22adb127de867c8cf551ece9844c5b30b28efbe71492d92500976da1768",
+      "observation": {
+        "against": "van-at-import",
+        "sha256": "390387ad96c8bd8c91f83f9aac78a776e6df1d6da69bd051e0954de303e21fcd",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài"
+      },
+      "summary": "Sửa tiêu đề, mô tả, đề mục, thân bài",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Diễn từ Nobel 2025 của László Krasznahorkai\r\n",
+            "description: Trong diễn từ Nobel Văn học năm 2025, László Krasznahorkai chuyển từ câu chuyện về hy vọng sang những thiên thần và phẩm giá con người.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong diễn từ Nobel Văn học năm 2025, László Krasznahorkai chuyển từ câu chuyện về hy vọng sang những thiên thần và phẩm giá con người._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Sau phần giới thiệu là bản dịch diễn từ Nobel Văn học năm 2025 của László Krasznahorkai. Ban biên tập ưu tiên bản gốc của [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) do Nobel Prize công bố. Với văn bản viết bằng hệ chữ khác chữ Latin, ban biên tập sử dụng bản tiếng Anh trên trang Nobel Prize.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Trong bức tranh toàn cảnh của văn học thế giới thế kỷ XXI, giữa những tiếng nói ồn ào và những trào lưu đứt gãy không ngừng, László Krasznahorkai (sinh năm 1954) nổi lên như một nhà văn của những khoảnh khắc hậu tận thế, một bậc thầy trong việc khắc họa sự suy tàn của các hệ thống niềm tin và sự bất lực của con người trước vòng xoáy thời gian. Khác với những nhà văn tìm kiếm hy vọng ở các giải pháp chính trị hay triết học duy lý, Krasznahorkai chọn cách lặn sâu vào vực thẳm của sự tuyệt vọng, dùng một hệ thống văn xuôi phức tạp, dài dòng và đầy ám ảnh để phơi bày hiện thực rạn nứt của xã hội hiện đại. Quyết định của Viện Hàn lâm Thụy Điển khi trao tặng ông giải thưởng Nobel Văn học năm 2025 _vì tác phẩm hấp dẫn và có tầm nhìn xa của ông, giữa nỗi kinh hoàng tận thế, khẳng định lại sức mạnh của nghệ thuật_ không chỉ là một sự ghi nhận tài năng cá nhân, mà còn là lời khẳng định về sức mạnh cứu rỗi của nghệ thuật trước sự phi lý của tồn tại. Bài phân tích dưới đây sẽ đi sâu vào việc giải mã bối cảnh hình thành [tư tưởng](https://nhavan.vn/bai-viet/nghi-ngo-nhan-thuc), thi pháp văn xuôi độc bản và đặc biệt là chiều sâu triết lý được thể hiện qua diễn từ Nobel năm 2025 của ông, qua đó phác họa chân dung một trí thức luôn kiên trì giữ lấy phẩm giá con người ngay cả khi thế giới đang trượt dài vào bóng tối.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "_Phẩm giá loài người_ là nhan đề tiếng Việt do bài viết này dùng để giới thiệu diễn từ. Bản tiếng Anh trên trang Nobel ghi tên tác giả và loại văn bản, không đặt nhan đề riêng. Điều [thú vị](https://nhavan.vn/bai-viet/chu-x-bi-an) ở lời mở đầu là Krasznahorkai định nói về hy vọng, nhưng khi thấy mình đã cạn hy vọng, ông lại chuyển sang nói về những thiên thần.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "## Diễn từ Nobel Văn học năm 2025 của László Krasznahorkai\r\n"
+          ]
+        ]
+      ],
+      "reconstruction": "Khôi phục từ bảng đối chiếu; đã xác nhận SHA-256 sau sửa.",
+      "next": "Đối chiếu thay đổi sau đợt đã lưu trước QA"
+    },
+    "dien-tu-van-hoc.md": {
+      "before": "ee5cd6e810b954a59eec2b6fee88f6bd41d1ac30e6ba9f348813d574bd95b147",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "20 diễn từ Nobel Văn học từ 1990 đến 2009",
+        "Vùng sửa": 8
+      },
+      "after": "3457f61b2aeff2bbdc17c06a71208ce5d2dcd81d636eba322cb29d0a14136898",
+      "delta": [
+        [
+          95,
+          1,
+          [
+            "Bảng dưới đây giới thiệu 20 diễn từ Nobel Văn học từ năm 1990 đến năm 2009, cũng là phạm vi của phần bình luận tiếp theo. Ngoài giai đoạn này, bạn có thể đọc thêm [diễn từ Nobel Văn học năm 2025 của László Krasznahorkai](https://nhavan.vn/bai-viet/dien-tu-van-hoc-2025).\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "| Derek Walcott | [Quần đảo Antilles và những mảnh vỡ của ký ức sử thi](https://nhavan.vn/bai-viet/dien-tu-van-hoc-1992) | 1992 |\r\n"
+          ]
+        ],
+        [
+          105,
+          2,
+          [
+            "| Wisława Szymborska | [Nhà thơ và thế giới](https://nhavan.vn/bai-viet/dien-tu-van-hoc-1996) | 1996 |\r\n",
+            "| Dario Fo | [Chống những người làm trò bị buộc tội phỉ báng và xúc phạm](https://nhavan.vn/bai-viet/dien-tu-van-hoc-1997) | 1997 |\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "| Orhan Pamuk | [Chiếc va li của cha tôi](https://nhavan.vn/bai-viet/dien-tu-van-hoc-2006) | 2006 |\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "| J. M. G. Le Clézio | [Trong khu rừng của những nghịch lý](https://nhavan.vn/bai-viet/dien-tu-van-hoc-2008) | 2008 |\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Trước tiên, hãy xem chúng ta đang đọc những ai. Ngoài tên tác giả và năm nhận giải, có thể đối chiếu nơi sinh, nơi cư trú, ngôn ngữ sáng tác và thể loại mà mỗi người thường viết.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Một điểm chung khác là tuổi của các tác giả. Trong nhóm 20 người nhận giải từ năm 1990 đến năm 2009, người sinh sớm nhất là Octavio Paz, năm 1914, và người sinh muộn nhất là Herta Müller, năm 1953. Có 15 người sinh từ năm 1920 đến hết năm 1940.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "doc-hieu-tho.md": {
+      "before": "5c248464a4a92da18a15317c190ac7091c102c879fa57d362c5cb7d776cb48a0",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách đọc hiểu thơ qua chủ đề và mạch cảm xúc",
+        "Vùng sửa": 27
+      },
+      "after": "1128af5a9db9b5177a055fba280c1607d670e96e492583e10fc76dbd12abd573",
+      "delta": [
+        [
+          40,
+          1,
+          [
+            "Chủ đề của một văn bản cần được phát biểu cụ thể hơn tên đề tài. Đoạn trích _Đất Nước_ thuộc chương V trường ca _Mặt đường khát vọng_ của Nguyễn Khoa Điềm gợi suy nghĩ về vai trò của nhân dân trong việc làm nên đất nước. _Sóng_ của Xuân Quỳnh lại khám phá nỗi nhớ và khát vọng gắn bó trong tình yêu.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Trong _Mùa xuân nho nhỏ_ của Thanh Hải, người nói đi từ niềm vui trước mùa xuân của thiên nhiên đến mong muốn góp một phần nhỏ bé của mình cho cuộc đời. Hình ảnh con chim và bông hoa trở lại ở phần sau giúp nối hai ý ấy.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "_Tây Tiến_ là tên đơn vị mà Quang Dũng từng tham gia. Biết điều này, người đọc sẽ nghe rõ hơn sắc thái của tiếng gọi ở câu mở đầu. Nhà thơ đang gọi cả một đoàn quân từng gắn bó với mình, chứ không chỉ nhắc đến hướng hành quân.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Trong _Vội vàng_ của Xuân Diệu, người nói tự xưng _tôi_ ở đầu bài rồi chuyển sang _ta_ ở đoạn cuối. Có thể đọc sự thay đổi ấy cùng với những động từ diễn tả ước muốn ngày càng mạnh. Riêng đại từ _ta_ chưa đủ để kết luận người nói đang đại diện cho cả một cộng đồng.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Trong _Bên kia sông Đuống_ của Hoàng Cầm, người nói hướng lời đến một người được gọi là _em_. Những hình ảnh về quê hương Kinh Bắc được gợi lại trong thế đối lập giữa ngày yên bình và cảnh quê hương bị giặc chiếm đóng.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Trong _Mùa xuân chín_ của Hàn Mặc Tử, tiếng hát trên đồi đưa người khách xa đến nỗi nhớ làng. Khi đọc tới câu hỏi về người chị gánh thóc, hãy thử phân biệt cảnh đang hiện ra trước mắt với cảnh chỉ có trong ký ức.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Giọng ngợi ca có thể đi cùng giọng tâm tình trong một bài thơ. Trong _Việt Bắc_, lời hỏi thăm ở buổi chia tay và những câu kể về đoàn quân ra trận có nhịp điệu khác nhau. Cần chỉ rõ đang nói về đoạn nào trước khi gọi tên giọng điệu.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Ở cuối _Quê hương_ của Tế Hanh, người xa quê nhớ màu nước, màu cá, cánh buồm rồi bất ngờ nhắc tới mùi biển. Chi tiết cuối cùng cho thấy sự gắn bó với làng chài qua một cảm giác rất riêng của người từng sống ở đó.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Âm hưởng của _Tiếng thu_ của Lưu Trọng Lư được tạo nên một phần bởi những câu hỏi lặp lại. Sau mỗi lần hỏi, người nghe lại được mời chú ý đến một âm thanh khác. Đến cuối bài, ngay cả tiếng lá khô dưới chân nai cũng trở nên rõ rệt.\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "Khi viết về ấn tượng cá nhân, hãy chỉ rõ chi tiết khiến mình chú ý. Chẳng hạn, ở cuối khổ đầu bài _Sóng_, hai dòng liên tiếp mở bằng hai tiếng gần âm là _sông_ và _sóng_. Nếu đọc lướt, ta có thể bỏ qua việc chủ thể đã đổi khác từ dòng này sang dòng kia.\r\n"
+          ]
+        ],
+        [
+          268,
+          1,
+          [
+            "## Đọc hiểu Sóng của Xuân Quỳnh\r\n"
+          ]
+        ],
+        [
+          270,
+          1,
+          [
+            "Đọc sáu khổ đầu của bài _Sóng_. Khi trả lời, hãy chỉ ra khổ thơ làm căn cứ cho từng nhận xét.\r\n",
+            "\r\n",
+            "Câu 1. Xác định chủ đề của sáu khổ thơ đã đọc và giải thích căn cứ cho nhận xét của em.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "Câu 2. Người nói xưng _em_ và hướng lời về _anh_. Ở khổ đầu, chủ thể của hành động tìm ra biển là sóng. Đến khổ thứ năm, lời bộc bạch trực tiếp của em xuất hiện sau những dòng tả con sóng nhớ bờ.\r\n"
+          ]
+        ],
+        [
+          290,
+          1,
+          [
+            "Câu 3. Hai dòng đầu đặt cạnh nhau những trạng thái trái ngược của sóng. Ở dòng thứ ba, sông là chủ thể của việc không hiểu. Sang dòng thứ tư, sóng là chủ thể của hành động tìm ra biển. Đặt hai dòng cạnh nhau, ta có thể liên tưởng đến nhu cầu vượt khỏi một giới hạn để hiểu mình rõ hơn.\r\n"
+          ]
+        ],
+        [
+          294,
+          1,
+          [
+            "Câu 4. Những câu hỏi về nguồn gốc của sóng và tình yêu gợi giọng băn khoăn. Đến khổ thứ năm, tiếng _ôi_ và lời em trực tiếp hướng tới anh lại làm nổi bật giọng tha thiết.\r\n"
+          ]
+        ],
+        [
+          296,
+          1,
+          [
+            "Đọc tiếp khổ thứ sáu, ta thấy dù nói về những hướng ngược nhau, người nói vẫn khẳng định lòng mình hướng về một người. Giọng thơ ở đây đã quả quyết hơn.\r\n"
+          ]
+        ],
+        [
+          298,
+          1,
+          [
+            "Câu 5. Hai khổ đầu đặt những trạng thái trái ngược của sóng cạnh khát vọng tình yêu của tuổi trẻ. Hai khổ tiếp là chuỗi câu hỏi về nguồn gốc của sóng và tình yêu. Đến khổ năm và sáu, câu hỏi nhường chỗ cho lời tự nhận về nỗi nhớ và sự hướng lòng về một người.\r\n"
+          ]
+        ],
+        [
+          300,
+          1,
+          [
+            "## Đọc hiểu Đất Nước của Nguyễn Khoa Điềm\r\n"
+          ]
+        ],
+        [
+          302,
+          1,
+          [
+            "Dùng văn bản chương V của _Mặt đường khát vọng_. Đọc từ đoạn tác giả tách hai tiếng _Đất_ và _Nước_ để nói về nơi đi học và nơi tắm đến lời nhắn về trách nhiệm của mỗi người đối với đất nước.\r\n"
+          ]
+        ],
+        [
+          304,
+          3,
+          [
+            "Câu 1. Giải thích ý nghĩa nhan đề _Đất Nước_ trong mối liên hệ với những hình ảnh ở phần đã chọn.\r\n"
+          ]
+        ],
+        [
+          340,
+          1,
+          [
+            "## Đọc hiểu Vội vàng của Xuân Diệu\r\n"
+          ]
+        ],
+        [
+          342,
+          1,
+          [
+            "Đọc từ đầu bài _Vội vàng_ đến hết phần suy ngẫm về tuổi trẻ và thời gian, trước lời giục giã ở đoạn cuối.\r\n",
+            "\r\n",
+            "Câu 1. Xác định chủ đề và thông điệp của phần thơ đã đọc. Chi tiết nào giúp em nhận ra thông điệp ấy?\r\n"
+          ]
+        ],
+        [
+          374,
+          1,
+          [
+            "## Đọc hiểu Việt Bắc của Tố Hữu\r\n"
+          ]
+        ],
+        [
+          376,
+          1,
+          [
+            "Đọc tám câu mở đầu bài _Việt Bắc_. Chú ý người cất lời ở bốn câu đầu và người lắng nghe ở bốn câu sau.\r\n",
+            "\r\n",
+            "Câu 1. Xác định bối cảnh của tám câu mở đầu. Hoàn cảnh ấy ảnh hưởng thế nào đến tâm trạng của người ở lại và người ra đi?\r\n"
+          ]
+        ],
+        [
+          388,
+          1,
+          [
+            "Câu 1. Bối cảnh là cuộc chia tay vào tháng 10 năm 1954, khi các cơ quan trung ương rời chiến khu Việt Bắc về Hà Nội. Mười lăm năm gợi quãng thời gian gắn bó từ thời kỳ vận động cách mạng trước năm 1945 đến năm 1954.\r\n"
+          ]
+        ],
+        [
+          390,
+          1,
+          [
+            "Câu 2. Bốn câu đầu là lời người ở lại hỏi người ra đi có còn nhớ mình và nhớ cội nguồn hay không. Bốn câu sau chuyển sang cảm nhận của người ra đi khi nghe tiếng gọi và nhìn thấy người đưa tiễn.\r\n"
+          ]
+        ],
+        [
+          392,
+          5,
+          [
+            "Câu 3. Tình cảm được thể hiện qua nỗi bâng khuâng và sự lưu luyến. Người ra đi đã bước đi nhưng vẫn bị níu lại bởi tiếng gọi quen thuộc.\r\n"
+          ]
+        ],
+        [
+          400,
+          1,
+          [
+            "Đặc biệt, hình ảnh áo chàm gợi những người dân Việt Bắc đến tiễn. Cử chỉ cầm tay khiến phút chia xa trở nên cụ thể ngay cả khi hai bên chưa nói được điều muốn nói.\r\n"
+          ]
+        ],
+        [
+          402,
+          1,
+          [
+            "Câu 4. Nhịp lục bát và cách xưng hô _mình_ với _ta_ gợi lối đối đáp trong ca dao. Ở câu cuối, có thể đọc theo nhịp ba, ba, hai để nghe sự ngập ngừng của người sắp xa nhau.\r\n"
+          ]
+        ],
+        [
+          404,
+          5,
+          [
+            "Câu 5. Có thể bắt đầu từ lời hỏi của người ở lại. Người sắp lên đường còn nhớ những năm tháng từng cùng nhau vượt khó hay không? Từ đó, em hãy kể một việc cụ thể mình có thể làm để giữ liên lạc với người từng giúp đỡ mình.\r\n"
+          ]
+        ],
+        [
+          412,
+          1,
+          [
+            "## Đọc hiểu Ánh trăng của Nguyễn Duy\r\n",
+            "\r\n",
+            "Đọc toàn bài _Ánh trăng_ và xác định sự việc khiến người kể bất ngờ nhìn thấy vầng trăng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài, ngắt đoạn"
+    },
+    "giong-dieu-tho.md": {
+      "before": "7c109858ab3da77446678594632e84f9f9bd0b15d51e9f92a990cfff88be1108",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách xác định giọng điệu trong thơ",
+        "Vùng sửa": 4
+      },
+      "after": "5677269370488cf006ddeda38f7201c289e67e666d6c9856136903c778dd87c3",
+      "delta": [
+        [
+          350,
+          1,
+          [
+            "Mở bài. Giới thiệu _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử và đặt câu hỏi về sự thay đổi giọng điệu từ lúc người nói ngắm khu vườn đến khi hình người nhòa đi trong sương khói.\r\n"
+          ]
+        ],
+        [
+          354,
+          1,
+          [
+            "Phần một. Ở khổ đầu, nắng mới và màu xanh như ngọc khiến cảnh vườn hiện lên trong trẻo. Từ _mướt_ giúp ta nghe được cả lời trầm trồ của người ngắm cảnh.\r\n"
+          ]
+        ],
+        [
+          356,
+          1,
+          [
+            "Khổ thứ hai tách gió và mây về hai phía. Câu thơ chia thành hai vế cân xứng mà hai sự vật vốn thường đi cùng nhau lại xa nhau. Giọng thơ vì thế cũng đổi khác.\r\n"
+          ]
+        ],
+        [
+          374,
+          1,
+          [
+            "So sánh cách Xuân Diệu dùng động từ và nhịp câu trong bốn dòng đầu bài _Yêu_ và bốn dòng đầu bài _Vội vàng_.\r\n"
+          ]
+        ],
+        [
+          378,
+          1,
+          [
+            "Ghi lại những từ được lặp ở mỗi đoạn. Sau đó, đọc thành tiếng để so sánh giọng băn khoăn trong _Yêu_ với giọng quả quyết ở đầu _Vội vàng_.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "hinh-anh-tho.md": {
+      "before": "28ced60e960c78498b8149978559b74b1d3684601f65fea4a9d96eca3b7e297c",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Hình ảnh thơ là gì? Ví dụ và cách phân tích",
+        "Vùng sửa": 2
+      },
+      "after": "a338e1d5a55a6fdb083353ef9d9cdf6bc434b6f59301e3fc114762cf6ae7a85a",
+      "delta": [
+        [
+          63,
+          1,
+          [
+            "Trong _Tương tư_ của Nguyễn Bính, nhà cô gái có giàn trầu, nhà chàng trai có hàng cau. Hai loài cây thường đi đôi trong lễ cưới lại đứng ở hai nhà. Đặt chi tiết ấy ở cuối bài, nhà thơ để người đọc tự nhận ra ước muốn nên duyên của chàng trai.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Trong _Vội vàng_, Xuân Diệu gợi vẻ hấp dẫn của tháng giêng qua cảm giác gần gũi của một nụ hôn. Người đọc thường hình dung mùa xuân qua màu sắc hoặc âm thanh. Ở đây, tháng giêng còn có thể được cảm nhận bằng vị giác.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Khi phân tích, có thể thử thay cách diễn đạt ấy bằng một lời khen mùa xuân đẹp. Thông tin khái quát còn lại, nhưng cảm giác muốn đến gần và tận hưởng vẻ đẹp ngay lúc này đã giảm đi.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "ky-uc-chekhov.md": {
+      "before": "bde5a81640fbe3b8e0403014079010b681ba0826037e2f39340f5846ac8e46ef",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Ký ức trong truyện ngắn của Anton Chekhov",
+        "Vùng sửa": 1
+      },
+      "after": "5fe19100ae3c4e97ca61112555798e071e68985c3c3a557c645c0fe3df98a31e",
+      "delta": [
+        [
+          89,
+          1,
+          [
+            "Trong thư gửi Maria Kiselyova ngày 14 tháng 1 năm 1887, Chekhov bàn về việc nhà văn có nên tránh miêu tả những điều khiến mình khó chịu hay không. Theo ông, nếu chỉ lựa những gì vừa mắt để kể, người viết sẽ bỏ sót một phần đời sống.\r\n"
+          ]
+        ],
+        [
+          91,
+          3,
+          [
+            "Chekhov so sánh nhà văn với nhà hóa học. Cảm giác ghê sợ của người quan sát không thể quyết định thứ gì đáng được khảo sát. Đó là một yêu cầu về cách quan sát, và ta có thể thử xem ông thực hiện yêu cầu ấy ra sao khi kể chuyện từ điểm nhìn của một nhân vật có nhiều định kiến.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "nghi-luan-tho.md": {
+      "before": "cba333a905de6a71eca88a096dfe3e887ef05ca6062e8f1d8a94e9ea0abe2574",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách làm bài nghị luận thơ và dàn ý mẫu",
+        "Vùng sửa": 23
+      },
+      "after": "7b26ccd0d002b9f1b8dc42725ca81b10d4bc8c9d2d1d01286cbfbdac3f291fc5",
+      "delta": [
+        [
+          37,
+          1,
+          [
+            "Phân tích giống như việc mổ xẻ một bông hoa để hiểu cấu tạo từng cánh, từng nhị, từ đó thấy được vẻ đẹp tổng thể không phải ngẫu nhiên mà là sự kết hợp tinh tế của nhiều yếu tố.\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "Để phân tích một từ, hãy thử thay nó bằng một từ gần nghĩa. Trong _Thu điếu_ của Nguyễn Khuyến, nếu thay _tẻo teo_ bằng _rất nhỏ_, kích thước chiếc thuyền vẫn hình dung được. Nhưng câu thơ mất đi tiếng vần nối với _lạnh lẽo_ ở dòng trên và bớt đi vẻ thân mật của lời nói thường ngày.\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "Trong đoạn trích _Đất Nước_ của Nguyễn Khoa Điềm, hãy chú ý đến những công việc để làm ra hạt gạo. Các động từ chỉ từng công đoạn được đặt nối tiếp nhau. Nhờ thế, trong một vật quen thuộc trên mâm cơm, người đọc thấy được cả một quá trình lao động.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Chẳng hạn, ở cuối _Thu điếu_, một tiếng cá đớp mồi khiến ta chú ý đến mặt ao. Tiếng động rất nhỏ ấy làm thay đổi cách ta đọc những câu trước. Phải yên ắng đến mức nào người ngồi câu mới nghe được nó?\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Từ đó, có thể đánh giá cách Nguyễn Khuyến dùng âm thanh để gợi sự tĩnh lặng. Nhận xét có sức thuyết phục vì người viết đã giải thích được vai trò của câu kết.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Khi đánh giá một đoạn trong _Truyện Kiều_ của Nguyễn Du, hãy giới hạn nhận xét trong phạm vi dẫn chứng. Chẳng hạn, từ cảnh Kiều ở lầu Ngưng Bích, có thể bàn về khả năng gợi nỗi lo qua cảnh vật. Muốn nhận xét về nghệ thuật tả cảnh trong toàn bộ tác phẩm, cần đối chiếu thêm những đoạn khác.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Khi viết [nghị luận văn học](https://nhavan.vn/bai-viet/nghi-luan-van-hoc) về nhạc tính, hãy đọc thành tiếng trước khi đánh dấu nhịp. Bài _Thu điếu_ của Nguyễn Khuyến có tám câu, mỗi câu bảy tiếng. Các tiếng cuối câu một, hai, bốn, sáu và tám lần lượt là _lẽo_, _teo_, _vèo_, _teo_ và _bèo_.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Cùng một vần nhưng mỗi tiếng đi với một cảm giác khác nhau. Đáng chú ý là tiếng _vèo_ gợi chuyển động rất nhanh của chiếc lá giữa một cảnh thu gần như đứng yên.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Trong _Tre Việt Nam_ của Nguyễn Duy, hãy chú ý cách nhà thơ tả những thân tre dựa vào nhau. Từ dáng đứng của cây, lời thơ gợi liên tưởng đến cách con người đùm bọc nhau.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "Biểu tượng có thể gắn với [văn hóa dân tộc](https://nhavan.vn/bai-viet/van-hoc-van-hoa), nhưng ý nghĩa cụ thể còn tùy vào cách một hình ảnh xuất hiện trong bài. Ở cuối _Tương tư_ của Nguyễn Bính, cau và trầu gợi chuyện cưới hỏi. Hai thứ ấy ở hai nhà khác nhau nên còn gợi cả tình cảnh đôi lứa chưa được gần nhau.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Khi tìm mạch cảm xúc của _Vội vàng_, hãy theo dõi những điều người nói muốn làm. Ở đầu bài, người nói muốn ngăn màu phai và hương bay. Sau khi nhận ra tuổi trẻ có hạn, người nói giục mình tận hưởng những gì đang có.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "Nếu chỉ liệt kê những động từ ở đầu và cuối bài, người viết sẽ bỏ qua bước chuyển quan trọng ở giữa. Chính nỗi lo về thời gian khiến lời thơ trở nên gấp gáp.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Khi giới thiệu _Ông đồ_ của Vũ Đình Liên, có thể bắt đầu từ sự trở lại của hoa đào. Vì sao mùa xuân vẫn đến như mọi năm mà người đọc lại thấy mất mát ở khổ cuối?\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Với _Ánh trăng_ của Nguyễn Duy, hãy phân biệt năm viết bài thơ với năm xuất bản tập thơ. Bài thơ được viết năm 1978. Để dẫn vào phần phân tích, có thể hỏi vì sao một lần mất điện lại khiến người sống ở thành phố nhớ về những năm tháng ở rừng.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Trước khi phân tích chi tiết, hãy phác lại mạch cảm xúc. Chẳng hạn, trong _Quê hương_ của Tế Hanh, người nói giới thiệu làng chài, kể lại cảnh đoàn thuyền đi và về, rồi mới trực tiếp bộc lộ nỗi nhớ của người xa quê.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Có thể bắt đầu phần phân tích từ chiếc thuyền sau chuyến đi biển. Khi thuyền ra khơi, những động từ mạnh gợi sức lao nhanh. Trở về bến, thuyền nằm im, như cũng cần được nghỉ sau một ngày làm việc.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Hãy chú ý đến cách nhà thơ hình dung chiếc thuyền cảm thấy vị muối ngấm vào thân mình. Vật vô tri có cả một đời sống cảm giác. Đến cuối bài, chính người xa quê cũng nhớ làng qua mùi biển.\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "Với khổ thứ năm của _Sóng_, hãy thử dừng sau bốn dòng đầu. Nếu khổ thơ kết thúc ở đó, người đọc vẫn hiểu con sóng nhớ bờ. Hai dòng tiếp theo làm được thêm điều gì khi người nói trực tiếp xưng _em_?\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Khi kết bài về _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử, có thể trở lại câu hỏi mở đầu. Từ lời mời về thăm thôn Vĩ đến câu hỏi về tình cảm ở cuối bài, [giọng điệu trữ tình](https://nhavan.vn/bai-viet/giong-dieu-tho) chuyển từ gần gũi sang hoài nghi. Cảnh vườn ban đầu càng sáng rõ, bóng người sau cùng càng khó nắm bắt.\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "Đất nước có từ bao giờ? Ở đầu đoạn trích _Đất Nước_ thuộc chương V trường ca _Mặt đường khát vọng_, Nguyễn Khoa Điềm đưa người đọc về với những gì một đứa trẻ nghe và nhìn thấy trong gia đình. Trước khi biết đến những mốc lịch sử, đứa trẻ đã nghe mẹ kể chuyện và thấy bà ăn trầu.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Nếu theo dõi [mạch cảm xúc](https://nhavan.vn/bai-viet/doc-hieu-tho) từ câu chuyện của mẹ đến miếng trầu của bà, ta thấy nhà thơ chuyển từ điều được nghe sang vật có thể cầm trên tay. Cái xa xưa trong truyện kể vẫn còn hiện diện trong sinh hoạt hằng ngày.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Đến hình ảnh hạt gạo, lời thơ bỗng có nhiều động từ nối tiếp. Từ lúc còn là hạt thóc đến khi thành gạo, sản vật nhỏ bé ấy đã qua bao lần bàn tay con người tác động. Đọc chậm từng động từ, ta hình dung được cả thời gian và công sức bỏ ra.\r\n"
+          ]
+        ],
+        [
+          161,
+          13,
+          [
+            "Những người làm ra hạt gạo không được gọi tên. Cách kể ấy chuẩn bị cho suy nghĩ ở phần sau của đoạn trích về những con người bình thường đã góp phần làm nên đất nước.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Trong _Sóng_ của Xuân Quỳnh, những câu hỏi về tình yêu bắt đầu từ việc quan sát biển. Sóng có lúc dữ dội, có lúc dịu êm. Nhà thơ đặt hai trạng thái ấy cạnh nhau trong cùng một dòng, nối chúng bằng từ _và_. Người đọc không phải chọn lấy một trong hai.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Từ dòng sông ra biển, không gian mở rộng. Đứng trước muôn trùng sóng, người nói nghĩ đến mình và người mình yêu. Câu hỏi về nơi sóng bắt đầu dẫn tới câu hỏi về gió, rồi đến điều khó trả lời nhất là tình yêu bắt đầu từ bao giờ.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Sang khổ thứ năm, điều chưa biết về thời điểm bắt đầu yêu nhường chỗ cho một điều rất rõ là nỗi nhớ. Dù ở sâu hay trên mặt nước, dù ngày hay đêm, sóng vẫn hướng về bờ. Hai cặp đối lập lần lượt mở ra chiều sâu của biển và độ dài của thời gian.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Bốn dòng đã đủ để kể chuyện sóng nhớ bờ. Nhưng khổ thơ còn thêm hai dòng. Lúc này em trực tiếp nói về nỗi nhớ của mình, một nỗi nhớ vượt qua cả ranh giới giữa ngủ và thức. Chỗ khổ thơ dài hơn thường lệ cũng là chỗ lời tâm tình vượt ra ngoài hình ảnh so sánh ban đầu.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Ở những khổ sau, người nói nghĩ đến quãng đường sóng phải vượt qua để đến bờ và khoảng thời gian hữu hạn của đời người. Bởi thế, mong muốn hóa thành nhiều con sóng nhỏ ở cuối bài còn là một cách trả lời nỗi lo về thời gian.\r\n"
+          ]
+        ],
+        [
+          187,
+          13,
+          [
+            "Từ đầu đến cuối bài, quan hệ giữa sóng và em luôn thay đổi. Có lúc em đứng trước sóng để tự hỏi, có lúc em nói thay điều sóng không thể nói, đến cuối lại mong được hóa thành sóng. Chính những lần đổi vị trí ấy làm cho hình tượng quen thuộc của thơ tình có sức gợi riêng.\r\n"
+          ]
+        ],
+        [
+          203,
+          1,
+          [
+            "Một người xa làng nhớ rõ cả mùi biển. Một người hướng về thôn Vĩ lại không chắc có thể nhìn rõ bóng người trong sương. Đặt _Quê hương_ của Tế Hanh bên cạnh _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử, ta có thể bắt đầu từ hai cách cảm nhận khoảng cách ấy.\r\n"
+          ]
+        ],
+        [
+          207,
+          1,
+          [
+            "[So sánh hai bài thơ](https://nhavan.vn/bai-viet/phan-tich-tho) từ cách mở đầu, ta thấy Tế Hanh giới thiệu ngay nghề của làng và vị trí làng bên sông. Hàn Mặc Tử lại mở lời bằng một câu hỏi. Một người biết rõ mình đang kể về đâu, còn người kia khiến ta tự hỏi ai đang mời ai trở về.\r\n"
+          ]
+        ],
+        [
+          209,
+          1,
+          [
+            "Trong _Quê hương_, thuyền đi rồi thuyền về. Cảnh dân làng đón cá trên bến tiếp nối cảnh những chàng trai ra khơi. Trình tự ấy khiến một ngày lao động hiện lên liền mạch dù đến cuối bài ta mới biết người kể đang ở xa.\r\n"
+          ]
+        ],
+        [
+          211,
+          1,
+          [
+            "Trong _Đây thôn Vĩ Dạ_, khu vườn buổi sớm chuyển sang dòng sông dưới trăng mà không có lời kể về hành trình từ nơi này đến nơi khác. Câu hỏi về con thuyền khiến việc trở về trở thành một điều người nói mong đợi nhưng chưa thể biết chắc.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "[Nhịp thơ](https://nhavan.vn/bai-viet/nhac-tinh-tho) cũng góp phần tạo khác biệt. Khi tả thuyền ra khơi, Tế Hanh đặt những động từ mạnh gần nhau. Ở câu tả gió và mây, Hàn Mặc Tử lại tách dòng thành hai vế như để mỗi sự vật đi về một phía.\r\n"
+          ]
+        ],
+        [
+          215,
+          9,
+          [
+            "Cuối bài thơ của Tế Hanh, mùi biển bất ngờ kéo làng chài về rất gần người đang ở xa. Cuối bài thơ của Hàn Mặc Tử, ngay cả bóng người cũng khó nhìn rõ. Khoảng cách được thu hẹp trong ký ức của người này lại trở thành câu hỏi về tình cảm ở người kia.\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "Đọc bốn câu đầu bài _Thu điếu_ của Nguyễn Khuyến, từ hình ảnh ao thu đến chuyển động của chiếc lá vàng.\r\n"
+          ]
+        ],
+        [
+          289,
+          1,
+          [
+            "Hãy đối chiếu kích thước của ao và chiếc thuyền với chuyển động của sóng và lá. Từ _tí_ cho biết mặt nước gợn đến mức nào, còn từ _vèo_ gợi tốc độ của chiếc lá. Vì sao một chuyển động nhanh như thế lại không phá tan vẻ yên tĩnh của cảnh thu?\r\n"
+          ]
+        ],
+        [
+          321,
+          1,
+          [
+            "Đọc đoạn _Vội vàng_ của Xuân Diệu từ dòng nói về mùa xuân đang tới đến dòng so sánh lòng người rộng với lượng trời chật.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "nghi-luan-van-hoc.md": {
+      "before": "7da1082c8a73c9dc8dfd0090002582fd05bc52e3b754c558ac7ac673d5462c84",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nghị luận văn học là gì? Dàn ý và bài mẫu",
+        "Vùng sửa": 6
+      },
+      "after": "e04523158c446f8284458cfbf0a2cf8d3db83f816f5a64d39c2d46f64d38d40b",
+      "delta": [
+        [
+          54,
+          1,
+          [
+            "Một nhận xét về nhân vật cần gắn với đúng tác phẩm. Trong _Chữ người tử tù_ của Nguyễn Tuân, viên quản ngục có quyền trông coi Huấn Cao. Đến cảnh cho chữ, chính ông lại kính cẩn nghe người tù khuyên bảo. Sự đảo ngược vị thế ấy giúp người viết giải thích vì sao cái đẹp có sức cảm hóa trong truyện.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Hãy dùng [câu chủ đề](https://nhavan.vn/bai-viet/cau-truc-doan-van) để nối hai phần của bài viết. Chẳng hạn, sau khi phân tích lời hỏi của người ở lại trong _Việt Bắc_, bạn có thể mở đoạn tiếp bằng nhận xét rằng người ra đi đáp lại trước hết bằng cử chỉ. Chi tiết cầm tay ở cuối tám câu mở đầu là căn cứ để triển khai ý ấy.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Khi bàn về nỗi nhớ trong _Quê hương_ của Tế Hanh, hãy chọn những chi tiết ở khổ cuối. Người xa quê nhớ màu nước, màu cá, cánh buồm và cả mùi biển. Vì sao nhà thơ lại để cảm giác về mùi xuất hiện sau những ấn tượng về màu sắc?\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Ở ví dụ trên, người đọc dễ hình dung màu nước và cánh buồm qua một bức ảnh. Mùi biển lại gắn với trải nghiệm trực tiếp. Để chi tiết ấy khép lại bài thơ, Tế Hanh cho ta thấy người xa quê nhớ làng bằng cả những cảm giác đã thành thân thuộc.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Ở đầu đoạn trích _Đất Nước_ của Nguyễn Khoa Điềm, hãy đọc chậm những động từ chỉ công việc làm ra hạt gạo. Nhà thơ có thể chỉ nhắc đến hạt gạo. Việc kể ra từng công đoạn khiến người đọc hình dung được công sức của những người làm ra nó.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Trong bốn dòng mở đầu _Vội vàng_, Xuân Diệu hai lần nêu một ước muốn rồi giải thích mục đích của nó. Hành động tắt nắng đi cùng mong muốn giữ màu, hành động buộc gió đi cùng mong muốn giữ hương.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Khi viết thành đoạn, hãy giải thích vì sao tác giả lại muốn can thiệp vào những việc ngoài khả năng con người. Từ đó, người viết có thể bàn về nỗi lo cái đẹp sẽ mất đi ngay trong lúc người nói đang say mê nó.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Khi đọc văn mẫu, hãy thử bỏ những lời khen để xem lập luận còn đứng vững không. Chẳng hạn, muốn giải thích vì sao Nguyễn Tuân nhìn người lái đò như một nghệ sĩ, hãy chỉ ra cách ông đò nhớ từng luồng nước và thay đổi cách điều khiển con thuyền qua từng vòng vây của đá.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "nghi-luan.md": {
+      "before": "b923fb551b694d0b3477cf6676ea2ed450228989186c50bfd5504ada065f60f4",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Văn nghị luận là gì? Luận điểm và dẫn chứng",
+        "Vùng sửa": 3
+      },
+      "after": "134cf25e24a132ca4fb17d8893e9050e86f7be1d4eb45cd3f93c5c0a5f6ac4de",
+      "delta": [
+        [
+          267,
+          1,
+          [
+            "Hãy bắt đầu từ tình huống Việt bị thương và lạc đồng đội. Khi tỉnh lại giữa chiến trường, Việt nhớ đến những ai? Lần theo ký ức của Việt về má, chú Năm và chị Chiến, người đọc có thể giải thích vì sao câu chuyện của một người lính lại mang nhan đề _Những đứa con trong gia đình_.\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "Từ đó, có thể bàn về [hình tượng người lính](https://nhavan.vn/bai-viet/van-hoc-khang-chien) qua một nét riêng của Việt. Ở nhà, Việt vẫn hay tranh phần với chị. Đêm trước lúc lên đường, khi cùng chị khiêng bàn thờ má sang nhà chú Năm, Việt lại thấy thương chị. Đặt hai chi tiết cạnh nhau giúp người đọc nhận ra sự trưởng thành của nhân vật.\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "Về nghệ thuật, cần phân biệt người kể chuyện ở ngôi thứ ba với nhân vật mà người kể dựa vào để quan sát và hồi tưởng. Trong nhiều đoạn, người đọc chỉ biết những gì Việt nghe thấy, cảm thấy hoặc nhớ lại. Những lần Việt ngất đi rồi tỉnh lại làm gián đoạn trình tự thời gian nhưng nối câu chuyện chiến trường với chuyện gia đình.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "nhac-tinh-tho.md": {
+      "before": "090054f354910dc87ba009e4d98c171d0b60baca66f6fd5701cea7e724570a0b",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nhạc tính trong thơ qua vần và nhịp",
+        "Vùng sửa": 11
+      },
+      "after": "73be1cfbd7e6f2d3c72c87177664edaac9bc9bf96a23cb4012f6ef5cfd83c2bb",
+      "delta": [
+        [
+          168,
+          1,
+          [
+            "Bốn dòng đầu _Vội vàng_ đều có năm tiếng. Hai lần người nói bày tỏ một ước muốn, rồi mỗi lần lại dành một dòng để giải thích mục đích. Hai cặp câu song song khiến lời thơ vừa quả quyết vừa có vẻ như đang cố níu một điều sắp mất.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Ở đầu _Tương tư_, tiếng _Đông_ cuối câu sáu bắt vần với tiếng _mong_ ở vị trí thứ sáu của câu tám. Tiếng _người_ cuối câu tám lại nối với _giời_ ở cuối câu sáu tiếp theo. Muốn tìm vần lục bát, cần đếm cả tiếng ở giữa câu tám chứ không chỉ nhìn chữ cuối dòng.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Ở hai dòng đầu, mỗi dòng có hai cụm từ nối bằng từ _và_. Khi đọc theo nhịp hai, một, hai, người đọc có thể nghe rõ hai trạng thái của sóng ở hai bên từ nối.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Thử ghi thanh của từng tiếng. Cả _dữ_ và _dội_ đều mang thanh trắc, còn _ồn_ và _ào_ đều mang thanh bằng. Hai tiếng _lặng_ và _lẽ_ lại cùng mang thanh trắc. Như vậy, những từ gợi âm thanh lớn chưa chắc đã mang thanh trắc, còn những từ gợi sự yên tĩnh chưa chắc đã mang thanh bằng.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Đến khổ thứ năm, cụm _con sóng_ mở đầu hai dòng liên tiếp. Đó là điệp ngữ. Muốn phân tích điệp âm, có thể trở về dòng đầu và nghe âm đầu lặp lại ở ba tiếng _dữ_, _dội_ và _dịu_.\r\n"
+          ]
+        ],
+        [
+          206,
+          3,
+          [
+            "Một thay đổi khác nằm ở số dòng trong khổ. Khổ thứ năm có sáu dòng trong khi các khổ khác có bốn dòng. Hai dòng thêm vào dành cho lời trực tiếp của em. Độ dài của từng dòng vẫn là năm tiếng, nhưng lời thơ như chưa thể dừng khi nỗi nhớ còn đầy.\r\n"
+          ]
+        ],
+        [
+          276,
+          1,
+          [
+            "Phân tích nhạc điệu trong đoạn _Vội vàng_ từ lúc Xuân Diệu nhận ra mùa xuân đang qua đến lời băn khoăn về độ dài của tuổi trẻ.\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "Bước một, đọc thành tiếng hai dòng thơ liên tiếp nói về mùa xuân đang tới và mùa xuân còn non. Cả hai đều có tám tiếng. Cụm _nghĩa là_ lặp lại ở cùng một vị trí, chia mỗi dòng thành hai vế.\r\n"
+          ]
+        ],
+        [
+          282,
+          3,
+          [
+            "Ở từng dòng, vế sau lập tức đảo hướng cảm xúc của vế trước. Sự sống vừa hiện ra đã được đặt cạnh dấu hiệu mất đi. Nhịp đều của hai câu khiến liên tưởng ấy nghe như một kết luận khó bác bỏ.\r\n"
+          ]
+        ],
+        [
+          298,
+          1,
+          [
+            "So sánh nhạc điệu ở đoạn cuối _Vội vàng_ của Xuân Diệu, bắt đầu từ lời giục giã, với khổ đầu _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử.\r\n"
+          ]
+        ],
+        [
+          304,
+          1,
+          [
+            "Trong _Vội vàng_, dòng thơ ba tiếng bộc lộ ý muốn ôm lấy sự sống đứng riêng giữa những dòng dài hơn. Khi đọc, ta phải dừng ở đó trước khi bước vào một chuỗi hình ảnh dồn dập. Các động từ nối tiếp nhau làm nhịp đọc nhanh dần.\r\n"
+          ]
+        ],
+        [
+          306,
+          5,
+          [
+            "Khổ đầu _Đây thôn Vĩ Dạ_ có bốn dòng, mỗi dòng bảy tiếng. Từ _nắng_ lặp hai lần trong cùng một dòng, chuyển sự chú ý từ nơi ánh sáng rơi xuống đến vẻ mới mẻ của nắng sớm. Câu hỏi mở đầu và lời trầm trồ trước khu vườn tạo hai sắc thái khác nhau trong cùng khuôn nhịp.\r\n"
+          ]
+        ],
+        [
+          318,
+          1,
+          [
+            "Phân tích tác dụng của điệp từ và điệp cấu trúc trong bốn dòng đầu bài _Tương tư_ của Nguyễn Bính.\r\n"
+          ]
+        ],
+        [
+          322,
+          1,
+          [
+            "Hãy phân biệt điệp âm với điệp từ. Ở câu đầu, từ _thôn_ xuất hiện hai lần, mỗi lần đứng trước một tên riêng. Ở câu thứ hai, cụm _một người_ nằm ở cả hai đầu dòng thơ. Tên hai thôn đã nhường chỗ cho hai con người không được gọi tên.\r\n"
+          ]
+        ],
+        [
+          324,
+          1,
+          [
+            "Ở hai dòng tiếp, Nguyễn Bính đặt chuyện gió mưa của trời bên cạnh chuyện tương tư của mình. Hai vế cùng dùng một kiểu câu để giải thích hai hiện tượng rất khác nhau. Cách nói ấy vừa có chút hóm hỉnh vừa khiến nỗi nhớ trở thành một việc tự nhiên.\r\n"
+          ]
+        ],
+        [
+          326,
+          7,
+          [
+            "Khi kết luận, cần gọi đúng tên thủ pháp. Sự trở lại của một từ là điệp từ. Việc hai dòng thơ cùng dùng một khuôn câu là điệp cấu trúc. Muốn nhận xét thêm về điệp âm, hãy chỉ ra âm cụ thể nào được lặp lại.\r\n"
+          ]
+        ],
+        [
+          344,
+          1,
+          [
+            "Mở bài có thể nêu ngay điều cần giải thích. _Sóng_ được viết theo thể thơ năm chữ. Vì sao những dòng thơ dài bằng nhau lại có thể gợi nhiều trạng thái tình cảm khác nhau?\r\n"
+          ]
+        ],
+        [
+          346,
+          1,
+          [
+            "Ở khổ đầu, thử ngắt hai dòng đầu theo nhịp hai, một, hai. Khi chuyển sang hai dòng sau, hãy đọc liền cụm động từ nói về việc sóng tìm ra biển. Từ thế cân xứng của hai cặp tính từ, lời thơ chuyển sang một hành động có hướng đi rõ ràng.\r\n"
+          ]
+        ],
+        [
+          348,
+          1,
+          [
+            "Đến khổ thứ năm, hãy nghe tiếng _nước_ cuối dòng thứ hai bắt với _được_ cuối dòng thứ tư. Cả hai đều mang thanh trắc.\r\n"
+          ]
+        ],
+        [
+          350,
+          3,
+          [
+            "Cuối cùng, hãy đọc bốn dòng đầu của khổ thơ ấy rồi đọc đủ sáu dòng. Hai dòng cuối đưa người nghe từ chuyển động của sóng sang nỗi nhớ của em. Đó là chỗ việc kéo dài khổ thơ có ý nghĩa trực tiếp đối với lời tự bạch.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "nhap-mon-kinh-dien.md": {
+      "before": "94a1cd6e62034ffda26c07ac494bcefa0cd82ea45f010f0a2b5976ea0f2ec8e3",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nên đọc tác phẩm văn học kinh điển nào trước",
+        "Vùng sửa": 5
+      },
+      "after": "0f7d9396e2a66bcf8471ab8e2bcd6c9899cd594ea78b5476955876cbfb867b2b",
+      "delta": [
+        [
+          122,
+          1,
+          [
+            "### Tiểu thuyết ngắn và ngụ ngôn chính trị\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Một tác phẩm thích hợp để bắt đầu là _Của chuột và người_ của John Steinbeck. Cuốn tiểu thuyết ngắn ra mắt năm 1937 với nhan đề tiếng Anh _Of Mice and Men_.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "George và Lennie đi làm thuê ở các trang trại tại California trong thời Đại khủng hoảng. Hai người thường kể cho nhau nghe về mảnh đất mà họ mong một ngày sẽ mua được. Mỗi lần câu chuyện ấy trở lại, hãy để ý xem ai là người muốn nghe và ai còn tin nó sẽ thành sự thật.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Hiệp hội Thư viện Hoa Kỳ liệt kê _Of Mice and Men_ trong danh sách những cuốn sách thường bị yêu cầu hạn chế tiếp cận hoặc đưa ra khỏi thư viện và chương trình học trong giai đoạn 2010 đến 2019. Một yêu cầu như vậy có thể bị bác bỏ. Việc có tên trong danh sách không có nghĩa là cuốn sách bị cấm trên toàn nước Mỹ.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Khi đọc _Chúa ruồi_, hãy theo dõi chiếc tù và từ lúc những đứa trẻ dùng nó để tập hợp mọi người đến khi nó vỡ tan. Vai trò của vật này thay đổi ra sao khi cả nhóm dần mất khả năng lắng nghe người đang phát biểu?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, thân bài"
+    },
+    "phan-tich-doan-tho.md": {
+      "before": "198fdb7cb11b1257f08b6df17bb83b29594992c6cf3b953680d9dec8c5ad401e",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách phân tích đoạn thơ qua 5 đề mẫu",
+        "Vùng sửa": 14
+      },
+      "after": "5822e07bcfd123ae5e510ce9967788fd3f40c4924c70b90bc03b5cd8a8f0dfbe",
+      "delta": [
+        [
+          37,
+          1,
+          [
+            "Việc tập trung vào một phần cụ thể không có nghĩa là tách rời khỏi toàn thể, mà ngược lại, phải luôn ghi nhớ rằng đoạn thơ đó góp phần tạo nên ý nghĩa tổng thể của tác phẩm. Ví dụ, khi phân tích thơ ngắn như bài _Tương tư_ của Nguyễn Bính, việc hiểu được đoạn thơ _Thôn Đoài ngồi nhớ thôn Đông, một người chín nhớ mười mong một người_ nằm ở vị trí mở đầu sẽ giúp người đọc nhận ra cách nhà thơ dẫn dắt cảm xúc từ nỗi nhớ da diết đến sự day dứt về khoảng cách gần mà xa.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "Chẳng hạn, trong bài _Vội vàng_ của Xuân Diệu, đoạn thơ _Xuân đang tới, nghĩa là xuân đang qua, xuân còn non, nghĩa là xuân sẽ già_ không chỉ nói về mùa xuân tự nhiên mà còn ẩn chứa nỗi niềm về thời gian trôi nhanh, về tuổi trẻ phù du.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Ví dụ, trong bài _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử, đoạn thơ _Sao anh không về chơi thôn Vĩ? Nhìn nắng hàng cau nắng mới lên_ mở đầu với giọng điệu mời gọi, tạo không gian thơ mộng, trong khi đoạn cuối _Mơ khách đường xa, khách đường xa, áo em trắng quá nhìn không ra…_ lại toát lên sự mơ hồ, xa cách, khiến người đọc cảm nhận được nỗi cô đơn sâu thẳm.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Học sinh cần học cách nhận diện cảm xúc thông qua ngôn từ, hình ảnh, giọng điệu của bài thơ. Trong bài _Sóng_ của Xuân Quỳnh, đoạn thơ _Dữ dội và dịu êm, ồn ào và lặng lẽ, sông không hiểu nổi mình_ thể hiện cảm xúc mâu thuẫn, phức tạp của tình yêu, vừa mãnh liệt vừa dịu dàng, vừa rõ ràng vừa bí ẩn.\r\n"
+          ]
+        ],
+        [
+          305,
+          1,
+          [
+            "Phân tích hai câu thơ liên tiếp trong _Vội vàng_ của Xuân Diệu nói về mùa xuân đang tới và mùa xuân còn non. Chú ý quan hệ giữa hai vế của từng câu.\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "Phân tích bốn dòng mở đầu _Tương tư_ của Nguyễn Bính để làm rõ cách nhà thơ diễn tả nỗi nhớ.\r\n"
+          ]
+        ],
+        [
+          339,
+          1,
+          [
+            "Bước bốn – Phân tích nhịp điệu. Đếm sáu tiếng của câu đầu và tám tiếng của câu thứ hai. Chú ý vần nối giữa _Đông_ và _mong_, sau đó là giữa _người_ và _giời_. Sự nối tiếp ấy giúp lời kể về nỗi nhớ có giọng điệu gần với ca dao.\r\n"
+          ]
+        ],
+        [
+          349,
+          1,
+          [
+            "Phân tích khổ đầu bài _Sóng_ của Xuân Quỳnh. Từ những trạng thái đối lập, hình tượng sóng chuyển sang hành động nào?\r\n"
+          ]
+        ],
+        [
+          371,
+          1,
+          [
+            "Phân tích khổ đầu _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử, từ câu hỏi mở đầu đến hình ảnh lá trúc.\r\n"
+          ]
+        ],
+        [
+          393,
+          1,
+          [
+            "Phân tích đoạn cuối bài _Vội vàng_ của Xuân Diệu, từ lời giục giã đến hình ảnh xuân hồng.\r\n"
+          ]
+        ],
+        [
+          399,
+          1,
+          [
+            "Bước hai – Xác định hình ảnh trung tâm. Đoạn thơ mở ra một thế giới đầy sức sống với mây, gió, cánh bướm, cây cỏ và ánh sáng. Hãy đặt từng hình ảnh bên cạnh động từ diễn tả cách người nói muốn đến với nó.\r\n"
+          ]
+        ],
+        [
+          401,
+          1,
+          [
+            "Bước ba – Phân tích từ ngữ. Cụm _ta muốn_ trở đi trở lại trước những động từ như _ôm_, _riết_, _say_ và _thâu_. Thử đọc riêng các động từ ấy theo thứ tự để thấy người nói mỗi lúc một muốn đến gần hơn với thế giới trước mắt.\r\n"
+          ]
+        ],
+        [
+          403,
+          1,
+          [
+            "Phép liệt kê làm mỗi dòng như có thêm một điều hấp dẫn cần nắm lấy. Khi đọc liền các dòng, ta nghe được cả niềm vui lẫn sự sốt ruột.\r\n"
+          ]
+        ],
+        [
+          405,
+          1,
+          [
+            "Bước bốn – Phân tích nhịp điệu. Dòng ba tiếng _Ta muốn ôm_ khiến người đọc dừng lại rất nhanh. Những dòng sau dài hơn, nối nhau bằng phép liệt kê và sự lặp lại của từ _và_. Nhịp gấp ở đây có thể được tạo ra ngay trong một câu dài.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "phan-tich-tho.md": {
+      "before": "b183a109f5ee87b126539f2d22ecfa8fab5933b9b642bbec75e1bd6f5a6b36f5",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Cách phân tích thơ theo chủ đề và lập dàn ý",
+        "Vùng sửa": 2
+      },
+      "after": "fada8f9b1cec3eca0dd2efab3a2a3126c4a46672942d2eae0d30c73b608be849",
+      "delta": [
+        [
+          303,
+          1,
+          [
+            "Ở hai dòng cuối khổ đầu, Xuân Quỳnh đặt _sông_ và _sóng_ ở cùng vị trí đầu dòng. Hai tiếng gần âm nhưng gắn với hai hành động khác nhau. Trong khi sông không hiểu, sóng chủ động tìm ra biển. Từ chỗ tả những trạng thái đối lập, lời thơ chuyển sang kể một hành trình.\r\n"
+          ]
+        ],
+        [
+          411,
+          1,
+          [
+            "Viết đoạn văn khoảng 150 chữ phân tích khổ thứ năm của _Sóng_ do Xuân Quỳnh sáng tác. Vì sao sau bốn dòng nói về sóng, nhà thơ còn dành hai dòng để nhân vật trữ tình trực tiếp bộc lộ nỗi nhớ?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tac-gia-tac-pham-nguoi-doc.md": {
+      "before": "9812f0fb6761158a0640d0db172483a98e652eebf782a91b0642e829062b0892",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Quan hệ giữa tác giả, tác phẩm và người đọc",
+        "Vùng sửa": 3
+      },
+      "after": "635170e174f929cb2300624e552d87393c25e00939b8e26548dca02332982c26",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Nhà văn lựa chọn cách kể, còn người đọc dựa vào những dấu hiệu trong văn bản và kinh nghiệm của mình để hiểu câu chuyện. Hai người có thể cùng xúc động trước một chi tiết nhưng giải thích khác nhau về lý do khiến nó đáng nhớ.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Bạn đọc còn góp phần đưa tác phẩm đến với những thế hệ sau qua việc kể lại, giới thiệu, dịch và tranh luận về tác phẩm.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Số phận của một cuốn sách sau khi xuất bản phụ thuộc một phần vào những người tiếp tục đọc nó. Có tác phẩm được tìm đọc vì câu chuyện, rồi nhiều năm sau lại được chú ý vì cách kể hoặc vì những vấn đề mà độc giả trước kia ít quan tâm.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Khả năng tiếp cận sách cũng có vai trò quan trọng. Một bản dịch mới, một lần tái bản hay việc tìm lại bản thảo có thể đưa tác phẩm đến với một nhóm độc giả trước đó chưa có cơ hội đọc.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tho-moi.md": {
+      "before": "c9cdc73754a1c84b14ec03b2a2b731b6940a7c73b3c017e691e04ca53de845b7",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phong trào Thơ mới từ 1932 đến 1945",
+        "Vùng sửa": 4
+      },
+      "after": "d5037622c48520dd4add38f8f6e2a62cf0b165eb9534d22385d50b11d6cb0305",
+      "delta": [
+        [
+          75,
+          1,
+          [
+            "Các tờ _Phong Hóa_, _Ngày Nay_ và _Tiểu thuyết thứ bảy_ đưa thơ, truyện và phê bình đến bạn đọc theo kỳ. Một bài thơ có thể được đăng trên báo trước khi in thành tập. Vì vậy, khi ghi năm xuất bản, cần nói rõ đang nhắc đến số báo hay cuốn sách.\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "Lưu Trọng Lư và Bích Khê cho thấy hai cách khai thác nhạc điệu. Có thể bắt đầu từ những câu hỏi lặp lại trong _Tiếng thu_ của Lưu Trọng Lư rồi tìm nghe cách Bích Khê phối hợp thanh điệu trong _Tỳ bà_.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Ngay trong một bài như _Vội vàng_ của Xuân Diệu, bốn dòng năm tiếng ở đầu bài đã khác những dòng dài hơn ở phần tiếp theo. Trong khi đó, _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử vẫn giữ đều bảy tiếng mỗi dòng. Sự đổi mới ở đây thể hiện rõ hơn qua cách chuyển cảnh và tổ chức câu hỏi.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Trong thơ tình Xuân Diệu, niềm vui được sống bên người mình yêu thường đi cùng nỗi lo thời gian trôi nhanh. Có thể đọc _Vội vàng_ trong tập _Thơ thơ_ bên cạnh _Đây mùa thu tới_ để so sánh hai cách cảm nhận bước chuyển của mùa.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tho-tru-tinh.md": {
+      "before": "9e7e7d199ce7413da759b057ceab21ce6d5d5cb13a4cb023628795f43c4aaa43",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Thơ trữ tình là gì? Đặc trưng và ví dụ",
+        "Vùng sửa": 12
+      },
+      "after": "fbfa3d9f72a1ffba92b6f2e7121345827b7b3a9ab4d397fb9e0b3b92a7cf4e0e",
+      "delta": [
+        [
+          70,
+          1,
+          [
+            "Muốn nhận diện thể thơ, hãy đếm số tiếng trong từng dòng rồi xem các vần nối với nhau ở đâu. Trong _Truyện Kiều_ của Nguyễn Du, câu sáu tiếng luân phiên với câu tám tiếng. Tiếng cuối câu sáu thường bắt vần với tiếng thứ sáu của câu tám, còn tiếng cuối câu tám nối vần với tiếng cuối câu sáu tiếp theo.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Nhan đề _Mùa xuân nho nhỏ_ của Thanh Hải nối mùa xuân của đất trời với mong muốn được góp một phần công sức khiêm nhường vào đời sống chung.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Trong _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử, nắng trên hàng cau, khu vườn xanh và lá trúc hiện lên ở khổ đầu. Sang khổ hai, gió và mây đi hai ngả. Sự chuyển cảnh khiến cảm giác gần gũi ban đầu dần nhường chỗ cho nỗi cách xa.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Trong đoạn trích _Đất Nước_ thuộc trường ca _Mặt đường khát vọng_ của Nguyễn Khoa Điềm, mạch liên tưởng đi từ chuyện ăn trầu, bới tóc, làm ra hạt gạo đến những câu chuyện về núi sông. Cách tổ chức ấy đưa trải nghiệm hằng ngày của mỗi gia đình vào suy ngẫm rộng hơn về nhân dân.\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Bài _Ánh trăng_ của Nguyễn Duy được viết năm 1978. Tứ thơ nảy ra từ một cuộc gặp bất ngờ. Khi điện tắt, người sống giữa thành phố mở cửa sổ và bắt gặp vầng trăng từng gắn bó với mình ở đồng quê và trong chiến tranh. Vầng trăng vẫn như xưa, còn người nhìn trăng nhận ra mình đã đổi khác.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Câu hỏi tu từ có thể bộc lộ một tâm trạng mà không đòi hỏi câu trả lời trực tiếp. Ở cuối _Đây thôn Vĩ Dạ_, sự lặp lại của đại từ _ai_ khiến người đọc khó xác định người nói đang hỏi về tình cảm của người kia hay về khả năng người kia hiểu được lòng mình.\r\n"
+          ]
+        ],
+        [
+          222,
+          3,
+          [
+            "Phân tích ý nghĩa hình tượng sóng trong khổ thứ năm bài _Sóng_ của Xuân Quỳnh. Chú ý bước chuyển từ lời kể về sóng sang lời tự bạch của em.\r\n"
+          ]
+        ],
+        [
+          238,
+          3,
+          [
+            "Phân tích ngôn ngữ và các biện pháp tu từ trong khổ thứ nhất bài _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Trong câu thơ thứ hai, từ _nắng_ xuất hiện hai lần. Lần đầu cho biết nắng ở đâu, lần sau gợi thời điểm nắng vừa lên. Ở câu tiếp theo, phép so sánh với ngọc làm hiện lên độ trong và sáng của màu xanh trong vườn.\r\n"
+          ]
+        ],
+        [
+          252,
+          3,
+          [
+            "Phân tích cảm hứng chủ đạo và hình tượng người lính trong _Tây Tiến_ của Quang Dũng. Đối chiếu đoạn mở đầu kể về đường hành quân với khổ thơ khắc họa chân dung đoàn binh.\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "Bài _Tây Tiến_ được Quang Dũng viết năm 1948 tại Phù Lưu Chanh khi đã xa đơn vị. Hãy bắt đầu từ tiếng gọi ở câu mở đầu. Nỗi nhớ đưa người nói trở lại những dốc núi, những chặng đường chìm trong sương và cả nơi đồng đội từng ngã xuống.\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "Ở đoạn khắc họa đoàn binh, ngoại hình tiều tụy được đặt cạnh dáng vẻ oai phong. Đến hình ảnh Hà Nội trong giấc mơ, người đọc lại thấy đời sống riêng tư của những người lính. Cần phân biệt người đang hồi tưởng với cả đoàn quân hiện lên trong hồi tưởng ấy.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "Ở khổ thứ năm của _Sóng_, nỗi nhớ bao trùm cả chiều sâu lẫn mặt nước, kéo dài cả ngày lẫn đêm. Bốn dòng nói về sóng nhớ bờ rồi hai dòng cuối chuyển sang lời em nói với anh.\r\n"
+          ]
+        ],
+        [
+          288,
+          1,
+          [
+            "Sự chuyển lời ấy đem đến một nét nghĩa mới. Nếu sóng không ngủ thì em ngay cả trong mơ vẫn thức. Nghịch lý ấy gợi sức ám ảnh của nỗi nhớ trong tình yêu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "tiep-nhan-van-hoc.md": {
+      "before": "9c5eebc335d45d1446c817e462207eddf353f3c608277705297f53cb3bce7249",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tiếp nhận văn học là gì và các mức độ",
+        "Vùng sửa": 5
+      },
+      "after": "934615c5d8ebe3013dfbb57c66e0f340ebe612b15b5e383d1d86997b64a1e10b",
+      "delta": [
+        [
+          115,
+          1,
+          [
+            "Khi phân tích cách Nguyễn Du [xây dựng nhân vật](https://nhavan.vn/bai-viet/xay-dung-nhan-vat) trong _Truyện Kiều_, hãy đối chiếu hai bức chân dung chị em. Nhà thơ tả khá kỹ khuôn mặt, nụ cười và mái tóc của Thúy Vân. Đến Thúy Kiều, ông tập trung vào đôi mắt và nét mày rồi dành nhiều câu để nói về tài và sở thích của nàng.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Muốn hiểu những lựa chọn của Kiều, hãy so sánh hai lần nàng tìm cách thoát khỏi cảnh bị giam giữ. Khi tin Sở Khanh, nàng rơi vào bẫy của Tú Bà. Khi rời nhà Hoạn Thư, nàng tìm đến cửa Phật. Nếu chỉ nói Kiều cam chịu, ta sẽ bỏ qua những lần nàng chủ động tìm đường đi và những trở lực nàng gặp phải.\r\n"
+          ]
+        ],
+        [
+          230,
+          1,
+          [
+            "Hai câu đầu _Truyện Kiều_ đặt tài và mệnh trong thế đối nghịch. Lúc mới đọc, ta có thể xem đó là lời báo trước về số phận nhân vật. Khi đọc lại sau cảnh đoàn viên, hãy thử đặt câu hỏi khác. Kiều còn có thể dùng tài đàn của mình theo ý mình hay không?\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "Khi Nguyễn Du tả Thúy Kiều, _thu thủy_ gợi làn nước mùa thu, còn _xuân sơn_ gợi dáng núi mùa xuân. Đặt hai hình ảnh trong đoạn tả nhan sắc, người đọc có thể hình dung đôi mắt trong và nét mày thanh của Kiều. Tra nghĩa từng từ là bước đầu. Bước tiếp theo là nhận ra chúng cùng góp vào bức chân dung như thế nào.\r\n"
+          ]
+        ],
+        [
+          274,
+          1,
+          [
+            "Khi đọc về những năm lưu lạc của Kiều, cần phân biệt điều nàng tự quyết định với điều người khác ép nàng phải chịu. Việc bán mình cứu cha và việc bị đẩy vào lầu xanh diễn ra trong những hoàn cảnh khác nhau. Nếu bỏ qua sự khác biệt ấy, người đọc dễ quy trách nhiệm cho nhân vật về chính những tổn thương nàng phải chịu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tru-tinh.md": {
+      "before": "6ab54af42be92455d8ced789b2441f7dc386b98109ecef92ecbd7f2734a72b68",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Trữ tình là gì? Cách nhận biết văn trữ tình",
+        "Vùng sửa": 1
+      },
+      "after": "53283606721b22a966fd21ff033a32daa1c9ffca5eb8503f47af5874a6891a16",
+      "delta": [
+        [
+          139,
+          1,
+          [
+            "Khi gặp đại từ _tôi_ trong một bài thơ, hãy xác định người ấy đang nói với ai và trong hoàn cảnh nào. Người cất lời có thể gần gũi với tác giả về trải nghiệm nhưng vẫn là một vai được tạo nên bằng ngôn ngữ.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Trong _Việt Bắc_ của Tố Hữu, chẳng hạn, người đọc nghe cả lời người ở lại lẫn lời người ra đi. Nếu coi mọi lời xưng _mình_ và _ta_ đều là lời tự thuật của nhà thơ, ta sẽ bỏ qua sự đổi vai trong cuộc đối đáp.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "van-hoc-can-dai.md": {
+      "before": "bb8a0b86fc5b65c98e0fe1a43a5aae6c8a3dc9546a4d1ff1297b8d566447c054",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Thể loại và trào lưu văn học cận đại Việt Nam",
+        "Vùng sửa": 6
+      },
+      "after": "a3702370de73cb3165f79dbc4df0411a2c0747b69ce479d1d0a92768d0a35358",
+      "delta": [
+        [
+          216,
+          1,
+          [
+            "Đến thập niên 1930, người viết có thể đến với văn chương qua nhiều con đường. Nhất Linh từng du học ở Pháp, còn Vũ Trọng Phụng sớm đi làm kiếm sống rồi viết báo. Chính tòa soạn cũng là nơi nhiều người rèn nghề qua việc tìm đề tài, gặp nhân chứng và viết cho từng kỳ báo.\r\n"
+          ]
+        ],
+        [
+          308,
+          1,
+          [
+            "Một mốc thường được nhắc đến là ngày 10 tháng 3 năm 1932. Trên _Phụ nữ tân văn_ số 122, Phan Khôi giới thiệu bài _Tình già_ trong bài viết _Một lối thơ mới trình chánh giữa làng thơ_. Người đọc có thể đối chiếu điều ông đề nghị với cách ông kể lại cuộc gặp gỡ của đôi tình nhân trong bài thơ.\r\n"
+          ]
+        ],
+        [
+          338,
+          1,
+          [
+            "Trong thập niên 1930, Nhất Linh và Khái Hưng góp phần đổi mới tiểu thuyết tiếng Việt. Cùng viết về sự can thiệp của gia đình vào hôn nhân, _Đoạn tuyệt_ của Nhất Linh đặt Loan trước một phiên tòa, còn _Nửa chừng xuân_ của Khái Hưng theo sát những giằng co trong lựa chọn của Mai.\r\n"
+          ]
+        ],
+        [
+          440,
+          1,
+          [
+            "Sức mạnh tố cáo của trào lưu hiện thực phê phán tập trung vào hai mảng đề tài lớn nhất, phản ánh hai bi kịch nhức nhối nhất của xã hội đương thời: Sự bần cùng hóa của người nông dân và sự lưu manh hóa, tha hóa đạo đức của tầng lớp thị dân, trí thức nghèo. Ngô Tất Tố với kiệt tác _Tắt đèn_ (1939) đã dựng lên một bức tranh nông thôn Việt Nam trước Cách mạng u ám, nghẹt thở, nơi những người nông dân lương thiện như chị Dậu bị chính sách thuế khóa bóc lột của thực dân phong kiến dồn ép đến bước đường cùng, buộc phải bán con, bán chó để giành giật sự sống.\r\n"
+          ]
+        ],
+        [
+          470,
+          1,
+          [
+            "Một ví dụ là _Nhật ký trong tù_, tập thơ chữ Hán Hồ Chí Minh viết trong thời gian bị giam ở Quảng Tây từ năm 1942 đến năm 1943. Với Tố Hữu, cần phân biệt bài thơ _Từ ấy_ viết năm 1938 với tập thơ cùng tên gồm các sáng tác trong giai đoạn từ năm 1937 đến năm 1946.\r\n"
+          ]
+        ],
+        [
+          482,
+          1,
+          [
+            "Sau năm 1945, văn học cách mạng giữ vai trò quan trọng trong đời sống văn chương ở các vùng kháng chiến. Khi khảo sát những thập niên tiếp theo, cần phân biệt điều kiện sáng tác và lưu hành tác phẩm ở từng vùng, nhất là sau năm 1954.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "van-hoc-hien-dai.md": {
+      "before": "4ee0c42829bf7625607b13822c74e76945a7cc9ee91b27a82c3bb23a1dd8c65d",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Văn học Việt Nam hiện đại từ đầu thế kỷ XX",
+        "Vùng sửa": 5
+      },
+      "after": "d4f2dc9e69cb1671135e4fd38d48f29eeeb23618548a3ce335c7dea957c0c068",
+      "delta": [
+        [
+          100,
+          3,
+          [
+            "Sau năm 1954, điều kiện sáng tác và xuất bản ở hai miền có nhiều khác biệt. Ở miền Bắc, chủ nghĩa hiện thực xã hội chủ nghĩa giữ vị trí chủ đạo trong lý luận và phê bình. Khi đọc một tác phẩm cụ thể, vẫn cần xem nhà văn lựa chọn điểm nhìn nào và dành bao nhiêu chỗ cho những trải nghiệm riêng của nhân vật.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Trong những năm 1930, [Tự Lực văn đoàn](https://nhavan.vn/bai-viet/tu-luc-van-doan) đưa vấn đề tự do kết hôn và quyền lựa chọn của người trẻ vào tiểu thuyết. Qua số phận Loan trong _Đoạn tuyệt_, Nhất Linh cho thấy một cuộc hôn nhân do gia đình sắp đặt có thể đẩy người phụ nữ vào cảnh nào.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Trong văn xuôi thời chống Mỹ, _Rừng xà nu_ của Nguyễn Trung Thành là truyện ngắn, còn _Hòn Đất_ của Anh Đức là tiểu thuyết. Ở thơ, có thể đối chiếu giọng trò chuyện của người lính trong _Bài thơ về tiểu đội xe không kính_ của Phạm Tiến Duật với giọng tâm tình của người ra trận trong _Bài ca xuân 68_ của Tố Hữu.\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "Một trường hợp tiêu biểu là _Nỗi buồn chiến tranh_ của Bảo Ninh. Khi xuất bản lần đầu, tiểu thuyết mang tên _Thân phận của tình yêu_. Hai nhan đề cùng dẫn đến câu chuyện về Kiên, nhưng một nhan đề khiến ta chú ý đến chiến tranh, nhan đề kia gợi câu hỏi về mối tình của Kiên và Phương.\r\n"
+          ]
+        ],
+        [
+          300,
+          1,
+          [
+            "Trong truyện ngắn _Chí Phèo_ của Nam Cao, có lúc người kể thuật lại việc Chí tỉnh rượu, có lúc lời kể lại gần với dòng suy nghĩ của chính Chí. Muốn nhận ra lời nửa trực tiếp, hãy thử xác định ai đang đánh giá sự việc ở mỗi câu, nhất là khi nhân vật nghe những âm thanh quen thuộc từ ngoài căn lều.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài, ngắt đoạn"
+    },
+    "van-hoc-khang-chien.md": {
+      "before": "4337d386bb87acf27469bb21ee5a89be70f8208674d6eb1c4aed4bf6bb2dfbe5",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Văn học kháng chiến và hình tượng người lính",
+        "Vùng sửa": 4
+      },
+      "after": "54b30d492b888aeec2c4f0117caab82ee41a71ddc924ce86ec35b19559e6d839",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Bài viết tập trung vào văn học thời chống Mỹ từ năm 1954 đến năm 1975 và cách các tác giả sau chiến tranh nhìn lại giai đoạn ấy. Những tác phẩm thời kháng chiến chống Pháp như _Lượm_ và _Việt Bắc_ được dùng để đối chiếu, nhất là khi tìm hiểu giọng kể và hình ảnh người lính.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Sau năm 1975, nhiều tác giả trở lại đề tài chiến tranh từ vị trí của người đã đi qua cuộc chiến. Câu hỏi người lính sẽ sống thế nào khi trở về dần được đặt cạnh câu hỏi anh đã chiến đấu ra sao.\r\n"
+          ]
+        ],
+        [
+          324,
+          1,
+          [
+            "Không phải đợi đến sau năm 1975 thơ viết về chiến tranh mới có tiếng nói cá nhân. Nỗi nhớ Hà Nội trong _Tây Tiến_ của Quang Dũng và tình yêu trong _Bài thơ về hạnh phúc_ của Dương Hương Ly là hai ví dụ. Trong văn xuôi hậu chiến, điều thay đổi dễ nhận ra là thời lượng câu chuyện dành cho những gì người lính trải qua sau ngày trở về.\r\n"
+          ]
+        ],
+        [
+          436,
+          1,
+          [
+            "Để đánh giá một tác phẩm viết trước năm 1975, cần xét cả hoàn cảnh ra đời lẫn lựa chọn riêng của tác giả. Cùng viết về người lính, Chính Hữu trong _Đồng chí_ đi từ hoàn cảnh xuất thân đến tình đồng đội, còn Phạm Tiến Duật trong _Bài thơ về tiểu đội xe không kính_ bắt đầu từ những chiếc xe bị bom đạn làm vỡ kính.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "van-hoc-lich-su.md": {
+      "before": "eaf59be405bf8f3a504af89ca72cebd6c05bb5ffd65ad27dbc30aff2b6093206",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Sử liệu và hư cấu trong văn học lịch sử",
+        "Vùng sửa": 4
+      },
+      "after": "b139e602c4d5bc79d619fae95c3a777be72c43f3f9eab7c83bd71b7d597abb48",
+      "delta": [
+        [
+          269,
+          1,
+          [
+            "Cần phân biệt người thật làm nguyên mẫu, nhân vật có thật trong truyện ký và nhân vật hư cấu. Tiểu thuyết _Đất nước đứng lên_ lấy cảm hứng từ cuộc đời anh hùng Núp. Truyện ký _Người mẹ cầm súng_ của Nguyễn Thi kể về chị Nguyễn Thị Út, tức Út Tịch. Tnú lại là nhân vật văn học trong truyện ngắn _Rừng xà nu_. [Nguyên Ngọc và Nguyễn Trung Thành](https://nhavan.vn/bai-viet/nha-van-viet-nam) là hai bút danh của tác giả _Đất nước đứng lên_ và _Rừng xà nu_.\r\n"
+          ]
+        ],
+        [
+          299,
+          1,
+          [
+            "Trong _Nỗi buồn chiến tranh_ của Bảo Ninh, quá khứ hiện về theo dòng nhớ của Kiên. Một cảnh ở thời bình có thể nối ngay với một cảnh chiến trường cách đó nhiều năm. Muốn dựng lại trình tự biến cố, người đọc phải phân biệt thời điểm Kiên trải qua sự việc với thời điểm anh kể lại hoặc nhớ lại nó.\r\n"
+          ]
+        ],
+        [
+          307,
+          1,
+          [
+            "Trong tiểu thuyết _Từ Dụ Thái hậu_ của Trần Thùy Mai, nhiều biến động của triều Nguyễn được nhìn từ đời sống trong cung. Khi dùng tác phẩm làm dẫn chứng, cần phân biệt các nhân vật có tên trong sử sách với những đối thoại và suy nghĩ riêng mà tiểu thuyết gia hình dung cho họ.\r\n"
+          ]
+        ],
+        [
+          351,
+          1,
+          [
+            "Một thủ pháp khác là _siêu hư cấu_. Đó là cách một tác phẩm hư cấu làm người đọc chú ý đến chính quá trình câu chuyện được tạo ra. Chẳng hạn, người kể có thể đưa ra hai bản ghi khác nhau về cùng một biến cố rồi giải thích vì sao mình không thể chọn dứt khoát một bản.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "van-hoc-phan-chien.md": {
+      "before": "955f1e263a5993ef9bd7972f6f21d2d55a3c0d94853d30173aefb855c5512ca0",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Văn học phản chiến và văn học hậu chiến",
+        "Vùng sửa": 1
+      },
+      "after": "1405c9d48e6f690c321a63009fa79140054505f912e76b85607a9857fa5abd99",
+      "delta": [
+        [
+          88,
+          1,
+          [
+            "Một số tác giả từng trực tiếp chiến đấu trở lại với ký ức chiến trường từ đời sống thời bình. Trong _Nỗi buồn chiến tranh_, có thể phân tích những gì Kiên không thể quên và ảnh hưởng của ký ức ấy đến quan hệ giữa anh và Phương. Chỉ riêng việc miêu tả đau thương chưa đủ để kết luận tác giả phản đối một cuộc chiến cụ thể. Muốn bảo vệ nhận định đó, người viết còn phải xem ai đang phát ngôn và tác phẩm đặt lời nói ấy trong hoàn cảnh nào.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "van-hoc-trung-dai.md": {
+      "before": "eaeb93bf0aa0ce7e57731e3b9f298580a1cfb88b30fbf0177241743a75014610",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Văn học trung đại Việt Nam qua các giai đoạn",
+        "Vùng sửa": 4
+      },
+      "after": "12885fa912d1a6dc8d8ae1b218396b9be4d5da5ad73b2d6995f43e1447ab8aac",
+      "delta": [
+        [
+          166,
+          1,
+          [
+            "Bài thơ _Nam quốc sơn hà_ thường được gắn với Lý Thường Kiệt, song tác giả vẫn là vấn đề còn được bàn luận. _Hịch tướng sĩ_ của Trần Quốc Tuấn lại có đối tượng tiếp nhận rõ ràng là các tướng sĩ dưới quyền. Nếu bài thơ cất lời khẳng định chủ quyền thì bài hịch còn trực tiếp yêu cầu người nghe thay đổi cách nghĩ và hành động.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Đặng Trần Côn viết _Chinh phụ ngâm_ bằng chữ Hán. Tác phẩm có nhiều bản diễn Nôm. Với bản song thất lục bát phổ biến, có ý kiến cho là của Đoàn Thị Điểm, có ý kiến nghiêng về Phan Huy Ích. Vì vậy, khi dẫn thơ tiếng Việt, cần phân biệt người viết nguyên tác với người diễn Nôm.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Tiếng nói riêng tư trở nên nổi bật trong nhiều sáng tác giai đoạn này. Đó là sự thay đổi về mức độ và cách biểu đạt. Trước đó, thơ Nguyễn Trãi đã có những câu bộc bạch nỗi cô đơn và ước muốn được sống thảnh thơi giữa thiên nhiên.\r\n"
+          ]
+        ],
+        [
+          340,
+          3,
+          [
+            "Trong _Truyện Kiều_, người đọc biết nỗi nhớ của Kiều qua những lúc nàng hình dung cảnh ngộ của Kim Trọng và cha mẹ. Trong bản diễn Nôm _Chinh phụ ngâm_, những động tác lặp lại như đi dạo ngoài hiên và buông rèm cho thấy thời gian chờ đợi kéo dài ra sao. Cả hai tác phẩm đều để nhân vật bộc lộ một thế giới riêng qua những việc rất nhỏ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài, ngắt đoạn"
+    },
+    "xu-huong-van-hoc.md": {
+      "before": "ebe896b9f0436b930c0df2b635add9424554674c540d78bd7deeba84eb2d8618",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Văn học Việt Nam qua các thời kỳ lịch sử",
+        "Vùng sửa": 8
+      },
+      "after": "2f905550aa3e546cf7a583d9e99b2800aeb95e5f05573643df3bf52fdcf56f13",
+      "delta": [
+        [
+          129,
+          1,
+          [
+            "Cuốn _Thi nhân Việt Nam_ của Hoài Thanh và Hoài Chân xuất bản năm 1942, khi [phong trào Thơ Mới](https://nhavan.vn/bai-viet/tho-moi) vẫn đang diễn ra. Trong văn xuôi, nhóm Nhất Linh đã điều hành báo _Phong Hóa_ từ số 14 năm 1932. Đến ngày 2 tháng 3 năm 1934, báo đăng tôn chỉ của Tự Lực văn đoàn trên số 87.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "Sự đổi mới trong thơ không đồng nghĩa với việc từ bỏ các thể thơ quen thuộc. Đặt _Thơ thơ_ của Xuân Diệu xuất bản năm 1938 bên cạnh _Lửa thiêng_ của Huy Cận và _Lỡ bước sang ngang_ của Nguyễn Bính cùng xuất bản năm 1940, ta gặp cả những dòng thơ dài ngắn thay đổi, những khổ bảy tiếng đều đặn và những cặp lục bát gần với ca dao.\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Có thể thấy những cách đổi mới văn xuôi khác nhau qua tiểu thuyết _Đoạn tuyệt_ của Nhất Linh, truyện ngắn _Hai đứa trẻ_ của Thạch Lam và tập truyện _Vang bóng một thời_ của Nguyễn Tuân. Một bên chú trọng xung đột gia đình, một bên theo sát cảm giác của nhân vật, một bên dựng lại những nếp sống đang mai một.\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "_Tắt đèn_ của Ngô Tất Tố theo sát cảnh một gia đình nông dân trong mùa sưu thuế. _Bỉ vỏ_ của Nguyên Hồng lại theo chân Tám Bính từ làng quê ra thành thị. Ở _Số đỏ_, Vũ Trọng Phụng dùng tiếng cười để phơi bày những nghịch lý của đời sống đô thị. Còn với Nam Cao, có thể đọc _Chí Phèo_ và _Đời thừa_ để so sánh nỗi khổ của người nông dân với bi kịch của người trí thức nghèo.\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "Cùng thời với những sáng tác ấy còn có dòng thơ cách mạng. _Từ ấy_ vừa là tên bài thơ Tố Hữu viết năm 1938, vừa là tên tập thơ gồm những sáng tác từ năm 1937 đến năm 1946. _Nhật ký trong tù_ của Hồ Chí Minh được viết bằng chữ Hán từ năm 1942 đến năm 1943. Hai trường hợp này cho thấy năm sáng tác, khoảng thời gian tập hợp sáng tác và năm in sách là những dữ kiện khác nhau.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Từ giữa thập niên 1980, những vấn đề của đời sống gia đình và những hệ lụy của chiến tranh được đặt ra theo nhiều cách. _Mùa lá rụng trong vườn_ của Ma Văn Kháng ra mắt năm 1985, trước Đại hội VI. Tiếp đó là _Thời xa vắng_ của Lê Lựu năm 1986 và truyện ngắn _Tướng về hưu_ của Nguyễn Huy Thiệp năm 1987. Đến năm 1991, ba tiểu thuyết _Bến không chồng_ của Dương Hướng, _Mảnh đất lắm người nhiều ma_ của Nguyễn Khắc Trường và _Thân phận của tình yêu_ của Bảo Ninh cùng được trao giải thưởng của Hội Nhà văn Việt Nam. Tiểu thuyết của Bảo Ninh về sau được biết đến rộng rãi với tên _Nỗi buồn chiến tranh_.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Trong tiểu thuyết _Đoạn tuyệt_ của Nhất Linh, một tác phẩm của [Tự Lực văn đoàn](https://nhavan.vn/bai-viet/tu-luc-van-doan), Loan muốn tự quyết định cuộc đời mình. Ở _Tắt đèn_ của Ngô Tất Tố, chị Dậu phải chống lại người đến thúc sưu. Còn trong văn xuôi Nam Cao, thầy giáo Thứ của _Sống mòn_ và nhà văn Hộ của _Đời thừa_ đều day dứt vì khoảng cách giữa điều mình muốn làm và cuộc sống thực tế.\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "Trong văn học trung đại, việc đề cao đạo lý không loại trừ nhu cầu bộc lộ cảm xúc riêng. Ở _Cảnh ngày hè_ của Nguyễn Trãi, niềm vui trước sắc hoa, âm thanh của chợ cá và tiếng ve dẫn đến ước mong người dân được sống đủ đầy. Cảm xúc trước cảnh vật và mối quan tâm tới đời sống cộng đồng cùng hiện diện trong một bài thơ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "yeu-van-hoc-nga.md": {
+      "before": "f210712eed7c17bc9cb32e8264391542ecf1a3baf3b4638a5613d5988d748cac",
+      "report": "dot-7/kiem-chung-van-hoc-dot-7.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nên bắt đầu đọc văn học Nga từ tác phẩm nào",
+        "Vùng sửa": 2
+      },
+      "after": "2504ff9c5613bb35269bc671a383ae62a1425bed30d995735214bdd1a840bcae",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Độ dài của _Chiến tranh và hòa bình_ của Lev Tolstoy hay _Anh em nhà Karamazov_ của Fyodor Dostoevsky có thể khiến người mới đọc văn học Nga ngần ngại. Nếu chưa quen theo dõi nhiều tuyến nhân vật cùng lúc, bạn có thể bắt đầu bằng một truyện ngắn rồi mới thử sức với tiểu thuyết dài.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Hãy thử đọc _Người đàn bà có con chó nhỏ_ hai lần. Lần đầu, hãy theo dõi cuộc gặp ở Yalta và điều xảy ra sau khi hai người chia tay. Lần sau, hãy chú ý đến những lúc Gurov tưởng rằng mình đã hiểu người phụ nữ trước mặt. Những gì anh nhớ về Anna khi trở về Moskva có còn giống ấn tượng ban đầu không?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    }
+  }
+}

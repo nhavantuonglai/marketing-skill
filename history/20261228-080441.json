@@ -1,0 +1,480 @@
+{
+  "session_id": "20261228-080441",
+  "kind": "recovered",
+  "round": 26,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 26",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "ao-giac-thoi-gian.md": {
+      "before": "1479cbd7c0eff38f9341729167d07b181b1392f993202121f3aa0c222d4aee5f",
+      "report": "dot-26/kiem-chung-dot-26.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Thời gian có tồn tại hay chỉ là ảo giác?",
+        "Vùng chỉnh sửa": 42
+      },
+      "after": "9d090fd656081db8d073d789b1eacc726a0fddfe78dc18215a9f0933efbebbe6",
+      "delta": [
+        [
+          92,
+          1,
+          [
+            "Đồng hồ trên vệ tinh GPS chạy khác nhịp với đồng hồ chuẩn trên mặt đất. Hai hiệu ứng do chuyển động và do hấp dẫn có dấu ngược nhau. Người thiết kế hệ thống phải tính cả hai khi đặt tần số đồng hồ và hiệu chỉnh tín hiệu.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Trong thuyết tương đối hẹp, mọi người quan sát quán tính đều đo được cùng một tốc độ ánh sáng trong chân không. Đó không phải đại lượng bất biến duy nhất. Chẳng hạn, họ cũng thống nhất về khoảng không thời gian giữa hai sự kiện.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Nếu một đồng hồ chuyển động thẳng đều so với phòng thí nghiệm, người trong phòng tính rằng giữa hai lần tích tắc của đồng hồ đó, thời gian trong hệ của phòng trôi qua nhiều hơn khoảng thời gian ghi trên chính đồng hồ.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Không có trạng thái đứng yên tuyệt đối. Hai người chuyển động thẳng đều tương đối với nhau đều có thể tính rằng đồng hồ của người kia chạy chậm. Họ không dùng cùng một tập hợp các sự kiện đồng thời ở những nơi khác nhau.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Một cách nhìn thường được minh họa bằng hình ảnh _khối không thời gian_ cho rằng các sự kiện quá khứ, hiện tại và tương lai đều có thực. Điều đó không có nghĩa chúng xảy ra đồng thời. Chẳng hạn, trong cách nhìn này, ngày sinh của một người vẫn có trước ngày người ấy tròn mười tuổi.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Câu hỏi triết học ở đây là ngoài quan hệ trước sau giữa các sự kiện, liệu có một hiện tại chung cho toàn vũ trụ đang dịch chuyển hay không.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Trong một số cách tiếp cận hấp dẫn lượng tử, khó khăn lại nằm ở chỗ muốn mô tả sự biến đổi mà không có sẵn một đồng hồ bên ngoài hệ. Đây là _bài toán thời gian_. Nó chưa cho phép kết luận rằng thời gian chỉ xuất hiện khi có ý thức quan sát.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Trước hết, cần phân biệt hai phép biến đổi. Dời thời điểm bắt đầu một thí nghiệm là tịnh tiến theo thời gian. Chiếu ngược đoạn phim về thí nghiệm là một cách hình dung phép đảo thời gian. Đối xứng liên tục thứ nhất có liên hệ với bảo toàn năng lượng qua định lý Noether. Nó không bảo đảm hệ có đối xứng thứ hai.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Trong ví dụ lý tưởng ấy, khi chiếu phim ngược, vận tốc đổi chiều nhưng gia tốc vẫn hướng xuống. Vì thế, cả hai đoạn phim đều phù hợp với phương trình chuyển động trong trọng trường đều.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Nếu bóng đập vào sàn rồi chỉ nảy lên được một nửa độ cao ban đầu, ta dễ nhận ra đoạn phim chiếu ngược hơn. Phim không cho thấy đầy đủ chuyển động của những phân tử trong bóng, trong sàn và trong không khí đã nhận một phần năng lượng va chạm.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Liệu có những quá trình mà ngay cả khi xét các trạng thái vi mô thích hợp, xác suất chuyển từ trạng thái này sang trạng thái khác vẫn khác với xác suất của quá trình đảo thời gian tương ứng?\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "### Từ phân rã beta đến phép thử đảo thời gian\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Muốn trả lời, ta phải phân biệt một quá trình khó xảy ra vì khó chuẩn bị điều kiện ban đầu với một quá trình thật sự vi phạm đối xứng đảo thời gian.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Phân rã beta của neutron tự do là một ví dụ giúp ta thấy vì sao việc nhận diện sự vi phạm đối xứng này không đơn giản.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Khối lượng nghỉ của neutron lớn hơn tổng khối lượng nghỉ của các sản phẩm phân rã. Trong hệ quy chiếu ban đầu của neutron, phần năng lượng chênh lệch được chia cho các sản phẩm dưới dạng động năng.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Để xét quá trình đảo thời gian tương ứng, ta phải chuẩn bị các hạt đi vào với động lượng và trạng thái spin thích hợp. Việc hiếm gặp một tổ hợp như vậy trong tự nhiên chưa chứng minh rằng định luật vi mô ưu tiên một chiều thời gian.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Năm 2012, nhóm BaBar công bố một phép thử trực tiếp trên hệ meson B trung hòa. Họ dùng các cặp meson liên đới để so sánh xác suất của những chuyển tiếp được chọn với xác suất của các chuyển tiếp đảo thời gian tương ứng.\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Nhóm nghiên cứu tìm thấy sự khác biệt có ý nghĩa thống kê. Đó là bằng chứng vi phạm đối xứng đảo thời gian trong hệ được khảo sát. Nó không có nghĩa mọi phân rã do tương tác yếu đều vi phạm đối xứng ấy.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Trong cơ học thống kê, nhiều cách sắp xếp vi mô có thể cho cùng một trạng thái vĩ mô. Với những vi trạng thái đồng xác suất, entropy tỉ lệ với logarit của số cách sắp xếp ấy.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Khi ta đánh một quả trứng, lòng trắng và lòng đỏ trộn vào nhau. Để mô tả sự thay đổi này, không cần giả định trước rằng giữa chúng có một chênh lệch năng lượng rất lớn.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Khi nấu trứng, nhiệt từ chảo làm nhiều protein biến tính rồi kết tụ. Mạng lưới protein hình thành khiến lòng trắng chuyển từ trong và lỏng sang đục và đặc.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Với một chiếc ly rơi vỡ, năng lượng của va chạm được phân bố vào chuyển động của các mảnh, sự hình thành bề mặt nứt mới, âm thanh và nhiệt. Thủy tinh thông thường là chất rắn vô định hình, không có mạng tinh thể tuần hoàn như hình ảnh đôi khi được dùng để giải thích sự vỡ.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Ta hiếm khi phải suy nghĩ xem phim chiếc ly rơi vỡ đang được chiếu theo chiều nào. Có vô số cách để các mảnh ly nằm rải rác trên sàn, còn những điều kiện cần để chúng tự ghép lại thì hết sức đặc biệt.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Chỉ đổi chiều chuyển động của các mảnh lớn chưa đủ để tái hiện quá trình ngược. Trong một mô hình cơ học thuận nghịch, ta còn phải đảo cả chuyển động vi mô liên quan trong vật liệu, mặt sàn và không khí.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Sự khác biệt giữa hai chiều của đoạn phim vì vậy có thể xuất hiện ngay cả khi ta dùng những phương trình vi mô đối xứng dưới phép đảo thời gian.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Theo định luật thứ hai của nhiệt động lực học, entropy của hệ cô lập không giảm trong một quá trình vĩ mô. Nó có thể giữ nguyên trong giới hạn thuận nghịch. Nhưng từ đây đến cảm giác rằng thời gian đang trôi còn một câu hỏi khác.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Ta có thể làm giảm entropy của một phần hệ bằng cách để nó trao đổi năng lượng với môi trường. Chẳng hạn, khi nước đông thành đá trong tủ lạnh, entropy của phần nước ấy giảm, trong khi tủ lạnh thải nhiệt ra phòng.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Trong thí nghiệm tưởng tượng về _con quỷ Maxwell_, một sinh vật điều khiển cửa nhỏ giữa hai ngăn khí. Nó lựa các phân tử chuyển động nhanh cho đi theo một chiều và các phân tử chậm cho đi theo chiều kia.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Câu hỏi là phải tính những gì vào hệ khi xét entropy. Nếu chỉ theo dõi khí trong hai ngăn, ta đã bỏ qua bộ phận thu nhận, lưu giữ và xử lý thông tin để đóng mở cửa.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Thí nghiệm tưởng tượng ấy không đo cảm giác thời gian của một người. Nó không thể tự mình chứng minh hay bác bỏ một quan hệ nhân quả giữa trí nhớ, cảm nhận thời gian và entropy.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Ta có thể dùng đồng hồ đo thời lượng một trải nghiệm rồi hỏi người tham gia cảm thấy nó kéo dài bao lâu. Hai câu trả lời có thể khác nhau. Phép đo entropy của vật trong phòng không thay thế được câu hỏi thứ hai.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Trong cơ học lượng tử, từ _quan sát_ lại dễ gây hiểu nhầm. Hãy xét thí nghiệm hai khe, bắt đầu từ trường hợp sóng cổ điển.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Khi sóng nước đi qua hai khe, những phần sóng truyền ra từ hai khe có thể tăng cường nhau ở nơi này và triệt tiêu nhau ở nơi khác.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Với electron, mỗi lần phát hiện cho một điểm trên màn. Nếu không thể phân biệt đường đi qua hai khe và vẫn duy trì được tính kết hợp, nhiều điểm tích lũy dần thành hệ vân giao thoa ngay cả khi từng electron đi qua thiết bị riêng lẻ.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Nếu trạng thái của thiết bị ghi lại đầy đủ thông tin về khe mà electron đi qua, các vân biến mất khỏi phân bố chung trên màn. Hai phân bố do từng khe tạo ra vẫn có thể chồng lên nhau. Ta không nhất thiết thấy hai đám tách rời.\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Điều làm thay đổi kết quả là tương tác vật lý tạo ra thông tin về đường đi. Không cần một người ngồi đọc kết quả ngay lúc electron đi qua.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Vậy có cần một người quan sát có ý thức để thời gian tồn tại không? Thí nghiệm hai khe không trả lời câu hỏi ấy. Ta có thể tiếp cận nó theo một hướng khác, từ cách các nhà vũ trụ học dựng lại lịch sử của vũ trụ.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Các mô hình mô tả sự hình thành những hạt nhân nhẹ trong ít phút đầu, rồi sự hình thành các nguyên tử trung hòa khoảng 380 000 năm sau Vụ Nổ Lớn. Những ngôi sao đầu tiên xuất hiện muộn hơn nhiều.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Ta không nhìn thấy trực tiếp tất cả các giai đoạn ấy qua kính thiên văn. Chẳng hạn, bức xạ nền vi sóng và tỉ lệ các nguyên tố nhẹ cung cấp hai loại bằng chứng khác nhau để kiểm tra mô hình.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Theo cách hiểu của tôi, việc có thể sắp xếp và định lượng những quá trình xảy ra từ rất lâu trước khi có con người là lý do thuyết phục để phân biệt thời gian vật lý với cảm giác thời gian của riêng ta.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Một chiếc đồng hồ cho phép ta so sánh khoảng thời gian giữa hai sự kiện trên hành trình của nó. Nếu hai chiếc đồng hồ đi theo những hành trình khác nhau rồi gặp lại, ta còn có thể kiểm tra xem độ chênh giữa chúng có phù hợp với dự đoán của thuyết tương đối hay không.\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Những phép thử ấy cho thấy thời gian có vai trò định lượng rõ ràng trong các lý thuyết đã được kiểm chứng. Còn thời gian có phải thành phần cơ bản nhất của thực tại hay xuất hiện từ một mô tả sâu hơn vẫn là câu hỏi mở.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    },
+    "cay-an-thit-san-moi.md": {
+      "before": "113b7b42c6e012405cec23cf92e9e1e1447227904334eddf9d29131acb07b1c0",
+      "report": "dot-26/kiem-chung-dot-26.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Cây ăn thịt đã trở thành kẻ săn mồi như thế nào?",
+        "Vùng chỉnh sửa": 9
+      },
+      "after": "9db98749f997f77a65512aa38d1740369b25d0a630a6601a596acf21a76465f8",
+      "delta": [
+        [
+          181,
+          1,
+          [
+            "Ở cây bắt ruồi Venus, tên khoa học là _Dionaea muscipula_, những lông cảm ứng mọc trên mặt trong của hai thùy lá. Khi lông bị uốn đủ mức, tín hiệu điện có thể xuất hiện trong mô bẫy.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Thông thường, hai điện thế hoạt động xuất hiện đủ gần nhau sẽ làm bẫy đóng. Cơ chế này làm giảm khả năng bẫy khép vì một va chạm thoáng qua, nhưng không bảo đảm rằng bên trong lúc nào cũng có con mồi.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Ta có thể làm bẫy khép bằng dụng cụ cơ học. Điều cây đáp lại là kích thích ở lông cảm ứng, chứ không phải một dấu hiệu chắc chắn rằng vật vừa chạm vào còn sống.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "Tiến hóa hội tụ xảy ra khi những dòng tiến hóa khác nhau phát triển độc lập các đặc điểm tương tự. Những áp lực chọn lọc giống nhau có thể góp phần tạo nên kết quả ấy. Các loài không nhất thiết phải sống ở những vùng địa lý cách biệt.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Nếu chân côn trùng làm cong một lông cảm ứng, một xung điện có thể lan qua lá. Lần kích thích tiếp theo có thể xảy ra ngay trên chính lông ấy. Trong một số điều kiện, chỉ một lần uốn lông cũng tạo ra hai xung điện và làm bẫy đóng.\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "Hai thùy lá khép rất nhanh nhờ đột ngột đổi độ cong. Ta có thể hình dung hiện tượng này qua một vòm mỏng bật sang phía bên kia khi vượt qua ngưỡng biến dạng. Cơ chế đàn hồi ấy giúp giải thích tốc độ khép bẫy dù cây không có cơ bắp.\r\n"
+          ]
+        ],
+        [
+          227,
+          1,
+          [
+            "Các thí nghiệm cho thấy sau kích thích thứ hai, con đường truyền tín hiệu liên quan đến jasmonate được hoạt hóa. Để làm tăng biểu hiện của các gen mã hóa một số enzyme tiêu hóa, nhóm nghiên cứu ghi nhận cần hơn ba điện thế hoạt động.\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Như vậy, bẫy khép và cây huy động hệ thống tiêu hóa là hai bước có ngưỡng kích thích khác nhau. Trong thí nghiệm, mức biểu hiện của các gen mã hóa enzyme thủy phân tăng theo số lần kích thích.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Các tuyến trên lá còn tham gia hấp thu natri từ con mồi. Nhóm nghiên cứu xác định một kênh vận chuyển natri có tên DmHKT1 và nhận thấy lượng bản sao ARN của gen tương ứng thay đổi theo số lần kích thích cơ học.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "su-lieu-thien-van.md": {
+      "before": "abb933bcdaae920e569ac7f5d325df77ddce2388af87d6fa55acf4e68dcf5013",
+      "report": "dot-26/kiem-chung-dot-26.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Thiên văn học hiện đại biết được gì từ sử liệu phương Đông?",
+        "Vùng chỉnh sửa": 10
+      },
+      "after": "340d5136c8ba3389f6f0859c1e2afef888e6c066dd61d8f931b09eb033fa6db6",
+      "delta": [
+        [
+          60,
+          1,
+          [
+            "Đối chiếu hai nguồn dữ liệu đòi hỏi cả kiến thức thiên văn lẫn khả năng đọc văn bản cổ. Chẳng hạn, muốn biết khách tinh có ở gần tinh vân hay không, ta phải nhận diện những ngôi sao được người xưa dùng làm mốc.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Một bản chép thời Tống cho biết khách tinh còn nhìn thấy giữa ban ngày trong 23 ngày. Các ghi chép về khả năng nhìn thấy vào ban đêm kéo dài đến năm 1056. Hai khoảng thời gian ấy mô tả hai ngưỡng quan sát khác nhau.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Mối liên hệ giữa khách tinh năm 1054 và Tinh vân Con Cua được chấp nhận rộng rãi. Điều đó không có nghĩa ta đã biết chính xác ngày ánh sáng đầu tiên đến Trái Đất hay độ sáng của thiên thể trong từng đêm.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Việc nhiều triều đình duy trì cơ quan quan sát bầu trời đã để lại những chuỗi ghi chép dài. Độ dài của chuỗi tư liệu không bảo đảm rằng mọi đêm đều có quan sát hay mọi bản báo cáo đều còn được lưu giữ.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Để đối chiếu vị trí, có khi ta phải tìm hiểu cách dùng các nhóm sao làm mốc trong hệ thống nhị thập bát tú. Một lời mô tả theo phương hướng thường chỉ khoanh được một vùng trời, khó quy đổi thành một cặp tọa độ chính xác.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Vì vậy, khi chuyển lời mô tả xưa sang bản đồ sao hiện đại, ta cần giữ cả phạm vi vị trí còn có thể phù hợp với văn bản.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Trường hợp năm 1054 cho thấy một khó khăn khác. Ngày một thiên thể được ghi vào sử không nhất thiết là ngày đầu tiên nó có thể được nhìn thấy từ Trái Đất.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Ngày 4 tháng 7 năm 1054 là mốc thường được dẫn từ sử liệu Trung Quốc. Muốn đánh giá ý nghĩa của nó, ta cần phân biệt ngày quan sát ghi trong từng nguồn với thời điểm thiên thể bắt đầu sáng lên.\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Khoảng cách giữa hai mốc này ảnh hưởng đến cách dựng lại diễn biến độ sáng. Nếu ngôi sao đã sáng từ trước lần quan sát được ghi lại, phần đầu của đường cong ánh sáng sẽ còn thiếu.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "Một cách kiểm tra là dựng lại vị trí của Mặt Trời và vùng trời gần sao Thiên Quan vào từng ngày được đề xuất. Khi hai hướng nhìn quá gần nhau, ánh sáng ban ngày gây khó khăn cho việc quan sát. Phép tính ấy giúp đánh giá khả năng nhìn thấy, nhưng không cho biết trời hôm đó có mây hay người sao chép có nhầm tháng hay không.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    }
+  }
+}

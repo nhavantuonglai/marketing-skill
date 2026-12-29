@@ -1,0 +1,445 @@
+{
+  "session_id": "20261228-075432",
+  "kind": "recovered",
+  "round": 23,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 23",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "buc-xa-hawking.md": {
+      "before": "273251916fda4e7781607c7eb8a5e8e50b973450d29105874e3168bf570265cf",
+      "report": "dot-23/kiem-chung-dot-23.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Mọi vật có chịu ảnh hưởng của bức xạ Hawking?",
+        "Vùng chỉnh sửa": 26
+      },
+      "after": "8052b6f84b7ba14850098a9fb338149dcfae19e249f141e96b79edd1828e7da5",
+      "delta": [
+        [
+          98,
+          1,
+          [
+            "Một máy dò chuyển động có gia tốc trong không thời gian phẳng cũng có thể đáp ứng như thể nó ở trong một môi trường nhiệt. Điều đó khác với việc một vật ở xa phát ra năng lượng và giảm khối lượng.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Sự phân biệt này rất quan trọng khi xét giả thuyết rằng ngay cả những thiên thể không có chân trời sự kiện cũng có thể mất khối lượng theo một cơ chế tương tự lỗ đen.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Sự tương đương ở đây có tính cục bộ. Trong một phòng thí nghiệm đủ rộng, ta có thể phát hiện những khác biệt trong gia tốc rơi từ nơi này sang nơi khác. Đó là hiệu ứng thủy triều.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Vệ tinh MICROSCOPE đã so sánh gia tốc rơi của hai vật thử có thành phần khác nhau. Với cặp hợp kim titan và bạch kim, kết quả không cho thấy vi phạm nguyên lý tương đương yếu trong giới hạn vài phần triệu tỷ.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "Năm 2023, nhóm ALPHA tại CERN cho thấy các nguyên tử phản hydro chịu lực hút của Trái Đất. Phép đo này loại trừ một kịch bản phản trọng lực nhưng chưa thể so sánh gia tốc rơi với độ chính xác như MICROSCOPE.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Để thấy vì sao người quan sát có vai trò ở đây, ta thậm chí chưa cần đến một vùng không thời gian cong. Hai máy dò đi theo hai quỹ đạo khác nhau trong cùng một trạng thái chân không có thể cho những kết quả khác nhau.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Một máy dò có gia tốc riêng không đổi và một máy dò chuyển động quán tính là ví dụ điển hình.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Vậy kết quả của một máy dò cho ta biết gì về nguồn năng lượng mà nó nhận được? Câu trả lời tùy thuộc cả vào trạng thái của trường lẫn cách máy dò chuyển động.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "### Nhiệt độ đo được gần và xa chân trời sự kiện\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Năm 1974, Stephen Hawking công bố dự đoán rằng ngay cả khi không có vật chất rơi thêm vào, một lỗ đen hình thành do sụp đổ hấp dẫn vẫn có thể phát bức xạ mà người ở rất xa thu được.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Để so sánh, hãy xét hiệu ứng Unruh. Trong chân không của không thời gian phẳng, máy dò lý tưởng chuyển động với gia tốc riêng không đổi trong thời gian đủ dài có đáp ứng nhiệt.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Nhiệt độ Unruh tỉ lệ thuận với độ lớn gia tốc riêng. Nếu tăng gấp đôi gia tốc, nhiệt độ này cũng tăng gấp đôi.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Ở bên ngoài một lỗ đen không quay, một người muốn giữ nguyên vị trí phải dùng lực đẩy. Càng gần chân trời, gia tốc riêng cần để đứng yên càng lớn.\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Người ở rất xa vẫn có thể nhận được bức xạ Hawking. Với lỗ đen không quay và không tích điện, nhiệt độ Hawking tính ở rất xa tỉ lệ nghịch với khối lượng lỗ đen.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Một người đứng yên gần lỗ đen đo được tần số cao hơn người ở xa khi cả hai cùng đo một chùm ánh sáng truyền ra ngoài. Đó là hệ quả của dịch chuyển tần số do hấp dẫn.\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Khi vị trí đứng yên tiến sát chân trời, hệ số dịch chuyển ấy tăng không giới hạn trong mô hình lý tưởng. Nhưng một người rơi tự do không đi theo chuỗi quỹ đạo đứng yên này.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Chẳng hạn, một phi hành gia có thể tắt động cơ để rơi tự do. Gia tốc kế mang theo khi đó chỉ số không, dù khoảng cách tới lỗ đen vẫn giảm.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Ngay tại chân trời, không một tên lửa có khối lượng nào có thể đứng yên ở một bán kính cố định. Vì thế, không thể dùng kết quả dành cho người đứng yên để kết luận rằng mọi người rơi qua chân trời đều gặp nhiệt độ vô hạn.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Sự khác nhau giữa các máy dò giúp ta hiểu vì sao phải nói rõ ai đang quan sát. Để tính năng lượng lỗ đen mất đi, ta còn phải xét dòng năng lượng truyền ra xa.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Năm 2023, Michael Wondrak, Walter van Suijlekom và Heino Falcke đề xuất một cách tính sự tạo cặp hạt do độ cong. Họ xét một trường vô hướng không khối lượng, không tích điện trong hình học Schwarzschild.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Ngay trong năm đó, một bài phản biện chỉ ra rằng khi áp dụng phương pháp này cho một số bài toán đã có lời giải chính xác, kết quả không phù hợp. Vì vậy, phần tiếp theo trình bày hệ quả mà nhóm tác giả đề xuất, với điều kiện cách diễn giải của họ là đúng.\r\n"
+          ]
+        ],
+        [
+          300,
+          1,
+          [
+            "Có hai câu hỏi với mức độ chắc chắn khác nhau. Bức xạ từ lỗ đen là dự đoán của lý thuyết trường lượng tử trên nền không thời gian cong. Việc suy rộng cơ chế phát xạ ấy cho mọi vật có khối lượng vẫn đang được tranh luận.\r\n"
+          ]
+        ],
+        [
+          302,
+          1,
+          [
+            "Vậy ta có thể nói gì về tương lai của những vật thể quen thuộc?\r\n"
+          ]
+        ],
+        [
+          304,
+          1,
+          [
+            "Muốn ước tính tuổi thọ của một ngôi sao theo cơ chế này, trước hết phải chứng minh có dòng năng lượng thực sự thoát ra ngoài và xác định nguồn năng lượng ấy trong ngôi sao.\r\n"
+          ]
+        ],
+        [
+          306,
+          1,
+          [
+            "Các ước tính tuổi thọ nêu trên vì thế phụ thuộc vào mô hình. Chúng không phải thời hạn đã được xác nhận bằng quan sát.\r\n"
+          ]
+        ],
+        [
+          308,
+          1,
+          [
+            "Điều còn bỏ ngỏ chính là liệu một thiên thể không có chân trời sự kiện có thể mất khối lượng theo cơ chế đã đề xuất hay không.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    },
+    "phan-trong-luc-kha-thi.md": {
+      "before": "30634d738abf216fb47fdbe6dbb8effaaa67e816706c347cc1678e326800869f",
+      "report": "dot-23/kiem-chung-dot-23.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Phản trọng lực có khả thi không?",
+        "Vùng chỉnh sửa": 8
+      },
+      "after": "296f226c0c42a0c7a490c6dbfff37f577dc0f084c769fd3d57314eeafb6db0ba",
+      "delta": [
+        [
+          97,
+          1,
+          [
+            "Trong cách mô tả của cơ học Newton, nếu khối lượng quán tính dương mà khối lượng hấp dẫn thụ động âm, vật sẽ gia tốc ngược chiều trường hấp dẫn. Chỉ riêng giả thuyết về hướng rơi chưa cho biết độ lớn của gia tốc.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Năm 2023, nhóm ALPHA tại CERN công bố kết quả thí nghiệm với các nguyên tử phản hydro trung hòa về điện. Các nhà nghiên cứu giảm dần từ trường giam giữ chúng rồi ghi nhận vị trí các nguyên tử hủy cặp với vật chất ở thành thiết bị.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Nếu Trái Đất đẩy phản hydro lên trên với gia tốc bằng gia tốc rơi của vật chất thông thường thì số nguyên tử thoát ở hai đầu bẫy sẽ phân bố khác với trường hợp Trái Đất hút chúng xuống.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Kết quả phù hợp với lực hút của Trái Đất và loại trừ kịch bản lực đẩy vừa nêu. Đại lượng mà nhóm nghiên cứu phân tích là sự phân bố của nhiều sự kiện hủy cặp, chứ không phải tốc độ rơi đo trực tiếp trên từng nguyên tử.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Như vậy, không thể dựa vào giả thuyết phản hydro tự rơi lên để thiết kế động cơ đẩy. Còn muốn biết gia tốc rơi của phản hydro và hydro có chênh lệch rất nhỏ hay không, ta cần phép đo chính xác hơn.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Trong một khoang đủ nhỏ, quả bóng rơi về phía sàn tên lửa đang tăng tốc cũng giống như quả bóng rơi về phía sàn nhà trên Trái Đất. Giới hạn về kích thước rất quan trọng. Theo dõi hai vật rơi cách xa nhau, ta có thể nhận ra lực thủy triều do trường hấp dẫn thay đổi từ nơi này sang nơi khác.\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "Hai phép thử thường được nhắc đến ở đây có độ nhạy rất khác nhau. Vệ tinh MICROSCOPE so sánh gia tốc rơi của hai vật bằng hợp kim titan và hợp kim bạch kim ở mức vài phần triệu tỷ. Thí nghiệm ALPHA-g xác định được hướng rơi của phản hydro nhưng chưa đạt độ chính xác ấy.\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Muốn tạo cảm giác có trọng lượng trên tàu, ta có thể cho tàu tăng tốc thẳng hoặc thiết kế khoang quay. Trong khoang quay, gia tốc hướng tâm phụ thuộc vào khoảng cách tới trục. Nếu chân ở xa trục hơn đầu, hai phần cơ thể sẽ không chịu cùng một gia tốc.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "thuyet-tuong-doi.md": {
+      "before": "58831e644dfc1f5aa010ec386ed9db2f084f6932a8e57d6ea8d8b8c702d47efb",
+      "report": "dot-23/kiem-chung-dot-23.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Thuyết tương đối của Galileo vẫn đúng đến ngày nay",
+        "Vùng chỉnh sửa": 17
+      },
+      "after": "b81faf9e2fda31a632147ba2f77fc11d6b18f449062f2808249a2e8dbe81ca9f",
+      "delta": [
+        [
+          58,
+          1,
+          [
+            "Ở đây cần phân biệt chuyển động quay với chuyển động thẳng đều. Con lắc Foucault cho phép phát hiện sự tự quay của Trái Đất mà không cần nhìn lên bầu trời. Trong khi đó, thí nghiệm trên tàu của Galileo đặt câu hỏi về một con tàu chạy thẳng đều trên mặt nước yên.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Hãy hình dung hai khoang tàu kín, một khoang đứng yên ở bến và một khoang chuyển động thẳng đều so với bến. Nếu bỏ qua rung lắc và các ảnh hưởng bên ngoài, liệu ta có thể phân biệt hai khoang chỉ bằng cách thả một vật bên trong?\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "### Quả bóng thả từ tháp và câu hỏi về chuyển động của Trái Đất\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Ta thử hình dung một quả bóng được buông từ một tòa tháp ở Pisa. Câu hỏi ở đây là quả bóng sẽ rơi ở đâu so với chân tháp. Câu hỏi ấy khác với việc so sánh thời gian rơi của hai vật nặng nhẹ khác nhau trong giai thoại về Galileo và Tháp nghiêng Pisa.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Để đơn giản, ta chọn điểm mốc trên mặt đất ngay dưới chỗ buông bóng và bỏ qua sức cản của không khí. Nếu Trái Đất không quay, ta dự đoán quả bóng sẽ rơi đúng vào mốc.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Nhưng nếu Trái Đất quay thì trong lúc bóng rơi, điểm mốc trên mặt đất cũng đang dịch chuyển. Liệu quả bóng có bị bỏ lại phía sau?\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Sai lầm trong phép tính trên là đã tính chuyển động về phía đông của tòa tháp mà quên vận tốc ban đầu của quả bóng. Ngay trước khi được thả, bóng đã cùng quay với Trái Đất.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Đỉnh và chân tháp có cùng vận tốc góc. Vận tốc dài ở đỉnh tháp lớn hơn một chút vì đỉnh ở xa trục quay hơn.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Khi bàn tay buông ra, quả bóng không mất ngay vận tốc về phía đông mà nó đã có. Vì vậy, dù mặt đất đi được hơn một kilômét trong thời gian rơi, bóng cũng đi về phía đông gần bằng quãng đường ấy.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Nếu chỉ cần biết bóng có rơi gần chân tháp hay không, ta có thể coi chuyển động ngang của bóng và mặt đất là như nhau trong vài giây này.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Muốn tính đến từng milimét, ta phải kể đến chuyển động quay. Trong hệ quy chiếu gắn với mặt đất, hiệu ứng Coriolis làm quả bóng đang rơi lệch nhẹ về phía đông.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Ở gần vĩ độ 44 độ bắc của Pisa, nếu thả từ độ cao 55 mét và lấy gia tốc trọng trường bằng 9,81 mét trên giây bình phương, thời gian rơi xấp xỉ 3,35 giây.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Tính đến bậc nhất theo tốc độ quay của Trái Đất, độ lệch về phía đông bằng hai phần ba tích của tốc độ góc tự quay, cosin vĩ độ, độ cao và thời gian rơi. Với các số liệu trên, kết quả vào khoảng 6,4 milimét khi bỏ qua gió và sức cản không khí.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Trong cuốn sách về hai khoa học mới, Galileo mô tả cách đo thời gian bằng nước. Ông hứng nước chảy từ một bình qua ống nhỏ trong lúc quả cầu lăn rồi cân lượng nước thu được. Nếu lưu lượng ổn định, so sánh khối lượng nước chính là so sánh thời gian.\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "Khi quả cầu lăn từ trạng thái nghỉ trên cùng một dốc với gia tốc không đổi, quãng đường đi được tỉ lệ với bình phương thời gian. Vì thế, để đi một phần tư chiều dài dốc, quả cầu chỉ cần một nửa thời gian đi hết dốc.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Ta có thể đánh dấu các vị trí ứng với những khoảng thời gian bằng nhau. Quãng đường đi thêm trong từng khoảng liên tiếp sẽ tỉ lệ với các số lẻ 1, 3, 5, 7. Nếu đổi độ dốc hoặc để lực cản làm gia tốc thay đổi đáng kể, ta không còn được phép áp dụng quy luật ấy một cách máy móc.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Trong một khoang đủ nhỏ và một khoảng thời gian đủ ngắn, tác dụng của trường hấp dẫn gần như đều có thể được mô phỏng bằng cách cho khoang tăng tốc. Nếu đo được chênh lệch gia tốc giữa những vật rơi ở các vị trí khác nhau, ta có thể nhận ra hiệu ứng thủy triều. Năm 2023, thí nghiệm ALPHA-g cho thấy phản hydro rơi về phía Trái Đất. Phép đo chưa đủ chính xác để khẳng định gia tốc ấy bằng tuyệt đối với gia tốc rơi của vật chất thường.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    },
+    "trong-luong-hap-dan.md": {
+      "before": "58a63bc62d038f10b9af7d64d273d0ea8993776a3f10009783570a6eba75f0c3",
+      "report": "dot-23/kiem-chung-dot-23.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Khối lượng quán tính và hấp dẫn tương đương",
+        "Vùng chỉnh sửa": 3
+      },
+      "after": "8db39ef2d39669515ea72cf04c8a5c4c02a72842514d22435e4446e9fbbd87c1",
+      "delta": [
+        [
+          106,
+          1,
+          [
+            "Vệ tinh MICROSCOPE đã so sánh gia tốc rơi của hai vật thử làm từ hợp kim titan và hợp kim bạch kim. Kết quả cuối cùng công bố năm 2022 không phát hiện chênh lệch có ý nghĩa thống kê. Độ bất định của phép so sánh tương đối này ở mức vài phần triệu tỷ.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Năm 2023, nhóm ALPHA tại CERN công bố một phép thử khác. Sau khi thả các nguyên tử phản hydro khỏi bẫy từ, họ nhận thấy kết quả phù hợp với lực hút của Trái Đất và loại trừ giả thuyết phản hydro rơi lên với gia tốc có độ lớn như gia tốc rơi thông thường.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Biết một vật rơi theo chiều nào và đo được gia tốc của nó chính xác đến đâu là hai việc khác nhau. Không thể lấy độ chính xác của MICROSCOPE gán cho phép đo trên phản hydro. Mỗi thí nghiệm đặt ra một giới hạn riêng cho những sai lệch còn có thể tồn tại.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    }
+  }
+}

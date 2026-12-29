@@ -1,0 +1,403 @@
+{
+  "session_id": "20261228-072713",
+  "kind": "recovered",
+  "round": 18,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 18",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "chon-loc-vu-tru.md": {
+      "before": "fbaa1f4fdf79a61ed0174cd12192b45f2f591b69704a1f6a7bbe632ab4206d2d",
+      "report": "dot-18/kiem-chung-dot-18.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Chọn lọc tự nhiên có diễn ra trong vũ trụ không?",
+        "Vùng chỉnh sửa": 1
+      },
+      "after": "78a120fcdcc0f742182810af3fa00992de89d0d1f9598ad4606050ad9ad218ae",
+      "delta": [
+        [
+          50,
+          1,
+          [
+            "Năm 1858, các văn bản của Charles Darwin và Alfred Russel Wallace về chọn lọc tự nhiên được trình bày tại Hội Linnean ở London. Khi mượn ý tưởng này để bàn về vũ trụ, ta cần hỏi cái gì có thể sinh ra thế hệ sau, đặc điểm nào được truyền lại và vì sao một số biến thể lại có nhiều hậu duệ hơn. Đó là những điều giả thuyết chọn lọc vũ trụ cần giải thích trước khi ta có thể đánh giá phép so sánh với sinh học.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "kham-pha-tat-yeu.md": {
+      "before": "3b7eeb33d86c0ef3b396e2a28ce7b2a1e038ca76b04a46a764ac091cb2ec69f4",
+      "report": "dot-18/kiem-chung-dot-18.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Khám phá là tất yếu hay ngẫu nhiên may mắn?",
+        "Vùng chỉnh sửa": 1
+      },
+      "after": "76f9109bad6089bfda8bdf76256bcc88aadead44990529f0c1f5ac751f55e662",
+      "delta": [
+        [
+          172,
+          1,
+          [
+            "Charles Darwin và Alfred Russel Wallace đã độc lập đi đến ý tưởng về chọn lọc tự nhiên. Ngày 1 tháng 7 năm 1858, các văn bản của hai người được trình bày trong cùng một buổi họp của Hội Linnean ở London. Cả Darwin lẫn Wallace đều không có mặt tại buổi họp ấy.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "khoa-hoc-hien-dai.md": {
+      "before": "a0e269c732492dd43eb0e873496151921a9d94f3f68460e6b67365ba595a459d",
+      "report": "dot-18/kiem-chung-dot-18.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Vì sao Aristotle không phát minh khoa học hiện đại?",
+        "Vùng chỉnh sửa": 6
+      },
+      "after": "d103c21439fe5b30d6ff05eb77a3e8cb2e3819d47d5af8608dd3d40d6942a7fc",
+      "delta": [
+        [
+          110,
+          1,
+          [
+            "Ngày 29 tháng 5 năm 1919, hai đoàn thiên văn Anh cùng quan sát một lần nhật thực toàn phần từ hai nơi cách nhau cả đại dương. Arthur Eddington và Edwin Cottingham đến đảo Príncipe ngoài khơi châu Phi. Andrew Crommelin và Charles Davidson đến Sobral ở Brazil.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Khi Mặt Trăng che khuất đĩa Mặt Trời, các nhà thiên văn có thể chụp được những ngôi sao ở gần Mặt Trời trên bầu trời ban ngày. Họ so sánh vị trí các sao trên kính ảnh với vị trí của chính những sao ấy trong ảnh chụp khi Mặt Trời đã ở xa vùng trời đó.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Độ dịch chuyển cần tìm rất nhỏ. Với tia sáng đi sát rìa Mặt Trời, thuyết tương đối rộng dự đoán góc lệch khoảng 1,75 giây cung. Càng xa rìa Mặt Trời, độ lệch dự kiến càng nhỏ. Đây là tín hiệu mà các nhà thiên văn cần tách khỏi sai số đo.\r\n"
+          ]
+        ],
+        [
+          230,
+          1,
+          [
+            "Năm 1919, Eddington và Cottingham lên đường đến đảo Príncipe trong vịnh Guinea. Cùng lúc đó, đoàn đến Sobral ở Brazil chuẩn bị một phép đo độc lập. Việc chọn hai địa điểm giúp giảm nguy cơ một đợt mây che khuất Mặt Trời làm hỏng cả kế hoạch.\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "Ở Príncipe, trời mưa vào buổi sáng ngày nhật thực. Mây chỉ thưa đi từng lúc trong giai đoạn toàn phần. Sau chuyến đi, chỉ hai tấm kính ảnh của đoàn này cho đủ thông tin để đo độ lệch.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Ở Sobral, khó khăn lại nằm ở chỗ ảnh từ một trong hai kính thiên văn bị nhòe. Muốn hiểu vì sao các nhóm đánh giá khác nhau về độ tin cậy của từng loạt ảnh, ta phải xét cả khả năng lấy nét và sự thay đổi tỷ lệ ảnh.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "khoang-cach-big-bang.md": {
+      "before": "170b6e49d2ba180f749dbe1dd8ea89990a5cc8a94f7ea56dc37dee98d5081086",
+      "report": "dot-18/kiem-chung-dot-18.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Chúng ta cách vị trí của vụ nổ Big Bang bao xa?",
+        "Vùng chỉnh sửa": 1
+      },
+      "after": "7a22a94949a3287ddf3cec368aae669e19cc569a416897aa2c5284ec0898bc78",
+      "delta": [
+        [
+          257,
+          1,
+          [
+            "Năm 1917, Einstein dùng hằng số vũ trụ để xây dựng một mô hình tĩnh. Năm 1931, ông đã xét một mô hình giãn nở không có số hạng ấy. Việc thay đổi mô hình được ghi lại trong công trình khoa học của Einstein. Còn nhận xét _sai lầm lớn nhất_ mà người ta thường gán cho ông là lời George Gamow thuật lại.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "lam-phat-vu-tru.md": {
+      "before": "0910a3dd34489b89b9a603065233c0dfe6795ad5c96357e4f5d29616a2f55c49",
+      "report": "dot-18/kiem-chung-dot-18.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Lạm phát vũ trụ và Big Bang, chuyện gì đang diễn ra?",
+        "Vùng chỉnh sửa": 6
+      },
+      "after": "fe0238c6fb7324b9b4c480be24c51c10464d60cccc512cbdd12d027f1a5e2f46",
+      "delta": [
+        [
+          51,
+          1,
+          [
+            "Năm 1912, Vesto Slipher thu được phổ của thiên hà Andromeda. Các vạch phổ dịch về phía xanh, cho thấy thiên hà này đang tiến lại gần chúng ta. Khi mở rộng mẫu quan sát, ông lại thấy đa số những tinh vân xoắn ốc mà ông đo có phổ dịch về phía đỏ.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Năm 1927, Georges Lemaître kết hợp một nghiệm giãn nở của phương trình trường với dữ liệu thiên văn để ước tính mối liên hệ giữa vận tốc lùi xa và khoảng cách. Hai năm sau, Edwin Hubble công bố nghiên cứu quan sát về mối liên hệ này.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Cần phân biệt lịch sử của hai ý tưởng. Mô hình giãn nở năm 1927 của Lemaître không đòi hỏi một khởi đầu ở thời điểm hữu hạn. Năm 1931 ông mới đặt vấn đề thế giới có thể khởi đầu từ một lượng tử duy nhất. Giả thuyết này cũng chưa phải là mô hình chi tiết về một vũ trụ nóng chứa bức xạ và các hạt vật chất mà các nhà vật lý phát triển về sau.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Trong thập niên 1940, George Gamow, Ralph Alpher và Robert Herman nghiên cứu các điều kiện vật lý của vũ trụ sơ khai. Một cách kiểm tra ý tưởng về một quá khứ nóng và đặc là hỏi xem nó để lại những dấu vết nào mà ngày nay ta còn đo được. Bên cạnh sự giãn nở, có thể xét ba nhóm bằng chứng sau đây.\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Thứ ba, trong những phút đầu tiên, vũ trụ đã nguội đủ để một phần hạt nhân deuteri tồn tại mà không bị photon phá vỡ ngay. Từ đó, các phản ứng hạt nhân tạo ra chủ yếu heli cùng một lượng nhỏ các hạt nhân nhẹ khác. Sự hình thành hạt nhân diễn ra rất lâu trước khi electron kết hợp với chúng thành nguyên tử trung hòa.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Bốn nhóm bằng chứng này bổ sung cho nhau. Chẳng hạn, tỷ lệ các hạt nhân nhẹ cho biết điều kiện trong những phút đầu tiên, còn bức xạ nền vi sóng cho phép ta khảo sát vũ trụ khi nó đã khoảng 380 000 năm tuổi.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "ly-thuyet-toan-tam.md": {
+      "before": "da8780087ecc54f3c484eb7f51e36f511c5056bfa999045fdea35c9bdb356a22",
+      "report": "dot-18/kiem-chung-dot-18.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Tại sao lý thuyết toàn tâm lại là triết lý của Jedi?",
+        "Vùng chỉnh sửa": 1
+      },
+      "after": "fd8cc05fa857f5b9ab78da3c1f2b11ebf7b2f6cc73262d1decb7cf8bb2ac9976",
+      "delta": [
+        [
+          104,
+          1,
+          [
+            "Năm 1919, Eddington và Edwin Cottingham đến đảo Príncipe quan sát nhật thực toàn phần. Một đoàn khác quan sát từ Sobral ở Brazil. Báo cáo do Frank Dyson, Arthur Eddington và Charles Davidson công bố năm 1920 cho thấy kết quả đo độ lệch của ánh sáng sao ủng hộ dự đoán của thuyết tương đối rộng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "pha-huy-mat-trang.md": {
+      "before": "c50901155fa13979b45cb2af8df606a834511e0b886b09a945b8be5f2d2aaa7d",
+      "report": "dot-18/kiem-chung-dot-18.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Bảy thay đổi với Trái Đất khi phá hủy mặt trăng",
+        "Vùng chỉnh sửa": 1
+      },
+      "after": "07e3ef3cd093f45df29df393690be34870d3c8b725e9d44a18ab7849411267b9",
+      "delta": [
+        [
+          154,
+          1,
+          [
+            "Một dịp đặc biệt để kiểm tra dự đoán của Einstein là nhật thực toàn phần ngày 29 tháng 5 năm 1919. Khi Mặt Trăng che đĩa Mặt Trời, hai đoàn thiên văn tại Sobral và Príncipe chụp ảnh các sao ở gần Mặt Trời trên nền trời. Từ đó họ đo độ lệch của ánh sáng sao trong trường hấp dẫn của Mặt Trời.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "phuong-trinh-vu-tru.md": {
+      "before": "0e05b14d3d9abfecdbdcb5fa4f678c0140eb85d88fe40faabf8a91aa994e194f",
+      "report": "dot-18/kiem-chung-dot-18.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Phương trình Friedmann và cách hiểu vũ trụ",
+        "Vùng chỉnh sửa": 4
+      },
+      "after": "84488e2d492c806ea31ec199c9e7c25a3d0ee5d3bd223397febb0c44c2130219",
+      "delta": [
+        [
+          236,
+          1,
+          [
+            "Năm 1927, nhà vật lý và linh mục người Bỉ Georges Lemaître công bố một công trình đặt mô hình giãn nở bên cạnh các số đo thiên văn. Ông không chỉ hỏi phương trình trường cho phép những nghiệm nào mà còn hỏi các nghiệm ấy có thể giải thích điều gì trên bầu trời.\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "Lemaître dùng những ước tính khoảng cách dựa trên công trình của Hubble và bảng vận tốc do Gustaf Strömberg tập hợp, trong đó phần lớn số đo phổ là của Vesto Slipher. Từ đó ông ước tính hệ số liên hệ vận tốc lùi xa với khoảng cách.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Điều thú vị là mô hình năm 1927 của Lemaître không bắt đầu bằng một vụ nổ ở thời điểm hữu hạn. Khi lần ngược về quá khứ rất xa, quy mô của vũ trụ trong mô hình ấy tiến dần đến một giá trị khác không. Mãi đến năm 1931 ông mới đề xuất một giả thuyết khác về khởi đầu lượng tử của thế giới.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Giữa hai mốc ấy, năm 1929, Hubble công bố nghiên cứu về quan hệ giữa khoảng cách và vận tốc xuyên tâm của các thiên hà. Một quan hệ quan sát được hôm nay có thể giúp ta chọn giữa các mô hình, nhưng riêng nó chưa quyết định được toàn bộ lịch sử vũ trụ.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "thuyet-tuong-doi-rong.md": {
+      "before": "54270ab0e2b576b4a14df459ef4a96929fb9e009131f3790bb14f800d9c1db09",
+      "report": "dot-18/kiem-chung-dot-18.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Thuyết tương đối rộng là gì?",
+        "Vùng chỉnh sửa": 8
+      },
+      "after": "189985e0fadc542bf4a7c846b079209fc8a83f0c6ca270a2e6a5d7608cc8f58e",
+      "delta": [
+        [
+          147,
+          1,
+          [
+            "Phép thử thứ hai liên quan đến đường đi của ánh sáng trong trường hấp dẫn của Mặt Trời. Ngày 29 tháng 5 năm 1919, Arthur Eddington và Edwin Cottingham quan sát nhật thực toàn phần tại đảo Príncipe. Andrew Crommelin và Charles Davidson quan sát cùng sự kiện tại Sobral ở Brazil. Khi Mặt Trăng che đĩa Mặt Trời, họ có thể chụp ảnh các sao vốn bị ánh sáng ban ngày lấn át.\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "Với một tia sáng đi sát rìa Mặt Trời, độ lệch dự đoán theo thuyết tương đối rộng là khoảng 1,75 giây cung. Để kiểm tra dự đoán ấy, các nhà thiên văn so sánh vị trí biểu kiến của các sao trên ảnh nhật thực với ảnh đối chiếu. Các loạt ảnh không cho cùng một kết quả. Trong báo cáo công bố năm 1920, nhóm nghiên cứu kết luận rằng những phép đo họ đánh giá là đáng tin cậy ủng hộ dự đoán của Einstein.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Phép thử thứ ba liên quan đến dịch chuyển đỏ hấp dẫn. Nếu nguồn phát và máy thu đứng yên ở hai độ cao khác nhau gần mặt đất, máy thu ở trên cao đo được tần số thấp hơn tần số phát từ bên dưới. Đổi chiều truyền, ta có dịch chuyển về phía xanh.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Năm 1959, Robert Pound và Glen Rebka đề xuất dùng hiện tượng cộng hưởng hạt nhân để đo sự thay đổi rất nhỏ này. Năm 1960, họ công bố kết quả thí nghiệm với tia gamma trong một tháp ở Đại học Harvard. Kết quả phù hợp với dự đoán trong phạm vi sai số của phép đo.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Michelson và Morley không phát hiện độ dịch vân giao thoa như dự kiến từ mô hình gió ether mà họ kiểm tra. Thí nghiệm so sánh thời gian ánh sáng đi và về theo hai phương vuông góc. Bản thân phép đo này không đo riêng tốc độ một chiều của ánh sáng. Một vấn đề khác đối với cơ học Newton là phần tiến động của điểm cận nhật Sao Thủy còn dư sau khi đã tính đến lực hút của các hành tinh khác.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Cơ học Newton cũng không đặt giới hạn trên cho vận tốc. Nếu hợp lực có độ lớn và hướng không đổi tác dụng lên một vật có khối lượng không đổi, gia tốc của vật là hằng số. Đại lượng tăng không giới hạn trong mô hình ấy là thành phần vận tốc theo hướng của lực. Trong thuyết tương đối hẹp, một vật có khối lượng nghỉ khác không chỉ có thể tiến gần tốc độ ánh sáng khi năng lượng tăng lên.\r\n"
+          ]
+        ],
+        [
+          465,
+          1,
+          [
+            "Năm 1917, Einstein đưa hằng số vũ trụ vào phương trình trường để xây dựng một mô hình vũ trụ tĩnh. Đến năm 1931, ông khảo sát một mô hình giãn nở mà không cần số hạng này. Câu thường được dẫn lại rằng Einstein xem đó là _sai lầm lớn nhất_ của đời mình được biết đến qua lời kể của George Gamow. Cần phân biệt lời kể ấy với lập luận trong bài báo của Einstein.\r\n"
+          ]
+        ],
+        [
+          467,
+          1,
+          [
+            "Trong thập niên 1920, Alexander Friedmann và Georges Lemaître độc lập tìm được những nghiệm trong đó quy mô vũ trụ thay đổi theo thời gian. Năm 1927, Lemaître còn dùng số liệu thiên văn để ước tính mối liên hệ giữa vận tốc lùi xa và khoảng cách. Một vũ trụ đang giãn nở chưa nhất thiết phải có khởi đầu nóng. Để đi đến mô hình Big Bang nóng, người ta còn phải xét vật chất và bức xạ trong các giai đoạn trước.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "ton-tai-chat-toi.md": {
+      "before": "b730cd41750cb59842ebc30b7baea52a3932a40915f916ae1361a0a0f3b384dd",
+      "report": "dot-18/kiem-chung-dot-18.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Không gian cần năng lượng tối để tồn tại",
+        "Vùng chỉnh sửa": 1
+      },
+      "after": "03d31c43ab3cb14a68964ca574461c743180ba51b76a51ec5ec0b4500f2f0dd6",
+      "delta": [
+        [
+          143,
+          1,
+          [
+            "Khi chuyển sang nghiên cứu một vũ trụ giãn nở, Einstein không còn cần hằng số vũ trụ để duy trì trạng thái tĩnh. Trong mô hình công bố năm 1931, ông đặt hằng số này bằng không. Điều đó không loại trừ những nghiệm khác trong đó hằng số vũ trụ có giá trị khác không.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "trung-tam-vu-tru.md": {
+      "before": "011bc13b0fd806c529237803f907f7189cc942687b07cf2a5117ce5e8ed20c62",
+      "report": "dot-18/kiem-chung-dot-18.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề": "Trái đất có phải là trung tâm của vũ trụ không?",
+        "Vùng chỉnh sửa": 4
+      },
+      "after": "fb13539a2fc4cc25227a534ce0f4427a1379ba434834be7b93bda0bcb63071b9",
+      "delta": [
+        [
+          196,
+          1,
+          [
+            "Năm 1927, Georges Lemaître công bố một mô hình vũ trụ giãn nở. Ông suy ra rằng ở khoảng cách đủ nhỏ trên thang vũ trụ, vận tốc lùi xa do giãn nở gần tỷ lệ thuận với khoảng cách. Ông còn dùng những ước tính khoảng cách và số đo vận tốc đã công bố để tính hệ số tỷ lệ ấy.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Năm 1929, Edwin Hubble công bố mối liên hệ giữa khoảng cách và vận tốc xuyên tâm của các thiên hà trong mẫu quan sát của ông. Nhiều số đo vận tốc có nguồn gốc từ công việc đo phổ trước đó của Vesto Slipher. Xác lập một xu hướng trong số liệu và giải thích nó bằng sự giãn nở vũ trụ là hai đóng góp khác nhau.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Đến năm 1931, Einstein đã chuyển từ mô hình tĩnh sang khảo sát một vũ trụ giãn nở. Điều đặc biệt đối với câu hỏi về trung tâm vũ trụ là trong một mô hình giãn nở đồng nhất, người quan sát ở các thiên hà khác cũng có thể nhận ra cùng quan hệ giữa khoảng cách và vận tốc lùi xa.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Hãy chọn ba thiên hà cùng chuyển động theo dòng giãn nở. Nếu mọi khoảng cách giữa chúng đều tăng gấp đôi, người ở mỗi thiên hà đều thấy hai thiên hà kia xa mình hơn trước. Không cần chọn một trong ba nơi làm tâm của một vụ nổ. Ngoài dòng giãn nở chung, từng thiên hà vẫn có thể có chuyển động riêng.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    }
+  }
+}

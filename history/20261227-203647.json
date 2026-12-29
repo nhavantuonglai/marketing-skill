@@ -1,0 +1,155 @@
+{
+  "session_id": "20261227-203647",
+  "kind": "recovered",
+  "round": 6,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 6",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "hoi-nha-van.md": {
+      "before": "7b7cd14cd79c8cd22772ee01b4e7b333b2bfe4c9be66bda33e1e15584e0e94c2",
+      "report": "dot-6/kiem-chung-va-seo-dot-6.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề mới": "Hội Nhà văn Việt Nam và Chủ tịch Hội khóa X",
+        "Vùng sửa": 12
+      },
+      "observation": {
+        "against": "20261229-064353",
+        "sha256": "efecbfcc2361fbc5e20c993a263c8727e080c2f618970735b78f21dee921d03b",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nguyen-thanh-long.md": {
+      "before": "6322f445eeeaae1819130223bbbd374afc9f4e7aff4f23154814745913265ee4",
+      "report": "dot-6/kiem-chung-va-seo-dot-6.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề mới": "Nguyễn Thành Long và truyện Lặng lẽ Sa Pa",
+        "Vùng sửa": 9
+      },
+      "observation": {
+        "against": "20261229-064353",
+        "sha256": "61ecf78c73dfe5a5619b4b3023ddd060c93b639dd18b19f50bff75ac5b474b8c",
+        "difference": "đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nguyen-thi.md": {
+      "before": "5ca538c6ed691f699e3e8099ccb002c51c7a7ccc6507d134264d7ffaa74fc3cc",
+      "report": "dot-6/kiem-chung-va-seo-dot-6.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề mới": "Nguyễn Thi và những tác phẩm tiêu biểu",
+        "Vùng sửa": 10
+      },
+      "observation": {
+        "against": "20261229-064353",
+        "sha256": "83ae889037fe25c4a99b7ebbb7a12cbc8accc92cf6f49c881be1487dbaa668af",
+        "difference": "đề mục, thân bài"
+      },
+      "summary": "Đối chiếu đề mục, thân bài giữa các mốc"
+    },
+    "nha-van-noi-tieng.md": {
+      "before": "20baff4982063eb2a4ff721236365009c7f915b69fd9618390f58184872fdccf",
+      "report": "dot-6/kiem-chung-va-seo-dot-6.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề mới": "10 nhà văn Việt Nam và tác phẩm tiêu biểu",
+        "Vùng sửa": 15
+      },
+      "observation": {
+        "against": "20261229-064353",
+        "sha256": "1c30292a55b5427669959ca98df25dc8b6dc580822e6514334f8dc6752a3f6b9",
+        "difference": "mô tả, đề mục, thân bài"
+      },
+      "summary": "Đối chiếu mô tả, đề mục, thân bài giữa các mốc"
+    },
+    "nha-van-thoi-xua.md": {
+      "before": "00f0258cb790f99cb88235b0bc0b3b46284037faa24ed3e5fa87143a02e9cffd",
+      "report": "dot-6/kiem-chung-va-seo-dot-6.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề mới": "Các nhà văn nổi tiếng Việt Nam thời xưa",
+        "Vùng sửa": 14
+      },
+      "observation": {
+        "against": "20261229-064353",
+        "sha256": "0536a615095f8d9956b7b5e040331b3f30832c09b7d4c91c5058b3f99c42868c",
+        "difference": "đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "nha-van-viet-nam.md": {
+      "before": "32e753cf919a37707a47315c70ca44b49e8acbd2069d27692c09e5984cec9b62",
+      "report": "dot-6/kiem-chung-va-seo-dot-6.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề mới": "Nhà văn Việt Nam và tác phẩm qua các thời kỳ",
+        "Vùng sửa": 38
+      },
+      "observation": {
+        "against": "20261229-064353",
+        "sha256": "63f3f4ae192def77b92eb292331b014f44fbfc5a46acc0ffae93a90e242a7b86",
+        "difference": "tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, liên kết, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "tho-moi.md": {
+      "before": "24d6c557d93ec5f03b73f302979c9e94a436084966f10b7e32ef21b4fa19b408",
+      "report": "dot-6/kiem-chung-va-seo-dot-6.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề mới": "Phong trào Thơ mới từ 1932 đến 1945",
+        "Vùng sửa": 2
+      },
+      "observation": {
+        "against": "20261227-210630",
+        "sha256": "c9cdc73754a1c84b14ec03b2a2b731b6940a7c73b3c017e691e04ca53de845b7",
+        "difference": "liên kết, thân bài"
+      },
+      "summary": "Đối chiếu liên kết, thân bài giữa các mốc"
+    },
+    "tu-luc-van-doan.md": {
+      "before": "1ed08a9632a989f5b47a6a5bb5c80f148116094127ea1b7528537fa4905ec6ba",
+      "report": "dot-6/kiem-chung-va-seo-dot-6.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề mới": "Tự Lực văn đoàn gồm những ai và có tác phẩm gì",
+        "Vùng sửa": 13
+      },
+      "observation": {
+        "against": "20261229-064353",
+        "sha256": "2539da95ebc1b682b63ca70871633eae2c0f04a43105b8a5ea6ce700b42ab617",
+        "difference": "tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn"
+      },
+      "summary": "Đối chiếu tiêu đề, mô tả, đề mục, thân bài, ngắt đoạn giữa các mốc"
+    },
+    "van-su-triet-bat-phan.md": {
+      "before": "ead0ffe588f69994491f5cbb975bb3c78abd549c847b656873995b05d16081b4",
+      "report": "dot-6/kiem-chung-va-seo-dot-6.xlsx",
+      "evidence": "observed-only",
+      "state": "recovered-review",
+      "report_data": {
+        "Tiêu đề mới": "Văn sử triết bất phân là gì và ví dụ",
+        "Vùng sửa": 2
+      },
+      "observation": {
+        "against": "20261228-065407",
+        "sha256": "76ae07aac0494fafeef67deaf8db113570208da4b90950503ec601ca411c24b7",
+        "difference": "thân bài"
+      },
+      "summary": "Đối chiếu thân bài giữa các mốc"
+    }
+  }
+}

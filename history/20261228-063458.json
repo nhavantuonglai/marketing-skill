@@ -1,0 +1,584 @@
+{
+  "session_id": "20261228-063458",
+  "kind": "recovered",
+  "round": 11,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 11",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "cach-vat-duy-tri.md": {
+      "before": "8e670307de78caaae573ea9a03bf34e0d3f963fc6b5eb9939577d64c8de923d9",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Lý học Chu Hy và tinh thần cách vật trí tri",
+        "Vùng sửa": 3
+      },
+      "after": "3efc657d5d7c4a4b69aa53bbbf0546d566311c4d229c883b73d93de59a37b068",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tìm hiểu cách Chu Hy lý giải việc tìm hiểu sự vật để mở rộng tri thức và ảnh hưởng của quan niệm này trong lịch sử tư tưởng Việt Nam.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Tìm hiểu cách Chu Hy lý giải việc tìm hiểu sự vật để mở rộng tri thức và ảnh hưởng của quan niệm này trong lịch sử tư tưởng Việt Nam._\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Dòng chảy tư tưởng này sau đó được tiếp nối và làm phong phú thêm bởi những học giả tiêu biểu khác mang [tư duy](https://nhavan.vn/bai-viet/con-duong-cua-tra) xuất chúng như Chu Đôn Di (1017 – 1073), Trương Tái (1020 – 1077), cùng hai anh em tư tưởng gia lỗi lạc là Trình Hạo (1032 – 1085) và Trình Di (1033 – 1107). Những học giả này đã tạo nên một chuỗi mắt xích liên tục trong hành trình kéo Nho học thoát khỏi vũng lầy của sự suy thoái.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài"
+    },
+    "cai-cach-do-thai.md": {
+      "before": "f5b13b2927c922bedc0c69e716fb83de85a803c97196424f29231d6be371e59e",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Những tranh luận về cải cách Do Thái giáo",
+        "Vùng sửa": 3
+      },
+      "after": "95093ae5a4976f2c1b8346ab0dc14516e3c4280cf788afd62b9ee07d30eeb497",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Những tranh luận về cải cách Do Thái giáo\r\n",
+            "description: Phong trào cải cách Do Thái giáo đặt ra những câu hỏi về ngôn ngữ trong nghi lễ, vai trò của luật tôn giáo và đời sống của tín đồ trong xã hội hiện đại.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "_Phong trào cải cách Do Thái giáo đặt ra những câu hỏi về ngôn ngữ trong nghi lễ, vai trò của luật tôn giáo và đời sống của tín đồ trong xã hội hiện đại._\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Những hạn chế đối với người Do Thái trong một số ngành nghề khiến việc lựa chọn tôn giáo có thể ảnh hưởng đến cơ hội việc làm. Nhà thơ Heinrich Heine là một trường hợp cụ thể. Theo tiểu sử do Poetry Foundation giới thiệu, ông cải sang đạo Tin Lành với hy vọng tìm được việc làm.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "cai-chet-thanh-nhan.md": {
+      "before": "71b051af03d39ca3252ac93da6f620429a6a33daaf1782c7b7249868e70b9024",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phật giáo và Kitô giáo sau thời người sáng lập",
+        "Vùng sửa": 3
+      },
+      "after": "73cd19525430aa81e3386b8f3801821467d3c00856b580f4ccafe41007b07311",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Phật giáo và Kitô giáo sau thời người sáng lập\r\n",
+            "description: Tìm hiểu cách các thế hệ tín đồ truyền lại lời dạy và tổ chức đời sống tôn giáo sau khi Đức Phật và Chúa Giêsu qua đời.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Tìm hiểu cách các thế hệ tín đồ truyền lại lời dạy và tổ chức đời sống tôn giáo sau khi Đức Phật và Chúa Giêsu qua đời._\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Trong thư gửi tín hữu Smyrna, Ignatius thành Antioch kêu gọi cộng đồng nghe theo giám mục và đề cao vai trò của các kỳ mục cùng các phó tế. Bức thư cho thấy cách Ignatius hình dung trật tự trong giáo đoàn. Muốn biết các cộng đồng khác tổ chức ra sao vào đầu thế kỷ II, cần đối chiếu thêm những tư liệu cùng thời.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "chien-tranh-israel.md": {
+      "before": "69b37f8e8686ca3d93d56ce9cda4fbbb092875a2cc53708a29f31fe5dd6f4d4f",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Ba cuộc chiến tranh Ả Rập và Israel",
+        "Vùng sửa": 3
+      },
+      "after": "f3f5a77446296ad7ea9f0add602953c9badfeb2c8c6b57393d80f02f0fbc5a27",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Ba cuộc chiến tranh Ả Rập và Israel\r\n",
+            "description: Tìm hiểu bối cảnh, diễn biến và hệ quả của ba cuộc chiến tranh giữa Israel và các nước Ả Rập vào năm 1948, 1967 và 1973.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "_Tìm hiểu bối cảnh, diễn biến và hệ quả của ba cuộc chiến tranh giữa Israel và các nước Ả Rập vào năm 1948, 1967 và 1973._\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Các lực lượng tham chiến đến từ nhiều nước và không phải lúc nào cũng hoạt động trên cùng một địa bàn. Theo tư liệu của Văn phòng Sử gia Bộ Ngoại giao Mỹ, quân đội Transjordan do người Anh huấn luyện đã can dự vào cuộc chiến ở những khu vực được dự kiến dành cho nhà nước Ả Rập trong kế hoạch phân chia. Transjordan là tên gọi của Jordan vào thời điểm đó.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "dong-vat-con-non.md": {
+      "before": "3d155cdf705e26b999db57c66601223182e1755c194ae62d23bdff48528d7e24",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Vì sao động vật chăm sóc con non",
+        "Vùng sửa": 5
+      },
+      "after": "b4b8d028ad8cdef6509daa90a68f65d098b3da83150d59117c71e81271b4c56a",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao động vật chăm sóc con non\r\n",
+            "description: Từ bảo vệ trứng đến tìm thức ăn cho con, mỗi cách chăm sóc con non đều có những lợi ích và chi phí khác nhau đối với động vật bố mẹ.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Từ bảo vệ trứng đến tìm thức ăn cho con, mỗi cách chăm sóc con non đều có những lợi ích và chi phí khác nhau đối với động vật bố mẹ._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Một con vật sinh nhiều con chưa hẳn đã để lại nhiều hậu duệ hơn một con vật sinh ít con. Còn phải xét bao nhiêu con non sống đến tuổi sinh sản và chúng sinh sản ra sao.\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Khi quan sát một tổ chim, ta có thể đếm số trứng, số chim nở và số chim non rời tổ. Ba con số này trả lời ba câu hỏi khác nhau. Nếu chỉ biết số trứng, ta chưa biết có bao nhiêu con sẽ sống được sau khi rời tổ.\r\n"
+          ]
+        ],
+        [
+          33,
+          3,
+          [
+            "Để đánh giá thành công sinh sản, nhà nghiên cứu cần nói rõ mình theo dõi đến giai đoạn nào. Số con sống đến tuổi trưởng thành hay số hậu duệ ở thế hệ sau đều có thể hữu ích, nhưng không có một cách đếm duy nhất phù hợp với mọi loài và mọi câu hỏi nghiên cứu.\r\n"
+          ]
+        ],
+        [
+          41,
+          1,
+          [
+            "Hãy bắt đầu bằng một lựa chọn cụ thể. Với cùng lượng thức ăn kiếm được, bố mẹ có thể nuôi bao nhiêu con và mỗi con nhận được bao nhiêu? Câu trả lời thay đổi theo mùa, nguồn thức ăn và mức độ phụ thuộc của con non.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài, ngắt đoạn"
+    },
+    "du-lich-hue.md": {
+      "before": "4e59b853208c72a72523eec3e4cdf86d91077d17cea5b83d6997a14e6b10fb22",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Khám phá Huế qua nhịp sống người địa phương",
+        "Vùng sửa": 3
+      },
+      "after": "dc51c1510210974b65ff92bac35f910e26a26735cf52a6347752c1c396a22be9",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Khám phá Huế qua nhịp sống người địa phương\r\n",
+            "description: Gợi ý những món ăn, hàng quán, tuyến đường và trải nghiệm đời thường cho người muốn khám phá Huế theo nhịp sống của người địa phương.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Gợi ý những món ăn, hàng quán, tuyến đường và trải nghiệm đời thường cho người muốn khám phá Huế theo nhịp sống của người địa phương._\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "## Ăn uống và đi lại ở Huế\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, đề mục, thân bài"
+    },
+    "dut-gay-the-he.md": {
+      "before": "e57c29ea4c0428490675691f57dd30e91f6e744596e2e28e95d8d091060c4582",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Đứt gãy truyền nghề và tri thức bản địa",
+        "Vùng sửa": 3
+      },
+      "after": "78ac7ff8beee10b74d545ec7e01e6b3145782208170b9806659ef036adaf392f",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Đứt gãy truyền nghề và tri thức bản địa\r\n",
+            "description: Tìm hiểu nguy cơ mai một tri thức bản địa ở Việt Nam khi các thế hệ ít có dịp cùng làm việc, kể chuyện và thực hành nghề.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Tìm hiểu nguy cơ mai một tri thức bản địa ở Việt Nam khi các thế hệ ít có dịp cùng làm việc, kể chuyện và thực hành nghề._\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Tầng thứ hai gồm tri thức về ngôn ngữ, phong tục và đời sống cộng đồng, thể hiện qua phương ngữ, tục ngữ, ca dao, sử thi truyền khẩu, luật tục và nghi lễ vòng đời. Một bản ghi có thể lưu được lời của bài hát. Để biết hát lúc nào, hát với ai và đáp lại ra sao, người học còn cần có dịp thực hành cùng những người biết hát.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "hau-zionist.md": {
+      "before": "c26cf74e0a996ddc14a8bdb4a6fddeda727c5f2c8c2ad88458729a7a256fdd79",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Xét lại lịch sử Israel thời hậu Zionism",
+        "Vùng sửa": 3
+      },
+      "after": "d6fdbbd09cf6598abca40550ead0e59313372fc512b558cf950e5f49c5f6ffd5",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tìm hiểu những tranh luận quanh cách các nhà sử học đọc lại tư liệu về sự hình thành nhà nước Israel và cuộc chiến năm 1948.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "_Tìm hiểu những tranh luận quanh cách các nhà sử học đọc lại tư liệu về sự hình thành nhà nước Israel và cuộc chiến năm 1948._\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Một cách đọc các công trình này là đối chiếu từng nhận định với hồ sơ mà tác giả sử dụng. Hai nhà sử học có thể đồng ý về ngày ban hành một mệnh lệnh nhưng bất đồng về phạm vi thực hiện và hệ quả của nó. Cần phân biệt điều văn bản ghi lại với phần diễn giải của người nghiên cứu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, liên kết, thân bài"
+    },
+    "hon-nhan-do-thai.md": {
+      "before": "630f45048f0410d3c69b0cc842f9df9b24a4333161272c0ec17aaa9bd4bd5c85",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Hôn nhân khác đạo trong cộng đồng Do Thái",
+        "Vùng sửa": 3
+      },
+      "after": "7b563ee25cc3137b453a5a5350a58c5f5bdd70ea1b6ada308e8c598aed171a82",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Hôn nhân khác đạo trong cộng đồng Do Thái\r\n",
+            "description: Hôn nhân giữa người Do Thái và người ngoài cộng đồng đặt ra những câu hỏi về luật tôn giáo, bản sắc gia đình và cách nuôi dạy con.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "_Hôn nhân giữa người Do Thái và người ngoài cộng đồng đặt ra những câu hỏi về luật tôn giáo, bản sắc gia đình và cách nuôi dạy con._\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Trong truyền thống luật Do Thái, việc một cuộc hôn nhân có được công nhận về tôn giáo là câu hỏi khác với việc hôn nhân ấy có hiệu lực dân sự hay không. Chẳng hạn, đoạn 3.12 của thiên _Kiddushin_ trong _Mishnah_ bàn về quan hệ giữa hiệu lực của việc đính hôn theo luật tôn giáo và cách xác định địa vị của người con.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "phu-nhan-holocaust.md": {
+      "before": "56c566617f70ea9a3c622c75a5e10e22563a532600e42a07f1712c3e3a7df67e",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nhận diện hành vi phủ nhận Holocaust",
+        "Vùng sửa": 3
+      },
+      "after": "3f7ada734fc6f11a94d62be85356670ba97ec5483cfa68ce027159466735681b",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Nhận diện hành vi phủ nhận Holocaust\r\n",
+            "description: Phân biệt nghiên cứu lịch sử với việc phủ nhận Holocaust qua cách sử dụng hồ sơ, lời chứng của người sống sót và bằng chứng về các trại hủy diệt.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "_Phân biệt nghiên cứu lịch sử với việc phủ nhận Holocaust qua cách sử dụng hồ sơ, lời chứng của người sống sót và bằng chứng về các trại hủy diệt._\r\n"
+          ]
+        ],
+        [
+          308,
+          1,
+          [
+            "Để đánh giá một phép so sánh lịch sử, trước hết cần hỏi người viết đang so sánh điều gì. Đối chiếu một biện pháp cụ thể của hai chính quyền khác với việc đồng nhất hai sự kiện, gạt bỏ bối cảnh và bằng chứng về từng thời kỳ.\r\n"
+          ]
+        ],
+        [
+          310,
+          1,
+          [
+            "Việc phê phán một chính sách của Israel tự nó không phải là phủ nhận Holocaust. Muốn kết luận một phát biểu xuyên tạc lịch sử, cần chỉ ra phát biểu đó đã phủ nhận, cắt xén hoặc làm sai lệch bằng chứng nào về cuộc diệt chủng người Do Thái.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "su-that-khoa-hoc.md": {
+      "before": "6a0ac76790441c70d75efe2107a67e3462d5776c76e1a416affe9ec44e2b7941",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Sự thật và bằng chứng trong khoa học",
+        "Vùng sửa": 3
+      },
+      "after": "7a1ed60223de955b7e94b31207161a028db941f90a4ad9d13d7a6bd4f1a76e7b",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Sự thật và bằng chứng trong khoa học\r\n",
+            "description: Tìm hiểu vai trò của bằng chứng trong khoa học và những lý do khiến một kết luận cần được xem xét lại khi có quan sát mới.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Tìm hiểu vai trò của bằng chứng trong khoa học và những lý do khiến một kết luận cần được xem xét lại khi có quan sát mới._\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Dù sự thật trong lĩnh vực đạo đức không thể được chứng minh bằng các hằng số vật lý, nhưng thông qua quá trình giao tiếp lý tính, sự thấu cảm và những [trải nghiệm](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2016) lịch sử chung về nỗi đau, nhân loại vẫn có khả năng thiết lập nên những sự thật chức năng mang tính quy chuẩn xã hội. Những sự thật này, dẫu mang tính tạm thời và có thể thay đổi theo sự tiến bộ của nhận thức, vẫn đóng vai trò là những trụ cột vững chắc để duy trì sự tồn tại của nền văn minh, ngăn chặn các xã hội trượt dài vào sự hỗn loạn của trạng thái tự nhiên hoang dã.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "thanh-dien-jerusalem.md": {
+      "before": "7055062ab5159b206e4e29f193594314f37530bf4090fa65c79abf690cbbfc98",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Hai Thánh điện Jerusalem trong ký ức Do Thái",
+        "Vùng sửa": 3
+      },
+      "after": "92f8cffa5094fc0a5df93dda7efba30569badf9773e18c847ded446bda18682b",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Hai Thánh điện Jerusalem trong ký ức Do Thái\r\n",
+            "description: Lịch sử hai Thánh điện Jerusalem và cách ký ức về những công trình này được lưu giữ trong nghi lễ và đời sống tôn giáo của người Do Thái.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "_Lịch sử hai Thánh điện Jerusalem và cách ký ức về những công trình này được lưu giữ trong nghi lễ và đời sống tôn giáo của người Do Thái._\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Theo các chương 5 và 6 của sách Các Vua quyển thứ nhất, vua Hiram của Tyre cung cấp gỗ cho Solomon, trong đó có gỗ tuyết tùng từ Liban. Đoạn cuối chương 6 kể rằng việc xây Thánh điện kéo dài bảy năm. Đây là thời gian được nêu trong trình thuật Kinh Thánh.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "thay-doi-niem-tin.md": {
+      "before": "6e6ae96958f8ea24304e518c865875e61e5c3ec565e3aad63d36fc95c15426c4",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Khi nào nên thay đổi niềm tin của mình",
+        "Vùng sửa": 4
+      },
+      "after": "07644e137fadcc74bda25a3bdeae4c1a752baf9bcf4507c49f6d03d6e8e08724",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Khi nào nên thay đổi niềm tin của mình\r\n",
+            "description: Khi bất đồng về một vấn đề có thể kiểm chứng, cách đặt câu hỏi và cùng xem lại nguồn tin có thể giúp cả hai bên cân nhắc lại điều mình tin.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Khi bất đồng về một vấn đề có thể kiểm chứng, cách đặt câu hỏi và cùng xem lại nguồn tin có thể giúp cả hai bên cân nhắc lại điều mình tin._\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Trước khi tìm cách thuyết phục người khác, hãy hỏi họ dựa vào nguồn nào và điều gì có thể khiến họ xem lại kết luận. Người đặt câu hỏi cũng nên sẵn sàng trả lời hai câu ấy về chính mình.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Nếu [cha mẹ](https://nhavan.vn/bai-viet/gap-go-cha-me) lo rằng tiêm chủng gây tự kỷ, có thể hỏi điều gì khiến họ lo rồi cùng xem bằng chứng. Theo Tổ chức Y tế Thế giới, các nghiên cứu quy mô lớn cho thấy vắc xin không gây tự kỷ. Nếu còn thắc mắc về phản ứng sau tiêm, gia đình có thể trao đổi với nhân viên y tế về loại vắc xin cụ thể.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "thuyet-hien-tuong-phu.md": {
+      "before": "ba0e130331e78c6c2413843f23d3dd682d08f51739f24a08abb3cf262aa3b20a",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Thuyết hiện tượng phụ và vai trò của ý thức",
+        "Vùng sửa": 3
+      },
+      "after": "22c158a4ced5a869e5818e43a2f912a00e98a6192b8365c14215007f5127328b",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Thuyết hiện tượng phụ và vai trò của ý thức\r\n",
+            "description: Theo thuyết hiện tượng phụ, các quá trình vật lý trong não gây ra trải nghiệm tinh thần nhưng trải nghiệm ấy không gây ra biến đổi vật lý.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Theo thuyết hiện tượng phụ, các quá trình vật lý trong não gây ra trải nghiệm tinh thần nhưng trải nghiệm ấy không gây ra biến đổi vật lý._\r\n"
+          ]
+        ],
+        [
+          316,
+          1,
+          [
+            "Ngay cả khi người ta không coi trải nghiệm tinh thần là nguyên nhân làm thay đổi thế giới vật lý, câu hỏi về ý nghĩa của trải nghiệm ấy đối với mỗi người vẫn còn đó.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "ti-nan-palestine.md": {
+      "before": "326d10ae5cc2805af08005f3ba64af39fc25542f760e039c3602269f7becc088",
+      "report": "dot-11/kiem-chung-dot-11.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Người tị nạn Palestine sau chiến tranh 1948",
+        "Vùng sửa": 3
+      },
+      "after": "7d938da57b7b1ce01f20ad8f778716f1365cef42b350e48182277e399d23426c",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Người tị nạn Palestine sau chiến tranh 1948\r\n",
+            "description: Tìm hiểu cuộc di dời của người Palestine trong chiến tranh năm 1948, ký ức về Nakba và những tranh luận kéo dài về quyền trở về.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "_Tìm hiểu cuộc di dời của người Palestine trong chiến tranh năm 1948, ký ức về Nakba và những tranh luận kéo dài về quyền trở về._\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Một số tiếng nói trong Israel, đặc biệt là từ các nhóm vận động vì hòa bình và các nhà sử học hậu Zionist, đã kêu gọi Israel thừa nhận trách nhiệm đạo đức và lịch sử đối với Nakba như bước đầu tiên hướng tới hòa giải, ngay cả khi hồi hương toàn diện không khả thi. Họ lập luận rằng việc phủ nhận hoặc bào chữa cho Nakba làm trầm trọng thêm vết thương và cản trở hòa bình.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    }
+  }
+}

@@ -1,0 +1,718 @@
+{
+  "session_id": "20261228-065752",
+  "kind": "recovered",
+  "round": 14,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 14",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "ao-giac-thoi-gian.md": {
+      "before": "8a2364aa50447b50680766f2de2b60f3407e2721ca99a75667c7fdcc85c3f9f4",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Thời gian có tồn tại hay chỉ là ảo giác?",
+        "Vùng sửa": 1
+      },
+      "after": "1479cbd7c0eff38f9341729167d07b181b1392f993202121f3aa0c222d4aee5f",
+      "delta": [
+        [
+          64,
+          1,
+          [
+            "Trong thuyết tương đối hẹp, người trên tàu chuyển động thẳng đều và người trên sân ga đều đo được cùng một [tốc độ ánh sáng](https://nhavan.vn/bai-viet/vu-tru-mo-rong) trong chân không. Theo định nghĩa của hệ SI, giá trị này chính xác bằng 299 792 458 mét trên giây. Hai người vẫn có thể đo được những khoảng thời gian khác nhau giữa lúc phát và lúc nhận tín hiệu, vì khoảng cách ánh sáng đi được trong hai hệ quy chiếu cũng khác nhau.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "duong-di-vien-dan.md": {
+      "before": "ea8cade4e2813f0c4b7071c3143b9b4ca3df29a07843b6c7db9bf581f7b59530",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Đường đi viên đạn không tạo hình parabol",
+        "Vùng sửa": 1
+      },
+      "after": "145a9e27298ccba7cce4fc5e14304e7865646519ee8a4ea15dc82f2c4120cce2",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Và, diễn biến này lặp lại giống hệt như những gì đã diễn ra trong suốt hàng trăm năm qua kể từ thời đại hoàng kim của nhà bác học Isaac Newton (1643 – 1727), học sinh sẽ tiếp tục được tiếp thu và học cùng một _huyền thoại_ khoa học mà vô số các thế hệ học sinh trước đó đã từng học: Đó là định lý khẳng định rằng bất kỳ vật thể nào được ném, được bắn hoặc phóng đi trong trường trọng lực của [Trái Đất](https://nhavan.vn/bai-viet/tim-kiem-khung-long) sẽ luôn vạch ra một quỹ đạo có hình parabol trước khi nó rơi xuống và chạm đất.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "hoa-hop-luong-tu.md": {
+      "before": "a39a503d129e6c82d53ac24996909c7eb36cab688851ec27cece09f4b9ba2c77",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Vì sao trực giác thất bại trước cơ học lượng tử?",
+        "Vùng sửa": 3
+      },
+      "after": "230c116c168dd58aab1320a48bb6402e33cfa9b23362368a8b2e85a8693eda8e",
+      "delta": [
+        [
+          34,
+          1,
+          [
+            "Tuy nhiên, giới hạn của nhận thức bắt đầu bộc lộ khi con người đào sâu vào các cấu trúc vi mô của vật chất. Khung [tư duy](https://nhavan.vn/bai-viet/con-duong-cua-tra) mang tính xác định đó thực sự là một ý tưởng hoàn toàn hợp lý, mạch lạc và áp dụng vô cùng tốt, vô cùng chính xác cho các khái niệm cổ điển của chúng ta về bề mặt của thực tại. Những vĩ nhân của nền vật lý học như Isaac Newton (1643 – 1727), James Clerk Maxwell (1831 – 1879), và thậm chí cả Albert Einstein (1879 – 1955) cũng sẽ cảm thấy rất hài lòng với những ý tưởng mang tính nhân quả tuyến tính này.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Trong nguyên tử hydro, một electron có thể ở trạng thái có năng lượng xác định mà không có vị trí xác định. Thay vì hình dung nó chạy trên một quỹ đạo cố định quanh hạt nhân, ta dùng hàm sóng để tính xác suất phát hiện nó trong từng vùng không gian.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Hãy tưởng tượng ta chuẩn bị nhiều nguyên tử ở cùng một trạng thái rồi đo vị trí electron một lần trên mỗi nguyên tử. Từng phép đo cho một kết quả trong giới hạn phân giải của thiết bị. Phân bố của nhiều kết quả mới cho phép đối chiếu với phân bố xác suất mà lý thuyết dự đoán.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Phép đo có thể làm thay đổi trạng thái của hệ. Tuy nhiên, hệ thức bất định giữa vị trí và động lượng không chỉ nói về sự nhiễu loạn do dụng cụ đo gây ra. Ngay trong một trạng thái đã chuẩn bị, độ phân tán của hai đại lượng ấy không thể cùng nhỏ tùy ý.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Chẳng hạn, nếu chuẩn bị electron trong một vùng ngày càng hẹp theo một phương, ta phải tính đến giới hạn dưới ngày càng lớn đối với độ bất định của thành phần động lượng theo phương đó.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Trạng thái sau phép đo còn phụ thuộc vào đại lượng được đo. Nếu hệ đã ở trạng thái có giá trị xác định của đại lượng ấy, một phép đo lý tưởng có thể cho lại đúng giá trị đó mà không làm thay đổi trạng thái.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Với một trạng thái chồng chập, ta cần nói rõ đang xét những kết quả khả dĩ của phép đo nào. Mỗi lần đo có thể cho một kết quả riêng, nhưng khi thay đổi cách đo và lặp lại thí nghiệm trên nhiều hệ được chuẩn bị giống nhau, ta có thể tìm thấy dấu hiệu giao thoa.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Vì vậy, việc chỉ thấy một kết quả trong từng lần đo không đủ để bác bỏ sự chồng chập trước phép đo. Đây cũng là điểm khiến thí nghiệm tưởng tượng về con mèo của Schrödinger gây nhiều tranh luận.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "khung-hoang-vat-ly.md": {
+      "before": "224eba439b72144ff9c8f1cffd8b8781982ebae04fffebf371184a9cbb6c32ba",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Vũ trụ lượng tử có cứu được khủng hoảng vật lý?",
+        "Vùng sửa": 1
+      },
+      "after": "70e1ad52b94024194a57d446c6086f58f040a083599f143ecbc33576d655d0ab",
+      "delta": [
+        [
+          176,
+          1,
+          [
+            "Các công trình vật lý kinh điển của Isaac Newton (1643 – 1727), những khám phá về điện từ trường của Michael Faraday (1791 – 1867), và thuyết tương đối đột phá của Albert Einstein đều phảng phất khát vọng hợp nhất các lực cơ bản của tự nhiên thành một phương trình duy nhất, phản ánh một niềm tin ngầm định vào tính thống nhất của tạo hóa.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "thoi-gian-troi-nhanh.md": {
+      "before": "5ddba58521726f29ba4b27c019e3997126eb00257e4216742cc4eca0e675f9f6",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Vì sao thời gian trôi nhanh hơn khi già đi?",
+        "Vùng sửa": 1
+      },
+      "after": "73b543e6e67a87dc99b1b09fdc43313f73ad22f27ef719db58258f2ff2a9a7a0",
+      "delta": [
+        [
+          27,
+          1,
+          [
+            "Từ góc độ của vật lý học cổ điển do Isaac Newton (1643 – 1727) khởi xướng, thời gian được định nghĩa như một dòng chảy tuyệt đối, độc lập, khách quan và không bao giờ bị chi phối bởi bất kỳ một yếu tố vật chất hay sự quan sát chủ quan nào từ phía [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa).\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "trong-luong-hap-dan.md": {
+      "before": "0a5ebe083359e5d225bba5c74cbbcfbfbe362df804522aa408c97160a8e5b584",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Khối lượng quán tính và hấp dẫn tương đương",
+        "Vùng sửa": 3
+      },
+      "after": "58a63bc62d038f10b9af7d64d273d0ea8993776a3f10009783570a6eba75f0c3",
+      "delta": [
+        [
+          72,
+          1,
+          [
+            "Trong cơ học Newton, khối lượng quán tính cho biết một vật thay đổi vận tốc ra sao khi chịu tác dụng của một hợp lực. Muốn so sánh hai vật, ta có thể tác dụng lên chúng những lực tổng hợp bằng nhau rồi đo gia tốc của từng vật.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Với vật có khối lượng không đổi trong một hệ quy chiếu quán tính, hợp lực bằng khối lượng nhân với gia tốc. Vì vậy, nếu hợp lực như nhau thì vật có khối lượng gấp đôi sẽ có gia tốc bằng một nửa.\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "Hãy hình dung một người đứng trong cabin kín đặt trên mặt đất. Bây giờ chuyển cabin ra vùng không gian xa các thiên thể và cho động cơ đẩy cabin lên với gia tốc bằng gia tốc trọng trường ở nơi cũ. Trong cả hai trường hợp, người ấy cảm thấy sàn đỡ mình.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Nguyên lý tương đương có tính cục bộ. Trong một phòng thí nghiệm đủ nhỏ và trong thời gian đủ ngắn, ta có thể bỏ qua sự khác nhau của trường hấp dẫn giữa các vị trí. Khi đó, chỉ bằng cách thả một vật rồi quan sát nó rơi xuống sàn, ta khó phân biệt hai tình huống trên.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Nếu thí nghiệm trải trên một vùng đủ rộng, ta có thể phát hiện hiệu ứng thủy triều. Chẳng hạn, hai vật thả rơi về phía tâm Trái Đất theo hai đường hơi hội tụ có thể tiến gần nhau. Chuyển động tương đối ấy cho biết điều mà một phép đo gia tốc tại một điểm không thể cho biết.\r\n"
+          ]
+        ],
+        [
+          148,
+          3,
+          [
+            "Vì vậy, cần phân biệt khối lượng quán tính và khối lượng hấp dẫn về cách đo. Sự tương đương của chúng là một kết quả vật lý quan trọng, không phải lý do để coi hai khái niệm là đồng nghĩa ngay từ đầu.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài, ngắt đoạn"
+    },
+    "trong-luong-khoi-luong.md": {
+      "before": "afcb679d2083867afefabdaaf42ca286e63693a5e817d9707dde935f8f87cb48",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Phân biệt trọng lượng và khối lượng thế nào?",
+        "Vùng sửa": 10
+      },
+      "after": "3949d39402ea0daf907d0e9fda10a7d9b33938238215b19f453a6f63dfd06393",
+      "delta": [
+        [
+          46,
+          1,
+          [
+            "Trong cơ học Newton, khối lượng cho biết mức quán tính của vật. Trọng lượng theo nghĩa dùng ở đây là độ lớn của trọng lực tác dụng lên vật. Khối lượng được đo bằng kilôgam, còn lực được đo bằng niutơn. Một chiếc cân trong phòng tắm lại đo lực đỡ và thường quy đổi kết quả ra kilôgam. Ba điều này giải thích vì sao rất dễ lẫn các đại lượng với nhau.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Giả sử hai đĩa của một cân đòn cách điểm tựa những khoảng bằng nhau. Đặt vật cần cân lên một đĩa và thêm quả cân chuẩn vào đĩa kia cho đến khi đòn cân nằm ngang. Điều gì xảy ra nếu đem cả bộ cân vào thang máy?\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Khi thang máy đứng yên, hai vật có cùng khối lượng chịu hai trọng lực bằng nhau. Nếu thang máy tăng tốc lên trên, lực mỗi vật ép lên đĩa đều tăng theo cùng một tỷ lệ. Miễn là hai đĩa cùng chịu một gia tốc và cân vẫn hoạt động bình thường, kết quả so sánh khối lượng không đổi.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Trường hợp rơi tự do lại khác. Khi cả cân, vật và quả cân đều rơi cùng nhau, không bên nào còn ép lên đĩa. Lúc ấy, ngay cả hai vật khác khối lượng cũng không tạo ra chênh lệch lực ép để cân phân biệt.\r\n"
+          ]
+        ],
+        [
+          84,
+          11,
+          [
+            "Như vậy, cân đòn so sánh hai khối lượng bằng cách so sánh tác dụng của chúng lên hai cánh tay đòn. Phép so sánh đòi hỏi cả hai bên cùng chịu một gia tốc hiệu dụng khác không.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Cân lò xo cho ta biết lực thông qua độ biến dạng của lò xo. Trong giới hạn đàn hồi tuyến tính, lực làm lò xo biến dạng càng lớn thì độ biến dạng càng lớn theo cùng tỷ lệ.\r\n"
+          ]
+        ],
+        [
+          100,
+          5,
+          [
+            "Một chiếc cân người thường ghi kết quả bằng kilôgam. Nhà sản xuất đã dùng một giá trị gia tốc trọng trường để chuyển số đo lực thành số chỉ khối lượng. Khi điều kiện đo thay đổi, con số hiện lên có thể thay đổi dù người đứng trên cân vẫn có cùng khối lượng.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Để hiểu số chỉ của cân trong thang máy, cần phân biệt hai lực tác dụng lên người đứng trên cân. Trọng lực hướng xuống. Lực đỡ của mặt cân hướng lên.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Khi người và thang máy đứng yên hoặc chuyển động thẳng đều, hai lực này cân bằng. Lúc ấy, lực đỡ có độ lớn bằng trọng lượng. Đây là lý do cân có thể cho biết khối lượng khi được hiệu chuẩn phù hợp.\r\n"
+          ]
+        ],
+        [
+          112,
+          5,
+          [
+            "Ví dụ, một người có khối lượng 60 kg ở nơi có gia tốc trọng trường 9,8 mét trên giây bình phương chịu trọng lực khoảng 588 niutơn. Nếu đứng yên trên cân, người ấy cũng ép lên mặt cân một lực có độ lớn 588 niutơn.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Trong chuyến đi bằng thang máy, ta có thể coi khối lượng người và gia tốc trọng trường gần như không đổi. Đại lượng thay đổi rõ rệt là lực đỡ mà mặt cân tác dụng lên người. Độ lớn của lực đỡ này thường được gọi là _trọng lượng biểu kiến_.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Muốn biết cân sẽ chỉ nhiều hơn hay ít hơn, hãy xét hướng gia tốc. Một thang máy đang đi lên nhưng chậm dần có gia tốc hướng xuống.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Lúc đầu, cân đỡ người có khối lượng 60 kg bằng một lực 588 niutơn. Giả sử thang máy bắt đầu đi lên với gia tốc 2 mét trên giây bình phương.\r\n"
+          ]
+        ],
+        [
+          134,
+          3,
+          [
+            "Để người ấy có cùng gia tốc với thang máy, hợp lực hướng lên phải là 120 niutơn. Lực đỡ của cân vì thế tăng lên 708 niutơn. Khi thang máy chuyển sang đi thẳng đều, cân lại chịu lực ép 588 niutơn.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Khi thang máy có gia tốc hướng xuống với cùng độ lớn, lực đỡ chỉ còn 468 niutơn. Tình huống này xảy ra cả khi thang máy bắt đầu đi xuống lẫn khi nó đang đi lên và hãm lại.\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "Trong trường hợp lý tưởng là rơi tự do, người và chiếc cân có cùng gia tốc do trọng lực. Mặt cân không cần đẩy người lên nữa. Số chỉ của cân về không dù trọng lực vẫn tác dụng.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Đây cũng là lý do phi hành gia có thể lơ lửng trong tàu đang bay quanh Trái Đất. Cả tàu và người bên trong cùng rơi dưới tác dụng của hấp dẫn, đồng thời có vận tốc theo phương ngang đủ lớn để tiếp tục chuyển động trên quỹ đạo.\r\n"
+          ]
+        ],
+        [
+          146,
+          9,
+          [
+            "Hai loại cân vì thế có giới hạn khác nhau. Cân lò xo phản ánh lực tác dụng lên nó. Cân đòn so sánh tác dụng ở hai bên nên có thể loại được ảnh hưởng chung của gia tốc trong nhiều tình huống, trừ khi cả hai bên đều mất lực ép.\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Công thức tính trọng lượng bằng khối lượng nhân với gia tốc trọng trường không đòi hỏi gia tốc trọng trường ở đâu cũng như nhau. Để tính trọng lượng tại một địa điểm, ta dùng giá trị gia tốc trọng trường tại chính nơi đó.\r\n"
+          ]
+        ],
+        [
+          162,
+          3,
+          [
+            "Trong nhiều bài tập gần mặt đất, chọn giá trị gần đúng 9,8 mét trên giây bình phương là đủ. Khi so sánh các phép cân chính xác ở hai địa điểm, độ cao và vĩ độ có thể trở nên đáng kể.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Khi bạn đứng trên sàn, trọng lực kéo cơ thể xuống và sàn đỡ bạn lên. Cảm giác bị ép ở lòng bàn chân gắn với lực tiếp xúc giữa cơ thể và sàn. Trong lúc rơi tự do, lực tiếp xúc này mất đi dù Trái Đất vẫn hút bạn.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Sự phân biệt ấy cũng giúp ta hiểu một câu nói quen thuộc trong đời sống. Khi muốn giảm cân, điều người ta thường quan tâm là thay đổi khối lượng hay thành phần cơ thể. Đứng trên cân trong thang máy đang tăng tốc xuống dưới có thể làm giảm số chỉ nhất thời nhưng không làm mất đi một phần khối lượng của cơ thể.\r\n"
+          ]
+        ],
+        [
+          188,
+          11,
+          [
+            "Khi đọc một số đo, hãy hỏi thiết bị đo trực tiếp đại lượng nào và dựa trên giả thiết nào để quy đổi kết quả. Với cân dùng trong gia đình, giả thiết quan trọng là người và cân không có gia tốc theo phương thẳng đứng so với mặt đất.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài, ngắt đoạn"
+    },
+    "truong-khong-giao-vien.md": {
+      "before": "0d032cc168966f1b4f8bac5c06ffdf14a9b0cbe38e84e4dcb6a7f2227427ed1c",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Penny Universities và ngôi trường không có giáo viên",
+        "Vùng sửa": 1
+      },
+      "after": "a0dffa66abc465962d24cc48b17d0e72940878e3e4c4c042d45282e7e56d6f47",
+      "delta": [
+        [
+          241,
+          1,
+          [
+            "Những con người tham gia vào sự kiện lịch sử đó không phải là những kẻ hiếu kỳ vô danh, mà họ chính là những bộ óc vĩ đại nhất đã làm thay đổi hoàn toàn quỹ đạo tiến hóa của văn minh phương Tây. Hai học giả đó là Isaac Newton (1643 – 1727) và Edmund Halley (1656 – 1742), hai trong số nhiều nhà khoa học thuộc Hội Hoàng gia thường xuyên lui tới các quán cà phê.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "tuong-lai-dinh-san.md": {
+      "before": "e4ed98abc5c16cf83009b7c1f40366b83e17586df439c3b787b85583af0c781b",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Hiện tại lớn và ảo ảnh về tương lai định sẵn",
+        "Vùng sửa": 1
+      },
+      "after": "7c3fbd3797a7d286b995a19a7efdcaf04d40ab615cf510d06cd8b5f4f88dbbce",
+      "delta": [
+        [
+          56,
+          1,
+          [
+            "Trước khi những ý tưởng đột phá của Albert Einstein định hình lại toàn bộ nền tảng vật lý, nhận thức của con người về thời gian được chi phối hoàn toàn bởi mô hình cơ học cổ điển do Isaac Newton (1643 – 1727) xây dựng. Trong [hệ quy chiếu](https://nhavan.vn/bai-viet/ao-giac-thoi-gian) này, thời gian được xem là một đại lượng tuyệt đối, độc lập và chảy đều đặn khắp mọi ngóc ngách của không gian mà không chịu sự ảnh hưởng của bất kỳ yếu tố vật chất hay vận động nào.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "vu-no-lon-chua.md": {
+      "before": "1205fc23fd737185250bde9aaf53c3b4383f12d089a16487d68c623bd9b6b3de",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tại sao các nhà khoa học tránh khả năng về Chúa?",
+        "Vùng sửa": 1
+      },
+      "after": "24478f5b50e045df1fed99ca090d125e079e52ad1d8b9f76a9ed961a418182a4",
+      "delta": [
+        [
+          152,
+          1,
+          [
+            "Tại mọi điểm tọa độ trên quỹ đạo chuyển động của một hành tinh, các định luật toán học của Kepler đã _ấn định_ một cách chính xác tốc độ mà hành tinh ấy _phải_ chuyển động. Thế nhưng, _định luật lực_ thực sự ẩn giấu đằng sau để mô tả nguyên nhân gây ra các quỹ đạo hình elip kiểu Kepler đó lại phải mãi nhiều thế hệ sau mới được giới khoa học chính thức [khám phá](https://nhavan.vn/bai-viet/kham-pha-tat-yeu) ra, khi mà Isaac Newton (1643 – 1727) hoàn tất được kỳ công vĩ đại đó.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    },
+    "vu-tru-gian-no.md": {
+      "before": "f993b544b15834c63864eba281767b3202f7d4def35539d74f3216100afafb3a",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "10 khám phá về vũ trụ giãn nở từ giải Nobel vật lý",
+        "Vùng sửa": 1
+      },
+      "after": "bbd14d21035bba96886ba87192cf83f13df61b067c155ca413a741668f6b7acb",
+      "delta": [
+        [
+          109,
+          1,
+          [
+            "Trong công trình công bố năm 2022, nhóm SH0ES dùng sao biến quang Cepheid để hiệu chuẩn độ sáng của siêu tân tinh loại Ia. Họ ước tính hằng số Hubble là 73,04 với độ bất định 1,04 kilômét trên giây trên mỗi megaparsec.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Trong khi đó, khi phân tích bức xạ nền vi sóng theo mô hình vũ trụ học chuẩn với vật chất tối lạnh và hằng số vũ trụ, nhóm Planck suy ra giá trị 67,4 với độ bất định 0,5 theo cùng đơn vị.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Điểm đáng chú ý là hai cách tiếp cận khác nhau cả về dữ liệu và cách suy ra kết quả. Giá trị từ Planck phụ thuộc vào mô hình dùng để liên hệ vũ trụ sơ khai với hiện tại. Giá trị từ thang khoảng cách lại phụ thuộc vào các bước hiệu chuẩn khoảng cách. Chênh lệch giữa hai kết quả này là một ví dụ về căng thẳng Hubble.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa liên kết, thân bài"
+    },
+    "vu-tru-mo-rong.md": {
+      "before": "02e8ab4d4205c6ff7c99499971e101bb5e40343ac41c61803d0e494a9c42e10e",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Vũ trụ mở rộng có phá vỡ tốc độ ánh sáng không?",
+        "Vùng sửa": 4
+      },
+      "after": "12750ab5c0d10d0d333269e26308e0054250e5844e82e9363c5f164ff478c882",
+      "delta": [
+        [
+          82,
+          1,
+          [
+            "Muốn so sánh với tốc độ ánh sáng, trước hết cần xác định ta đang đo vận tốc của một vật đi ngang qua người quan sát hay đang tính khoảng cách giữa hai thiên hà rất xa nhau thay đổi ra sao theo thời gian vũ trụ.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "### Hằng số Hubble và tốc độ lùi xa của các thiên hà\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Hằng số Hubble cho biết tốc độ giãn nở tương đối của vũ trụ ở thời điểm hiện nay. Đơn vị thường dùng là kilômét trên giây trên mỗi megaparsec. Một megaparsec tương đương khoảng 3,26 triệu năm ánh sáng.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Các phương pháp xác định hằng số này chưa cho cùng một kết quả. Nhóm Planck suy ra giá trị 67,4 từ bức xạ nền vi sóng khi dùng mô hình vũ trụ học chuẩn. Nhóm SH0ES dùng sao biến quang Cepheid và siêu tân tinh loại Ia thu được 73,04 trong công trình công bố năm 2022. Cả hai giá trị đều tính bằng kilômét trên giây trên mỗi megaparsec.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Để dễ tính, ta chọn 70 làm ví dụ. Tại cùng một thời điểm vũ trụ, tốc độ lùi xa do giãn nở bằng hệ số Hubble lúc ấy nhân với khoảng cách riêng giữa hai thiên hà cùng đi theo dòng giãn nở.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Với khoảng cách hiện nay là 20 megaparsec, ta được 1 400 kilômét trên giây. Với khoảng cách hiện nay là 5 000 megaparsec, kết quả là 350 000 kilômét trên giây. Đây là giá trị tính từ mô hình, không phải vận tốc đo trực tiếp khi thiên hà đi ngang qua người quan sát.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Con số thứ hai lớn hơn tốc độ ánh sáng trong chân không, xấp xỉ 299 792 kilômét trên giây. Vậy điều gì đã vượt giới hạn ấy?\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Đó là tốc độ thay đổi khoảng cách riêng giữa hai nơi rất xa nhau, khi ta so sánh khoảng cách ở những thời điểm kế tiếp theo cùng một cách chia thời gian trong mô hình vũ trụ. Nó không phải vận tốc của một vật đi qua không gian ngay cạnh người quan sát.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Tại mỗi nơi dọc đường đi, người quan sát quán tính cục bộ vẫn đo được ánh sáng truyền trong chân không với tốc độ quen thuộc. Một thiên hà có tốc độ lùi xa vượt giá trị ấy trong mô hình không vi phạm giới hạn vận tốc cục bộ.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Ánh sáng ta nhận hôm nay còn mang thông tin về quá khứ. Vì thế, muốn suy ra khoảng cách hiện nay của thiên hà từ độ dịch đỏ lớn, ta phải xét cả lịch sử giãn nở trong thời gian ánh sáng truyền tới.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài"
+    },
+    "vuot-qua-anh-sang.md": {
+      "before": "d939e76ff88676cab6134792e77e77e09097ce652a80f8cf2b848d390a8334a7",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tại sao vũ trụ giãn nở không phá vỡ tốc độ ánh sáng?",
+        "Vùng sửa": 8
+      },
+      "after": "69f2b1833ffdeda02a2031a1aaf26809d00aaf2e16c5e4a5293a8d75fe77dc0a",
+      "delta": [
+        [
+          108,
+          1,
+          [
+            "Có nhiều cách ước tính hằng số Hubble. Chẳng hạn, phân tích dữ liệu vệ tinh Planck với mô hình vũ trụ học chuẩn cho kết quả 67,4 kilômét trên giây trên mỗi megaparsec. Một phép đo của nhóm SH0ES dựa trên thang khoảng cách thiên văn cho kết quả 73,04 theo cùng đơn vị. Hai con số đến từ hai phương pháp khác nhau.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Một megaparsec bằng khoảng 3,26 triệu năm ánh sáng. Giả sử hằng số Hubble có giá trị tròn là 70 kilômét trên giây trên mỗi megaparsec. Với mỗi megaparsec tăng thêm trong khoảng cách riêng hiện tại, tốc độ lùi xa do giãn nở tăng thêm 70 kilômét trên giây.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Hai thiên hà cách nhau 20 megaparsec sẽ có tốc độ lùi xa do giãn nở là 1 400 kilômét trên giây. Nếu khoảng cách là 5 000 megaparsec, con số tương ứng là 350 000 kilômét trên giây. Cả hai phép tính đều giả sử các thiên hà chuyển động theo dòng giãn nở chung.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "### Vì sao tốc độ lùi xa có thể vượt tốc độ ánh sáng\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Trước hết, khoảng cách riêng giữa hai thiên hà có thể tăng ngay cả khi mỗi thiên hà không có chuyển động riêng so với vùng lân cận. Đó là sự thay đổi khoảng cách trong mô hình vũ trụ, không phải ảo giác thị giác.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Muốn tính tốc độ thay đổi ấy, ta so sánh khoảng cách giữa hai thiên hà ở hai thời điểm vũ trụ rất gần nhau. Đó là một phép so sánh trên khoảng cách lớn, khác với đo vận tốc của vật khi nó đi qua một phòng thí nghiệm.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Thứ hai, giới hạn 299 792 458 mét trên giây áp dụng cho vận tốc truyền tín hiệu tại chỗ trong chân không. Nó không đặt cùng giới hạn lên tốc độ tăng khoảng cách riêng giữa hai thiên hà xa nhau. Vì vậy kết quả 350 000 kilômét trên giây ở trên không có gì mâu thuẫn với thuyết tương đối.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Đơn vị của hằng số Hubble cũng nói lên sự khác nhau ấy. Đổi megaparsec và kilômét về cùng một đơn vị độ dài rồi rút gọn, ta được đơn vị nghịch đảo thời gian. Phải nhân với một khoảng cách mới thu được đại lượng có đơn vị vận tốc.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Với ánh sáng truyền giữa hai thiên hà cùng đi theo dòng giãn nở, bước sóng tăng theo tỷ lệ giãn nở của vũ trụ từ lúc phát đến lúc thu. Đó là dịch đỏ vũ trụ học.\r\n"
+          ]
+        ],
+        [
+          132,
+          3,
+          [
+            "Một thiên hà còn có thể chuyển động tương đối với vùng lân cận. Thành phần chuyển động ấy cũng ảnh hưởng đến bước sóng đo được. Ở gần chúng ta, có những thiên hà có phổ dịch về phía xanh vì chúng đang tiến lại gần.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Giả sử trong một phút, mọi đoạn bột đều dài thêm một phần mười. Khoảng cách ban đầu 10 cm tăng thêm 1 cm, còn khoảng cách ban đầu 30 cm tăng thêm 3 cm. Ở cùng một thời điểm, tốc độ tăng khoảng cách tỷ lệ thuận với khoảng cách, chứ không tăng theo cấp số nhân của khoảng cách.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "## Năng lượng tối và sự giãn nở có gia tốc của vũ trụ\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Độ dịch đỏ của một thiên hà riêng lẻ không đủ để kết luận vũ trụ giãn nở có gia tốc. Trong các công trình dẫn tới giải Nobel Vật lý năm 2011, hai nhóm nghiên cứu đối chiếu độ sáng quan sát được của những siêu tân tinh loại Ia ở xa với độ dịch đỏ của chúng.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Các siêu tân tinh ở xa mờ hơn mức dự kiến trong mô hình giãn nở chậm dần mà các nhóm dùng để so sánh. Từ quan hệ giữa khoảng cách và độ dịch đỏ, họ suy ra sự giãn nở của vũ trụ đang tăng tốc.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Cần phân biệt phát hiện ấy với câu hỏi về nguyên nhân. Năng lượng tối là tên gọi dành cho thành phần được đưa vào mô hình để giải thích sự giãn nở có gia tốc. Bản chất của nó vẫn là câu hỏi mở.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa đề mục, liên kết, thân bài, ngắt đoạn"
+    },
+    "y-thuc-thuc-tai.md": {
+      "before": "c245f002b31e76e8dde9e42c01b3dcdff2ef6e05c08e71f9fb4140f305f31b22",
+      "report": "dot-14/kiem-chung-dot-14.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Liệu ý thức của con người có tạo ra thực tại?",
+        "Vùng sửa": 1
+      },
+      "after": "08f2d5e6ee78ee20812a12b240c91cfdcc4416424ef6b798ae43dbe58444873d",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "Tranh luận về bản chất của thực tại khách quan là một trong những chủ đề nền tảng và lâu đời nhất trong lịch sử triết học cũng như khoa học tự nhiên. Xuyên suốt nhiều thế kỷ, từ mô hình vũ trụ cơ học của Isaac Newton (1643 – 1727) cho đến những kiến trúc toán học vĩ đại trong thuyết tương đối của Albert Einstein (1879 – 1955), bức tranh về vũ trụ luôn được phác họa như một cỗ máy khổng lồ, vận hành một cách độc lập, lạnh lùng và hoàn toàn dửng dưng trước sự tồn tại của [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) hay bất kỳ sinh vật có ý thức nào khác.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa thân bài"
+    }
+  }
+}

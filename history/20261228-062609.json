@@ -1,0 +1,711 @@
+{
+  "session_id": "20261228-062609",
+  "kind": "recovered",
+  "round": 9,
+  "time_basis": "Mốc thư mục ban-goc sớm nhất, UTC+7, không phải giờ bắt đầu đã xác nhận",
+  "version": null,
+  "task": "Khôi phục đợt 9",
+  "next": "Đối chiếu bản hiện hành và QA độc lập",
+  "articles": {
+    "ban-sac-do-thai.md": {
+      "before": "38942dd0f702575c0c6ae1d0a582151ce5a1d18daba96ff2fb851b5a3da9b172",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Bản sắc Do Thái trong thế kỷ XXI",
+        "Vùng sửa": 3
+      },
+      "after": "b5ff8594a01e79d37b708e3590efc3b1825d33e9915e03128e422bcf78c5552a",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Bản sắc Do Thái trong thế kỷ XXI\r\n",
+            "description: Ngôn ngữ, văn học và ký ức gia đình góp phần duy trì bản sắc Do Thái qua các thế hệ giữa những thay đổi về đời sống và chính trị.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "_Ngôn ngữ, văn học và ký ức gia đình góp phần duy trì bản sắc Do Thái qua các thế hệ giữa những thay đổi về đời sống và chính trị._\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Nhiều người trẻ Do Thái Mỹ và châu Âu duy trì bản sắc của mình thông qua những yếu tố hết sức cụ thể và cảm xúc: Bánh mì bagel và cá gefilte fish như ký ức gia đình, latkes (bánh khoai tây chiên) trong dịp Hanukkah, hài kịch Do Thái với giọng điệu tự giễu đặc trưng, văn học Yiddish từ Sholem Aleichem (1859 – 1916) đến Isaac Bashevis Singer, và những câu chuyện về ông bà họ tại các shtetl ở Đông Âu hay ở các khu Do Thái ở New York.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "di-san-diaspora.md": {
+      "before": "4843f491514c27f735b87cd6a4c7e749a1345b25a3e719dd5ac0eea032c55c4b",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Di sản văn hóa của cộng đồng Do Thái xa xứ",
+        "Vùng sửa": 4
+      },
+      "after": "16ee67cfa4fd03358d1644fd1bfbaa880d0c61b3dbc65e2cc42772d3a9874792",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Di sản văn hóa của cộng đồng Do Thái xa xứ\r\n",
+            "description: Từ tiếng Yiddish và Ladino đến âm nhạc và văn chương, các cộng đồng Do Thái xa xứ lưu giữ ký ức và tiếp nhận ảnh hưởng của nơi mình sống.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "_Từ tiếng Yiddish và Ladino đến âm nhạc và văn chương, các cộng đồng Do Thái xa xứ lưu giữ ký ức và tiếp nhận ảnh hưởng của nơi mình sống._\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Holocaust đã tàn phá nhiều cộng đồng nói tiếng Yiddish ở châu Âu. Một phần đời sống văn chương bằng tiếng Yiddish tiếp tục phát triển ở những nơi người Do Thái di cư đến. Isaac Bashevis Singer sang Mỹ năm 1935 và tiếp tục sáng tác bằng tiếng Yiddish. Trong diễn từ nhận giải [Nobel Văn học](https://nhavan.vn/bai-viet/dien-tu-van-hoc) năm 1978, ông xem giải thưởng cũng là sự ghi nhận dành cho ngôn ngữ này.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Người lĩnh xướng lời cầu nguyện trong giáo đường được gọi là _chazzan_. Một số giọng hát nổi tiếng trong nghi lễ còn được công chúng biết đến qua sân khấu và điện ảnh. Bộ phim _The Jazz Singer_ năm 1927 kể về người con của một gia đình có truyền thống lĩnh xướng trong giáo đường muốn trở thành ca sĩ. Thành công của phim góp phần thúc đẩy việc sử dụng âm thanh đồng bộ trong phim truyện, dù điện ảnh đã có những thử nghiệm với lời thoại từ trước.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "doc-lai-tuoi-tho.md": {
+      "before": "0413bcc4d2873839064228393ddfd4f9f7464d5987e2472866a27392f5936002",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Đọc lại những cuốn sách thời thơ ấu",
+        "Vùng sửa": 2
+      },
+      "after": "d04e2456c7b4bbce0a4700fd561057a122642addeeef936c436751903038e384",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Đọc lại những cuốn sách thời thơ ấu\r\n",
+            "description: Timothy C. Baker trở lại với những cuốn sách từng đọc thuở nhỏ để tìm hiểu cách ký ức về tuổi thơ thay đổi qua mỗi lần đọc lại.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Timothy C. Baker trở lại với những cuốn sách từng đọc thuở nhỏ để tìm hiểu cách ký ức về tuổi thơ thay đổi qua mỗi lần đọc lại._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "goc-nhin-cua-chua.md": {
+      "before": "837cb7f9a203fdc2e1adb5d5a3235e3871eb3fa03a5c40a7925eee0bd20345e1",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Tiểu thuyết Quỹ đạo của Samantha Harvey",
+        "Vùng sửa": 3
+      },
+      "after": "148a9b214f14c1b74bdca5e28fcfb9847e2e5aa51b4366356c3a80d0b43a9152",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Tiểu thuyết Quỹ đạo của Samantha Harvey\r\n",
+            "description: Trong Quỹ đạo, tiểu thuyết đoạt giải Booker năm 2024, sáu người trên Trạm Vũ trụ Quốc tế nhìn về Trái Đất trong một ngày làm việc.\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Trong Quỹ đạo, tiểu thuyết đoạt giải Booker năm 2024, sáu người trên Trạm Vũ trụ Quốc tế nhìn về Trái Đất trong một ngày làm việc._\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "Sáu phi hành gia cùng sống trong một khoảng không chật hẹp nhưng có thể nhìn thấy cả những lục địa trôi qua bên dưới. Samantha Harvey đặt hai kích thước ấy cạnh nhau trong _Quỹ đạo_, tên gốc là _Orbital_. Từ cửa sổ trạm vũ trụ, đâu là dấu vết của [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) mà các nhân vật còn nhận ra trên mặt đất?\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "khoa-hoc-vien-tuong.md": {
+      "before": "81f971bf85b0a2d34a6c39af9e3b72cf7f18940c2b0895241c308affa27d9d99",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Khoa học viễn tưởng và ý nghĩa tồn tại",
+        "Vùng sửa": 3
+      },
+      "after": "4dcc4e908eb9fa10ef5cb23def5e9bc3ee2777faf33585d3522b11653ed1c8a8",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Khoa học viễn tưởng và ý nghĩa tồn tại\r\n",
+            "description: Từ lựa chọn sinh tồn đến cách tổ chức một xã hội mới, khoa học viễn tưởng đặt người đọc trước những câu hỏi về đạo đức, công bằng và tự do.\r\n"
+          ]
+        ],
+        [
+          15,
+          1,
+          [
+            "_Từ lựa chọn sinh tồn đến cách tổ chức một xã hội mới, khoa học viễn tưởng đặt người đọc trước những câu hỏi về đạo đức, công bằng và tự do._\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "Hãy thử đọc mỗi tác phẩm như một thí nghiệm tư tưởng. _The Matrix_ đặt vấn đề về điều ta có thể biết chắc. _Star Trek_ gợi câu hỏi về một xã hội đáng sống. _Gattaca_ đưa lựa chọn sinh sản vào tranh luận đạo đức, còn _Starship Troopers_ có thể được đọc từ góc độ trách nhiệm của công dân trong [chiến tranh](https://nhavan.vn/bai-viet/loi-ich-chien-tranh).\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "kinh-hoang-tuyet-dieu.md": {
+      "before": "0da3cdc6eeb8d1fff3c731909ed4644c30f4d3475d625c4a4b77d402eb691258",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nỗi kinh hoàng tuyệt diệu trong The Night Land",
+        "Vùng sửa": 3
+      },
+      "after": "39e82ee1718e1303b59513be5f1bccda22bec074b8a4dd32bd6ea16770cf7d62",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Trong The Night Land, William Hope Hodgson dùng bóng tối và những âm thanh khó xác định để gợi nỗi kinh hoàng về tương lai của loài người.\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "_Trong The Night Land, William Hope Hodgson dùng bóng tối và những âm thanh khó xác định để gợi nỗi kinh hoàng về tương lai của loài người._\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "Trong tiểu thuyết xuất bản năm 1912 này, người kể chuyện phải rời nơi trú ẩn để bước vào một vùng đất hầu như không có ánh sáng. Người đọc nhận biết hiểm nguy qua những gì nhân vật nghe thấy, nhớ lại hoặc chỉ vừa kịp trông thấy.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài"
+    },
+    "lich-su-do-thai.md": {
+      "before": "fee32c5317fac493ab3c101b91336c6c41945d036ed40e44c25adfc6292d27e3",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Lịch sử hình thành bản sắc Do Thái",
+        "Vùng sửa": 4
+      },
+      "after": "e1303d97910be305f0689257a483a0119397056987853b78841bd3d6f031295e",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Lịch sử hình thành bản sắc Do Thái\r\n",
+            "description: Tìm hiểu những chuyển biến của đời sống Do Thái từ thời cổ đại đến hiện đại qua lịch sử di cư, tôn giáo, ngôn ngữ và văn học.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "_Tìm hiểu những chuyển biến của đời sống Do Thái từ thời cổ đại đến hiện đại qua lịch sử di cư, tôn giáo, ngôn ngữ và văn học._\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Có thể lần theo lịch sử ấy qua một câu hỏi cụ thể. Khi một cộng đồng chuyển đến nơi ở mới, điều gì được truyền lại bằng văn bản, điều gì được giữ trong nghi lễ và điều gì thay đổi theo ngôn ngữ của nơi đến?\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Văn học Yiddish có một [thời kỳ hoàng kim](https://nhavan.vn/bai-viet/hoi-giao-suy-tan) với những tác giả như Mendele Mocher Sforim và Sholem Aleichem. Sang thế kỷ XX, Isaac Bashevis Singer tiếp tục viết về đời sống của người Do Thái Đông Âu. Ông nhận Nobel Văn học năm 1978.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "me-cung-thoi-gian.md": {
+      "before": "956b204a2423f2e5392638981526d275ea0d81d873ade4d19644d2a731aa34de",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Piranesi và Borges trong mê cung thời gian",
+        "Vùng sửa": 5
+      },
+      "after": "a00a45f325065dbcc9d319c915e37b9f9da3376481c760ae1412853d79b02f6b",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Piranesi và Borges trong mê cung thời gian\r\n",
+            "description: Từ những nhà tù tưởng tượng trong tranh khắc của Piranesi đến mê cung trong truyện Borges, người đọc lần theo mối liên hệ giữa không gian và thời gian.\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Từ những nhà tù tưởng tượng trong tranh khắc của Piranesi đến mê cung trong truyện Borges, người đọc lần theo mối liên hệ giữa không gian và thời gian._\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "William Beckford, trong tiểu thuyết _Vathek_, theo lời Jorge Luis Borges, đã miêu tả lần đầu tiên trong văn học về một địa ngục thực sự kinh khủng. Beckford viết về một thế giới ngầm với những hành lang và phòng trưng bày vô tận, đông đúc với những [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) _mỗi người đều đi lang thang không quan tâm đến người khác._ Trong số những tác phẩm ảnh hưởng đến Beckford, Borges tiếp tục, có _Carceri_ của Giovanni Battista Piranesi, loạt tranh in về những nhà tù tưởng tượng, _miêu tả những cung điện hùng vĩ cũng là những mê cung không lối thoát._\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "William Beckford viết _Vathek_ bằng tiếng Pháp. Bản dịch tiếng Anh ra mắt năm 1786. Khi đọc đoạn tả địa ngục ở cuối tiểu thuyết, hãy chú ý đến sự tương phản giữa những hành lang rộng lớn và cảnh mỗi người bị giam trong nỗi khổ riêng.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Có thể hiểu nhận xét của Borges như một lời bình về sức gợi của cảnh địa ngục trong _Vathek_. Điều gây [sợ hãi](https://nhavan.vn/bai-viet/dong-luc-noi-so) ở đây là giữa một đám đông vô tận, không ai còn có thể chia sẻ nỗi khổ của người bên cạnh.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "ngon-tu-auschwitz.md": {
+      "before": "e3588ab256b7fb3ea5dac28d34e130d95feb16c48b384dfe867d13d5e6af0019",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Ngôn ngữ và sự im lặng sau Auschwitz",
+        "Vùng sửa": 4
+      },
+      "after": "a4888fc045d36402de83e03e10f94a178c9a4e306c7a7483e66b0f854efd34f5",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Ngôn ngữ và sự im lặng sau Auschwitz\r\n",
+            "description: Từ tranh luận về thơ sau Auschwitz đến tác phẩm của Paul Celan, Primo Levi và Elie Wiesel, người viết đối diện với giới hạn của ngôn từ.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "_Từ tranh luận về thơ sau Auschwitz đến tác phẩm của Paul Celan, Primo Levi và Elie Wiesel, người viết đối diện với giới hạn của ngôn từ._\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Elie Wiesel sống sót sau thời gian bị giam tại Auschwitz và Buchenwald. Ông nhận giải Nobel [Hòa bình](https://nhavan.vn/bai-viet/nobel-toi-te) năm 1986. Trong _La Nuit_, xuất bản bằng tiếng Pháp năm 1958, ông kể lại trải nghiệm trong trại tập trung qua cái nhìn của một thiếu niên đang mất dần niềm tin.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Với Wiesel, làm chứng là một cách giữ ký ức về những người đã chết. Khi nhận giải [Nobel Hòa bình](https://nhavan.vn/bai-viet/tham-hoa-nobel) năm 1986, ông nhắc lại lời tự hứa sẽ lên tiếng ở bất cứ đâu con người phải chịu đau khổ và nhục nhã. Ông giải thích vì sao giữ thái độ trung lập trong hoàn cảnh ấy có lợi cho kẻ áp bức.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "nobel-toi-te.md": {
+      "before": "66eff7ed16f2890c71850afe9583ea65d50ebc7e4448da996c769d50fb3ba012",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Những giải Nobel gây tranh cãi trong lịch sử",
+        "Vùng sửa": 19
+      },
+      "after": "e9a33cf45e66de6a2e1ded697a14e492f4d05c283855c26fa3b8899becc9d980",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Những giải Nobel gây tranh cãi trong lịch sử\r\n",
+            "description: Từ nghiên cứu của Enrico Fermi đến giải Văn học của Bob Dylan, mỗi cuộc tranh luận đặt ra một câu hỏi khác nhau về tiêu chí trao giải Nobel.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "_Từ nghiên cứu của Enrico Fermi đến giải Văn học của Bob Dylan, mỗi cuộc tranh luận đặt ra một câu hỏi khác nhau về tiêu chí trao giải Nobel._\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Muốn hiểu ảnh hưởng của Franklin đối với những người từng làm việc cùng bà, có thể nhìn sang một hướng nghiên cứu khác ngoài ADN. Đó là những công trình về cấu trúc của virus.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Tại Birkbeck, Aaron Klug cộng tác với Rosalind Franklin trong nghiên cứu virus khảm thuốc lá. Trong phần tự thuật đăng trên trang Nobel, Klug kể rằng sau khi Franklin qua đời năm 1958, ông cùng John Finch và Kenneth Holmes tiếp tục công việc này.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Nobel Hóa học năm 1982 ghi nhận Klug vì đã phát triển phương pháp hiển vi điện tử tinh thể học và làm sáng tỏ cấu trúc của các phức hợp axit nucleic với protein có ý nghĩa sinh học. Những công trình chung với Franklin là một phần trong hành trình nghiên cứu ấy. Lời tuyên dương không cho biết hội đồng sẽ quyết định thế nào nếu bà còn sống.\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "Tên gọi được đề xuất cho các nguyên tố mới phản ánh cách nhóm Fermi giải thích kết quả khi ấy. Lời tuyên dương Nobel Vật lý năm 1938 còn ghi nhận một phát hiện khác của Fermi về các phản ứng hạt nhân do neutron chậm gây ra.\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Ở đây có hai câu hỏi khác nhau. Sau khi chiếu neutron, mẫu vật có biểu hiện phóng xạ mới hay không? Nếu có, những chất nào đã tạo ra tín hiệu ấy? Trả lời được câu đầu vẫn chưa đủ để kết luận rằng nhóm nghiên cứu đã tìm ra nguyên tố nặng hơn urani.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Nhìn lại từ khi đã biết đến phân hạch, ta có thể xét thêm khả năng một số sản phẩm quan sát được là những hạt nhân nhẹ hơn urani. Tuy nhiên, việc một hiện tượng xảy ra trong thí nghiệm và việc người làm thí nghiệm nhận ra nó là hai mốc khác nhau.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Năm 1934, nhà hóa học Ida Noddack đã nêu khả năng một hạt nhân nặng có thể vỡ thành nhiều mảnh lớn. Đề xuất ấy đặt ra một hướng giải thích khác cho những kết quả của nhóm Fermi.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Nêu khả năng hạt nhân bị chia tách là một bước. Để thuyết phục giới nghiên cứu, còn cần xác định được sản phẩm của phản ứng và giải thích vì sao chúng hình thành.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Cuối năm 1938, tại Berlin, Otto Hahn và Fritz Strassmann tìm thấy bari trong các sản phẩm thu được khi chiếu neutron vào urani. Lise Meitner và Otto Robert Frisch giải thích kết quả ấy bằng sự phân chia hạt nhân. Phân biệt hai bước này giúp ta thấy rõ đóng góp của cả bốn người.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "Điều cần xem xét lại là cách nhận diện một số sản phẩm của thí nghiệm. Việc giải thích sai bản chất của chúng không làm mất giá trị của mọi [dữ liệu thực nghiệm](https://nhavan.vn/bai-viet/tien-bo-triet-hoc) mà nhóm Fermi đã thu được, đặc biệt là những quan sát về neutron chậm.\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "Khi lần theo lịch sử phát hiện phân hạch, cần phân biệt hai giải thưởng cùng năm. Otto Hahn nhận Nobel Hóa học năm 1944 vì phát hiện sự phân hạch của các hạt nhân nặng. Nobel Vật lý năm ấy thuộc về Isidor Isaac Rabi.\r\n"
+          ]
+        ],
+        [
+          349,
+          1,
+          [
+            "Viện Hàn lâm Thụy Điển trao Nobel Văn học năm 2016 cho Bob Dylan vì ông đã tạo ra những cách biểu đạt thi ca mới trong truyền thống ca khúc Mỹ. Cách diễn đạt ấy đặt trọng tâm vào khả năng sáng tạo bằng ngôn từ của người viết ca khúc.\r\n"
+          ]
+        ],
+        [
+          369,
+          1,
+          [
+            "Với những người phản đối, việc chọn một nhạc sĩ đặt ra câu hỏi về vị trí của tiểu thuyết trong đời sống văn chương. Họ có thể muốn thấy một nhà văn như Philip Roth được vinh danh. Tuy nhiên, sở thích của độc giả không cho biết những ai đã được cân nhắc trong vòng bỏ phiếu cuối cùng.\r\n"
+          ]
+        ],
+        [
+          377,
+          1,
+          [
+            "Trước Dylan, một [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) Mỹ được trao Nobel Văn học là Toni Morrison năm 1993. Lời tuyên dương khi ấy nhấn mạnh sức tưởng tượng và chất thơ trong tiểu thuyết của bà. Cả hai quyết định đều gợi câu hỏi về chất thơ, dù một người viết tiểu thuyết và người kia viết ca khúc.\r\n"
+          ]
+        ],
+        [
+          379,
+          1,
+          [
+            "Có thể đọc một đoạn tiểu thuyết mà không biết giọng nói của tác giả. Với một ca khúc đã quen tai, liệu người đọc có thể tách lời ca khỏi giọng hát và cách ngắt nhịp mình từng nghe?\r\n"
+          ]
+        ],
+        [
+          385,
+          1,
+          [
+            "Quy trình trao Nobel Văn học phân biệt người có quyền đề cử với người quyết định trao giải. Ủy ban Nobel Văn học xem xét các đề cử và trình kiến nghị. Viện Hàn lâm Thụy Điển bỏ phiếu chọn người nhận giải. Hồ sơ đề cử được giữ kín trong 50 năm, nên chưa thể dựa vào hồ sơ công khai để dựng lại cuộc bỏ phiếu năm 2016.\r\n"
+          ]
+        ],
+        [
+          387,
+          1,
+          [
+            "Để tìm hiểu quan niệm của Dylan về văn chương, có thể đối chiếu hai văn bản. Đại sứ Mỹ tại Thụy Điển Azita Raji đọc lời phát biểu của ông tại tiệc Nobel ngày 10 tháng 12 năm 2016. Bài diễn từ Nobel của Dylan đề ngày 5 tháng 6 năm 2017. Trong diễn từ, ông kể về những cuốn sách đã để lại dấu ấn trong cách mình viết.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "noi-sau-nguoi-anh.md": {
+      "before": "7e9cbdd22f47537b6f3cc4fd2ba4e01b4f76c46517ca452bf0f86dfc1faf83a5",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Nỗi sầu muộn trong Melancholy Wedgwood",
+        "Vùng sửa": 2
+      },
+      "after": "73cfcaf5615f447161b6925a5077bd862a639bafc39bfcfba021f05afe89abfa",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Nỗi sầu muộn trong Melancholy Wedgwood\r\n",
+            "description: Qua cuộc đời nhà sản xuất đồ gốm Josiah Wedgwood, Iris Moon tìm hiểu mối liên hệ giữa nỗi sầu muộn, lao động và lịch sử nước Anh.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Qua cuộc đời nhà sản xuất đồ gốm Josiah Wedgwood, Iris Moon tìm hiểu mối liên hệ giữa nỗi sầu muộn, lao động và lịch sử nước Anh._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "quai-vat-chung-ta.md": {
+      "before": "2480721d181a8cc177c5830282855951c3cdd8bf7157fedbc106b9684d72c641",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Quái vật trong văn học thế kỷ XIX",
+        "Vùng sửa": 3
+      },
+      "after": "d15f16453982a84091ccb53a4c2cce0e6b8776bde5652c16787fdb834c4cad3f",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Quái vật trong văn học thế kỷ XIX\r\n",
+            "description: Andrew Mangham tìm hiểu cách các nhà văn và nhà khoa học thế kỷ XIX nhìn nhận sự khác biệt giữa người với người qua hình tượng quái vật.\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Andrew Mangham tìm hiểu cách các nhà văn và nhà khoa học thế kỷ XIX nhìn nhận sự khác biệt giữa người với người qua hình tượng quái vật._\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Nhìn từ lịch sử y học, điểm đáng chú ý trong cuộc tranh luận này là sự thay đổi của câu hỏi nghiên cứu. Nếu hình dạng cơ thể dần hình thành trong quá trình phát triển, sự khác biệt có thể xuất hiện ở giai đoạn nào? Câu hỏi ấy có thể được đặt ra ngay cả khi người quan sát chưa giải thích được nguyên nhân của từng trường hợp.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, liên kết, thân bài"
+    },
+    "tam-guong-phan-chieu.md": {
+      "before": "f15a3236b1a5738ea334111c9ed83c26308bd2e120898d299952da8133630f24",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Hình tượng người ngoài hành tinh trong văn học",
+        "Vùng sửa": 2
+      },
+      "after": "6163534a6a08f5534fd7941645fa83edc9807ac10580b715fcaad52f29de315a",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Hình tượng người ngoài hành tinh trong văn học\r\n",
+            "description: Khi hình dung một nền văn minh ngoài Trái Đất, các nhà văn cũng gửi vào đó nỗi sợ và hy vọng của con người về tương lai của chính mình.\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Khi hình dung một nền văn minh ngoài Trái Đất, các nhà văn cũng gửi vào đó nỗi sợ và hy vọng của con người về tương lai của chính mình._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "tri-thuc-do-thai.md": {
+      "before": "1178cc88e752a6a24f392fe25d950c5342fbead6c782e4b583ec59b5b715626c",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Trí thức Do Thái và tư tưởng phương Tây",
+        "Vùng sửa": 5
+      },
+      "after": "4c10d3f3b6032a749fab37b0ca47c0482a8c710287b30744875eb2c704bbb6fc",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Trí thức Do Thái và tư tưởng phương Tây\r\n",
+            "description: Những đóng góp của trí thức Do Thái trong thế kỷ XIX và XX qua các công trình triết học, khoa học xã hội và tác phẩm văn chương.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "_Những đóng góp của trí thức Do Thái trong thế kỷ XIX và XX qua các công trình triết học, khoa học xã hội và tác phẩm văn chương._\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Một nhà văn viết bằng tiếng Yiddish ở New York và một nhà nghiên cứu làm việc tại một đại học châu Âu có thể có những trải nghiệm rất khác nhau. Để hiểu đóng góp của mỗi người, cần trở lại với tác phẩm, môi trường làm việc và những cuộc tranh luận mà họ tham gia.\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "Isaac Bashevis Singer sinh tại Leoncin, nay thuộc Ba Lan, và di cư sang Mỹ năm 1935. Ông tiếp tục sáng tác bằng tiếng Yiddish và nhận giải [Nobel Văn học](https://nhavan.vn/bai-viet/dien-tu-van-hoc) năm 1978. Trong tiểu thuyết và truyện ngắn của ông, đời sống ở các thị trấn Do Thái Đông Âu đan xen với tín ngưỡng dân gian và những xung đột giữa truyền thống với hiện đại.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Trong diễn từ Nobel, Singer dành một phần để nói về tiếng Yiddish. Khi kể những câu chuyện về một thế giới đã mất, ông cũng đưa tiếng nói của các cộng đồng ấy đến những thế hệ độc giả mới.\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "trich-dan-nhan-loai.md": {
+      "before": "c76e4836f3381b3600c7b83fbcb797d8d0ac2b6e8f463151af094d715ef25943",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Sự phi lý của con người qua các trích dẫn",
+        "Vùng sửa": 2
+      },
+      "after": "0af00b0efdd35b870e0c07048792f9343cec69c66573ff35260a2769bd08f535",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Sự phi lý của con người qua các trích dẫn\r\n",
+            "description: Những nhận xét về đời sống cá nhân và xã hội gợi ra khoảng cách giữa điều con người tin là hợp lý và cách họ thực sự hành động.\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Những nhận xét về đời sống cá nhân và xã hội gợi ra khoảng cách giữa điều con người tin là hợp lý và cách họ thực sự hành động._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa tiêu đề, mô tả, thân bài"
+    },
+    "y-thuc-nu.md": {
+      "before": "f1b48b67c3635d2e5f1971810bd1c1d1236a946c236f4859555051847f1afc99",
+      "report": "dot-9/kiem-chung-dot-9.xlsx",
+      "evidence": "matched-report",
+      "state": "qa-required",
+      "report_data": {
+        "Tiêu đề mới": "Ý thức nữ và nhà văn",
+        "Vùng sửa": 2
+      },
+      "after": "e85c78e7d980d0546c999678e2d21dfa807a38dea4f1a5b706ec31ec67922ae4",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Các cây bút nữ kể về nhân vật mình yêu thích và bàn xem giới tính có ảnh hưởng thế nào đến lựa chọn khi viết văn.\r\n"
+          ]
+        ],
+        [
+          12,
+          1,
+          [
+            "_Các cây bút nữ kể về nhân vật mình yêu thích và bàn xem giới tính có ảnh hưởng thế nào đến lựa chọn khi viết văn._\r\n"
+          ]
+        ]
+      ],
+      "summary": "Sửa mô tả, thân bài"
+    }
+  }
+}
