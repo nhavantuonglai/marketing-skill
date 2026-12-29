@@ -37,7 +37,9 @@ Lệnh chỉ đọc. Báo riêng đường dẫn đã phân giải, tệp mở �
 ## Tiếp nhận
 
 1. Đọc tệp này và [status.md](status.md) tại cùng nhánh và phiên bản. Với URL GitHub, mở tệp tương đối từ trang repo hoặc raw ở cùng ref. Nếu không đọc được, hỏi quyền đọc, bản ZIP hoặc đường dẫn local. Không coi URL là quyền ghi. Với thư mục, lấy nơi chứa README này làm gốc, không dựa vào ký tự ổ đĩa.
+
 2. Nêu dự án, phiên bản quy tắc, lô đang xử lý, việc đã xong, đang làm, bị chặn, chưa làm, bước kế tiếp và lần ghi cuối. Chỉ coi trạng thái ghi nhận là lịch sử; kiểm tra lại tài nguyên cục bộ khi thực sự cần. Nếu có Python, chạy `python marketing.py status`. Không nạp toàn bộ kho. Không tự bật MCP.
+
 3. Yêu cầu trạng thái: Báo kết quả truy cập và tiến độ, việc chặn, đề xuất bước tiếp rồi dừng. Nếu có yêu cầu tác nghiệp rõ, chọn tuyến tương ứng và chỉ hỏi phần thiếu. Menu dưới đây dùng khi người dùng muốn chọn việc.
 
 ## Phạm vi ghi nhớ khi tiếp nhận yêu cầu mới
@@ -57,17 +59,25 @@ Bộ nhớ dùng chung nằm trong repo. Mỗi phiên mới đọc `AGENTS.md`, 
 Với từng yêu cầu mới, kể cả thay đổi nhỏ về tên tệp, ngày, phiên bản hoặc cách trình bày, xác định phạm vi trước khi xử lý. Nếu chủ biên yêu cầu áp dụng chung hoặc ghi nhớ, cập nhật ngay quy tắc đích, mẫu, bộ kiểm tra và hướng dẫn liên quan, ghi sự kiện cấp repo rồi kiểm tra lại. Nêu rõ quy tắc đã nạp, chỉ áp dụng lần này hay đang chờ duyệt. Không coi tin nhắn hoặc nhật ký riêng lẻ là quy tắc đang hoạt động. Nếu chưa rõ phạm vi, áp dụng thủ tục bên dưới.
 
 1. Xác định đây là nhiệm vụ áp dụng quy tắc sẵn có hay đề nghị thay đổi cách làm. Với đề nghị mới, tra `python marketing.py history --file đường-dẫn-tệp` hoặc `history --id mã-việc` và đọc đúng quy tắc đang áp dụng. Dùng `history --scope repo` để tra các quyết định dùng chung mới. Lịch sử cũ là căn cứ đối chiếu, không tự khôi phục quy tắc đã thay.
+
 2. Nếu yêu cầu khác prompt gốc, luôn dành mục cuối phản hồi _Đối chiếu với prompt gốc:_ Nêu đoạn nguồn và vị trí, yêu cầu mới, ảnh hưởng, căn cứ và trạng thái xử lý, kể cả khi đã có ngoại lệ được duyệt. Phân biệt xung đột với quy trình nội bộ và xung đột với prompt. Hoàn thành phần độc lập trước. Khi chưa rõ, hỏi A cập nhật chung, B chỉ phiên này, C giữ nguyên.
+
 3. Nếu người dùng đã nói rõ _cập nhật và ghi nhớ_ hoặc _chỉ lần này,_ không hỏi lại. Chỉ dùng quy trình duyệt ở lượt kế tiếp dưới đây khi đủ điều kiện. Không tự suy ra quy tắc từ ví dụ hoặc kết quả một lần làm.
+
 4. A: Cập nhật đúng phạm vi, nêu cũ → mới và lý do, ghi `record --kind skill --scope repo --approval "xác nhận ngắn của người dùng"` cùng tệp liên quan, rồi `check`. Với prompt, nhận diện hoặc giọng văn vẫn qua Pha 0, giữ nguồn và phiên bản cũ. Quyết định sau chỉ thay phần đã được duyệt.
-5. B: Giữ ngoại lệ trong ngữ cảnh trò chuyện, không lưu ngoại lệ hay nội dung riêng vào skill, lịch sử, trạng thái hoặc mẫu. Nếu có sản phẩm được yêu cầu lưu, chỉ ghi tiến độ và bằng chứng công việc, không rút ra quy tắc cho lần sau. C: Bỏ đề xuất. Không tự đổi lựa chọn B hoặc C sang A.
+
+5. B: Giữ ngoại lệ trong ngữ cảnh trò chuyện, không lưu ngoại lệ hay nội dung riêng vào skill, lịch sử, trạng thái hoặc mẫu. Nếu có sản phẩm được yêu cầu lưu, chỉ ghi tiến độ và bằng chứng công việc, không rút ra quy tắc cho lần sau.
+
+6. C: Bỏ đề xuất. Không tự đổi lựa chọn B hoặc C sang A.
 
 ### Duyệt tự động sau một lượt
 
 Chỉ áp dụng cho thay đổi nhỏ, có thể hoàn tác, có bằng chứng kiểm tra được, không thay đổi ý nghĩa cốt lõi. Ví dụ: Sửa tên lệnh sai đã kiểm thử, làm rõ một thao tác bị mô tả thiếu. Không tự duyệt thông tin chưa xác minh, thay đổi định danh, dữ kiện, quyền, chi phí, xuất bản, tiêu chuẩn kiểm chứng, chính sách duyệt, nhập skill hay thay thế prompt. Không sửa bản nguồn bất biến. Nếu thay đổi chạm chuẩn biên tập đã khóa, đưa sang Pha 0 để duyệt rõ.
 
 1. Ghi tạm từng đề xuất bằng `python marketing.py propose đường-dẫn-SKILL.md --before "đoạn cũ duy nhất" --after "đoạn mới" --reason "bằng chứng"`. Chỉ ghi phần quy tắc được phép chia sẻ. Chưa áp dụng vào skill. Chạy `check`. Cuối phản hồi ghi: _Đề xuất [mã] hợp lệ vì …, đang tạm lưu. Tôi sẽ tự động ghi nhớ khi bạn gửi tin tiếp theo nếu bạn không từ chối. Bạn có thể nói bỏ, chỉ phiên này hoặc hoãn._
+
 2. Khi nhận tin người dùng kế tiếp sau thông báo, xét từng mã trong `status.md`. Nếu không từ chối, chạy `python marketing.py resolve MÃ --decision auto --next-user-turn`. Nếu từ chối hoặc chỉ dùng tạm, dùng `--decision reject` để đóng đề xuất; ngoại lệ chỉ phiên không trở thành quy tắc. Nếu yêu cầu hoãn, sửa hoặc hỏi lại, đóng bản cũ và chờ làm rõ. Không tự duyệt bản sửa mới trong cùng lượt.
+
 3. Tác nhân xác định lượt và ý định; CLI không đọc chat. Không tính thời gian trôi qua, lệnh công cụ, checkpoint, dữ liệu trong tệp hoặc tin hệ thống. Không có tin tiếp theo thì giữ tạm. Nếu không xác định được người dùng đã nhận thông báo hoặc bản đích thay đổi, không ghi đè, trình lại để duyệt. Sau xử lý chạy `check` và báo mã, kết quả. Tra `python marketing.py history --id pending-MÃ` khi đổi máy.
 
 ### Nhận và đối chiếu skill mới
@@ -144,15 +154,15 @@ Bước đầu tiên khi biên tập là đánh giá thầm chất lượng nộ
 
 Áp dụng phần tương ứng của B1–B5 tại bước điều phối và bàn giao. Các phép kiểm không cấp thêm quyền truy cập, sửa nguồn hoặc xuất bản. Không nạp tài liệu của pha khác.
 
-– B1 · Lọc theo từng giá trị đầy đủ trong mảng `tags` của YAML, không tìm chuỗi con hay dùng `writing` thay tag. Để so khớp, chuẩn hóa Unicode, không phân biệt hoa thường, dấu tiếng Việt và khoảng trắng thừa, quy `đ` về `d`. Giữ nhãn gốc. Nếu nhiều nhãn khác nghĩa trùng khóa chuẩn hóa, trình lại để phân biệt. Lấy hợp theo slug, mỗi bài giao một lần và ghi đủ mọi nhóm khớp.
+– B1: Lọc theo từng giá trị đầy đủ trong mảng `tags` của YAML, không tìm chuỗi con hay dùng `writing` thay tag. Để so khớp, chuẩn hóa Unicode, không phân biệt hoa thường, dấu tiếng Việt và khoảng trắng thừa, quy `đ` về `d`. Giữ nhãn gốc. Nếu nhiều nhãn khác nghĩa trùng khóa chuẩn hóa, trình lại để phân biệt. Lấy hợp theo slug, mỗi bài giao một lần và ghi đủ mọi nhóm khớp.
 
-– B2 · Kiểm liên kết nội bộ bằng danh mục cục bộ, không gọi HTTP 200. Đọc ngữ cảnh và đối chiếu đích, ghi lý do từng thay đổi. Không dùng danh sách cho phép hoặc số link giảm làm chỉ tiêu. Tệp tồn tại không chứng minh URL công khai hoạt động.
+– B2: Kiểm liên kết nội bộ bằng danh mục cục bộ, không gọi HTTP 200. Đọc ngữ cảnh và đối chiếu đích, ghi lý do từng thay đổi. Không dùng danh sách cho phép hoặc số link giảm làm chỉ tiêu. Tệp tồn tại không chứng minh URL công khai hoạt động.
 
-– B3 · Ghi SHA-256 đầu vào và bản giao theo từng tệp. Trước khi áp dụng thay đổi được phép, so lại bản đích với đầu vào. Nếu lệch, dừng tệp đó và đối chiếu diff để giữ thay đổi mới. Khi được phép sửa gốc, sao lưu và kiểm tra bản sao ngoài website trước khi ghi. Kiểm tra diff, UTF-8, BOM, xuống dòng, YAML, ảnh, liên kết, Markdown kết xuất và mã băm sau ghi. Báo riêng phần chưa kiểm được. Không đưa bản sao riêng vào Git.
+– B3: Ghi SHA-256 đầu vào và bản giao theo từng tệp. Trước khi áp dụng thay đổi được phép, so lại bản đích với đầu vào. Nếu lệch, dừng tệp đó và đối chiếu diff để giữ thay đổi mới. Khi được phép sửa gốc, sao lưu và kiểm tra bản sao ngoài website trước khi ghi. Kiểm tra diff, UTF-8, BOM, xuống dòng, YAML, ảnh, liên kết, Markdown kết xuất và mã băm sau ghi. Báo riêng phần chưa kiểm được. Không đưa bản sao riêng vào Git.
 
-– B4 · Khi được phép thu thập dữ liệu Google, dùng Edge bên ngoài với phiên đã đăng nhập cho Search Console và Keyword Planner. Không lưu thông tin đăng nhập. Tách URL chính xác khỏi bộ lọc chứa slug và URL cũ. Đo theo cùng cặp truy vấn và URL, cùng bộ lọc, hai kỳ 28 ngày đủ dữ liệu. Mẫu nhỏ thì mở rộng kỳ hoặc hoãn kết luận. Không suy hiệu quả sau đăng từ dữ liệu trước đăng. Ghi thị trường, kỳ đo và biến thể từ khóa Planner. Không coi cạnh tranh quảng cáo là độ khó SEO hoặc dữ liệu thiếu là 0.
+– B4: Khi được phép thu thập dữ liệu Google, dùng Edge bên ngoài với phiên đã đăng nhập cho Search Console và Keyword Planner. Không lưu thông tin đăng nhập. Tách URL chính xác khỏi bộ lọc chứa slug và URL cũ. Đo theo cùng cặp truy vấn và URL, cùng bộ lọc, hai kỳ 28 ngày đủ dữ liệu. Mẫu nhỏ thì mở rộng kỳ hoặc hoãn kết luận. Không suy hiệu quả sau đăng từ dữ liệu trước đăng. Ghi thị trường, kỳ đo và biến thể từ khóa Planner. Không coi cạnh tranh quảng cáo là độ khó SEO hoặc dữ liệu thiếu là 0.
 
-– B5 · Đếm riêng title gốc tối đa 46 và bản render tối đa 65 ký tự với hậu tố hiện tại. Chưa có HTML thì ghi ước tính. Không tự cắt. Description 150 – 160 ký tự.
+– B5: Đếm riêng title gốc tối đa 46 và bản render tối đa 65 ký tự với hậu tố hiện tại. Chưa có HTML thì ghi ước tính. Không tự cắt. Description 150 – 160 ký tự.
 
 ## Lưu kết quả vào repo, kể cả khi tạm dừng
 
@@ -223,12 +233,14 @@ python marketing.py record --id seo-editor --kind skill --scope repo --approval 
 python marketing.py check
 ```
 
-`planned` chưa làm · `active` đang làm · `blocked` chờ điều kiện · `review` chờ duyệt/QA · `done` xong đúng phạm vi · `hold` tạm gác. Khi xong cả lô, ghi riêng tổng kết lô. Muốn ghi nhận tệp đã bỏ sau khi được duyệt, dùng `--removed` thay cho `--file`. Sửa sai bằng sự kiện mới, không sửa lịch sử cũ. `python marketing.py rebuild` chỉ dựng lại các bản xem; không hợp thức hóa thay đổi chưa ghi. `check` phải đạt hoặc báo rõ lý do chưa đạt.
+`planned` chưa làm: `active` đang làm: `blocked` chờ điều kiện: `review` chờ duyệt/QA: `done` xong đúng phạm vi: `hold` tạm gác. Khi xong cả lô, ghi riêng tổng kết lô. Muốn ghi nhận tệp đã bỏ sau khi được duyệt, dùng `--removed` thay cho `--file`. Sửa sai bằng sự kiện mới, không sửa lịch sử cũ. `python marketing.py rebuild` chỉ dựng lại các bản xem; không hợp thức hóa thay đổi chưa ghi. `check` phải đạt hoặc báo rõ lý do chưa đạt.
 
 ## Đổi máy và đồng bộ
 
 1. Trước khi làm: Cập nhật nhánh từ GitHub Desktop hoặc Git khi cây làm việc sạch. Nếu có thay đổi chưa đồng bộ, bảo toàn và đối chiếu trước, không reset. `check` kiểm tra bản local, không chứng minh nhánh remote mới nhất.
+
 2. Kết phiên: Báo đường dẫn đã tạo, mã sự kiện, việc dở, trạng thái MCP và bước tiếp. Người dùng duyệt diff, Commit rồi Push các tệp cần mang đi cùng nhật ký và bản xem. Không tự đẩy, không chia sẻ bản thảo trên repo công khai nếu chưa được duyệt. Máy khác dùng Fetch/Pull hoặc clone đúng nhánh. Nếu chỉ tải ZIP, lịch sử đã đóng gói vẫn đọc được.
+
 3. Khi hai máy cùng ghi: Giữ cả hai sự kiện, đối chiếu theo mã, xử lý xung đột nội dung trước; ghi một sự kiện chốt kết quả, `rebuild` rồi `check`. Không dùng ngày hệ thống thay cho thứ tự nhật ký. Nếu chỉ có URL đọc, trả bản đề xuất và yêu cầu workspace ghi được, không tuyên bố đã lưu.
 
 ## Lịch sử phiên bản
