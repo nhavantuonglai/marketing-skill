@@ -1,0 +1,96 @@
+{
+  "windows": [
+    {
+      "start": "2025-08-28",
+      "end": "2026-12-27",
+      "days": 487,
+      "clicks": 367,
+      "impressions": 8340,
+      "ctr_pct": 4.4,
+      "position_approx": 21.66
+    },
+    {
+      "start": "2025-12-28",
+      "end": "2026-12-27",
+      "days": 365,
+      "clicks": 89,
+      "impressions": 6429,
+      "ctr_pct": 1.384,
+      "position_approx": 26.44
+    },
+    {
+      "start": "2026-09-29",
+      "end": "2026-12-27",
+      "days": 90,
+      "clicks": 16,
+      "impressions": 1468,
+      "ctr_pct": 1.09,
+      "position_approx": 10.46
+    },
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-29",
+      "days": 28,
+      "clicks": 11,
+      "impressions": 161,
+      "ctr_pct": 6.832,
+      "position_approx": 18.78
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-27",
+      "days": 28,
+      "clicks": 3,
+      "impressions": 1013,
+      "ctr_pct": 0.296,
+      "position_approx": 4.12
+    }
+  ],
+  "source_files": {
+    "Bộ lọc.csv": {
+      "rows": 2,
+      "unique_dimensions": 2,
+      "sha256": "d6d9ffe2d4a2676b6fcf628daba79c54cdecc4093c6b7df2e4d9d7ab6f42a9d6"
+    },
+    "Cụm từ tìm kiếm.csv": {
+      "rows": 758,
+      "unique_dimensions": 758,
+      "sha256": "43d62e8ec8a4ed8dd549238ef49228b4ccfacb40364b5cc5a4a488f5b4224b18"
+    },
+    "Hình thức xuất hiện trong kết quả tìm kiếm.csv": {
+      "rows": 2,
+      "unique_dimensions": 2,
+      "sha256": "08950e53345a883f35e6359935f06557e4dd66070bac6c00614b2ff0f66f9bb1"
+    },
+    "Quốc gia.csv": {
+      "rows": 110,
+      "unique_dimensions": 110,
+      "sha256": "9ed13fc3cc392bfa0f4b7c57aef12e4eb56ecde9b471442dd0ee90439036ebc3"
+    },
+    "Sơ đồ.csv": {
+      "rows": 487,
+      "unique_dimensions": 487,
+      "sha256": "43eb3d36c7caa3082a302326a7834f97b1aea74efb35685231b3eaa6961823a3"
+    },
+    "Thiết bị.csv": {
+      "rows": 3,
+      "unique_dimensions": 3,
+      "sha256": "cc4c3d9acd999c77961f70320a1d4527784ecb02d26cfc1189565634d0ef20cc"
+    },
+    "Trang.csv": {
+      "rows": 1000,
+      "unique_dimensions": 1000,
+      "sha256": "c36d45b808e0c80781306d7da1a950c85cd81bcaf0c5957733493cfe4730a9a7"
+    }
+  },
+  "filters": [
+    [
+      "Loại tìm kiếm",
+      "Web (dựa trên văn bản)"
+    ],
+    [
+      "Ngày",
+      "16 tháng trước"
+    ]
+  ]
+}

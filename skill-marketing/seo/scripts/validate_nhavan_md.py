@@ -10,7 +10,8 @@ import unicodedata
 from urllib.parse import urlsplit
 
 FLAG = "[CẦN KIỂM CHỨNG]"
-ALLOW = set("TCN SCN SEO LSI UX H1 H2 H3".split())
+# D4: examples, not an exhaustive vocabulary. Other terms get human review.
+ALLOW = set("SEO ADN AI".split())
 WORD = re.compile(r"[^\W_]+(?:[.,](?=\d)\d+)*", re.UNICODE)
 UPPER = "A-ZĐÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂĨŨƠƯ" + "".join(chr(i) for i in range(0x1EA0, 0x1EFA, 2))
 ABBR = re.compile(rf"(?<!\w)(?:[{UPPER}]{{2,}}(?:\.[{UPPER}]+)*|H[1-6]|"
@@ -20,6 +21,7 @@ IMAGE = re.compile(r"""!\[[^\]]*\]\(\s*<?([^\s)>]+)|<(?:img|Image)\b[^>]*?\bsrc\
 INLINE = re.compile(r"(`+)(.+?)\1")
 LINK = re.compile(r"\[([^\]]+)\]\([^)\n]*\)")
 URL = re.compile(r"""(?:https?://|www\.)[^\s<>]+""", re.I)
+FILE_PATH = re.compile(r"(?<!\w)(?:[A-Za-z]:[\\/]|\.{0,2}[\\/]|[\w.-]+[\\/])(?:[\w.-]+[\\/])*[\w.-]+")
 
 
 def scalar(value):
@@ -161,7 +163,7 @@ def prose(lines, start, image):
     for n, line in enumerate(text.split("\n"), start + 1):
         line = re.sub(r"!\[[^]]*\](?:\([^)]*\)|\[[^]]*\])", " ", line)
         line = LINK.sub(r"\1", line)
-        line = URL.sub(" ", line)
+        line = FILE_PATH.sub(" ", URL.sub(" ", line))
         yield n, line
 
 
@@ -246,13 +248,13 @@ def inspect(path, args):
             issue(n, "đưa dấu câu vào trong _…_")
         without_centuries = re.sub(r"(?i:thế k[ỷỉ])\s+[IVXLCDM]+\b", "", line)
         for token in sorted(set(ABBR.findall(without_centuries)) - ALLOW):
-            issue(n, f"kiểm tra viết tắt: {token}", True)
+            issue(n, f"kiểm tra thuật ngữ có thông dụng: {token}", True)
     mode = args.mode
     if mode == "auto":
         mode = "pillar-academic" if total >= 5000 else "refresh-existing"
     if mode == "pillar-academic":
-        if not 5000 <= total <= 7000:
-            issue(1, "ngoài 5.000–7.000; đối chiếu lựa chọn trong brief", True)
+        if total < 5000:
+            issue(1, "pillar dưới 5.000 chữ; xem xét bổ sung chứng cứ", True)
         major = [s for s in sections if s["level"] == 2]
         if len(major) < 5:
             issue(1, "pillar cần ít nhất 5 H2", True)

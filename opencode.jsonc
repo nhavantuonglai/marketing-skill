@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "semrush": {
+        "type": "remote",
+        "url": "https://mcp.semrush.com/v2/mcp",
+        // Sau khi kết nối và kết thúc Pha 1, chuyển về true để ngắt MCP.
+        "disabled": true
+      }
+    }
+  }
+}

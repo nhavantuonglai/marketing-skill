@@ -7,7 +7,7 @@ mode: subagent
 Semrush MCP TẮT. Chỉ đọc brief được giao, tối đa 5 bài và:
 
 - `skill-marketing/seo/skills/nhavan-editorial-voice/SKILL.md`
-- `skill-marketing/seo/skills/nhavan-editorial-voice/references/seo-article-rules.md`
+- `skill-marketing/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.1.md` (mẫu Astro ở mục 5)
 - `skill-marketing/seo/skills/astro-content-guard/SKILL.md`
 - `skill-marketing/_shared/brand-registry.md`
 

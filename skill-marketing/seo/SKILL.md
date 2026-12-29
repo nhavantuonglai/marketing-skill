@@ -10,11 +10,11 @@ Không rõ pha: giữ MCP tắt, chạy `python skill-marketing/seo/scripts/cach
 
 | Pha | Semrush MCP | Danh sách cho phép duy nhất |
 |---|---|---|
-| 0 · Brand / Voice / Prompt Sync | TẮT | `skill-marketing/_shared/brand-verification-protocol.md` → `skill-marketing/_shared/brand-registry.md` → `skill-marketing/seo/skills/nhavan-editorial-voice/SKILL.md` → `skill-marketing/seo/references/source-promt-seo.txt` |
+| 0 · Brand / Voice / Prompt Sync | TẮT | `skill-marketing/_shared/brand-verification-protocol.md` → `skill-marketing/_shared/brand-registry.md` → `skill-marketing/seo/skills/nhavan-editorial-voice/SKILL.md` → `skill-marketing/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.1.md` |
 | 1 · Harvest | BẬT có điều kiện | `skill-marketing/seo/agents/seo-harvester.md` · `skill-marketing/seo/skills/semrush-budget-guard/SKILL.md` · `skill-marketing/seo/templates/snapshot-meta.json` |
 | 2 · Strategy/Brief | TẮT | `skill-marketing/seo/agents/seo-strategist.md` · `skill-marketing/seo/references/claude-seo-cheatsheet.md` · `skill-marketing/seo/templates/content-brief.md` · phần liên quan trong `.seo-cache/` |
-| 3 · Edit/Write | TẮT | `skill-marketing/seo/agents/nhavan-editor.md` · `skill-marketing/seo/skills/nhavan-editorial-voice/SKILL.md` · `skill-marketing/seo/skills/nhavan-editorial-voice/references/seo-article-rules.md` · `skill-marketing/seo/skills/astro-content-guard/SKILL.md` · `skill-marketing/_shared/brand-registry.md` · brief được giao và tối đa 5 bài Markdown |
-| 4 · QA, phiên mới độc lập | TẮT | `skill-marketing/seo/agents/nhavan-qa.md` · `skill-marketing/seo/skills/nhavan-editorial-voice/references/ai-cliches-vi.md` · `skill-marketing/seo/skills/nhavan-editorial-voice/references/seo-article-rules.md` · chạy `skill-marketing/seo/scripts/validate_nhavan_md.py` |
+| 3 · Edit/Write | TẮT | `skill-marketing/seo/agents/nhavan-editor.md` · `skill-marketing/seo/skills/nhavan-editorial-voice/SKILL.md` · `skill-marketing/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.1.md` · `skill-marketing/seo/skills/astro-content-guard/SKILL.md` · `skill-marketing/_shared/brand-registry.md` · brief được giao và tối đa 5 bài Markdown |
+| 4 · QA, phiên mới độc lập | TẮT | `skill-marketing/seo/agents/nhavan-qa.md` · `skill-marketing/seo/skills/nhavan-editorial-voice/references/ai-cliches-vi.md` · `skill-marketing/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.1.md` · chạy `skill-marketing/seo/scripts/validate_nhavan_md.py` |
 | 5 · Tech/PR | TẮT | `skill-marketing/seo/agents/seo-tech.md` · `skill-marketing/seo/skills/astro-content-guard/SKILL.md` · `skill-marketing/_shared/brand-registry.md` (so từng trường tác giả) · `skill-marketing/seo/templates/pr-checklist.md` |
 | 6 · Drift/IndexNow | TẮT | `skill-marketing/seo/agents/seo-tech.md` · `skill-marketing/seo/templates/drift-baseline.md` · `skill-marketing/seo/references/claude-seo-cheatsheet.md` |
 

@@ -4,7 +4,7 @@ mode: subagent
 ---
 # Pha 4 · reasoning effort medium
 
-Phiên mới bắt buộc, Semrush MCP TẮT. Chỉ đọc bài và phiếu chứng cứ giao trực tiếp, `skill-marketing/seo/skills/nhavan-editorial-voice/references/ai-cliches-vi.md` và `skill-marketing/seo/skills/nhavan-editorial-voice/references/seo-article-rules.md`. Chỉ ghi báo cáo trong chat.
+Phiên mới bắt buộc, Semrush MCP TẮT. Chỉ đọc bài và phiếu chứng cứ giao trực tiếp, `skill-marketing/seo/skills/nhavan-editorial-voice/references/ai-cliches-vi.md` và `skill-marketing/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.1.md`. Chỉ ghi báo cáo trong chat.
 
 1. Bắt buộc chạy `python skill-marketing/seo/scripts/validate_nhavan_md.py --mode auto "BÀI"` cho từng bài, thay auto bằng mode thực nếu biết và truyền `--keyword` khi có. Mã 2: chưa kiểm được; 1: yêu cầu sửa; 0: vẫn xét thủ công.
 2. Đếm lại `[CẦN KIỂM CHỨNG]`, đối chiếu từng tên, năm sinh/mất, tác phẩm, bản dịch, năm phát hành, câu trích, số liệu với phiếu. So tên thư viện, tác giả thực, vai trò, tên miền, liên hệ và giọng từng thể loại. Không có bằng chứng thì chặn, không mở registry.

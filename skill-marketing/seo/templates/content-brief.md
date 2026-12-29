@@ -2,6 +2,8 @@
 mode: refresh-existing
 brand_facts_to_verify: []
 paragraph_policy: mobile
+editorial_version: "1.1"
+output_format: astro
 ---
 # Brief cho một URL
 
@@ -15,7 +17,8 @@ Chọn đúng một `mode: pillar-academic|refresh-existing`. Các giá trị m�
 | Cơ hội | Click, impression, CTR, vị trí, volume tách nguồn; URL cạnh tranh, lý do chọn |
 | Từ khóa | Cụm chính, biến thể duyệt riêng, H1/sapo/H2/kết dự kiến |
 | Bố cục | H2 mở → H2 nội dung với H3, dẫn chứng, giới hạn → kết; với refresh ghi đoạn giữ/sửa và lý do |
-| Quy tắc đã chốt | Tổng chữ hay khung dài, strict/mobile, ngoại lệ viết tắt, mật độ, cách giao bài, xác nhận người dùng |
+| Quy tắc v1.1 | Pillar không giới hạn trần; refresh theo bài gốc. Tách đoạn theo ý, viết tắt thông dụng, mật độ trên 2% chỉ cảnh báo. Ghi ngoại lệ nếu có. |
+| Dữ liệu giao Astro | pubDatetime gốc hoặc ngày đã chốt, title, description, image đã kiểm, tags một dòng, writing, author đúng bài, metadata gốc nếu có. Không đưa các trường quản lý brief vào bài. |
 | Meta | Đặt title trước description, ghi độ dài trước và sau hậu tố |
 | Liên kết, ảnh | URL nguồn/đích, anchor theo ý nghĩa, ảnh nhavan.org đã kiểm, alt và quyền sử dụng |
 | Thành công | Chỉ số gốc, ngưỡng đã thống nhất, kỳ đo lại, điều kiện dừng |
