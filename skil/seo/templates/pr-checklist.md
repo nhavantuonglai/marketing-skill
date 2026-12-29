@@ -23,3 +23,5 @@ Ghi phạm vi, URL, lý do, phiên bản trước/sau, người duyệt và các
 – [ ] Viết hoa chữ đầu sau dấu hai chấm trong văn bản trình bày.
 
 – [ ] Rà tiêu đề theo kiểu câu, tên riêng, dấu câu bên trong `_…_`, khoảng trắng cuối dòng, số đếm, số thứ tự, tỷ lệ, niên đại và thế kỷ theo mục 3.
+
+– [ ] Đối chiếu ngôn từ, dữ kiện và nguồn trích. Chuẩn hóa hình thức hiển thị. Chỉ giữ ngoại lệ C3 có xác nhận của chủ biên, hỏi trước khi sửa chỗ nghi vấn.

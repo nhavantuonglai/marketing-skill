@@ -13,7 +13,7 @@
 | `refresh-existing` | Giữ mục đích tìm kiếm, thể loại, giọng và dung lượng phù hợp bài gốc. Chỉ sửa khoảng trống có lý do; không áp khung pillar. Không đổi slug, ngày xuất bản, tác giả hoặc chuyên mục khi chưa có yêu cầu. | [ĐÃ XÁC MINH: Người dùng _D1: A._ và _D7: Duyệt_] |
 | Nghiên cứu | Từ một hiện tượng cụ thể, đặt câu hỏi, đối chiếu bằng chứng, nêu giới hạn rồi trở lại tác động thực tế. | [ĐÃ XÁC MINH: Người dùng _C1: Duyệt._] |
 | Hướng dẫn | Đưa ví dụ, so hai cách làm, giải thích cơ chế, cho người đọc tiêu chí tự chọn; có thể trở lại ví dụ đầu khi kết. | [ĐÃ XÁC MINH: Người dùng _C2: Duyệt._] |
-| Sáng tác | Bảo tồn ngôi kể, nhịp, ký ức, khoảng lặng và chữ thường có chủ đích. Không ép cấu trúc, từ khóa hoặc kết luận học thuật vào tản văn. | [ĐÃ XÁC MINH: Người dùng _C3: Duyệt._] |
+| Sáng tác | Bảo tồn ngôi kể, nhịp, ký ức và khoảng lặng. Chỉ giữ chữ thường có chủ đích trong thơ hoặc sáng tác khi chủ biên đã xác nhận đúng trường hợp. Nếu nghi ngờ dụng ý, giữ nguyên đoạn đang xét, ghi vị trí và câu hỏi ngoài bài, trao đổi với chủ biên trước khi sửa. Không tự suy ra ngoại lệ từ thể loại. Không ép cấu trúc, từ khóa hoặc kết luận học thuật vào tản văn. | [ĐÃ XÁC MINH: Chủ biên xác nhận C3 phương án B, v1.3.3] |
 
 ## 2. Lập luận và ngôn ngữ
 
@@ -35,21 +35,23 @@
 
 – Viết số đếm, năm và tỷ lệ bằng chữ số, ví dụ 5, 20, 348, 2025, 10%, 10.000. Viết thứ tự bằng chữ, chẳng hạn thứ nhất, thứ hai, thứ ba. Dùng số La Mã cho thế kỷ, ví dụ thế kỷ XV, thế kỷ XIX. Viết niên đại như năm 500 TCN. Giữ số mục, mã quyết định, số phiên bản, ngày tháng và số trong tên riêng đúng chức năng.
 
-– Khi soát, phân biệt số đếm với từ chỉ lượng không xác định và phân biệt tên riêng với viết hoa tùy tiện. Không thay chữ trong trích dẫn nguyên văn. Nếu cần, diễn giải có dẫn nguồn. Không áp đặt cách viết hoa lên dụng ý nghệ thuật đã được xác nhận theo C3.
+– Khi soát, phân biệt số đếm với từ chỉ lượng không xác định và phân biệt tên riêng với viết hoa tùy tiện. Chỉ giữ chữ thường có chủ đích trong thơ hoặc sáng tác khi chủ biên đã xác nhận đúng trường hợp. Nếu nghi ngờ dụng ý, giữ nguyên đoạn đang xét, ghi vị trí và câu hỏi ngoài bài, trao đổi với chủ biên trước khi sửa. Không tự suy ra ngoại lệ từ thể loại.
+
+Ví dụ chuyển từ `"văn học là một hành trình... đi tìm con người."` thành `_Văn học là một hành trình… đi tìm con người._`
 
 [ĐÃ XÁC MINH: Chủ biên áp dụng chung mục III, đối chiếu `skil/seo/references/source-promt-seo.txt:36–51`.]
 
 | Trường | Quy tắc | Xác nhận |
 |---|---|---|
 | Viết hoa | Đầu câu và tên riêng viết hoa, heading theo kiểu câu. Tôn trọng ngoại lệ sáng tác C3. | [ĐÃ XÁC MINH: skil/seo/references/source-promt-seo.txt:37–39 và người dùng C3] |
-| Dấu hai chấm | Sau dấu hai chấm trong văn bản trình bày, viết hoa chữ đầu tiên, kể cả khi có dấu mở trích dẫn, liên kết hoặc ký hiệu nhấn mạnh. Ví dụ: _Một câu chuyện._ Giữ nguyên cú pháp kỹ thuật, mã, khóa YAML, URL, email, đường dẫn và định danh. Không sửa nguyên văn nguồn để ép kiểu chữ; nếu cần, chuyển sang lời dẫn gián tiếp có căn cứ. | [ĐÃ XÁC MINH: Chủ biên duyệt v1.3.2 ngày 29/12/2026] |
+| Dấu hai chấm | Sau dấu hai chấm trong văn bản trình bày, viết hoa chữ đầu tiên, kể cả khi có dấu mở trích dẫn, liên kết hoặc ký hiệu nhấn mạnh. Ví dụ: _Một câu chuyện._ Giữ nguyên cú pháp kỹ thuật, mã, khóa YAML, URL, email, đường dẫn và định danh. Quy chuẩn biên tập có ưu tiên cao nhất đối với văn bản hiển thị. Dữ liệu đầu vào là căn cứ đối chiếu. Giữ bản nguồn và cú pháp kỹ thuật, nhưng chuẩn hóa phần chữ hiển thị, kể cả trích dẫn ngắn và dài. Giữ từ ngữ, ý nghĩa, số liệu và nguồn dẫn. Không gọi bản đã chuẩn hóa là bản sao từng ký tự. Nếu thay hình thức có thể làm sai nghĩa, hỏi chủ biên trước khi sửa. | [ĐÃ XÁC MINH: Chủ biên duyệt v1.3.2 ngày 29/12/2026] |
 | Dấu câu | Chỉ nhấn và trích ngắn bằng `_…_`. Dấu câu đặt bên trong, ví dụ `_Một câu trọn vẹn._` hoặc `_Tên sách,_ tiếp theo`. Không in đậm, dùng dấu nháy đơn, kép, ngoặc đơn hay backtick làm ngoặc. Dùng `…` thay ba dấu chấm. Gạch ngang `–` cách một khoảng trắng mỗi bên, kể cả giữa hai năm. Đầu câu chỉ cách phía sau. Không để khoảng trắng cuối dòng. | [ĐÃ XÁC MINH: Chủ biên C4, v1.3] |
 | Ngoại lệ | Giữ cú pháp YAML, HTML, JSX, MDX, URL, đường dẫn, mã nội dòng, khối mã và JSON-LD. Văn xuôi hiển thị trong MDX vẫn áp dụng quy tắc bài. | [ĐÃ XÁC MINH: Người dùng _D6: Duyệt._] |
 | Số và thời gian | Dùng chữ số cho số đếm và năm: 5, 2025, 10%, 10.000. Thứ tự viết chữ: Thứ nhất, thứ hai. Thế kỷ dùng số La Mã: Thế kỷ XIX. Niên đại trước Công nguyên dùng TCN, ví dụ năm 500 TCN. | [ĐÃ XÁC MINH: skil/seo/references/source-promt-seo.txt:48–51 và người dùng D4] |
 | Tác giả | Ví dụ Nguyễn Du, 1765 – 1820. Năm sinh của người đang sống chỉ nêu khi cần và có căn cứ. Không suy tình trạng sống. Áp dụng B4, bỏ năm sinh chủ biên. | [ĐÃ XÁC MINH: Chủ biên C4, v1.3] |
 | Tác phẩm | Ghi nhan đề dịch đã xuất bản, tên gốc và năm trong lời dẫn, dùng dấu phẩy hoặc câu riêng. Chưa dịch thì phân biệt lời chú nghĩa với nhan đề xuất bản. | [ĐÃ XÁC MINH: Chủ biên C4, v1.3] |
-| Trích dưới 40 chữ | Nêu tác giả, ấn bản, năm và trang khi có trong lời dẫn. Trích `_Nội dung nguyên văn._` Không tự đặt tên nguồn, niên đại hoặc trang. | [ĐÃ XÁC MINH: Chủ biên C4, v1.3] |
-| Trích từ 40 chữ | Dùng `>` cho khối nguyên văn. Cách một dòng ghi tác giả, năm, trang bằng câu không ngoặc. Không sửa nguyên văn cho vừa quy tắc. Nếu xung đột, diễn giải có dẫn nguồn thay vì giả trích dẫn. | [ĐÃ XÁC MINH: Chủ biên C4, v1.3] |
+| Trích dưới 40 chữ | Nêu tác giả, ấn bản, năm và trang khi có trong lời dẫn. Trích `_Nội dung đã chuẩn hóa hình thức._` Không tự đặt tên nguồn, niên đại hoặc trang. | [ĐÃ XÁC MINH: Chủ biên C4, v1.3] |
+| Trích từ 40 chữ | Dùng `>` cho khối trích dẫn đã chuẩn hóa hình thức. Cách một dòng ghi tác giả, năm, trang bằng câu không ngoặc. Nếu đổi ngôn từ, chuyển sang lời diễn giải có dẫn nguồn và bỏ dấu hiệu trích dẫn. | [ĐÃ XÁC MINH: Chủ biên C4, v1.3] |
 | Thứ tự nguồn | Nghiên cứu khoa học và báo cáo chuyên môn → sách học thuật → báo chí uy tín → bài phổ thông. Chỉ dùng nguồn thấp để minh họa tính phổ quát. | [ĐÃ XÁC MINH: skil/seo/references/source-promt-seo.txt:61] |
 | Bằng chứng | Tra cứu công khai để kiểm chứng khi viết, ưu tiên nguồn gốc. Sửa theo chứng cứ, thu hẹp phần chứng minh được hoặc bỏ mệnh đề thiếu căn cứ. Không chỉ bỏ số mà giữ kết luận vô căn cứ. Ghi vị trí, nguồn, giới hạn và lý do trong JSON. Thiếu chứng cứ cốt lõi thì báo chặn ngoài bài. Giữ B3, B4. Không chèn cờ, QA hay nhật ký vào bài. | [ĐÃ XÁC MINH: Chủ biên C5, v1.3] |
 
