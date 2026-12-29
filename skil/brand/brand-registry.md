@@ -6,7 +6,7 @@ Ngày 2026-12-29 • `locked/verified` theo từng trường đã duyệt A1–E
 |---|---|---|
 | A1 | Khóa tên đầy đủ/ngắn, phương châm, người sáng lập, định danh, năm, tiền thân, mô hình, sứ mệnh, lĩnh vực, độc giả, font như bên dưới | [ĐÃ XÁC MINH: người dùng “A1: Duyệt toàn bộ.”] |
 | B7 | Cho dùng nội bộ, giới thiệu công khai và Person đối với trường phù hợp đã xác minh. B3/B4 ưu tiên tuyệt đối. Không chuyển mọi dữ kiện thành thuộc tính schema, không gán mặc định cho mọi bài. | [ĐÃ XÁC MINH: người dùng “B7: C”] |
-| E1 cập nhật | Bản vận hành mới nhất đã duyệt `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.md`. Bản trước chỉ lưu trữ. | [ĐÃ XÁC MINH: chủ biên duyệt nền v1.2 và làm rõ C1, C6, C9.4 cùng cấu trúc thư mục ngày 29/12/2026] |
+| E1 cập nhật | Bản vận hành mới nhất đã duyệt `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.1.md`. Bản trước chỉ lưu trữ. | [ĐÃ XÁC MINH: chủ biên sửa quy tắc tags nhiều dòng ngày 29/12/2026, kế thừa v1.3] |
 
 | Trường | Giá trị và phạm vi | Bằng chứng |
 |---|---|---|

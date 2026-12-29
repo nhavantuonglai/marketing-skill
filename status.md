@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `6387ee75d047` · 2026-12-29T13:02:51+00:00 · 29 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `e6b1a5d117c4` · 2026-12-29T13:07:42+00:00 · 30 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: Đã kiểm kê kỹ thuật 302 bài cũ, khớp 281 bản sau, 20 bài khác tiêu đề và 1 bài khác thân bài. Danh sách tệp tách khỏi kết quả. Chưa QA nội dung. → Rà từ bản hiện hành. Đối chiếu 21 thay đổi, giữ nguyên giá trị tag khi chuẩn hóa. Phiên QA độc lập chỉ nhận danh sách tệp ở bước đầu.
+Lần ghi cuối: v1.3.1: tags d?ng danh s?ch YAML nhi?u d?ng. Ki?m tra 1.223 b?i ??ng m?u, lo?i 302 l?i b?o nh?m kh?i b?ng ??u v?o. → Gi? nguy?n gi? tr? v? th? t? th?. R? c?c ph?t hi?n kh?c theo t?ng b?i.
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -36,6 +36,8 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
+– `seo-tags-131` · Đã xong · v1.3.1: tags d?ng danh s?ch YAML nhi?u d?ng. Ki?m tra 1.223 b?i ??ng m?u, lo?i 302 l?i b?o nh?m kh?i b?ng ??u v?o. → Gi? nguy?n gi? tr? v? th? t? th?. R? c?c ph?t hi?n kh?c theo t?ng b?i.
+
 – `seo-preflight-302` · Đã xong · Đã kiểm kê kỹ thuật 302 bài cũ, khớp 281 bản sau, 20 bài khác tiêu đề và 1 bài khác thân bài. Danh sách tệp tách khỏi kết quả. Chưa QA nội dung. → Rà từ bản hiện hành. Đối chiếu 21 thay đổi, giữ nguyên giá trị tag khi chuẩn hóa. Phiên QA độc lập chỉ nhận danh sách tệp ở bước đầu.
 
 – `marketing-readme-information` · Đã xong · README bỏ số thứ tự heading. Chân trang dùng hồ sơ thương hiệu và ngày sự kiện skill theo giờ Việt Nam. Giữ chuẩn nội dung v1.3. → Chạy check sau mỗi thay đổi. Dữ liệu bài và báo cáo không làm đổi ngày cập nhật skill.
@@ -53,8 +55,6 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 – `seo-query-notation` · Đã xong · Đã khôi phục dấu trừ truy vấn nhóm 18 theo dòng 72 GSC, khớp mã băm dữ liệu ban đầu. → Dùng nguyên văn truy vấn nguồn.
 
 – `marketing-markdown` · Đã xong · Bổ sung tổng quan bộ kỹ năng, chuẩn hóa danh sách tài liệu và bỏ ký tự xuống dòng cuối Markdown. → Dùng quy ước này cho tài liệu và bản xem tự sinh.
-
-– `marketing-preferences` · Đã xong · Thu hẹp Tab vào SKILL.md. Điều chỉnh nhỏ có căn cứ chờ tin kế tiếp; skill nhập ngoài cần xác nhận. Báo xung đột prompt cuối phản hồi. → Xét đề xuất tạm theo mã nếu có; nội dung theo prompt.
 
 ## Bàn giao theo việc đang mở
 

@@ -39,20 +39,18 @@ def scalar(value):
     return value
 
 
-def check_tags(value):
-    match = re.fullmatch(r"\[(.*)\](?:\s+#.*)?", value)
+def tag_item(row):
+    match = re.fullmatch(r"  - (\S.*)", row)
     if not match:
-        raise ValueError("tags phải là mảng trên 1 dòng")
-    rest = match[1].strip()
-    while rest:
-        item = re.match(r'''("(?:\\.|[^"\\])*"|'(?:[^']|'')*'|[^,'"\[\]]+)\s*(?:,|$)''', rest)
-        if not item:
-            raise ValueError("tags sai cú pháp")
-        raw = item[1].strip()
-        if raw.lower() in {"true", "false", "null", "~"} or re.fullmatch(r"[+-]?\d+(\.\d+)?", raw):
-            raise ValueError("tags cần chuỗi, hãy đặt trong dấu nháy")
-        scalar(raw)
-        rest = rest[item.end():].strip()
+        raise ValueError("mỗi thẻ cần hai khoảng trắng, dấu - và một khoảng trắng")
+    raw = match[1]
+    value = scalar(raw)
+    if not value.strip() or raw.startswith(("#", "- ", "? ")) or raw == "-":
+        raise ValueError("thẻ rỗng hoặc lồng danh sách")
+    if raw[0] not in "\"'" and (value.lower() in {"true", "false", "null", "~"}
+                               or re.fullmatch(r"[+-]?\d+(\.\d+)?", value)):
+        raise ValueError("giá trị thẻ phải là chuỗi")
+    return value
 
 
 def frontmatter(lines, issue, image):
@@ -69,7 +67,11 @@ def frontmatter(lines, issue, image):
     for n, row in enumerate(lines[1:end], 2):
         if not row.strip() or row.lstrip().startswith("#"):
             continue
-        if parent == "tags" and row.lstrip().startswith("- "):
+        if parent == "tags" and (row[0].isspace() or row.startswith("-")):
+            try:
+                fields["tags"].append(tag_item(row))
+            except ValueError as exc:
+                issue(n, f"tags: {exc}")
             continue
         match = re.fullmatch(r"( *)([\w-]+):(?:\s+(.*))?", row)
         if not match:
@@ -92,7 +94,11 @@ def frontmatter(lines, issue, image):
         fields[key] = ""
         try:
             if key == "tags":
-                check_tags(raw)
+                fields[key] = []
+                if raw:
+                    issue(n, "tags: dùng danh sách YAML nhiều dòng, không đặt thẻ cùng dòng với khóa")
+                elif n >= end or not lines[n].startswith("  - "):
+                    issue(n, "tags: cần ít nhất một dòng thẻ ngay dưới khóa")
                 continue
             if key == "metadata":
                 if raw not in ("", "{}"):

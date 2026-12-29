@@ -4,7 +4,7 @@ Ghi phạm vi, URL, lý do, phiên bản trước/sau, người duyệt và các
 
 – [ ] QA độc lập PASS, không còn cờ, ngoại lệ có người duyệt.
 
-– [ ] Build Astro thành công; đúng collection, kiểu dữ liệu, tags một dòng và ngày xuất bản cũ.
+– [ ] Build Astro thành công; đúng collection, kiểu dữ liệu, tags dạng danh sách YAML nhiều dòng, giữ giá trị và thứ tự và ngày xuất bản cũ.
 
 – [ ] Slug đã index không đổi, canonical nhavan.vn đúng, robots và sitemap nhất quán.
 

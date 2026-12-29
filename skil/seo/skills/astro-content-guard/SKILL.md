@@ -14,7 +14,7 @@ Nguồn ghi dưới đây là xuất xứ, không phải lệnh mở thêm repo.
 | H1 | Hero nhận `post.title`; kiểm DOM đúng một H1 trước khi thêm heading, thường bắt đầu thân bài bằng H2 | [ĐÃ XÁC MINH: ../nhavan.vn/src/components/article/single.astro:45] |
 | URL | Không đổi tên tệp, slug hay URL đã index. Đích `https://nhavan.vn/bai-viet/{slug}` không slash cuối. Ảnh mới dùng `https://nhavan.org` và đường dẫn có thật; gặp ảnh cũ host khác thì báo, không tự thay host. | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:5–7,61 và người dùng “media https://nhavan.org”] |
 | Ngày | Giữ `pubDatetime` gốc. JSON-LD lấy `post.updateDate` rồi fallback `pubDatetime`, sitemap lại đọc `updatedDate`; schema và normalize hiện không truyền ngày sửa. | [ĐÃ XÁC MINH: ../nhavan.vn/src/components/javascript/schema-article.astro:42,67 và ../nhavan.vn/src/pages/sitemap.xml.ts:15 và ../nhavan.vn/src/utils/blog.ts:52–81] |
-| Tags | Mảng YAML một dòng, ví dụ `tags: ["viet lach", "ky nang viet"]`; giữ từ vựng hiện có, không tự đổi tác giả hoặc chuyên mục | [ĐÃ XÁC MINH: người dùng “tags trên 1 dòng”] |
+| Tags | Đặt `tags:` trên dòng riêng. Mỗi thẻ bắt đầu bằng hai khoảng trắng, dấu `-` và một khoảng trắng. Giữ nguyên giá trị và thứ tự thẻ hiện có, không chuyển thành mảng một dòng. | [ĐÃ XÁC MINH: mẫu chủ biên và 1.223 bài trong /van ngày 29/12/2026] |
 
 Cổng ngày sửa: khi có thay đổi nội dung thực, ghi thời điểm thật có múi giờ trong phiếu bàn giao. Đề nghị PR riêng bổ sung `updateDate` tùy chọn kiểu ngày vào schema, type và normalize, đồng bộ sitemap, kiểm JSON-LD `dateModified` bằng ngày đó và không trước ngày đăng. Chưa hỗ trợ thì báo BLOCKED cho cập nhật ngày, không nhét `dateModified` vào YAML hoặc đổi ngày đăng để giả lập.
 

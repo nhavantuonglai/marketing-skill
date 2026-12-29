@@ -32,7 +32,7 @@ def now():
 
 def version():
     registry = (ROOT/'skil/brand/brand-registry.md').read_text('utf8')
-    versions = re.findall(r'seo-article-rules-v(\d+\.\d+)\.md', registry)
+    versions = re.findall(r'seo-article-rules-v(\d+\.\d+(?:\.\d+)?)\.md', registry)
     need(len(versions)==1, 'Registry phải trỏ tới đúng một bản được duyệt')
     v = versions[0]
     name = f'seo-article-rules-v{v}.md'

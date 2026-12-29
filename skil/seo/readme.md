@@ -24,4 +24,4 @@ Pha 4 phiên sạch. Đọc bài, khóa nhận định, sau đó đối chiếu 
 Đọc skil/seo/SKILL.md, Pha 6, Semrush MCP TẮT. So hai kỳ gửi kèm, kiểm log IndexNow và ghi baseline.
 ```
 
-Kiểm tra nhanh: `python skil/seo/scripts/cache_status.py`. Kiểm bài: `python skil/seo/scripts/validate_nhavan_md.py --mode refresh-existing --keyword "kỹ năng viết" "đường-dẫn-bài.md"`. Mã 0 không thay thế duyệt thủ công. Mẫu bài thật có tags nhiều dòng; quy định một dòng là yêu cầu mới cho bản biên tập.
+Kiểm tra nhanh: `python skil/seo/scripts/cache_status.py`. Kiểm bài: `python skil/seo/scripts/validate_nhavan_md.py --mode refresh-existing --keyword "kỹ năng viết" "đường-dẫn-bài.md"`. Mã 0 không thay thế duyệt thủ công. Đặt `tags:` trên dòng riêng. Mỗi thẻ bắt đầu bằng hai khoảng trắng, dấu `-` và một khoảng trắng. Giữ nguyên giá trị và thứ tự thẻ hiện có, không chuyển thành mảng một dòng.
