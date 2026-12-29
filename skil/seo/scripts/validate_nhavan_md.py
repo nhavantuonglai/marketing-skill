@@ -193,7 +193,8 @@ def prose(lines, start, image, issue):
 
 
 def inspect(path, args):
-    lines = unicodedata.normalize("NFC", path.read_text(encoding="utf-8-sig")).splitlines()
+    content = path.read_text(encoding="utf-8-sig")
+    lines = unicodedata.normalize("NFC", content).splitlines()
     counts, examples = Counter(), []
 
     def issue(n, message, warn=False):
@@ -201,6 +202,9 @@ def inspect(path, args):
         counts[level] += 1
         if len(examples) < 30:
             examples.append(f"  {level} L{n}: {message[:150]}")
+
+    if content.endswith(("\n", "\r", " ", "\t")):
+        issue(len(lines), "Không để khoảng trắng, CR hoặc LF sau ký tự cuối bài")
 
     def image(n, url):
         try:
@@ -224,6 +228,8 @@ def inspect(path, args):
     sections, body = [], []
     h2 = h3 = None
     for n, line in prose(lines, start, image, issue):
+        if re.fullmatch(r"\s*\|(?:\s*:?-{3,}:?\s*\|){2,}\s*", line):
+            continue
         if capitalize(line) != line:
             issue(n, "Viết hoa chữ đầu tiên sau dấu hai chấm")
         for finding in number_issues(line):
@@ -273,7 +279,8 @@ def inspect(path, args):
         line = re.sub(r"^\s*-\s+", "", line)
         if "..." in line:
             issue(n, "dùng … thay ...")
-        if "-" in line:
+        # Dấu nối trong tên riêng và nhan đề gốc không phải gạch ngang văn xuôi.
+        if "-" in re.sub(r"\b[A-ZÀ-Ỹ][^\W\d_]+(?:-[A-ZÀ-Ỹ][^\W\d_]+)+\b", "", line):
             issue(n, "kiểm tra - hoặc --, dùng – trong văn xuôi")
         if re.search(r'''[()"'“”‘’]''',line):
             issue(n, 'Không dùng ngoặc hoặc dấu nháy trong văn xuôi')

@@ -8,13 +8,19 @@ Semrush tắt. Dùng brief, tệp được giao, nguồn kiểm chứng công kh
 
 – `skil/seo/skills/nhavan-editorial-voice/SKILL.md`
 
-– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.4.md` (mẫu Astro ở mục 5)
+– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.6.md` (mẫu Astro ở mục 5)
 
 – `skil/seo/skills/astro-content-guard/SKILL.md`
 
 – `skil/brand/brand-registry.md`
 
 ## Pha 3 · Đánh giá trước khi biên tập
+
+Khi biên tập, sau đánh giá thầm và trước quyết định đổi từ khóa, kiểm tra bằng chứng Google. Nếu thiếu, quá 30 ngày, không rõ kỳ, sai thị trường, sai biến thể, chưa khớp ý định hoặc chưa đủ căn cứ để điều chỉnh, bắt buộc tra lại Planner trên Edge ngoài như khi nghiên cứu. Tiêu đề, slug, tag và bài gốc chỉ gợi ý cụm cần tra. Nếu chưa đăng nhập, gặp lỗi hoặc không có hàng tương ứng, ghi rõ truy vấn chưa xác minh, giữ từ khóa hiện có và tiếp tục phần biên tập độc lập với lựa chọn từ khóa. Không gán số của cụm gần nghĩa, không biến thiếu dữ liệu thành 0. Dùng `python skil/seo/scripts/open_keyword_planner.py`.
+
+Ghi trong dữ liệu hoặc hồ sơ phiên: Ngày lấy theo giờ Việt Nam, nguồn, thị trường, ngôn ngữ, mạng, kỳ đo, cụm đã nhập, biến thể Google trả về, số hoặc khoảng trung bình tháng đúng như hiển thị và quyết định theo từng bài. Phân biệt nhu cầu tìm kiếm trên Planner với hiệu suất trang trên Search Console. Chỉ mở Edge chưa phải bằng chứng đã tra.
+
+Tệp content Markdown và MDX khi tạo hoặc sửa phải kết thúc ngay tại ký tự cuối bài, không có khoảng trắng, tab, CR hay LF cuối tệp, kể cả một lần xuống dòng. Không sửa bản sao trong tracking, không đổi xuống dòng bên trong. Ghi bằng byte UTF-8 đã bỏ đuôi `data.rstrip(b" \t\r\n")`. Với phiên đang mở, chạy `python marketing.py session trim-eof MÃ --van VAN BÀI.md` cho đúng bài đã biên tập trước validator và trước khi tính SHA-256. Kiểm tra lại sau mọi công cụ ghi tệp. Validator, checkpoint và finish phải từ chối bản còn ký tự thừa.
 
 Bước đầu tiên khi biên tập là đánh giá thầm chất lượng nội dung ngay trên bản hiện hành trong `/van`. Đọc toàn bài, xác định nhu cầu độc giả, điểm mạnh, thiếu sót, độ chính xác, bố cục, giọng văn và hướng sửa. Không gửi báo cáo sơ bộ hoặc chờ duyệt bước này. Chỉ kiểm kê và đối chiếu lịch sử bài khi chủ biên yêu cầu. Sau đánh giá, sao lưu nguyên bản bằng `session start` trước khi sửa. Vẫn kiểm tra SHA, tự kiểm, ghi phiên và thực hiện QA độc lập ba bước.
 

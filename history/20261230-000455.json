@@ -1,0 +1,256 @@
+{
+  "session_id": "20261230-000455",
+  "started": "2026-12-30T00:04:55.947394+07:00",
+  "version": "1.3.5",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "cau-tu.md": {
+      "before": "a5dc8d1a5e3d20911a2454e4c8aa641a69166acc265a007baebe54aa06f3b855",
+      "state": "qa-required",
+      "summary": "EOF v1.3.5",
+      "reason": "No newline at end of file",
+      "checks": [
+        "byte diff: EOF only",
+        {}
+      ],
+      "sources": [],
+      "after": "a13b73df84afe1ac381621fd462cd223a0ee5e7127bc256dccc19c4164529cd2",
+      "delta": [
+        [
+          333,
+          1,
+          [
+            "image: https://nhavan.org/anh/bia/0001-0047.jpg"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:05:12.393685+07:00"
+    },
+    "doc-hieu-tho.md": {
+      "before": "8205960f69516df9c73a6934f18473d787f33bc139de579098c8b0e150fe434a",
+      "state": "qa-required",
+      "summary": "EOF v1.3.5",
+      "reason": "No newline at end of file",
+      "checks": [
+        "byte diff: EOF only",
+        {
+          "W": 1
+        }
+      ],
+      "sources": [],
+      "after": "8845b5c6a148b4de67ec99f095387f9b008e07aee70361a90034dab7561cdc9e",
+      "delta": [
+        [
+          528,
+          1,
+          [
+            "image: https://nhavan.org/anh/bia/0001-0057.jpg"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:05:12.393685+07:00"
+    },
+    "giong-dieu-tho.md": {
+      "before": "e6cc45f8f55890b205069943b6488a6f6b756720f756d9dbc6b5542537d71b17",
+      "state": "qa-required",
+      "summary": "EOF v1.3.5",
+      "reason": "No newline at end of file",
+      "checks": [
+        "byte diff: EOF only",
+        {}
+      ],
+      "sources": [],
+      "after": "03f205ba9d46fabccbb8b2eab725838ea850b3023fc14f6782ae621925f8f5db",
+      "delta": [
+        [
+          556,
+          1,
+          [
+            "image: https://nhavan.org/anh/bia/0001-0001.jpg"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:05:12.393685+07:00"
+    },
+    "hinh-anh-tho.md": {
+      "before": "0b37235f779ba331226548a185a7ab4e3eff89a09326e137293d30db1ca53c3b",
+      "state": "qa-required",
+      "summary": "EOF v1.3.5",
+      "reason": "No newline at end of file",
+      "checks": [
+        "byte diff: EOF only",
+        {}
+      ],
+      "sources": [],
+      "after": "510a16287c001e1d916887c2927c72ac8cfee180f215128e455022b594e10c08",
+      "delta": [
+        [
+          483,
+          1,
+          [
+            "image: https://nhavan.org/anh/bia/0001-0008.jpg"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:05:12.393685+07:00"
+    },
+    "nghi-luan-tho.md": {
+      "before": "895d594e75c63f914f482d0184d045aa8e392e50d5e1eef5c5bcb751ee916856",
+      "state": "qa-required",
+      "summary": "EOF v1.3.5",
+      "reason": "No newline at end of file",
+      "checks": [
+        "byte diff: EOF only",
+        {}
+      ],
+      "sources": [],
+      "after": "4354af2d31ebb4cd98088b86b6beec5471964436198e27972d18a04516a45b9a",
+      "delta": [
+        [
+          359,
+          1,
+          [
+            "image: https://nhavan.org/anh/bia/0001-0038.jpg"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:05:12.393685+07:00"
+    },
+    "nghi-luan-van-hoc.md": {
+      "before": "dabfba92635c661b2c19c34235bec233e17e324deb21b77ad8baa06cdcdaaa26",
+      "state": "qa-required",
+      "summary": "EOF v1.3.5",
+      "reason": "No newline at end of file",
+      "checks": [
+        "byte diff: EOF only",
+        {}
+      ],
+      "sources": [],
+      "after": "18439dd1acd758342dcc91427fd726a13b8b2dfe59957ba3bb70076a0316da11",
+      "delta": [
+        [
+          414,
+          1,
+          [
+            "image: https://nhavan.org/anh/van/viet-lach-041.jpg"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:05:12.393685+07:00"
+    },
+    "nhac-tinh-tho.md": {
+      "before": "8695e94df1e547fb8accd1d1458eaf21b7c42ff9dec1af7f264f7c0be80f77a6",
+      "state": "qa-required",
+      "summary": "EOF v1.3.5",
+      "reason": "No newline at end of file",
+      "checks": [
+        "byte diff: EOF only",
+        {}
+      ],
+      "sources": [],
+      "after": "6e8c4c9cc675f67b9eea05fa7ab2de5542572a0e20228c0f47842e3154499124",
+      "delta": [
+        [
+          458,
+          1,
+          [
+            "image: https://nhavan.org/anh/bia/0001-0036.jpg"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:05:12.393685+07:00"
+    },
+    "phan-tich-doan-tho.md": {
+      "before": "bd753a08855a0c83aa2666c73be3a9f37b6049c283604ec9523855cbf5f6ae76",
+      "state": "qa-required",
+      "summary": "EOF v1.3.5",
+      "reason": "No newline at end of file",
+      "checks": [
+        "byte diff: EOF only",
+        {}
+      ],
+      "sources": [],
+      "after": "f04af57bbf65d69947f1bdc2a5b2c8af0c7be6e8c104b620cbbdca7ddb6453a6",
+      "delta": [
+        [
+          509,
+          1,
+          [
+            "image: https://nhavan.org/anh/bia/0001-0066.jpg"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:05:12.393685+07:00"
+    },
+    "phan-tich-tho.md": {
+      "before": "b0abf909fdce9b567351f70a8d0ef6f8f736c9d60be9632e4008d82dcf8d5987",
+      "state": "qa-required",
+      "summary": "EOF v1.3.5",
+      "reason": "No newline at end of file",
+      "checks": [
+        "byte diff: EOF only",
+        {}
+      ],
+      "sources": [],
+      "after": "4c929fc40e2aea98631b7eac9a1831411720a93f461ddc37a23da08f47ca66a0",
+      "delta": [
+        [
+          523,
+          1,
+          [
+            "image: https://nhavan.org/anh/bia/0001-0067.jpg"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:05:12.393685+07:00"
+    },
+    "tho-tru-tinh.md": {
+      "before": "a4f0675c8b46f17f8638bd17f09a36b6fca24d46a9ca3caf9eac2b53f16db836",
+      "state": "qa-required",
+      "summary": "EOF v1.3.5",
+      "reason": "No newline at end of file",
+      "checks": [
+        "byte diff: EOF only",
+        {}
+      ],
+      "sources": [],
+      "after": "3addfc51b792b383de19575618844bce8dc49a86b66d6022222ef6cbb7eccdc3",
+      "delta": [
+        [
+          368,
+          1,
+          [
+            "image: https://nhavan.org/anh/bia/0001-0046.jpg"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:05:12.393685+07:00"
+    },
+    "tru-tinh.md": {
+      "before": "b7feab8b322428ec63344331571ee82297483f70e6e56188867bb812634ec65b",
+      "state": "qa-required",
+      "summary": "EOF v1.3.5",
+      "reason": "No newline at end of file",
+      "checks": [
+        "byte diff: EOF only",
+        {}
+      ],
+      "sources": [],
+      "after": "603131aec7cd44da1eb4e51f16d2d9cc11e612bae2f2f39b9dd519e2bbf622f9",
+      "delta": [
+        [
+          529,
+          1,
+          [
+            "image: https://nhavan.org/anh/bia/0001-0624.jpg"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:05:12.393685+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G01 – Chỉ bỏ CR và LF cuối 11 tệp đang có theo v1.3.5",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-30T00:05:12.393685+07:00"
+}

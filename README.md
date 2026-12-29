@@ -160,7 +160,17 @@ Bước đầu tiên khi biên tập là đánh giá thầm chất lượng nộ
 
 – B3: Ghi SHA-256 đầu vào và bản giao theo từng tệp. Trước khi áp dụng thay đổi được phép, so lại bản đích với đầu vào. Nếu lệch, dừng tệp đó và đối chiếu diff để giữ thay đổi mới. Khi được phép sửa gốc, sao lưu và kiểm tra bản sao ngoài website trước khi ghi. Kiểm tra diff, UTF-8, BOM, xuống dòng, YAML, ảnh, liên kết, Markdown kết xuất và mã băm sau ghi. Báo riêng phần chưa kiểm được. Không đưa bản sao riêng vào Git.
 
-– B4: Khi được phép thu thập dữ liệu Google, dùng Edge bên ngoài với phiên đã đăng nhập cho Search Console và Keyword Planner. Không lưu thông tin đăng nhập. Tách URL chính xác khỏi bộ lọc chứa slug và URL cũ. Đo theo cùng cặp truy vấn và URL, cùng bộ lọc, hai kỳ 28 ngày đủ dữ liệu. Mẫu nhỏ thì mở rộng kỳ hoặc hoãn kết luận. Không suy hiệu quả sau đăng từ dữ liệu trước đăng. Ghi thị trường, kỳ đo và biến thể từ khóa Planner. Không coi cạnh tranh quảng cáo là độ khó SEO hoặc dữ liệu thiếu là 0.
+Khi nghiên cứu từ khóa, bắt buộc mở Microsoft Edge bên ngoài ứng dụng bằng `python skil/seo/scripts/open_keyword_planner.py` hoặc mở trực tiếp `https://ads.google.com/aw/keywordplanner/home` trong Edge, kiểm tra đúng phiên đã đăng nhập và thực sự truy vấn Google Keyword Planner. Không thay bằng trình duyệt tích hợp, CSV cũ hay suy đoán từ bài gốc. Nếu đã mở đúng trang trong lượt nghiên cứu này, dùng tiếp tab đó. Không lưu thông tin đăng nhập hoặc dùng API trả phí.
+
+Khi biên tập, sau đánh giá thầm và trước quyết định đổi từ khóa, kiểm tra bằng chứng Google. Nếu thiếu, quá 30 ngày, không rõ kỳ, sai thị trường, sai biến thể, chưa khớp ý định hoặc chưa đủ căn cứ để điều chỉnh, bắt buộc tra lại Planner trên Edge ngoài như khi nghiên cứu. Tiêu đề, slug, tag và bài gốc chỉ gợi ý cụm cần tra. Nếu chưa đăng nhập, gặp lỗi hoặc không có hàng tương ứng, ghi rõ truy vấn chưa xác minh, giữ từ khóa hiện có và tiếp tục phần biên tập độc lập với lựa chọn từ khóa. Không gán số của cụm gần nghĩa, không biến thiếu dữ liệu thành 0.
+
+Ghi trong dữ liệu hoặc hồ sơ phiên: Ngày lấy theo giờ Việt Nam, nguồn, thị trường, ngôn ngữ, mạng, kỳ đo, cụm đã nhập, biến thể Google trả về, số hoặc khoảng trung bình tháng đúng như hiển thị và quyết định theo từng bài. Phân biệt nhu cầu tìm kiếm trên Planner với hiệu suất trang trên Search Console. Chỉ mở Edge chưa phải bằng chứng đã tra.
+
+Tệp content Markdown và MDX khi tạo hoặc sửa phải kết thúc ngay tại ký tự cuối bài, không có khoảng trắng, tab, CR hay LF cuối tệp, kể cả một lần xuống dòng. Không sửa bản sao trong tracking, không đổi xuống dòng bên trong. Ghi bằng byte UTF-8 đã bỏ đuôi `data.rstrip(b" \t\r\n")`. Với phiên đang mở, chạy `python marketing.py session trim-eof MÃ --van VAN BÀI.md` cho đúng bài đã biên tập trước validator và trước khi tính SHA-256. Kiểm tra lại sau mọi công cụ ghi tệp. Validator, checkpoint và finish phải từ chối bản còn ký tự thừa.
+
+Nếu quy chuẩn đổi giữa phiên, đối chiếu thay đổi và kiểm tra các SHA rồi chạy `python marketing.py session align MÃ --van VAN --comparison "Kết quả đối chiếu và phần phải kiểm lại"`. Giữ mã phiên và bản gốc. Kiểm và chốt lại toàn bộ bài theo chuẩn mới.
+
+– B4: Dùng Edge bên ngoài với phiên đã đăng nhập cho Search Console và Keyword Planner. Không lưu thông tin đăng nhập. Tách URL chính xác khỏi bộ lọc chứa slug và URL cũ. Đo theo cùng cặp truy vấn và URL, cùng bộ lọc, hai kỳ 28 ngày đủ dữ liệu. Mẫu nhỏ thì mở rộng kỳ hoặc hoãn kết luận. Không suy hiệu quả sau đăng từ dữ liệu trước đăng. Ghi thị trường, kỳ đo và biến thể từ khóa Planner. Không coi cạnh tranh quảng cáo là độ khó SEO hoặc dữ liệu thiếu là 0.
 
 – B5: Đếm riêng title gốc tối đa 46 và bản render tối đa 65 ký tự với hậu tố hiện tại. Chưa có HTML thì ghi ước tính. Không tự cắt. Description 150 – 160 ký tự.
 
@@ -245,6 +255,14 @@ python marketing.py check
 
 ## Lịch sử phiên bản
 
+### v1.3.6 – 30/12/2026 – markdown-table-check
+
+Sửa lỗi nhận dạng dòng phân cột Markdown trong validator để thực thi ngoại lệ cú pháp kỹ thuật.
+
+### v1.3.5 – 30/12/2026 – content-eof-google-planner
+
+Bỏ CR và LF cuối content trước khi xác minh. Bắt buộc truy vấn Google Keyword Planner qua Edge ngoài khi nghiên cứu hoặc thiếu căn cứ biên tập, ghi đúng số đo, không suy đoán.
+
 ### v1.3.4 – 29/12/2026 – Đánh giá thầm trước khi biên tập
 
 Bắt đầu từ bản hiện hành trong `/van`. Chỉ kiểm kê và đối chiếu lịch sử khi chủ biên yêu cầu. Giữ các bước bảo vệ bản gốc và QA.
@@ -291,4 +309,4 @@ Email liên hệ: nhavan.org@gmail.com.
 
 Bản quyền đã được bảo hộ. © 2013 Nhà văn Việt Nam (nhavan.vn).
 
-Cập nhật lần cuối: Ngày 29 tháng 12 năm 2026.
+Cập nhật lần cuối: Ngày 30 tháng 12 năm 2026.

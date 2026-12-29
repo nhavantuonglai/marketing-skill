@@ -191,14 +191,18 @@ def latest(name, ids):
 def main(argv):
     parser = argparse.ArgumentParser()
     commands=parser.add_subparsers(dest='cmd',required=True)
-    for cmd in ('start','finish','checkpoint','first','review','decide','resume'):
+    for cmd in ('start','finish','checkpoint','first','review','decide','resume','trim-eof','align'):
         p=commands.add_parser(cmd)
         if cmd!='resume':
             p.add_argument('--van',type=Path,required=True)
         if cmd in ('first','finish','checkpoint','decide'):
             p.add_argument('--input',type=Path,required=True)
-        if cmd in ('finish','checkpoint','review','decide'):
+        if cmd in ('finish','checkpoint','review','decide','trim-eof','align'):
             p.add_argument('sid')
+        if cmd=='trim-eof':
+            p.add_argument('names',nargs='+')
+        if cmd=='align':
+            p.add_argument('--comparison',required=True)
         if cmd=='start':
             p.add_argument('--task',required=True)
             p.add_argument('names',nargs='+')
@@ -254,6 +258,38 @@ def main(argv):
             need(raw==(T/sid/name).read_bytes()==source(van,name), 'Lệch bản gốc '+name)
         publish(doc,True)
         return
+    if a.cmd in ('align','trim-eof'):
+        doc=load(H/(a.sid+'.json'))
+        need(doc['kind']=='edit' and not doc.get('closed'),'Cần phiên biên tập đang mở')
+        names=doc['articles'] if a.cmd=='align' else dict.fromkeys(a.names)
+        for name in names:
+            need(name in doc['articles'],'Ngoài phiên: '+name)
+            item=doc['articles'][name]
+            need(sha((T/a.sid/name).read_bytes())==item['before'],'Sai bản sao '+name)
+            data=source(van,name)
+            if a.cmd=='align':
+                prior=doc.get('alignments',[{}])[-1].get('reviewed',{})
+                need(sha(data)==item.get('after',prior.get(name,item['before'])),'Cần kiểm tra thay đổi trước khi nâng chuẩn: '+name)
+            else:
+                need(doc['version']==version(),'Cần đối chiếu phiên bản')
+                clean=data.rstrip(b' \t\r\n')
+                need(clean,'Tệp rỗng '+name)
+                if clean!=data:
+                    need(source(van,name)==data,'Bài vừa thay đổi '+name)
+                    with (van/name).open('r+b') as out:
+                        out.truncate(len(clean))
+                need(source(van,name)==clean,'Sai nội dung '+name)
+                print(name,sha(clean))
+        if a.cmd=='align':
+            need(doc['version']!=version() and a.comparison.strip(),'Cần đối chiếu hai phiên bản khác nhau')
+            doc.setdefault('alignments',[]).append(dict(previous=doc['version'],current=version(),
+                at=t.isoformat(),comparison=a.comparison,reviewed={n:sha(source(van,n)) for n in names}))
+            doc['version']=version()
+            for item in doc['articles'].values():
+                item.pop('after',None)
+            doc['next']='Kiểm tra và chốt lại từng bài theo v'+version()
+            publish(doc)
+        return
     if a.cmd in ('finish','checkpoint'):
         path=H/(a.sid+'.json')
         doc=load(path)
@@ -263,6 +299,7 @@ def main(argv):
             item=doc['articles'][name]
             old=(T/a.sid/name).read_bytes()
             new=source(van,name)
+            need(new and new==new.rstrip(b' \t\r\n'),'Chạy session trim-eof rồi tính lại SHA: '+name)
             need(sha(old)==item['before'] and note['summary'] and note['reason'] and note['checks'] and isinstance(note['sources'],list),name)
             need(note['sha256']==sha(new),'Bản giao đã đổi '+name)
             item.update(summary=note['summary'],reason=note['reason'],checks=note['checks'],sources=note['sources'],
@@ -273,6 +310,7 @@ def main(argv):
             return
         for name,item in doc['articles'].items():
             need(item.get('after')==sha(source(van,name)), 'Chưa chốt hoặc tệp đã đổi '+name)
+            need(not source(van,name).endswith((b'\r',b'\n',b' ',b'\t')),'Thừa ký tự cuối '+name)
             need(item['before']==sha((T/a.sid/name).read_bytes()),'Sai bản sao '+name)
             item['state']='qa-required' if item['before']!=item['after'] else 'unchanged'
         doc.update(closed=t.isoformat(),next='QA độc lập các tệp đã sửa')

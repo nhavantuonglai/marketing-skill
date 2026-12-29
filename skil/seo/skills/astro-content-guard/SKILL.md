@@ -4,6 +4,8 @@ description: "Ánh xạ bài nhavan.vn vào collection van và kiểm tra kết 
 ---
 # Hợp đồng Astro đã khảo sát
 
+Tệp content Markdown và MDX khi tạo hoặc sửa phải kết thúc ngay tại ký tự cuối bài, không có khoảng trắng, tab, CR hay LF cuối tệp, kể cả một lần xuống dòng. Không sửa bản sao trong tracking, không đổi xuống dòng bên trong. Ghi bằng byte UTF-8 đã bỏ đuôi `data.rstrip(b" \t\r\n")`. Với phiên đang mở, chạy `python marketing.py session trim-eof MÃ --van VAN BÀI.md` cho đúng bài đã biên tập trước validator và trước khi tính SHA-256. Kiểm tra lại sau mọi công cụ ghi tệp. Validator, checkpoint và finish phải từ chối bản còn ký tự thừa.
+
 Nguồn ghi dưới đây là xuất xứ, không phải lệnh mở thêm repo. Dùng bản đồ này ở Pha 3; Pha 5 so với diff và HTML được giao. Khi có thay đổi schema, yêu cầu khảo sát lại.
 
 | Phạm vi | Ánh xạ | Bằng chứng |

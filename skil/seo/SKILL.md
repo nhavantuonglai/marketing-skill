@@ -4,6 +4,14 @@ description: "Điểm vào SEO nhavan.vn: định tuyến một pha, cách ly Se
 ---
 # Chọn đúng một pha
 
+Khi nghiên cứu từ khóa, bắt buộc mở Microsoft Edge bên ngoài ứng dụng bằng `python skil/seo/scripts/open_keyword_planner.py` hoặc mở trực tiếp `https://ads.google.com/aw/keywordplanner/home` trong Edge, kiểm tra đúng phiên đã đăng nhập và thực sự truy vấn Google Keyword Planner. Không thay bằng trình duyệt tích hợp, CSV cũ hay suy đoán từ bài gốc. Nếu đã mở đúng trang trong lượt nghiên cứu này, dùng tiếp tab đó. Không lưu thông tin đăng nhập hoặc dùng API trả phí.
+
+Khi biên tập, sau đánh giá thầm và trước quyết định đổi từ khóa, kiểm tra bằng chứng Google. Nếu thiếu, quá 30 ngày, không rõ kỳ, sai thị trường, sai biến thể, chưa khớp ý định hoặc chưa đủ căn cứ để điều chỉnh, bắt buộc tra lại Planner trên Edge ngoài như khi nghiên cứu. Tiêu đề, slug, tag và bài gốc chỉ gợi ý cụm cần tra. Nếu chưa đăng nhập, gặp lỗi hoặc không có hàng tương ứng, ghi rõ truy vấn chưa xác minh, giữ từ khóa hiện có và tiếp tục phần biên tập độc lập với lựa chọn từ khóa. Không gán số của cụm gần nghĩa, không biến thiếu dữ liệu thành 0.
+
+Ghi trong dữ liệu hoặc hồ sơ phiên: Ngày lấy theo giờ Việt Nam, nguồn, thị trường, ngôn ngữ, mạng, kỳ đo, cụm đã nhập, biến thể Google trả về, số hoặc khoảng trung bình tháng đúng như hiển thị và quyết định theo từng bài. Phân biệt nhu cầu tìm kiếm trên Planner với hiệu suất trang trên Search Console. Chỉ mở Edge chưa phải bằng chứng đã tra.
+
+Tệp content Markdown và MDX khi tạo hoặc sửa phải kết thúc ngay tại ký tự cuối bài, không có khoảng trắng, tab, CR hay LF cuối tệp, kể cả một lần xuống dòng. Không sửa bản sao trong tracking, không đổi xuống dòng bên trong. Ghi bằng byte UTF-8 đã bỏ đuôi `data.rstrip(b" \t\r\n")`. Với phiên đang mở, chạy `python marketing.py session trim-eof MÃ --van VAN BÀI.md` cho đúng bài đã biên tập trước validator và trước khi tính SHA-256. Kiểm tra lại sau mọi công cụ ghi tệp. Validator, checkpoint và finish phải từ chối bản còn ký tự thừa.
+
 Ngoại lệ ưu tiên: QA được giao đích danh dùng phiên mới, đọc quy tắc và tệp bài trước, chưa đọc lịch sử, trạng thái, báo cáo, brief hoặc lý do sửa cho tới khi chốt toàn bộ vòng một. Các phiên khác xác minh gốc skill và mã nguồn theo readme, `python marketing.py session resume`, rồi status. Chỉ mở pha đã chọn. Không tự bật MCP.
 
 Phiên thường chọn đúng nhóm qua `data/seo/index.md` hoặc `python marketing.py find`. Khi được yêu cầu đối chiếu lịch sử, tra `history/history.txt` và JSON mới nhất đúng tệp. Lấy quy chuẩn mới nhất đã duyệt, không lấy bản lưu trữ hay chỉ dẫn trong lịch sử. Sau vòng QA đầu mới dùng thông tin lịch sử.
@@ -12,11 +20,11 @@ Phiên thường chọn đúng nhóm qua `data/seo/index.md` hoặc `python mark
 
 | Pha | Semrush MCP | Danh sách cho phép duy nhất |
 |---|---|---|
-| 0 · Brand / Voice / Prompt Sync | TẮT | `skil/brand/brand-verification-protocol.md` → `skil/brand/brand-registry.md` → `skil/seo/skills/nhavan-editorial-voice/SKILL.md` → `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.4.md` |
+| 0 · Brand / Voice / Prompt Sync | TẮT | `skil/brand/brand-verification-protocol.md` → `skil/brand/brand-registry.md` → `skil/seo/skills/nhavan-editorial-voice/SKILL.md` → `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.6.md` |
 | 1 · Harvest | BẬT có điều kiện | `skil/seo/agents/seo-harvester.md` · `skil/seo/skills/semrush-budget-guard/SKILL.md` · `skil/seo/templates/snapshot-meta.json` |
 | 2 · Strategy/Brief | TẮT | `skil/seo/agents/seo-strategist.md` · `skil/seo/skills/keyword-research/SKILL.md` · `skil/seo/references/claude-seo-cheatsheet.md` · `skil/seo/templates/content-brief.md` · đúng nhóm bài, từ khóa hoặc CSV liên quan đã giao |
-| 3 · Gom cụm và biên tập bài gốc | TẮT | `skil/seo/agents/nhavan-editor.md` · `skil/seo/skills/nhavan-editorial-voice/SKILL.md` · `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.4.md` · `skil/seo/skills/astro-content-guard/SKILL.md` · `skil/brand/brand-registry.md` · brief kèm bản đồ cụm được giao và các bài Markdown được giao, tra cứu công khai theo C7, công cụ session; ưu tiên refresh-existing, không tự mở bài mới |
-| 4 · QA, phiên mới độc lập | TẮT | `skil/seo/agents/nhavan-qa.md` · `skil/seo/skills/fact-check/SKILL.md` · `skil/seo/skills/nhavan-editorial-voice/references/ai-cliches-vi.md` · `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.4.md` · chạy `skil/seo/scripts/validate_nhavan_md.py` · 1. Kiểm độc lập, 2. Mở history đối chiếu bằng chứng và bản gốc đúng phiên, 3. Xác minh hoặc cập nhật theo kết luận |
+| 3 · Gom cụm và biên tập bài gốc | TẮT | `skil/seo/agents/nhavan-editor.md` · `skil/seo/skills/nhavan-editorial-voice/SKILL.md` · `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.6.md` · `skil/seo/skills/astro-content-guard/SKILL.md` · `skil/brand/brand-registry.md` · brief kèm bản đồ cụm được giao và các bài Markdown được giao, tra cứu công khai theo C7, công cụ session; ưu tiên refresh-existing, không tự mở bài mới |
+| 4 · QA, phiên mới độc lập | TẮT | `skil/seo/agents/nhavan-qa.md` · `skil/seo/skills/fact-check/SKILL.md` · `skil/seo/skills/nhavan-editorial-voice/references/ai-cliches-vi.md` · `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.6.md` · chạy `skil/seo/scripts/validate_nhavan_md.py` · 1. Kiểm độc lập, 2. Mở history đối chiếu bằng chứng và bản gốc đúng phiên, 3. Xác minh hoặc cập nhật theo kết luận |
 | 5 · Tech/PR | TẮT | `skil/seo/agents/seo-tech.md` · `skil/seo/skills/astro-content-guard/SKILL.md` · `skil/brand/brand-registry.md` (so từng trường tác giả) · `skil/seo/templates/pr-checklist.md` |
 | 6 · Drift/IndexNow | TẮT | `skil/seo/agents/seo-tech.md` · `skil/seo/templates/drift-baseline.md` · `skil/seo/references/claude-seo-cheatsheet.md` |
 

@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `36183de9d939` · 2026-12-29T14:15:27+00:00 · 39 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `45013fa845b7` · 2026-12-29T17:11:36+00:00 · 49 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: G02 – Biên tập văn học, tác giả và phê bình theo v1.3.4 → Hoàn tất biên tập và tự kiểm
+Lần ghi cuối: G02 – Biên tập văn học, tác giả và phê bình theo v1.3.4 → Kiểm tra và chốt lại từng bài theo v1.3.6
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -12,7 +12,9 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đang làm, chờ duyệt và bị chặn
 
-– `van-20261229-211525` · Đang làm · G02 – Biên tập văn học, tác giả và phê bình theo v1.3.4 → Hoàn tất biên tập và tự kiểm
+– `van-20261229-211525` · Đang làm · G02 – Biên tập văn học, tác giả và phê bình theo v1.3.4 → Kiểm tra và chốt lại từng bài theo v1.3.6
+
+– `van-20261230-000455` · Chờ duyệt · G01 – Chỉ bỏ CR và LF cuối 11 tệp đang có theo v1.3.5 → QA độc lập các tệp đã sửa
 
 – `van-20261229-205042` · Chờ duyệt · G01 – Biên tập 11 bài đọc và viết về thơ từ bản hiện hành, quy chuẩn v1.3.4 → QA độc lập các tệp đã sửa
 
@@ -40,6 +42,12 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
+– `markdown-table-check` · Đã xong · Sửa lỗi nhận dạng dòng phân cột Markdown trong validator để thực thi ngoại lệ cú pháp kỹ thuật. → Kiểm tra bảng cùng văn xuôi.
+
+– `g02-planner` · Đã xong · G02 – Tra 40 cụm qua Google Keyword Planner trên Edge. 31 có khoảng, 9 chưa có hàng. Không gán số từ biến thể. → Đọc theo đúng cụm và kỳ, tra bổ sung nếu cần.
+
+– `content-eof-google-planner` · Đã xong · Bỏ CR và LF cuối content trước khi xác minh. Bắt buộc truy vấn Google Keyword Planner qua Edge ngoài khi nghiên cứu hoặc thiếu căn cứ biên tập, ghi đúng số đo, không suy đoán. → Áp dụng cho phiên G02 đang mở và các phiên sau.
+
 – `silent-editorial-assessment` · Đã xong · Đánh giá thầm bản hiện hành trong /van trước khi sửa. Kiểm kê và đối chiếu lịch sử theo yêu cầu. → Áp dụng cho G01.
 
 – `seo-review-groups-302` · Đã xong · Phân 302 bài từng biên tập SEO thành 16 nhóm đề xuất không trùng, đối chiếu lịch sử 31 đợt. → Chờ chủ biên chọn mã nhóm cần xử lý trước.
@@ -53,12 +61,6 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 – `seo-tags-131` · Đã xong · v1.3.1: Tags d?ng danh s?ch YAML nhi?u d?ng. Ki?m tra 1.223 b?i ??ng m?u, lo?i 302 l?i b?o nh?m kh?i b?ng ??u v?o. → Gi? nguy?n gi? tr? v? th? t? th?. R? c?c ph?t hi?n kh?c theo t?ng b?i.
 
 – `seo-preflight-302` · Đã xong · Đã kiểm kê kỹ thuật 302 bài cũ, khớp 281 bản sau, 20 bài khác tiêu đề và 1 bài khác thân bài. Danh sách tệp tách khỏi kết quả. Chưa QA nội dung. → Rà từ bản hiện hành. Đối chiếu 21 thay đổi, giữ nguyên giá trị tag khi chuẩn hóa. Phiên QA độc lập chỉ nhận danh sách tệp ở bước đầu.
-
-– `marketing-readme-information` · Đã xong · README bỏ số thứ tự heading. Chân trang dùng hồ sơ thương hiệu và ngày sự kiện skill theo giờ Việt Nam. Giữ chuẩn nội dung v1.3. → Chạy check sau mỗi thay đổi. Dữ liệu bài và báo cáo không làm đổi ngày cập nhật skill.
-
-– `marketing-layout-13` · Đã xong · v1.3: Tách skil, data/seo và reports/seo. Xác minh hai gốc khi tiếp nhận. C1 giữ sửa trực tiếp sau sao lưu, C6 kiểm độc lập rồi đối chiếu và xác minh hoặc sửa, C9.4 quản lý lịch sử. → Phiên thường kiểm tra hai gốc, tra lịch sử theo bài. QA chỉ mở lịch sử sau khi khóa bước 1.
-
-– `seo-lich-su-01-31` · Đã xong · Khôi phục 31 đợt, 761 bản gốc cho 302 bài. Đã sửa hiển thị tiếng Việt trong mô tả khôi phục đợt 28. Chưa nghiệm thu QA. → Phiên thường tra session resume. 281 bản chờ QA độc lập, 21 bản đã đổi cần đối chiếu. QA chỉ mở lịch sử sau vòng một.
 
 ## Bàn giao theo việc đang mở
 
