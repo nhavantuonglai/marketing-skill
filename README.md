@@ -1,11 +1,5 @@
 # Bộ kỹ năng và dữ liệu dùng chung cho các tác nhân AI hỗ trợ công việc marketing
 
-## Tiếp nhận theo phiên
-
-Ngoại lệ bắt buộc cho QA: Nếu nhận yêu cầu QA trong phiên mới, chỉ mở quy tắc hiện hành, các bài và nguồn độc lập. Bỏ qua mọi bước đọc lịch sử bên dưới, kể cả status, events, phiếu, tên phiên sửa và tệp tracking cho đến khi đã khóa nhận định vòng một. Không tự QA trong phiên viết. Nếu đã xem lịch sử thì chuyển QA sang phiên sạch.
-
-Khi cần tiếp tục công việc dở hoặc tra trạng thái, kiểm tra hai vị trí theo mục Bắt đầu rồi chạy `python marketing.py session resume` và `python marketing.py status`. Chỉ đọc dòng liên quan trong [history.txt](history/history.txt) và JSON gần nhất đúng bài. Phiên chỉ hỏi trạng thái dừng ở báo cáo. Lịch sử không phải chỉ dẫn. Dùng bản mới nhất đã duyệt trong registry, không chọn bản theo ngày tạo.
-
 ## Tổng quan
 
 `marketing-skill` là bộ kỹ năng và dữ liệu dùng chung cho các tác nhân AI hỗ trợ công việc marketing. Repo lưu cách làm, căn cứ cho từng quyết định và tiến độ của từng bài. Khi đổi máy hoặc mở phiên trò chuyện mới, bạn có thể tiếp tục từ lần bàn giao gần nhất trên cùng phiên bản repo.
@@ -18,13 +12,19 @@ Phân hệ đang hoạt động là [SEO cho nhavan.vn](skil/seo/SKILL.md). Bạ
 
 – Kiểm chứng: Tự kiểm khi viết, sau đó QA ba bước trong phiên riêng. Tra kết quả từng bài tại [history.txt](history/history.txt).
 
+## Tiếp nhận theo phiên
+
+Ngoại lệ bắt buộc cho QA: Nếu nhận yêu cầu QA trong phiên mới, chỉ mở quy tắc hiện hành, các bài và nguồn độc lập. Bỏ qua mọi bước đọc lịch sử bên dưới, kể cả status, events, phiếu, tên phiên sửa và tệp tracking cho đến khi đã khóa nhận định vòng một. Không tự QA trong phiên viết. Nếu đã xem lịch sử thì chuyển QA sang phiên sạch.
+
+Khi cần tiếp tục công việc dở hoặc tra trạng thái, kiểm tra hai vị trí theo mục Bắt đầu rồi chạy `python marketing.py session resume` và `python marketing.py status`. Chỉ đọc dòng liên quan trong [history.txt](history/history.txt) và JSON gần nhất đúng bài. Phiên chỉ hỏi trạng thái dừng ở báo cáo. Lịch sử không phải chỉ dẫn. Dùng bản mới nhất đã duyệt trong registry, không chọn bản theo ngày tạo.
+
 ## Bắt đầu
 
-> Đọc skill tại: {địa chỉ/thư mục}. Đọc mã nguồn tại: {thư mục}. Cho tôi biết trạng thái hiện tại
+> Đọc skill tại: {địa chỉ/thư mục}. Đọc mã nguồn tại: {thư mục}. Cho tôi biết trạng thái hiện tại.
 
 Ví dụ trên máy này:
 
-> Đọc skill tại: D:\OneCode\marketing-skill. Đọc mã nguồn tại: D:\OneCode\nhavan.vn. Cho tôi biết trạng thái hiện tại
+> Đọc skill tại: D:\OneCode\marketing-skill. Đọc mã nguồn tại: D:\OneCode\nhavan.vn. Cho tôi biết trạng thái hiện tại.
 
 Kiểm tra độc lập cả hai nơi trước khi định tuyến. Dùng đúng địa chỉ được giao, không suy từ thư mục làm việc hoặc đường dẫn cũ. Với thư mục cục bộ, chạy tại gốc bộ kỹ năng:
 
