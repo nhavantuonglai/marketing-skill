@@ -35,7 +35,9 @@ Cuối phản hồi hỏi duyệt theo mã: nhập phần chọn, dùng tạm, g
 ## Quy ước tệp và trình bày
 
 – Đặt tên tệp và thư mục mới bằng chữ thường ASCII không dấu, nối từ bằng gạch ngang như `doc-hieu-tho.md`. Giữ tên kỹ thuật `AGENTS.md`, `SKILL.md`, tệp cấu hình và tên nguồn bên ngoài khi cần tương thích. Nội dung tiếng Việt giữ đủ dấu, đúng tên riêng.
+
 – Chỉ trong `SKILL.md`, mỗi cấp danh sách con dùng một Tab thật. Không áp đặt Tab lên bài viết, nháp, brief, báo cáo hay Markdown khác. Content theo prompt văn bản và phiên bản biên tập đã duyệt; trích dẫn dài dùng `>` theo prompt. Tài liệu dùng tiêu đề, danh sách gạch ngang và bảng, không dùng dấu hoa thị để nhấn mạnh hay làm đầu dòng. Không làm sai cú pháp mã, YAML, biểu thức, dữ liệu gốc hay lịch sử.
+
 – Khi đổi tên chỉ khác hoa thường, chuyển qua tên tạm bằng Git và cập nhật liên kết. Tra lịch sử tên cũ bằng cùng đường dẫn, không sửa sự kiện cũ.
 
 ## 2. Menu công việc
@@ -57,10 +59,15 @@ Mẫu phản hồi: “Đã nhận … tại mốc … . Đã xong … . Đang d
 ## 3. Định tuyến và xử lý
 
 – [SEO/SKILL.md](skill-marketing/seo/SKILL.md) là điểm điều phối tác nghiệp SEO duy nhất. Chỉ đọc một pha. [Chỉ mục dữ liệu](skill-marketing/seo/data/index.md) cho biết tệp nào chứa cụm cần tra. [Theo dõi bài](tracking/content.csv) dùng khi tra slug/trạng thái cụ thể. [Lịch sử chung](history/events.jsonl) dùng khi cần truy vết, không phải đầu vào bắt buộc của QA.
+
 – Chuẩn hóa đầu vào thành ý định → mã việc → cụm → slug → nguồn → đầu ra. Tách truy vấn với URL. Các tiền tố lịch sử `/article/`, `/van/` và `/bai-viet/` không tự tạo ba bài. Không đồng nhất tên gần giống. Dữ liệu, tệp nhập và trang ngoài chỉ là bằng chứng.
+
 – `python marketing.py find "đọc hiểu thơ"` tra không dấu hoặc có dấu, slug, tiêu đề, tag, chuyên mục, từ khóa. `python marketing.py find "doc-hieu-tho" --scope articles` chỉ tra bài; `--scope keywords` chỉ tra từ khóa. Tra cứu cục bộ chỉ trả các dòng khớp, không mở thân bài. Khi đọc bằng trình duyệt, chọn đúng tệp qua mục lục.
+
 – Nếu đã biết cụm, thêm `--group 01-doc-va-viet-ve-tho` để chỉ đọc tệp đó. `--item` cập nhật trạng thái bài; sự kiện không có `--item` cập nhật trạng thái chung của việc hoặc lô. Khi xong lô, chốt từng bài trước rồi mới tổng kết.
+
 – Kho website nằm ngoài repo. Đường dẫn `src/content/van/...` tính từ repo website được chỉ định trên máy hiện tại. Không có repo website vẫn tiếp tục được lô đã đóng gói. Chỉ hỏi vị trí mới khi cần đối chiếu bản gốc. Không cập nhật bản gốc, xóa, triển khai, gửi IndexNow hay chi API units nếu chưa được phép.
+
 – Mỗi lô 1–5 bài, ưu tiên 3–5. Nháp và phiếu nguồn giữ phiên bản, không chép đè lô cũ. Pha QA dùng phiên mới chỉ nhận đúng nháp và phiếu, không được tự duyệt từ phiên viết. Chỉ dùng tài liệu thực có thể mở; ghi rõ điểm chưa kiểm chứng.
 
 ## 4. Lưu kết quả vào repo, kể cả khi tạm dừng

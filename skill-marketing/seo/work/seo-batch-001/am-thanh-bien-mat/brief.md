@@ -16,7 +16,9 @@ Căn cứ: kiểm kê và bản gốc 29/12/2026. GSC Web 28/08/2025–27/12/202
 Phạm vi: Bỏ sapo trùng, không đồng nhất các cộng đồng. Phân biệt lưu âm với truyền dạy; giữ phần dự án và tài liệu tham khảo để đối chiếu. Kiểm liên kết ky-uc-cong-dong sẵn có ở L424. Không đổi theo truy vấn lỗi thiết bị. Giữ dung lượng theo bài gốc, không kéo dài, độc giả đọc trên điện thoại có thể nghỉ theo đơn vị ý. Chỉ viết tắt thông dụng. Từ khóa chính `âm nhạc nghi lễ` ở title, mở bài và phần liên quan theo ngữ cảnh, không bắt buộc đạt sàn, trên 2% cần xem lại.
 
 – Title: Âm nhạc nghi lễ và ký ức về tiếng chiêng (40 ký tự, dự kiến 59 khi có hậu tố).
+
 – Description: Âm nhạc nghi lễ có ý nghĩa gì với người chơi và người nghe? Từ tiếng cồng chiêng, tìm hiểu cách cộng đồng truyền dạy và gìn giữ những thanh âm quen thuộc. (154 ký tự).
+
 – Dòng thân bài nguồn được đề nghị biên tập: 28, 30, 32, 34, 44, 46, 48, 132, 270, 272, 274, 276, 278, 280, 282, 284, 288, 290. Các chỉnh sửa này không cho phép sửa trực tiếp bài xuất bản.
 
 Phiếu nguồn: BLOCKED: cần ghi chép gốc và sự cho phép trích lời nhân vật, địa bàn, thống kê và danh mục tài liệu. Không dùng thư mục cuối bài làm bằng chứng tự động. L36–40,132–134,178,226 và 286 trở đi. Đối chiếu tệp gốc và ấn bản/tài liệu sơ cấp ở từng dòng có cờ. Kiểm tác giả, bối cảnh và giấy phép ảnh trước khi công bố. Không tự bổ sung thông tin còn thiếu.

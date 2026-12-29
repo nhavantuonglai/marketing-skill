@@ -11,25 +11,37 @@ Lần ghi cuối: Thu hẹp Tab vào SKILL.md. Điều chỉnh nhỏ có căn c�
 ## Đang làm, chờ duyệt và bị chặn
 
 – `seo-batch-001` · Chờ duyệt · Pha 3 đã giao 5 nháp từ bài gốc, 65 cờ; chưa QA. → A hoặc F: Pha 4 trong phiên mới, dùng index.md của lô.
+
 – `seo-batch-001` · tac-gia-tac-pham-nguoi-doc · Chờ duyệt · Nháp v1.1, 3 cờ. → QA độc lập.
+
 – `seo-batch-001` · am-thanh-bien-mat · Chờ duyệt · Nháp v1.1, 45 cờ. → QA độc lập.
+
 – `seo-batch-001` · tiep-nhan-van-hoc · Chờ duyệt · Nháp v1.1, 3 cờ. → QA độc lập.
+
 – `seo-batch-001` · nghi-luan-tho · Chờ duyệt · Nháp v1.1, 6 cờ. → QA độc lập.
+
 – `seo-batch-001` · doc-hieu-tho · Chờ duyệt · Nháp v1.1, 8 cờ. → QA độc lập.
+
 – `seo-sources` · Bị chặn · Thiếu ấn bản đối chiếu, tư liệu điền dã và nguồn thống kê. → Bổ sung chứng cứ trước khi duyệt xuất bản.
 
 ## Chưa làm hoặc tạm gác
 
 – `seo-semrush` · Tạm gác · Semrush hết API units. → Giữ MCP tắt, dùng dữ liệu Google.
+
 – `seo-tech` · Chưa làm · Pha 5–6 chưa triển khai. → Chờ QA, diff, HTML và mốc đo.
+
 – `seo-topic-review` · Chưa làm · 1.096 bài nhóm 08–10 còn chờ đánh giá mức phù hợp. → Chọn một nhóm và đọc theo lô nhỏ.
 
 ## Đã xong gần nhất
 
 – `marketing-preferences` · Đã xong · Thu hẹp Tab vào SKILL.md. Điều chỉnh nhỏ có căn cứ chờ tin kế tiếp; skill nhập ngoài cần xác nhận. Báo xung đột prompt cuối phản hồi. → Xét đề xuất tạm theo mã nếu có; nội dung theo prompt.
+
 – `seo-catalog` · Đã xong · Kiểm kê metadata 1.223 bài, tách 95 tệp tra cứu. → Chỉ mở nhóm liên quan.
+
 – `seo-google` · Đã xong · Google 29/12/2026: 22 nhóm, 757 truy vấn đã lọc và 507 từ khóa Planner. Semrush MCP tắt. → Cập nhật số liệu trước khi đánh giá hiệu suất mới.
+
 – `seo-skills` · Đã xong · SEO nhavan.vn: chốt v1.1, giữ bản nguồn, bổ sung nghiên cứu từ khóa và kiểm chứng; ưu tiên sửa bài gốc. → Chọn một pha qua SEO/SKILL.md.
+
 – `marketing-flow` · Đã xong · Đóng gói quy trình tiếp nhận, menu, tra cứu và nhật ký chung. → Dùng readme.md và status.md tại cùng phiên bản.
 
 ## Bàn giao theo việc đang mở

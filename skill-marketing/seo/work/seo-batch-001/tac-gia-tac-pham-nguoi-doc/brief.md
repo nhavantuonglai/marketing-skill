@@ -16,7 +16,9 @@ Căn cứ: kiểm kê và bản gốc 29/12/2026. GSC Web 28/08/2025–27/12/202
 Phạm vi: Giữ ví dụ Lão Hạc ở đầu và cuối. Dùng trật tự kể để làm rõ vai trò người đọc, bỏ đoạn kết lặp ý. Giữ liên kết tiep-nhan-van-hoc ở L214 và phân vai với bài chính. Giữ dung lượng theo bài gốc, không kéo dài, độc giả đọc trên điện thoại có thể nghỉ theo đơn vị ý. Chỉ viết tắt thông dụng. Từ khóa chính `tác giả, tác phẩm và người đọc` ở title, mở bài và phần liên quan theo ngữ cảnh, không bắt buộc đạt sàn, trên 2% cần xem lại.
 
 – Title: Tác giả, tác phẩm và người đọc qua Lão Hạc (42 ký tự, dự kiến 61 khi có hậu tố).
+
 – Description: Tác giả, tác phẩm và người đọc có quan hệ thế nào? Qua truyện Lão Hạc, thử nhìn lại cách kể của ông giáo và chi tiết khiến người đọc đổi ý về nhân vật. (151 ký tự).
+
 – Dòng thân bài nguồn được đề nghị biên tập: 22, 34, 36, 38, 180, 182, 490, 492, 494, 496, 498, 500, 502. Các chỉnh sửa này không cho phép sửa trực tiếp bài xuất bản.
 
 Phiếu nguồn: Đối chiếu ấn bản Lão Hạc và các nhận định lý luận. Nguồn L26–30,178–184,488–504. Đối chiếu tệp gốc và ấn bản/tài liệu sơ cấp ở từng dòng có cờ. Kiểm tác giả, bối cảnh và giấy phép ảnh trước khi công bố. Không tự bổ sung thông tin còn thiếu.
