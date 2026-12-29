@@ -152,7 +152,7 @@ Bước đầu tiên khi biên tập là đánh giá thầm chất lượng nộ
 
 ### Kiểm tra chung khi xử lý bài nhavan.vn
 
-Áp dụng phần tương ứng của B1–B5 tại bước điều phối và bàn giao. Các phép kiểm không cấp thêm quyền truy cập, sửa nguồn hoặc xuất bản. Không nạp tài liệu của pha khác.
+Áp dụng phần tương ứng của B1 – B5 tại bước điều phối và bàn giao. Các phép kiểm không cấp thêm quyền truy cập, sửa nguồn hoặc xuất bản. Không nạp tài liệu của pha khác.
 
 – B1: Lọc theo từng giá trị đầy đủ trong mảng `tags` của YAML, không tìm chuỗi con hay dùng `writing` thay tag. Để so khớp, chuẩn hóa Unicode, không phân biệt hoa thường, dấu tiếng Việt và khoảng trắng thừa, quy `đ` về `d`. Giữ nhãn gốc. Nếu nhiều nhãn khác nghĩa trùng khóa chuẩn hóa, trình lại để phân biệt. Lấy hợp theo slug, mỗi bài giao một lần và ghi đủ mọi nhóm khớp.
 
