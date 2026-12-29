@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `d87c7db82ae3` · 2026-12-29T13:49:06+00:00 · 35 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `36183de9d939` · 2026-12-29T14:15:27+00:00 · 39 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: Đánh giá thầm bản hiện hành trong /van trước khi sửa. Kiểm kê và đối chiếu lịch sử theo yêu cầu. → Áp dụng cho G01.
+Lần ghi cuối: G02 – Biên tập văn học, tác giả và phê bình theo v1.3.4 → Hoàn tất biên tập và tự kiểm
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -11,6 +11,10 @@ Lần ghi cuối: Đánh giá thầm bản hiện hành trong /van trước khi 
 Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp cũ chỉ để đối chiếu, không thay thế trạng thái bản hiện hành.
 
 ## Đang làm, chờ duyệt và bị chặn
+
+– `van-20261229-211525` · Đang làm · G02 – Biên tập văn học, tác giả và phê bình theo v1.3.4 → Hoàn tất biên tập và tự kiểm
+
+– `van-20261229-205042` · Chờ duyệt · G01 – Biên tập 11 bài đọc và viết về thơ từ bản hiện hành, quy chuẩn v1.3.4 → QA độc lập các tệp đã sửa
 
 – `seo-batch-001` · Chờ duyệt · Pha 3 đã giao 5 nháp từ bài gốc, 65 cờ; chưa QA. → A hoặc F: Pha 4 trong phiên mới, dùng index.md của lô.
 

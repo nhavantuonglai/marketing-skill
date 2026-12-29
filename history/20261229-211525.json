@@ -1,0 +1,191 @@
+{
+  "session_id": "20261229-211525",
+  "started": "2026-12-29T21:15:25.318732+07:00",
+  "version": "1.3.4",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "dut-gay-the-he.md": {
+      "before": "4c6804f2efb76c8a6f8fe7a59e9c31bd5f033ebcc1a55868218d62b99c887049",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "goc-nhin-cua-chua.md": {
+      "before": "148a9b214f14c1b74bdca5e28fcfb9847e2e5aa51b4366356c3a80d0b43a9152",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "hoi-nha-van.md": {
+      "before": "c22da27e7d1e7c9fdcd95aadd154148e2e37564e23a1c8c6ecf2d135e4b323ed",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "khai-niem-van-hoc.md": {
+      "before": "3b090eaf0a08a7ba7569279bfd0cc18aec314d732799b3599003227a70082100",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "khoa-hoc-vien-tuong.md": {
+      "before": "4dcc4e908eb9fa10ef5cb23def5e9bc3ee2777faf33585d3522b11653ed1c8a8",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "kinh-hoang-tuyet-dieu.md": {
+      "before": "39e82ee1718e1303b59513be5f1bccda22bec074b8a4dd32bd6ea16770cf7d62",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ky-uc-chekhov.md": {
+      "before": "cddacb126cce33aa920a4dcf31a9e34355d16532c9c69d60a4a676186ca95724",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "me-cung-thoi-gian.md": {
+      "before": "a00a45f325065dbcc9d319c915e37b9f9da3376481c760ae1412853d79b02f6b",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nguyen-thanh-long.md": {
+      "before": "829015447b872931d8c69854a3d1973bc55a975260dcde9798eee819701504c0",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nguyen-thi.md": {
+      "before": "06d0b0750cb1657cea79fe2ddd4143d3c07842153d20f538e649f4e697602ba9",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nha-van-noi-tieng.md": {
+      "before": "967b4cb32ca109c3ea6587b24fede94abb55346962aa75c50c0f0741c9e9fabb",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nha-van-thoi-xua.md": {
+      "before": "49184b2807a1c8f3b09ea41882972b230505d11fe453ee4ba328e39a2556f106",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nha-van-viet-nam.md": {
+      "before": "242a5a6f132d85b62e9b1ad090d4789d35cd0a5c7f77e65086ae470107d78842",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nhap-mon-kinh-dien.md": {
+      "before": "eed1574eedde20a8986c395e01fbf76ad3b9124f27f73bdcfe29c2b84b9cd13b",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "noi-sau-nguoi-anh.md": {
+      "before": "73cfcaf5615f447161b6925a5077bd862a639bafc39bfcfba021f05afe89abfa",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "quai-vat-chung-ta.md": {
+      "before": "d15f16453982a84091ccb53a4c2cce0e6b8776bde5652c16787fdb834c4cad3f",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "than-phan-dan-ong.md": {
+      "before": "3c0696d67490ff90137581be631626b437c98e85697981fd87c9d16f39b49cd2",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "than-phan-phu-nu.md": {
+      "before": "640dab11f40588b61d37cde6223b963371e985a72c698eda3e2448e452ecf016",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "tho-moi.md": {
+      "before": "96ab93434ee1cfec67f27172ea8872d8358c03376837134b94a354e4c88daec5",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "tu-dien-van-chuong.md": {
+      "before": "ba1011754aeff5ac92fdea945d8d96fde4fe552421fcd1b1986efa9acbe1806b",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "tu-luc-van-doan.md": {
+      "before": "3167675dca8a04f6b6f0aa6716d4b4d9ce6116e863fd9aa0d9adb2d3c90a1eff",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoc-can-dai.md": {
+      "before": "49364687712e423fab500ad585a3f47b73c95f421b0399d44df95b7f705066b0",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoc-co-dai.md": {
+      "before": "d692ffd35045edb139b46cc3b627fad7d2dd18285c3803949e4e5c899e10d2cf",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoc-hien-dai.md": {
+      "before": "4162f2a98b04ba714ada4321ef2f535531c6f8b5be85d93448e6e50caed34fc1",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoc-khang-chien.md": {
+      "before": "2f163c087f53ca7ba2c61efe4b202d05c3f4b600bd6c21fdc939810d24169697",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoc-lich-su.md": {
+      "before": "a9a4aedc19e3112686599c0de10cb7fbcb3114bc75c942b4aad08fbdacbb2036",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoc-nhan-hoc.md": {
+      "before": "47c5caf572efc3f68bb8c14418cb8f1da215d8c8a006599c36dfd3d5595c0f74",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoc-phan-chien.md": {
+      "before": "ef472fa6276f7740396d93504fa12ec6d4faeba71994125ecb71600d281cf19d",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoc-trung-dai.md": {
+      "before": "f2278666b065565b4271ff6cd7c4bda58776f9f91c59c192f4623cdd5f4e2904",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoc-van-hoa.md": {
+      "before": "4116222e5aa6219ccb1553dcfb4acb003a3f0cb95115c1fcb30125bd991962af",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-nhan-giai-pham.md": {
+      "before": "70fad11a78a9e56652610bb31b0dc00b85bd04e8bfca9da578845c8a36cf1e7d",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-su-triet-bat-phan.md": {
+      "before": "85b2d1c949bdf98fba1bef2bc46d0bc5e0e11bceee9f700675c115695b663717",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "vi-nghe-thuat.md": {
+      "before": "7cd752c5a41e50bb5028aee1b70785e6fdcea36d6cfc041177bd772f3d887121",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "vi-nhan-sinh.md": {
+      "before": "903e7f41c9b1f521690d9e6d68a175697f8e7d48fba74a21bcbd219868c5a003",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "xu-huong-van-hoc.md": {
+      "before": "08863a207d419a62093658599b15e28c82ad18f49c5593de118086c8ac3f053d",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "y-thuc-nu.md": {
+      "before": "e85c78e7d980d0546c999678e2d21dfa807a38dea4f1a5b706ec31ec67922ae4",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    }
+  },
+  "kind": "edit",
+  "task": "G02 – Biên tập văn học, tác giả và phê bình theo v1.3.4",
+  "next": "Hoàn tất biên tập và tự kiểm"
+}
