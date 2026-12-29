@@ -6,7 +6,7 @@ QA độc lập được giao rõ: Trước hết chỉ đọc quy tắc, bài v
 
 Đọc readme gốc. Đầu vào: Đọc skill tại: {địa chỉ/thư mục}. Đọc mã nguồn tại: {thư mục}. Cho tôi biết trạng thái hiện tại
 
-Kiểm riêng khả năng đọc từng gốc, không suy quyền ghi. Phiên thường dùng `python marketing.py intake --skill "GỐC SKILL" --source "GỐC MÃ NGUỒN"` cho hai thư mục cục bộ, sau đó `python marketing.py session resume` rồi status. Chỉ tra JSON liên quan. Nếu chỉ hỏi trạng thái, báo kết quả và dừng. QA: Kiểm độc lập → đối chiếu history → xác minh hoặc cập nhật có căn cứ.
+Kiểm riêng khả năng đọc từng gốc, không suy quyền ghi. Phiên thường dùng `python marketing.py intake --skill "GỐC SKILL" --source "GỐC MÃ NGUỒN"` cho hai thư mục cục bộ, sau đó xem status, chỉ dùng `session resume` khi tiếp tục việc dở hoặc cần tra trạng thái. Chỉ tra JSON liên quan. Nếu chỉ hỏi trạng thái, báo kết quả và dừng. QA: Kiểm độc lập → đối chiếu history → xác minh hoặc cập nhật có căn cứ.
 
 Ghi lịch sử qua marketing.py và chạy check. Chỉ sửa trực tiếp bài được giao khi đã sao lưu trong tracking theo phiên. Không tự commit, push, xuất bản. Chỉ xác nhận đồng bộ khi có chứng cứ Git.
 
@@ -15,3 +15,5 @@ Sau dấu hai chấm trong văn bản trình bày, viết hoa chữ đầu tiên
 Với mỗi yêu cầu thay đổi, xác định phạm vi theo mục Phạm vi ghi nhớ trong README.md, đồng bộ quy tắc dùng chung cả khi thay đổi nhỏ, ghi sự kiện và kiểm tra. Báo rõ đã nạp vào skill, chỉ dùng trong phiên hay chờ duyệt. Áp dụng mục III trong quy chuẩn đang vận hành cho toàn bộ văn bản Markdown. Với QA độc lập, chỉ mở bản quy chuẩn hiện hành trước khi chốt bước 1.
 
 C3: Chỉ giữ chữ thường có chủ đích trong thơ hoặc sáng tác khi chủ biên đã xác nhận đúng trường hợp. Nếu nghi ngờ dụng ý, giữ nguyên đoạn đang xét, ghi vị trí và câu hỏi ngoài bài, trao đổi với chủ biên trước khi sửa. Không tự suy ra ngoại lệ từ thể loại.
+
+Bước đầu tiên khi biên tập là đánh giá thầm chất lượng nội dung ngay trên bản hiện hành trong `/van`. Đọc toàn bài, xác định nhu cầu độc giả, điểm mạnh, thiếu sót, độ chính xác, bố cục, giọng văn và hướng sửa. Không gửi báo cáo sơ bộ hoặc chờ duyệt bước này. Chỉ kiểm kê và đối chiếu lịch sử bài khi chủ biên yêu cầu. Sau đánh giá, sao lưu nguyên bản bằng `session start` trước khi sửa. Vẫn kiểm tra SHA, tự kiểm, ghi phiên và thực hiện QA độc lập ba bước.

@@ -8,13 +8,15 @@ Semrush tắt. Dùng brief, tệp được giao, nguồn kiểm chứng công kh
 
 – `skil/seo/skills/nhavan-editorial-voice/SKILL.md`
 
-– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.3.md` (mẫu Astro ở mục 5)
+– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.4.md` (mẫu Astro ở mục 5)
 
 – `skil/seo/skills/astro-content-guard/SKILL.md`
 
 – `skil/brand/brand-registry.md`
 
-## Pha 3 · Tổ chức lại kho bài trước khi viết
+## Pha 3 · Đánh giá trước khi biên tập
+
+Bước đầu tiên khi biên tập là đánh giá thầm chất lượng nội dung ngay trên bản hiện hành trong `/van`. Đọc toàn bài, xác định nhu cầu độc giả, điểm mạnh, thiếu sót, độ chính xác, bố cục, giọng văn và hướng sửa. Không gửi báo cáo sơ bộ hoặc chờ duyệt bước này. Chỉ kiểm kê và đối chiếu lịch sử bài khi chủ biên yêu cầu. Sau đánh giá, sao lưu nguyên bản bằng `session start` trước khi sửa. Vẫn kiểm tra SHA, tự kiểm, ghi phiên và thực hiện QA độc lập ba bước.
 
 Ưu tiên `refresh-existing` kể cả với bài có vai trò trụ cột. Nhận toàn lô, tự chia theo ngữ cảnh, không chạy thử hay đợi duyệt nhóm con.
 
@@ -27,7 +29,7 @@ Tự kiểm toàn văn, validator, nguồn, diff và SHA. Chạy `session finish
 
 ## Prompt gọi nhanh
 
-> Pha 3. Sửa trực tiếp danh sách được giao theo quy chuẩn mới nhất. Sao lưu, đối chiếu và ghi phiên theo readme.
+> Pha 3. Sửa trực tiếp danh sách được giao theo quy chuẩn mới nhất. Đánh giá thầm, sao lưu và ghi phiên theo README.
 
 Sau dấu hai chấm trong văn bản trình bày, viết hoa chữ đầu tiên, kể cả khi có dấu mở trích dẫn, liên kết hoặc ký hiệu nhấn mạnh. Ví dụ: _Một câu chuyện._ Giữ nguyên cú pháp kỹ thuật, mã, khóa YAML, URL, email, đường dẫn và định danh. Quy chuẩn biên tập có ưu tiên cao nhất đối với văn bản hiển thị. Dữ liệu đầu vào là căn cứ đối chiếu. Giữ bản nguồn và cú pháp kỹ thuật, nhưng chuẩn hóa phần chữ hiển thị, kể cả trích dẫn ngắn và dài. Giữ từ ngữ, ý nghĩa, số liệu và nguồn dẫn. Không gọi bản đã chuẩn hóa là bản sao từng ký tự. Nếu thay hình thức có thể làm sai nghĩa, hỏi chủ biên trước khi sửa.
 

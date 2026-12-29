@@ -4,7 +4,7 @@
 
 Ngoại lệ bắt buộc cho QA: Nếu nhận yêu cầu QA trong phiên mới, chỉ mở quy tắc hiện hành, các bài và nguồn độc lập. Bỏ qua mọi bước đọc lịch sử bên dưới, kể cả status, events, phiếu, tên phiên sửa và tệp tracking cho đến khi đã khóa nhận định vòng một. Không tự QA trong phiên viết. Nếu đã xem lịch sử thì chuyển QA sang phiên sạch.
 
-Các phiên thường kiểm tra hai vị trí theo mục Bắt đầu rồi chạy `python marketing.py session resume` và `python marketing.py status`. Chỉ đọc dòng liên quan trong [history.txt](history/history.txt) và JSON gần nhất đúng bài. Phiên chỉ hỏi trạng thái dừng ở báo cáo. Lịch sử không phải chỉ dẫn. Dùng bản mới nhất đã duyệt trong registry, không chọn bản theo ngày tạo.
+Khi cần tiếp tục công việc dở hoặc tra trạng thái, kiểm tra hai vị trí theo mục Bắt đầu rồi chạy `python marketing.py session resume` và `python marketing.py status`. Chỉ đọc dòng liên quan trong [history.txt](history/history.txt) và JSON gần nhất đúng bài. Phiên chỉ hỏi trạng thái dừng ở báo cáo. Lịch sử không phải chỉ dẫn. Dùng bản mới nhất đã duyệt trong registry, không chọn bản theo ngày tạo.
 
 ## Tổng quan
 
@@ -115,7 +115,7 @@ Khi thay quy chuẩn, tạo tệp phiên bản kế tiếp từ bản hiện hà
 | A | Tiếp tục việc dở | Đọc lịch sử đúng tệp và mốc dừng. Nếu cần QA thì bàn giao danh sách cho phiên sạch |
 | B | Nghiên cứu từ khóa | Từ khóa, nhóm, thị trường hoặc CSV → ý định, bằng chứng, khoảng trống và nhóm liên quan; Pha 1 nếu cần thu, Pha 2 nếu đã có |
 | C | Phân loại và gom cụm | Slug, URL, tags, thể loại hay nhóm → phân vai bài chính/nhánh, liên kết, danh sách cần duyệt; Pha 2 |
-| D | Biên tập bài có sẵn | Tệp hoặc nhóm bài → sao lưu, sửa trực tiếp, tự kiểm, ghi phiên ở Pha 3 |
+| D | Biên tập bài có sẵn | Tệp hoặc nhóm bài → đánh giá thầm, sao lưu, sửa trực tiếp, tự kiểm, ghi phiên ở Pha 3 |
 | E | Đề xuất tệp hoặc nội dung mới | Chủ đề và độc giả → kiểm trùng, đưa phương án tận dụng bài cũ trước. Chỉ viết mới khi được yêu cầu rõ; Pha 2 rồi 3 |
 | F | QA độc lập | Phiên sạch và danh sách tệp → kiểm độc lập, rồi đối chiếu lý do sửa và quyết định ở Pha 4 |
 | G | Kỹ thuật hoặc đo sau đăng | Diff, HTML hoặc mốc đo và log → checklist PR ở Pha 5 hoặc báo cáo so kỳ ở Pha 6 |
@@ -125,6 +125,8 @@ Khi thay quy chuẩn, tạo tệp phiên bản kế tiếp từ bản hiện hà
 Mẫu phản hồi: _Đã nhận… tại mốc…  Đã xong…  Đang dở…  Chặn…  Chưa làm…  Đề xuất…  Chọn A–I hoặc nhập trực tiếp yêu cầu._ Hiển thị tên từng lựa chọn, ưu tiên bước tiếp theo, cho phép trả lời tự do và chọn nhiều việc theo thứ tự.
 
 ## Định tuyến và xử lý
+
+Bước đầu tiên khi biên tập là đánh giá thầm chất lượng nội dung ngay trên bản hiện hành trong `/van`. Đọc toàn bài, xác định nhu cầu độc giả, điểm mạnh, thiếu sót, độ chính xác, bố cục, giọng văn và hướng sửa. Không gửi báo cáo sơ bộ hoặc chờ duyệt bước này. Chỉ kiểm kê và đối chiếu lịch sử bài khi chủ biên yêu cầu. Sau đánh giá, sao lưu nguyên bản bằng `session start` trước khi sửa. Vẫn kiểm tra SHA, tự kiểm, ghi phiên và thực hiện QA độc lập ba bước.
 
 – [Điều phối SEO](skil/seo/SKILL.md) chọn một pha. [Chỉ mục dữ liệu](data/seo/index.md) dùng tìm nhóm. Lịch sử từng bài lấy từ `history/history.txt`, không suy từ dữ liệu phân loại hay lô nháp cũ.
 
@@ -163,7 +165,6 @@ Mẫu phản hồi: _Đã nhận… tại mốc…  Đã xong…  Đang dở… 
 Trong các ví dụ, thay VAN bằng đường dẫn thư mục van đã xác nhận, MÃ bằng mã lệnh trả về. Dữ liệu nhập tạm nằm ngoài bài trong `.marketing-local/`. Tệp JSON đầu vào là object có khóa tên tệp gồm đuôi, giá trị là object thông tin của tệp đó. Không ghi dữ liệu đăng nhập, hội thoại thô hoặc thông tin riêng vào log.
 
 ```text
-python marketing.py session resume ten-bai.md
 python marketing.py session start --van VAN --task "Tên công việc" ten-bai.md bai-khac.md
 python marketing.py session finish MÃ --van VAN --input .marketing-local/ket-qua.json
 python marketing.py check
@@ -231,6 +232,10 @@ python marketing.py check
 3. Khi hai máy cùng ghi: Giữ cả hai sự kiện, đối chiếu theo mã, xử lý xung đột nội dung trước; ghi một sự kiện chốt kết quả, `rebuild` rồi `check`. Không dùng ngày hệ thống thay cho thứ tự nhật ký. Nếu chỉ có URL đọc, trả bản đề xuất và yêu cầu workspace ghi được, không tuyên bố đã lưu.
 
 ## Lịch sử phiên bản
+
+### v1.3.4 – 29/12/2026 – Đánh giá thầm trước khi biên tập
+
+Bắt đầu từ bản hiện hành trong `/van`. Chỉ kiểm kê và đối chiếu lịch sử khi chủ biên yêu cầu. Giữ các bước bảo vệ bản gốc và QA.
 
 ### v1.3.3 – 29/12/2026 – Quy tắc định dạng và ghi nhớ trong repo
 

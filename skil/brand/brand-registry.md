@@ -6,7 +6,7 @@ Ngày 2026-12-29 • `locked/verified` theo từng trường đã duyệt A1–E
 |---|---|---|
 | A1 | Khóa tên đầy đủ/ngắn, phương châm, người sáng lập, định danh, năm, tiền thân, mô hình, sứ mệnh, lĩnh vực, độc giả, font như bên dưới | [ĐÃ XÁC MINH: Người dùng _A1: Duyệt toàn bộ._] |
 | B7 | Cho dùng nội bộ, giới thiệu công khai và Person đối với trường phù hợp đã xác minh. B3/B4 ưu tiên tuyệt đối. Không chuyển mọi dữ kiện thành thuộc tính schema, không gán mặc định cho mọi bài. | [ĐÃ XÁC MINH: Người dùng _B7: C_] |
-| E1 cập nhật | Bản vận hành mới nhất đã duyệt `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.3.md`. Bản trước chỉ lưu trữ. | [ĐÃ XÁC MINH: Chủ biên áp dụng mục III cho Markdown và yêu cầu ghi nhớ dùng chung trong repo.] |
+| E1 cập nhật | Bản vận hành mới nhất đã duyệt `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.4.md`. Bản trước chỉ lưu trữ. | [ĐÃ XÁC MINH: Chủ biên áp dụng mục III cho Markdown và yêu cầu ghi nhớ dùng chung trong repo.] |
 
 | Trường | Giá trị và phạm vi | Bằng chứng |
 |---|---|---|

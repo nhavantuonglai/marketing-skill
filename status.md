@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `a48103c61765` · 2026-12-29T13:41:05+00:00 · 34 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `d87c7db82ae3` · 2026-12-29T13:49:06+00:00 · 35 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: Phân 302 bài từng biên tập SEO thành 16 nhóm đề xuất không trùng, đối chiếu lịch sử 31 đợt. → Chờ chủ biên chọn mã nhóm cần xử lý trước.
+Lần ghi cuối: Đánh giá thầm bản hiện hành trong /van trước khi sửa. Kiểm kê và đối chiếu lịch sử theo yêu cầu. → Áp dụng cho G01.
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -36,6 +36,8 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
+– `silent-editorial-assessment` · Đã xong · Đánh giá thầm bản hiện hành trong /van trước khi sửa. Kiểm kê và đối chiếu lịch sử theo yêu cầu. → Áp dụng cho G01.
+
 – `seo-review-groups-302` · Đã xong · Phân 302 bài từng biên tập SEO thành 16 nhóm đề xuất không trùng, đối chiếu lịch sử 31 đợt. → Chờ chủ biên chọn mã nhóm cần xử lý trước.
 
 – `editorial-exceptions-133` · Đã xong · Làm rõ C3, hỏi trước khi sửa nếu nghi vấn. Chuẩn hóa hình thức trích dẫn theo quy chuẩn, giữ nguồn để đối chiếu. → Chờ chủ biên chọn nhóm bài cần rà soát.
@@ -53,8 +55,6 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 – `marketing-layout-13` · Đã xong · v1.3: Tách skil, data/seo và reports/seo. Xác minh hai gốc khi tiếp nhận. C1 giữ sửa trực tiếp sau sao lưu, C6 kiểm độc lập rồi đối chiếu và xác minh hoặc sửa, C9.4 quản lý lịch sử. → Phiên thường kiểm tra hai gốc, tra lịch sử theo bài. QA chỉ mở lịch sử sau khi khóa bước 1.
 
 – `seo-lich-su-01-31` · Đã xong · Khôi phục 31 đợt, 761 bản gốc cho 302 bài. Đã sửa hiển thị tiếng Việt trong mô tả khôi phục đợt 28. Chưa nghiệm thu QA. → Phiên thường tra session resume. 281 bản chờ QA độc lập, 21 bản đã đổi cần đối chiếu. QA chỉ mở lịch sử sau vòng một.
-
-– `seo-doi-chieu-31` · Đã xong · C1–C10 đã duyệt: v1.2 thay v1.1. Sửa trực tiếp toàn lô, sao lưu tracking theo phiên, lịch sử bài trong history. QA độc lập trước khi xem lịch sử. Chuẩn hóa meta, dấu câu và kiểm chứng ngoài bài. Giữ nguồn bất biến. → Phiên thường tra session resume. Phiên QA mới chốt vòng một trước khi mở lịch sử.
 
 ## Bàn giao theo việc đang mở
 
