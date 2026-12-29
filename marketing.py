@@ -13,8 +13,9 @@ import unicodedata
 from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parent
-SEO = 'skill-marketing/seo'
-DATA = SEO + '/data'
+SEO = 'skil/seo'
+DATA = 'data/seo'
+LOCAL_INPUTS = ('google search console','google keyword planner','briefs','snapshots')
 LOG = 'events.jsonl'
 VIEWS = {'status.md', DATA+'/content.csv', DATA + '/index.md','history/history.txt'}
 STATES = {'planned': 'Chưa làm', 'active': 'Đang làm', 'review': 'Chờ duyệt',
@@ -33,7 +34,8 @@ def require(ok, message):
 def managed(name):
     parts = Path(name).parts
     return (bool(parts) and name not in VIEWS and name != LOG
-            and parts[0] not in ('.git', '.seo-cache', '.marketing-local','tracking')
+            and not (parts[:2]==('data','seo') and len(parts)>2 and parts[2] in LOCAL_INPUTS)
+            and parts[0] not in ('.git', '.marketing-local','tracking')
             and not any(p in ('..', '__pycache__') or p.startswith('.env') for p in parts)
             and not name.endswith(('.pyc', '.pyo', '.tmp')))
 
@@ -56,8 +58,10 @@ def digest(name):
 
 def files():
     for root, dirs, names in os.walk(ROOT):
-        dirs[:] = sorted(d for d in dirs if d not in {'.git', '.seo-cache', '.marketing-local',
-                                                       '__pycache__', 'node_modules', '.venv'})
+        dirs[:] = sorted(d for d in dirs if d not in {'.git', '.marketing-local',
+                                                       '__pycache__', 'node_modules', '.venv'}
+                         and not (Path(root)==ROOT/DATA and d in LOCAL_INPUTS)
+                         and not (Path(root)==ROOT and d=='tracking'))
         for f in sorted(names):
             name = (Path(root) / f).relative_to(ROOT).as_posix()
             if managed(name):
@@ -135,6 +139,16 @@ def line(e):
     return f"– `{e['id']}`{items} · {STATES[e['state']]} · {e['summary']} → {e['next']}"
 
 
+def current_path(name):
+    for previous, current in [('skill-marketing/seo/reports/', 'reports/seo/'),
+                              ('skill-marketing/seo/data/', DATA+'/'),
+                              ('skill-marketing/_shared/', 'skil/brand/'),
+                              ('skill-marketing/', 'skil/')]:
+        if name.startswith(previous):
+            return current+name[len(previous):]
+    return name
+
+
 def presentation(text):
     for stem in ('README', 'STATUS', 'INDEX'):
         text = text.replace(stem+'.md', stem.lower()+'.md')
@@ -189,7 +203,7 @@ def render(rows):
                      'updated_at', 'next', 'evidence'])
     for slug, (name, r) in sorted(entries.items()):
         e = by_item.get(slug)
-        data = [e['state'], e['id'], e['event'], e['at'], e['next'], ' | '.join(e['files'])] if e else [
+        data = [e['state'], e['id'], e['event'], e['at'], e['next'], ' | '.join(map(current_path,e['files']))] if e else [
             'classified', '', '', '', 'Đọc bài trước khi xác nhận phân loại', '']
         writer.writerow([slug, name, r['role'], *data])
     idx = ['# SEO · Chọn đúng nhóm dữ liệu', '',
@@ -223,8 +237,8 @@ def render(rows):
     for e in recent:
         if e['state'] in ('done','hold'):
             continue
-        links = [f'[{Path(n).name}]({n})' for n,v in e['files'].items() if v and
-                 n.startswith(SEO+'/') and ('/work/' in n or '/reports/' in n) and (ROOT/presentation(n)).is_file()]
+        links = [f'[{Path(n).name}]({n})' for key,v in e['files'].items() for n in [current_path(key)]
+                 if v and n.startswith((SEO+'/work/','reports/')) and (ROOT/presentation(n)).is_file()]
         if links:
             status.append(f"– `{e['id']}` {' '.join(e['items'])}: " + ' · '.join(links))
     body = re.sub(r'\n+(?=– )', '\n\n', '\n'.join(status))
@@ -273,7 +287,7 @@ def find(args):
 
 def skill_target(name):
     name = local(name)
-    require(name.startswith('skill-marketing/') and name.endswith('/SKILL.md')
+    require(name.startswith('skil/') and name.endswith('/SKILL.md')
             and (ROOT/name).is_file(), 'Cần đường dẫn SKILL.md đang có trong repo.')
     return name
 
@@ -332,12 +346,48 @@ def resolution(a, rows):
     return event, (name,old,new)
 
 
+def intake(skill, source):
+    errors=[]
+    for label, folder in [('Skill',skill),('Mã nguồn',source)]:
+        try:
+            base=folder.expanduser().resolve(strict=True)
+            require(base.is_dir(),'Không phải thư mục')
+            if label=='Skill':
+                require(base==ROOT,'Hãy chạy marketing.py tại đúng gốc skill đã chỉ định')
+                for file in ('readme.md','AGENTS.md',SEO+'/SKILL.md',DATA+'/index.md'):
+                    require((base/file).read_text('utf8').strip(),'Tệp trống: '+file)
+                import sessions
+                print(f'{label}: đọc được {base} · v{sessions.version()}')
+            else:
+                van=base/'src/content/van'
+                if base.parts[-3:]==('src','content','van'):
+                    van,base=base,base.parents[2]
+                package=json.loads((base/'package.json').read_text('utf-8-sig'))
+                require(isinstance(package,dict),'package.json không hợp lệ')
+                require((base/'astro.config.mjs').read_text('utf8').strip(),'Thiếu cấu hình Astro')
+                config=(base/'src/config.yaml').read_text('utf-8-sig')
+                require(re.search(r'''(?m)^[ \t]+site:\s*["']?https://nhavan\.vn/?["']?\s*(?:#.*)?$''',config),'Chưa xác minh đúng website nhavan.vn')
+                require(van.is_dir(),'Thiếu src/content/van')
+                files=sorted(p for p in van.iterdir() if p.suffix in ('.md','.mdx') and p.is_file() and not p.is_symlink())
+                require(files,'Không tìm thấy bài Markdown')
+                with files[0].open(encoding='utf-8-sig') as stream:
+                    require(stream.readline().strip()=='---','Không nhận diện được khai báo bài')
+                print(f"{label}: đọc được {base} · {package.get('name','Astro')} · {van} · {len(files)} bài · đã mở {files[0].name}")
+        except (OSError,ValueError,RuntimeError) as exc:
+            errors.append(label)
+            print(f'{label}: không xác nhận được {folder}: {exc}')
+    require(not errors,'Cần kiểm tra: '+', '.join(errors))
+
+
 def main():
     if sys.argv[1:2]==['session']:
         import sessions
         return sessions.main(sys.argv[2:])
     parser = argparse.ArgumentParser(description='Tiếp nhận và ghi lịch sử marketing-skill ngoại tuyến.')
     sub = parser.add_subparsers(dest='cmd',required=True)
+    access=sub.add_parser('intake',help='Kiểm tra đọc hai gốc cục bộ, không mở lịch sử')
+    access.add_argument('--skill',type=Path,required=True)
+    access.add_argument('--source',type=Path,required=True)
     for command in ('status','check','changes','rebuild'):
         sub.add_parser(command)
     c = sub.add_parser('compare')
@@ -370,6 +420,8 @@ def main():
     for arg in ('file','removed','item'):
         r.add_argument('--'+arg,action='append',default=[])
     a = parser.parse_args()
+    if a.cmd=='intake':
+        return intake(a.skill,a.source)
     if a.cmd=='compare':
         return compare(a.target,a.incoming)
     if a.cmd == 'find':
@@ -388,7 +440,7 @@ def main():
         for e in rows:
             if ((not a.id or a.id==e['id']) and (not a.item or a.item in e['items'])
                     and (not a.kind or a.kind==e['kind']) and (not a.scope or a.scope==e.get('scope','legacy'))
-                    and (not a.file or any(a.file.replace('\\','/').lower()==n.lower() for n in e['files']))):
+                    and (not a.file or any(current_path(a.file.replace('\\','/')).lower()==current_path(n).lower() for n in e['files']))):
                 print(e['at'],e['event'],e.get('scope','legacy'),e.get('approval',''),line(e),', '.join(e['files']))
                 if 'proposal' in e:
                     print(json.dumps(e['proposal'],ensure_ascii=False))
@@ -431,7 +483,7 @@ def main():
             require(a.kind not in ('skill','draft','report') or names or removed,'Thiếu tệp bằng chứng')
             require(a.kind!='skill' or a.scope=='repo','Cần xác nhận phạm vi repo trước khi cập nhật skill.')
             require(a.scope!='repo' or (a.approval or '').strip(),'Thiếu xác nhận dùng chung --approval.')
-            require(a.kind!='qa' or a.state!='done' or any('/reports/' in n for n in names),'QA hoàn tất cần có tệp báo cáo')
+            require(a.kind!='qa' or a.state!='done' or any(n.startswith('reports/') for n in names),'QA hoàn tất cần có tệp báo cáo')
             entries,_ = catalog()
             for slug in a.item:
                 require(slug in entries, 'Slug chưa phân loại: '+slug)
@@ -440,8 +492,8 @@ def main():
             previous = {n:v for row in rows for n,v in row['files'].items()}
             for name,value in hashes.items():
                 rule = (Path(name).name in ('AGENTS.md','SKILL.md','readme.md') or
-                        name.startswith(('skill-marketing/_shared/', SEO+'/agents/', SEO+'/skills/')))
-                if rule and '/reports/' not in name and previous.get(name)!=value:
+                        name.startswith(('skil/brand/', SEO+'/agents/', SEO+'/skills/')))
+                if rule and not name.startswith('reports/') and previous.get(name)!=value:
                     require(a.kind=='skill','Thay đổi quy tắc cần --kind skill và xác nhận dùng chung: '+name)
             e = dict(event=uuid4().hex[:12],at=datetime.now(timezone.utc).isoformat(timespec='seconds'),
                      id=a.id,kind=a.kind,state=a.state,summary=a.summary,next=a.next,scope=a.scope,

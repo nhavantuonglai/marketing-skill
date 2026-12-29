@@ -1,5 +1,8 @@
 # Chỉ dữ liệu đã tuyển chọn trong kho chính được dùng để tiếp nối phiên.
-/.seo-cache/
+/data/seo/google search console/
+/data/seo/google keyword planner/
+/data/seo/briefs/
+/data/seo/snapshots/
 /.marketing-local/
 __pycache__/
 *.py[cod]

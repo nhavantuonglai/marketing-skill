@@ -31,13 +31,13 @@ def now():
 
 
 def version():
-    registry = (ROOT/'skill-marketing/_shared/brand-registry.md').read_text('utf8')
+    registry = (ROOT/'skil/brand/brand-registry.md').read_text('utf8')
     versions = re.findall(r'seo-article-rules-v(\d+\.\d+)\.md', registry)
     need(len(versions)==1, 'Registry phải trỏ tới đúng một bản được duyệt')
     v = versions[0]
     name = f'seo-article-rules-v{v}.md'
-    ref = ROOT/'skill-marketing/seo/skills/nhavan-editorial-voice/references'/name
-    need(ref.is_file() and name in (ROOT/'skill-marketing/seo/SKILL.md').read_text('utf8'), 'Lệch phiên bản điều phối')
+    ref = ROOT/'skil/seo/skills/nhavan-editorial-voice/references'/name
+    need(ref.is_file() and name in (ROOT/'skil/seo/SKILL.md').read_text('utf8'), 'Lệch phiên bản điều phối')
     return v
 
 
@@ -301,6 +301,7 @@ def main(argv):
                 print(load(H/(ids[-1]+'.json'))['articles'][name])
             continue
         note=notes[name]
+        need(isinstance(note.get('comparison'),str) and note['comparison'].strip(),'Thiếu đánh giá đối chiếu lịch sử: '+name)
         state=note['state']
         need(not unmatched or state=='blocked','Không thể nghiệm thu lệch phiên bản')
         need(state in ('qa-passed','revise','blocked') and note['decision'] and note['evidence'] and note['next'],name)

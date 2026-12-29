@@ -5,8 +5,11 @@
 *.json text eol=lf
 *.jsonc text eol=lf
 *.txt text eol=lf
-skill-marketing/seo/references/source-promt-seo.txt -text
-.seo-cache/** -text
+skil/seo/references/source-promt-seo.txt -text
+"data/seo/google search console/**" -text
+"data/seo/google keyword planner/**" -text
+"data/seo/briefs/**" -text
+"data/seo/snapshots/**" -text
 tracking/** -text
 .editorconfig text eol=lf
 .gitattributes text eol=lf

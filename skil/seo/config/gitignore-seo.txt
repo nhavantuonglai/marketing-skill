@@ -1,0 +1,7 @@
+# Dán vào .gitignore ở gốc trước khi lưu CSV, brief hoặc snapshot.
+/data/seo/google search console/
+/data/seo/google keyword planner/
+/data/seo/briefs/
+/data/seo/snapshots/
+__pycache__/
+*.py[cod]
