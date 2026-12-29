@@ -1,0 +1,8 @@
+# Chỉ dữ liệu đã tuyển chọn trong kho chính được dùng để tiếp nối phiên.
+/.seo-cache/
+/.marketing-local/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example

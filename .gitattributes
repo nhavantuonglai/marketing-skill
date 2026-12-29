@@ -1,0 +1,9 @@
+*.md text eol=lf
+*.py text eol=lf
+*.csv text eol=lf
+*.jsonl text eol=lf
+*.json text eol=lf
+*.jsonc text eol=lf
+*.txt text eol=lf
+skill-marketing/seo/references/source-promt-seo.txt -text
+.seo-cache/** -text

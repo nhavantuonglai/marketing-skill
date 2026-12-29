@@ -1,6 +1,6 @@
 # Một chu kỳ 5 giờ
 
-Từ gốc workspace, dùng `python` hoặc `python3` (3.9+). Chỉ cần thư viện chuẩn. Tạo lại `.seo-cache/gsc/`, `.seo-cache/snapshots/`, `.seo-cache/briefs/` nếu thiếu. Tự thêm mẫu `skill-marketing/seo/config/gitignore-seo.txt` vào quy tắc bỏ qua Git trước khi lưu dữ liệu thật. Xuất CSV GSC và Keyword Planner vào gsc, phân biệt tên và kỳ. Mẫu cấu hình chỉ để xem, mặc định tắt.
+Điểm vào: [quy trình gốc](../../README.md) và [trạng thái gần nhất](../../STATUS.md). Từ gốc workspace, dùng `python` hoặc `python3` (3.9+). Dữ liệu dùng chung trong [data](data/INDEX.md), hồ sơ lô ở [work](work/seo-batch-001/INDEX.md), kết quả ở `skill-marketing/seo/reports/`. Cache chỉ dành cho nguồn cục bộ. Khi cần, tạo `.seo-cache/gsc/` và `.seo-cache/snapshots/` để nhập dữ liệu mới. Không lưu lịch sử trong cache. Mẫu cấu hình chỉ để xem, mặc định tắt.
 
 | Phút | Phiên và sản phẩm |
 |---|---|

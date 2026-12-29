@@ -1,6 +1,6 @@
 # Hợp đồng phân hệ
 
-Mọi đường dẫn tính từ gốc workspace. Mỗi phân hệ dùng kebab-case, có AGENTS.md (giới hạn), README.md (cách dùng), SKILL.md (điểm vào duy nhất). Không đồng bộ, cài ngầm hay tự nạp đệ quy. Hồ sơ vai trò là chỉ dẫn đọc trực tiếp, không tự khởi chạy tác nhân.
+Đọc `README.md` và `STATUS.md` ở gốc để tiếp nhận và bàn giao. Mọi đường dẫn tính từ gốc workspace. Mỗi phân hệ dùng kebab-case, có AGENTS.md (giới hạn), README.md (cách dùng), SKILL.md (điểm vào tác nghiệp). Không đồng bộ, cài ngầm hay tự nạp đệ quy. Hồ sơ vai trò là chỉ dẫn đọc trực tiếp, không tự khởi chạy tác nhân. Mọi phân hệ dùng chung `history/events.jsonl` qua `marketing.py`, không lập lịch sử riêng theo máy.
 
 | Ý định | Điểm vào |
 |---|---|

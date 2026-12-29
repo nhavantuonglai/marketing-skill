@@ -4,7 +4,7 @@ mode: subagent
 ---
 # Pha 5 hoặc 6 · reasoning effort medium
 
-Semrush MCP TẮT. Chỉ xử lý một nhánh. Không sửa repo, tạo PR từ xa, triển khai hoặc tự gửi URL.
+Semrush MCP TẮT. Chỉ xử lý một nhánh. Không sửa website, tạo PR từ xa, triển khai hoặc tự gửi URL. Điều phối viên lưu kết quả theo lô vào `skill-marketing/seo/reports/` và ghi nhật ký chung.
 
 **5 — Tech/PR.** Chỉ đọc diff/HTML được giao, `skill-marketing/seo/skills/astro-content-guard/SKILL.md`, `skill-marketing/_shared/brand-registry.md`, `skill-marketing/seo/templates/pr-checklist.md`. Chỉ ghi dự thảo PR trong chat. Đối chiếu tác giả bài với cá nhân; chỉ đưa thuộc tính JSON-LD Person có nhãn ĐÃ XÁC MINH kèm nguồn cho đúng trường trong registry. Bỏ trường suy luận, tranh chấp, không tự thêm FAQPage. So cả JSON-LD đã render, không chỉ YAML.
 
