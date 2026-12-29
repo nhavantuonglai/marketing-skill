@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `f41490c351b8` · 2026-12-29T12:56:14+00:00 · 27 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `6387ee75d047` · 2026-12-29T13:02:51+00:00 · 29 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: v1.3: tách skil, data/seo và reports/seo. Xác minh hai gốc khi tiếp nhận. C1 giữ sửa trực tiếp sau sao lưu, C6 kiểm độc lập rồi đối chiếu và xác minh hoặc sửa, C9.4 quản lý lịch sử. → Phiên thường kiểm tra hai gốc, tra lịch sử theo bài. QA chỉ mở lịch sử sau khi khóa bước 1.
+Lần ghi cuối: Đã kiểm kê kỹ thuật 302 bài cũ, khớp 281 bản sau, 20 bài khác tiêu đề và 1 bài khác thân bài. Danh sách tệp tách khỏi kết quả. Chưa QA nội dung. → Rà từ bản hiện hành. Đối chiếu 21 thay đổi, giữ nguyên giá trị tag khi chuẩn hóa. Phiên QA độc lập chỉ nhận danh sách tệp ở bước đầu.
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -36,6 +36,10 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
+– `seo-preflight-302` · Đã xong · Đã kiểm kê kỹ thuật 302 bài cũ, khớp 281 bản sau, 20 bài khác tiêu đề và 1 bài khác thân bài. Danh sách tệp tách khỏi kết quả. Chưa QA nội dung. → Rà từ bản hiện hành. Đối chiếu 21 thay đổi, giữ nguyên giá trị tag khi chuẩn hóa. Phiên QA độc lập chỉ nhận danh sách tệp ở bước đầu.
+
+– `marketing-readme-information` · Đã xong · README bỏ số thứ tự heading. Chân trang dùng hồ sơ thương hiệu và ngày sự kiện skill theo giờ Việt Nam. Giữ chuẩn nội dung v1.3. → Chạy check sau mỗi thay đổi. Dữ liệu bài và báo cáo không làm đổi ngày cập nhật skill.
+
 – `marketing-layout-13` · Đã xong · v1.3: tách skil, data/seo và reports/seo. Xác minh hai gốc khi tiếp nhận. C1 giữ sửa trực tiếp sau sao lưu, C6 kiểm độc lập rồi đối chiếu và xác minh hoặc sửa, C9.4 quản lý lịch sử. → Phiên thường kiểm tra hai gốc, tra lịch sử theo bài. QA chỉ mở lịch sử sau khi khóa bước 1.
 
 – `seo-lich-su-01-31` · Đã xong · Khôi phục 31 đợt, 761 bản gốc cho 302 bài. Đã sửa hiển thị tiếng Việt trong mô tả khôi phục đợt 28. Chưa nghiệm thu QA. → Phiên thường tra session resume. 281 bản chờ QA độc lập, 21 bản đã đổi cần đối chiếu. QA chỉ mở lịch sử sau vòng một.
@@ -51,10 +55,6 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 – `marketing-markdown` · Đã xong · Bổ sung tổng quan bộ kỹ năng, chuẩn hóa danh sách tài liệu và bỏ ký tự xuống dòng cuối Markdown. → Dùng quy ước này cho tài liệu và bản xem tự sinh.
 
 – `marketing-preferences` · Đã xong · Thu hẹp Tab vào SKILL.md. Điều chỉnh nhỏ có căn cứ chờ tin kế tiếp; skill nhập ngoài cần xác nhận. Báo xung đột prompt cuối phản hồi. → Xét đề xuất tạm theo mã nếu có; nội dung theo prompt.
-
-– `seo-catalog` · Đã xong · Kiểm kê metadata 1.223 bài, tách 95 tệp tra cứu. → Chỉ mở nhóm liên quan.
-
-– `seo-google` · Đã xong · Google 29/12/2026: 22 nhóm, 757 truy vấn đã lọc và 507 từ khóa Planner. Semrush MCP tắt. → Cập nhật số liệu trước khi đánh giá hiệu suất mới.
 
 ## Bàn giao theo việc đang mở
 

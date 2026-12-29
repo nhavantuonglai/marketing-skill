@@ -15,6 +15,8 @@ Ngày 2026-12-29 • `locked/verified` theo từng trường đã duyệt A1–E
 | Phương châm | Văn hay trong hiện tại, chữ tốt ở tương lai | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:4 và ../nhavan.vn/src/pages/thong-tin.md:32] |
 | Mô hình | Thư viện nghiên cứu cá nhân, lưu trữ văn hóa và đào tạo viết độc lập; không trực thuộc Hội Nhà văn Việt Nam | [ĐÃ XÁC MINH: ../nhavan.vn/src/pages/thong-tin.md:34] |
 | Khởi nguồn | 2013, Văn học Sư phạm, Trường Đại học Sư phạm – Đại học Huế | [ĐÃ XÁC MINH: ../nhavan.vn/src/pages/thong-tin.md:28] |
+| Năm bản quyền README | 2013 | [ĐÃ XÁC MINH: chủ biên yêu cầu ghi © 2013 ở cuối README] |
+| Thông báo bản quyền README | Bản quyền đã được bảo hộ. | [ĐÃ XÁC MINH: nội dung chủ biên cung cấp cho README, không phải xác nhận pháp lý độc lập] |
 | Sứ mệnh | Nghiên cứu văn hóa bản địa, đào tạo văn học và nâng cao kỹ năng viết lách | [ĐÃ XÁC MINH: ../nhavan.vn/src/pages/thong-tin.md:6] |
 | Độc giả được nhắc tới | Học sinh, sinh viên, giới trí thức và người yêu viết; không phải số liệu nhân khẩu học | [ĐÃ XÁC MINH: ../nhavan.vn/src/pages/thong-tin.md:10 và https://nhavan.vn/] |
 | Nội dung | Văn học, kỹ năng viết lách, văn hóa đọc | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:3] |

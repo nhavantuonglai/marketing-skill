@@ -1,7 +1,8 @@
 import argparse
 import csv
 import difflib
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from urllib.parse import urlsplit
 import hashlib
 import io
 import json
@@ -153,6 +154,35 @@ def presentation(text):
     for stem in ('README', 'STATUS', 'INDEX'):
         text = text.replace(stem+'.md', stem.lower()+'.md')
     return text.replace('**', '')
+
+
+def readme_information(rows):
+    registry = (ROOT/'skil/brand/brand-registry.md').read_text('utf8')
+    def field(label):
+        values = [line.split('|')[2].strip() for line in registry.splitlines()
+                  if line.startswith('| '+label+' |') and '[ĐÃ XÁC MINH:' in line]
+        require(len(values)==1 and values[0], 'Thiếu hoặc trùng trường đã duyệt: '+label)
+        return values[0]
+    host = urlsplit(field('Canonical').split(',')[0]).hostname
+    year = field('Năm bản quyền README')
+    require(host and re.fullmatch(r'\d{4}',year),'Sai tên miền hoặc năm bản quyền')
+    event = next((e for e in reversed(rows) if e['kind']=='skill'),None)
+    require(event,'Thiếu sự kiện cập nhật skill')
+    date = datetime.fromisoformat(event['at']).astimezone(timezone(timedelta(hours=7)))
+    return '\n\n'.join(['### Thông tin',
+        f"Vận hành và quản lý bởi: {field('Tên đầy đủ')} ({host}).",
+        f"Email liên hệ: {field('Email')}.",
+        f"{field('Thông báo bản quyền README')} © {year} {field('Tên ngắn')} ({host}).",
+        f"Cập nhật lần cuối: ngày {date:%d} tháng {date:%m} năm {date:%Y}."])
+
+
+def synced_readme(text, rows):
+    marker = '\n### Thông tin'
+    require(text.count(marker)==1,'README cần đúng một mục Thông tin cuối tệp')
+    body, tail = text.split(marker)
+    require(not re.search(r'(?m)^#{1,6} ',tail),'Mục Thông tin phải ở cuối README')
+    require(not re.search(r'(?m)^#{1,6} +\d+[.)] +',body),'Bỏ số thứ tự ở heading README')
+    return body.rstrip()+'\n\n'+readme_information(rows)
 
 
 def check_style():
@@ -454,6 +484,8 @@ def main():
         stale = [p for p,s in views.items() if not (ROOT/p).is_file() or (ROOT/p).read_text(encoding='utf-8')!=s]
         require(not stale,'Bản xem cần rebuild: '+', '.join(stale))
         require(not diffs,'Ghi nhận các thay đổi bằng record trước khi bàn giao.')
+        text=(ROOT/'readme.md').read_text('utf8')
+        require(text==synced_readme(text,rows),'Thông tin cuối README chưa đồng bộ')
         check_style()
         import sessions
         sessions.check(rows)
@@ -503,17 +535,33 @@ def main():
         if a.cmd!='rebuild':
             e['at']=datetime.now(timezone.utc).isoformat(timespec='seconds')
             rows.append(e)
+        update = None
+        if a.cmd!='rebuild' and e['kind']=='skill':
+            original=(ROOT/'readme.md').read_bytes()
+            text=original.decode('utf8').replace('\r\n','\n')
+            expected=synced_readme(text,rows)
+            if expected!=text:
+                previous_files={k:v for row in rows[:-1] for k,v in row['files'].items()}
+                for path in ('readme.md','skil/brand/brand-registry.md'):
+                    require(e['files'].get(path,previous_files.get(path))==digest(path),
+                            'Còn thay đổi chưa ghi, cần thêm --file '+path)
+                update=expected
+                e['files']['readme.md']=hashlib.sha256(expected.encode('utf8')).hexdigest()
         views = render(rows)
         if a.cmd!='rebuild':
             old = (ROOT/LOG).read_text(encoding='utf8') if rows[:-1] else ''
             if old and not old.endswith('\n'):
                 old += '\n'
             try:
+                if update is not None:
+                    replace('readme.md',update)
                 if edit:
                     replace(edit[0],edit[2])
                     check_style()
                 replace(LOG,old+json.dumps(e,ensure_ascii=False)+'\n')
             except Exception:
+                if update is not None:
+                    (ROOT/'readme.md').write_bytes(original)
                 if edit:
                     (ROOT/edit[0]).write_bytes(edit[1])
                 raise

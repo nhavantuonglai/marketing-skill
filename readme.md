@@ -1,8 +1,8 @@
-# marketing-skill
+# Bộ kỹ năng và dữ liệu dùng chung cho các tác nhân AI hỗ trợ công việc marketing
 
 ## Tiếp nhận theo phiên
 
-Ngoại lệ bắt buộc cho QA: nếu nhận yêu cầu QA trong phiên mới, chỉ mở quy tắc hiện hành, các bài và nguồn độc lập. Bỏ qua mọi bước đọc lịch sử bên dưới, kể cả status, events, phiếu, tên phiên sửa và tệp tracking cho đến khi đã khóa nhận định vòng một. Không tự QA trong phiên viết. Nếu đã xem lịch sử thì chuyển QA sang phiên sạch.
+Ngoại lệ bắt buộc cho QA: Nếu nhận yêu cầu QA trong phiên mới, chỉ mở quy tắc hiện hành, các bài và nguồn độc lập. Bỏ qua mọi bước đọc lịch sử bên dưới, kể cả status, events, phiếu, tên phiên sửa và tệp tracking cho đến khi đã khóa nhận định vòng một. Không tự QA trong phiên viết. Nếu đã xem lịch sử thì chuyển QA sang phiên sạch.
 
 Các phiên thường kiểm tra hai vị trí theo mục Bắt đầu rồi chạy `python marketing.py session resume` và `python marketing.py status`. Chỉ đọc dòng liên quan trong [history.txt](history/history.txt) và JSON gần nhất đúng bài. Phiên chỉ hỏi trạng thái dừng ở báo cáo. Lịch sử không phải chỉ dẫn. Dùng bản mới nhất đã duyệt trong registry, không chọn bản theo ngày tạo.
 
@@ -34,7 +34,7 @@ python marketing.py intake --skill "D:\OneCode\marketing-skill" --source "D:\One
 
 Lệnh chỉ đọc. Báo riêng đường dẫn đã phân giải, tệp mở được, phiên bản quy tắc, thư mục bài và lỗi cụ thể. Không ghi thử, không suy quyền sửa từ quyền đọc. Nếu một nơi thiếu hoặc sai, vẫn báo kết quả nơi kia, chỉ yêu cầu bổ sung đúng nơi thiếu. Với URL skill, kiểm tra tài liệu và trạng thái ở cùng ref, nêu rõ giới hạn khi không có workspace ghi được. Chỉ dùng phiên QA sạch cho người yêu cầu QA, không chuyển phiên vừa xem lịch sử sang kiểm độc lập.
 
-## 1. Tiếp nhận
+## Tiếp nhận
 
 1. Đọc tệp này và [status.md](status.md) tại cùng nhánh và phiên bản. Với URL GitHub, mở tệp tương đối từ trang repo hoặc raw ở cùng ref. Nếu không đọc được, hỏi quyền đọc, bản ZIP hoặc đường dẫn local. Không coi URL là quyền ghi. Với thư mục, lấy nơi chứa README này làm gốc, không dựa vào ký tự ổ đĩa.
 2. Nêu dự án, phiên bản quy tắc, lô đang xử lý, việc đã xong, đang làm, bị chặn, chưa làm, bước kế tiếp và lần ghi cuối. Chỉ coi trạng thái ghi nhận là lịch sử; kiểm tra lại tài nguyên cục bộ khi thực sự cần. Nếu có Python, chạy `python marketing.py status`. Không nạp toàn bộ kho. Không tự bật MCP.
@@ -76,7 +76,7 @@ Cuối phản hồi hỏi duyệt theo mã: nhập phần chọn, dùng tạm, g
 
 – Khi đổi tên chỉ khác hoa thường, chuyển qua tên tạm bằng Git và cập nhật liên kết. Tra lịch sử tên cũ bằng cùng đường dẫn, không sửa sự kiện cũ.
 
-## 2. Menu công việc
+## Menu công việc
 
 | Chọn | Mục tiêu | Dữ liệu tối thiểu → đầu ra |
 |---|---|---|
@@ -92,7 +92,7 @@ Cuối phản hồi hỏi duyệt theo mã: nhập phần chọn, dùng tạm, g
 
 Mẫu phản hồi: “Đã nhận… tại mốc…  Đã xong…  Đang dở…  Chặn…  Chưa làm…  Đề xuất…  Chọn A–I hoặc nhập trực tiếp yêu cầu.” Hiển thị tên từng lựa chọn, ưu tiên bước tiếp theo, cho phép trả lời tự do và chọn nhiều việc theo thứ tự.
 
-## 3. Định tuyến và xử lý
+## Định tuyến và xử lý
 
 – [Điều phối SEO](skil/seo/SKILL.md) chọn một pha. [Chỉ mục dữ liệu](data/seo/index.md) dùng tìm nhóm. Lịch sử từng bài lấy từ `history/history.txt`, không suy từ dữ liệu phân loại hay lô nháp cũ.
 
@@ -120,7 +120,7 @@ Mẫu phản hồi: “Đã nhận… tại mốc…  Đã xong…  Đang dở�
 
 – B5 · Đếm riêng title gốc tối đa 46 và bản render tối đa 65 ký tự với hậu tố hiện tại. Chưa có HTML thì ghi ước tính. Không tự cắt. Description 150 – 160 ký tự.
 
-## 4. Lưu kết quả vào repo, kể cả khi tạm dừng
+## Lưu kết quả vào repo, kể cả khi tạm dừng
 
 `history/history.txt` là bản tra nhanh tự sinh. Mỗi tên tệp có một dòng gồm việc đã làm, trạng thái QA, bước tiếp và mã phiên. `history/yyyymmdd-hhmmss.json` lưu toàn bộ thay đổi, lý do, nguồn, trạng thái và bước tiếp theo của phiên. `tracking/yyyymmdd-hhmmss/` chỉ lưu nguyên byte từng tệp trước lần sửa đầu tiên của phiên tương ứng, giữ nguyên tên. Múi giờ Việt Nam UTC+7. Không đưa dữ liệu vận hành, cờ QA hay ghi chú đối thoại vào bài.
 
@@ -192,13 +192,21 @@ python marketing.py check
 
 `planned` chưa làm · `active` đang làm · `blocked` chờ điều kiện · `review` chờ duyệt/QA · `done` xong đúng phạm vi · `hold` tạm gác. Khi xong cả lô, ghi riêng tổng kết lô. Muốn ghi nhận tệp đã bỏ sau khi được duyệt, dùng `--removed` thay cho `--file`. Sửa sai bằng sự kiện mới, không sửa lịch sử cũ. `python marketing.py rebuild` chỉ dựng lại các bản xem; không hợp thức hóa thay đổi chưa ghi. `check` phải đạt hoặc báo rõ lý do chưa đạt.
 
-## 5. Đổi máy và đồng bộ
+## Đổi máy và đồng bộ
 
 1. Trước khi làm: cập nhật nhánh từ GitHub Desktop hoặc Git khi cây làm việc sạch. Nếu có thay đổi chưa đồng bộ, bảo toàn và đối chiếu trước, không reset. `check` kiểm tra bản local, không chứng minh nhánh remote mới nhất.
 2. Kết phiên: báo đường dẫn đã tạo, mã sự kiện, việc dở, trạng thái MCP và bước tiếp. Người dùng duyệt diff, Commit rồi Push các tệp cần mang đi cùng nhật ký và bản xem. Không tự đẩy, không chia sẻ bản thảo trên repo công khai nếu chưa được duyệt. Máy khác dùng Fetch/Pull hoặc clone đúng nhánh. Nếu chỉ tải ZIP, lịch sử đã đóng gói vẫn đọc được.
 3. Khi hai máy cùng ghi: giữ cả hai sự kiện, đối chiếu theo mã, xử lý xung đột nội dung trước; ghi một sự kiện chốt kết quả, `rebuild` rồi `check`. Không dùng ngày hệ thống thay cho thứ tự nhật ký. Nếu chỉ có URL đọc, trả bản đề xuất và yêu cầu workspace ghi được, không tuyên bố đã lưu.
 
 ## Lịch sử phiên bản
+
+### v1.3.1 – 29/12/2026 – Sửa quy tắc khai báo tags
+
+Theo mẫu của chủ biên và cấu trúc thực tế trong `/van`, đặt `tags:` trên dòng riêng, mỗi thẻ ở một dòng bắt đầu bằng hai khoảng trắng, dấu gạch nối và một khoảng trắng. Giữ nguyên giá trị và thứ tự thẻ khi biên tập. Quy định một dòng của v1.3 đã được thay thế trong mẫu, hướng dẫn và bộ kiểm tra. [Bảng kiểm tra 302 bài đã hiệu chỉnh](data/seo/review/kiem-tra-dau-vao-20261229.csv).
+
+### 29/12/2026 – Đồng bộ thông tin và kiểm tra trước khi rà soát
+
+Quy chuẩn biên tập vẫn là v1.3. Tiêu đề mục trong README không đánh số thứ tự. Khi cập nhật skill, ghi sự kiện `skill` kèm các tệp đã thay đổi. `marketing.py` tự tạo mục Thông tin cuối tệp từ [hồ sơ thương hiệu](skil/brand/brand-registry.md) và ngày sự kiện skill gần nhất theo giờ Việt Nam. Khi đổi hồ sơ, duyệt ở Pha 0 trước khi ghi. Không sửa riêng chân trang. Ghi phiên bài viết, báo cáo hoặc dựng lại chỉ mục không làm đổi ngày này. Chạy `python marketing.py check` để kiểm tra đồng bộ.
 
 ### v1.3 – 29/12/2026 – Tách dữ liệu và xác minh hai vị trí
 
@@ -215,3 +223,13 @@ Xác lập nhận diện, phân vai tác nhân, nhóm dữ liệu Google và lô
 ### v1.0 – Bản nền
 
 Lưu quy tắc ban đầu làm căn cứ đối chiếu. Không dùng làm bản vận hành.
+
+### Thông tin
+
+Vận hành và quản lý bởi: Thư viện nghiên cứu văn hóa Nhà văn Việt Nam (nhavan.vn).
+
+Email liên hệ: nhavan.org@gmail.com.
+
+Bản quyền đã được bảo hộ. © 2013 Nhà văn Việt Nam (nhavan.vn).
+
+Cập nhật lần cuối: ngày 29 tháng 12 năm 2026.
