@@ -255,6 +255,14 @@ python marketing.py check
 
 ## Lịch sử phiên bản
 
+### v1.3.8 – 30/12/2026 – lexical-hyphens
+
+Chuyển dấu nối nội từ sang cảnh báo đối chiếu chính tả. Vẫn báo lỗi dấu gạch ngang ASCII dùng trong văn xuôi.
+
+### v1.3.7 – 30/12/2026 – apostrophe-in-title
+
+Validator phân biệt dấu lược âm giữa hai chữ cái với dấu nháy bao lời dẫn.
+
 ### v1.3.6 – 30/12/2026 – markdown-table-check
 
 Sửa lỗi nhận dạng dòng phân cột Markdown trong validator để thực thi ngoại lệ cú pháp kỹ thuật.

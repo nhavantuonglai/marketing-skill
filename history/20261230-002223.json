@@ -1,0 +1,1569 @@
+{
+  "session_id": "20261230-002223",
+  "started": "2026-12-30T00:22:23.202253+07:00",
+  "version": "1.3.7",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "doc-lai-tuoi-tho.md": {
+      "before": "d04e2456c7b4bbce0a4700fd561057a122642addeeef936c436751903038e384",
+      "state": "qa-required",
+      "summary": "Tách lời giới thiệu khỏi giọng hồi ký, thống nhất tên sách của Baker và nối mạch ký ức về nhà, mẹ và lần đọc đầu.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Giữ cách gọi sách thời thơ ấu.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: đọc lại sách tuổi thơ, đọc lại tuổi thơ: Không có hàng · Giữ cách gọi sách thời thơ ấu.",
+        "  W L59: Kiểm tra chữ đầu câu và tên riêng",
+        "  W L229: Viết số thứ tự bằng chữ"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "650d319be51974eecbfe1d17c4467092a3a4a2a99e8ae0f1fd01bdfd6aa350a9",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Khi đọc lại The Wind in the Willows, Timothy C. Baker nhớ về mẹ và ngôi nhà cũ. Giữa 2 lần đọc cùng một cuốn sách, ký ức về tuổi thơ đã thay đổi như thế nào?\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Lần đọc đầu tiên đã qua từ lâu, vậy mà mỗi lần mở lại cuốn sách, Timothy C. Baker vẫn gặp cậu bé ngày trước. Đôi khi điều trở về rõ nhất lại là một ngôi nhà hay một chuyến xe có mẹ._\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "_Trích hồi ký Reading My Mother Back: A Memoir in Childhood Animal Stories của Timothy C. Baker, do Goldsmiths Press xuất bản._\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Trong _Fun Home,_ cuốn hồi ký bằng tranh mà Alison Bechdel gọi là một _tragicomic,_ cô vẽ nhiều bản đồ ngôi nhà thời thơ ấu của mình ở Pennsylvania. Có bản vẽ địa hình, có bản là sơ đồ. Trên đó hiện ra cả những gì do thiên nhiên và con người tạo nên lẫn mối quan hệ giữa các thành viên trong gia đình.\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Xa hơn những cuốn sách hình ảnh mà tôi đã đọc vài năm trước, _The Wind in the Willows_ cung cấp một bản đồ cho, dường như, rất nhiều độc giả nhí. Trong cuốn hồi ký dạng đồ họa của mình, _One! Hundred! Demons!,_ Lynda Barry đã than thở, ở phần cuối, rằng cô lo lắng mình sẽ không bao giờ trở thành một nhà văn vì cô không biết về văn bản của Grahame, và dường như mọi nhà văn khác đều biết.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Nhưng đối với rất nhiều người khác, người lớn và trẻ em, kể từ khi tác phẩm này được xuất bản lần đầu, _The Wind in the Willows_ không chỉ là một trải nghiệm đọc chung, mà còn là một địa điểm chung. Trong một bức thư được trích dẫn thường xuyên từ tháng 1 năm 1909, Theodore Roosevelt viết, trên văn phòng phẩm của Nhà Trắng, rằng ông cảm thấy giống như con chuột biển khi miêu tả những chuyến du hành của mình.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Ý tưởng của chúng ta về cuộc sống trên một dòng sông, hoặc trên con đường, hoặc trong một cái hố tuyệt vời dưới lòng đất hoặc một ngôi nhà lớn dường như đều xuất phát từ cuốn tiểu thuyết này. Nó vừa quen thuộc vừa xa lạ cùng lúc; Grahame viết về một thế giới đã biến mất, một thiên đường đồng quê có thể chưa bao giờ tồn tại, nơi mà các chi tiết vừa không hợp lý vừa hữu hình.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "## Những con vật trong The Wind in the Willows lớn đến đâu?\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Điều bất ngờ về _The Wind in the Willows_ là vấn đề về tỉ lệ. Rằng các loài vật nhỏ hơn – cóc, chuột nước và chuột chũi – có thể kết giao với những loài động vật lớn hơn như lửng dường như hoàn toàn hợp lý. Việc mỗi nhân vật chính của chúng ta được biết đến theo loài có vẻ hơi kỳ lạ – chắc chắn phải có một mẹ chuột chũi và một cha chuột chũi, một con chuột hàng xóm chứ? – nhưng điều này không hoàn toàn khác thường và dẫn đến tiếng hô lớn của Chuột chũi, _Một chuột chũi! Một chuột chũi!,_ có lẽ là khoảnh khắc yêu thích nhất của tôi trong cuốn sách, mặc dù cha tôi chắc chắn sẽ chọn cụm từ _đập bọn chúng, đập bọn chúng và đập bọn chúng,_ thứ đã trở thành câu thần chú của gia đình, dù chẳng có _bọn chúng_ nào để đập cả.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Nhưng rằng những con cóc có thể lái xe hơi sang trọng, rằng những con cóc và chuột chũi đều có thể mặc quần áo của bà giặt đồ, rằng những con chồn có thể mang theo những vũ khí có vẻ như kích thước thật – điều này không chỉ khó lý giải với kiến thức của chúng ta về cuộc sống động vật, mà còn thách thức sự hiểu biết của chúng ta về kích thước vật lý của các loài động vật này.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "Mối quan hệ giữa các loài động vật và con người trong tiểu thuyết cũng phức tạp không kém: Trong một khoảnh khắc ngắn ngủi, gần như là phản địa đàng, Grahame đề cập rằng _Khu rừng hoang dã_ nằm trên nền của một nền văn minh con người trước đó, vì con người có khả năng biến mất khỏi một nơi nào đó nhanh hơn động vật, và dẫu vậy trong tiểu thuyết rõ ràng có nhiều con người.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "Con người nuôi động vật làm thú cưng, như phát hiện ra một con chim trong lồng, và dẫu vậy không ngạc nhiên khi thấy mình trò chuyện với động vật, coi chúng gần như là ngang hàng. Quy tắc của tiểu thuyết có vẻ mâu thuẫn lạ kỳ: Nếu Chuột chũi đủ lớn để mặc quần áo của con người, thì cái hố của nó trong lòng đất phải tương đối lớn, nhưng lại không có gợi ý nào về điều đó.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "## Người đọc hôm nay và người đọc ngày trước\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Điều tương tự cũng đúng với cuộc sống của chính chúng ta. Chúng ta nhớ, hoặc nghĩ rằng mình nhớ, một câu chuyện, một sự tiến triển đưa chúng ta từ nơi chúng ta từng ở đến nơi chúng ta hiện tại. Nhưng dù cố gắng thế nào, chúng ta cũng chỉ tìm thấy những mảnh ghép từ chối gắn kết lại với nhau.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Chúng ta có thể cảm thấy bối rối trước những khoảnh khắc khó chịu, tự hỏi rằng các quan điểm truyền thống của quá khứ đã ảnh hưởng đến cách nhìn của chúng ta về thế giới ra sao.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Chúng ta có thể nhân cơ hội để khen ngợi sự vượt trội về trí tuệ của mình hiện tại, với một cảm giác cạnh tranh sai lầm sâu sắc với phiên bản quá khứ của mình. Đôi khi, trong việc lắp ráp những mảnh ghép này, tôi đã quay lại một văn bản rất được yêu thích từ thời thơ ấu và hoàn toàn không thể hiểu được điều gì đã khiến tôi yêu nó từ nhiều năm trước.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Nhưng việc đọc lại không chỉ đơn thuần là sự căng thẳng giữa sự tiếp nối và gián đoạn, hay giữa sự ổn định và thay đổi, như Patricia Meyer Spacks đã mô tả trong cuốn sách _On rereading_ của bà, bởi vì chúng ta không chỉ đọc với tư cách là bản thân người lớn và trẻ con, bị cô lập khỏi thế giới, mà còn là những người đã gắn bó với nó, đã có những trải nghiệm khác, đã đọc những cuốn sách khác.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Nhà phê bình Matei Călinescu sử dụng thuật ngữ _ám ảnh vòng tròn_ để mô tả nghịch lý tiềm ẩn này. Không cuốn sách nào, ông nói, được gặp gỡ một cách riêng lẻ. Chúng ta luôn đọc thông qua lăng kính của những cuốn sách khác mà chúng ta đã đọc, những cuộc đời mà chúng ta đã sống.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Tất cả những trải nghiệm đó giờ đây là một phần của lần đọc ban đầu. Để trích dẫn sai Heraclitus, bạn không thể đọc cùng một cuốn sách hai lần. Trong khi Spacks lập luận rằng việc đọc lại những cuốn sách thời thơ ấu thường gợi lên cảm giác hoài niệm, một khoảnh khắc có thể cuốn ta trở lại thế giới quen thuộc, chúng ta luôn bị ám ảnh bởi cảm giác rằng không chỉ chúng ta đã thay đổi, mà chính cuốn sách cũng trở nên khác biệt chỉ vì việc chúng ta, bây giờ, đang đọc lại nó.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "## Điều đổi thay và điều còn lại trong The Wind in the Willows\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Không chỉ có Chuột Chũi khao khát về nhà, mà ngôi nhà của chú cũng khao khát chú, một tình bạn thực sự.\r\n"
+          ]
+        ],
+        [
+          119,
+          1,
+          [
+            "Và chú cố gắng chống lại, thật sự là vậy. Chú đi ngang qua, chú giữ vững lập trường, chú từ chối giải thích cho Chuột Cống, nhưng cuối cùng, trong một cơn _kích động dữ dội vì đau buồn_ chú thừa nhận mong muốn của mình. Và nhà của chú chào đón chú trở về. Chú và Chuột Cống chuẩn bị thức ăn, dọn dẹp, và chào đón những chú chuột đồng hát carol, và niềm hạnh phúc gia đình được hoàn thành.\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "## Ngôi nhà và người ở\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "Có rất nhiều ngôi nhà trong cuốn tiểu thuyết, từ sự uy nghi của Toad Hall đến sự đoan trang của hang ổ của Lửng, nhưng không nơi nào thân thuộc hơn nhà của Chuột Chũi, vì ở đó khao khát sinh sống và khao khát được che chở hòa quyện vào nhau. Ngôi nhà và người ở có một mối quan hệ cộng sinh hoàn toàn, trong đó mỗi bên chỉ hoàn chỉnh khi có sự hiện diện của bên kia.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "## Ta nhớ nơi chốn hay nhớ mình ngày ấy?\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "Và sự áp đảo đầy bất an này của đàn ông, chủ yếu là người da trắng, chủ yếu là người Anh, trong các tác phẩm đọc thời thơ ấu của tôi giờ đây khiến tôi bối rối.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Tuy nhiên, ngay từ khi còn nhỏ, và đặc biệt là bây giờ, tôi tránh xa những giả định mà tôi thấy xuyên suốt trong những tác phẩm này, những ý tưởng ngầm về chủng tộc, giới tính, giai cấp và tình dục. Tôi muốn khăng khăng rằng những yếu tố này không phải là nền tảng, mặc dù tất nhiên là chúng đã.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Tôi không quan tâm nhiều đến Rochester hay Bertha hay tất cả những câu chuyện lãng mạn lớn lao trong cốt truyện chính. Tôi chỉ thích câu chuyện về một đứa trẻ cô đơn tìm thấy sự an ủi trong việc đọc, và rất muốn Jane và Helen Burns tìm thấy một tình yêu bền lâu.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Và điều này rõ ràng đã xảy ra với chính nhà văn nổi tiếng địa phương của tôi, Rudyard Kipling.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Ngôi nhà hiện thuộc sở hữu của National Trust, và bạn có thể ghé thăm phòng làm việc của ông ấy, và trong phòng làm việc đó bạn có thể tìm thấy một lò sưởi, được cha tôi xây lại. Tôi không nạo vôi cho ngôi nhà đó, mặc dù tôi đã nạo vôi cho một số dự án xây dựng lịch sử khác mà cha tôi làm vào khoảng thời gian đó.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Kipling không đánh giá cao thị trấn nhỏ của tôi. Trong cuốn tự truyện đặc biệt của mình _Something of Myself,_ ông viết đơn giản: _Những gì có thể đã trở thành những nhân vật, quyền lực và thuộc tính đã bị bóp méo trong sự hoang vắng đó, giống như những cây bị mục nát vươn ra các nhánh kỳ quặc, và những đức tin kỳ lạ cùng sự tàn bạo, sinh ra từ sự cô lập đến bờ vực của sự điên loạn, phát triển mạnh mẽ như địa y trên vỏ cây bệnh tật._ Tôi vẫn không biết liệu tôi có đồng ý với mô tả này hay không, dù nó làm tôi cảm thấy thú vị.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Nhưng thế giới mà ông đã tạo ra trong ngôi nhà đó, một thế giới của tự do và luật pháp – Luật của Rừng – một thế giới của sự tàn nhẫn và sự đồng cảm bất ngờ, vẫn có vẻ quen thuộc.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Không chỉ là, giống như _The Wind in the Willows,_ câu chuyện chính bị rải rác giữa các mẩu truyện khác, có những bài thơ và câu chuyện mà Mowgli không xuất hiện, và chúng được đặt ở những nơi xa như Biển Bering. Mà còn vì toàn bộ câu chuyện được thấm nhuần ý tưởng về cái chết và quyền lực.\r\n"
+          ]
+        ],
+        [
+          195,
+          1,
+          [
+            "Sau thành công của Kipling, các câu chuyện về động vật nở rộ. _Wild Animals I Have Known_ của Ernest Thompson Seton là một tác phẩm không thể thiếu trong thời thơ ấu của tôi, cùng với câu chuyện phiêu lưu _Two Little Savages_ và cuốn sổ tay của Boy Scouts của ông, từ đó tôi đã tự học cách thắt nút, dù không thành công.\r\n"
+          ]
+        ],
+        [
+          203,
+          1,
+          [
+            "Seton, cùng với William J. Long, là một phần của nhóm mà ngày nay được gọi là _những kẻ giả mạo thiên nhiên;_ mặc dù họ tuyên bố tránh nhân hình hóa, họ vẫn trình bày những loài động vật phi nhân loại như những người hướng dẫn đạo đức cho con người. Một số câu chuyện của họ nổi tiếng là hoang đường: Dù tuyên bố tất cả tác phẩm của họ đều dựa trên quan sát cẩn thận, nhưng những câu chuyện như cáo cưỡi cừu quá kỳ lạ đến mức chúng bị chế giễu rộng rãi, đặc biệt là từ Roosevelt.\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "Như Ralph H. Lutts lập luận, Seton và Long nổi lên vào thời điểm người Mỹ buộc phải xem xét lại mối quan hệ giữa con người và thiên nhiên, một cuộc trò chuyện vẫn tiếp tục đến ngày nay. Seton và Long, ông viết, lập luận rằng thiên nhiên về cơ bản là có đạo đức, và _chúng ta phải tìm kiếm sự hướng dẫn đạo đức từ thiên nhiên._\r\n"
+          ]
+        ],
+        [
+          207,
+          1,
+          [
+            "Những cuộc tranh luận này không rõ ràng trong tác phẩm của Kipling và Grahame, nhưng chúng tạo thành bối cảnh tiếp nhận các văn bản của họ. Chắc chắn phải có điều gì đó trong những câu chuyện về động vật của họ mà chúng ta có thể học hỏi, một cách nào đó áp dụng những bài học này cho chính chúng ta. _The Wind in the Willows_ đối với một đứa trẻ Mỹ, hẳn là một trong những văn bản có tính thoát ly cao nhất có thể, nhưng chúng ta cần suy nghĩ về ý nghĩa của sự thoát ly đó, và cách chúng ta vẫn được đặt trong thế giới.\r\n"
+          ]
+        ],
+        [
+          209,
+          1,
+          [
+            "Kipling và Grahame đều trình bày những thế giới mà ranh giới giữa con người và phi nhân loại bị xóa nhòa. Và đó là những thế giới của sự di chuyển, của cơ hội. Nhưng sự khao khát không ngừng trong _The Wind in the Willows_ được thay thế trong _The Jungle Books_ bằng mối đe dọa không ngừng. Những con chồn và chồn nhỏ của Grahame chắc chắn gây rối loạn, nhưng dễ dàng bị đánh bại; trong khi những con dholes của Kipling hung dữ hơn nhiều.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "Cả hai đều viết ra từ sự bất hạnh của chính họ, dù là nỗi khao khát được ở bên những người đàn ông của Grahame hay di sản bị lạm dụng của Kipling, và thời thơ ấu khá khốn khổ của ông. Cả hai đều nhận thấy rằng việc xây dựng trật tự, cái mà họ có thể gọi là văn minh, là một con đường phía trước. Nhưng văn minh, họ nhận ra, là một thứ mong manh.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Khi đó, tôi không biết vì sao mẹ có thể sợ hãi, và tôi cũng thận trọng khi không giải thích hành động của bà theo cách quá rõ ràng. Nhưng dường như, khi đã đạt được một phần nào cuộc sống mà bà đã tưởng tượng cho mình, bà bắt đầu thu mình lại, thu hẹp thế giới của mình, ưu tiên những điều quen thuộc hơn là khám phá cái mới.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Ngay trước khi chúng tôi rời khỏi nhà, tôi nghe báo cáo đầu tiên trên đài phát thanh về vụ đánh bom Pan Am Flight 103, phát nổ trên Lockerbie, Scotland, giết chết 243 hành khách, 16 phi hành đoàn và 11 người trên mặt đất. Đây không phải lần đầu tiên tôi nhận thức về một thảm kịch như vậy – vụ nổ tàu con thoi Challenger hai năm trước, được xem trực tiếp trên lớp học như nhiều đứa trẻ khác, và sự tham gia của quân đội Mỹ trên khắp thế giới: Tất cả những điều này đã có tác động lên tôi.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Và tôi đã không thể an ủi bản thân. Thế giới chưa bao giờ có vẻ tàn nhẫn đến thế. Những gì tôi đã đọc đã chuẩn bị cho tôi sự thất bại anh hùng, nhưng không phải cho điều này. Và bố mẹ tôi quyết định giữ lịch hẹn, và chúng tôi lái xe qua khu rừng khi màn đêm buông xuống.\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "Tôi ngồi ở ghế sau, khóc nức nở. Tôi tràn ngập nhận thức về cái chết của mình, về cái chết của những người khác, về sự mong manh của trải nghiệm. Chúng tôi đã đi qua một trang trại nhỏ mà tôi liên tưởng đến Danny Dunn, nhân vật chính trong một loạt câu chuyện [khoa học viễn tưởng](https://nhavan.vn/bai-viet/khoa-hoc-vien-tuong) của Raymond Abrashkin và Jay Williams mà tôi rất yêu thích. Dù vậy, nhìn lại, ngôi nhà ngoại ô của Dunn không giống như ngôi nhà mà tôi đã đặt anh vào.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Và chúng ta cũng tạo ra những thế giới riêng, những thế giới mà ở đó chúng ta ít sợ hãi hơn, những thế giới mà chúng ta hiểu những gì đang diễn ra xung quanh mình. Và vẫn có lúc, chúng ta cảm thấy cô đơn, và vẫn có lúc, thế giới, đôi khi, đè nặng lên chúng ta, và trí tưởng tượng của chúng ta không thể cứu vớt chúng ta nữa.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "_Timothy C. Baker sinh ở Baltimore, Maryland, lớn lên ở miền nam Vermont và học tại Vassar College cùng Đại học Edinburgh. Ông giảng dạy văn học Scotland và văn học đương đại tại Đại học Aberdeen. Các sách khác của ông có Writing Animals và New Forms of Environmental Writing._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:29:42.923285+07:00"
+    },
+    "ly-thuyet-tiep-nhan.md": {
+      "before": "3b8c209b33a49b0cd72309c8e0ce4d627e1613c29bb4a8df8d9b3eb45856359d",
+      "state": "qa-required",
+      "summary": "Đối chiếu Lưu Hồng Sơn, trang 60 – 70. Tách 2 chú thích bị chèn, sửa số trang lẫn lời văn, bảng Jauss và Iser, thuật ngữ độc giả hàm ẩn.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Giữ tên lý thuyết và tác giả, không chuyển số đo.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "1 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: lý thuyết tiếp nhận: Không có hàng; wolfgang iser, mỹ học tiếp nhận: Mỗi cụm 10 – 100 · Giữ tên lý thuyết và tác giả, không chuyển số đo."
+      ],
+      "sources": [
+        "https://doi.org/10.58810/vhujs.6.4.2019.6414",
+        "https://js.vhu.edu.vn/index.php/vhujsvn/article/download/96/48",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ef344c0e38668785bf857ec38f3ad4950a79844110d86cea2e852626e3df0e9e",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Lý thuyết tiếp nhận của Wolfgang Iser giải thích vai trò của người đọc hàm ẩn, khoảng trống văn bản và sự tương tác giữa người đọc với tác phẩm văn học.\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Nếu ý nghĩa của tác phẩm không có sẵn để người đọc chỉ việc tìm ra, điều gì khiến ta không thể tùy ý hiểu thế nào cũng được? Lưu Hồng Sơn tìm câu trả lời qua cách Wolfgang Iser lý giải hành động đọc và hành động hư cấu._\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Bài nghiên cứu của Lưu Hồng Sơn đăng trên _Tạp chí Khoa học Đại học Văn Hiến,_ tập 6, số 4 năm 2019, trang 60 – 70.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "## Wolfgang Iser và trường phái Konstanz\r\n",
+            "\r\n",
+            "Phê bình văn học chú ý đến người đọc không phải là một khuynh hướng chỉ xuất hiện ở một quốc gia. Ngay trong những công trình cùng lấy người đọc làm đối tượng, câu hỏi nghiên cứu cũng có thể rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Lý thuyết tiếp nhận trường phái Konstanz ra đời cuối thập niên 1960 tại đại học Konstanz ở Tây Đức do các nhà nghiên cứu, giáo sư đại học như Jauss và Iser sáng lập. Sau đó trường phái này nhanh chóng lan truyền khắp nơi trên thế giới, tạo thành _cơn sốt_ ở phương Tây trong thập niên 1970 và từ thập niên 1980 đến nay vẫn gây ảnh hưởng không nhỏ đến nghiên cứu văn học trên thế giới.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Đóng góp quan trọng nhất của trường phái Konstanz là chuyển trung tâm chú ý trong nghiên cứu văn học từ tác giả, văn bản sang độc giả, xem người tiếp nhận có vai trò mang tính quyết định trong việc tạo nên cuộc đời và sức sống, giá trị của văn học. Trên cơ sở kế thừa thành tựu của nhiều lý thuyết lý luận triết học, mỹ học, văn nghệ khác, các nhà Konstanz đã xây dựng được một hệ thống lý thuyết riêng, có đóng góp mang tính quốc tế về nghiên cứu văn học, đặc biệt là lý luận về quan hệ giữa văn học và lịch sử – Jauss, quan hệ giữa độc giả và văn bản – Iser.\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Trong lời tựa cho bản dịch công trình Hành động đọc ra tiếng Trung Quốc năm 1991, Iser năm 1978, trang 18, cũng đã nói khá rõ: _Thứ mà chúng ta gọi là Mỹ học tiếp nhận ngày nay có nội dung không thống nhất với tên gọi mà nó mang, về nguyên tắc, tên gọi này đã che mất hai loại phương pháp nghiên cứu khác nhau, dù rằng đó là hai phương pháp có quan hệ mật thiết, song sự khác nhau ấy lại dễ nhận thấy._ Theo Iser, lý thuyết tiếp nhận được hợp thành từ hai khuynh hướng khác nhau là: Lý thuyết phản ứng thẩm mỹ của ông và mỹ học tiếp nhận của Jauss, chúng có quan hệ mật thiết, bổ sung cho nhau; điểm khác biệt là lý thuyết phản ứng thẩm mỹ bắt rễ trong văn bản, còn lý thuyết mỹ học tiếp nhận sinh ra từ lịch sử phán đoán tác phẩm của độc giả.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Iser lại khẳng định thêm quan điểm đó trong công trình giới thiệu nghiên cứu lý luận văn học phương Tây How to Do Theory, ông đặt tên cho chương viết về trường phái Konstanz do mình và Jauss lập thuyết, phát triển là _Reception theory_ – Iser, 2006, trang 57.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Nhiều nhà nghiên cứu đã thử chỉ ra những tương đồng và khác biệt trong lý luận của Jauss và Iser. Ví dụ, Holub cho rằng cả Jauss và Iser đều tập trung vào nghiên cứu độc giả, nhưng đường hướng nghiên cứu cụ thể và trọng tâm chú ý lại rất khác biệt nhau, trong khi nghiên cứu của Jauss hướng đến tầm vĩ mô, thì Iser lại hướng đến tầm vi mô – Holub, 1984, trang 367.\r\n"
+          ]
+        ],
+        [
+          46,
+          3,
+          [
+            "| Nghiên cứu tiếp nhận của Jauss | Quan hệ | Nghiên cứu hiệu quả của Iser |\r\n",
+            "| --- | --- | --- |\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          50,
+          2,
+          [
+            "\r\n",
+            "| Giải thích học văn học và phương pháp xã hội – lịch sử | Phương pháp nghiên cứu | Nhân học văn học và phân tích văn bản |\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Ở Việt Nam, lý thuyết tiếp nhận trường phái Konstanz của Đức đã được bắt đầu giới thiệu từ cuối thập niên 1970, nhưng cho đến hết thập niên đầu của thế kỷ XXI, dù _đã có hàng chục bài báo và tiểu luận khoa học trong đó có cả những công trình nghiên cứu được in thành sách đề cập đến nó nhưng chủ yếu mới có tính chất giới thiệu khái quát_ – Huỳnh Vân, 2009, trang 55.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Thực tế nhu cầu vận dụng lý thuyết tiếp nhận Konstanz vào nghiên cứu thực tiễn, trường hợp cụ thể ở Việt Nam khá lớn, nhưng việc giới thiệu, nghiên cứu lý thuyết tiếp nhận Konstanz đến nay dù có tiến triển theo thời gian, vẫn còn rất nhiều vấn đề cần tiếp tục đào sâu cũng như mở rộng.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "### Từ nghiên cứu văn học Anh đến lý thuyết về người đọc\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "Wolfgang Iser sinh năm 1926 tại Marienberg, Đức. Ông nhập ngũ năm 17 tuổi. Sau Chiến tranh thế giới thứ hai, ông học tiếng Anh, ngữ văn Đức và triết học tại Leipzig và Tübingen.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Luận án tiến sĩ của Iser là Die Weltanschauung Henry Fieldings – Thế giới của Henry Fielding, bảo vệ năm 1950, Tübingen M. Niemeyer xuất bản năm 1952 – lấy cảm hứng từ lý luận về thế giới của Wilhelm Dilthey, 1833 – 1911, và tâm lý học của Karl Jaspers, 1883 – 1969. Năm 1960, Iser chính thức trở thành giáo sư tại Đại học Würzburg và năm 1963 là giáo sư ở Đại học Köln – Cologne, thời gian này ông đã cùng Hans Robert Jauss và những người khác thành lập nhóm nghiên cứu _Poetik und Hermeneutik_ – Thi học và Giải thích học.\r\n",
+            "\r\n",
+            "Từ năm 1967 đến năm 1991, Iser là giáo sư văn học so sánh và văn học Anh tại Đại học Konstanz. Ngoài ra, Iser cũng tích cực trong hoạt động nghiên cứu và giảng dạy tại nước ngoài, như Center for the Humanities – Đại học Wesleyan: 1970 – 1971, Netherland Institute for Advanced Study Wassenaar – Hà Lan, 1973 – 1974, Đại học Princeton – Mỹ, Advanced Study – Đại học Hebräische, Jerusalem: 1985 – 1986, Rockefeller Foundation, 1991, là giáo sư thỉnh giảng thường xuyên tại Đại học California ở Irvine.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Iser còn được Đại học Sofia trao bằng tiến sĩ danh dự. Ông là thành viên Viện Hàn lâm Khoa học Heidelberg, thành viên danh dự của Hội Văn học so sánh Anh và Hiệp hội Ngôn ngữ hiện đại Mỹ.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Trong quãng thời gian 30 năm, Iser đã cho ra đời khoảng 10 đầu sách được dịch ra nhiều ngôn ngữ khác nhau trên thế giới và hàng trăm bài nghiên cứu đăng tải trên các tạp chí trong và ngoài nước. Các công trình tiêu biểu của Iser được ông viết bằng tiếng Đức và tiếng Anh, tiêu biểu như: Walter Pater: Die Autonomie des Ästhetischen – Walter Pater: Quyền tự trị của thẩm mỹ, 1960; Die Appellstruktur der Texte: Unbestimmtheit als Wirkungsbedingung literarischer Prosa – Kết cấu vẫy gọi của văn bản: Tính bất xác định như là điều kiện cho văn xuôi sinh ra hiệu quả, 1970; Der implizite Leser: Kommunikationsformen des Romans von Bunyan bis Beckett – Độc giả hàm ẩn: Phương thức giao lưu từ Bunyan đến tiểu thuyết Beckett, 1972.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "_Der Akt des Lesens. Theorie ästhetischer Wirkung_ – Hành động đọc: Lý luận phản ứng thẩm mỹ, 1976; Laurence Sternes _Tristram Shandy._ Inszenierte Subjektivität – Chủ thể chủ đề trong tác phẩm Tristram Shandy của Laurence Sterne, 1987; Shakespeares Historien. Genesis und Geltung – Lịch sử Shakespeare: Khởi đầu và hiệu quả, 1988; Prospecting: From Reader Response to Literary Anthropology – Khảo sát: Từ phản ứng độc giả đến nhân học văn học, 1989; Fingieren als Anthropologische Dimension der Literatur – Cái giả như là một chiều kích của nhân học văn học, 1990.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "_Das Fiktive und das Imaginäre. Perspektiven literarischer Anthropologie_ – Hư cấu và tưởng tượng: Ranh giới của nhân học văn học, 1991; The Range of Interpretation – Phạm vi của giải thích, 2000; How to Do Theory – Làm lý luận như thế nào?, 2006.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "_Hành động đọc_ tiêu biểu cho thời kỳ thứ nhất với các khái niệm độc giả hàm ẩn, tính bất xác định, khoảng trống và sự phủ định. Iser lần lượt dùng các thuật ngữ tiếng Anh _implied reader,_ _indeterminacy,_ _blank_ và _negation._\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Công trình này tiếp tục một hướng nghiên cứu đã được đặt ra trong tiểu luận năm 1970 của Iser về kết cấu vẫy gọi của văn bản: _Die Appellstruktur der Texte. Unbestimmtheit als Wirkungsbedingung literarischer Prosa._\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "Tác phẩm Hư cấu và tưởng tượng tiêu biểu cho quan điểm học thuật thời kỳ thứ hai của Iser, chuyển từ hướng nghiên cứu tiếp nhận dựa trên nền tảng của Hiện tượng học sang hướng nghiên cứu tiếp nhận dựa trên nền tảng của Nhân loại học. Các thuật ngữ lý luận được chú ý đặc biệt trong công trình này là: _Siêu việt,_ _hư cấu,_ _tưởng tượng._\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Phần tiếp theo, chúng tôi chủ yếu dựa trên một số luận điểm chính của Iser trong hai công trình kể trên để tập trung vào các lập luận, diễn giải, kết luận của Iser về hai vấn đề cơ bản trong lý luận tiếp nhận – phản ứng thẩm mỹ độc giả – của Iser là Hành động đọc và Hành động hư cấu.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "## Hành động đọc và vai trò của văn bản\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Trong lý thuyết tiếp nhận nói chung, độc giả giữ vai trò trung tâm, thậm chí có người bị chỉ trích là chỉ quan tâm đến độc giả mà quên mất văn bản, như Stanley Fish – Mỹ – với lý luận phản ứng độc giả cho rằng: _Có thể nói văn bản không có tác dụng đối với giải thích, tất cả đều do độc giả quyết định – Holub, 1984, trang 440. Ở phương diện này, Iser cũng khăng định vai trò đặc biệt, chủ động của độc giả, nhưng theo phương pháp và tinh thần đặc biệt tôn trọng vai trò của văn bản. Ông đặt ra vấn đề về độc giả trên cơ sở kế thừa nền tảng và thành tựu nghiên cứu văn bản, từ đó xây dựng giả thuyết văn bản văn học sẽ sinh ra một ảnh hưởng nào đó đối với độc giả._\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Vấn đề trọng tâm mà Iser suy nghĩ và tìm cách trả lời là mối quan hệ giữa văn bản và độc giả. Khi khảo sát từ phương diện văn bản, câu hỏi mà ông muốn đặt ra cụ thể là: Văn bản thu hút độc giả bằng những yếu tố nào?; còn khi khảo sát từ phương diện độc giả, Iser đặt ra câu hỏi nghiên cứu: Độc giả phản ứng như thế nào khi tiếp xúc, giao lưu với văn bản?\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Tiếp theo, độc giả không phải là những người chỉ có quyền thưởng thức, phê bình văn bản với tư cách khách quan, bên ngoài văn bản như một khán giả trước một bức tranh trong phòng triển lãm hay một thính giả ngồi dưới sân khấu trong một buổi hòa nhạc, mà ở đây, cùng với quyền nhận thức, độc giả còn có quyền _gia công_ hoặc _xử lý_ văn bản tác phẩm, làm thay đổi trật tự, mối liên kết của các nội dung trong văn bản.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Nghĩa là theo Iser, độc giả hoàn toàn có quyền tham gia vào văn bản. Nhưng việc tham gia này không đơn giản là sự _nội hóa_ những nội dung do văn bản cung cấp, mà phải khiến cho những nội dung ấy trong văn bản tương tác, cải biến lẫn nhau, tạo thành đối tượng thẩm mỹ.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "### Độc giả hàm ẩn là ai?\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Trong lý luận của Iser, mối quan hệ giữa cực văn bản và cực độc giả được thể hiện rõ qua khái niệm _độc giả hàm ẩn,_ tiếng Anh là _implied reader._\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Khi nói đến người đọc, trước hết cần phân biệt độc giả thực tế với độc giả giả định. Độc giả thực tế có thể để lại dấu vết về việc đọc của mình trong thư từ, nhật ký, lời bình hoặc bài phê bình. Còn độc giả giả định là một hình dung về người đọc.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Trong Độc giả giả định người ta lại phân làm Độc giả lý tưởng – Ideal Reader – và Độc giả cùng thời – Contemporary Reader. Các học giả hiện đại đã phát huy tính tích cực trong việc khám phá các khái niệm cũng như nội hàm mới cho độc giả.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Michael Riffaterre với khái niệm _Super – reader_ – siêu độc giả – trong công trình Strukturale Stilistik, Stanley Fish với khái niệm _Informed Reader_ – độc giả tri thức – trong công trình Literature in the Reader: Affective Stylistics, Erwin Wolff với khái niệm _Intended Reader – độc giả ý hướng ý định – trong công trình Der intendierte Leser… thể hiện rõ những nỗ lực tìm tòi ấy._\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Theo Iser, cả Riffaterre, Fish và Wolff đều muốn vượt qua những hạn chế về phương pháp của ngôn ngữ học cấu trúc, ngữ pháp tạo sinh – chuyển đổi hoặc xã hội học văn học, nhưng Iser cho rằng tất cả những khái niệm khác nhau về về Độc giả thực tế và Độc giả giả định đều dẫn đến những hạn chế là làm suy yếu khả năng áp dụng chung của các lý thuyết.\r\n",
+            "\r\n",
+            "Vì thế, Iser năm 1978, trang 44, đưa ra khái niệm khác là _Implied Reader_ – Độc giả hàm ẩn – và nhấn mạnh, _khái niệm Độc giả hàm ẩn là sản phẩm của tư duy, cắm rễ sâu trong cấu trúc văn bản, hoàn toàn không đồng đẳng với bất kỳ một độc giả hiện thực nào._ Iser phê phán những người theo quan điểm cho rằng nghĩa là ý nghĩa văn bản nằm bên ngoài văn bản, do độc giả quyết định hoàn toàn, theo ông, ngay trong văn bản chắc chắn đã có những điều kiện thực hiện điều ấy và chúng chờ đợi sự phản ứng của độc giả khi hai bên có sự tiếp xúc.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Có thể nói, đây cũng chính là _Kết cấu vẫy gọi_ – response – inviting structures – mà Iser từng đề xuất, chính kết cấu này thu hút, dẫn dắt độc giả nắm bắt, hiện thực hóa văn bản. Như thế cũng có nghĩa rằng, Độc giả hàm ẩn không phải trỏ độc giả hiện thực bình thường khách quan bên ngoài văn bản, mà là một cấu trúc văn bản mở, nhưng chính vai trò đặc biệt của độc giả hiện thực lại tạo nên khái niệm Độc giả hàm ẩn.\r\n"
+          ]
+        ],
+        [
+          119,
+          1,
+          [
+            "Theo Iser, khái niệm độc giả hàm ẩn có 2 phương diện gắn bó với nhau. Thứ nhất là vai trò dành cho người đọc trong cấu trúc văn bản. Thứ hai là việc người đọc thực hiện vai trò ấy khi đọc. Xem Iser, 1978, trang 44.\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "### Văn bản tác động trở lại người đọc ra sao?\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Một trong những ý nghĩa quan trọng của lý thuyết tiếp nhận là nó tái lập lịch sử, quá khứ của văn bản, thông qua đó người ngày nay có thể đối thoại, giao lưu với người ngày xưa. Cho nên có thể nói quá trình đọc thực ra cũng là quá trình đối thoại, giao lưu giữa độc giả và [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc), giữa hiện tại và quá khứ thông qua văn bản tác phẩm.\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Trong lời tựa viết cho bản dịch sang Anh văn công trình Hành động đọc, Iser nói: _Chỉ khi được đọc, văn bản văn học mới sinh ra hiệu ứng, vì vậy miêu tả phản ứng cần được tiến hành đồng thời với việc phân tích quá trình đọc. Đọc do đó trở thành tiêu điểm của nghiên cứu, bởi nó dẫn đến một chuỗi những hoạt động vừa phụ thuộc vào văn bản vừa dựa vào sự phát huy những năng lực cơ bản của con người. Hiệu quả – effect – và phản ứng – response – không phải là đặc tính của văn bản, cũng không phải là đặc tính của độc giả; văn bản hàm chứa hiệu quả tiềm ẩn trong nó và quá trình đọc sẽ khiến cho hiệu quả tiềm ẩn ấy được thực hiện._ Xem Iser, 1978, trang 26.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "Như thế, trọng tâm nghiên cứu của Iser nằm ở sự tiếp xúc, tương tác giữa văn bản với người đọc. Ông gọi lý thuyết được xây dựng trên cơ sở nghiên cứu hành động đọc ấy là lý thuyết phản ứng thẩm mỹ.\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "_Đọc_ là một hoạt động có tính quá trình, đòi hỏi người đọc tham gia xác định nghĩa cho văn bản chứ không thụ động đi tìm một ý nghĩa sẵn có. Nếu việc đọc có thể thay đổi diện mạo văn bản thì ở chiều ngược lại, văn bản tạo ra điều gì cho người tiếp nhận?\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Theo Iser, 1978, trang 207, đọc là _một hoạt động tích cực dưới sự chỉ dẫn của văn bản, nên tất nhiên nó phải trải qua sự gia công của người đọc; ngược lại, người đọc tất nhiên cũng chịu ảnh hưởng từ văn bản mà anh ta gia công._\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "_Chú thích thứ nhất._ Trong bản tiếng Anh, Iser chú thích khái niệm _response:_\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "_Nguyên trong tiếng Đức đây là khái niệm Wirkung bao hàm 2 ý nghĩa: Hiệu quả – effect và phản ứng – response, nhưng không hàm nghĩa tâm lý như từ response trong tiếng Anh. Từ effect khó biểu đạt được hàm nghĩa của Wirkung, còn từ response lại dễ dẫn đến khó hiểu. Nhưng không còn cách nào khác, tôi đành chọn từ response._\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Tại Việt Nam, khái niệm này có nhiều cách dịch: Hồi đáp, hồi ứng, phản ứng, phản hồi, hưởng ứng… Ở đây chúng tôi tạm dịch từ _Wirkung_ là _phản ứng._\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Người đọc có quyền tham gia, gia công văn bản. Đó là phương diện thứ nhất của hoạt động đọc. Phương diện thứ hai là tác động ngược trở lại của văn bản đối với độc giả. Nói cách khác, văn bản cũng có thể _gia công_ làm thay đổi người đọc.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "_Điều thú vị nhất của lý luận tiếp nhận là việc xử lý văn bản, tôi nghĩ rằng vấn đề này đến nay vẫn quan trọng._\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "Đó là một câu trả lời của Iser trong chuyến sang Trung Quốc năm 2001, về ý nghĩa và giá trị của lý thuyết tiếp nhận trong nghiên cứu văn học hiện thời. Thông qua trả lời vắn tắt sau đây chúng ta có thể biết được những điểm căn bản của ông về vấn đề _xử lý văn bản_ khi nghiên cứu phản ứng độc giả quá khứ: _Trong các tác phẩm cổ điển Trung Quốc đều có kèm theo những lời bình điểm, chúng báo cho độc giả biết rằng cần phải đọc văn bản đó như thế nào. Những lời thêm vào ấy chứng tỏ rằng, đọc là sự trình diễn đối với văn bản mà không thể tùy tiện theo ý của người đọc, ngược lại, ý nghĩa mang tính chủ ý của tác giả trực tiếp dẫn dắt ý thức độc giả, đề phòng việc độc giả tự động tái tạo ý nghĩa của văn bản._\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "_Nhưng có điều chúng ta chớ quên là, chủ ý của tác giả không thể hoàn toàn đảm bảo rằng nhất định sẽ được người đọc nắm bắt đúng. Khi độc giả xử lý chủ ý của tác giả, kết quả chưa chắc ăn khớp hoàn toàn với ý mà tác giả muốn truyền đạt, nguyên nhân chủ yếu nằm ở chỗ, mỗi độc giả đều có thể tạo ra ý nghĩa văn bản khác trong ngữ cảnh tình cảm và tri thức khác nhau_ – Iser, 1991, trang 3.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Mỗi văn bản đều có ý nghĩa riêng của nó do tác giả kiến tạo, nhưng qua hành động đọc, tức là khi văn bản tiếp xúc với độc giả, thì ý nghĩa đó sẽ thay đổi, bởi không chỉ tác giả hay văn bản có ý hướng tính mà độc giả cũng có ý hướng tính của riêng mình. Ý hướng tính ấy lại thuộc vào ngữ cảnh tình cảm và tri thức.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Và chính ý hướng chủ quan kia tác động trực tiếp đến việc xử lý văn bản, tức là kiến tạo lại văn bản theo chủ ý của độc giả cụ thể.\r\n",
+            "\r\n",
+            "_Ví dụ trong các văn bản cổ xưa ở Trung Quốc vốn không có chấm câu khiến cho việc hiểu cũng như lý giải ý nghĩa văn bản của người đời sau trở nên rất đa dạng phức tạp, nhiều khi trái ngược nhau, như trường hợp điển hình và phổ biến là Đạo đức kinh, Văn tâm điêu long._\r\n",
+            "\r\n",
+            "Mỗi người sẽ có một cách xử lý văn bản khác nhau, song không phải ai cũng xuất phát hay căn cứ từ văn bản, mà xuất phát và căn cứ vào một chủ ý, động cơ ngoài văn bản, còn văn bản chỉ được xem như phương tiện để thực hiện ý đồ, động cơ ấy. Điều này cũng thể hiện rõ trong việc xử lý văn bản ở Trung Quốc, như Albert Richard Davis – 1924 – 1983, giáo sư Đại học Cambridge, Anh – đã phê phán trường hợp người ta lý giải, diễn giải văn bản tác phẩm của Đào Uyên Minh trong Tao Yuan – ming 365 – 427: His Works and Their Meaning, 1983: _Thơ trữ tình cá nhân, tức thơ miêu tả tình cảm của cá nhân là một ưu điểm lớn trong thơ ca truyền thống Trung Quốc; mà Đào Uyên Minh lại là một trong những người đi đầu vĩ đại._\r\n",
+            "\r\n",
+            "_Hàng trăm năm qua độc giả Trung Quốc thích đọc thơ ông, bởi tác phẩm của ông thể hiện cá tính cá nhân ấy. Thơ trữ tình cá nhân là một thành tựu lớn lao của Đào Uyên Minh, chúng ta cũng hy vọng rằng bản thân ông cũng cảm thấy vui vì thành tựu ấy,_ _Nhưng do một số nguyên nhân lịch sử và xã hội, rất nhiều người Trung Quốc có vẻ như không muốn thưởng thức thành tựu ấy của Đào Uyên Minh, mà họ muốn phát hiện ra những mục đích và chí hướng khác từ tác phẩm của ông. Tôi cho rằng vì vậy mà khi lý giải cuộc đời và tác phẩm của Đào Uyên Minh, người ta đã bóp méo ít nhiều_ – Ngô Phục Sinh, 2013, trang 50.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Ngữ cảnh đọc cũng như xử lý văn bản mà Iser xác định rõ ở trên bao gồm 2 yếu tố cơ bản là _tình cảm_ và _tri thức,_ cũng tương tự với khái niệm then chốt _tầm đón đợi_ hay _kinh nghiệm thẩm mỹ_ của Jauss. Như vậy, tại đây chúng ta thấy rõ thêm sự tương đồng, bổ trợ và thống nhất trong phương pháp và quan niệm của hai đại biểu xuất sắc nhất lý thuyết tiếp nhận Konstanz.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Chúng ta cũng thấy rằng, lúc nào và ở đâu, Iser cũng khẳng định vai trò quan trọng đặc biệt của văn bản như là cơ sở có ý nghĩa nhất trong nghiên cứu hành động đọc hay phản ứng của độc giả.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "## Hành động hư cấu và vai trò của tưởng tượng\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Năm 1976, Iser bắt đầu quan tâm đến nhân học văn học – tiếng Đức: Literarische anthropologie, tiếng Anh: Literary anthropology, đề xuất lý thuyết _mà ông gọi là nhân học xã hội, theo đó một cá nhân có ý thức muốn biểu lộ mình, nhưng đồng thời mặt khác anh ta lại muốn xuất hiện như là một người khác, nghĩa rằng anh ta vừa muốn biểu lộ mình lại vừa muốn siêu việt chính mình. Iser cho rằng hư cấu văn học thể hiện nhu cầu căn bản ấy bằng các phương thức khác nhau – Uông Chính Long, 2005, trang 65. Năm 1991, Iser phát triển, hoàn chỉnh tư tưởng đó thành công trình lớn Das Fiktive und das Imaginäre: Perspektiven literarischer Anthropologie – Hư cấu và tưởng tượng – ranh giới của nhân học văn học._\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Tuy nhiên, Iser phủ nhận ý kiến cho rằng ông chuyển trọng tâm nghiên cứu từ độc giả sang tác giả, hoặc sang văn bản trung tâm luận. Iser khẳng định, nhân học văn học mà ông theo đuổi trong giai đoạn nghiên cứu sau của mình thực chất cũng vẫn là tiếp tục lý thuyết tiếp nhận của ông thời kỳ trước, tức là quan tâm đến độc giả, nhưng theo một con đường mới, mà _phương hướng mới của tôi là thử trả lời cho câu hỏi: Tại sao độc giả muốn đọc?, Tại sao người ta lại say mê văn chương dù họ cũng biết rằng văn chương chỉ là vật hư cấu?_ và một câu hỏi quan trọng khác nữa là: _Mục đích của văn học là gì?_ Iser năm 1991, trang 12 – 13, cho rằng, để giải đáp vấn đề đó, việc cần phải làm là tìm hiểu sự ra đời của văn học, mà dù nghiên cứu sự tiếp nhận của độc giả hay nghiên cứu quá trình sản xuất của tác giả, thì việc phân tích văn bản là điều không thể thiếu.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Nhưng bản chất của văn bản văn học theo Iser không phải chỉ là hư cấu và là thứ hư cấu đối lập với hiện thực như người ta vẫn nghĩ và tin chắc như một loại _tri thức mặc nhiên – tacit knowledge. Với Iser, _văn bản văn học là vật hỗn hợp giữa hư cấu và hiện thực, là kết quả bổ sung qua lại, thẩm thấu vào nhau của cái đã biết và cái tưởng tượng, trong văn bản, đặc tính hỗn dung giữa hư cấu và hiện thực vượt xa đặc tính đối lập giữa chúng – Iser, 1991, trang 14. Ông phê phán quan điểm đối lập nhị nguyên giữa hư cấu và hiện thực, bởi cái _tri thức mặc nhiên_ đó không trả lời được những câu hỏi: _Thực tế giữa cái hư và cái thực có dễ phân biệt rõ ràng rành mạch như trắng với đen được không?,_ _Văn bản hư cấu tất nhiên là thứ hư cấu, nhưng văn bản phi hư cấu có tất nhiên không liên hệ gì với hư cấu hay không?_\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Vì thế, Iser năm 1991, trang 14 – 15, đề nghị vứt bỏ quan điểm đối lập hư cấu – hiện thực, mà thay vào đó là quan điểm thống nhất giữa ba nhân tố hiện thực, hư cấu và tưởng tượng, ông cho rằng đây mới là _đặc trưng cơ bản của văn bản,_ đồng thời cũng là _cơ sở tồn tại của văn bản văn học._ Bởi theo Iser, ba nhân tố này có chức năng tác dụng riêng, nhưng có sự giao thoa hòa trộn thống nhất để tạo nên văn bản. _Văn bản không chỉ bị giới hạn trong hiện thực đã định như là nhân tố tham chiếu, văn bản cũng không thể chỉ có đặc trưng hư cấu, do đó đối với văn bản, tính hư cấu không phải là thuộc tính cuối cùng của văn bản và cũng không phải là thuộc tính chỉnh thể của văn bản._\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "_Thực tế, ngoài việc lấy hiện thực và hư cấu làm trung gian, văn bản còn có nhân tố thứ ba, đó là tưởng tượng_ và _việc công nhận quan hệ hợp nhất bộ ba ấy là cách hay nhất khi nghiên cứu vấn đề này._\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Nghiên cứu của Iser năm 1991, trang 15, chỉ ra, _hiện thực_ trong văn bản là những từ ngữ _có nguồn gốc từ xã hội,_ có ý nghĩa xác định và chúng chiếm phần lớn trong văn bản, nhưng _bản thân thứ hiện thực ấy không có bao nhiêu ý nghĩa đối với văn bản, vì văn bản không phải là thứ hướng đến hiện thực mà là biểu hiện hiện thực._ Từ đó, Iser rút ra kết luận, văn bản không tất yếu phải dựa vào sự thực có căn cứ – ipso facto – để trở thành vật hư cấu, bởi những yếu tố như ý đồ, thái độ, kinh nghiệm… của tác giả trong quá trình kiến tạo văn bản không nhất thiết phải phản ánh hiện thực, mà ngay _ý đồ, thái độ, kinh nghiệm ấy trong văn bản rất có thể chỉ là sản phẩm của hành vi hư cấu._\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Mối quan hệ giữa _hư cấu_ và _tưởng tượng_ theo khảo sát của Iser là ít được chú ý và thường lẫn lộn trong lịch sử tư tưởng, triết học phương Tây. Theo ông, muốn xác định được đặc tính, bản chất của từng nhân tố, phải căn cứ vào quan hệ, chức năng của nó. Về hư cấu, bởi hành vi hư cấu khiến cho một vật đang _định hình_ trở thành _đa dạng,_ nên từ đó chúng ta có thể rút ra bản chất của nó là _siêu việt giới hạn_ hay _crossing boundaries,_ hoặc _xâm lấn_ hay _transgression._\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Như thế, một đặc điểm khác của hành vi hư cấu là tính ý thức, tính chủ động, tính mục đích, chịu sự khống chế và dẫn dắt của chủ thể hành vi.\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Còn tưởng tượng, theo Iser năm 1991, trang 15 – 16, _như bóng ma bất định thường vụt qua trước mắt ta, có lúc chỉ trong nháy mắt nó biến mất không để lại tăm tích nào, có khi nó biến hóa thành một diện mạo khác._ Vậy nên đặc tính của tưởng tượng là có hình thức tản mạn, thoáng qua, tùy hứng, không có hình thức cố định cụ thể.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "Như thế chúng ta không thể đánh đồng hành vi hư cấu và tưởng tượng, không thể xem chúng là một, bởi chúng có chức năng cũng như đặc tính bất đồng. Song hư cấu và tưởng tượng lại có mối liên hệ chặt chẽ với nhau, chúng đều tìm kiếm, kiến tạo một cái gì đó không có hay khác với cái đã có mà chúng ta biết, trong quá trình đó hành vi hư cấu tạo cho tưởng tượng – vốn bất định không thể nắm bắt – một hình thức cụ thể rõ ràng, một _diện mạo chân thực giả định có thể nắm bắt, như vậy hành vi hư cấu là điểm tựa cơ sở để tưởng tượng cất cánh siêu việt giới hạn hiện thực._\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "Song Iser lưu ý rằng, _dù tưởng tượng chắc chắn phải dùng một diện mạo chân thực giả định hoặc dùng cách siêu việt thế giới hiện thực để phản ánh hiện thực, nhưng tưởng tượng không bao giờ đồng đẳng với hiện thực._ Tưởng tượng bắt nguồn từ hiện thực, vậy hiện thực bắt nguồn từ đâu? Theo Iser năm 1991, trang 20, _tính hiện thực_ – actuality – của văn bản lại bắt nguồn từ _tính hữu hiệu của tưởng tượng về hiện thực,_ ông đã dựa vào lý luận _cái chân thực bắt nguồn từ hư cấu_ của triết gia Mỹ Nelson Goodman – trong Ways of Worldmaking, 1978 – để nhấn mạnh rằng: _Tính chân thực ấy sinh ra trong quá trình tác động qua lại giữa các yếu tố liên quan đến văn bản – Iser, 1991, trang 22 và nó không phải là sự kết hợp tính chất của các yếu tố có trong văn bản._\r\n"
+          ]
+        ],
+        [
+          195,
+          1,
+          [
+            "Theo Iser năm 1991, trang 16, trong ba nhân tố hư cấu – hiện thực và tưởng tượng kể trên, thì hư cấu là nhân tố đóng vai trò quan trọng nhất, bởi nó siêu việt hiện thực và định hình tưởng tượng. Ngôn ngữ là phương tiện biểu đạt thế giới tinh thần của con người, trong văn học, nó được cấu trúc thành văn bản tác phẩm, nhưng _tác dụng của văn bản là có giới hạn_ – Iser, 1991, trang 3, bởi nó có khuôn khổ, trong khi nhu cầu tìm kiếm, mở rộng, siêu việt giới hạn hiện thực, giới hạn nhận thức cũng như phá bỏ cái cũ kiến tạo cái mới của con người thì luôn vô cùng, cho nên người ta phải không ngừng hư cấu và tưởng tượng để thỏa mãn nhu cầu ấy.\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "Chương thứ hai của công trình Hư cấu và tưởng tượng của Iser viết về mục ca thời Phục hưng và xem nó như một mô hình hư cấu văn học – Renaissance pastoralism as a paradigm of literary fictionality. Theo Iser, thế giới trong mục ca bao hàm hai lĩnh vực khác nhau và quan hệ giữa chúng yêu cầu một hình thức giải thích nào đó.\r\n"
+          ]
+        ],
+        [
+          203,
+          1,
+          [
+            "Iser dẫn lời Puttenham, 1529 – 1590, trong The Arte of English Poesie: _Nhà thơ làm mục ca… không phải để mô phỏng hay biểu hiện tình cảm và đời sống làng quê, mà là để hóa trang thành người bình thường, dùng ngôn ngữ thô tục để ám chỉ một sự việc trọng đại khác – Iser, 1991, trang 54._\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "Như vậy, mục ca được người sáng tác thời Phục Hưng xem như một cấu trúc ẩn dụ với đặc trưng song trùng hóa – hai mặt – và tính tượng trưng ở đây trở thành một ký hiệu của khát vọng và bất mãn. Con người ở thế giới này không phải tiến đến phía trước, mà lùi về phía sau sống với những ký ức về thời hoàng kim đã qua.\r\n"
+          ]
+        ],
+        [
+          211,
+          1,
+          [
+            "Trên cơ sở phân tích những đặc tính của văn bản và vai trò của hư cấu như thế, Iser năm 1991, trang 5 – 6, đã đưa đến những kết luận quan trọng trả lời cho vấn đề mà ông đặt ra khi nghiên cứu nhân học văn học là: Tại sao con người lại cần đến văn học và yêu thích nó, dù biết nó là thứ hư cấu? Đó là: _Hành vi hư cấu của chúng ta đưa chúng ta đi thật xa khỏi thế giới này cũng như trạng thái vốn có của chúng ta, đến một thế giới tưởng tượng._ Thế giới tưởng tượng xa xôi huyền viễn ấy hấp dẫn con người bởi nó khắc phục được những giới hạn về thời gian, không gian, nhận thức trong thế giới hiện thực để đạt đến sự tự do nhất, thỏa mãn những ước mơ khát vọng chưa thể hoặc không thể thực hiện được ở hiện tại.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "Iser cũng cho thấy, hư cấu và tưởng tượng quyết định đặc tính cơ bản của nhân học, vì vậy ảnh hưởng của chúng không giới hạn trong văn học, mà trong cuộc sống của chúng ta, hư cấu và tưởng tượng cũng đóng vai trò quan trọng. Đặc biệt là, quy luật chi phối quan hệ hư cấu và tưởng tượng làm hình thành nên một _kết cấu trò chơi có tính năng động, nó khiến cho tác dụng của hư cấu và tưởng tượng thu được những hình thức khác nhau mà mỗi hình thức ấy lại mang một bối cảnh lịch sử tương quan. _Như vậy, văn bản là một không gian chơi và điều này có thể cung cấp một đáp án cho nan đề rằng tại sao con người phải cần đến văn học?_ – Iser, 1991, trang 7._\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "Song như chính Iser nói, với tư cách là một nhà nghiên cứu thực thụ, việc trả lời vấn đề này sẽ làm nảy sinh những vấn đề khác và đó là việc hoàn toàn bình thường, cần thiết. Thậm chí người nghiên cứu phải nghi ngờ ngay những câu hỏi, câu trả lời của mình, chứ không phải là quyết liệt bảo vệ nó, chân lý hóa nó, vậy nên Iser năm 1991, trang 7, mới có kết luận đầy ưu tư mà sâu sắc về vấn đề, đối tượng mình đã dành cả đời tâm huyết: _Rốt cuộc, hư cấu và tưởng tượng là sự bịa đặt và lừa dối khiến chúng ta siêu việt hiện thực, hay là chúng ta vốn đang ở trong cuộc sống tưởng tượng với những mộng mơ, hoang tưởng và ảo giác?_\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "## Từ hành động đọc đến nhu cầu hư cấu\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Độc giả đã đọc văn bản như thế nào? Và văn bản đã _đọc,_ đã cải biến độc giả ra sao? Trong thời kỳ thứ hai, Iser tập trung nghiên cứu nguyên nhân cũng như mục đích con người tìm đến với văn học và phát hiện vai trò quan trọng của hành động hư cấu, tưởng tượng trong vấn đề này.\r\n"
+          ]
+        ],
+        [
+          227,
+          1,
+          [
+            "Theo đó, hư cấu và tưởng tượng giúp con người mở rộng, siêu việt những giới hạn trong hiện thực, tự sáng tạo nên chính mình và thế giới, từ đó tìm thấy tự do, thoát khỏi những trói buộc và bất mãn ở thực tại.\r\n",
+            "\r\n",
+            "_Chú thích thứ hai._ Như câu hỏi của Kim Huệ Mẫn 金惠敏 trong bài phỏng vấn Iser, in đầu bản dịch sang tiếng Trung công trình _Das Fiktive und das Imaginäre: Perspektiven literarischer Anthropologie._ Xem Iser, 1991, trang 12.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "1. Holub, R. C., 1984. _Reception Theory: A Critical Introduction._ London và New York: Methuen.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "2. Kim Nguyên Phố và Chu Ninh dịch, 1987 金元浦&周宁译. Mỹ học tiếp nhận và Lý thuyết tiếp nhận 接受美学与接受理论. Nxb. Nhân dân Liêu Ninh 辽宁人民出版\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "3. Iser, W., 1978. The Act of Reading: A Theory of Aesthetic Response. Kim Huệ Mẫn, Trương Vân Bằng, Trương Dĩnh và Dịch Hiểu Minh dịch, 1991金惠敏&张云鹏&张颖&易晓明译. Hành động đọc 阅读 行为. Nxb. Văn nghệ Hồ Nam 湖南文艺出版社.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "4. Iser, W., 1991. The Fictive and The Imaginary: Charting literary anthropology. Trần Định Gia và Uông Chính Long dịch, 2003 陈定家&汪正龙译. Hư cấu và tưởng tượng: Giới hạn của nhân học văn học 虚构与想像: 文学人类学疆界 Nxb. Nhân dân Cát Lâm 吉林人民出版\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "5. Iser, W., 2006. How to Do Theory? Chu Cương, Cốc Đình Đình và Phan Ngọc Sa dịch, 2008朱刚&谷婷婷&潘玉莎译. Làm lý luận như thế nào? 怎样做理论 Nxb. Đại học Nam Kinh 南京大学出版.\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "6. Uông Chính Long 汪正龙, 2005. Lý luận hư cấu văn học và ý nghĩa của Iser 沃尔夫冈: 伊瑟尔的文学虚构理论及其意义. Tạp chí Bình luận Văn học 文学评论, số 5.\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "7. Kim Nguyên Phố 金元浦, 1998. Lý luận phản ứng thẩm mỹ 接受反应文论. Nxb. Giáo dục Sơn Đông 山东教育出版社.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "8. Ngô Phục Sinh 吴伏生, 2013. Nghiên cứu Đào Uyên Minh trong thế giới Anh ngữ 英语世界的陶渊明研究. Nxb. Học phạm 学苑出版社.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "9. Huỳnh Vân, 2009. Vấn đề Tầm đón đợi và xác định tính nghệ thuật trong Mỹ học tiếp nhận của Hans Robert Jauss. Tạp chí Nghiên cứu Văn học, số 3.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:29:42.923285+07:00"
+    },
+    "tac-gia-tac-pham-nguoi-doc.md": {
+      "before": "db7090816a59126c4e5f15b2b3a165527d31c2e0edf4c69b96660e44f137666f",
+      "state": "qa-required",
+      "summary": "Tách người viết và người kể, đối chiếu 2 lần hiểu chuyện xin bả chó trong Lão Hạc.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Giữ phạm vi quan hệ 3 bên.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: tác giả tác phẩm người đọc: Không có hàng · Giữ phạm vi quan hệ 3 bên.",
+        "  W L52: Viết thế kỷ bằng số La Mã",
+        "  W L88: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "  W L276: Viết thế kỷ bằng số La Mã"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "9c5cb45e5943a8a932baab6e2f9e69015d32bd6755fa79bc57b6808fecc24d6e",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tác giả, tác phẩm và người đọc liên hệ với nhau thế nào? Qua truyện Lão Hạc, tìm hiểu cách nhà văn chọn người kể và cách độc giả xem lại phán đoán ban đầu.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Nam Cao viết Lão Hạc, nhưng người kể cho ta nghe chuyện bán chó lại là ông giáo. Đến lúc ông giáo nhận ra mình đã lầm, có lẽ người đọc cũng phải xét lại điều vừa nghĩ về lão._\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Có cuốn sách ta đọc lại sau 10 năm và bỗng thấy một nhân vật đáng thương hơn trước. Vẫn những dòng ấy, điều gì đã thay đổi? Có thể lần này ta chú ý đến một chỗ người kể ngập ngừng mà lần đầu ta bỏ qua.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Trong _Lão Hạc,_ Nam Cao chọn để ông giáo kể chuyện. Lúc nghe Binh Tư nói lão Hạc xin bả chó, ông giáo thoáng thất vọng về người hàng xóm. Người đọc biết chuyện qua ông nên cũng có thể lầm như ông.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Ở đây có 3 việc khác nhau. Nhà văn chọn cách kể. Văn bản sắp xếp những điều ta được biết. Người đọc nối các chi tiết lại để hiểu hành động của nhân vật. Chỉ cần nhầm ông giáo với Nam Cao, ta đã bỏ qua một dụng ý quan trọng của truyện.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Tuy nhiên, cầu nối này chỉ thực sự vững chắc khi cả hai phía đều nỗ lực. Nhà văn cần có tâm huyết trong việc chọn lọc ngôn từ, xây dựng cốt truyện và tạo dựng nhân vật sao cho đủ sức thuyết phục và lay động người đọc.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Một cách hiểu về thiên chức của nhà văn là giúp người đọc nhìn thấy đời sống của một người mà họ dễ bỏ qua. Trong _Lão Hạc,_ ông giáo nhiều lần tự xét lại điều mình nghĩ về lão. Qua những lần đổi cách nhìn ấy, Nam Cao dành cho người đọc cơ hội tự xem lại phán đoán ban đầu của mình.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Dù viết về đề tài hư cấu hay phi hư cấu, tác giả cần đảm bảo tính chính trực trong cách kể chuyện, không bóp méo sự thật một cách cố ý để phục vụ cho mục đích cá nhân hay tư tưởng thiên lệch.\r\n"
+          ]
+        ],
+        [
+          378,
+          1,
+          [
+            "Một nhà văn trưởng thành là người có thể chấp nhận rằng tác phẩm của mình không phải lúc nào cũng được mọi người yêu thích, và những phê bình, dù khắt khe, đôi khi cũng chứa đựng những góp ý giá trị giúp họ hoàn thiện kỹ năng viết.\r\n"
+          ]
+        ],
+        [
+          452,
+          1,
+          [
+            "Khi đọc sâu, người đọc không chỉ theo dõi cốt truyện mà còn chú ý đến cách tác giả sử dụng ngôn ngữ, xây dựng nhân vật, tạo ra không gian và thời gian, cũng như những biểu tượng và ẩn dụ được sử dụng.\r\n"
+          ]
+        ],
+        [
+          476,
+          1,
+          [
+            "Đọc văn học Nga giúp ta hiểu về tâm hồn sâu thẳm và những trăn trở về ý nghĩa cuộc sống.\r\n"
+          ]
+        ],
+        [
+          488,
+          1,
+          [
+            "## Thử đổi người kể trong Lão Hạc\r\n"
+          ]
+        ],
+        [
+          490,
+          1,
+          [
+            "Hãy thử viết lại chuyện xin bả chó từ phía Binh Tư. Anh biết lão Hạc đã hỏi xin thứ gì và nói sẽ dùng nó vào việc gì. Nhưng anh có biết chắc lão sẽ làm gì sau khi về nhà không?\r\n"
+          ]
+        ],
+        [
+          492,
+          1,
+          [
+            "Chuyển sang ông giáo, người đọc còn cách sự việc thêm một lần kể. Ông không có mặt lúc lão hỏi xin bả. Ông chỉ nghe Binh Tư thuật lại rồi từ đó nghĩ về người láng giềng mình vốn kính trọng.\r\n"
+          ]
+        ],
+        [
+          494,
+          1,
+          [
+            "Nếu để lão Hạc kể thẳng ý định từ đầu, người đọc sẽ vào cảnh ấy với một nỗi lo khác. Ta không còn phải đoán lão định làm gì mà sẽ tự hỏi liệu có ai kịp can ngăn.\r\n"
+          ]
+        ],
+        [
+          496,
+          1,
+          [
+            "Bản kể của Nam Cao không cho ta biết trước như vậy. Bởi thế, khi ông giáo thất vọng về lão Hạc, người đọc có thể cũng vừa đi đến một nhận xét vội vàng.\r\n"
+          ]
+        ],
+        [
+          498,
+          1,
+          [
+            "Đến đây có thể phân biệt 2 câu hỏi. Vì sao ông giáo hiểu lầm? Vì sao Nam Cao để ông giáo hiểu lầm? Câu đầu hướng đến điều một nhân vật biết. Câu sau hướng đến cách viết.\r\n"
+          ]
+        ],
+        [
+          500,
+          1,
+          [
+            "Còn câu hỏi dành cho người đọc là: Từ lúc nào mình bắt đầu tin lời Binh Tư? Hãy tìm lại đúng câu khiến bạn tin hoặc bắt đầu nghi ngờ.\r\n"
+          ]
+        ],
+        [
+          502,
+          1,
+          [
+            "Hai người có thể đánh dấu 2 câu khác nhau. Khi đặt chúng cạnh nhau, ta có thể thấy mỗi người đã dựa vào chi tiết nào và bỏ qua điều gì.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:29:42.923285+07:00"
+    },
+    "tiep-nhan-van-hoc.md": {
+      "before": "b6308904b3b689e7bcee4e6fc6eb916b292d75c6a27e949940962dfc77a98ddb",
+      "state": "qa-required",
+      "summary": "Đưa 3 thao tác đọc vào cùng cảnh trao duyên, tránh áp đặt trật tự tiếp nhận cố định.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán số của cụm chính cho nhánh.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "3 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: tiếp nhận văn học: 100 – 1 N; các mức độ tiếp nhận văn học: Không có hàng · Không gán số của cụm chính cho nhánh.",
+        "  W L271: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "3b9e09a14ae5428391d034acd43760748482aa258b897846a7bcce6e916b0378",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tiếp nhận văn học là gì? Phân biệt 3 mức độ cảm thụ, lý giải và thẩm định qua Truyện Kiều. Thử đối chiếu cảm xúc ban đầu với chi tiết trong đoạn Trao duyên.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Tiếp nhận văn học là quá trình người đọc cảm nhận, lý giải và đánh giá tác phẩm. Từ chỗ thương Kiều đến chỗ nhận ra vì sao nàng phải nhờ em bằng những lời lẽ ấy, ta đã làm những gì khi đọc?_\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Một nhà nghiên cứu văn học chuyên nghiệp sẽ nhìn nhận tác phẩm dưới góc độ lý thuyết, trong khi một người đọc bình thường có thể chỉ quan tâm đến cốt truyện và cảm xúc.\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "Khi phân tích cách Nguyễn Du xây dựng nhân vật trong _Truyện Kiều,_ hãy đối chiếu hai bức chân dung chị em. Nhà thơ tả khá kỹ khuôn mặt, nụ cười và mái tóc của Thúy Vân. Đến Thúy Kiều, ông tập trung vào đôi mắt và nét mày rồi dành nhiều câu để nói về tài và sở thích của nàng.\r\n"
+          ]
+        ],
+        [
+          139,
+          2,
+          [
+            "Chẳng hạn, một đại từ xưng hô có thể giữ đúng đối tượng nhưng làm thay đổi khoảng cách giữa hai nhân vật. Để nghe thêm tiếng nói của người viết về ngôn ngữ, có thể đọc các diễn từ Nobel Văn học.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Văn học Nga nổi tiếng với chiều sâu tâm lý và triết lý nhân sinh; văn học Pháp tinh tế trong phân tích cảm xúc và nghệ thuật miêu tả; văn học Mỹ Latin phóng khoáng với hiện thực huyền ảo; văn học Nhật Bản đậm chất thiền tông và bi ai. Khi tiếp nhận văn học nước ngoài, điều quan trọng nhất là phải hiểu rằng chúng ta đang bước vào một hệ thống giá trị khác, nơi những chuẩn mực thẩm mỹ, những quan niệm đạo đức có thể hoàn toàn khác với văn hóa của chúng ta.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Chẳng hạn, khi đọc văn học Nhật Bản, ta có thể gặp khái niệm _mono no aware,_ thường được giải thích qua nỗi xúc động trước sự mong manh, chóng qua của sự vật. Biết tên khái niệm chỉ là bước đầu. Cảnh nào trong tác phẩm khiến người đọc có cảm giác ấy?\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "## 3 mức độ tiếp nhận văn học qua một đoạn thơ\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Với đoạn _Trao duyên,_ thử trả lời 3 câu hỏi. Bạn thấy thế nào khi Kiều nhờ em? Những tiếng nào trong lời nhờ cậy khiến bạn thấy như vậy? Nếu thay những tiếng ấy bằng từ gần nghĩa, đoạn thơ sẽ mất đi điều gì?\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Kiến thức lý luận có ích khi giúp người đọc hỏi đúng chỗ. Chẳng hạn, xác định người nghe trong một lời thoại giúp ta nhận ra lúc nhân vật thôi nói với người trước mặt và quay sang gọi người vắng mặt.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Lần đầu đọc đoạn _Trao duyên,_ ta có thể chỉ chú ý đến lời Kiều nhờ Vân thay mình nối duyên với Kim Trọng. Đọc lại đến chỗ Kiều quay sang gọi tên người yêu đang vắng mặt, ta nhận ra lời nhờ cậy đã chuyển thành lời tự giãi bày.\r\n"
+          ]
+        ],
+        [
+          294,
+          1,
+          [
+            "Đọc từ góc độ giới, ta có thể hỏi Kiều được quyền quyết định điều gì và Vân có cơ hội trả lời hay không. Một bên nói rất nhiều, còn một bên hầu như không cất tiếng trong đoạn thơ. Sự im lặng ấy cho phép ta kết luận đến đâu?\r\n"
+          ]
+        ],
+        [
+          314,
+          1,
+          [
+            "Những kỹ thuật này đã trở thành di sản quý báu cho các thế hệ nhà văn Việt Nam sau này.\r\n"
+          ]
+        ],
+        [
+          356,
+          1,
+          [
+            "Tương tự, khi đọc _Số đỏ,_ nếu chỉ thấy đó là câu chuyện về một thằng Xuân Tóc Đỏ vô lại mà không để ý đến giọng văn châm biếm cay độc, kỹ thuật miêu tả sắc sảo, cách xây dựng tình huống bi hài, bạn sẽ không thể đánh giá đúng tài năng của Vũ Trọng Phụng.\r\n"
+          ]
+        ],
+        [
+          414,
+          1,
+          [
+            "Ở lần đọc đầu, có thể bạn chỉ nhớ Kiều lạy em. Đọc lại, hãy dừng ở chỗ nàng mời Vân ngồi lên. Trước khi nói rõ điều muốn nhờ, Kiều đã tự đặt mình vào vị thế của người chịu ơn.\r\n"
+          ]
+        ],
+        [
+          416,
+          1,
+          [
+            "Tới đây, cảm giác xót xa có thêm một căn cứ. Chính người chị lại phải thu xếp chỗ ngồi để lạy em, rồi mới có thể kể chuyện tình của mình.\r\n"
+          ]
+        ],
+        [
+          418,
+          1,
+          [
+            "Thử bỏ cử chỉ ấy đi và chỉ giữ lời nhờ. Ta vẫn hiểu Kiều muốn Vân làm gì. Nhưng ta còn thấy rõ sức nặng của điều nàng sắp nói không?\r\n"
+          ]
+        ],
+        [
+          420,
+          1,
+          [
+            "Đó là lúc người đọc chuyển từ việc hiểu một hành động sang đánh giá cách Nguyễn Du đặt hành động ấy vào câu chuyện.\r\n"
+          ]
+        ],
+        [
+          422,
+          1,
+          [
+            "Trong thực tế, 3 thao tác không nhất thiết diễn ra theo thứ tự. Có khi ta nhận ra một tiếng dùng lạ trước, rồi mới xúc động vì hiểu tại sao nhân vật không thể nói cách khác.\r\n"
+          ]
+        ],
+        [
+          424,
+          1,
+          [
+            "Người đã biết chuyện Kiều cũng có thể đọc đoạn này lần nữa chỉ để lắng nghe Vân. Nàng không có lời đáp trực tiếp trong đoạn trích. Ta biết gì về nàng ngoài những điều chị mong nàng làm?\r\n"
+          ]
+        ],
+        [
+          426,
+          1,
+          [
+            "Nếu cho rằng Vân hoàn toàn tự nguyện, hãy thử tìm câu nào trong đoạn trích cho phép ta khẳng định điều đó. Nếu cho rằng nàng miễn cưỡng, cũng cần tự hỏi như thế.\r\n"
+          ]
+        ],
+        [
+          428,
+          1,
+          [
+            "Có khi kết quả của lần đọc thứ hai là ta bớt chắc chắn về một điều. Biết văn bản chưa cho phép mình kết luận cũng là một cách hiểu tác phẩm kỹ hơn.\r\n"
+          ]
+        ],
+        [
+          430,
+          1,
+          [
+            "Khi ghi chép, hãy giữ lại cả nhận xét đầu tiên và câu thơ khiến bạn đổi ý. Đó là cách theo dõi việc đọc của chính mình.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:29:42.923285+07:00"
+    },
+    "yeu-van-hoc-nga.md": {
+      "before": "540d0e2ece35349c021f7e52da9eef228c5cb322e7b79b952be685c75f39790e",
+      "state": "qa-required",
+      "summary": "Làm rõ thứ tự gợi ý của Bartlett và phân biệt thời điểm viết, xuất bản trường ca của Akhmatova.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Giữ câu hỏi chọn sách.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: văn học nga: 100 – 1 N; sách văn học nga: 10 – 100 · Giữ câu hỏi chọn sách.",
+        "  W L86: kiểm tra thuật ngữ có thông dụng: II",
+        "  W L100: kiểm tra thuật ngữ có thông dụng: III"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "e02c4c071ade0d49163e172664b8aea50a6aef922d6356494dac2f3efe6bdd2e",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Đọc văn học Nga nên bắt đầu từ đâu? Rosamund Bartlett gợi ý đi từ truyện ngắn Chekhov đến Anna Karenina của Tolstoy và Anh em nhà Karamazov của Dostoevsky.\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Bạn có thể bắt đầu bằng một truyện ngắn của Chekhov, rồi mới theo Anna đến sân ga hay bước vào nhà Karamazov. Dịch giả Rosamund Bartlett gợi ý một lối đọc văn học Nga như thế._\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Trong cuộc trao đổi với _Big Think,_ nhà sử học văn hóa và dịch giả Rosamund Bartlett gợi ý một lộ trình đọc. Bà là tác giả của _Tolstoy: A Russian Life_ và _Chekhov: Scenes from a Life._\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Bà hồi tưởng rằng _vào thời kỳ Xô viết, cả 2 đều là những đô thị đậm đặc bầu không khí lịch sử, chưa bị hiện đại hóa và phần lớn vẫn bảo tồn được diện mạo cùng cốt cách của thế kỷ XIX._\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Khi dạo bước trên những con phố nơi Lev Tolstoy, Fyodor Dostoevsky, Alexander Pushkin, 1799 – 1837, cùng nhiều văn hào khác từng đi qua, bà có _cảm giác choáng ngợp_ rằng con người _gần như có thể chạm vào quá khứ._\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Vladimir Nabokov, tác giả _Lolita,_ từng viết về cảm giác đọc Ivan Turgenev và Lev Tolstoy: _Khi đọc Ivan Turgenev, bạn ý thức rõ rằng mình đang đọc Turgenev; còn khi đọc Tolstoy, bạn cứ thế đọc tiếp đơn giản vì không thể dừng lại._\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Phần lớn các tác phẩm mang sắc thái nghiêm túc, nhưng bạn chỉ cần đọc truyện ngắn mang yếu tố siêu thực Cái mũi – Nos, 1836 – hoặc tiểu thuyết Những linh hồn chết – Myortvye dushi, 1842 – của Nikolai Gogol, 1809 – 1852, để thưởng thức sự phong phú trong tiếng cười trào phúng của ông.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Sự hóm hỉnh của Alexander Pushkin hiện diện ở khắp nơi. Còn trong _Oblomov,_ tiểu thuyết của Ivan Goncharov xuất bản năm 1859, nhân vật chính phải mất tới vài chương sách chỉ để bước ra khỏi giường.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Ngộ nhận cuối cùng về văn học Nga là xem nền văn học này như một ốc đảo biệt lập: Tách rời và đối lập với các truyền thống văn chương của những quốc gia châu Âu khác. Dù nhiều nhà văn có thể ưa thích quan điểm đó, văn học Nga trên thực tế có mối liên hệ không thể tách rời với phương Tây.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Trước khi Pyotr Đại đế, 1672 – 1725, thành lập Saint Petersburg vào năm 1703, tại nước Nga hầu như chưa tồn tại truyền thống văn hóa thế tục đáng kể nào. Do đó, thế kỷ XVIII trở thành giai đoạn tiếp biến mạnh mẽ ngôn ngữ, hội họa, âm nhạc và văn học từ khắp châu Âu, chủ yếu là từ Pháp, Ý và Đức.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "## Vì sao chuyện văn chương từng là chuyện sống còn?\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Nhà phê bình John Bayley, 1925 – 2015, đã diễn đạt rất xác đáng khi mô tả văn học phương Tây như thể đang bị _bọc kín trong quán tính của những thành tựu đã đạt được và sự tự mãn trước quá trình tiếp diễn của chính nó,_ đến mức ngay cả trong những khoảnh khắc _khẩn thiết nhất,_ văn chương ấy vẫn mang nặng âm hưởng sách vở; trái lại, những phát ngôn mang tính phê phán của các nhà văn Nga giống như những bức điện tín được trao đổi giữa các nhà cách mạng ngay sau khi một cuộc đảo chính vừa bùng nổ, nhưng chưa ai biết liệu nó có thành công hay không.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Sau những năm tháng ảm đạm và hà khắc dưới triều đại Sa hoàng Nikolai I, 1796 – 1855, tinh thần lạc quan nảy sinh từ cuộc Đại Cải cách được khởi xướng trong những năm đầu trị vì của Sa hoàng Aleksandr II, 1818 – 1881, vào thập niên 1860 – bao gồm cả sắc lệnh bãi bỏ chế độ nông nô – đã giải phóng một nguồn năng lượng sáng tạo chưa từng có tiền lệ.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Chú thích minh họa: Tượng đài Sa hoàng Nikolai I tại quảng trường Saint Isaac, thành phố Saint Petersburg. Đáp lại triều đại hà khắc của ông, nhiều nghệ sĩ và nhà văn đã sáng tạo nên những tác phẩm giàu chiều sâu và giành được sự công nhận rộng rãi trên trường quốc tế. Nguồn: Wikimedia Commons.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "## Thời hoàng kim của văn học Nga bắt đầu và kết thúc khi nào?\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Thứ nhất, khái niệm _Thời đại Hoàng kim_ dễ gợi ra cảm giác về một khối đồng nhất, không phản ánh chính xác mức độ biến chuyển sâu sắc về cả hình thức lẫn nội dung của sáng tác văn học Nga từ thập niên này sang thập niên khác.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Sau khi Fyodor Dostoevsky và Ivan Turgenev qua đời, Lev Tolstoy đã từ bỏ sự nghiệp của một tiểu thuyết gia chuyên nghiệp để cống hiến trọn vẹn cho các mục tiêu tôn giáo và đạo đức. Sa hoàng Aleksandr III, 1845 – 1894, phản ứng trước biến cố bạo lực khi người cha cải cách của ông bị ám sát bằng những biện pháp trấn áp và siết chặt kiểm duyệt.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Vào thập niên 1930, các nhà phê bình bắt đầu gọi cuộc phục hưng của thơ trữ tình giai đoạn fin de siècle – giai đoạn giao thời cuối thế kỷ – với đại diện là trường phái Tượng trưng và trường phái Acmeism – chủ nghĩa Đỉnh cao – là Thời đại Bạc.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Rosamund Bartlett điểm danh: _Có Karolina Pavlova, 1807 – 1893, tác giả của Dvoynaya zhizn – Cuộc sống hai mặt, 1848, và 3 chị em nhà Khvoshchinskaya – những chị em nhà Brontë của nước Nga._\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Bà cũng nhắc đến Aleksandr Alexandrov, 1783 – 1866, tác giả của cuốn hồi ký The Cavalry Maiden – Nữ kỵ binh, 1836. Sinh ra với giới tính nữ cùng tên khai sinh là Nadezhda Durova, ông đã chiến đấu với tư cách một người đàn ông trong các cuộc Chiến tranh Napoléon và được nhiều học giả đương đại nhìn nhận là người chuyển giới.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Đọc các nhà văn nữ bên cạnh những người cùng thời cũng giúp ta trở lại với một câu hỏi trong _Anna Karenina_ của Tolstoy. Những quy tắc về hôn nhân và gia đình tác động đến Anna và người anh trai Stepan Oblonsky khác nhau thế nào khi cả 2 đều có quan hệ ngoài hôn nhân?\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Ở một hướng tiếp cận khác, tiểu thuyết Làm gì? – Chto delat?, 1863 – của nhà văn xã hội chủ nghĩa Nikolai Chernyshevsky, 1828 – 1889, đã tạo ra sức ảnh hưởng to lớn đối với nhiều thế hệ nhà cách mạng về sau, bao gồm cả Vladimir Lenin, 1870 – 1924.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Anna Akhmatova, 1889 – 1966, người từng trở thành nữ hoàng không thể tranh cãi của giới nghệ sĩ theo lối sống bohemian – lối sống nghệ sĩ phóng khoáng – tại Saint Petersburg trong những năm dẫn tới Cách mạng năm 1917, đã sống một cuộc đời đầy bản lĩnh và giữ vững sự liêm chính nghệ thuật suốt những năm tháng khắc nghiệt dưới thời Joseph Stalin, 1878 – 1953.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Trong trường ca _Khúc cầu hồn,_ tên tiếng Nga là _Rekviem,_ Akhmatova viết về những năm tháng khủng bố dưới thời Stalin. Một ký ức gắn với tác phẩm là quãng thời gian bà xếp hàng bên ngoài nhà tù ở Leningrad để chờ tin con trai.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Akhmatova qua đời năm 1966. Phải đến thời cải tổ dưới thời Mikhail Gorbachev, độc giả ở Liên Xô mới được đọc _Khúc cầu hồn_ trên báo chí trong nước.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Chân dung Anna Akhmatova do họa sĩ Nathan Altman thực hiện. Nguồn: Bảo tàng Quốc gia Nga, Wikimedia Commons.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Rosamund Bartlett gợi ý 3 điểm bắt đầu: Một tuyển tập truyện ngắn của Chekhov và 2 tiểu thuyết của Tolstoy, Dostoevsky.\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "Có thể đọc theo thứ tự dưới đây, từ những truyện chỉ cần một buổi đến những cuốn sách đòi hỏi nhiều thời gian hơn. Nếu đã bị một nhân vật cuốn hút, bạn cứ đến thẳng với cuốn sách có nhân vật ấy.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Bartlett đề nghị bắt đầu bằng một tuyển tập [truyện ngắn của Anton Chekhov](https://nhavan.vn/bai-viet/ky-uc-chekhov). Điều hấp dẫn bà là sự cô đọng, ngôn ngữ giản dị, hiện đại và cách chất hài đi cùng những suy tư về đời sống.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Từ Katherine Mansfield đến Alice Munro, nhiều cây bút truyện ngắn ở những thế hệ khác nhau đã tìm đến Chekhov. Đọc ông, ta có thể bắt đầu bằng cách để ý xem truyện dừng ở đâu.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Chekhov từng hành nghề bác sĩ. Trong _Người đàn bà có con chó nhỏ,_ in năm 1899, ông kể một cuộc gặp ở Yalta. Điều tưởng chỉ là một chuyện thoáng qua trong kỳ nghỉ lại trở nên khó dứt khi 2 người đã trở về nhà.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Bartlett để _Anh em nhà Karamazov,_ cuốn tiểu thuyết cuối cùng của Fyodor Dostoevsky, ở cuối hành trình này. Trước đó, bạn có thể đọc những tiểu thuyết lớn khác của ông và cả bộ _Nhật ký nhà văn_ thường bị bỏ qua.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Lần đầu đọc _Anh em nhà Karamazov,_ ta dễ bị choáng bởi những tiếng nói trái ngược nhau. Đọc lại, ta dần nhận ra chúng được sắp đặt kỹ đến thế nào. Trên bề mặt cốt truyện là vụ sát hại người cha và những giằng xé trong gia đình.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T00:29:42.923285+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G03 – Biên tập 5 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-30T00:29:42.923285+07:00"
+}

@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `45013fa845b7` · 2026-12-29T17:11:36+00:00 · 49 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `81fe9d5374b3` · 2026-12-29T23:10:58+00:00 · 59 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: G02 – Biên tập văn học, tác giả và phê bình theo v1.3.4 → Kiểm tra và chốt lại từng bài theo v1.3.6
+Lần ghi cuối: G04 – Biên tập 22 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Kiểm tra và chốt lại từng bài theo v1.3.8
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -12,7 +12,11 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đang làm, chờ duyệt và bị chặn
 
-– `van-20261229-211525` · Đang làm · G02 – Biên tập văn học, tác giả và phê bình theo v1.3.4 → Kiểm tra và chốt lại từng bài theo v1.3.6
+– `van-20261230-003020` · Đang làm · G04 – Biên tập 22 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Kiểm tra và chốt lại từng bài theo v1.3.8
+
+– `van-20261230-002223` · Chờ duyệt · G03 – Biên tập 5 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
+
+– `van-20261229-211525` · Chờ duyệt · G02 – Biên tập văn học, tác giả và phê bình theo v1.3.4 → QA độc lập các tệp đã sửa
 
 – `van-20261230-000455` · Chờ duyệt · G01 – Chỉ bỏ CR và LF cuối 11 tệp đang có theo v1.3.5 → QA độc lập các tệp đã sửa
 
@@ -42,6 +46,10 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
+– `lexical-hyphens` · Đã xong · Chuyển dấu nối nội từ sang cảnh báo đối chiếu chính tả. Vẫn báo lỗi dấu gạch ngang ASCII dùng trong văn xuôi. → Đối chiếu nguyên ngữ trước khi chốt.
+
+– `apostrophe-in-title` · Đã xong · Validator phân biệt dấu lược âm giữa hai chữ cái với dấu nháy bao lời dẫn. → Kiểm lại tên tác phẩm nước ngoài và lời trích.
+
 – `markdown-table-check` · Đã xong · Sửa lỗi nhận dạng dòng phân cột Markdown trong validator để thực thi ngoại lệ cú pháp kỹ thuật. → Kiểm tra bảng cùng văn xuôi.
 
 – `g02-planner` · Đã xong · G02 – Tra 40 cụm qua Google Keyword Planner trên Edge. 31 có khoảng, 9 chưa có hàng. Không gán số từ biến thể. → Đọc theo đúng cụm và kỳ, tra bổ sung nếu cần.
@@ -57,10 +65,6 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 – `shared-editorial-memory` · Đã xong · Chuẩn hóa tiếp nhận thay đổi nhỏ và đề xuất qua phiên, đồng bộ ngày phiên bản và quy tắc định dạng mục III. → Dùng memory và status khi nhận repo. Giữ quy trình QA sạch cho từng bài.
 
 – `editorial-case-132` · Đã xong · Viết hoa sau dấu hai chấm trong repo và /van. Đồng bộ README và tự tăng phiên bản vá. → Tiếp nhận yêu cầu rà soát các bài cũ, sao lưu trước khi sửa.
-
-– `seo-tags-131` · Đã xong · v1.3.1: Tags d?ng danh s?ch YAML nhi?u d?ng. Ki?m tra 1.223 b?i ??ng m?u, lo?i 302 l?i b?o nh?m kh?i b?ng ??u v?o. → Gi? nguy?n gi? tr? v? th? t? th?. R? c?c ph?t hi?n kh?c theo t?ng b?i.
-
-– `seo-preflight-302` · Đã xong · Đã kiểm kê kỹ thuật 302 bài cũ, khớp 281 bản sau, 20 bài khác tiêu đề và 1 bài khác thân bài. Danh sách tệp tách khỏi kết quả. Chưa QA nội dung. → Rà từ bản hiện hành. Đối chiếu 21 thay đổi, giữ nguyên giá trị tag khi chuẩn hóa. Phiên QA độc lập chỉ nhận danh sách tệp ở bước đầu.
 
 ## Bàn giao theo việc đang mở
 

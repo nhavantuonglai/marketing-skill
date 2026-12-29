@@ -8,8 +8,8 @@ Chỉ dùng phần đúng pha. Mọi đường dẫn là nguồn đối chiếu,
 
 | Trường | Quy tắc | Nhãn |
 |---|---|---|
-| Pha 0 | Theo `skil/brand/brand-verification-protocol.md`, đối chiếu `skil/brand/brand-registry.md` và `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.6.md`; trả chênh lệch và câu hỏi, không khóa hộ | [ĐÃ XÁC MINH: Người dùng _Brand Accuracy First_ và E1] |
-| Pha 3 | Dùng `skil/brand/brand-registry.md` và `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.6.md`. Áp dụng mẫu ở mục 5 cho Astro. Đúng tác giả từng bài, giữ riêng B3/B4, không lấy danh sách nội bộ A2 làm tuyên bố công khai. | [ĐÃ XÁC MINH: Người dùng A2, B3, B4, D7, E1] |
+| Pha 0 | Theo `skil/brand/brand-verification-protocol.md`, đối chiếu `skil/brand/brand-registry.md` và `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.8.md`; trả chênh lệch và câu hỏi, không khóa hộ | [ĐÃ XÁC MINH: Người dùng _Brand Accuracy First_ và E1] |
+| Pha 3 | Dùng `skil/brand/brand-registry.md` và `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.8.md`. Áp dụng mẫu ở mục 5 cho Astro. Đúng tác giả từng bài, giữ riêng B3/B4, không lấy danh sách nội bộ A2 làm tuyên bố công khai. | [ĐÃ XÁC MINH: Người dùng A2, B3, B4, D7, E1] |
 | Văn học thuật | Tiếng Việt rõ, gọn; luận điểm có căn cứ và giới hạn, tránh khái quát tập thể | [ĐÃ XÁC MINH: skil/seo/references/source-promt-seo.txt:26–34,64–78] |
 | Chuyên khảo | Mở bằng dấu vết quan sát được, giải thích cơ chế xã hội, nêu phản biện và giới hạn | [ĐÃ XÁC MINH: Người dùng _C1: Duyệt._] |
 | Hướng dẫn | So hai phiên bản của một câu, chỉ ra thay đổi nhỏ làm đổi nhịp, cho người đọc tiêu chí tự chọn | [ĐÃ XÁC MINH: Người dùng _C2: Duyệt._] |

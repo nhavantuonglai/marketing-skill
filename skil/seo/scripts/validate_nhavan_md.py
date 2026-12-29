@@ -280,9 +280,14 @@ def inspect(path, args):
         if "..." in line:
             issue(n, "dùng … thay ...")
         # Dấu nối trong tên riêng và nhan đề gốc không phải gạch ngang văn xuôi.
-        if "-" in re.sub(r"\b[A-ZÀ-Ỹ][^\W\d_]+(?:-[A-ZÀ-Ỹ][^\W\d_]+)+\b", "", line):
+        other = re.sub(r"\b[A-ZÀ-Ỹ][^\W\d_]+(?:-[A-ZÀ-Ỹ][^\W\d_]+)+\b", "", line)
+        if "-" in re.sub(r"(?<=[^\W\d_])-(?=[^\W\d_])", "", other):
             issue(n, "kiểm tra - hoặc --, dùng – trong văn xuôi")
-        if re.search(r'''[()"'“”‘’]''',line):
+        elif "-" in other:
+            issue(n, "Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng", True)
+        # L'Avare, l'art và One’s Own: Dấu lược âm trong từ không mở hoặc đóng lời dẫn.
+        unquoted = re.sub(r"(?<=[^\W\d_])['’](?=[^\W\d_])", "", line)
+        if re.search(r'''[()"'“”‘’]''',unquoted):
             issue(n, 'Không dùng ngoặc hoặc dấu nháy trong văn xuôi')
         if re.search(r'(?<!^)(?<! )–|–(?! )| –  |  –',line):
             issue(n,'Gạch ngang cần một khoảng trắng mỗi phía, trừ đầu câu')
