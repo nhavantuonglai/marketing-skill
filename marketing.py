@@ -199,10 +199,10 @@ def check_style():
         if path.suffix != '.md':
             continue
         source = (ROOT/name).read_text(encoding='utf8')
-        if name not in VIEWS and '/work/' not in name and (not path.name.startswith('seo-article-rules-v') or
+        if name not in VIEWS and (not path.name.startswith('seo-article-rules-v') or
                 path.name in (ROOT/'skil/brand/brand-registry.md').read_text('utf8')):
-            if markdown(source)!=source:
-                errors.append(name+' (viết hoa sau dấu hai chấm)')
+            if markdown(source,lambda n,msg:print(f'Cần đọc lại {name}:{n} · {msg}'))!=source:
+                errors.append(name+' (kiểm tra viết hoa, dấu câu, gạch ngang và khoảng trắng cuối dòng)')
         if source.endswith('\n'):
             errors.append(name+' (xuống dòng cuối tệp)')
         fenced = False
@@ -460,6 +460,10 @@ def prepare_release(rows, bump, edit):
     if not section.startswith('### v'+version+' '):
         heading=f"### v{version} – {date:%d/%m/%Y} – {event['id']}"
         text=text.replace(key,key+'\n'+heading+'\n\n'+markdown(event['summary'])+'\n')
+    else:
+        heading=section.splitlines()[0]
+        title=re.sub(r'^### v[\d.]+ – (?:\d{2}/\d{2}/\d{4} – )?', '', heading)
+        text=text.replace(heading,f'### v{version} – {date:%d/%m/%Y} – {title}',1)
     stage('README.md',synced_readme(text,rows))
     return changes,edit
 
@@ -548,6 +552,11 @@ def main():
         require(active==next(e.get('release') for e in reversed(rows) if e['kind']=='skill') and
                 text.split('## Lịch sử phiên bản\n')[-1].lstrip().startswith('### v'+active+' '),
                 'Lệch phiên bản README, registry hoặc nhật ký')
+        for entry in rows:
+            if entry.get('release'):
+                date=datetime.fromisoformat(entry['at']).astimezone(timezone(timedelta(hours=7)))
+                prefix=f"### v{entry['release']} – {date:%d/%m/%Y} – "
+                require(text.count(prefix)==1,'Sai ngày hoặc thiếu mục lịch sử: '+prefix)
         check_style()
         import sessions
         sessions.check(rows)

@@ -16,11 +16,11 @@ Mốc chuyển từ cache sang kho dùng chung. [Trạng thái hiện tại](../
 
 GSC toàn kỳ: 367 click / 8.340 hiển thị. Hai kỳ 28 ngày kết thúc 29/11 và 27/12: 11/161 → 3/1.013. Chín ngày trong 11–20/12 có 935 hiển thị không click. Không có log để quy nguyên nhân cho công cụ dò index. Theo chủ website, tạm ngưng hoạt động 26/11–08/12; không dùng kỳ đó làm chuẩn. Hai lần đổi `/article/` → `/van/` → `/bai-viet/` giải thích lịch sử 190 URL của 93 slug, chưa chứng minh tranh hạng. Không sửa tiêu đề hàng loạt.
 
-Lộ trình 90 ngày: Ngày 1–14 chốt cụm và chứng cứ, 15–42 biên tập và QA theo lô, 43–60 nối bài chính với nhánh, 61–90 so kỳ hoạt động ổn định và trình duyệt các bài lệch trục. Chỉ đề xuất viết mới sau khi đối chiếu kho.
+Lộ trình 90 ngày: Ngày 1 – 14 chốt cụm và chứng cứ, 15 – 42 biên tập và QA theo lô, 43 – 60 nối bài chính với nhánh, 61 – 90 so kỳ hoạt động ổn định và trình duyệt các bài lệch trục. Chỉ đề xuất viết mới sau khi đối chiếu kho.
 
 ## Chờ xử lý
 
-Pha 4 cần phiên độc lập. Tổng 65 cờ ban đầu, 45 thuộc `am-thanh-bien-mat` gồm cả năm ấn bản. Cần nguồn văn bản, tư liệu điền dã, quyền trích dẫn và thống kê. Chưa có kết luận QA. Pha 5–6 chưa thực hiện. Không dùng danh sách rà soát làm danh sách xóa.
+Pha 4 cần phiên độc lập. Tổng 65 cờ ban đầu, 45 thuộc `am-thanh-bien-mat` gồm cả năm ấn bản. Cần nguồn văn bản, tư liệu điền dã, quyền trích dẫn và thống kê. Chưa có kết luận QA. Pha 5 – 6 chưa thực hiện. Không dùng danh sách rà soát làm danh sách xóa.
 
 ## Đồng bộ
 

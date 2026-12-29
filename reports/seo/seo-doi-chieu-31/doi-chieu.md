@@ -16,16 +16,16 @@ Ngày 29 tháng 12 năm 2026. Tuyến H, Pha 0. Mốc đầu vào main `1eda2147
 
 | Mã | Cũ → mới | Phân loại và tác động | Cách kiểm |
 |---|---|---|---|
-| M1 | C:21,30,38 → V:12–16,25–26 | Trùng. Giữ thể loại, mạch lập luận, phản biện và dung lượng thích hợp. Đoạn trên 500 ký tự và mức giữ 90 phần trăm chỉ là số liệu lịch sử. | Đọc cả đoạn trước và sau, giữ chứng cứ cạnh lời giải thích. |
+| M1 | C:21,30,38 → V:12–16,25–26 | Trùng. Giữ thể loại, mạch lập luận, phản biện và dung lượng thích hợp. Đoạn trên 500 ký tự và mức giữ 90% chỉ là số liệu lịch sử. | Đọc cả đoạn trước và sau, giữ chứng cứ cạnh lời giải thích. |
 | M2 | C:39 → V:32–34,38–39 | Trùng một phần. Dùng gạch dưới thay ngoặc kép, dấu câu thuộc câu nhấn ở trong. Giữ cú pháp kỹ thuật. | Kiểm câu trọn vẹn, khối trích dài và YAML riêng. |
 | M3 | C:34,41–42 → V:13,51,55 và Đ:19–23 | Trùng về bảo toàn bài, không tự xuất bản, tách đo sau đăng. Bổ sung quy trình giao nháp và kiểm riêng. | Kiểm slug, ngày, tác giả, metadata và H1 sau render khi có đầu vào. |
-| X1 | H sửa trực tiếp 118 bài qua nhiều cụm → R:87–89, Đ:18–23 | Xung đột quy trình. Giao nháp riêng, có phiên bản, 3–5 bài, được thử 1. QA phiên sạch. Không chuyển trạng thái đợt 31 thành QA đạt. | Đối chiếu đúng bản trước khi giao; không ghi đè cùng slug. |
+| X1 | H sửa trực tiếp 118 bài qua nhiều cụm → R:87–89, Đ:18–23 | Xung đột quy trình. Giao nháp riêng, có phiên bản, 3 – 5 bài, được thử 1. QA phiên sạch. Không chuyển trạng thái đợt 31 thành QA đạt. | Đối chiếu đúng bản trước khi giao; không ghi đè cùng slug. |
 | X2 | C:39, H cấm ngoặc → V:22,36–39,41,55–65 | Xung đột với quy định chú giải, tên, năm, nguồn. Giữ ngoặc theo chức năng, ngoại lệ riêng tư B4 và dấu nháy cú pháp YAML. | Thử trích 39 và 40 chữ; thiếu trang thì ghi phiếu, không đoán. |
-| X3 | C:39 → V:49 | Trần 46 và mô tả tối đa 160 chưa đủ để kết luận đạt. V yêu cầu title dưới 65, bắt đầu bằng từ khóa, kiểm thêm bản render; description 150–160 có thông điệp. | Kiểm riêng giá trị, hậu tố và ý nghĩa. Không tự cắt theo số ký tự. |
+| X3 | C:39 → V:49 | Trần 46 và mô tả tối đa 160 chưa đủ để kết luận đạt. V yêu cầu title dưới 65, bắt đầu bằng từ khóa, kiểm thêm bản render; description 150 – 160 có thông điệp. | Kiểm riêng giá trị, hậu tố và ý nghĩa. Không tự cắt theo số ký tự. |
 | X4 | C:8,24,31–33,38 → Đ:7,15–23 | Loại bỏ việc nạp thêm bộ cũ hoặc tự tra web trong lúc viết. Dữ liệu thiếu chuyển về đúng pha, không mở dịch vụ ngoài ở Pha 0, 3, 4. | Xác nhận phiếu nguồn và phạm vi đã giao, MCP tắt ngoài Pha 1. |
 | X5 | C:20–21,38 và H → G:18, V:40–41 | Bổ sung cờ tại mệnh đề thiếu nguồn, phiếu ngoài bài và chặn xuất bản. Không thay lời kể chưa xác minh bằng sự kiện giả. | Kiểm từng số liệu, trích dẫn, tên gốc, niên đại và từng nguồn. |
 | X6 | H giảm liên kết theo danh sách slug → C:40, V:13, Đ:18 | Cách xử lý cũ lệch cả C:40. Không dùng số liên kết giảm làm thước đo chất lượng hoặc tái chạy kịch bản. | Đọc ngữ cảnh và đích từng liên kết trước khi đề nghị gỡ. |
-| X7 | C:38, H → V:10–13,16,47–48 | Bổ sung vị trí từ khóa cho bài SEO, không có mật độ tối thiểu, trên 2 phần trăm chỉ cảnh báo. Không áp khung chuyên khảo cho tản văn hay bài làm mới. | Xác định chế độ trước khi đánh giá tiêu đề và các mục. |
+| X7 | C:38, H → V:10–13,16,47–48 | Bổ sung vị trí từ khóa cho bài SEO, không có mật độ tối thiểu, trên 2% chỉ cảnh báo. Không áp khung chuyên khảo cho tản văn hay bài làm mới. | Xác định chế độ trước khi đánh giá tiêu đề và các mục. |
 
 ## Phần có thể nhập sau khi duyệt
 

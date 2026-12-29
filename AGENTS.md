@@ -9,3 +9,5 @@ Kiểm riêng khả năng đọc từng gốc, không suy quyền ghi. Phiên th
 Ghi lịch sử qua marketing.py và chạy check. Chỉ sửa trực tiếp bài được giao khi đã sao lưu trong tracking theo phiên. Không tự commit, push, xuất bản. Chỉ xác nhận đồng bộ khi có chứng cứ Git.
 
 Sau dấu hai chấm trong văn bản trình bày, viết hoa chữ đầu tiên, kể cả khi có dấu mở trích dẫn, liên kết hoặc ký hiệu nhấn mạnh. Ví dụ: _Một câu chuyện._ Giữ nguyên cú pháp kỹ thuật, mã, khóa YAML, URL, email, đường dẫn và định danh. Không sửa nguyên văn nguồn để ép kiểu chữ; nếu cần, chuyển sang lời dẫn gián tiếp có căn cứ. Áp dụng trong repo và `/van`. Mỗi sự kiện cập nhật skill tự tăng Z trong vX.Y.Z. Chỉ tăng X hoặc Y khi chủ biên yêu cầu rõ. Đọc mục Quy ước tệp và trình bày trong README.md trước khi ghi.
+
+Với mỗi yêu cầu thay đổi, xác định phạm vi theo mục Phạm vi ghi nhớ trong README.md, đồng bộ quy tắc dùng chung cả khi thay đổi nhỏ, ghi sự kiện và kiểm tra. Báo rõ đã nạp vào skill, chỉ dùng trong phiên hay chờ duyệt. Áp dụng mục III trong quy chuẩn đang vận hành cho toàn bộ văn bản Markdown. Với QA độc lập, chỉ mở bản quy chuẩn hiện hành trước khi chốt bước 1.

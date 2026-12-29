@@ -317,7 +317,7 @@ image: https://nhavan.org/anh/van/doc-hieu-tho-02.jpg
 
 Chẳng hạn, nếu câu hỏi yêu cầu xác định người đang nói, hãy khoanh các từ xưng hô. Nếu đề hỏi tâm trạng thay đổi thế nào, hãy đánh dấu chỗ lời kể chuyển thành lời gọi hoặc câu hỏi.
 
-Khi đáp án của bạn khác phần gợi ý, thử đổi vai: chi tiết nào trong bài thơ có thể khiến bạn phải sửa cách hiểu của mình?
+Khi đáp án của bạn khác phần gợi ý, thử đổi vai: Chi tiết nào trong bài thơ có thể khiến bạn phải sửa cách hiểu của mình?
 
 ## Đọc hiểu Sóng của Xuân Quỳnh
 
@@ -449,7 +449,7 @@ Câu 5: Nêu bài học về thái độ sống và giá trị mà em rút ra đ
 
 ### Gợi ý đọc hiểu Việt Bắc
 
-Câu 1. Bối cảnh là cuộc chia tay vào tháng 10 năm 1954, khi các cơ quan trung ương rời chiến khu Việt Bắc về Hà Nội. Mười lăm năm gợi quãng thời gian gắn bó từ thời kỳ vận động cách mạng trước năm 1945 đến năm 1954. [CẦN KIỂM CHỨNG]
+Câu 1. Bối cảnh là cuộc chia tay vào tháng 10 năm 1954, khi các cơ quan trung ương rời chiến khu Việt Bắc về Hà Nội. 15 năm gợi quãng thời gian gắn bó từ thời kỳ vận động cách mạng trước năm 1945 đến năm 1954. [CẦN KIỂM CHỨNG]
 
 Câu 2. Bốn câu đầu là lời người ở lại hỏi người ra đi có còn nhớ mình và nhớ cội nguồn hay không. Bốn câu sau chuyển sang cảm nhận của người ra đi khi nghe tiếng gọi và nhìn thấy người đưa tiễn.
 

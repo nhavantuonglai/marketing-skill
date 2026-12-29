@@ -258,7 +258,7 @@ Hơn nữa, _Truyện Kiều_ là tác phẩm mà để thực sự thấu hiể
 
 Những khổ đau về số phận, những day dứt về đạo đức, những băn khoăn về nghĩa vụ và tình cảm mà Kiều phải đối mặt không phải là những vấn đề trừu tượng mà là những vấn đề hiện thực mà mỗi con người đều có thể gặp phải trong cuộc sống.
 
-Một học sinh trung học có thể đọc _Truyện Kiều_ như một câu chuyện tình yêu bi thương, nhưng một người đã ngoài ba mươi, đã trải qua những lựa chọn khó khăn trong đời, sẽ thấy trong Kiều hình bóng của chính mình – những lúc phải lựa chọn giữa hạnh phúc cá nhân và trách nhiệm gia đình, giữa theo đuổi lý tưởng và chấp nhận thực tại.
+Một học sinh trung học có thể đọc _Truyện Kiều_ như một câu chuyện tình yêu bi thương, nhưng một người đã ngoài 30, đã trải qua những lựa chọn khó khăn trong đời, sẽ thấy trong Kiều hình bóng của chính mình – những lúc phải lựa chọn giữa hạnh phúc cá nhân và trách nhiệm gia đình, giữa theo đuổi lý tưởng và chấp nhận thực tại.
 
 Đó là lúc _Truyện Kiều_ không còn chỉ là một tác phẩm văn học mà trở thành một người bạn tâm giao, một tấm gương để soi vào chính mình.
 

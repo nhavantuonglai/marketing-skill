@@ -7,7 +7,7 @@ import re
 import sys
 import unicodedata
 from urllib.parse import urlsplit
-from editorial_case import capitalize
+from editorial_case import capitalize, number_issues, sentence_issue
 
 FLAG = "[CẦN KIỂM CHỨNG]"
 ALLOW = set("SEO ADN AI".split())
@@ -226,6 +226,12 @@ def inspect(path, args):
     for n, line in prose(lines, start, image, issue):
         if capitalize(line) != line:
             issue(n, "Viết hoa chữ đầu tiên sau dấu hai chấm")
+        for finding in number_issues(line):
+            issue(n, finding, True)
+        if sentence_issue(INLINE.sub('~', lines[n-1])):
+            issue(n, 'Kiểm tra chữ đầu câu và tên riêng', True)
+        if "—" in line:
+            issue(n, "Dùng gạch ngang – trong văn xuôi")
         if FLAG in line:
             flags += line.count(FLAG)
             issue(n, FLAG)

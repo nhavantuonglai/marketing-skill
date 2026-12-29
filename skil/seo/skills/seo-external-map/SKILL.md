@@ -4,7 +4,7 @@ description: "Bản đồ tùy chọn cho kỹ năng ngoài, chỉ tra cứu khi
 ---
 # Tích hợp có chọn lọc
 
-Không phải phụ thuộc runtime. Không tải/cài trong Pha 0–6. Tên dưới đây theo bộ lệnh người dùng cung cấp; kiểm phiên bản cục bộ trước khi gọi. Nếu thiếu, làm thủ công theo bảng. Không chuyển quyền mạng, ghi hoặc MCP cho skill ngoài.
+Không phải phụ thuộc runtime. Không tải/cài trong Pha 0 – 6. Tên dưới đây theo bộ lệnh người dùng cung cấp; kiểm phiên bản cục bộ trước khi gọi. Nếu thiếu, làm thủ công theo bảng. Không chuyển quyền mạng, ghi hoặc MCP cho skill ngoài.
 
 | AgriciDaniel/claude-seo | Đầu ra cần lấy |
 |---|---|

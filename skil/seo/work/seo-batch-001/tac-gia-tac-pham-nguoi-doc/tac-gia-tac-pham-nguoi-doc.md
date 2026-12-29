@@ -7,7 +7,7 @@ tags: ["viet lach", "ky nang viet", "nha van", "van chuong", "tac gia", "tac pha
 author: nguyen dan nguyen
 ---
 
-_Mối quan hệ giữa tác giả, tác phẩm và người đọc hiện ra trong một câu hỏi nhỏ: vì sao ta từng nghi ngờ lão Hạc, rồi lại thấy mình đã vội vàng?_
+_Mối quan hệ giữa tác giả, tác phẩm và người đọc hiện ra trong một câu hỏi nhỏ: Vì sao ta từng nghi ngờ lão Hạc, rồi lại thấy mình đã vội vàng?_
 
 Có cuốn sách ta đọc lại sau mười năm và bỗng thấy thương một nhân vật từng khiến mình khó chịu. Văn bản vẫn thế. Điều gì trong trải nghiệm của người đọc đã làm thay đổi cách tiếp nhận tác phẩm?
 
@@ -35,7 +35,7 @@ Chính vì vậy, cùng một tác phẩm nhưng mỗi người đọc lại có
 
 Điều đặc biệt trong mối liên hệ giữa tác giả và tác phẩm là sự tách biệt về thời gian và không gian. Một tác phẩm có thể được viết cách đây hàng trăm năm, nhưng khi người đọc đương đại mở trang sách, họ vẫn có thể cảm nhận được những xúc động, suy tư mà tác giả đã gửi gắm.
 
-Đây là sức mạnh vượt thời gian của văn học. Tác phẩm trở thành chiếc cầu nối giữa quá khứ và hiện tại, giữa tâm hồn của người viết và người đọc dù họ có thể không bao giờ gặp nhau. Khi đọc Truyện Kiều của Nguyễn Du, độc giả thế kỷ hai mươi mốt vẫn có thể thấu hiểu nỗi đau của Thúy Kiều, dù hoàn cảnh xã hội đã thay đổi hoàn toàn.
+Đây là sức mạnh vượt thời gian của văn học. Tác phẩm trở thành chiếc cầu nối giữa quá khứ và hiện tại, giữa tâm hồn của người viết và người đọc dù họ có thể không bao giờ gặp nhau. Khi đọc Truyện Kiều của Nguyễn Du, độc giả thế kỷ XXI vẫn có thể thấu hiểu nỗi đau của Thúy Kiều, dù hoàn cảnh xã hội đã thay đổi hoàn toàn.
 
 Đó là bởi vì những giá trị nhân văn, những cảm xúc chân thật mà tác giả khắc họa vẫn còn nguyên giá trị xuyên suốt các thời đại.
 
@@ -71,7 +71,7 @@ Nhiều nhà văn đã từng bày tỏ sự ngạc nhiên khi độc giả ch�
 
 Mối quan hệ giữa tác phẩm và người đọc không phải là một cuộc gặp gỡ thoáng qua mà là một quá trình tương tác kéo dài theo thời gian. Một tác phẩm hay có thể được đọc lại nhiều lần trong đời, và mỗi lần đọc lại là một lần gặp gỡ mới với những cảm xúc và nhận thức khác biệt.
 
-Điều này xuất phát từ sự thay đổi của chính người đọc qua từng giai đoạn cuộc đời. Một cuốn sách mà ta yêu thích ở tuổi hai mươi có thể mang lại những xúc cảm hoàn toàn khác khi đọc lại ở tuổi bốn mươi.
+Điều này xuất phát từ sự thay đổi của chính người đọc qua từng giai đoạn cuộc đời. Một cuốn sách mà ta yêu thích ở tuổi 20 có thể mang lại những xúc cảm hoàn toàn khác khi đọc lại ở tuổi 40.
 
 Lúc trẻ, ta có thể bị cuốn hút bởi cốt truyện ly kỳ và những tình tiết kịch tính, nhưng khi trưởng thành, ta lại chú ý nhiều hơn đến chiều sâu tâm lý của nhân vật và những thông điệp sâu xa về cuộc sống mà tác giả muốn truyền tải.
 
@@ -259,7 +259,7 @@ Một trong những thách thức lớn nhất trong mối quan hệ giữa tác
 
 image: https://nhavan.org/anh/van/tac-gia-tac-pham-nguoi-doc-02.jpg
 
-Ví dụ, nhiều tác phẩm kinh điển phương Tây viết trong thế kỷ mười chín thường phản ánh những định kiến về giới tính, chủng tộc hay giai cấp mà ngày nay chúng ta coi là lỗi thời và không phù hợp.
+Ví dụ, nhiều tác phẩm kinh điển phương Tây viết trong thế kỷ XIX thường phản ánh những định kiến về giới tính, chủng tộc hay giai cấp mà ngày nay chúng ta coi là lỗi thời và không phù hợp.
 
 Điều này đặt ra câu hỏi khó khăn, liệu chúng ta có nên đọc những tác phẩm đó với con mắt phê phán của thời đại hiện tại, hay cần đặt chúng trong bối cảnh lịch sử để hiểu đúng ý nghĩa ban đầu mà tác giả muốn truyền tải.
 
@@ -473,7 +473,7 @@ Quan trọng là tìm được sự cân bằng giữa việc đọc để thư 
 
 ## Tác giả, tác phẩm và người đọc gắn bó với nhau như thế nào?
 
-Thử ghi lại hai câu khi đọc _Lão Hạc:_ một câu về điều ông giáo biết, một câu về điều bạn đoán. Đến cuối truyện, hãy xem câu nào cần sửa.
+Thử ghi lại hai câu khi đọc _Lão Hạc:_ Một câu về điều ông giáo biết, một câu về điều bạn đoán. Đến cuối truyện, hãy xem câu nào cần sửa.
 
 Khoảng cách giữa hai câu ấy là nơi ta thấy được công việc của cả ba phía. Tác giả chọn người kể, tác phẩm đặt từng chi tiết vào một thời điểm, người đọc dự đoán rồi trở lại kiểm tra dự đoán của mình.
 

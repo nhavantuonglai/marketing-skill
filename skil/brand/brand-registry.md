@@ -4,9 +4,9 @@ Ngày 2026-12-29 • `locked/verified` theo từng trường đã duyệt A1–E
 
 | Quyết định | Phạm vi | Nguồn |
 |---|---|---|
-| A1 | Khóa tên đầy đủ/ngắn, phương châm, người sáng lập, định danh, năm, tiền thân, mô hình, sứ mệnh, lĩnh vực, độc giả, font như bên dưới | [ĐÃ XÁC MINH: Người dùng “A1: Duyệt toàn bộ.”] |
-| B7 | Cho dùng nội bộ, giới thiệu công khai và Person đối với trường phù hợp đã xác minh. B3/B4 ưu tiên tuyệt đối. Không chuyển mọi dữ kiện thành thuộc tính schema, không gán mặc định cho mọi bài. | [ĐÃ XÁC MINH: Người dùng “B7: C”] |
-| E1 cập nhật | Bản vận hành mới nhất đã duyệt `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.2.md`. Bản trước chỉ lưu trữ. | [ĐÃ XÁC MINH: Chủ biên duyệt quy tắc phiên bản và viết hoa sau dấu hai chấm ngày 29/12/2026] |
+| A1 | Khóa tên đầy đủ/ngắn, phương châm, người sáng lập, định danh, năm, tiền thân, mô hình, sứ mệnh, lĩnh vực, độc giả, font như bên dưới | [ĐÃ XÁC MINH: Người dùng _A1: Duyệt toàn bộ._] |
+| B7 | Cho dùng nội bộ, giới thiệu công khai và Person đối với trường phù hợp đã xác minh. B3/B4 ưu tiên tuyệt đối. Không chuyển mọi dữ kiện thành thuộc tính schema, không gán mặc định cho mọi bài. | [ĐÃ XÁC MINH: Người dùng _B7: C_] |
+| E1 cập nhật | Bản vận hành mới nhất đã duyệt `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.2.md`. Bản trước chỉ lưu trữ. | [ĐÃ XÁC MINH: Chủ biên áp dụng mục III cho Markdown và yêu cầu ghi nhớ dùng chung trong repo.] |
 
 | Trường | Giá trị và phạm vi | Bằng chứng |
 |---|---|---|
@@ -21,18 +21,18 @@ Ngày 2026-12-29 • `locked/verified` theo từng trường đã duyệt A1–E
 | Độc giả được nhắc tới | Học sinh, sinh viên, giới trí thức và người yêu viết; không phải số liệu nhân khẩu học | [ĐÃ XÁC MINH: ../nhavan.vn/src/pages/thong-tin.md:10 và https://nhavan.vn/] |
 | Nội dung | Văn học, kỹ năng viết lách, văn hóa đọc | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:3] |
 | Canonical | https://nhavan.vn, không slash cuối đường dẫn bài | [ĐÃ XÁC MINH: ../nhavan.vn/astro.config.mjs:32 và ../nhavan.vn/src/config.yaml:5–7] |
-| Media | https://nhavan.org | [ĐÃ XÁC MINH: Người dùng “nhavan.org (domain phụ/Cloudflare R2 lưu ảnh & tài nguyên tĩnh)”] |
-| Triển khai mục tiêu | Astro, Workers & Pages, đã có luồng IndexNow | [ĐÃ XÁC MINH: Người dùng “triển khai trên Cloudflare Workers & Pages, đã có quy trình bắn IndexNow”] |
+| Media | https://nhavan.org | [ĐÃ XÁC MINH: Người dùng _nhavan.org (domain phụ/Cloudflare R2 lưu ảnh & tài nguyên tĩnh)_] |
+| Triển khai mục tiêu | Astro, Workers & Pages, đã có luồng IndexNow | [ĐÃ XÁC MINH: Người dùng _triển khai trên Cloudflare Workers & Pages, đã có quy trình bắn IndexNow_] |
 | Email | nhavan.org@gmail.com | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:10] |
 | Điện thoại | +84 87777 8770 (cùng chữ số với trang Thông tin) | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:9] |
 | Địa chỉ hiển thị | 20 Lê Lợi, Thuận Hóa, Thành phố Huế | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:11 và https://github.com/nhavanvn] |
 | Kênh tổ chức | https://github.com/nhavanvn · https://www.linkedin.com/company/nhavan · https://open.spotify.com/show/03gaZ0ByJH9RdhLP896glw | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:97–100] |
 | Logo khai báo schema | https://nhavan.org/favicon-473472.ico | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:83] |
 | Font cấu hình | Be Vietnam Pro | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:49] |
-| Màu chuẩn | `--aw-color-primary` = `#78a181` | [ĐÃ XÁC MINH: ../nhavan.vn/src/assets/tailwind.css:7 và người dùng A4 “màu chuẩn là primary”] |
-| Màu phụ | `--aw-color-paper` = `#473472`; không nhầm với biến page | [ĐÃ XÁC MINH: ../nhavan.vn/src/assets/tailwind.css:9 và người dùng A4 “màu phụ là paper”] |
+| Màu chuẩn | `--aw-color-primary` = `#78a181` | [ĐÃ XÁC MINH: ../nhavan.vn/src/assets/tailwind.css:7 và người dùng A4 _màu chuẩn là primary_] |
+| Màu phụ | `--aw-color-paper` = `#473472`; không nhầm với biến page | [ĐÃ XÁC MINH: ../nhavan.vn/src/assets/tailwind.css:9 và người dùng A4 _màu phụ là paper_] |
 
-## Cá nhân — không mặc định là tác giả mọi bài
+## Cá nhân – không mặc định là tác giả mọi bài
 
 | Trường | Giá trị | Bằng chứng |
 |---|---|---|
@@ -41,28 +41,28 @@ Ngày 2026-12-29 • `locked/verified` theo từng trường đã duyệt A1–E
 | Person.jobTitle | Nhà văn, Nhà nghiên cứu văn học | [ĐÃ XÁC MINH: ../nhavan.vn/src/config.yaml:130] |
 | Vai trò tại thư viện | Tổng biên tập | [ĐÃ XÁC MINH: ../nhavan.vn/src/content/author/nguyen-dan-nguyen.md:3] |
 | Sáng lập | Nguyễn Đan Nguyên | [ĐÃ XÁC MINH: ../nhavan.vn/src/pages/thong-tin.md:30] |
-| Person.url | https://nhavan.vn/thong-tin thay cho .org trong cấu hình cũ; kiểm tra khi duyệt PR | [ĐÃ XÁC MINH: Người dùng “B5: A, vì domain chính là nhavan.vn”] |
+| Person.url | https://nhavan.vn/thong-tin thay cho .org trong cấu hình cũ; kiểm tra khi duyệt PR | [ĐÃ XÁC MINH: Người dùng _B5: A, vì domain chính là nhavan.vn_] |
 | Person.sameAs | Chưa xuất liên kết nào. B6 chỉ cho phép khảo sát, xem bảng đối chiếu bên dưới. | [CẦN XÁC MINH] |
-| Danh tính người yêu cầu | Nguyễn Đan Nguyên (nhavantuonglai), cùng người được mô tả ở dòng 3 của prompt | [ĐÃ XÁC MINH: Người dùng “B1: Xác nhận”] |
-| Nghề nghiệp và vai trò | Chuyên viên marketing, nhà văn, nhà nghiên cứu văn học, Tổng biên tập | [ĐÃ XÁC MINH: Người dùng “B2.1: Xác nhận”, “B2.2: Xác nhận”, “B2.3: Xác nhận”, “B2.4: Xác nhận”] |
-| Kinh nghiệm | Nghiên cứu văn học, kỹ năng viết lách và văn hóa đọc từ 2016; 10 năm tính đến 2026. Ưu tiên ghi năm bắt đầu, không gán sang marketing. | [ĐÃ XÁC MINH: Người dùng “B2.5: Xác nhận”, “B2.9: 10 năm kinh nghiệm được tính từ năm 2016, thuộc lĩnh vực nghiên cứu (match với Lĩnh vực trong A1)”] |
-| Tổng số sách | 3 đầu sách đã xuất bản, chỉ công bố số tổng hợp | [ĐÃ XÁC MINH: Người dùng “B2.6: Xác nhận”] |
-| Tổng số bản in | 200.000 bản in, không phải số đã bán hoặc đã phát hành | [ĐÃ XÁC MINH: Người dùng “B2.7: Xác nhận”, “B2.10: 200.000 bản là số bản in”] |
-| Giảng dạy | Giảng viên đào tạo nhà văn trẻ | [ĐÃ XÁC MINH: Người dùng “B2.8: Xác nhận”] |
-| Quyền riêng tư B3 | Danh mục và thông tin từng sách: Không công khai, không đưa vào schema, ví dụ hay phiếu bàn giao | [ĐÃ XÁC MINH: Người dùng “B3: Không công khai”] |
-| Quyền riêng tư B4 | Năm sinh, giải thưởng, học vấn, chuyên ngành đào tạo, đơn vị công tác/giảng dạy: Để trống, bỏ khỏi đầu ra và Person, không yêu cầu bổ sung. Vai trò đã duyệt ở B2 được giữ. | [ĐÃ XÁC MINH: Người dùng “B4: Không công khai, để trống”] |
+| Danh tính người yêu cầu | Nguyễn Đan Nguyên (nhavantuonglai), cùng người được mô tả ở dòng 3 của prompt | [ĐÃ XÁC MINH: Người dùng _B1: Xác nhận_] |
+| Nghề nghiệp và vai trò | Chuyên viên marketing, nhà văn, nhà nghiên cứu văn học, Tổng biên tập | [ĐÃ XÁC MINH: Người dùng _B2.1: Xác nhận,_ _B2.2: Xác nhận,_ _B2.3: Xác nhận,_ _B2.4: Xác nhận_] |
+| Kinh nghiệm | Nghiên cứu văn học, kỹ năng viết lách và văn hóa đọc từ 2016; 10 năm tính đến 2026. Ưu tiên ghi năm bắt đầu, không gán sang marketing. | [ĐÃ XÁC MINH: Người dùng _B2.5: Xác nhận,_ _B2.9: 10 năm kinh nghiệm được tính từ năm 2016, thuộc lĩnh vực nghiên cứu (match với Lĩnh vực trong A1)_] |
+| Tổng số sách | 3 đầu sách đã xuất bản, chỉ công bố số tổng hợp | [ĐÃ XÁC MINH: Người dùng _B2.6: Xác nhận_] |
+| Tổng số bản in | 200.000 bản in, không phải số đã bán hoặc đã phát hành | [ĐÃ XÁC MINH: Người dùng _B2.7: Xác nhận,_ _B2.10: 200.000 bản là số bản in_] |
+| Giảng dạy | Giảng viên đào tạo nhà văn trẻ | [ĐÃ XÁC MINH: Người dùng _B2.8: Xác nhận_] |
+| Quyền riêng tư B3 | Danh mục và thông tin từng sách: Không công khai, không đưa vào schema, ví dụ hay phiếu bàn giao | [ĐÃ XÁC MINH: Người dùng _B3: Không công khai_] |
+| Quyền riêng tư B4 | Năm sinh, giải thưởng, học vấn, chuyên ngành đào tạo, đơn vị công tác/giảng dạy: Để trống, bỏ khỏi đầu ra và Person, không yêu cầu bổ sung. Vai trò đã duyệt ở B2 được giữ. | [ĐÃ XÁC MINH: Người dùng _B4: Không công khai, để trống_] |
 
 ## Giá trị, giọng văn và giới hạn
 
 | Trường | Cách hiểu | Bằng chứng |
 |---|---|---|
-| Định hướng nội bộ | Chia sẻ tri thức, bảo tồn di sản ngôn từ, nuôi dưỡng văn hóa đọc. Không công bố thành danh sách giá trị cốt lõi. | [ĐÃ XÁC MINH: Người dùng “A2: B.”] |
-| Nghiên cứu | Từ sự kiện cụ thể đến phân tích, chứng cứ, phản biện và giới hạn nhận định | [ĐÃ XÁC MINH: Người dùng “C1: Duyệt.”] |
-| Thực hành | So sánh ví dụ, giải thích nguyên lý và đưa tiêu chí tự thực hành | [ĐÃ XÁC MINH: Người dùng “C2: Duyệt.”] |
-| Tản văn | Bảo tồn ngôi kể, ký ức, nhịp điệu, khoảng lặng và chữ thường có chủ ý; không ép cấu trúc SEO học thuật | [ĐÃ XÁC MINH: Người dùng “C3: Duyệt.”] |
+| Định hướng nội bộ | Chia sẻ tri thức, bảo tồn di sản ngôn từ, nuôi dưỡng văn hóa đọc. Không công bố thành danh sách giá trị cốt lõi. | [ĐÃ XÁC MINH: Người dùng _A2: B._] |
+| Nghiên cứu | Từ sự kiện cụ thể đến phân tích, chứng cứ, phản biện và giới hạn nhận định | [ĐÃ XÁC MINH: Người dùng _C1: Duyệt._] |
+| Thực hành | So sánh ví dụ, giải thích nguyên lý và đưa tiêu chí tự thực hành | [ĐÃ XÁC MINH: Người dùng _C2: Duyệt._] |
+| Tản văn | Bảo tồn ngôi kể, ký ức, nhịp điệu, khoảng lặng và chữ thường có chủ ý; không ép cấu trúc SEO học thuật | [ĐÃ XÁC MINH: Người dùng _C3: Duyệt._] |
 | Giọng mục tiêu | Học thuật rõ, gọn, chính xác, đọc trực tuyến thuận lợi | [ĐÃ XÁC MINH: skil/seo/references/source-promt-seo.txt:26–34] |
 | Điều cấm | Quy chụp tập thể, kỳ thị, công kích, nhồi từ khóa | [ĐÃ XÁC MINH: skil/seo/references/source-promt-seo.txt:33–34,71–73,83] |
-| Cách mô tả hạ tầng công khai | nhavan.vn dùng Astro trên Cloudflare Workers & Pages, media nhavan.org trên Cloudflare R2, đã triển khai IndexNow. Vercel là hạ tầng cũ. Thông tin khác trong README, bio GitHub và trang giới thiệu cần rà khi có PR. | [ĐÃ XÁC MINH: Người dùng “A3: Duyệt toàn bộ.”] |
+| Cách mô tả hạ tầng công khai | nhavan.vn dùng Astro trên Cloudflare Workers & Pages, media nhavan.org trên Cloudflare R2, đã triển khai IndexNow. Vercel là hạ tầng cũ. Thông tin khác trong README, bio GitHub và trang giới thiệu cần rà khi có PR. | [ĐÃ XÁC MINH: Người dùng _A3: Duyệt toàn bộ._] |
 | Prompt gốc | SHA-256 `7439a9665600395ae593e31e1b619844a79312852ce10d907bc807a422f7cd6d` | [ĐÃ XÁC MINH: skil/seo/references/source-promt-seo.txt] |
 
 ## B6 · Đối chiếu công khai 2026-12-29, chưa cấp quyền xuất sameAs

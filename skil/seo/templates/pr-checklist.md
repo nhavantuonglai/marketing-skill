@@ -8,7 +8,7 @@ Ghi phạm vi, URL, lý do, phiên bản trước/sau, người duyệt và các
 
 – [ ] Slug đã index không đổi, canonical nhavan.vn đúng, robots và sitemap nhất quán.
 
-– [ ] Một H1; title gốc tối đa 46 và bản kết xuất tối đa 65, description 150–160, heading và liên kết đúng.
+– [ ] Một H1; title gốc tối đa 46 và bản kết xuất tối đa 65, description 150 – 160, heading và liên kết đúng.
 
 – [ ] Ảnh HTTPS nhavan.org có thật, alt phù hợp, kiểm hiển thị di động.
 
@@ -21,3 +21,5 @@ Ghi phạm vi, URL, lý do, phiên bản trước/sau, người duyệt và các
 – [ ] Bàn giao URL thay đổi và mốc đo cho luồng IndexNow sau triển khai, không gửi trùng.
 
 – [ ] Viết hoa chữ đầu sau dấu hai chấm trong văn bản trình bày.
+
+– [ ] Rà tiêu đề theo kiểu câu, tên riêng, dấu câu bên trong `_…_`, khoảng trắng cuối dòng, số đếm, số thứ tự, tỷ lệ, niên đại và thế kỷ theo mục 3.

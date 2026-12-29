@@ -1,4 +1,4 @@
-# AgriciDaniel/claude-seo — đối chiếu ngoại tuyến
+# AgriciDaniel/claude-seo – đối chiếu ngoại tuyến
 
 Tên lệnh theo danh sách người dùng, không giả định đã cài. Chỉ dùng hàng thuộc pha hiện tại như phương pháp thủ công, không tự chạy lệnh ngoài, đọc thêm skill, gửi dữ liệu hay bật MCP.
 

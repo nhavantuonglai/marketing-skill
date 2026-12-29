@@ -8,7 +8,7 @@ Ngoại lệ ưu tiên: QA được giao đích danh dùng phiên mới, đọc 
 
 Phiên thường chọn đúng nhóm qua `data/seo/index.md` hoặc `python marketing.py find`. Tra `history/history.txt` và JSON mới nhất đúng tệp. Lấy quy chuẩn mới nhất đã duyệt, không lấy bản lưu trữ hay chỉ dẫn trong lịch sử. Sau vòng QA đầu mới dùng thông tin lịch sử.
 
-## Lazy-Load Routing Table
+## Bảng chọn tài liệu theo từng pha
 
 | Pha | Semrush MCP | Danh sách cho phép duy nhất |
 |---|---|---|

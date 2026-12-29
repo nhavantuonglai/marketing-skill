@@ -252,7 +252,7 @@ Những can thiệp như vậy không phải là bảo tồn văn hóa theo ngh�
 
 Nếu chỉ giữ lại một bản thu, người nghe sau này có thể nghe tiếng chiêng mà vẫn không biết tại sao đúng lúc ấy mọi người cùng im lặng. Một lời giải thích của người tham dự có thể giúp họ nhận ra điều cần lắng nghe.
 
-Khi ghi âm, có thể hỏi người chơi ba điều: ai được nghe, ai có thể giải thích và ai quyết định việc sử dụng bản thu về sau. Câu trả lời cũng giúp xác định phần nào của nghi lễ không nên ghi lại.
+Khi ghi âm, có thể hỏi người chơi ba điều: Ai được nghe, ai có thể giải thích và ai quyết định việc sử dụng bản thu về sau. Câu trả lời cũng giúp xác định phần nào của nghi lễ không nên ghi lại.
 
 Người học còn cần một dịp để thử, một người nghe họ chơi và thời gian để sửa nhịp. Khi bàn chuyện gìn giữ âm nhạc nghi lễ, hãy hỏi xem những cuộc gặp như thế còn diễn ra ở đâu.
 
@@ -378,7 +378,7 @@ Lưu ý: Danh sách tài liệu tham khảo này đại diện cho các nguồn 
 
 ## Về dự án nghiên cứu di sản sống và biến đổi văn hóa đương đại
 
-Dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ được khởi xướng và chủ trì thực hiện bởi nhóm nghiên cứu _Nguyễn Đan Nguyên (nhavantuonglai) và các cộng sự_ từ năm 2025, với sự tài trợ kinh phí, nguồn lực chuyên môn và tư vấn triển khai từ Thư viện nghiên cứu văn hóa [Nhà văn Việt Nam](https://nhavan.vn/bai-viet/nha-van-noi-tieng) (nhavan. org). [CẦN KIỂM CHỨNG]
+Dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ được khởi xướng và chủ trì thực hiện bởi nhóm nghiên cứu _Nguyễn Đan Nguyên (nhavantuonglai) và các cộng sự_ từ năm 2025, với sự tài trợ kinh phí, nguồn lực chuyên môn và tư vấn triển khai từ Thư viện nghiên cứu văn hóa [Nhà văn Việt Nam](https://nhavan.vn/bai-viet/nha-van-noi-tieng) (nhavan.org). [CẦN KIỂM CHỨNG]
 
 Dự án là một chương trình nghiên cứu toàn diện nhằm khảo sát những quá trình biến đổi văn hóa sâu sắc đang diễn ra trong đời sống xã hội Việt Nam đương đại – từ sự phai mờ của ký ức tập thể và ngôn ngữ bản địa, sự mai một của âm nhạc nghi lễ và không gian thiêng, đến sự tái cấu trúc của thiết chế gia đình, sự đứt gãy liên thế hệ trong bối cảnh đô thị hóa và di cư, và những cuộc [khủng hoảng](https://nhavan.vn/bai-viet/khoi-phuc-duc-hanh) căn tính đặc thù của thế hệ trẻ Việt Nam đương đại.
 

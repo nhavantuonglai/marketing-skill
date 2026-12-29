@@ -9,7 +9,7 @@ author: nguyen dan nguyen
 
 _Cách làm bài nghị luận về một bài thơ, đoạn thơ từ đọc đề đến lập dàn ý, chọn dẫn chứng và viết lời bình về hình ảnh, nhịp điệu._
 
-Một nhận xét như _khổ thơ diễn tả nỗi nhớ_ mới chỉ gọi tên cảm xúc. Hãy thử viết tiếp: nỗi nhớ ấy hiện lên qua vật gì, âm thanh nào, và vì sao chi tiết đó khiến người đọc cảm thấy sự vắng mặt của một người?
+Một nhận xét như _khổ thơ diễn tả nỗi nhớ_ mới chỉ gọi tên cảm xúc. Hãy thử viết tiếp: Nỗi nhớ ấy hiện lên qua vật gì, âm thanh nào, và vì sao chi tiết đó khiến người đọc cảm thấy sự vắng mặt của một người?
 
 ## Đề nghị luận thơ yêu cầu bạn làm gì?
 
@@ -113,7 +113,7 @@ Một mở bài tốt phải gọn gàng, thường từ năm đến bảy câu,
 
 ### Thân bài – Phân tích, đánh giá theo trình tự logic và thuyết phục
 
-Thân bài là phần quan trọng nhất, chiếm khoảng bảy mươi phần trăm độ dài của bài văn. Đây là nơi người viết thể hiện năng lực phân tích, đánh giá tác phẩm thơ một cách chi tiết và có hệ thống.
+Thân bài là phần quan trọng nhất, chiếm khoảng 70% độ dài của bài văn. Đây là nơi người viết thể hiện năng lực phân tích, đánh giá tác phẩm thơ một cách chi tiết và có hệ thống.
 
 Cấu trúc thân bài trong viết đoạn văn nghị luận thơ thường tuân theo trình tự: Khái quát mạch cảm xúc, phân tích theo từng đoạn thơ hoặc từng hình ảnh chính, và cuối cùng là đánh giá tổng quát.
 
@@ -125,7 +125,7 @@ Hãy chú ý đến cách nhà thơ hình dung chiếc thuyền cảm thấy v�
 
 Trình tự này giúp lập luận chặt chẽ, dễ theo dõi.
 
-Với khổ thứ năm của _Sóng,_ hãy thử dừng sau bốn dòng đầu. Nếu khổ thơ kết thúc ở đó, người đọc vẫn hiểu con sóng nhớ bờ. Hai dòng tiếp theo làm được thêm điều gì khi người nói trực tiếp xưng _em_?
+Với khổ thứ năm của _Sóng,_ hãy thử dừng sau bốn dòng đầu. Nếu khổ thơ kết thúc ở đó, người đọc vẫn hiểu con sóng nhớ bờ. Hai dòng tiếp theo làm được thêm điều gì khi người nói trực tiếp xưng _em?_
 
 Điều này tạo nên hình ảnh con sóng đầy ý chí và đam mê, đồng thời ẩn dụ cho tình yêu không ngừng nghỉ của người đàn bà. Phân tích như vậy vừa đúng văn học, vừa thuyết phục.
 

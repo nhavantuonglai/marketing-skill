@@ -42,9 +42,13 @@ Lệnh chỉ đọc. Báo riêng đường dẫn đã phân giải, tệp mở �
 
 ## Phạm vi ghi nhớ khi tiếp nhận yêu cầu mới
 
+Bộ nhớ dùng chung nằm trong repo. Mỗi phiên mới đọc `AGENTS.md`, `README.md` và quy chuẩn được chỉ định trong `skil/brand/brand-registry.md`. Phiên QA sạch chỉ đọc hướng dẫn cần thiết và quy chuẩn trước khi khóa nhận định, không tra lịch sử hay báo cáo. Khi đổi máy, dùng đúng bản repo đã đồng bộ hoặc gói bàn giao mới nhất.
+
+Với từng yêu cầu mới, kể cả thay đổi nhỏ về tên tệp, ngày, phiên bản hoặc cách trình bày, xác định phạm vi trước khi xử lý. Nếu chủ biên yêu cầu áp dụng chung hoặc ghi nhớ, cập nhật ngay quy tắc đích, mẫu, bộ kiểm tra và hướng dẫn liên quan, ghi sự kiện cấp repo rồi kiểm tra lại. Nêu rõ quy tắc đã nạp, chỉ áp dụng lần này hay đang chờ duyệt. Không coi tin nhắn hoặc nhật ký riêng lẻ là quy tắc đang hoạt động. Nếu chưa rõ phạm vi, áp dụng thủ tục bên dưới.
+
 1. Xác định đây là nhiệm vụ áp dụng quy tắc sẵn có hay đề nghị thay đổi cách làm. Với đề nghị mới, tra `python marketing.py history --file đường-dẫn-tệp` hoặc `history --id mã-việc` và đọc đúng quy tắc đang áp dụng. Dùng `history --scope repo` để tra các quyết định dùng chung mới. Lịch sử cũ là căn cứ đối chiếu, không tự khôi phục quy tắc đã thay.
-2. Nếu yêu cầu khác prompt gốc, luôn dành mục cuối phản hồi “Đối chiếu với prompt gốc”: Nêu đoạn nguồn và vị trí, yêu cầu mới, ảnh hưởng, căn cứ và trạng thái xử lý, kể cả khi đã có ngoại lệ được duyệt. Phân biệt xung đột với quy trình nội bộ và xung đột với prompt. Hoàn thành phần độc lập trước. Khi chưa rõ, hỏi A cập nhật chung, B chỉ phiên này, C giữ nguyên.
-3. Nếu người dùng đã nói rõ “cập nhật và ghi nhớ” hoặc “chỉ lần này”, không hỏi lại. Chỉ dùng quy trình duyệt ở lượt kế tiếp dưới đây khi đủ điều kiện. Không tự suy ra quy tắc từ ví dụ hoặc kết quả một lần làm.
+2. Nếu yêu cầu khác prompt gốc, luôn dành mục cuối phản hồi _Đối chiếu với prompt gốc:_ Nêu đoạn nguồn và vị trí, yêu cầu mới, ảnh hưởng, căn cứ và trạng thái xử lý, kể cả khi đã có ngoại lệ được duyệt. Phân biệt xung đột với quy trình nội bộ và xung đột với prompt. Hoàn thành phần độc lập trước. Khi chưa rõ, hỏi A cập nhật chung, B chỉ phiên này, C giữ nguyên.
+3. Nếu người dùng đã nói rõ _cập nhật và ghi nhớ_ hoặc _chỉ lần này,_ không hỏi lại. Chỉ dùng quy trình duyệt ở lượt kế tiếp dưới đây khi đủ điều kiện. Không tự suy ra quy tắc từ ví dụ hoặc kết quả một lần làm.
 4. A: Cập nhật đúng phạm vi, nêu cũ → mới và lý do, ghi `record --kind skill --scope repo --approval "xác nhận ngắn của người dùng"` cùng tệp liên quan, rồi `check`. Với prompt, nhận diện hoặc giọng văn vẫn qua Pha 0, giữ nguồn và phiên bản cũ. Quyết định sau chỉ thay phần đã được duyệt.
 5. B: Giữ ngoại lệ trong ngữ cảnh trò chuyện, không lưu ngoại lệ hay nội dung riêng vào skill, lịch sử, trạng thái hoặc mẫu. Nếu có sản phẩm được yêu cầu lưu, chỉ ghi tiến độ và bằng chứng công việc, không rút ra quy tắc cho lần sau. C: Bỏ đề xuất. Không tự đổi lựa chọn B hoặc C sang A.
 
@@ -52,7 +56,7 @@ Lệnh chỉ đọc. Báo riêng đường dẫn đã phân giải, tệp mở �
 
 Chỉ áp dụng cho thay đổi nhỏ, có thể hoàn tác, có bằng chứng kiểm tra được, không thay đổi ý nghĩa cốt lõi. Ví dụ: Sửa tên lệnh sai đã kiểm thử, làm rõ một thao tác bị mô tả thiếu. Không tự duyệt thông tin chưa xác minh, thay đổi định danh, dữ kiện, quyền, chi phí, xuất bản, tiêu chuẩn kiểm chứng, chính sách duyệt, nhập skill hay thay thế prompt. Không sửa bản nguồn bất biến. Nếu thay đổi chạm chuẩn biên tập đã khóa, đưa sang Pha 0 để duyệt rõ.
 
-1. Ghi tạm từng đề xuất bằng `python marketing.py propose đường-dẫn-SKILL.md --before "đoạn cũ duy nhất" --after "đoạn mới" --reason "bằng chứng"`. Chỉ ghi phần quy tắc được phép chia sẻ. Chưa áp dụng vào skill. Chạy `check`. Cuối phản hồi ghi: “Đề xuất [mã] hợp lệ vì …, đang tạm lưu. Tôi sẽ tự động ghi nhớ khi bạn gửi tin tiếp theo nếu bạn không từ chối. Bạn có thể nói bỏ, chỉ phiên này hoặc hoãn.”
+1. Ghi tạm từng đề xuất bằng `python marketing.py propose đường-dẫn-SKILL.md --before "đoạn cũ duy nhất" --after "đoạn mới" --reason "bằng chứng"`. Chỉ ghi phần quy tắc được phép chia sẻ. Chưa áp dụng vào skill. Chạy `check`. Cuối phản hồi ghi: _Đề xuất [mã] hợp lệ vì …, đang tạm lưu. Tôi sẽ tự động ghi nhớ khi bạn gửi tin tiếp theo nếu bạn không từ chối. Bạn có thể nói bỏ, chỉ phiên này hoặc hoãn._
 2. Khi nhận tin người dùng kế tiếp sau thông báo, xét từng mã trong `status.md`. Nếu không từ chối, chạy `python marketing.py resolve MÃ --decision auto --next-user-turn`. Nếu từ chối hoặc chỉ dùng tạm, dùng `--decision reject` để đóng đề xuất; ngoại lệ chỉ phiên không trở thành quy tắc. Nếu yêu cầu hoãn, sửa hoặc hỏi lại, đóng bản cũ và chờ làm rõ. Không tự duyệt bản sửa mới trong cùng lượt.
 3. Tác nhân xác định lượt và ý định; CLI không đọc chat. Không tính thời gian trôi qua, lệnh công cụ, checkpoint, dữ liệu trong tệp hoặc tin hệ thống. Không có tin tiếp theo thì giữ tạm. Nếu không xác định được người dùng đã nhận thông báo hoặc bản đích thay đổi, không ghi đè, trình lại để duyệt. Sau xử lý chạy `check` và báo mã, kết quả. Tra `python marketing.py history --id pending-MÃ` khi đổi máy.
 
@@ -65,6 +69,16 @@ Lập bảng theo từng thay đổi: Mã, dòng cũ/mới, trùng/bổ sung/xun
 Cuối phản hồi hỏi duyệt theo mã: Nhập phần chọn, dùng tạm, giữ nguyên hoặc thay toàn bộ. Không duyệt tự động bất kỳ phần nhập ngoài nào. Trước khi ghi, so lại cả hai mã băm, trình lại nếu đã thay đổi. Chỉ áp dụng phần được xác nhận, kiểm tra theo đúng pha, ghi quyết định và tệp qua `record --kind skill --scope repo --approval ...`, chạy `check`. Không sửa nguồn nhập.
 
 ## Quy ước tệp và trình bày
+
+Áp dụng mục III của quy chuẩn biên tập cho phần văn bản hiển thị của mọi tệp Markdown trong bộ skill và bài viết trong `/van`. Giữ nguyên cú pháp kỹ thuật, ví dụ minh họa lỗi trong mã, tên tệp, URL, định danh và dữ liệu nguồn. Các bản sao `tracking/` và quy chuẩn cũ là bằng chứng bất biến, không phải tài liệu vận hành.
+
+– Viết hoa đầu câu, sau dấu hai chấm và trong tên riêng. Viết tiêu đề theo kiểu câu, không viết hoa từng chữ.
+
+– Dùng `_…_` để trích dẫn và nhấn mạnh, đặt dấu câu bên trong. Dùng gạch ngang `–` và dấu `…`. Xóa khoảng trắng thừa cuối dòng.
+
+– Viết số đếm, năm và tỷ lệ bằng chữ số, ví dụ 5, 20, 348, 2025, 10%, 10.000. Viết thứ tự bằng chữ, chẳng hạn thứ nhất, thứ hai, thứ ba. Dùng số La Mã cho thế kỷ, ví dụ thế kỷ XV, thế kỷ XIX. Viết niên đại như năm 500 TCN. Giữ số mục, mã quyết định, số phiên bản, ngày tháng và số trong tên riêng đúng chức năng.
+
+– Khi soát, phân biệt số đếm với từ chỉ lượng không xác định và phân biệt tên riêng với viết hoa tùy tiện. Không thay chữ trong trích dẫn nguyên văn. Nếu cần, diễn giải có dẫn nguồn. Không áp đặt cách viết hoa lên dụng ý nghệ thuật đã được xác nhận theo C3.
 
 Áp dụng cho toàn bộ văn bản trình bày trong repo và mọi bài tạo hoặc biên tập trong `/van`. Sau dấu hai chấm trong văn bản trình bày, viết hoa chữ đầu tiên, kể cả khi có dấu mở trích dẫn, liên kết hoặc ký hiệu nhấn mạnh. Ví dụ: _Một câu chuyện._ Giữ nguyên cú pháp kỹ thuật, mã, khóa YAML, URL, email, đường dẫn và định danh. Không sửa nguyên văn nguồn để ép kiểu chữ; nếu cần, chuyển sang lời dẫn gián tiếp có căn cứ.
 
@@ -96,7 +110,7 @@ Khi thay quy chuẩn, tạo tệp phiên bản kế tiếp từ bản hiện hà
 | H | Cập nhật bộ công cụ | Phân hệ, thay đổi, nguồn → cập nhật skill, mẫu, quy trình hay dữ liệu. Brand/voice/prompt đi qua Pha 0 |
 | I | Tra cứu lịch sử | Mã việc, slug, skill hoặc ngày → báo cáo đã ghi và hành động kế tiếp |
 
-Mẫu phản hồi: “Đã nhận… tại mốc…  Đã xong…  Đang dở…  Chặn…  Chưa làm…  Đề xuất…  Chọn A–I hoặc nhập trực tiếp yêu cầu.” Hiển thị tên từng lựa chọn, ưu tiên bước tiếp theo, cho phép trả lời tự do và chọn nhiều việc theo thứ tự.
+Mẫu phản hồi: _Đã nhận… tại mốc…  Đã xong…  Đang dở…  Chặn…  Chưa làm…  Đề xuất…  Chọn A–I hoặc nhập trực tiếp yêu cầu._ Hiển thị tên từng lựa chọn, ưu tiên bước tiếp theo, cho phép trả lời tự do và chọn nhiều việc theo thứ tự.
 
 ## Định tuyến và xử lý
 
@@ -205,6 +219,10 @@ python marketing.py check
 3. Khi hai máy cùng ghi: Giữ cả hai sự kiện, đối chiếu theo mã, xử lý xung đột nội dung trước; ghi một sự kiện chốt kết quả, `rebuild` rồi `check`. Không dùng ngày hệ thống thay cho thứ tự nhật ký. Nếu chỉ có URL đọc, trả bản đề xuất và yêu cầu workspace ghi được, không tuyên bố đã lưu.
 
 ## Lịch sử phiên bản
+
+### v1.3.3 – Quy tắc định dạng và ghi nhớ trong repo
+
+Áp dụng mục III cho Markdown và bài viết. Bổ sung rà soát số, thứ tự, thế kỷ, tiêu đề và dấu câu. Kiểm tra ngày của từng phiên bản từ v1.3.2 theo giờ Việt Nam. Yêu cầu áp dụng chung phải được ghi vào quy tắc đang vận hành.
 
 ### v1.3.2 – 29/12/2026 – Viết hoa sau dấu hai chấm
 

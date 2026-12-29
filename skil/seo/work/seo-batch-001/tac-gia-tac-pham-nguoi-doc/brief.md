@@ -9,7 +9,7 @@ brand_facts_to_verify: ["Quyền ảnh và tư liệu trích dẫn của bài g�
 
 Nguồn: `src/content/van/tac-gia-tac-pham-nguoi-doc.md` → `https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc` theo quy ước hiện tại, cần kiểm HTTP khi làm kỹ thuật. Nháp `skil/seo/work/seo-batch-001/tac-gia-tac-pham-nguoi-doc/tac-gia-tac-pham-nguoi-doc.md`. Giữ slug, ngày, tác giả, writing nếu có, tags cũ dưới dạng mảng một dòng. Không thay ảnh khi chưa có quyền và đường dẫn hợp lệ. Không lặp H1 do Hero sinh.
 
-Căn cứ: kiểm kê và bản gốc 29/12/2026. GSC Web 28/08/2025–27/12/2026, mọi quốc gia và thiết bị, `Trang.csv (nguồn lịch sử cục bộ)`. Chưa xác nhận được số đo riêng của URL hiện tại; không chuyển baseline từ brief văn hóa đọc. Không chuyển volume hay click từ URL khác, không gán nguyên nhân CTR. Mốc cache 29/12, làm mới sau 30 ngày.
+Căn cứ: Kiểm kê và bản gốc 29/12/2026. GSC Web 28/08/2025–27/12/2026, mọi quốc gia và thiết bị, `Trang.csv (nguồn lịch sử cục bộ)`. Chưa xác nhận được số đo riêng của URL hiện tại; không chuyển baseline từ brief văn hóa đọc. Không chuyển volume hay click từ URL khác, không gán nguyên nhân CTR. Mốc cache 29/12, làm mới sau 30 ngày.
 
 Ý định và vai trò: Bài nhánh của cụm tiếp nhận. Người đọc cần phân biệt tác giả, người kể và người đọc. Không viết bài mới về văn hóa đọc, không mượn volume của ý định đó.
 
@@ -23,4 +23,4 @@ Phạm vi: Giữ ví dụ Lão Hạc ở đầu và cuối. Dùng trật tự k�
 
 Phiếu nguồn: Đối chiếu ấn bản Lão Hạc và các nhận định lý luận. Nguồn L26–30,178–184,488–504. Đối chiếu tệp gốc và ấn bản/tài liệu sơ cấp ở từng dòng có cờ. Kiểm tác giả, bối cảnh và giấy phép ảnh trước khi công bố. Không tự bổ sung thông tin còn thiếu.
 
-Đo: Đo truy vấn về quan hệ tác giả, tác phẩm và người đọc, không dùng lượng tìm kiếm về cuộc thi đọc làm mục tiêu. So hai kỳ đủ 28 ngày hoạt động ổn định, cùng thị trường Việt Nam và thiết bị, tách truy vấn site: và kỳ dò index. Nếu chỉ có vài lượt thì chưa kết luận. Dừng nếu sai chủ thể, URL chưa rõ hoặc còn thiếu nguồn.
+Đo: Đo truy vấn về quan hệ tác giả, tác phẩm và người đọc, không dùng lượng tìm kiếm về cuộc thi đọc làm mục tiêu. So hai kỳ đủ 28 ngày hoạt động ổn định, cùng thị trường Việt Nam và thiết bị, tách truy vấn `site:` và kỳ dò index. Nếu chỉ có vài lượt thì chưa kết luận. Dừng nếu sai chủ thể, URL chưa rõ hoặc còn thiếu nguồn.
