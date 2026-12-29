@@ -11,7 +11,7 @@ _Mối quan hệ giữa tác giả, tác phẩm và người đọc hiện ra tr
 
 Có cuốn sách ta đọc lại sau mười năm và bỗng thấy thương một nhân vật từng khiến mình khó chịu. Văn bản vẫn thế. Điều gì trong trải nghiệm của người đọc đã làm thay đổi cách tiếp nhận tác phẩm?
 
-Trong _Lão Hạc_, Nam Cao chọn để ông giáo kể chuyện. Lúc nghe Binh Tư nói lão Hạc xin bả chó, ông giáo thoáng thất vọng về người hàng xóm. Người đọc biết chuyện qua ông nên cũng có thể lầm như ông. [CẦN KIỂM CHỨNG]
+Trong _Lão Hạc,_ Nam Cao chọn để ông giáo kể chuyện. Lúc nghe Binh Tư nói lão Hạc xin bả chó, ông giáo thoáng thất vọng về người hàng xóm. Người đọc biết chuyện qua ông nên cũng có thể lầm như ông. [CẦN KIỂM CHỨNG]
 
 Đến cuối truyện, ta phải nghĩ lại về gói bả chó. Chi tiết đã có từ trước, nhưng ý nghĩa của nó thay đổi khi ta biết thêm điều ông giáo chưa biết lúc nghe Binh Tư kể. [CẦN KIỂM CHỨNG]
 
@@ -89,7 +89,7 @@ Trong thời đại số hóa hiện nay, sự tương tác giữa tác giả v�
 
 ## Thiên chức của nhà văn qua cách lựa chọn điểm nhìn
 
-Một cách hiểu về thiên chức của nhà văn là giúp người đọc nhìn thấy đời sống của một người mà họ dễ bỏ qua. Trong _Lão Hạc_, ông giáo nhiều lần tự xét lại điều mình nghĩ về lão. Qua những lần đổi cách nhìn ấy, Nam Cao dành cho người đọc cơ hội tự xem lại phán đoán ban đầu của mình.
+Một cách hiểu về thiên chức của nhà văn là giúp người đọc nhìn thấy đời sống của một người mà họ dễ bỏ qua. Trong _Lão Hạc,_ ông giáo nhiều lần tự xét lại điều mình nghĩ về lão. Qua những lần đổi cách nhìn ấy, Nam Cao dành cho người đọc cơ hội tự xem lại phán đoán ban đầu của mình.
 
 Trong tam giác tác giả, tác phẩm và người đọc, tác giả đóng vai trò khởi nguồn cho toàn bộ quá trình giao tiếp văn học. Họ là người đầu tiên hình dung ra thế giới câu chuyện, tạo dựng nhân vật và đổ tâm huyết vào từng dòng chữ.
 
@@ -473,7 +473,7 @@ Quan trọng là tìm được sự cân bằng giữa việc đọc để thư 
 
 ## Tác giả, tác phẩm và người đọc gắn bó với nhau như thế nào?
 
-Thử ghi lại hai câu khi đọc _Lão Hạc_: một câu về điều ông giáo biết, một câu về điều bạn đoán. Đến cuối truyện, hãy xem câu nào cần sửa.
+Thử ghi lại hai câu khi đọc _Lão Hạc:_ một câu về điều ông giáo biết, một câu về điều bạn đoán. Đến cuối truyện, hãy xem câu nào cần sửa.
 
 Khoảng cách giữa hai câu ấy là nơi ta thấy được công việc của cả ba phía. Tác giả chọn người kể, tác phẩm đặt từng chi tiết vào một thời điểm, người đọc dự đoán rồi trở lại kiểm tra dự đoán của mình.
 

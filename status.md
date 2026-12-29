@@ -1,14 +1,16 @@
 # Tiếp nhận marketing-skill
 
-Mốc `5966ed1ce68d` · 2026-12-29T07:08:45+00:00 · 16 sự kiện. Bản xem tự sinh từ [nhật ký](history/events.jsonl).
+Mốc `803fef743127` · 2026-12-29T07:20:48+00:00 · 18 sự kiện. Bản xem tự sinh từ [nhật ký](history/events.jsonl).
 
-Lần ghi cuối: Thu hẹp Tab vào SKILL.md. Điều chỉnh nhỏ có căn cứ chờ tin kế tiếp; skill nhập ngoài cần xác nhận. Báo xung đột prompt cuối phản hồi. → Xét đề xuất tạm theo mã nếu có; nội dung theo prompt.
+Lần ghi cuối: Bổ sung tổng quan bộ kỹ năng, chuẩn hóa danh sách tài liệu và bỏ ký tự xuống dòng cuối Markdown. → Dùng quy ước này cho tài liệu và bản xem tự sinh.
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có lịch sử xử lý riêng. 1,264 dòng từ khóa theo nguồn.
 
 [Quy trình và menu](readme.md) · [SEO](skill-marketing/seo/SKILL.md) · [Cụm](skill-marketing/seo/data/index.md) · [Theo dõi bài](tracking/content.csv)
 
 ## Đang làm, chờ duyệt và bị chặn
+
+– `seo-query-notation` · Chờ duyệt · Ghi nhận khác biệt có sẵn trong nhóm 18: một truy vấn công thức dùng dấu gạch dài thay dấu trừ. Giữ tệp hiện có. → Đối chiếu GSC gốc trước khi dùng truy vấn này để so khớp chính xác.
 
 – `seo-batch-001` · Chờ duyệt · Pha 3 đã giao 5 nháp từ bài gốc, 65 cờ; chưa QA. → A hoặc F: Pha 4 trong phiên mới, dùng index.md của lô.
 
@@ -34,6 +36,8 @@ Lần ghi cuối: Thu hẹp Tab vào SKILL.md. Điều chỉnh nhỏ có căn c�
 
 ## Đã xong gần nhất
 
+– `marketing-markdown` · Đã xong · Bổ sung tổng quan bộ kỹ năng, chuẩn hóa danh sách tài liệu và bỏ ký tự xuống dòng cuối Markdown. → Dùng quy ước này cho tài liệu và bản xem tự sinh.
+
 – `marketing-preferences` · Đã xong · Thu hẹp Tab vào SKILL.md. Điều chỉnh nhỏ có căn cứ chờ tin kế tiếp; skill nhập ngoài cần xác nhận. Báo xung đột prompt cuối phản hồi. → Xét đề xuất tạm theo mã nếu có; nội dung theo prompt.
 
 – `seo-catalog` · Đã xong · Kiểm kê metadata 1.223 bài, tách 95 tệp tra cứu. → Chỉ mở nhóm liên quan.
@@ -47,8 +51,13 @@ Lần ghi cuối: Thu hẹp Tab vào SKILL.md. Điều chỉnh nhỏ có căn c�
 ## Bàn giao theo việc đang mở
 
 – `seo-batch-001` : [readme.md](skill-marketing/seo/reports/seo-batch-001/readme.md) · [index.md](skill-marketing/seo/work/seo-batch-001/index.md)
+
 – `seo-batch-001` tac-gia-tac-pham-nguoi-doc: [brief.md](skill-marketing/seo/work/seo-batch-001/tac-gia-tac-pham-nguoi-doc/brief.md) · [phieu-qa.md](skill-marketing/seo/work/seo-batch-001/tac-gia-tac-pham-nguoi-doc/phieu-qa.md) · [tac-gia-tac-pham-nguoi-doc.md](skill-marketing/seo/work/seo-batch-001/tac-gia-tac-pham-nguoi-doc/tac-gia-tac-pham-nguoi-doc.md)
+
 – `seo-batch-001` am-thanh-bien-mat: [am-thanh-bien-mat.md](skill-marketing/seo/work/seo-batch-001/am-thanh-bien-mat/am-thanh-bien-mat.md) · [brief.md](skill-marketing/seo/work/seo-batch-001/am-thanh-bien-mat/brief.md) · [phieu-qa.md](skill-marketing/seo/work/seo-batch-001/am-thanh-bien-mat/phieu-qa.md)
+
 – `seo-batch-001` tiep-nhan-van-hoc: [brief.md](skill-marketing/seo/work/seo-batch-001/tiep-nhan-van-hoc/brief.md) · [phieu-qa.md](skill-marketing/seo/work/seo-batch-001/tiep-nhan-van-hoc/phieu-qa.md) · [tiep-nhan-van-hoc.md](skill-marketing/seo/work/seo-batch-001/tiep-nhan-van-hoc/tiep-nhan-van-hoc.md)
+
 – `seo-batch-001` nghi-luan-tho: [brief.md](skill-marketing/seo/work/seo-batch-001/nghi-luan-tho/brief.md) · [nghi-luan-tho.md](skill-marketing/seo/work/seo-batch-001/nghi-luan-tho/nghi-luan-tho.md) · [phieu-qa.md](skill-marketing/seo/work/seo-batch-001/nghi-luan-tho/phieu-qa.md)
+
 – `seo-batch-001` doc-hieu-tho: [brief.md](skill-marketing/seo/work/seo-batch-001/doc-hieu-tho/brief.md) · [doc-hieu-tho.md](skill-marketing/seo/work/seo-batch-001/doc-hieu-tho/doc-hieu-tho.md) · [phieu-qa.md](skill-marketing/seo/work/seo-batch-001/doc-hieu-tho/phieu-qa.md)

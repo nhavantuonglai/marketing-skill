@@ -239,9 +239,9 @@ def inspect(path, args):
                     section["words"] += len(words)
         line = re.sub(r"^\s*-\s+", "", line)
         if "..." in line:
-            issue(n, "dùng … thay ...")
+            issue(n, "dùng… thay ...")
         if "-" in line:
-            issue(n, "kiểm tra - hoặc --, dùng – trong văn xuôi")
+            issue(n, "kiểm tra – hoặc --, dùng – trong văn xuôi")
         if '"' in line:
             issue(n, 'ngoặc kép trong văn xuôi, dùng _…_')
         if re.search(r"(?<!\w)_[^_\n]+_[.,;:!?…]", line):
@@ -259,7 +259,7 @@ def inspect(path, args):
         if len(major) < 5:
             issue(1, "pillar cần ít nhất 5 H2", True)
         for i, s in enumerate(major):
-            edge = i in (0, len(major) - 1)
+            edge = i in (0, len(major) – 1)
             if (edge and s["children"]) or (not edge and s["children"] < 3):
                 issue(s["line"], "số H3 chưa đúng khung pillar", True)
     density = ""

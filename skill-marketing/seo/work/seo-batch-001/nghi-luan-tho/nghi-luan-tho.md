@@ -31,7 +31,7 @@ Phân tích trong nghị luận thơ là quá trình chia nhỏ tác phẩm thà
 
 Phân tích giống như việc mổ xẻ một bông hoa để hiểu cấu tạo từng cánh, từng nhị, từ đó thấy được vẻ đẹp tổng thể không phải ngẫu nhiên mà là sự kết hợp tinh tế của nhiều yếu tố.
 
-Để phân tích một từ, hãy thử thay nó bằng một từ gần nghĩa. Trong _Thu điếu_ của Nguyễn Khuyến, nếu thay _tẻo teo_ bằng _rất nhỏ_, kích thước chiếc thuyền vẫn hình dung được. Nhưng câu thơ mất đi tiếng vần nối với _lạnh lẽo_ ở dòng trên và bớt đi vẻ thân mật của lời nói thường ngày.
+Để phân tích một từ, hãy thử thay nó bằng một từ gần nghĩa. Trong _Thu điếu_ của Nguyễn Khuyến, nếu thay _tẻo teo_ bằng _rất nhỏ,_ kích thước chiếc thuyền vẫn hình dung được. Nhưng câu thơ mất đi tiếng vần nối với _lạnh lẽo_ ở dòng trên và bớt đi vẻ thân mật của lời nói thường ngày.
 
 Đây chính là cách phân tích đúng nghĩa – không dừng lại ở bề mặt mà đào sâu vào tầng nghĩa bên trong.
 
@@ -49,7 +49,7 @@ Nếu phân tích trả lời câu hỏi _thơ viết như thế nào?_ thì đ�
 
 Một bài văn thiếu đánh giá sẽ khô khan, chỉ liệt kê hiện tượng; ngược lại, một bài chỉ có đánh giá mà thiếu phân tích sẽ trống rỗng, thiếu sức thuyết phục.
 
-Chẳng hạn, ở cuối _Thu điếu_, một tiếng cá đớp mồi khiến ta chú ý đến mặt ao. Tiếng động rất nhỏ ấy làm thay đổi cách ta đọc những câu trước. Phải yên ắng đến mức nào người ngồi câu mới nghe được nó?
+Chẳng hạn, ở cuối _Thu điếu,_ một tiếng cá đớp mồi khiến ta chú ý đến mặt ao. Tiếng động rất nhỏ ấy làm thay đổi cách ta đọc những câu trước. Phải yên ắng đến mức nào người ngồi câu mới nghe được nó?
 
 Từ đó, có thể đánh giá cách Nguyễn Khuyến dùng âm thanh để gợi sự tĩnh lặng. Nhận xét có sức thuyết phục vì người viết đã giải thích được vai trò của câu kết.
 
@@ -63,7 +63,7 @@ Khi đánh giá một đoạn trong _Truyện Kiều_ của Nguyễn Du, hãy gi
 
 image: https://nhavan.org/anh/van/nghi-luan-tho-04.jpg
 
-Khi viết [nghị luận văn học](https://nhavan.vn/bai-viet/nghi-luan-van-hoc) về nhạc tính, hãy đọc thành tiếng trước khi đánh dấu nhịp. Bài _Thu điếu_ của Nguyễn Khuyến có tám câu, mỗi câu bảy tiếng. Các tiếng cuối câu một, hai, bốn, sáu và tám lần lượt là _lẽo_, _teo_, _vèo_, _teo_ và _bèo_.
+Khi viết [nghị luận văn học](https://nhavan.vn/bai-viet/nghi-luan-van-hoc) về nhạc tính, hãy đọc thành tiếng trước khi đánh dấu nhịp. Bài _Thu điếu_ của Nguyễn Khuyến có tám câu, mỗi câu bảy tiếng. Các tiếng cuối câu một, hai, bốn, sáu và tám lần lượt là _lẽo,_ _teo,_ _vèo,_ _teo_ và _bèo._
 
 Cùng một vần nhưng mỗi tiếng đi với một cảm giác khác nhau. Đáng chú ý là tiếng _vèo_ gợi chuyển động rất nhanh của chiếc lá giữa một cảnh thu gần như đứng yên.
 
@@ -75,7 +75,7 @@ Biểu tượng có thể gắn với [văn hóa dân tộc](https://nhavan.vn/b
 
 Hay trong thơ Xuân Diệu (1916 – 1985), _bóng tối_ không chỉ là sự thiếu sáng mà còn là biểu tượng cho sự cô đơn, trống vắng trong tâm hồn. Hiểu được biểu tượng giúp người đọc thơ đi sâu vào tầng nghĩa ẩn, không bị mắc kẹt ở nghĩa đen. [CẦN KIỂM CHỨNG]
 
-Khi tìm mạch cảm xúc của _Vội vàng_, hãy theo dõi những điều người nói muốn làm. Ở đầu bài, người nói muốn ngăn màu phai và hương bay. Sau khi nhận ra tuổi trẻ có hạn, người nói giục mình tận hưởng những gì đang có.
+Khi tìm mạch cảm xúc của _Vội vàng,_ hãy theo dõi những điều người nói muốn làm. Ở đầu bài, người nói muốn ngăn màu phai và hương bay. Sau khi nhận ra tuổi trẻ có hạn, người nói giục mình tận hưởng những gì đang có.
 
 image: https://nhavan.org/anh/van/nghi-luan-tho-01.jpg
 
@@ -83,7 +83,7 @@ Nếu chỉ liệt kê những động từ ở đầu và cuối bài, người
 
 ## Dàn ý nghị luận về một bài thơ, đoạn thơ
 
-Với đề phân tích hai khổ đầu _Tràng giang_, mở bài giới thiệu Huy Cận và phạm vi đoạn trích. Thân bài có thể đi từ những chuyển động rời nhau trên mặt nước đến không gian mở rộng theo chiều cao và chiều sâu.
+Với đề phân tích hai khổ đầu _Tràng giang,_ mở bài giới thiệu Huy Cận và phạm vi đoạn trích. Thân bài có thể đi từ những chuyển động rời nhau trên mặt nước đến không gian mở rộng theo chiều cao và chiều sâu.
 
 Kết bài trở lại câu hỏi vì sao cảnh càng rộng, cảm giác cô đơn càng rõ. Nếu đề yêu cầu phân tích cả bài, dàn ý còn phải theo sát nỗi nhớ quê ở khổ cuối.
 
@@ -125,7 +125,7 @@ Hãy chú ý đến cách nhà thơ hình dung chiếc thuyền cảm thấy v�
 
 Trình tự này giúp lập luận chặt chẽ, dễ theo dõi.
 
-Với khổ thứ năm của _Sóng_, hãy thử dừng sau bốn dòng đầu. Nếu khổ thơ kết thúc ở đó, người đọc vẫn hiểu con sóng nhớ bờ. Hai dòng tiếp theo làm được thêm điều gì khi người nói trực tiếp xưng _em_?
+Với khổ thứ năm của _Sóng,_ hãy thử dừng sau bốn dòng đầu. Nếu khổ thơ kết thúc ở đó, người đọc vẫn hiểu con sóng nhớ bờ. Hai dòng tiếp theo làm được thêm điều gì khi người nói trực tiếp xưng _em_?
 
 Điều này tạo nên hình ảnh con sóng đầy ý chí và đam mê, đồng thời ẩn dụ cho tình yêu không ngừng nghỉ của người đàn bà. Phân tích như vậy vừa đúng văn học, vừa thuyết phục.
 
@@ -169,7 +169,7 @@ Các em có thể tham khảo để hiểu cách triển khai ý tưởng, cách
 
 ### Bài mẫu phân tích đoạn trích Đất Nước của Nguyễn Khoa Điềm
 
-Đất nước có từ bao giờ? Ở đầu đoạn trích _Đất Nước_ thuộc chương V trường ca _Mặt đường khát vọng_, Nguyễn Khoa Điềm đưa người đọc về với những gì một đứa trẻ nghe và nhìn thấy trong gia đình. Trước khi biết đến những mốc lịch sử, đứa trẻ đã nghe mẹ kể chuyện và thấy bà ăn trầu.
+Đất nước có từ bao giờ? Ở đầu đoạn trích _Đất Nước_ thuộc chương V trường ca _Mặt đường khát vọng,_ Nguyễn Khoa Điềm đưa người đọc về với những gì một đứa trẻ nghe và nhìn thấy trong gia đình. Trước khi biết đến những mốc lịch sử, đứa trẻ đã nghe mẹ kể chuyện và thấy bà ăn trầu.
 
 Nếu theo dõi [mạch cảm xúc](https://nhavan.vn/bai-viet/doc-hieu-tho) từ câu chuyện của mẹ đến miếng trầu của bà, ta thấy nhà thơ chuyển từ điều được nghe sang vật có thể cầm trên tay. Cái xa xưa trong truyện kể vẫn còn hiện diện trong sinh hoạt hằng ngày.
 
@@ -179,7 +179,7 @@ Những người làm ra hạt gạo không được gọi tên. Cách kể ấy
 
 ### Văn mẫu phân tích toàn bài thơ – Sóng của Xuân Quỳnh
 
-Trong _Sóng_ của Xuân Quỳnh, những câu hỏi về tình yêu bắt đầu từ việc quan sát biển. Sóng có lúc dữ dội, có lúc dịu êm. Nhà thơ đặt hai trạng thái ấy cạnh nhau trong cùng một dòng, nối chúng bằng từ _và_. Người đọc không phải chọn lấy một trong hai.
+Trong _Sóng_ của Xuân Quỳnh, những câu hỏi về tình yêu bắt đầu từ việc quan sát biển. Sóng có lúc dữ dội, có lúc dịu êm. Nhà thơ đặt hai trạng thái ấy cạnh nhau trong cùng một dòng, nối chúng bằng từ _và._ Người đọc không phải chọn lấy một trong hai.
 
 Từ sông ra biển, không gian mở rộng. Đến khi nhân vật trữ tình tự hỏi về nguồn gốc của sóng, câu trả lời lại dẫn sang gió. Cứ thế, mỗi lời giải thích mở ra một câu hỏi khác, cho đến câu hỏi về lúc tình yêu bắt đầu. Chính mạch hỏi đáp ấy làm hiện ra sự bối rối của người đang yêu.
 
@@ -199,9 +199,9 @@ image: https://nhavan.org/anh/van/nghi-luan-tho-02.jpg
 
 [So sánh hai bài thơ](https://nhavan.vn/bai-viet/phan-tich-tho) từ cách mở đầu, ta thấy Tế Hanh giới thiệu ngay nghề của làng và vị trí làng bên sông. Hàn Mặc Tử lại mở lời bằng một câu hỏi. Một người biết rõ mình đang kể về đâu, còn người kia khiến ta tự hỏi ai đang mời ai trở về.
 
-Trong _Quê hương_, thuyền đi rồi thuyền về. Cảnh dân làng đón cá trên bến tiếp nối cảnh những chàng trai ra khơi. Trình tự ấy khiến một ngày lao động hiện lên liền mạch dù đến cuối bài ta mới biết người kể đang ở xa.
+Trong _Quê hương,_ thuyền đi rồi thuyền về. Cảnh dân làng đón cá trên bến tiếp nối cảnh những chàng trai ra khơi. Trình tự ấy khiến một ngày lao động hiện lên liền mạch dù đến cuối bài ta mới biết người kể đang ở xa.
 
-Trong _Đây thôn Vĩ Dạ_, khu vườn buổi sớm chuyển sang dòng sông dưới trăng mà không có lời kể về hành trình từ nơi này đến nơi khác. Câu hỏi về con thuyền khiến việc trở về trở thành một điều người nói mong đợi nhưng chưa thể biết chắc.
+Trong _Đây thôn Vĩ Dạ,_ khu vườn buổi sớm chuyển sang dòng sông dưới trăng mà không có lời kể về hành trình từ nơi này đến nơi khác. Câu hỏi về con thuyền khiến việc trở về trở thành một điều người nói mong đợi nhưng chưa thể biết chắc.
 
 [Nhịp thơ](https://nhavan.vn/bai-viet/nhac-tinh-tho) cũng góp phần tạo khác biệt. Khi tả thuyền ra khơi, Tế Hanh đặt những động từ mạnh gần nhau. Ở câu tả gió và mây, Hàn Mặc Tử lại tách dòng thành hai vế như để mỗi sự vật đi về một phía.
 
@@ -313,7 +313,7 @@ Phân tích các hình ảnh so sánh độc đáo như _Một người chín nh
 
 Đề bài: So sánh mùa thu trong _Thu điếu_ của Nguyễn Khuyến và _Đây mùa thu tới_ của Xuân Diệu qua một bài nghị luận khoảng 600 chữ.
 
-Trong _Thu điếu_, hãy chú ý những chuyển động nhỏ trên mặt ao và âm thanh ở cuối bài. Trong _Đây mùa thu tới_, hãy xem dáng liễu và sắc lá báo hiệu sự đổi mùa như thế nào.
+Trong _Thu điếu,_ hãy chú ý những chuyển động nhỏ trên mặt ao và âm thanh ở cuối bài. Trong _Đây mùa thu tới,_ hãy xem dáng liễu và sắc lá báo hiệu sự đổi mùa như thế nào.
 
 Đừng vội gắn cho mỗi nhà thơ một chữ vui hay buồn. Hãy chọn một chuyển động trong mỗi bài rồi giải thích vì sao hai chuyển động ấy gợi hai cách cảm nhận thời gian.
 
@@ -349,6 +349,6 @@ Kết bài khẳng định giá trị tác phẩm và nêu cảm nhận, liên h
 
 Thử đọc riêng câu đứng ngay sau mỗi dẫn chứng. Nếu câu ấy chỉ kể lại điều vừa trích, hãy thay nó bằng lời giải thích về một chữ, một nhịp hoặc một cách đặt hình ảnh cạnh nhau.
 
-Nếu bài làm kết bằng nhận xét _tình yêu thật khó lý giải_, hãy đọc lại phần thân bài. Bạn đã chỉ ra vì sao câu hỏi về sóng lại dẫn sang câu hỏi về tình yêu chưa? Đó là bước khiến một nhận xét về cuộc sống trở thành lời bình về thơ Xuân Quỳnh.
+Nếu bài làm kết bằng nhận xét _tình yêu thật khó lý giải,_ hãy đọc lại phần thân bài. Bạn đã chỉ ra vì sao câu hỏi về sóng lại dẫn sang câu hỏi về tình yêu chưa? Đó là bước khiến một nhận xét về cuộc sống trở thành lời bình về thơ Xuân Quỳnh.
 
 image: https://nhavan.org/anh/bia/0001-0038.jpg

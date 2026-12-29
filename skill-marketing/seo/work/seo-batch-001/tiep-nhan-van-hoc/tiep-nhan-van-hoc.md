@@ -110,7 +110,7 @@ Một nhận định có thể dùng để mở đầu bài nghị luận là _M
 
 Một trong những cách hiệu quả nhất để nâng cao khả năng tiếp nhận văn học là học cách phân tích tác phẩm thông qua dẫn chứng cụ thể và đưa ra những nhận định có căn cứ. Dẫn chứng không phải là việc trích dẫn tùy tiện mà phải là những đoạn văn tiêu biểu, những chi tiết điển hình nhất có thể minh họa rõ ràng cho luận điểm của bạn.
 
-Khi phân tích cách Nguyễn Du [xây dựng nhân vật](https://nhavan.vn/bai-viet/xay-dung-nhan-vat) trong _Truyện Kiều_, hãy đối chiếu hai bức chân dung chị em. Nhà thơ tả khá kỹ khuôn mặt, nụ cười và mái tóc của Thúy Vân. Đến Thúy Kiều, ông tập trung vào đôi mắt và nét mày rồi dành nhiều câu để nói về tài và sở thích của nàng.
+Khi phân tích cách Nguyễn Du [xây dựng nhân vật](https://nhavan.vn/bai-viet/xay-dung-nhan-vat) trong _Truyện Kiều,_ hãy đối chiếu hai bức chân dung chị em. Nhà thơ tả khá kỹ khuôn mặt, nụ cười và mái tóc của Thúy Vân. Đến Thúy Kiều, ông tập trung vào đôi mắt và nét mày rồi dành nhiều câu để nói về tài và sở thích của nàng.
 
 Nhận định trong tiếp nhận văn học phải dựa trên nền tảng phân tích chứ không phải chỉ là cảm tính chủ quan. Một nhận định tốt cần có ba yếu tố: Luận điểm rõ ràng, dẫn chứng cụ thể từ tác phẩm, và lập luận logic để kết nối dẫn chứng với luận điểm.
 
@@ -188,7 +188,7 @@ Sau khi vượt qua tầng cảm thụ, người đọc bước vào tầng lý 
 
 Tiếp nhận văn học ở tầng lý giải đòi hỏi người đọc vận dụng kiến thức về [lý luận văn học](https://nhavan.vn/bai-viet/tu-dien-van-chuong), về bối cảnh lịch sử – xã hội, về tiểu sử tác giả để giải mã những lớp nghĩa ẩn giấu trong tác phẩm.
 
-Chẳng hạn, từ nhận xét Kiều đã chọn hi sinh, hãy thử thay động từ _chọn_ bằng _buộc phải_. Muốn bảo vệ cách dùng nào, ta cần xem những khả năng nào còn mở ra trước mắt nàng và ai có quyền quyết định trong cuộc mặc cả.
+Chẳng hạn, từ nhận xét Kiều đã chọn hi sinh, hãy thử thay động từ _chọn_ bằng _buộc phải._ Muốn bảo vệ cách dùng nào, ta cần xem những khả năng nào còn mở ra trước mắt nàng và ai có quyền quyết định trong cuộc mặc cả.
 
 Ở tầng lý giải, việc tìm hiểu bối cảnh sáng tác trở nên vô cùng quan trọng. Mỗi tác phẩm đều là sản phẩm của một thời đại, mang dấu ấn của những vấn đề xã hội, những trào lưu tư tưởng, những biến động lịch sử mà tác giả đang sống. Nếu không hiểu bối cảnh, bạn có thể hiểu sai hoặc hiểu thiếu ý nghĩa của tác phẩm.
 
@@ -230,7 +230,7 @@ _Chiến tranh và Hòa bình_ của Tolstoy thiết lập chuẩn mực mới c
 
 ## Ví dụ về tiếp nhận văn học qua Truyện Kiều
 
-Lần đầu đọc đoạn _Trao duyên_, ta có thể chỉ chú ý đến lời Kiều nhờ Vân thay mình nối duyên với Kim Trọng. Đọc lại đến chỗ Kiều quay sang gọi tên người yêu đang vắng mặt, ta nhận ra lời nhờ cậy đã chuyển thành lời tự giãi bày.
+Lần đầu đọc đoạn _Trao duyên,_ ta có thể chỉ chú ý đến lời Kiều nhờ Vân thay mình nối duyên với Kim Trọng. Đọc lại đến chỗ Kiều quay sang gọi tên người yêu đang vắng mặt, ta nhận ra lời nhờ cậy đã chuyển thành lời tự giãi bày.
 
 Sự thay đổi người nghe là bằng chứng để lý giải bi kịch của Kiều trong một [bài nghị luận văn học](https://nhavan.vn/bai-viet/nghi-luan-van-hoc).
 

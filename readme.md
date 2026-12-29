@@ -1,6 +1,20 @@
-# marketing-skill · Điểm vào chung
+# marketing-skill
 
-Gửi URL repo, đường dẫn thư mục hoặc câu “Mở marketing-skill, tiếp nhận và cho tôi chọn việc.” Phân hệ đang hoạt động: SEO · nhavan.vn. Đây là quy trình chuẩn dùng cho mọi máy và phiên; không cần cài skill hay khôi phục chat cũ.
+## Tổng quan
+
+`marketing-skill` là bộ kỹ năng và dữ liệu dùng chung cho các tác nhân AI hỗ trợ công việc marketing. Repo lưu cách làm, căn cứ cho từng quyết định và tiến độ của từng bài. Khi đổi máy hoặc mở phiên trò chuyện mới, bạn có thể tiếp tục từ lần bàn giao gần nhất trên cùng phiên bản repo.
+
+Phân hệ đang hoạt động là [SEO cho nhavan.vn](skill-marketing/seo/SKILL.md). Bạn có thể bắt đầu bằng một từ khóa, một URL hoặc một bản thảo:
+
+– Nghiên cứu từ khóa: đối chiếu dữ liệu Google với [các nhóm bài hiện có](skill-marketing/seo/data/index.md) để chọn bài cần cập nhật hoặc xác định chủ đề còn thiếu.
+
+– Biên tập: lập brief, tạo bản nháp riêng và ghi nguồn cho từng điểm cần kiểm chứng. Xem [hồ sơ một lô biên tập](skill-marketing/seo/work/seo-batch-001/index.md).
+
+– Kiểm chứng và theo dõi: soát bản nháp trong phiên độc lập, ghi vấn đề cần xử lý và theo dõi [tiến độ từng bài](tracking/content.csv).
+
+## Bắt đầu
+
+Gửi URL repo hoặc đường dẫn thư mục kèm câu “Mở marketing-skill, tiếp nhận và cho tôi chọn việc.” Tác nhân sẽ đọc [trạng thái hiện tại](status.md) và đưa ra [menu công việc](#2-menu-công-việc). Nếu đã biết cần làm gì, bạn có thể yêu cầu trực tiếp, chẳng hạn “Tìm các bài về đọc hiểu thơ và đề xuất bài nên biên tập trước.”
 
 ## 1. Tiếp nhận
 
@@ -34,6 +48,10 @@ Cuối phản hồi hỏi duyệt theo mã: nhập phần chọn, dùng tạm, g
 
 ## Quy ước tệp và trình bày
 
+– Trong tài liệu Markdown, dùng dấu gạch dài `–` và một khoảng trắng trước mỗi mục liệt kê. Chừa một dòng trống giữa hai mục để trình duyệt hiển thị thành các đoạn riêng. Giữ nguyên cú pháp YAML, bảng, mã, tên tệp và dữ liệu nguồn.
+
+– Kết thúc tệp Markdown ngay sau ký tự cuối cùng của nội dung. Không thêm dòng trắng hoặc ký tự xuống dòng ở cuối tệp, kể cả khi tạo lại báo cáo và chỉ mục.
+
 – Đặt tên tệp và thư mục mới bằng chữ thường ASCII không dấu, nối từ bằng gạch ngang như `doc-hieu-tho.md`. Giữ tên kỹ thuật `AGENTS.md`, `SKILL.md`, tệp cấu hình và tên nguồn bên ngoài khi cần tương thích. Nội dung tiếng Việt giữ đủ dấu, đúng tên riêng.
 
 – Chỉ trong `SKILL.md`, mỗi cấp danh sách con dùng một Tab thật. Không áp đặt Tab lên bài viết, nháp, brief, báo cáo hay Markdown khác. Content theo prompt văn bản và phiên bản biên tập đã duyệt; trích dẫn dài dùng `>` theo prompt. Tài liệu dùng tiêu đề, danh sách gạch ngang và bảng, không dùng dấu hoa thị để nhấn mạnh hay làm đầu dòng. Không làm sai cú pháp mã, YAML, biểu thức, dữ liệu gốc hay lịch sử.
@@ -54,7 +72,7 @@ Cuối phản hồi hỏi duyệt theo mã: nhập phần chọn, dùng tạm, g
 | H | Cập nhật bộ công cụ | Phân hệ, thay đổi, nguồn → cập nhật skill, mẫu, quy trình hay dữ liệu. Brand/voice/prompt đi qua Pha 0 |
 | I | Tra cứu lịch sử | Mã việc, slug, skill hoặc ngày → báo cáo đã ghi và hành động kế tiếp |
 
-Mẫu phản hồi: “Đã nhận … tại mốc … . Đã xong … . Đang dở … . Chặn … . Chưa làm … . Đề xuất … . Chọn A–I hoặc nhập trực tiếp yêu cầu.” Hiển thị tên từng lựa chọn, ưu tiên bước tiếp theo, cho phép trả lời tự do và chọn nhiều việc theo thứ tự.
+Mẫu phản hồi: “Đã nhận… tại mốc…  Đã xong…  Đang dở…  Chặn…  Chưa làm…  Đề xuất…  Chọn A–I hoặc nhập trực tiếp yêu cầu.” Hiển thị tên từng lựa chọn, ưu tiên bước tiếp theo, cho phép trả lời tự do và chọn nhiều việc theo thứ tự.
 
 ## 3. Định tuyến và xử lý
 

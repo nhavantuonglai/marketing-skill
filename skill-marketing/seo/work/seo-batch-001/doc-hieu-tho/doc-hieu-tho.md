@@ -107,7 +107,7 @@ Nhân vật trữ tình có thể là chính tác giả, nhưng cũng có thể 
 
 Trong thơ hiện đại, ranh giới giữa tác giả và chủ thể trữ tình đôi khi không rõ ràng, tạo nên sự phong phú và đa chiều trong cách hiểu. Điều quan trọng là người đọc phải nắm bắt được cảm xúc nào đang được bộc lộ qua giọng nói ấy – là buồn, là vui, là giận dữ, là day dứt, hay là ngợi ca.
 
-Trong _Bên kia sông Đuống_ của Hoàng Cầm, người nói hướng lời đến một người được gọi là _em_. Những hình ảnh về quê hương Kinh Bắc được gợi lại trong thế đối lập giữa ngày yên bình và cảnh quê hương bị giặc chiếm đóng.
+Trong _Bên kia sông Đuống_ của Hoàng Cầm, người nói hướng lời đến một người được gọi là _em._ Những hình ảnh về quê hương Kinh Bắc được gợi lại trong thế đối lập giữa ngày yên bình và cảnh quê hương bị giặc chiếm đóng.
 
 Kỹ năng đọc hiểu thơ yêu cầu học sinh phải nhạy bén trong việc bắt các tín hiệu cảm xúc này, từ đó hiểu sâu hơn về thông điệp và giá trị của bài thơ.
 
@@ -155,7 +155,7 @@ Ví dụ, _Tràng giang_ của Huy Cận (1919 – 2005) mang giọng điệu tr
 
 Giọng điệu thiết tha thể hiện sự khao khát, mong mỏi mãnh liệt, thường gặp trong thơ tình yêu hoặc thơ về lý tưởng. _Đây thôn Vĩ Dã_ của Hàn Mặc Tử có giọng điệu thiết tha, day dứt khi nhà thơ vừa yêu, vừa thương, vừa lo âu cho mảnh đất quê hương nghèo khó.
 
-Giọng ngợi ca có thể đi cùng giọng tâm tình trong một bài thơ. Trong _Việt Bắc_, lời hỏi thăm ở buổi chia tay và những câu kể về đoàn quân ra trận có nhịp điệu khác nhau. Cần chỉ rõ đang nói về đoạn nào trước khi gọi tên giọng điệu.
+Giọng ngợi ca có thể đi cùng giọng tâm tình trong một bài thơ. Trong _Việt Bắc,_ lời hỏi thăm ở buổi chia tay và những câu kể về đoàn quân ra trận có nhịp điệu khác nhau. Cần chỉ rõ đang nói về đoạn nào trước khi gọi tên giọng điệu.
 
 Một số bài thơ hiện đại có khuynh hướng sử dụng giọng điệu này để phản ánh hiện thực một cách sắc sảo. Giọng điệu day dứt mang đến cảm giác trăn trở, không yên tâm, thường gắn với những tình huống khó xử, những sự lựa chọn đau đớn.
 
@@ -199,7 +199,7 @@ Việc nắm vững các yếu tố nghệ thuật thơ giúp người đọc kh
 
 ### Cách xác định mạch cảm xúc của bài thơ
 
-Ghi một động từ hoặc một trạng thái bên cạnh mỗi khổ, chẳng hạn _chờ_, _ngỡ gặp_, _nhận ra_. Nối các trạng thái lại để thấy mạch cảm xúc, rồi tìm dấu hiệu chuyển khổ giúp giải thích [cách tổ chức tứ thơ](https://nhavan.vn/bai-viet/cau-tu).
+Ghi một động từ hoặc một trạng thái bên cạnh mỗi khổ, chẳng hạn _chờ,_ _ngỡ gặp,_ _nhận ra._ Nối các trạng thái lại để thấy mạch cảm xúc, rồi tìm dấu hiệu chuyển khổ giúp giải thích [cách tổ chức tứ thơ](https://nhavan.vn/bai-viet/cau-tu).
 
 Cấu trúc bài thơ chính là cách tác giả sắp xếp, tổ chức nội dung và cảm xúc theo một trình tự nhất định, tạo nên mạch triển khai logic và sinh động. Trong đọc hiểu thơ, việc nắm bắt được cấu trúc giúp người đọc theo dõi dòng chảy của tư tưởng, cảm xúc, từ đó hiểu rõ hơn về ý đồ nghệ thuật của tác giả.
 
@@ -277,7 +277,7 @@ Trong đọc hiểu thơ, việc chia sẻ ấn tượng cá nhân giúp ngườ
 
 Một hình ảnh có thể khiến bạn nhớ đến một kỷ niệm mà người khác không có. Đó là phần riêng của cảm nhận. Nhưng nếu viết rằng nhân vật cũng có kỷ niệm như mình, bạn phải chỉ ra chữ nào trong bài thơ cho phép bạn hiểu như vậy.
 
-Khi viết về ấn tượng cá nhân, hãy chỉ rõ chi tiết khiến mình chú ý. Chẳng hạn, ở cuối khổ đầu bài _Sóng_, hai dòng liên tiếp mở bằng hai tiếng gần âm là _sông_ và _sóng_. Nếu đọc lướt, ta có thể bỏ qua việc chủ thể đã đổi khác từ dòng này sang dòng kia.
+Khi viết về ấn tượng cá nhân, hãy chỉ rõ chi tiết khiến mình chú ý. Chẳng hạn, ở cuối khổ đầu bài _Sóng,_ hai dòng liên tiếp mở bằng hai tiếng gần âm là _sông_ và _sóng._ Nếu đọc lướt, ta có thể bỏ qua việc chủ thể đã đổi khác từ dòng này sang dòng kia.
 
 Ấn tượng cá nhân cũng có thể liên quan đến cách tác giả sử dụng ngôn ngữ, đến âm điệu của bài thơ, đến thông điệp mà nó mang lại. Một bài thơ viết về đề tài quen thuộc nhưng với góc nhìn mới lạ, với hình ảnh độc đáo sẽ tạo ấn tượng mạnh.
 
@@ -321,7 +321,7 @@ Khi đáp án của bạn khác phần gợi ý, thử đổi vai: chi tiết n�
 
 ## Đọc hiểu Sóng của Xuân Quỳnh
 
-Đọc sáu khổ đầu của bài _Sóng_. Khi trả lời, hãy chỉ ra khổ thơ làm căn cứ cho từng nhận xét. [CẦN KIỂM CHỨNG]
+Đọc sáu khổ đầu của bài _Sóng._ Khi trả lời, hãy chỉ ra khổ thơ làm căn cứ cho từng nhận xét. [CẦN KIỂM CHỨNG]
 
 Câu 1. Xác định chủ đề của sáu khổ thơ đã đọc và giải thích căn cứ cho nhận xét của em.
 
@@ -339,7 +339,7 @@ Câu 1: Chủ đề của đoạn thơ là tình yêu mãnh liệt, say đắm n
 
 Việc _hướng về anh – một phương_ dù đi bất cứ đâu cho thấy tình yêu là điểm tựa, là định hướng duy nhất của cuộc đời.
 
-Câu 2. Người nói xưng _em_ và hướng lời về _anh_. Ở khổ đầu, chủ thể của hành động tìm ra biển là sóng. Đến khổ thứ năm, lời bộc bạch trực tiếp của em xuất hiện sau những dòng tả con sóng nhớ bờ.
+Câu 2. Người nói xưng _em_ và hướng lời về _anh._ Ở khổ đầu, chủ thể của hành động tìm ra biển là sóng. Đến khổ thứ năm, lời bộc bạch trực tiếp của em xuất hiện sau những dòng tả con sóng nhớ bờ.
 
 Cảm xúc nhớ thương triền miên thể hiện qua _ngày đêm không ngủ được,_ _cả trong mơ còn thức._ Các đại từ nhân xưng là _em_ và _anh,_ trong đó _em_ là chủ thể chính trải lòng, còn _anh_ là đối tượng mà tình yêu hướng đến.
 
@@ -355,7 +355,7 @@ Câu 5. Hai khổ đầu đặt những trạng thái trái ngược của sóng
 
 ## Đọc hiểu Đất Nước của Nguyễn Khoa Điềm
 
-Dùng văn bản chương V của _Mặt đường khát vọng_. Đọc từ đoạn tác giả tách hai tiếng _Đất_ và _Nước_ để nói về nơi đi học và nơi tắm đến lời nhắn về trách nhiệm của mỗi người đối với đất nước. [CẦN KIỂM CHỨNG]
+Dùng văn bản chương V của _Mặt đường khát vọng._ Đọc từ đoạn tác giả tách hai tiếng _Đất_ và _Nước_ để nói về nơi đi học và nơi tắm đến lời nhắn về trách nhiệm của mỗi người đối với đất nước. [CẦN KIỂM CHỨNG]
 
 Câu 1. Giải thích ý nghĩa nhan đề _Đất Nước_ trong mối liên hệ với những hình ảnh ở phần đã chọn.
 
@@ -435,7 +435,7 @@ Thay vì sợ hãi hay buồn bã trước sự vô thường, em học được
 
 ## Đọc hiểu Việt Bắc của Tố Hữu
 
-Khi đọc 8 câu mở đầu bài _Việt Bắc_, hãy đánh dấu chỗ lời hỏi nhường chỗ cho cảm giác của người nghe. Người ra đi đáp lại bằng lời nói hay bằng một cử chỉ?
+Khi đọc 8 câu mở đầu bài _Việt Bắc,_ hãy đánh dấu chỗ lời hỏi nhường chỗ cho cảm giác của người nghe. Người ra đi đáp lại bằng lời nói hay bằng một cử chỉ?
 
 Câu 1. Xác định bối cảnh của tám câu mở đầu. Hoàn cảnh ấy ảnh hưởng thế nào đến tâm trạng của người ở lại và người ra đi?
 
