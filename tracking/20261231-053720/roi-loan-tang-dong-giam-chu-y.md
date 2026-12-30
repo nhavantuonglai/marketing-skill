@@ -1,0 +1,186 @@
+---
+pubDatetime: 2019-02-27T10:10:00Z
+title: Tăng động giảm chú ý ở trẻ em
+description: Tăng động giảm chú ý ở trẻ biểu hiện thế nào tại nhà và ở trường? Tìm hiểu cách đánh giá, điều chỉnh môi trường học tập và khi nào cần cân nhắc dùng thuốc.
+image: https://nhavan.org/anh/van/roi-loan-tang-dong-giam-chu-y-01.jpg
+tags:
+  - y hoc
+  - tam ly hoc
+  - tam than hoc
+  - benh tam than
+  - so tay tam than
+  - suc khoe tam than
+  - cham soc suc khoe tam than
+  - chan doan thong ke roi loan tam than
+  - chan doan dieu tri phong benh
+  - chan doan
+  - dieu tri
+  - phong benh
+  - dsm
+  - dsm v
+  - the diagnostic and statistical manual of mental disorders
+  - roi loan tang dong giam chu y
+  - adhd
+  - kho tap trung
+writing: chan doan thong ke roi loan tam than
+author: nguyen dan nguyen
+---
+
+_Một trẻ thường bỏ dở bài tập ở lớp nhưng có thể ngồi lâu với trò chơi yêu thích. Để đánh giá tăng động giảm chú ý, cần tìm hiểu trẻ gặp khó khăn trong những hoàn cảnh nào ở cả nhà lẫn trường._
+
+image: https://nhavan.org/anh/van/roi-loan-tang-dong-giam-chu-y-01.jpg
+
+## Phân loại và nguyên nhân
+
+| Mục | Nội dung |
+| --- | --- |
+| Phân nhóm chuyên khoa | Nhóm thứ chín – Các rối loạn hành vi và cảm xúc thường khởi phát ở tuổi trẻ em và thanh thiếu niên |
+| Mã theo ICD&#8209;10 | F90 |
+
+Trẻ có thể gặp khó khăn chủ yếu về chú ý, chủ yếu về tăng hoạt động và bốc đồng hoặc cả 2. Mức độ biểu hiện cần được xem xét trong tương quan với lứa tuổi và hoàn cảnh.
+
+| Nội dung | Mô tả |
+| --- | --- |
+| Chú ý | Khó duy trì tập trung trong nhiều hoạt động, dễ mất dấu các bước của một nhiệm vụ |
+| Tăng hoạt động và bốc đồng | Có thể khó ngồi yên, khó chờ đến lượt hoặc hay ngắt lời người khác |
+| Điều kiện chẩn đoán | Biểu hiện không chỉ xuất hiện ở một môi trường đặc biệt nào đó, mà phải xuất hiện ở nhiều hoàn cảnh môi trường khác nhau như ở nhà, trường học… |
+
+### Nguyên nhân
+
+Cho đến nay khoa học vẫn chưa tìm ra được một nguyên nhân rõ ràng của rối loạn tăng động giảm chú ý. Tuy nhiên, các nghiên cứu cho thấy một số yếu tố có ảnh hưởng rõ rệt.
+
+| Nhóm yếu tố | Nội dung |
+| --- | --- |
+| Di truyền | Trên các cặp sinh đôi cùng trứng, nếu một trẻ bị thì nguy cơ mắc rối loạn này của trẻ còn lại lên đến khoảng 80 – 90%. Nếu cha hoặc mẹ mắc rối loạn tăng động giảm chú ý thì nguy cơ con của họ mắc rối loạn này là khoảng 50%. Nếu trẻ có anh chị mắc rối loạn này thì nguy cơ mắc là 15 – 25% |
+| Bất thường hoặc tổn thương não bộ | Tỷ lệ rối loạn tăng cao ở những trẻ bị viêm não, màng não, chấn thương não bộ trong quá trình sinh nở, ngạt sau sinh, trẻ sinh thiếu tháng… |
+| Môi trường | Trong thời kỳ mang thai, mẹ bị ngộ độc chì, thuốc diệt côn trùng, hút thuốc lá, uống rượu, sử dụng ma túy… có liên quan đến 10 – 15% các trường hợp mắc rối loạn |
+
+image: https://nhavan.org/anh/van/roi-loan-tang-dong-giam-chu-y-05.jpg
+
+## Khó chú ý, tăng hoạt động và bốc đồng
+
+Rối loạn tăng động giảm chú ý tập trung ở ba nhóm triệu chứng chính:
+
+| Nhóm triệu chứng | Biểu hiện |
+| --- | --- |
+| Giảm chú ý | Có trẻ không bao giờ hoàn tất các bài tập được giao, không nhớ nhiệm vụ của mình phải làm, luôn để quên dụng cụ cá nhân hay dụng cụ học tập |
+| Tăng động | Có trẻ hiếu động lăng xăng |
+| Xung động | Có trẻ xung động, kích thích |
+
+Các rối loạn này biểu hiện ở các mức độ khác nhau, từ nhẹ đến nặng.
+
+Khó khăn trong học tập là hậu quả của việc giảm tập trung chú ý và tăng động, không phải do trẻ thiếu thông minh.
+
+image: https://nhavan.org/anh/van/roi-loan-tang-dong-giam-chu-y-04.jpg
+
+Rối loạn này thay đổi theo thời gian. Khoảng 40 đến 70% trẻ mắc rối loạn này còn tồn tại ở tuổi vị thành niên, và một tỷ lệ đáng kể còn tồn tại ở tuổi trưởng thành.
+
+## Bác sĩ đánh giá và phân biệt nguyên nhân ra sao?
+
+Bác sĩ đối chiếu các biểu hiện với diễn tiến và mức ảnh hưởng đến sinh hoạt. Một kết quả trắc nghiệm riêng lẻ không đủ để kết luận.
+
+Hiện nay ở Việt Nam, chẩn đoán rối loạn này dựa chủ yếu vào tiêu chuẩn lâm sàng theo Phân loại bệnh quốc tế lần thứ mười.
+
+_Tiêu chuẩn thứ nhất – Ba nhóm triệu chứng._
+
+Nhóm thứ nhất: Triệu chứng giảm chú ý. Có ít nhất 6 triệu chứng dưới đây, tồn tại ít nhất trong 6 tháng; những triệu chứng này gây hậu quả là trẻ khó thích ứng và thiếu hài hòa so với những trẻ khác cùng trang lứa.
+
+| Thứ tự | Triệu chứng |
+| --- | --- |
+| Thứ nhất | Thường xuyên không thể chú ý tới các chi tiết hoặc mắc những lỗi dại dột khi làm bài ở trường, trong công việc hoặc trong các hoạt động khác |
+| Thứ hai | Thường xuyên gặp khó khăn duy trì tập trung chú ý vào công việc hay những trò chơi; thường xuyên tỏ ra lơ đãng khi người khác nói chuyện với mình |
+| Thứ ba | Thường xuyên không tuân thủ các quy định, không hoàn tất bài tập ở trường, công việc và nhiệm vụ được giao ở nhà hay ở trường – không phải do chống đối hay không hiểu công việc được giao |
+| Thứ tư | Thường xuyên gặp khó khăn trong việc tổ chức, sắp xếp công việc hay các hoạt động khác trong sinh hoạt |
+| Thứ năm | Thường xuyên né tránh hoặc thực hiện một cách miễn cưỡng những công việc cần sự tập trung – bài tập về nhà hay học ở trường |
+| Thứ sáu | Thường xuyên đánh mất các vật dụng cần thiết cho công việc, học tập như sách vở, bút, thước… |
+| Thứ bảy | Thường xuyên bị chi phối dễ dàng bởi các kích thích xung quanh; thường xuyên quên trong hoạt động, sinh hoạt thường ngày |
+
+Nhóm thứ hai: Triệu chứng tăng động. Có ít nhất 3 trong các triệu chứng dưới đây, thời gian tồn tại ít nhất 6 tháng; những triệu chứng này gây hậu quả là trẻ khó thích ứng và thiếu hài hòa so với các trẻ cùng trang lứa.
+
+| Thứ tự | Triệu chứng |
+| --- | --- |
+| Thứ nhất | Luôn ngọ nguậy chân tay hay uốn éo, vặn vẹo mình trên ghế |
+| Thứ hai | Luôn nhấp nhỏm đứng lên trong lớp học hoặc ở những nơi cần phải ngồi yên trên ghế |
+| Thứ ba | Chạy nhảy, leo trèo khắp nơi ở những nơi không cho phép – nếu là trẻ vị thành niên hay người trưởng thành có thể chỉ có cảm giác bồn chồn, khó chịu |
+| Thứ tư | Thường xuyên gặp khó khăn trong việc tuân thủ luật lệ của các trò chơi hoặc các hoạt động giải trí |
+| Thứ năm | Vận động liên tục không biết mệt mỏi |
+
+Nhóm thứ ba: Triệu chứng xung động. Có ít nhất một trong các triệu chứng dưới đây, thời gian tồn tại ít nhất 6 tháng; triệu chứng này gây hậu quả là trẻ khó thích ứng và thiếu hòa hợp so với các trẻ cùng trang lứa.
+
+| Thứ tự | Triệu chứng |
+| --- | --- |
+| Thứ nhất | Thường xuyên bật ra những câu trả lời khi chưa nghe hết câu hỏi |
+| Thứ hai | Thường xuyên gặp khó khăn mỗi khi phải chờ đợi đến lượt mình |
+| Thứ ba | Thường xuyên áp đặt, ngắt lời người khác |
+| Thứ tư | Nói quá nhiều |
+
+_Các tiêu chuẩn còn lại._
+
+| Tiêu chuẩn | Nội dung |
+| --- | --- |
+| Thứ hai | Những rối loạn này xuất hiện trước 7 tuổi |
+| Thứ ba | Các triệu chứng không chỉ xuất hiện ở một hoàn cảnh nào đó mà phải xuất hiện trên các hoàn cảnh khác nhau. Ví dụ: Kết hợp giữa nhóm triệu chứng giảm chú ý và tăng động vừa xuất hiện ở nhà và ở trường học, hay xuất hiện ở trường học và ở những nơi khác khi trẻ được quan sát như tại nơi khám bệnh – thông tin cũng cần được tổng hợp từ nhiều nguồn khác nhau |
+| Thứ tư | Những triệu chứng ở nhóm thứ nhất và nhóm thứ ba gây nên sự khó khăn hoặc một sự giảm sút rõ rệt các chức năng xã hội, học tập và trong nghề nghiệp |
+| Thứ năm | Loại trừ chẩn đoán rối loạn quá trình phát triển lan tỏa, giai đoạn hưng cảm, giai đoạn trầm cảm, rối loạn lo âu |
+
+_Chẩn đoán cận lâm sàng._
+
+| Nhóm cận lâm sàng | Nội dung |
+| --- | --- |
+| Xét nghiệm thường quy | Tổng phân tích tế bào máu ngoại vi, sinh hóa máu, tổng phân tích nước tiểu, điện tim đồ, siêu âm ổ bụng, chụp phim X quang tim phổi… |
+| Trắc nghiệm tâm lý đánh giá tăng động giảm chú ý | Vanderbilt… |
+| Trắc nghiệm tâm lý đánh giá các rối loạn đi kèm | Chậm phát triển tâm thần – thang đo trí tuệ Wechsler dành cho trẻ em, Raven, Denver…; tự kỷ – thang đánh giá mức độ tự kỷ ở trẻ em, bảng kiểm quan sát chẩn đoán tự kỷ chung, bảng kiểm sàng lọc tự kỷ hiệu đính ở trẻ nhỏ…; rối loạn hành vi – bảng kiểm đánh giá hành vi trẻ em… |
+| Sinh hóa và di truyền | Một số xét nghiệm sinh hóa, một số chất chuyển hóa trong chẩn đoán tăng động giảm chú ý do nguyên nhân chuyển hóa; xét nghiệm gen di truyền… |
+| Thăm dò thần kinh và hình ảnh | Điện não đồ, chụp cắt lớp vi tính sọ não, chụp cộng hưởng từ sọ não… |
+
+image: https://nhavan.org/anh/van/roi-loan-tang-dong-giam-chu-y-02.jpg
+
+### Chẩn đoán phân biệt
+
+| Tình trạng | Đặc điểm giúp phân biệt |
+| --- | --- |
+| Rối loạn lưỡng cực loại I và loại II | Có tính chu kỳ, có xen kẽ những giai đoạn trầm cảm |
+| Tâm thần phân liệt | Thường xuất hiện ở tuổi lớn hơn, kèm các triệu chứng tự kỷ, thiếu hòa hợp điển hình |
+| Rối loạn Tic | Thường là các rối loạn vận động ngôn ngữ mang tính định hình |
+| Rối loạn hành vi chống đối | Cần đối chiếu tiêu chuẩn chẩn đoán |
+
+## Phối hợp giữa gia đình, nhà trường và bác sĩ
+
+Ở lớp, có thể chia một yêu cầu dài thành vài bước ngắn, cho trẻ chỗ ngồi ít bị phân tán và hẹn thời điểm kiểm tra lại. Ở nhà, cha mẹ có thể dùng cùng cách nhắc để trẻ dễ làm theo.
+
+### Lựa chọn hỗ trợ theo từng người
+
+Lựa chọn điều trị phụ thuộc tuổi và mức độ ảnh hưởng sau khi đã điều chỉnh môi trường. Nếu bác sĩ chuyên khoa chỉ định thuốc, cần theo dõi chiều cao, cân nặng, giấc ngủ, mạch, huyết áp và tác động thực tế ở nhà lẫn ở trường.
+
+## Diễn tiến và hỗ trợ gia đình
+
+| Nội dung | Mô tả |
+| --- | --- |
+| Ở tuổi vị thành niên | Khoảng 40 đến 70% trẻ mắc rối loạn này còn tồn tại ở tuổi vị thành niên; nếu các triệu chứng thuyên giảm thì thường bắt đầu từ 12 cho đến 20 tuổi |
+| Ở người trưởng thành | Rối loạn vẫn còn tồn tại ở khoảng 50% |
+| Diễn tiến theo triệu chứng | Các rối loạn tăng động có xu hướng giảm theo tuổi, nhưng các rối loạn giảm chú ý cải thiện ít hơn |
+| Nguy cơ kèm theo | Có nguy cơ nhiều hơn mắc rối loạn nhân cách chống đối xã hội, sử dụng các chất gây nghiện, trầm cảm, lo âu… |
+
+Nhận xét từ cả gia đình và giáo viên giúp phân biệt trẻ tiến bộ trong một hoàn cảnh với tiến bộ ở nhiều nơi. Nên đặt mục tiêu cụ thể như hoàn thành từng phần bài tập.
+
+### Đọc thêm trong sổ tay
+
+– [Rối loạn phổ tự kỷ ở trẻ em](https://nhavan.vn/bai-viet/roi-loan-pho-tu-ky)
+
+– [Rối loạn động tác định hình ở trẻ](https://nhavan.vn/bai-viet/roi-loan-dong-tac-dinh-hinh)
+
+– [Đái dầm ở trẻ em khi nào cần đi khám?](https://nhavan.vn/bai-viet/dai-dam)
+
+image: https://nhavan.org/anh/van/roi-loan-tang-dong-giam-chu-y-03.jpg
+
+Các tiêu chí và mã bệnh trong bài dùng để tham khảo chuyên môn. Bác sĩ cần thăm khám trước khi xác định chẩn đoán và lựa chọn điều trị.
+
+## Tài liệu tham khảo
+
+1. Bộ Y tế, 2020. _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp._ Quyết định số 2058/QĐ-BYT ngày 14/5/2020.
+
+2. Tổ chức Y tế Thế giới, 1992. _The ICD&#8209;10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines._
+
+3. NICE, hướng dẫn NG87. Chẩn đoán và quản lý tăng động giảm chú ý.
+
+image: https://nhavan.org/anh/bia/0001-0811.jpg

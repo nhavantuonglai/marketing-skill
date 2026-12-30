@@ -1,0 +1,290 @@
+{
+  "session_id": "20261231-061320",
+  "started": "2026-12-31T06:13:20.288280+07:00",
+  "version": "1.3.11",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "an-chay-an-lanh.md": {
+      "before": "a5221a751c4344081384704fe40b691565d9ee3fb4be7d28142e7abe363ce123",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "cb072b0e1e633519ca60156d532f65b6078c29acd2c78be8ef374ccd70dd54b9",
+      "delta": [
+        [
+          265,
+          1,
+          [
+            "– [Ăn chay có đủ chất không? Những ngộ nhận](https://nhavan.vn/bai-viet/sai-lam-an-chay)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    },
+    "bai-hoc-ban-da.md": {
+      "before": "45b1071a508e00f3091261d5ca66860416bdddd875220a3c1607685a63efa258",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "46bbb6d5287531f3e8fcaaa150fdf96e233831bc7d90d87449851edec8e0cbe4",
+      "delta": [
+        [
+          307,
+          1,
+          [
+            "– [Vì sao ta khó nhận ra mình đang hạnh phúc?](https://nhavan.vn/bai-viet/cam-nhan-hanh-phuc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    },
+    "cach-song-hanh-phuc.md": {
+      "before": "9ec3a4f232ef29f2cc2488232d0065c9eaab40787a22baa1dc927339d0f919bc",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "b0978c07028d7af1184862a15d9ff5041b8c1552d6af05f9599bf89e22780ca1",
+      "delta": [
+        [
+          402,
+          1,
+          [
+            "– [Ta đang dùng định nghĩa hạnh phúc của ai?](https://nhavan.vn/bai-viet/dinh-nghia-hanh-phuc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    },
+    "cam-nhan-hanh-phuc.md": {
+      "before": "977a73217b4d4c6920a8888f6f0d58250aedde6cf60129b63f5aec066455c4b1",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "6d12e29a873e7addaa6fa340b305b945f7769fd33eaff9ffe3b6de9bff079b11",
+      "delta": [
+        [
+          213,
+          1,
+          [
+            "– [Có thể hạnh phúc khi người khác đau khổ?](https://nhavan.vn/bai-viet/hanh-phuc-dau-kho)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    },
+    "chu-nghia-anh-hung.md": {
+      "before": "84853341827add992e2d48b2aecf48ab1a294d03c7fb2f0082efe153d8351132",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "fbb15c8643b89d6788bd8dcc677afaf6739174dd4457e8f8cb068e455faa076c",
+      "delta": [
+        [
+          250,
+          1,
+          [
+            "– [Sống có đạo đức có cần đến tôn giáo?](https://nhavan.vn/bai-viet/tro-nen-dao-duc)\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "– [Có nên tha thứ cho người làm mình tổn thương?](https://nhavan.vn/bai-viet/tha-thu-ke-thu)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    },
+    "chua-lanh-nguoi-khac.md": {
+      "before": "806f0f165fbc121c5e718f728fca590df7119a782ea590e2c1b47d8c1aa1c603",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới. Thay liên kết giáo dục khai phóng bằng bài về cô đơn và kết nối.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "9b31d7430f2561c8481d1847b82c597ff94cdb42c072c48a9ebe40ddf3b0f038",
+      "delta": [
+        [
+          257,
+          1,
+          [
+            "– [Cô đơn thời hiện đại giữa nhiều kết nối](https://nhavan.vn/bai-viet/co-don-hien-dai)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    },
+    "chua-troi-thuc-tai.md": {
+      "before": "1a9edfe09ab157139e422e51c8640fd1f782b70d958f05832ca4712632677ca1",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "7bbcc790659b9f3537f560ba9099bb5d84d6bfca633465e88603835c082c4735",
+      "delta": [
+        [
+          258,
+          1,
+          [
+            "– [Sống có đạo đức có cần đến tôn giáo?](https://nhavan.vn/bai-viet/tro-nen-dao-duc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    },
+    "doi-pho-ham-muon.md": {
+      "before": "8f6be9f3d151825e0877ee36d83418b873db4f0941348aa567658312c5f94d3a",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "e65fab7ef379c16e6eac92ecd510d3bb6587d3cd6e1c035420d7bacc7c80fb15",
+      "delta": [
+        [
+          131,
+          1,
+          [
+            "– [Hiểu chữ khổ trong Phật giáo thế nào?](https://nhavan.vn/bai-viet/hieu-ve-kho-dau)\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "– [Khi nào mong muốn trở thành lòng tham?](https://nhavan.vn/bai-viet/hieu-ve-tham-lam)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    },
+    "dung-quan-ao-cu.md": {
+      "before": "6979a388a7645352e2d894dafb331d9ce42f8fd04c960af26b1da189dfb6fdba",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "2ea555b2c3e941c2d357412d8b036030167f79f33ae00cffc762a430bf199c3d",
+      "delta": [
+        [
+          254,
+          1,
+          [
+            "– [Khi nào mong muốn trở thành lòng tham?](https://nhavan.vn/bai-viet/hieu-ve-tham-lam)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    },
+    "giang-sinh-tre-ngoan.md": {
+      "before": "9597586c00cecb7628c0646313cf8395d37e458e8dcb511708bed94826f66e2b",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "73e8b0cdb061eb6a53217bbb43605315a52458ff53d27b197f40b32355bccce1",
+      "delta": [
+        [
+          298,
+          1,
+          [
+            "– [Trả xe đẩy có phải phép thử đạo đức?](https://nhavan.vn/bai-viet/kiem-tra-dao-duc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    },
+    "kiem-tra-dao-duc.md": {
+      "before": "e324ae4e662d4b626a080cef1263348f606a674a63796cdf5861173c16c53d71",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "c74ec7c56b7a1bc1e7b12c0cc014341098ca72c620739827435188e819ea5294",
+      "delta": [
+        [
+          254,
+          1,
+          [
+            "– [Sống có đạo đức có cần đến tôn giáo?](https://nhavan.vn/bai-viet/tro-nen-dao-duc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    },
+    "niem-tin-an-thit-nguoi.md": {
+      "before": "ce39475eb853650296765530563796be2b49780f2bd3df9a2fe5b1b108ab58c4",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm với tiêu đề mới.",
+      "reason": "Bài đích được biên tập sau bài dẫn.",
+      "checks": [
+        "Chỉ đổi phần đọc thêm. SHA, frontmatter, ảnh, tags và EOF khớp.",
+        "0 lỗi Markdown"
+      ],
+      "sources": [],
+      "after": "9a9e7b7ddda13275c48c7a8f2c9bbbf84be3634c25f8ff61a488a8c7edc7bbda",
+      "delta": [
+        [
+          254,
+          1,
+          [
+            "– [Sống có đạo đức có cần đến tôn giáo?](https://nhavan.vn/bai-viet/tro-nen-dao-duc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T06:13:28.954594+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G21 – Đồng bộ tiêu đề ở phần đọc thêm sau khi chỉnh đủ 69 bài",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T06:13:28.954594+07:00"
+}

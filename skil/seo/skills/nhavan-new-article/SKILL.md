@@ -24,7 +24,7 @@ description: Viết mới chuyên khảo tiếng Việt cho nhavan.vn từ đề
 
 ## Đối chiếu và bàn giao
 
-– Mục I.1 và I.2 của nguồn mới đặt mốc 5.000 – 7.000 chữ, cho phép vượt 7.000. Nếu ép 9 H3 mỗi mục 3 đoạn dài tối thiểu 300 chữ và 3 phần dẫn thì đã có 8.700 chữ trước mở và kết. Theo D1 và D3 đã duyệt, giữ mục tiêu 5.000 – 7.000 chữ không tính tiêu đề, cho phép vượt khi có thêm chứng cứ. Đoạn 300 – 400 chữ là lựa chọn cho chuyên khảo. Tách theo ý để đọc trên điện thoại. Không độn đoạn. Dưới 5.000, bổ sung phân tích trước khi bàn giao hoặc nêu thiếu nguồn.
+– Theo yêu cầu của chủ biên ngày 31/12/2026, không giới hạn bài trong khoảng 5.000 – 7.000 chữ. Viết đến khi giải quyết trọn vẹn các câu hỏi có căn cứ, không cắt bớt luận chứng, ví dụ hay phản biện vì vượt 7.000 chữ. Dưới 5.000 chữ, rà lại chiều sâu và bổ sung phần còn thiếu nếu có. Không độn chữ. Đoạn 300 – 400 chữ là lựa chọn cho chuyên khảo. Tách theo ý để đọc trên điện thoại.
 
 – Mục I.3 áp dụng khi giao bài trong chat: Markdown trực tiếp, chỉ chia khi vượt giới hạn, đánh dấu phần tiếp theo. Khi được giao tạo tệp website, kiểm tra đường dẫn chưa tồn tại, metadata đúng schema và tác giả được xác nhận. Một H1 sau render, tiêu đề tối đa 46 ký tự trước hậu tố, hiển thị tối đa 65, mô tả 150 – 160, tags mỗi dòng một thẻ, không thêm trường keywords. Đối chiếu liên kết với kho cục bộ, kết thúc ngay ký tự cuối. Không tự tạo ngày, URL ảnh hoặc hồ sơ tác giả.
 

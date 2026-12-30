@@ -8,7 +8,7 @@ Semrush tắt. Dùng brief, tệp được giao, nguồn kiểm chứng công kh
 
 – `skil/seo/skills/nhavan-editorial-voice/SKILL.md`
 
-– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.9.md` (mẫu Astro ở mục 5)
+– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.11.md` (mẫu Astro ở mục 5)
 
 – `skil/seo/skills/astro-content-guard/SKILL.md`
 
@@ -16,7 +16,7 @@ Semrush tắt. Dùng brief, tệp được giao, nguồn kiểm chứng công kh
 
 ## Pha 3 · Đánh giá trước khi biên tập
 
-Khi biên tập, sau đánh giá thầm và trước quyết định đổi từ khóa, kiểm tra bằng chứng Google. Nếu thiếu, quá 30 ngày, không rõ kỳ, sai thị trường, sai biến thể, chưa khớp ý định hoặc chưa đủ căn cứ để điều chỉnh, bắt buộc tra lại Planner trên Edge ngoài như khi nghiên cứu. Tiêu đề, slug, tag và bài gốc chỉ gợi ý cụm cần tra. Nếu chưa đăng nhập, gặp lỗi hoặc không có hàng tương ứng, ghi rõ truy vấn chưa xác minh, giữ từ khóa hiện có và tiếp tục phần biên tập độc lập với lựa chọn từ khóa. Không gán số của cụm gần nghĩa, không biến thiếu dữ liệu thành 0. Dùng `python skil/seo/scripts/open_keyword_planner.py`.
+Khi biên tập, sau đánh giá thầm và trước quyết định đổi từ khóa, kiểm tra bằng chứng Google. Nếu thiếu, quá 30 ngày, không rõ kỳ, sai thị trường, sai biến thể, chưa khớp ý định hoặc chưa đủ căn cứ để điều chỉnh, bắt buộc tra lại Planner trên Edge ngoài như khi nghiên cứu. Tiêu đề, slug, tag và bài gốc chỉ gợi ý cụm cần tra. Nếu chưa đăng nhập, gặp lỗi hoặc không có hàng tương ứng, ghi rõ truy vấn chưa xác minh, giữ từ khóa hiện có và tiếp tục phần biên tập độc lập với lựa chọn từ khóa. Không gán số của cụm gần nghĩa, không biến thiếu dữ liệu thành 0. Dùng `python skil/seo/scripts/open_keyword_planner.py --terms "cụm 1,cụm 2"` và lưu CSV cùng dòng tra ngược theo `skil/seo/skills/keyword-research/SKILL.md`.
 
 Ghi trong dữ liệu hoặc hồ sơ phiên: Ngày lấy theo giờ Việt Nam, nguồn, thị trường, ngôn ngữ, mạng, kỳ đo, cụm đã nhập, biến thể Google trả về, số hoặc khoảng trung bình tháng đúng như hiển thị và quyết định theo từng bài. Phân biệt nhu cầu tìm kiếm trên Planner với hiệu suất trang trên Search Console. Chỉ mở Edge chưa phải bằng chứng đã tra.
 

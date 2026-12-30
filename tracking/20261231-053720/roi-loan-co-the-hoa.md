@@ -1,0 +1,146 @@
+---
+pubDatetime: 2021-03-24T10:10:00Z
+title: Rối loạn cơ thể hóa và triệu chứng kéo dài
+description: Khi xét nghiệm chưa giải thích được các triệu chứng cơ thể kéo dài, bác sĩ đánh giá những gì? Tìm hiểu về rối loạn cơ thể hóa và cách theo dõi khi tái khám.
+image: https://nhavan.org/anh/van/roi-loan-co-the-hoa-01.jpg
+tags:
+  - y hoc
+  - tam ly hoc
+  - tam than hoc
+  - benh tam than
+  - so tay tam than
+  - suc khoe tam than
+  - cham soc suc khoe tam than
+  - chan doan thong ke roi loan tam than
+  - chan doan dieu tri phong benh
+  - chan doan
+  - dieu tri
+  - phong benh
+  - dsm
+  - dsm v
+  - the diagnostic and statistical manual of mental disorders
+  - roi loan co the hoa
+  - trieu chung co the
+  - dau keo dai
+writing: chan doan thong ke roi loan tam than
+author: nguyen dan nguyen
+---
+
+_Đau, đầy bụng hay chóng mặt vẫn có thể ảnh hưởng thật sự đến đời sống ngay cả khi xét nghiệm chưa giải thích được hết triệu chứng. Kết quả bình thường không có nghĩa là người bệnh tưởng tượng ra cơn đau._
+
+## Phân loại và nguyên nhân
+
+| Mục | Nội dung |
+| --- | --- |
+| Phân nhóm chuyên khoa | Nhóm thứ năm – Các rối loạn loạn thần kinh, liên quan đến căng thẳng tâm lý và dạng cơ thể |
+| Mã theo ICD&#8209;10 | F45.0 |
+| Thời gian tối thiểu của triệu chứng | Ít nhất hai năm |
+
+Rối loạn cơ thể hóa là một rối loạn dạng cơ thể với biểu hiện tái diễn các triệu chứng cơ thể, cùng với những yêu cầu dai dẳng đòi khám xét về y tế, mặc dù kết quả âm tính nhiều lần và thầy thuốc bảo đảm rằng các triệu chứng này không có cơ sở bệnh cơ thể.
+
+Nếu có bất kỳ rối loạn cơ thể nào, chúng cũng không giải thích được bản chất và phạm vi của các triệu chứng, hoặc sự đau khổ và bận tâm của bệnh nhân.
+
+### Nguyên nhân
+
+Rối loạn cơ thể hóa có liên quan chặt chẽ với các căng thẳng tâm lý trong đời sống xã hội và trong sinh hoạt hằng ngày.
+
+image: https://nhavan.org/anh/van/roi-loan-co-the-hoa-04.jpg
+
+## Đặc điểm của các triệu chứng kéo dài
+
+| Thứ tự | Tiêu chuẩn lâm sàng |
+| --- | --- |
+| Thứ nhất | Ít nhất hai năm có các triệu chứng cơ thể nhiều và thay đổi, mà không tìm thấy một giải thích thỏa đáng nào về mặt cơ thể |
+| Thứ hai | Dai dẳng từ chối chấp nhận lời khuyên hoặc lời trấn an của bác sĩ rằng không cắt nghĩa được các triệu chứng về mặt cơ thể |
+| Thứ ba | Một số mức độ tật chứng của hoạt động xã hội và gia đình có thể quy vào bản chất của các triệu chứng và hành vi đã gây ra |
+
+## Bác sĩ đánh giá và phân biệt nguyên nhân ra sao?
+
+Việc chọn xét nghiệm tùy bệnh sử và kết quả khám. Các thăm dò dưới đây phục vụ những câu hỏi khác nhau, không phải danh sách bắt buộc cho mọi người.
+
+_Chẩn đoán cận lâm sàng._
+
+| Nhóm cận lâm sàng | Nội dung |
+| --- | --- |
+| Xét nghiệm máu | Huyết học, sinh hóa, vi sinh – vi rút gây suy giảm miễn dịch ở người, viêm gan vi rút B, viêm gan vi rút C |
+| Xét nghiệm nước tiểu và huyết thanh | Xét nghiệm nước tiểu; xét nghiệm tìm chất ma túy; huyết thanh chẩn đoán giang mai… |
+
+image: https://nhavan.org/anh/van/roi-loan-co-the-hoa-01.jpg
+
+_Trắc nghiệm tâm lý._
+
+| Lĩnh vực đánh giá | Công cụ |
+| --- | --- |
+| Trầm cảm | Beck, Hamilton trầm cảm… |
+| Lo âu | Zung, Hamilton lo âu… |
+| Nhân cách | Bảng kiểm kê nhân cách đa pha Minnesota, bảng kiểm kê nhân cách Eysenck… |
+| Rối loạn giấc ngủ | Chỉ số chất lượng giấc ngủ Pittsburgh… |
+
+Các xét nghiệm chuyên khoa khác – xác định bệnh lý kết hợp hoặc loại trừ nguyên nhân thực thể:
+
+– Điện não đồ, lưu huyết não.
+
+– Điện tâm đồ, chụp phim X quang tim phổi, siêu âm ổ bụng, siêu âm tuyến giáp.
+
+– Xét nghiệm nội tiết tố tuyến giáp.
+
+– Chụp cắt lớp vi tính, chụp cộng hưởng từ…
+
+### Chẩn đoán phân biệt
+
+| Nhóm | Nội dung |
+| --- | --- |
+| Các chẩn đoán loại trừ hay gặp nhất | Các triệu chứng cơ thể này không loại trừ việc xảy ra trong bệnh tâm thần phân liệt hoặc các rối loạn liên quan, trong các rối loạn khí sắc hoặc trong rối loạn hoảng sợ |
+| Các rối loạn dạng cơ thể khác | Cần phân biệt với các thể khác của nhóm rối loạn dạng cơ thể |
+
+## Điều trị và hỗ trợ người bệnh
+
+Nên thống nhất với bác sĩ một lịch tái khám và một mục tiêu cụ thể, chẳng hạn đi bộ ra chợ hoặc trở lại lớp học. Kết quả xét nghiệm cần được giải thích cùng với những triệu chứng vẫn còn.
+
+– Liệu pháp tâm lý là liệu pháp điều trị chủ đạo, kết hợp duy trì điều trị các triệu chứng cơ thể. Trong nhiều trường hợp, việc điều trị triệu chứng cơ thể là cơ sở vững chắc cho việc áp dụng các liệu pháp tâm lý.
+
+– Sử dụng các liệu pháp tâm lý thích hợp với từng người bệnh.
+
+– Việc điều trị các triệu chứng cơ thể phải kết hợp chặt chẽ với các chuyên khoa khác nhau để tránh bỏ sót và có chỉ định điều trị hợp lý.
+
+– Cần rèn luyện sức chịu đựng các căng thẳng tâm lý trong cuộc sống, sinh hoạt, làm việc và học tập, sẵn sàng thích ứng với các điều kiện không thuận lợi.
+
+### Những việc cần phối hợp khi điều trị
+
+Liệu pháp nhận thức hành vi có thể giúp nhận ra mối liên hệ giữa đau, lo lắng và việc né tránh vận động. Khi triệu chứng đổi tính chất hoặc xuất hiện dấu hiệu mới, cần khám lại thay vì mặc nhiên cho rằng nguyên nhân vẫn như cũ.
+
+image: https://nhavan.org/anh/van/roi-loan-co-the-hoa-02.jpg
+
+image: https://nhavan.org/anh/van/roi-loan-co-the-hoa-03.jpg
+
+## Diễn tiến và những điều cần theo dõi
+
+Rối loạn cơ thể hóa là một bệnh mạn tính, quá trình bệnh kéo dài nhiều năm và thường kháng trị. Cần đề phòng và tránh các biến chứng.
+
+| Nguyên nhân dẫn đến biến chứng | Hậu quả |
+| --- | --- |
+| Phát hiện muộn, điều trị không kịp thời | Lo âu và trầm cảm |
+| Bệnh nhân đi khám nhiều chuyên khoa | Tốn kém về kinh tế |
+| Lạm dụng thuốc giải lo âu | Biến chứng của việc lạm dụng thuốc giải lo âu |
+
+Ngoài mức đau, hãy ghi lại trong tuần vừa rồi người bệnh làm được thêm việc gì. Cần hẹn lại sớm nếu triệu chứng thay đổi hoặc xuất hiện một dấu hiệu mới.
+
+### Đọc thêm trong sổ tay
+
+– [Nhận biết và điều trị lo âu lan tỏa](https://nhavan.vn/bai-viet/roi-loan-lo-au-lan-toa)
+
+– [Rối loạn phân ly và những biểu hiện thường gặp](https://nhavan.vn/bai-viet/roi-loan-phan-ly)
+
+– [Chán ăn tâm thần và dấu hiệu cần đi khám](https://nhavan.vn/bai-viet/chan-an-tam-than)
+
+Các tiêu chí và mã bệnh trong bài dùng để tham khảo chuyên môn. Bác sĩ cần thăm khám trước khi xác định chẩn đoán và lựa chọn điều trị.
+
+## Tài liệu tham khảo
+
+1. Bộ Y tế, 2020. _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp._ Quyết định số 2058/QĐ-BYT ngày 14/5/2020.
+
+2. Tổ chức Y tế Thế giới, 1992. _The ICD&#8209;10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines._
+
+3. NHS. _Medically unexplained symptoms._
+
+image: https://nhavan.org/anh/bia/0001-0812.jpg

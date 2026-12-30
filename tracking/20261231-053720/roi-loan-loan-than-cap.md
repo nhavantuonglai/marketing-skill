@@ -1,0 +1,184 @@
+---
+pubDatetime: 2026-11-11T10:10:00Z
+title: Rối loạn loạn thần cấp và cách ứng phó
+description: Người thân đột ngột có ảo giác hoặc hoang tưởng, gia đình nên làm gì? Nhận biết dấu hiệu cần cấp cứu, nguyên nhân cần loại trừ và cách theo dõi sau điều trị.
+image: https://nhavan.org/anh/van/roi-loan-loan-than-cap-04.jpg
+tags:
+  - y hoc
+  - tam ly hoc
+  - tam than hoc
+  - benh tam than
+  - so tay tam than
+  - suc khoe tam than
+  - cham soc suc khoe tam than
+  - chan doan thong ke roi loan tam than
+  - chan doan dieu tri phong benh
+  - chan doan
+  - dieu tri
+  - phong benh
+  - dsm
+  - dsm v
+  - the diagnostic and statistical manual of mental disorders
+  - roi loan loan than cap
+  - loan than cap
+  - ao giac
+writing: chan doan thong ke roi loan tam than
+author: nguyen dan nguyen
+---
+
+_Khi một người đột ngột nghe tiếng nói người khác không nghe thấy hoặc tin chắc mình bị hại, gia đình cần tìm nơi đánh giá y tế sớm. Thời điểm khởi phát và tình trạng tỉnh táo giúp định hướng nguyên nhân._
+
+## Khi nào cần gọi cấp cứu?
+
+Nếu người bệnh có ý định tự sát kèm kế hoạch, vừa tự làm hại mình hoặc có nguy cơ gây thương tích ngay lúc này, hãy gọi 115 hoặc đến khoa cấp cứu. Nếu có thể ở cạnh họ an toàn, đừng để họ một mình trong lúc chờ hỗ trợ.
+
+## Phân loại và nguyên nhân
+
+| Mục | Nội dung |
+| --- | --- |
+| Phân nhóm chuyên khoa | Nhóm thứ ba – Tâm thần phân liệt, các rối loạn loại phân liệt và các rối loạn hoang tưởng |
+| Mã theo ICD&#8209;10 | F23 |
+| Thời gian khởi phát | Trong vòng hai tuần hay ngắn hơn |
+
+image: https://nhavan.org/anh/van/roi-loan-loan-than-cap-05.jpg
+
+Rối loạn loạn thần cấp và nhất thời là sự biến đổi từ một trạng thái không có những nét loạn thần sang một trạng thái loạn thần rõ rệt trong vòng hai tuần hay ngắn hơn, có thể kết hợp với căng thẳng tâm lý hoặc không.
+
+| Đặc điểm | Nội dung |
+| --- | --- |
+| Diễn tiến | Bệnh khỏi hoàn toàn trong vòng 2 – 3 tháng, thường khỏi hoàn toàn trong vài tuần hay vài ngày |
+| Trường hợp kéo dài | Chỉ có một tỷ lệ nhỏ số bệnh nhân kéo dài dai dẳng và gây tật chứng |
+
+### Nguyên nhân
+
+| Nhóm yếu tố | Nội dung |
+| --- | --- |
+| Yếu tố gia đình | Các nghiên cứu cho tỷ lệ từ 20 đến 33% bệnh nhân có tiền sử gia đình mắc rối loạn tâm thần như tâm thần phân liệt, rối loạn cảm xúc – trầm cảm, rối loạn cảm xúc lưỡng cực, rối loạn loạn thần cấp… |
+| Sang chấn tâm lý – căng thẳng tâm lý | Một số nghiên cứu cho thấy khoảng 20 – 30% bệnh nhân có kết hợp với sang chấn tâm lý, như tang tóc, mất mát tài sản, đổ vỡ hôn nhân, tình yêu… |
+| Nhân cách | Một số nét nhân cách bất thường ở bệnh nhân: Nét nhân cách nhạy cảm, dễ bị tổn thương; nét nhân cách dạng phân liệt – khép kín, không cởi mở, ít quan hệ… |
+
+image: https://nhavan.org/anh/van/roi-loan-loan-than-cap-04.jpg
+
+## Khởi phát và các thể loạn thần cấp
+
+_Tiêu chuẩn chẩn đoán theo Phân loại bệnh quốc tế lần thứ mười._
+
+| Thứ tự | Tiêu chuẩn |
+| --- | --- |
+| Thứ nhất | Một giai đoạn loạn thần cấp trong vòng 2 tuần kéo dài trong một tháng, biểu hiện lâm sàng các triệu chứng loạn thần như hoang tưởng, ảo giác, rối loạn cảm xúc hành vi; một số hoạt động như quan hệ xã hội, nghề nghiệp bị ảnh hưởng |
+| Thứ hai | Trong giai đoạn loạn thần, nếu có rối loạn khí sắc thì các triệu chứng này không đáp ứng đủ tiêu chuẩn chẩn đoán cơn hưng cảm hay trầm cảm |
+| Thứ ba | Trong bệnh sử không tìm được một bệnh thực thể, hoặc sử dụng rượu hay ma túy, có liên quan đến tình trạng tâm thần kể trên |
+
+### Các thể lâm sàng theo Phân loại bệnh quốc tế lần thứ mười
+
+| Mã | Thể bệnh | Đặc điểm |
+| --- | --- | --- |
+| F23.0 | Rối loạn loạn thần cấp đa dạng không có các triệu chứng tâm thần phân liệt | Khởi bệnh cấp, trong vòng 2 tuần hay ngắn hơn. Các triệu chứng loạn thần ảo giác, hoang tưởng thay đổi thường xuyên về nội dung cũng như mức độ, có khi trong cùng một ngày. Rối loạn khí sắc cũng thay đổi liên tục theo nội dung của các triệu chứng loạn thần. Bệnh cảnh lâm sàng không đáp ứng tiêu chuẩn chẩn đoán của bệnh tâm thần phân liệt hoặc rối loạn khí sắc |
+| F23.1 | Rối loạn loạn thần cấp đa dạng với các triệu chứng của bệnh tâm thần phân liệt | Khởi bệnh cấp trong vòng 2 tuần hay ngắn hơn. Các triệu chứng ảo giác, hoang tưởng luôn thay đổi về nội dung cũng như mức độ từ ngày này sang ngày khác. Rối loạn khí sắc thay đổi tùy theo rối loạn loạn thần. Biểu hiện lâm sàng đáp ứng tiêu chuẩn triệu chứng của bệnh tâm thần phân liệt |
+| F23.2 | Rối loạn loạn thần cấp giống phân liệt | Khởi bệnh cấp trong vòng 2 tuần hay ngắn hơn. Các triệu chứng loạn thần – như ảo giác, hoang tưởng – tương đối ổn định, đáp ứng tiêu chuẩn triệu chứng của bệnh tâm thần phân liệt. Lâm sàng không đáp ứng tiêu chuẩn chẩn đoán của rối loạn loạn thần cấp đa dạng |
+| F23.3 | Rối loạn loạn thần cấp khác chủ yếu là hoang tưởng | Khởi bệnh cấp trong vòng 2 tuần hay ngắn hơn. Các triệu chứng hoang tưởng tương đối bền vững. Bệnh cảnh lâm sàng không đáp ứng tiêu chuẩn chẩn đoán của bệnh tâm thần phân liệt và rối loạn loạn thần cấp đa dạng |
+| F23.8 | Các rối loạn loạn thần cấp và nhất thời khác | Các rối loạn loạn thần cấp không thể xếp vào bất cứ thể bệnh kể trên |
+| F23.9 | Rối loạn loạn thần cấp và nhất thời không biệt định | Bao gồm loạn thần phản ứng – ngắn, không biệt định khác |
+
+## Bác sĩ đánh giá và phân biệt nguyên nhân ra sao?
+
+Việc chọn xét nghiệm tùy bệnh sử và kết quả khám. Các thăm dò dưới đây phục vụ những câu hỏi khác nhau, không phải danh sách bắt buộc cho mọi người.
+
+_Chẩn đoán phân biệt._
+
+| Tình trạng | Đặc điểm giúp phân biệt |
+| --- | --- |
+| Loạn thần thực tổn | Triệu chứng loạn thần do nguyên nhân tại não hay ngoài não tác động đến chức năng của não. Biểu hiện giống các rối loạn phân liệt nhưng thường rời rạc, không có đầy đủ tiêu chuẩn chẩn đoán bệnh. Kèm theo khi khám lâm sàng thần kinh và cận lâm sàng phát hiện các dấu hiệu của bệnh lý thực tổn |
+| Loạn thần do các chất tác động tâm thần – rượu, cocain, chất dạng amphetamine… | Trạng thái loạn thần – ảo giác, hoang tưởng… – xuất hiện trong khi hoặc ngay sau khi sử dụng chất, hoặc sau khi ngừng sử dụng chất – hội chứng cai. Khám lâm sàng và khai thác bệnh sử phát hiện sự liên quan với việc sử dụng chất; xét nghiệm phát hiện hiện tượng nhiễm độc, sử dụng thuốc, rượu hoặc chất ma túy |
+| Bệnh tâm thần phân liệt | Xảy ra từ từ hơn, có khi khởi phát kéo dài hàng tháng. Các hoang tưởng mang tính bị động, bị chi phối, bị xâm nhập, bị kiểm tra hoặc có nội dung kỳ quái, thường xuất hiện liên tục, ít thay đổi nội dung và cường độ. Có thể gặp hội chứng tâm thần tự động, các triệu chứng âm tính. Các triệu chứng phải tồn tại rõ ràng trong phần lớn khoảng thời gian một tháng |
+| Rối loạn hoang tưởng dai dẳng | Hoang tưởng có hệ thống và tồn tại ít nhất 3 tháng |
+| Rối loạn khí sắc | Cần đối chiếu tiêu chuẩn chẩn đoán hưng cảm và trầm cảm |
+
+image: https://nhavan.org/anh/van/roi-loan-loan-than-cap-01.jpg
+
+_Cận lâm sàng giúp chẩn đoán và theo dõi điều trị bệnh._
+
+| Nhóm cận lâm sàng | Nội dung |
+| --- | --- |
+| Xét nghiệm cơ bản | Xét nghiệm máu: Huyết học, sinh hóa, vi sinh – virus gây suy giảm miễn dịch ở người, viêm gan virus B, viêm gan virus C. Xét nghiệm nước tiểu; xét nghiệm tìm chất ma túy; huyết thanh chẩn đoán giang mai… |
+| Chẩn đoán hình ảnh | Chụp phim X quang tim phổi, siêu âm ổ bụng |
+| Thăm dò chức năng | Điện não đồ, điện tâm đồ, lưu huyết não, siêu âm doppler xuyên sọ… Trong một số trường hợp sử dụng chụp cắt lớp vi tính sọ não, chụp cộng hưởng từ sọ não… |
+
+_Các trắc nghiệm tâm lý._
+
+| Lĩnh vực đánh giá | Công cụ |
+| --- | --- |
+| Triệu chứng tâm thần phân liệt | Trắc nghiệm tâm lý đánh giá triệu chứng dương tính và âm tính trong tâm thần phân liệt |
+| Nhân cách | Bảng kiểm kê nhân cách Eysenck, bảng kiểm kê nhân cách đa pha Minnesota |
+| Trầm cảm | Thang đánh giá trầm cảm Beck, Zung, Hamilton |
+| Lo âu | Thang đánh giá lo âu Hamilton |
+| Phối hợp | Thang đánh giá lo âu và trầm cảm tại bệnh viện; thang đánh giá trạng thái tâm thần tối thiểu… |
+
+## Điều trị và hỗ trợ người bệnh
+
+Trong lúc chờ khám, nên có một người nói chuyện ngắn gọn, giữ không gian yên tĩnh và tránh vây quanh người bệnh. Nếu họ đe dọa gây thương tích, hãy giữ khoảng cách an toàn và gọi cấp cứu.
+
+### Những việc cần phối hợp khi điều trị
+
+Bác sĩ cần tìm nguyên nhân cơ thể, thuốc hoặc chất có thể liên quan. Nếu chỉ định thuốc chống loạn thần, cần bàn cả lợi ích, tác dụng phụ và lịch đánh giá sau đợt cấp. Gia đình có thể giúp nhận ra những thay đổi đầu tiên khi về nhà.
+
+image: https://nhavan.org/anh/van/roi-loan-loan-than-cap-02.jpg
+
+### Theo dõi khi dùng thuốc chống loạn thần
+
+Nên hỏi người bệnh về tình trạng buồn ngủ, bồn chồn, run hoặc cứng cơ và báo lại với bác sĩ. Bác sĩ lựa chọn các chỉ số cần theo dõi như cân nặng, huyết áp, đường huyết và lipid máu theo loại thuốc và bệnh đi kèm. Sốt cao kèm cứng cơ hoặc thay đổi ý thức cần được cấp cứu.
+
+### Liệu pháp tâm lý
+
+– Có nhiều liệu pháp tâm lý: Tâm lý cá nhân, gia đình, nhóm…
+
+– Thiết lập mối quan hệ thầy thuốc – bệnh nhân – gia đình để nâng đỡ bệnh nhân vượt qua giai đoạn khủng hoảng về mặt tâm lý.
+
+– Liệu pháp tâm lý cá nhân giúp bệnh nhân hiểu về bệnh của mình.
+
+– Liệu pháp gia đình giúp ổn định lại cấu trúc gia đình, tạo điểm tựa cho bệnh nhân.
+
+_Liệu pháp lao động, phục hồi chức năng và quản lý tại cộng đồng._
+
+– Liệu pháp lao động và phục hồi chức năng.
+
+– Vật lý trị liệu, hoạt động trị liệu, điều trị duy trì tránh tái phát tại cộng đồng.
+
+image: https://nhavan.org/anh/van/roi-loan-loan-than-cap-03.jpg
+
+## Diễn tiến và những điều cần theo dõi
+
+| Mức tiên lượng | Các yếu tố |
+| --- | --- |
+| Tương đối tốt nếu | Nhân cách thích ứng hòa hợp với môi trường xung quanh; có những nhân tố bên ngoài thúc đẩy; yếu tố di truyền ít |
+| Tương đối xấu hơn nếu | Bệnh phát sinh ở tuổi trẻ; trước khi bị bệnh đã có tính cách kín đáo, cô độc; bệnh phát sinh không có yếu tố bên ngoài thúc đẩy; yếu tố di truyền nặng |
+
+Sau cơn rối loạn tâm thần kể trên, đa số bệnh nhân hồi phục hoàn toàn, không có biến đổi nhân cách. Tuy nhiên, còn một số nhỏ có thể tiến triển thành bệnh tâm thần phân liệt, rối loạn hoang tưởng dai dẳng, rối loạn khí sắc…
+
+Ngay cả khi triệu chứng giảm nhanh, vẫn cần tái khám. Diễn tiến qua những tuần tiếp theo giúp bác sĩ xem lại nguyên nhân và điều chỉnh kế hoạch chăm sóc.
+
+### Đọc thêm trong sổ tay
+
+– [Hội chứng sảng và dấu hiệu cần cấp cứu](https://nhavan.vn/bai-viet/sang-khong-do-ruou-khac)
+
+– [Tâm thần phân liệt và quá trình phục hồi](https://nhavan.vn/bai-viet/tam-than-phan-liet)
+
+– [Rối loạn tâm thần do sử dụng nhiều chất](https://nhavan.vn/bai-viet/roi-loan-tam-than-ma-tuy)
+
+Các tiêu chí và mã bệnh trong bài dùng để tham khảo chuyên môn. Bác sĩ cần thăm khám trước khi xác định chẩn đoán và lựa chọn điều trị.
+
+## Tài liệu tham khảo
+
+1. Bộ Y tế, 2020. _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp._ Quyết định số 2058/QĐ-BYT ngày 14/5/2020.
+
+2. Tổ chức Y tế Thế giới, 1992. _The ICD&#8209;10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines._
+
+3. NICE, hướng dẫn CG178. Loạn thần và tâm thần phân liệt ở người lớn.
+
+4. NICE, hướng dẫn CG103. Phòng ngừa, chẩn đoán và xử trí sảng.
+
+5. NHS. _Psychosis._
+
+6. Addington, D., Abidi, S., Garcia-Ortega, I., et al., 2017. Hướng dẫn của Canada về đánh giá và chẩn đoán bệnh nhân mắc các rối loạn phổ tâm thần phân liệt và các rối loạn loạn thần khác. _Canadian Journal of Psychiatry,_ _62,_ số 9, 594 – 603.
+
+image: https://nhavan.org/anh/bia/0001-0821.jpg

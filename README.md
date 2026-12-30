@@ -255,6 +255,14 @@ python marketing.py check
 
 ## Lịch sử phiên bản
 
+### v1.3.11 – 31/12/2026 – viet-du-y-khong-gioi-han
+
+Bỏ khung dung lượng cố định cho chuyên khảo. Viết đủ ý và chứng cứ, không cắt theo trần chữ.
+
+### v1.3.10 – 31/12/2026 – planner-va-viet-moi
+
+Lưu từng lượt Google Keyword Planner bằng CSV và chỉ mục truy vấn. Bổ sung Pha 3B viết mới theo prompt học thuật, tách khỏi biên tập bài cũ.
+
 ### v1.3.9 – 30/12/2026 – bo-sung-tags
 
 Bổ sung từ khóa vào danh sách tags từng bài, giữ thẻ cũ theo thứ tự tương đối, kiểm tra trùng và ghi căn cứ trong phiên.
@@ -321,4 +329,4 @@ Email liên hệ: nhavan.org@gmail.com.
 
 Bản quyền đã được bảo hộ. © 2013 Nhà văn Việt Nam (nhavan.vn).
 
-Cập nhật lần cuối: Ngày 30 tháng 12 năm 2026.
+Cập nhật lần cuối: Ngày 31 tháng 12 năm 2026.

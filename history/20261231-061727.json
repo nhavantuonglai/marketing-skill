@@ -1,0 +1,46 @@
+{
+  "session_id": "20261231-061727",
+  "started": "2026-12-31T06:17:27.063400+07:00",
+  "version": "1.3.11",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "haskalah-ke-mon.md": {
+      "before": "c416f8efb29d56bde4bfb29da4bd309c28d2abcf3bcfb27e1ba67ff95947e75f",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "kabbalah-huyen-hoc.md": {
+      "before": "cb64e0485c52cbc37e7ab6b9da0aab611a59fd2068dfef4c0fb7402d3d76ac44",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ky-uc-do-thai.md": {
+      "before": "73732f61ba7cbfa833ffcd6ee25a40b3e7965cf1ef7d9d49427d972b533a5fa6",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "phuc-sinh-hebrew.md": {
+      "before": "a19e45077eb58bfabb72507b0bbb7210b069bdd9ac820b7d4f786f020c9bcb0d",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ranh-gioi-antisemitism.md": {
+      "before": "cb2ebbc7d389af66aeca237b4dfa8558d71dcb8216c11d7de37a0adc8b2c61cb",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "than-hoc-holocaust.md": {
+      "before": "7fc37662d51acf055d80e689125f6bd3996ab5efcb2495252e852798ea27ba62",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoa-do-thai.md": {
+      "before": "48d8ecda3fe40966b566aa94ee62b0749c760c4f559d6d2b1365e1d81fe9d48d",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    }
+  },
+  "kind": "edit",
+  "task": "G22 – Biên tập bài 8 đến 14 theo hàng đợi 20261231",
+  "next": "Hoàn tất biên tập và tự kiểm"
+}

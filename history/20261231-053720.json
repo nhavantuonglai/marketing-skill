@@ -1,0 +1,4214 @@
+{
+  "session_id": "20261231-053720",
+  "started": "2026-12-31T05:37:20.311429+07:00",
+  "version": "1.3.10",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "cham-phat-trien-tam-than.md": {
+      "before": "499cbb93cea893c3553333ee324c6f75b66f94d6b72a80cb4efce2c68d2f42dd",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L221: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L223: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L225: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng11/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/learning-disabilities/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "bbfd413e124b2c9e0e42b9a41388be6797730c494c46c6f8235bc486bd98f36e",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Phát triển trí tuệ và kỹ năng thích ứng\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "_Khả năng thích ứng và mức hỗ trợ trẻ cần._\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "_Mức độ nhẹ – F70, chỉ số trí tuệ 50 – 69._\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "_Mức độ trung bình – F71, chỉ số trí tuệ 35 – 49._\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "_Mức độ nặng – F72, chỉ số trí tuệ 20 – 34._\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "_Mức độ trầm trọng – F73, chỉ số trí tuệ dưới 20._\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "_Phương pháp giáo dục._\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "_Các liệu pháp tâm lý và hành vi._\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "_Lựa chọn hỗ trợ theo từng người._\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          207,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "chan-an-tam-than.md": {
+      "before": "b26983d37b08ffeab0e341e7f1fbf879ec6d8b347b2f475e9070404527cd2acd",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L39: Viết số thứ tự bằng chữ",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L146: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L148: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng69/chapter/Recommendations",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ad943617e7cda99d1cf1096e09d4f4ebc0c9cab4bc6e71b3b850daf402f67889",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Chán ăn tâm thần và dấu hiệu sụt cân\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "_Dấu hiệu hạn chế ăn uống và sụt cân._\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "dai-dam.md": {
+      "before": "e4b675c19a93d345e08b3c9e612dcd63ed41f0209d6fe2684731ed091d3bc1d2",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L35: Viết số thứ tự bằng chữ",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L201: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L203: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg111/chapter/Recommendations",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "188f70962b51b109ea1a0bc00f5fb68357fb2923a52e1a2e12a2798c2aa01cb4",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Đái dầm và triệu chứng ban ngày\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "_Các nhóm nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "_Đái dầm ban đêm và triệu chứng ban ngày._\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "_Tiêu chuẩn chẩn đoán theo Phân loại bệnh quốc tế lần thứ mười._\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "_Chuông báo động đái dầm – Enuresis alarm._\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "dong-kinh.md": {
+      "before": "883c6fcf05cc75f675306f1bddc70a598295e82fcfb8777f985a62a97c9b6329",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L41: Viết số thứ tự bằng chữ",
+        "  W L42: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L216: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L218: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng217",
+        "https://www.nhs.uk/conditions/what-to-do-if-someone-has-a-seizure-fit/",
+        "https://www.ilae.org/guidelines/definition-and-classification/definition-of-epilepsy-2014",
+        "https://www.ilae.org/patient-care/drug-resistant-epilepsy",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "bc96138be9fa79bc69f474e49be7e519eb4504fae108b8d15e7099003f2f699a",
+      "delta": [
+        [
+          37,
+          1,
+          [
+            "## Động kinh và các dạng cơn\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "_Các dạng cơn và hội chứng động kinh._\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "_Nhóm thứ nhất, cơn cục bộ._\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "_Nhóm thứ hai, cơn toàn bộ._\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "_Phân loại theo Phân loại bệnh quốc tế lần thứ mười – năm 1992._\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "giai-doan-hung-cam.md": {
+      "before": "30df11f4480aac79bd86798353fba58e275d9e3adb73efb7576df1b78fa0da46",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L39: Viết số thứ tự bằng chữ",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L208: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L210: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "b0fdd796f2a26dac9c578a1ba63ce41b2654394235e832b98a2b26dea13b560c",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Dấu hiệu của giai đoạn hưng cảm\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "_Nguyên nhân và cơ chế bệnh sinh._\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "_Những thay đổi về khí sắc và hoạt động._\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "_Các rối loạn khí sắc nêu trên phải._\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "_Can thiệp tâm lý xã hội._\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "giai-doan-tram-cam.md": {
+      "before": "e0a69d889b86529cc3260e0d8809d36a8b4971a68a4cb785d89db7b154d5449c",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L255: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L257: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f348757d1439747bd38e9298bb2fbd6e30e9326f128946004e62b8e328d3ec7d",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Nhận biết một giai đoạn trầm cảm\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          61,
+          2,
+          []
+        ],
+        [
+          71,
+          1,
+          [
+            "_7 triệu chứng phổ biến khác._\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "_Phân độ giai đoạn theo mã._\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "_Các giai đoạn điều trị._\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "ia-bay.md": {
+      "before": "77db1f59b4635769b241e6f468b6f629a5f2d405d07b2a6240203b2cd3462530",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L96: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "  W L216: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L218: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg99/chapter/Recommendations",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f77bd3f13327d2b5d398ee5bed8df61ac1ebc5d63daf78c90b8e4f32e707e22a",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Són phân và vai trò của táo bón\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "_Đại tiện không tự chủ nguyên phát._\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "_Đại tiện không tự chủ thứ phát._\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "_Són phân do táo bón và các biểu hiện khác._\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "_Lựa chọn hỗ trợ theo từng người._\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "_Can thiệp hành vi của trẻ._\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "mat-ngu-khong-thuc-ton.md": {
+      "before": "dda4bc9f8ee0dbf33a420982c8d73f79aa86c1e1a2f756e46bf490bce225cc72",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L167: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L169: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/insomnia/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ac2f64e03f9ee212aec213d25bd4ecc6a1b5ae74fc834c246db58b57ded1ff51",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Khi nào khó ngủ trở thành rối loạn?\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "_Mất ngủ không thực tổn._\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "_Biểu hiện cần lưu ý._\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "_Liệu pháp tâm lý, vệ sinh giấc ngủ._\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "nghien-thuoc-phien.md": {
+      "before": "dca4a6d7ee48a720ccdc314e78405e9ea2580f9094463c3a344673c11259bec5",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L165: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L167: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg52/chapter/Recommendations",
+        "https://www.who.int/news-room/fact-sheets/detail/opioid-overdose",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "6c3f50009c56b989ead90f527ff93e9b78585dbb5b3f86d94a97793b2b598196",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Lệ thuộc opioid và hội chứng cai\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          56,
+          2,
+          []
+        ],
+        [
+          72,
+          1,
+          [
+            "_Hội chứng cai các chất dạng thuốc phiện._\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-cam-xuc-luong-cuc.md": {
+      "before": "eebd808b27620f068a48bd9b7de7bc7c839d2b1fa066ebc56bbf3cf07a2aa2b9",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L189: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L191: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "28518fef3854db3d74594eb052282f1ceb430597ad2d89608667bc1677ea60ee",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Các giai đoạn của rối loạn lưỡng cực\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "_Nguyên nhân và cơ chế bệnh sinh._\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "_Nhận diện các giai đoạn của rối loạn lưỡng cực._\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "_Các can thiệp tâm lý xã hội._\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-co-the-hoa.md": {
+      "before": "9b53b3a310be627ed358255edddfaf9e1fce071ab4ea422fa89c17a6534e5330",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L142: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L144: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/medically-unexplained-symptoms/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "7472e913a772261cfe7e19836ba8ead39e80d211c4767a230227d40e44cbfa2b",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Triệu chứng cơ thể kéo dài\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "_Đặc điểm của các triệu chứng kéo dài._\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-dong-tac-dinh-hinh.md": {
+      "before": "e0bb4ff00d29eda27a0d0937e0859bf6568e69adca47fa311a541ba520fe813d",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L167: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L169: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng11/chapter/Recommendations",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "5a2db1f23a63e869a8f081219778ef4ff77ec3f8005b900e50382b3b72e5285b",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Động tác lặp lại và nguy cơ chấn thương\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "_Hành vi lặp lại và nguy cơ chấn thương._\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "_Liệu pháp hành vi._\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "_Lựa chọn hỗ trợ theo từng người._\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-hoang-tuong.md": {
+      "before": "94355c942bbd4ede942f0428cd3ef9f78aacfc5c6a0546cc0768ff571541fece",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L151: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "  W L167: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L169: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L171: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/psychosis/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "b235f47f90899363a99831b9687b5b1d082f0c89e9c79dc8ac48e41d16d3346b",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Hoang tưởng và ảnh hưởng đến sinh hoạt\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "_Các dạng hoang tưởng và ảnh hưởng đến sinh hoạt._\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "_Các thể lâm sàng._\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "_Theo dõi khi dùng thuốc chống loạn thần._\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-hon-hop-lo-au.md": {
+      "before": "831c108a472126b3dea375cbc084dc69d1af4cb28f6719663008b640c57d57e1",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L183: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L185: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L187: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+        "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f43da6cbcdce3dfec39a2e63fc18727322f5dd237c65db4468b1046a6ed0b225",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Khi lo âu và trầm cảm cùng xuất hiện\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          57,
+          2,
+          []
+        ],
+        [
+          83,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-lo-au-lan-toa.md": {
+      "before": "0625c9fe075c1ed3610512a5e89432e29147cfe9ce6d35873d9d97b1939702bb",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L107: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L145: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L147: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d2ddd90273550d39bed37a0f1dafa66b4b1c9fe442154884a2edb8d29940c283",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Biểu hiện của lo âu lan tỏa\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "_Từ lo nghĩ kéo dài đến triệu chứng cơ thể._\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-loai-phan-liet.md": {
+      "before": "3797fd216303f8d7efafd2f894101ee7be390defa904e6b8524feff370dc337d",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L181: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L183: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2af3a9e02b4313aa6c69f6bda796e2057e99437773b5896e75b2c34af3aac2cc",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Thay đổi tư duy, tri giác và giao tiếp\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "_Thay đổi trong tư duy, tri giác và giao tiếp._\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "_Các thể lâm sàng._\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "_Theo dõi khi dùng thuốc chống loạn thần._\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-loan-than-cap.md": {
+      "before": "b98b678155c6fa5faee8970d7e6eb6c10e4b1c0306fd00347c8af52243fc5608",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L50: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "  W L172: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L174: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L176: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L178: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+        "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/psychosis/",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "1042e4c90222a1923c7c2f000ba6c89c26179f7c5c1890da8968200c86a9f13a",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Khởi phát và các thể loạn thần cấp\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          62,
+          2,
+          []
+        ],
+        [
+          72,
+          1,
+          [
+            "_Các thể lâm sàng theo Phân loại bệnh quốc tế lần thứ mười._\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "_Theo dõi khi dùng thuốc chống loạn thần._\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-nhan-cach-nao.md": {
+      "before": "c167f4021b7ad8f9c41b688f0201213cd11fc33c08277fbc3bac808703fae593",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L240: kiểm tra thuật ngữ có thông dụng: ICD"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "071b9a530dc3226f358d10001b1e2bc1e23f5336defdb27eb689ffdfe480e551",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Thay đổi hành vi sau tổn thương não\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "_Mối liên hệ giữa tổn thương não và hành vi._\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "_Rối loạn nhân cách thực tổn – F07.0._\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "_Hội chứng sau viêm não – F07.1._\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "_Hội chứng sau chấn động não – F07.2._\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-noi-lap.md": {
+      "before": "51010a9947d23aed6dd631b8888f1858e36132259110faace77bb5ea49a85814",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L149: kiểm tra thuật ngữ có thông dụng: ICD"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nidcd.nih.gov/health/stuttering",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "06cd14aca94f9b6c82b4b706e57b4f9174b0a419d6182dee920a5c267f561e3b",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Các kiểu nói lắp ở trẻ\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "_Các kiểu nói lắp và diễn tiến ở trẻ._\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "_Tiến triển qua 4 giai đoạn._\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "_Mục tiêu của can thiệp hành vi._\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "_Lựa chọn hỗ trợ theo từng người._\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-phan-liet-cam-xuc.md": {
+      "before": "e27f69c94738d020db0f185831606cd8def6acc29b9902a8abb4b95f0992f755",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L180: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L182: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L184: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+        "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "054adaa4ec0f652928cadbf992b6c9c0f218ab42405794c3a913efe89ab41cb4",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Loạn thần và thay đổi khí sắc\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          58,
+          2,
+          []
+        ],
+        [
+          78,
+          1,
+          [
+            "_Các thể bệnh lâm sàng theo Phân loại bệnh quốc tế lần thứ mười._\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "_Theo dõi khi dùng thuốc chống loạn thần._\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-phan-ly.md": {
+      "before": "40db53a6f2ea97ac54d2515f3b01bd39aad4d822bb513b81623572bfd79dc724",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L150: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L152: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nhs.uk/conditions/dissociative-disorders/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "b983fe1f559b8c013198ecbb5d64d40869c073817702a0629c6b6605d283d00c",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Những biểu hiện gợi ý phân ly\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          55,
+          2,
+          []
+        ],
+        [
+          65,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-pho-tu-ky.md": {
+      "before": "915720e91256096224ea5d10a44992ae560a80d6b136815e8a867d0399802b15",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L227: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L229: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L231: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg128/chapter/Recommendations",
+        "https://www.nice.org.uk/guidance/cg170/chapter/Recommendations",
+        "https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "b4070fd6c22842fd10e3928af4cb254f822e07e4ac17db9852b89752eddd6f93",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Đặc điểm giao tiếp và hành vi ở trẻ tự kỷ\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "_Yếu tố liên quan đến sự phát triển._\r\n"
+          ]
+        ],
+        [
+          57,
+          2,
+          []
+        ],
+        [
+          83,
+          1,
+          [
+            "_Hành vi bất thường._\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "_Các phương pháp can thiệp sớm cho trẻ nhỏ._\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "_Lựa chọn hỗ trợ theo từng người._\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          211,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-tam-than-ao-giac.md": {
+      "before": "8d83d01cc3cbacda16c83e998514a5feb6ffc3d67dd26f4f3e4875a011acd002",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L187: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L189: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L191: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg120/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/poisoning/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "e80264f3ae46849f4b8b07f2fbf9c62938bd58e1bdeca177081158ee3e7b75a5",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Nhiễm độc và rối loạn tri giác kéo dài\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          55,
+          2,
+          []
+        ],
+        [
+          71,
+          1,
+          [
+            "_Chẩn đoán rối loạn tâm thần do chất gây ảo giác._\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-tam-than-can-sa.md": {
+      "before": "95bbb4ac91b758374fc0eb4efac944db48a7a341a8c85e0bd50953fba9056bcc",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L212: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L214: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L216: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg120/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/poisoning/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "6eab0e7717844fb4fbc44fcfb5139c0c84b549d3dc00c198593529d4d04afc68",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Ảnh hưởng của cần sa và hội chứng cai\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          60,
+          2,
+          []
+        ],
+        [
+          81,
+          1,
+          [
+            "_Hội chứng nghiện cần sa – F12.2._\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "_Rối loạn loạn thần do sử dụng cần sa – F12.5._\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-tam-than-cocain.md": {
+      "before": "ba9301600bf5396eec878901019a9ae8024e18996f2d8f12ed9f417f136218c6",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L206: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L208: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L210: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg120/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/poisoning/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ca531847daca0f39342ea4a29950336aef05a73836502d898fad59c0e9c20e2c",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Biểu hiện khi dùng và ngừng cocaine\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          56,
+          2,
+          []
+        ],
+        [
+          76,
+          1,
+          [
+            "_Hội chứng nghiện cocain – F14.2._\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "_Rối loạn loạn thần do sử dụng cocain – F14.5._\r\n"
+          ]
+        ],
+        [
+          119,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-tam-than-do-ruou.md": {
+      "before": "b6b7e8da78050a5e7566160d8d036779745553304aaaa819205cd3de6ffc150c",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L235: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L237: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L239: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg100/chapter/Recommendations",
+        "https://www.nice.org.uk/guidance/cg115/chapter/Recommendations",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "7c0e3cb7a10fe074e10a3d8f7338c0cc711415d149744d38274cfb42c6929c05",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Lệ thuộc rượu và biến chứng tâm thần\r\n"
+          ]
+        ],
+        [
+          55,
+          2,
+          []
+        ],
+        [
+          70,
+          1,
+          [
+            "_Hội chứng cai rượu._\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "_Sảng rượu – sảng run._\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "_Hội chứng quên do rượu._\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-tam-than-khac.md": {
+      "before": "e7afe7334c770e3dd66fb6fac16b6b06e0c551f342edf34182f853d66abec35f",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L243: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L245: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "694fc3fcb64180320d019ed5390e184638f1cec5ba3208fca506c8ea433c3904",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Khi bệnh cơ thể ảnh hưởng đến tâm thần\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "_Đánh giá tình trạng cơ thể và chức năng não._\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "_Rối loạn căng trương lực thực tổn – F06.1._\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "_Rối loạn hoang tưởng thực tổn, giống tâm thần phân liệt – F06.2._\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "_Các rối loạn cảm xúc thực tổn – F06.3._\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          203,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          211,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          227,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-tam-than-ma-tuy.md": {
+      "before": "f4025a0a4c3b01b4044583f3c27d2f1782b32385a7610ab8488724878c0708db",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L201: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L203: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L205: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg120/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/poisoning/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d4d4eae31aab9d531e84858b0b8b6ee2aad4c0dc6cbf8d1e26b57b30a4e82f9d",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Tác động của nhiều chất cùng lúc\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "_Triệu chứng khi nhiều chất cùng tác động._\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "_Chẩn đoán rối loạn tâm thần do các chất ma túy._\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-tang-dong-giam-chu-y.md": {
+      "before": "7f6d68188173068f742f85c088e366443abe27f969dd8784608c01de7337b525",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L38: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L76: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "  W L142: kiểm tra thuật ngữ có thông dụng: II",
+        "  W L182: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L184: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng87/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "861229218c55cebee010c0a1756a9952efaedd382ae17559c894d17b19568a09",
+      "delta": [
+        [
+          33,
+          1,
+          [
+            "## Khó chú ý, tăng hoạt động và bốc đồng\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "_Biểu hiện cần lưu ý._\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "_Lựa chọn hỗ trợ theo từng người._\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "roi-loan-tram-cam-tai-dien.md": {
+      "before": "89bb10f9e58b24a84d4fb970388c1ace3d05c33829971d8d4e21804cbf086cb6",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L183: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L185: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L187: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+        "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "b316af01f748af7b2e1fd75e3193e82e49c7cb55886f6937d56c2d5e941ad570",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Nhận diện một đợt trầm cảm mới\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          72,
+          2,
+          []
+        ],
+        [
+          93,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "sa-sut-tri-tue-alzheimer.md": {
+      "before": "efe3ac48be0ae5b4c192c5009670c39bf1ef072549c85c4cd02efb24831b66fa",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L86: Viết số thứ tự bằng chữ",
+        "  W L206: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L208: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+        "https://www.who.int/news-room/fact-sheets/detail/dementia",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "8b9e4d445fc07d7b0aaf33c9e0cf1de12d2c2ef354d0c17776413038690fb93d",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Thay đổi trí nhớ trong bệnh Alzheimer\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "_Trí nhớ và những thay đổi trong sinh hoạt._\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "## Điều trị và chăm sóc lâu dài\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "_Hỗ trợ sinh hoạt và phục hồi chức năng._\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "_Hỗ trợ người chăm sóc._\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "sa-sut-tri-tue-benh-pick.md": {
+      "before": "c341f5b81b89f429db44f495372f389e2dcc76887d22e99899b09e1cbf836d2a",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L107: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L173: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L175: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L177: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/frontotemporal-dementia/",
+        "https://www.who.int/news-room/fact-sheets/detail/dementia",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2a2b5475904afb65428ae15f6b4bdabf3a1675c6a25013da4d51974bd67ec697",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Thay đổi hành vi và ngôn ngữ\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "_Thay đổi hành vi và ngôn ngữ ở giai đoạn đầu._\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "## Điều trị và chăm sóc lâu dài\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "_Hỗ trợ sinh hoạt và phục hồi chức năng._\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "_Hỗ trợ người chăm sóc._\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "sa-sut-tri-tue-creutzfeldt-jakob.md": {
+      "before": "0891749c38e8ccf5bb3c8881bd397732ab144931831f1ea1f6b883d3cdc878e1",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L61: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "  W L176: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L178: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L180: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
+        "  W L180: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/",
+        "https://www.who.int/news-room/fact-sheets/detail/dementia",
+        "https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/diagnosis/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "5218c92e5e3867f750649ac9d3c6cb49cf58d23caa9bbb5075f2412f10daf3da",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Sa sút trí tuệ tiến triển nhanh\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "_Sa sút nhanh và biểu hiện thần kinh đi kèm._\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "## Điều trị và chăm sóc lâu dài\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "_Hỗ trợ sinh hoạt và phục hồi chức năng._\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "_Hỗ trợ người chăm sóc._\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "sa-sut-tri-tue-huntington.md": {
+      "before": "b72cb7ff3b136ab26b516305d16a0864371ce16dee75b7489459cc46037d20a6",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L170: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L172: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L174: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/huntingtons-disease/",
+        "https://www.who.int/news-room/fact-sheets/detail/dementia",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "0189238aa18f3ed0101de4354a1bbdcf8fa8fa84c48f739fe0ea3bcec7961083",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Vận động, nhận thức và khí sắc\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "_Biểu hiện cần lưu ý._\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "## Điều trị và chăm sóc lâu dài\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "_Hỗ trợ sinh hoạt và phục hồi chức năng._\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "_Hỗ trợ người chăm sóc._\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "sa-sut-tri-tue-khac.md": {
+      "before": "696717f5830b4180043fd338d2ce526822b79bf58676d3033f475f17690f7cbc",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L162: kiểm tra thuật ngữ có thông dụng: HIV",
+        "  W L170: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L172: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+        "https://www.who.int/news-room/fact-sheets/detail/dementia",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ba22348da1ec158d8c2d23c139f3ace6d3e7afd78c10bd3ede1dbaba31441364",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Các bệnh lý ảnh hưởng đến nhận thức\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "_Các bệnh lý có thể ảnh hưởng đến nhận thức._\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "## Điều trị và chăm sóc lâu dài\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "_Hỗ trợ sinh hoạt và phục hồi chức năng._\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "_Hỗ trợ người chăm sóc._\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "sa-sut-tri-tue-mach-mau.md": {
+      "before": "d8dbb116c408c6705762e92035dbe147ad3b484e85774f71a5487655e6e9cbfe",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L137: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L204: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L206: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L208: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/vascular-dementia/",
+        "https://www.who.int/news-room/fact-sheets/detail/dementia",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "062ed3fd33e8b8db754aae373c81205b99dff04404ceeedbdd8e8f683c010364",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Suy giảm nhận thức do bệnh mạch máu\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "_Biểu hiện sau đột quỵ và diễn tiến từ từ._\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "## Điều trị và chăm sóc lâu dài\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "_Hỗ trợ sinh hoạt và phục hồi chức năng._\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "_Hỗ trợ người chăm sóc._\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "sa-sut-tri-tue-parkinson.md": {
+      "before": "3dc1effa828a8e1f1fd146e83defcd5a4e25a08b7b0b70ff4dc3895af6fa4ab5",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L170: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L172: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L174: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+        "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations",
+        "https://www.who.int/news-room/fact-sheets/detail/dementia",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f8ca53c75fa56dbb68730f85f6f0c5e82a195785cb9b28c0c33b0bde8bd06b0f",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Tri giác và nhận thức trong Parkinson\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "_Phân biệt khó vận động với khó lập kế hoạch._\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "## Điều trị và chăm sóc lâu dài\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "_Vai trò của thuốc và cách theo dõi._\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "_Hỗ trợ sinh hoạt và phục hồi chức năng._\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "_Hỗ trợ người chăm sóc._\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "sa-sut-tri-tue-virus.md": {
+      "before": "03dfce5fd2c2ebd48010a9d3effc4ff54c14d417f06a29e8edbedb1c86536d5e",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 3 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "3 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L29: kiểm tra thuật ngữ có thông dụng: HIV",
+        "  W L31: kiểm tra thuật ngữ có thông dụng: HIV",
+        "  W L36: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L104: kiểm tra thuật ngữ có thông dụng: HIV",
+        "  W L156: kiểm tra thuật ngữ có thông dụng: HIV",
+        "  W L172: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L174: kiểm tra thuật ngữ có thông dụng: NICE"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+        "https://www.who.int/news-room/fact-sheets/detail/dementia",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2843445e1d522aa7b4d8fd956834298a4165de2218d033b28ba2b95237cb0754",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "## Thay đổi nhận thức ở người sống với HIV\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "_Trí nhớ, chú ý và tốc độ xử lý thông tin._\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "## Điều trị và chăm sóc lâu dài\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "_Hỗ trợ sinh hoạt và phục hồi chức năng._\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "_Hỗ trợ người chăm sóc._\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "_Diễn tiến và hỗ trợ gia đình._\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "sang-khong-do-ruou-khac.md": {
+      "before": "48d1eeb5ea90b15912806de6f43c990456d173dc95eb8446b9ab7d277684d918",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L225: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L227: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L229: kiểm tra thuật ngữ có thông dụng: NHS"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/confusion/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a8a7599bfd1cb57e546a6789745502bbb23fa28117a605300daba7078e836100",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Nhận biết sảng qua thay đổi trong ngày\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "_Biểu hiện cần lưu ý._\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "_Chẩn đoán phân biệt._\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "_Chăm sóc và hỗ trợ._\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          207,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    },
+    "tam-than-phan-liet.md": {
+      "before": "b1e16633815ddff655a458a38a50a7462310c589c322401862c70bf20c8f6984",
+      "state": "qa-required",
+      "summary": "Gom mục lục còn 4 mục. Chuyển các tiểu mục, phần theo dõi, đọc thêm và tài liệu tham khảo thành nhãn trong bài.",
+      "reason": "Mục lục website lấy cả H2, H3 và H4. Giữ đường dẫn trực tiếp đến cấp cứu nếu có.",
+      "checks": [
+        "Giữ các dòng ngoài heading, bảng, ảnh, frontmatter, liên kết, kiểu xuống dòng và EOF.",
+        "4 H2, không có H3 hoặc H4",
+        "0 lỗi Markdown",
+        "Chỉ điều chỉnh mục lục, không đổi từ khóa. Hồ sơ gốc 20261231-030003.",
+        "  W L40: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L83: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "  W L196: kiểm tra thuật ngữ có thông dụng: ICD",
+        "  W L198: kiểm tra thuật ngữ có thông dụng: NICE",
+        "  W L202: Viết số thứ tự bằng chữ"
+      ],
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "6a5144a5950882a4c969aae5955c0ef6317cb2ea7606276a1325276cb8686789",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "## Triệu chứng của tâm thần phân liệt\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "_Nguyên nhân._\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "_Các nhóm triệu chứng và thể bệnh._\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "_Các thể lâm sàng theo Phân loại bệnh quốc tế lần thứ mười._\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "## Đánh giá và chẩn đoán phân biệt\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "## Điều trị và theo dõi\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "_Những việc cần phối hợp khi điều trị._\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "_Theo dõi khi dùng thuốc chống loạn thần._\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "_Liệu pháp tâm lý._\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "_Diễn tiến và những điều cần theo dõi._\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "_Đọc thêm trong sổ tay._\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "_Tài liệu tham khảo._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T05:37:42.985398+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G17 – Gom mục lục 40 bài sổ tay, giữ mục cấp cứu và nội dung chuyên môn",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T05:37:42.985398+07:00"
+}

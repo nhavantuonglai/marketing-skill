@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `f1dce17c9034` · 2026-12-30T22:23:48+00:00 · 102 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `2e5777625179` · 2026-12-30T23:17:27+00:00 · 126 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: G08 – Biên tập 26 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Tiếp tục phiên 20261230 – 183053 và chốt các tệp còn lại
+Lần ghi cuối: G22 – Biên tập bài 8 đến 14 theo hàng đợi 20261231 → Hoàn tất biên tập và tự kiểm
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -11,6 +11,28 @@ Lần ghi cuối: G08 – Biên tập 26 bài theo bản hiện hành, tra Googl
 Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp cũ chỉ để đối chiếu, không thay thế trạng thái bản hiện hành.
 
 ## Đang làm, chờ duyệt và bị chặn
+
+– `van-20261231-061727` · Đang làm · G22 – Biên tập bài 8 đến 14 theo hàng đợi 20261231 → Hoàn tất biên tập và tự kiểm
+
+– `van-20261231-061329` · Chờ duyệt · G22 – Biên tập bài 1 đến 7 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-061320` · Chờ duyệt · G21 – Đồng bộ tiêu đề ở phần đọc thêm sau khi chỉnh đủ 69 bài → QA độc lập các tệp đã sửa
+
+– `van-20261231-061007` · Chờ duyệt · G21 – Biên tập bài 61 đến 69 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-060641` · Chờ duyệt · G21 – Biên tập bài 51 đến 60 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-060321` · Chờ duyệt · G21 – Biên tập bài 41 đến 50 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-055912` · Chờ duyệt · G21 – Biên tập bài 31 đến 40 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-055514` · Chờ duyệt · G21 – Biên tập bài 21 đến 30 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-054955` · Chờ duyệt · G21 – Biên tập bài 11 đến 20 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-054442` · Chờ duyệt · G21.01 ? Ph?t gi?o v? ch?nh ni?m, b?i 1 ??n 10 trong 69 b?i → QA độc lập các tệp đã sửa
+
+– `van-20261231-053720` · Chờ duyệt · G17 – Gom mục lục 40 bài sổ tay, giữ mục cấp cứu và nội dung chuyên môn → QA độc lập các tệp đã sửa
 
 – `van-20261230-183053` · Đang làm · G08 – Biên tập 26 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Tiếp tục phiên 20261230 – 183053 và chốt các tệp còn lại
 
@@ -80,6 +102,12 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
+– `viet-du-y-khong-gioi-han` · Đã xong · Bỏ khung dung lượng cố định cho chuyên khảo. Viết đủ ý và chứng cứ, không cắt theo trần chữ. → Áp dụng cho bài mới khi được giao.
+
+– `nhom-va-hoc-thuyet` · Đã xong · Phân 856 bài chưa có phiên vào 18 nhóm. Đánh mã theo tuyến lý thuyết và lưu vị trí bài dẫn. Khôi phục 19 CSV Planner từ hồ sơ G02 đến G20. → Chọn mã chủ đề để viết mới sau khi kiểm tra bài đích.
+
+– `planner-va-viet-moi` · Đã xong · Lưu từng lượt Google Keyword Planner bằng CSV và chỉ mục truy vấn. Bổ sung Pha 3B viết mới theo prompt học thuật, tách khỏi biên tập bài cũ. → Áp dụng lưu chứng cứ ở lượt tra kế tiếp và dùng Pha 3B khi có mã bài được chọn.
+
 – `bo-sung-tags` · Đã xong · Bổ sung từ khóa vào danh sách tags từng bài, giữ thẻ cũ theo thứ tự tương đối, kiểm tra trùng và ghi căn cứ trong phiên. → Áp dụng cho nhóm A và các bài biên tập tiếp theo.
 
 – `lexical-hyphens` · Đã xong · Chuyển dấu nối nội từ sang cảnh báo đối chiếu chính tả. Vẫn báo lỗi dấu gạch ngang ASCII dùng trong văn xuôi. → Đối chiếu nguyên ngữ trước khi chốt.
@@ -93,12 +121,6 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 – `content-eof-google-planner` · Đã xong · Bỏ CR và LF cuối content trước khi xác minh. Bắt buộc truy vấn Google Keyword Planner qua Edge ngoài khi nghiên cứu hoặc thiếu căn cứ biên tập, ghi đúng số đo, không suy đoán. → Áp dụng cho phiên G02 đang mở và các phiên sau.
 
 – `silent-editorial-assessment` · Đã xong · Đánh giá thầm bản hiện hành trong /van trước khi sửa. Kiểm kê và đối chiếu lịch sử theo yêu cầu. → Áp dụng cho G01.
-
-– `seo-review-groups-302` · Đã xong · Phân 302 bài từng biên tập SEO thành 16 nhóm đề xuất không trùng, đối chiếu lịch sử 31 đợt. → Chờ chủ biên chọn mã nhóm cần xử lý trước.
-
-– `editorial-exceptions-133` · Đã xong · Làm rõ C3, hỏi trước khi sửa nếu nghi vấn. Chuẩn hóa hình thức trích dẫn theo quy chuẩn, giữ nguồn để đối chiếu. → Chờ chủ biên chọn nhóm bài cần rà soát.
-
-– `shared-editorial-memory` · Đã xong · Chuẩn hóa tiếp nhận thay đổi nhỏ và đề xuất qua phiên, đồng bộ ngày phiên bản và quy tắc định dạng mục III. → Dùng memory và status khi nhận repo. Giữ quy trình QA sạch cho từng bài.
 
 ## Bàn giao theo việc đang mở
 
