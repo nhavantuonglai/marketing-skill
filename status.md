@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `81fe9d5374b3` · 2026-12-29T23:10:58+00:00 · 59 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `3277f4bc4fc2` · 2026-12-30T00:03:00+00:00 · 68 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: G04 – Biên tập 22 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Kiểm tra và chốt lại từng bài theo v1.3.8
+Lần ghi cuối: G07 – Biên tập 20 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Hoàn tất biên tập và tự kiểm
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -12,7 +12,15 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đang làm, chờ duyệt và bị chặn
 
-– `van-20261230-003020` · Đang làm · G04 – Biên tập 22 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Kiểm tra và chốt lại từng bài theo v1.3.8
+– `van-20261230-070259` · Đang làm · G07 – Biên tập 20 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Hoàn tất biên tập và tự kiểm
+
+– `van-20261230-070020` · Chờ duyệt · Nhóm A – Bổ sung từ khóa trong tags cho 116 bài theo v1.3.9 → QA độc lập các tệp đã sửa
+
+– `van-20261230-062359` · Chờ duyệt · G06 – Biên tập 13 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
+
+– `van-20261230-061401` · Chờ duyệt · G05 – Biên tập 29 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
+
+– `van-20261230-003020` · Chờ duyệt · G04 – Biên tập 22 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
 
 – `van-20261230-002223` · Chờ duyệt · G03 – Biên tập 5 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
 
@@ -46,6 +54,8 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
+– `bo-sung-tags` · Đã xong · Bổ sung từ khóa vào danh sách tags từng bài, giữ thẻ cũ theo thứ tự tương đối, kiểm tra trùng và ghi căn cứ trong phiên. → Áp dụng cho nhóm A và các bài biên tập tiếp theo.
+
 – `lexical-hyphens` · Đã xong · Chuyển dấu nối nội từ sang cảnh báo đối chiếu chính tả. Vẫn báo lỗi dấu gạch ngang ASCII dùng trong văn xuôi. → Đối chiếu nguyên ngữ trước khi chốt.
 
 – `apostrophe-in-title` · Đã xong · Validator phân biệt dấu lược âm giữa hai chữ cái với dấu nháy bao lời dẫn. → Kiểm lại tên tác phẩm nước ngoài và lời trích.
@@ -63,8 +73,6 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 – `editorial-exceptions-133` · Đã xong · Làm rõ C3, hỏi trước khi sửa nếu nghi vấn. Chuẩn hóa hình thức trích dẫn theo quy chuẩn, giữ nguồn để đối chiếu. → Chờ chủ biên chọn nhóm bài cần rà soát.
 
 – `shared-editorial-memory` · Đã xong · Chuẩn hóa tiếp nhận thay đổi nhỏ và đề xuất qua phiên, đồng bộ ngày phiên bản và quy tắc định dạng mục III. → Dùng memory và status khi nhận repo. Giữ quy trình QA sạch cho từng bài.
-
-– `editorial-case-132` · Đã xong · Viết hoa sau dấu hai chấm trong repo và /van. Đồng bộ README và tự tăng phiên bản vá. → Tiếp nhận yêu cầu rà soát các bài cũ, sao lưu trước khi sửa.
 
 ## Bàn giao theo việc đang mở
 

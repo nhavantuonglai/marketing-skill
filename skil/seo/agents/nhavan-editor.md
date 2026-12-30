@@ -8,7 +8,7 @@ Semrush tắt. Dùng brief, tệp được giao, nguồn kiểm chứng công kh
 
 – `skil/seo/skills/nhavan-editorial-voice/SKILL.md`
 
-– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.8.md` (mẫu Astro ở mục 5)
+– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.9.md` (mẫu Astro ở mục 5)
 
 – `skil/seo/skills/astro-content-guard/SKILL.md`
 

@@ -1,0 +1,2930 @@
+{
+  "session_id": "20261230-070020",
+  "started": "2026-12-30T07:00:20.176778+07:00",
+  "version": "1.3.9",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "cau-tu.md": {
+      "before": "a13b73df84afe1ac381621fd462cd223a0ee5e7127bc256dccc19c4164529cd2",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: cau tu trong tho, phan tich tho.",
+      "reason": "Phân loại theo chủ đề bài Cấu tứ là gì? Cách phân biệt với tứ thơ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cấu tứ, đọc hiểu thơ, nghị luận văn học, phân tích thơ, nhân vật trữ tình, cách phân tích thơ = 1 N – 10 N; hình ảnh thơ, nghị luận thơ, phân tích đoạn thơ, thơ trữ tình, trữ tình là gì, tứ thơ, nhịp thơ = 100 – 1 N; nhạc tính trong thơ = 10 – 100; biện pháp tu từ = 10 N – 100 N; giọng điệu trong thơ, cấu tứ trong thơ: Không thấy hàng."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "c504515f988a9601e688370f34ea3e78644570f027140b016b0c5512ccaa1f22",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - cau tu trong tho\r\n",
+            "  - phan tich tho\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "doc-hieu-tho.md": {
+      "before": "8845b5c6a148b4de67ec99f095387f9b008e07aee70361a90034dab7561cdc9e",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: de doc hieu tho, mach cam xuc.",
+      "reason": "Phân loại theo chủ đề bài Đọc hiểu thơ qua 5 đề mẫu có gợi ý đáp án",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cấu tứ, đọc hiểu thơ, nghị luận văn học, phân tích thơ, nhân vật trữ tình, cách phân tích thơ = 1 N – 10 N; hình ảnh thơ, nghị luận thơ, phân tích đoạn thơ, thơ trữ tình, trữ tình là gì, tứ thơ, nhịp thơ = 100 – 1 N; nhạc tính trong thơ = 10 – 100; biện pháp tu từ = 10 N – 100 N; giọng điệu trong thơ, cấu tứ trong thơ: Không thấy hàng."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a29f014ddf0646c9d6802a164ee3ff71cef5a1814ab26db67d6d724a7b153f30",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - de doc hieu tho\n",
+            "  - mach cam xuc\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "giong-dieu-tho.md": {
+      "before": "03f205ba9d46fabccbb8b2eab725838ea850b3023fc14f6782ae621925f8f5db",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: giong dieu trong tho, cam xuc trong tho.",
+      "reason": "Phân loại theo chủ đề bài Giọng điệu trong thơ và cách nhận biết",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cấu tứ, đọc hiểu thơ, nghị luận văn học, phân tích thơ, nhân vật trữ tình, cách phân tích thơ = 1 N – 10 N; hình ảnh thơ, nghị luận thơ, phân tích đoạn thơ, thơ trữ tình, trữ tình là gì, tứ thơ, nhịp thơ = 100 – 1 N; nhạc tính trong thơ = 10 – 100; biện pháp tu từ = 10 N – 100 N; giọng điệu trong thơ, cấu tứ trong thơ: Không thấy hàng."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "c6fea5ab269977aa95f1fc3e59a4b7f650359f8a338f60f4f63911515251fe4a",
+      "delta": [
+        [
+          16,
+          0,
+          [
+            "  - giong dieu trong tho\n",
+            "  - cam xuc trong tho\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "hinh-anh-tho.md": {
+      "before": "510a16287c001e1d916887c2927c72ac8cfee180f215128e455022b594e10c08",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: phan tich hinh anh tho, bieu tuong trong tho.",
+      "reason": "Phân loại theo chủ đề bài Hình ảnh thơ là gì? Ví dụ và cách phân tích",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cấu tứ, đọc hiểu thơ, nghị luận văn học, phân tích thơ, nhân vật trữ tình, cách phân tích thơ = 1 N – 10 N; hình ảnh thơ, nghị luận thơ, phân tích đoạn thơ, thơ trữ tình, trữ tình là gì, tứ thơ, nhịp thơ = 100 – 1 N; nhạc tính trong thơ = 10 – 100; biện pháp tu từ = 10 N – 100 N; giọng điệu trong thơ, cấu tứ trong thơ: Không thấy hàng."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a4a1bc701348581193c9287a918a5bef40f2f772ac8edd97ab4391ad5eda6462",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - phan tich hinh anh tho\n",
+            "  - bieu tuong trong tho\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nghi-luan-tho.md": {
+      "before": "4354af2d31ebb4cd98088b86b6beec5471964436198e27972d18a04516a45b9a",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: dan y nghi luan tho, phan tich tho.",
+      "reason": "Phân loại theo chủ đề bài Nghị luận thơ qua dàn ý và 7 đề luyện viết",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cấu tứ, đọc hiểu thơ, nghị luận văn học, phân tích thơ, nhân vật trữ tình, cách phân tích thơ = 1 N – 10 N; hình ảnh thơ, nghị luận thơ, phân tích đoạn thơ, thơ trữ tình, trữ tình là gì, tứ thơ, nhịp thơ = 100 – 1 N; nhạc tính trong thơ = 10 – 100; biện pháp tu từ = 10 N – 100 N; giọng điệu trong thơ, cấu tứ trong thơ: Không thấy hàng."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "0dad516366c16f86a8de9cb6dcd4a6de3f3a65660a0b036c5cb1283ed70d4ee3",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - dan y nghi luan tho\n",
+            "  - phan tich tho\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nghi-luan-van-hoc.md": {
+      "before": "18439dd1acd758342dcc91427fd726a13b8b2dfe59957ba3bb70076a0316da11",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: dan y nghi luan van hoc, dan chung van hoc.",
+      "reason": "Phân loại theo chủ đề bài Nghị luận văn học là gì? Dàn ý và bài mẫu",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cấu tứ, đọc hiểu thơ, nghị luận văn học, phân tích thơ, nhân vật trữ tình, cách phân tích thơ = 1 N – 10 N; hình ảnh thơ, nghị luận thơ, phân tích đoạn thơ, thơ trữ tình, trữ tình là gì, tứ thơ, nhịp thơ = 100 – 1 N; nhạc tính trong thơ = 10 – 100; biện pháp tu từ = 10 N – 100 N; giọng điệu trong thơ, cấu tứ trong thơ: Không thấy hàng."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "6e79ad60546a15247300e578cdf1fcc2ac92a2be583e27297d61598bdd14f251",
+      "delta": [
+        [
+          28,
+          0,
+          [
+            "  - dan y nghi luan van hoc\n",
+            "  - dan chung van hoc\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nhac-tinh-tho.md": {
+      "before": "6e8c4c9cc675f67b9eea05fa7ab2de5542572a0e20228c0f47842e3154499124",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nhac tinh trong tho, nhip tho, van tho.",
+      "reason": "Phân loại theo chủ đề bài Nhạc tính trong thơ là gì? Cách phân tích",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cấu tứ, đọc hiểu thơ, nghị luận văn học, phân tích thơ, nhân vật trữ tình, cách phân tích thơ = 1 N – 10 N; hình ảnh thơ, nghị luận thơ, phân tích đoạn thơ, thơ trữ tình, trữ tình là gì, tứ thơ, nhịp thơ = 100 – 1 N; nhạc tính trong thơ = 10 – 100; biện pháp tu từ = 10 N – 100 N; giọng điệu trong thơ, cấu tứ trong thơ: Không thấy hàng."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "e413ab8b1f5e6c9d58b85092db78e0404d085ee29e3db81fdcc3e13151c916f7",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - nhac tinh trong tho\n",
+            "  - nhip tho\n",
+            "  - van tho\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "phan-tich-doan-tho.md": {
+      "before": "f04af57bbf65d69947f1bdc2a5b2c8af0c7be6e8c104b620cbbdca7ddb6453a6",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: cach phan tich doan tho, dan y phan tich doan tho.",
+      "reason": "Phân loại theo chủ đề bài Phân tích đoạn thơ qua 6 bước và 5 đề mẫu",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cấu tứ, đọc hiểu thơ, nghị luận văn học, phân tích thơ, nhân vật trữ tình, cách phân tích thơ = 1 N – 10 N; hình ảnh thơ, nghị luận thơ, phân tích đoạn thơ, thơ trữ tình, trữ tình là gì, tứ thơ, nhịp thơ = 100 – 1 N; nhạc tính trong thơ = 10 – 100; biện pháp tu từ = 10 N – 100 N; giọng điệu trong thơ, cấu tứ trong thơ: Không thấy hàng."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d47519e5c71711e0cf104bb6b590be66d00bf8bd8b45340fc0c13cd12f3f12f3",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - cach phan tich doan tho\n",
+            "  - dan y phan tich doan tho\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "phan-tich-tho.md": {
+      "before": "4c929fc40e2aea98631b7eac9a1831411720a93f461ddc37a23da08f47ca66a0",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: cach phan tich tho, dan y phan tich tho.",
+      "reason": "Phân loại theo chủ đề bài Phân tích thơ theo chủ đề và cách lập dàn ý",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cấu tứ, đọc hiểu thơ, nghị luận văn học, phân tích thơ, nhân vật trữ tình, cách phân tích thơ = 1 N – 10 N; hình ảnh thơ, nghị luận thơ, phân tích đoạn thơ, thơ trữ tình, trữ tình là gì, tứ thơ, nhịp thơ = 100 – 1 N; nhạc tính trong thơ = 10 – 100; biện pháp tu từ = 10 N – 100 N; giọng điệu trong thơ, cấu tứ trong thơ: Không thấy hàng."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "c4343292ca4a41b335498ffad65ab978a4a3bb00afe4879ee96aede3c8868f4f",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - cach phan tich tho\n",
+            "  - dan y phan tich tho\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tho-tru-tinh.md": {
+      "before": "3addfc51b792b383de19575618844bce8dc49a86b66d6022222ef6cbb7eccdc3",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nhan vat tru tinh, mach cam xuc.",
+      "reason": "Phân loại theo chủ đề bài Thơ trữ tình là gì? Đặc trưng và ví dụ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cấu tứ, đọc hiểu thơ, nghị luận văn học, phân tích thơ, nhân vật trữ tình, cách phân tích thơ = 1 N – 10 N; hình ảnh thơ, nghị luận thơ, phân tích đoạn thơ, thơ trữ tình, trữ tình là gì, tứ thơ, nhịp thơ = 100 – 1 N; nhạc tính trong thơ = 10 – 100; biện pháp tu từ = 10 N – 100 N; giọng điệu trong thơ, cấu tứ trong thơ: Không thấy hàng."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "fdc513da671e55bfb3aeeea91201e360b45934978393c625521eab467631885b",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - nhan vat tru tinh\n",
+            "  - mach cam xuc\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tru-tinh.md": {
+      "before": "603131aec7cd44da1eb4e51f16d2d9cc11e612bae2f2f39b9dd519e2bbf622f9",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: chat tru tinh trong van xuoi, tu su.",
+      "reason": "Phân loại theo chủ đề bài Trữ tình là gì? Cách nhận biết qua văn xuôi",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cấu tứ, đọc hiểu thơ, nghị luận văn học, phân tích thơ, nhân vật trữ tình, cách phân tích thơ = 1 N – 10 N; hình ảnh thơ, nghị luận thơ, phân tích đoạn thơ, thơ trữ tình, trữ tình là gì, tứ thơ, nhịp thơ = 100 – 1 N; nhạc tính trong thơ = 10 – 100; biện pháp tu từ = 10 N – 100 N; giọng điệu trong thơ, cấu tứ trong thơ: Không thấy hàng."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "395b3871f94d594ff0231ba1a2e29602e774ab0744ba26ba1da26ea9cae7807c",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - chat tru tinh trong van xuoi\n",
+            "  - tu su\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dut-gay-the-he.md": {
+      "before": "632936f2e4798c9ba4665e8baace9229e442dde1187f82ebc7399f4eefaa04f2",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: truyen nghe, gom cham.",
+      "reason": "Phân loại theo chủ đề bài Đứt gãy truyền nghề và tri thức bản địa",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "e0b80b2ef16f439c0fa4bee9913cc5a0b55da4026212ae17af95b58bd12ad222",
+      "delta": [
+        [
+          16,
+          0,
+          [
+            "  - truyen nghe\r\n",
+            "  - gom cham\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "goc-nhin-cua-chua.md": {
+      "before": "6c9631896f8bb3e96d7369d896c980aac5dc2f474d80e35df153f29eee9efbf7",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: orbital, tieu thuyet duong dai.",
+      "reason": "Phân loại theo chủ đề bài Quỹ đạo của Samantha Harvey và 16 vòng bay",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "aaa29e0849b351ba48914f1ade298fed8f2ab2e994f244b02f636a0a61b6b8d0",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - orbital\r\n",
+            "  - tieu thuyet duong dai\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "hoi-nha-van.md": {
+      "before": "89bffb50e9bbe09b59dd794b5eafa8b671e86c462727b6574b1aaa3104f2fe85",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: chu tich hoi nha van viet nam, dieu le hoi nha van.",
+      "reason": "Phân loại theo chủ đề bài Hội Nhà văn Việt Nam và Chủ tịch Hội khóa X",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "39649e05ae2983381c8c89466086873be74a98426b0c1f2f7ccecdcbc883e1b6",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - chu tich hoi nha van viet nam\r\n",
+            "  - dieu le hoi nha van\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "khai-niem-van-hoc.md": {
+      "before": "3d1aa2aee33e0ba35d4067d62668f81fdda95142cae50981b542023b0d1d5d03",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: lich su khai niem, nghien cuu van hoc.",
+      "reason": "Phân loại theo chủ đề bài Lịch sử khái niệm trong nghiên cứu văn học",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "31ff2739ca70f54e8a37ffbc6d1b0d9bdca9bd0f489b62eeb116e98b8a996b73",
+      "delta": [
+        [
+          9,
+          0,
+          [
+            "  - lich su khai niem\r\n",
+            "  - nghien cuu van hoc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "khoa-hoc-vien-tuong.md": {
+      "before": "64b5c76219c99b4580933b22e29d82a5e6feb655ffc1c312d12162f46cf4f2e9",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: quyen duoc song, deep impact.",
+      "reason": "Phân loại theo chủ đề bài Khoa học viễn tưởng và quyền được sống",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2727f08e26f9594d6c22f56b78bea783f67b2e8024c43a893821c2c54ccd2f03",
+      "delta": [
+        [
+          11,
+          0,
+          [
+            "  - quyen duoc song\r\n",
+            "  - deep impact\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "kinh-hoang-tuyet-dieu.md": {
+      "before": "82210938a0c3e803b5de7ead05661c9a03191ced0c163aa29534f968f12daab8",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: van hoc kinh di, tieu thuyet kinh di.",
+      "reason": "Phân loại theo chủ đề bài The Night Land và nỗi kinh hoàng tuyệt diệu",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "5ebb1f847b3b42181cc43a0da17f45e31cd4c98e3146184d149375638ebfe8f3",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - van hoc kinh di\r\n",
+            "  - tieu thuyet kinh di\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ky-uc-chekhov.md": {
+      "before": "d2038cfa56a0dabd37765188fa852d5bc79dc694c596aaf0d10bc06b578cedf0",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nguoi dan ba co cho nho, truyen ngan nga.",
+      "reason": "Phân loại theo chủ đề bài Ký ức trong Người đàn bà có chó nhỏ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "57182069a1877ac312ac3ac575b65e50c324fe07b449a588d1d75e1620207678",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - nguoi dan ba co cho nho\r\n",
+            "  - truyen ngan nga\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "me-cung-thoi-gian.md": {
+      "before": "d544d8b1b81d68107bc90c1c2c51444383a1b7c516ba455d569938630284c1f0",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: van hoc va hoi hoa, hinh tuong me cung.",
+      "reason": "Phân loại theo chủ đề bài Piranesi và Borges trong mê cung thời gian",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d49723041b3d610a1a56980c552ef8807aa56d0dfcbe730669d3a4d62b53d0c3",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - van hoc va hoi hoa\r\n",
+            "  - hinh tuong me cung\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nguyen-thanh-long.md": {
+      "before": "a01033d7de5456a4ce89b6490b7bd8521c4e9ddf77ac78ac0dd5290415690858",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: lang le sa pa, truyen ngan viet nam.",
+      "reason": "Phân loại theo chủ đề bài Nguyễn Thành Long và truyện Lặng lẽ Sa Pa",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "1d212ffb87e5da08581d54a4d12977ffb7a211ebbe726a1a05be1c898a3cf0e8",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - lang le sa pa\r\n",
+            "  - truyen ngan viet nam\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nguyen-thi.md": {
+      "before": "8ffb8bb6cbe8a43643629ec227b80cb2dab52ea88c884e2156741eda15f6c6c9",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nguyen ngoc tan, van hoc khang chien.",
+      "reason": "Phân loại theo chủ đề bài Nguyễn Thi và bút danh Nguyễn Ngọc Tấn",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "99427d93f39eeffa532336618313e5a901507551843c402bb725b90596b0f665",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - nguyen ngoc tan\r\n",
+            "  - van hoc khang chien\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nha-van-noi-tieng.md": {
+      "before": "aa5fc642a976cfa513f7b0d699f072447c455244013bb40d733720668cab77b0",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: tac pham van hoc viet nam, sach nen doc.",
+      "reason": "Phân loại theo chủ đề bài 10 nhà văn Việt Nam và tác phẩm nên đọc",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d4710173257dcbda0f6057c4e5283449bab26b7cbddeb9037b282a791b648661",
+      "delta": [
+        [
+          16,
+          0,
+          [
+            "  - tac pham van hoc viet nam\r\n",
+            "  - sach nen doc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nha-van-thoi-xua.md": {
+      "before": "665d2d229378081fd30c99eb9b1f0c653a4eb6fd96d5cfa14db3000c2b4c7760",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nguyen trai, nguyen du.",
+      "reason": "Phân loại theo chủ đề bài Các nhà văn Việt Nam thời xưa và tác phẩm",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2b8a4a22c29fcdd3c1baa01b0a7fd405d34cc3565e7e2c74cf8421cbb5621c50",
+      "delta": [
+        [
+          18,
+          0,
+          [
+            "  - nguyen trai\r\n",
+            "  - nguyen du\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nha-van-viet-nam.md": {
+      "before": "56d7b624e7233f43505c2f8261ac241d4f6b2161f85f262bb1802821aea529a3",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: lich su van hoc viet nam, tac pham van hoc viet nam.",
+      "reason": "Phân loại theo chủ đề bài Nhà văn Việt Nam và tác phẩm qua các thời kỳ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "93313c707c54c44495d2550663894421b1bad52324de253f7b7a4b4427d9110d",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - lich su van hoc viet nam\r\n",
+            "  - tac pham van hoc viet nam\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nhap-mon-kinh-dien.md": {
+      "before": "6bd0e8fa00682deff701cac3fd680a7054352163d816571eb2fc1d94408eb277",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: sach kinh dien nen doc, van hoc the gioi.",
+      "reason": "Phân loại theo chủ đề bài 8 tác phẩm kinh điển nên đọc từ cuốn nào?",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "0bc2bc98a96b04f6b9533e18f7eef6ced4e413ae4d2f42e1de0112db878ed907",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - sach kinh dien nen doc\r\n",
+            "  - van hoc the gioi\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "noi-sau-nguoi-anh.md": {
+      "before": "ae947132a88504e563552ec519788dd8e425ee3a2be1d805577430d17476f2d7",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: josiah wedgwood, nghe gom.",
+      "reason": "Phân loại theo chủ đề bài Nỗi sầu muộn trong Melancholy Wedgwood",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ab6c043493c8a5ce75c13a89dec13aa3e1a833131964fe4fb8ba41e2f7326cec",
+      "delta": [
+        [
+          16,
+          0,
+          [
+            "  - josiah wedgwood\r\n",
+            "  - nghe gom\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "quai-vat-chung-ta.md": {
+      "before": "c0c43361582b39a67a6edc58cab3eafe515dd1e5e779d4749ff57858ebd16b30",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: quai vat trong van hoc, van hoc the ky xix.",
+      "reason": "Phân loại theo chủ đề bài Quái vật trong văn học thế kỷ XIX",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f035b738179eaf20b6c81f58d38f5eeaa06a85b2cfa0f1b28753d8d0bf25a8c4",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - quai vat trong van hoc\r\n",
+            "  - van hoc the ky xix\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "than-phan-dan-ong.md": {
+      "before": "e6d31e03bcf4b7da74be2bb76a80753e1cb70ff4b078b82c4897220341e95771",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: hinh tuong nguoi dan ong, gioi trong van hoc.",
+      "reason": "Phân loại theo chủ đề bài Hình tượng người đàn ông trong văn học Việt",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d51645b9e3b08e06239b3c439094973692be29b24ae3fc4f5773d7d4be51f368",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - hinh tuong nguoi dan ong\r\n",
+            "  - gioi trong van hoc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "than-phan-phu-nu.md": {
+      "before": "840c9b140740656deac00d815eeaa577bbf4b4ec1fc9d02b3ea09976920af3c2",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: hinh tuong nguoi phu nu, gioi trong van hoc.",
+      "reason": "Phân loại theo chủ đề bài Thân phận người phụ nữ trong văn học Việt Nam",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "14616d735c3737f962ee33d5ecc77bc4d0b5dd6558547cd92ed5ec41d208bd29",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - hinh tuong nguoi phu nu\r\n",
+            "  - gioi trong van hoc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tho-moi.md": {
+      "before": "169436f5cc34606e03920e1e295b92fe7d88e6e8697f0b9506f67c676cc8a067",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: cai toi tru tinh, tho viet nam 1932 1945.",
+      "reason": "Phân loại theo chủ đề bài Phong trào Thơ mới từ 1932 đến 1945",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "7a079f377997adb661c578acf3a2a55c63b5499ed2576d360920e3ab8ba3bba5",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - cai toi tru tinh\r\n",
+            "  - tho viet nam 1932 1945\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tu-dien-van-chuong.md": {
+      "before": "68dba5f10d83986e576e04db490d4ff8187b750aef7c175edf91e971a8bf7847",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: thuat ngu van hoc, tu su hoc.",
+      "reason": "Phân loại theo chủ đề bài Từ điển thuật ngữ văn học và tự sự học",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "372d42c5c71cbab44565e22bc072fafc225096f099c73e27c155869b3f58bb07",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - thuat ngu van hoc\r\n",
+            "  - tu su hoc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tu-luc-van-doan.md": {
+      "before": "9eaabb2ba747b3c052e7d50c69965ac4908cba136eb7e765ef14b039b33417e4",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: thanh vien tu luc van doan, nhat linh.",
+      "reason": "Phân loại theo chủ đề bài Tự Lực văn đoàn gồm những ai?",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "95db996b938bae66d79e5be5f42cb91f53a7cfef8b7132c628f791f0630192cd",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - thanh vien tu luc van doan\r\n",
+            "  - nhat linh\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "van-hoc-can-dai.md": {
+      "before": "5faf6e2597af7401c33ecfd8e27d2279616262276b26f72f45e961ea7826893c",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: chu quoc ngu, lich su van hoc viet nam.",
+      "reason": "Phân loại theo chủ đề bài Thể loại và trào lưu văn học cận đại Việt Nam",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "060639fa62c9a30669aa55085c0511d667ea096bdc35ef1843a99a6098254dbe",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - chu quoc ngu\r\n",
+            "  - lich su van hoc viet nam\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "van-hoc-co-dai.md": {
+      "before": "945d99a82b150c346d3dd7f4d2b8990c178767f3ffd5db0d1922a93740806bfc",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: van hoc co dai viet nam, thoi bac thuoc, than thoai va truyen thuyet.",
+      "reason": "Phân loại theo chủ đề bài Văn học cổ đại Việt Nam và thời Bắc thuộc",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "55dda1dddad5172feeb128932e4aa873b2a3f7077758814410a46aebb000478d",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - van hoc co dai viet nam\r\n",
+            "  - thoi bac thuoc\r\n",
+            "  - than thoai va truyen thuyet\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "van-hoc-hien-dai.md": {
+      "before": "f3142df3f353ccf288b1f1551874d52114e92410827afea210e2ee5a56841ec6",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: van hoc the ky xx, lich su van hoc viet nam.",
+      "reason": "Phân loại theo chủ đề bài Văn học Việt Nam hiện đại từ đầu thế kỷ XX",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ae84a2ea0328d4eecbe7ab886b5b8e4b62b12b66291fcde1b7756d79af7b4dfe",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - van hoc the ky xx\r\n",
+            "  - lich su van hoc viet nam\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "van-hoc-khang-chien.md": {
+      "before": "84959bfe080c1f947d079cc06da82af1887313758ab88a283601f1472d34056b",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: hinh tuong nguoi linh, van hoc cach mang.",
+      "reason": "Phân loại theo chủ đề bài Văn học kháng chiến và hình tượng người lính",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "24bbff25cc8ab55162bc10aff5850261ee7b51589f4e436d1120cc1687576357",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - hinh tuong nguoi linh\r\n",
+            "  - van hoc cach mang\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "van-hoc-lich-su.md": {
+      "before": "459e09f1f1559e077b080733532981669523539af2efe3cfe04538c725f0134e",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: hu cau lich su, su lieu.",
+      "reason": "Phân loại theo chủ đề bài Sử liệu và hư cấu trong văn học lịch sử",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2293a1fd77b104f221f151909ed823b8dc1e033cfe1b2dd63b30114e3bb706b7",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - hu cau lich su\r\n",
+            "  - su lieu\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "van-hoc-nhan-hoc.md": {
+      "before": "9c52b7dd521270471ed90a0644aef0b232aa2f04f59dcecf5595716af47836cc",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: hinh tuong con nguoi, nhan hoc van hoc.",
+      "reason": "Phân loại theo chủ đề bài Hình tượng con người trong văn học Việt Nam",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "80793aeab84b85e4e1b4f3e250ba932dd875096552fba404f8ab0347748c3b50",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - hinh tuong con nguoi\r\n",
+            "  - nhan hoc van hoc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "van-hoc-phan-chien.md": {
+      "before": "369f9c15ea1370217a63e0d868eb58ca94f007d86ffbfb5f5e87ff62c408251e",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ky uc chien tranh, van hoc sau 1975.",
+      "reason": "Phân loại theo chủ đề bài Văn học phản chiến và văn học hậu chiến",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "97af2960eee2b5a56689713cc1f4afe155264277c6eb3818ee414c1bb420ae51",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - ky uc chien tranh\r\n",
+            "  - van hoc sau 1975\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "van-hoc-trung-dai.md": {
+      "before": "4f5ce98c7d940df7704f6ba1b4afa626c0af92374f64774678e1015b02f320ce",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: phan ky van hoc, lich su van hoc viet nam.",
+      "reason": "Phân loại theo chủ đề bài Văn học trung đại Việt Nam qua các giai đoạn",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "e823ec63bd218055a4e86a0d41b5ffc5bff8b1fa846381207f16394131fa3faf",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - phan ky van hoc\r\n",
+            "  - lich su van hoc viet nam\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "van-hoc-van-hoa.md": {
+      "before": "8493f57e7c0f07a46300915a1369f0f1cd18c56cbf0a6fea56fca842e7c887a2",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ban sac van hoa dan toc, van hoa trong van hoc.",
+      "reason": "Phân loại theo chủ đề bài Bản sắc văn hóa dân tộc trong văn học Việt Nam",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2666cea96c0cc5bf35194c5d7ae5a23ed636ac6cca33015d664656b171274a5c",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - ban sac van hoa dan toc\r\n",
+            "  - van hoa trong van hoc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "van-nhan-giai-pham.md": {
+      "before": "9175b4dffbdbdb27bf302a33cd0e7a7166f2f90ab5a2bf06796a3cd258bbfefe",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nhan van giai pham, van hoc viet nam 1956.",
+      "reason": "Phân loại theo chủ đề bài Nhân Văn Giai Phẩm và bối cảnh năm 1956",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "b3474493f8a77ba854bd652028b3a6d112126834aaf76288e81e72876c3aee64",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - nhan van giai pham\r\n",
+            "  - van hoc viet nam 1956\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "van-su-triet-bat-phan.md": {
+      "before": "7a78f6750d20ad293e465c7ba7aac2c134d054e3f3394192e199dc423d9d1c3b",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: dac trung van hoc trung dai, tu tuong trong van hoc.",
+      "reason": "Phân loại theo chủ đề bài Văn sử triết bất phân là gì?",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "1c963a757dcd3be1e012c8d1fa590ef760d7494747079d1344aa6e10fa801bce",
+      "delta": [
+        [
+          16,
+          0,
+          [
+            "  - dac trung van hoc trung dai\r\n",
+            "  - tu tuong trong van hoc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "vi-nghe-thuat.md": {
+      "before": "d949f14546b4d7af8406bf7f2423f48123b95faeb60288af4d92c7656805ba18",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: hoai thanh, hai trieu, tranh luan van hoc.",
+      "reason": "Phân loại theo chủ đề bài Nghệ thuật vị nghệ thuật là gì?",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d339be0756390f8d917db2149629b73561d6068ab593a68c551605386a4ab9d6",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - hoai thanh\r\n",
+            "  - hai trieu\r\n",
+            "  - tranh luan van hoc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "vi-nhan-sinh.md": {
+      "before": "b78770353b01be54fe08c6a8cb1fac93fa512313282721c2525017a151b7a8b3",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nam cao, lao hac, doi thua.",
+      "reason": "Phân loại theo chủ đề bài Nghệ thuật vị nhân sinh là gì?",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ed49a67bf6edebed034e9d966ee071437c7fbde0f6058d1f74b50828600cdb62",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - nam cao\r\n",
+            "  - lao hac\r\n",
+            "  - doi thua\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "xu-huong-van-hoc.md": {
+      "before": "1fc41c71313f389469284f50ac73c7fb3edcebbf1be203f89dc0156bcd4358c6",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: phan ky van hoc, cac thoi ky van hoc viet nam.",
+      "reason": "Phân loại theo chủ đề bài Văn học Việt Nam qua các thời kỳ lịch sử",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "9252243cf0b09747a30a4270cfa6e19c1bf4405804003b27078a9abc182c3816",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - phan ky van hoc\r\n",
+            "  - cac thoi ky van hoc viet nam\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "y-thuc-nu.md": {
+      "before": "fa47ff8cb1af2729b173e1666b82a3ecb68021dfdb767e3fed2ae348cc2e85aa",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nha van nu, gioi trong van hoc.",
+      "reason": "Phân loại theo chủ đề bài Ý thức nữ trong sáng tác văn chương",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261229-211525"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2ffebfc98d89f4f832c7644c099bec4e8803c867873af63f516297c7baf84aad",
+      "delta": [
+        [
+          9,
+          0,
+          [
+            "  - nha van nu\r\n",
+            "  - gioi trong van hoc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "doc-lai-tuoi-tho.md": {
+      "before": "650d319be51974eecbfe1d17c4467092a3a4a2a99e8ae0f1fd01bdfd6aa350a9",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: van hoc thieu nhi, ky uc tuoi tho.",
+      "reason": "Phân loại theo chủ đề bài Đọc lại những cuốn sách thời thơ ấu",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-002223"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "4d2590934d6583fad314affed40f1787481e00afbb0a268b8577c73f84b326ab",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - van hoc thieu nhi\r\n",
+            "  - ky uc tuoi tho\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ly-thuyet-tiep-nhan.md": {
+      "before": "ef344c0e38668785bf857ec38f3ad4950a79844110d86cea2e852626e3df0e9e",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: tiep nhan van hoc, nguoi doc ham an.",
+      "reason": "Phân loại theo chủ đề bài Lý thuyết tiếp nhận của Wolfgang Iser",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-002223"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "68d1e9575dc426c7f7cff6cebfccf7f9b701dc373e3c5389d1c41f4b703598f4",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - tiep nhan van hoc\r\n",
+            "  - nguoi doc ham an\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tac-gia-tac-pham-nguoi-doc.md": {
+      "before": "9c5cb45e5943a8a932baab6e2f9e69015d32bd6755fa79bc57b6808fecc24d6e",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: tiep nhan van hoc, vai tro cua nguoi doc.",
+      "reason": "Phân loại theo chủ đề bài Quan hệ giữa tác giả, tác phẩm và người đọc",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-002223"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "62e8191236f677f2266dcbcd903b76766850894ff62a1afb96ac95ec5783d9d8",
+      "delta": [
+        [
+          18,
+          0,
+          [
+            "  - tiep nhan van hoc\r\n",
+            "  - vai tro cua nguoi doc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tiep-nhan-van-hoc.md": {
+      "before": "3b9e09a14ae5428391d034acd43760748482aa258b897846a7bcce6e916b0378",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ly thuyet tiep nhan, vai tro cua nguoi doc.",
+      "reason": "Phân loại theo chủ đề bài Tiếp nhận văn học là gì và các mức độ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-002223"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "cfd9c78d3ba3df9748cd886ab0f59d7fb033c51e4ed28789f3c93aec701f00ee",
+      "delta": [
+        [
+          16,
+          0,
+          [
+            "  - ly thuyet tiep nhan\r\n",
+            "  - vai tro cua nguoi doc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "yeu-van-hoc-nga.md": {
+      "before": "e02c4c071ade0d49163e172664b8aea50a6aef922d6356494dac2f3efe6bdd2e",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: rosamund bartlett, anton chekhov, anna karenina.",
+      "reason": "Phân loại theo chủ đề bài Đọc văn học Nga nên bắt đầu từ đâu?",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-002223"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "6161cc7281719c2cf81cace0755894d1b02e0940f436a2cdcaa9bcaf39799411",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - rosamund bartlett\r\n",
+            "  - anton chekhov\r\n",
+            "  - anna karenina\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-1990.md": {
+      "before": "f9affdd0da16dd88025e7ef962aacfa7d7de32686dc05da3c2b8f935810414b0",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: di tim hien tai, tho ca mexico.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 1990 của Octavio Paz",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a6b8d2ba593eefb6a8dfd7b1c30a4dd295a4fa90a183afdb50f5d84c69a04d01",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - di tim hien tai\r\n",
+            "  - tho ca mexico\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-1991.md": {
+      "before": "6c11751be1744e4be1f79158b2518dfd31da69e5a5ef7a732006f1a525f030ab",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: viet va ton tai, van hoc nam phi.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 1991 của Nadine Gordimer",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "96eb3beb5a237c831d90cb165e61e2ca75a78234ec152d6268e63ad0d6f1530b",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - viet va ton tai\r\n",
+            "  - van hoc nam phi\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-1992.md": {
+      "before": "069b7af8ea51543faebb1546f611eb67287b881a71d69ad56b1c9df8cb5016e4",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: quan dao antilles, van hoc caribe.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 1992 của Derek Walcott",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "9c17bbdf6a09fa8738d7cdfb55a67291b5e696a74ae738d8d9efb90fae031ed5",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - quan dao antilles\r\n",
+            "  - van hoc caribe\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-1993.md": {
+      "before": "c67400e61ed84bee98acdbef38e6ef23c357058b6440b6836569e7bf6ff1c39a",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: quyen nang ngon ngu, van hoc my.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 1993 của Toni Morrison",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "8fcdaa1331a38c9742b9d574e18b7c58bcbb3c32dec138abe1c9bef2bda1730e",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - quyen nang ngon ngu\r\n",
+            "  - van hoc my\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-1994.md": {
+      "before": "dd9b3805100f47b28a15248d4a131757286810a0f084c051de0b0cc38d03428b",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nhat ban sau chien tranh.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 1994 của Kenzaburo Oe",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "895846a07849fc6778c2ab2c761b26905cc3412e2afe9be6afa64a691bcb5999",
+      "delta": [
+        [
+          18,
+          0,
+          [
+            "  - nhat ban sau chien tranh\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-1995.md": {
+      "before": "e54e79c2d461d57497600f45bb51c24ba68b2d399a1ed18a7f0b00c2fac04eba",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: tin nhiem tho ca, tho ireland.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 1995 của Seamus Heaney",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "736de5ee9ff25958404f440fd10cb9a3d14f0277469536ffcf52ab5f838ac8c9",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - tin nhiem tho ca\r\n",
+            "  - tho ireland\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-1996.md": {
+      "before": "dd8b8e2105dc97f422ea69459df9d19ca3e3956abf0edc22ca3b9cc89a94d17d",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nha tho va the gioi, tho ba lan.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 1996 của Wisława Szymborska",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "7ffc11f41075d157db8f846da66c5ad6cf5321bd6d8d405fd9d4812db9c56845",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - nha tho va the gioi\r\n",
+            "  - tho ba lan\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-1997.md": {
+      "before": "b3c86c22208dab0db0d654304ef7dd073360bee851b5ca2afce2aebfc8ce1b48",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: san khau y, hai kich.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 1997 của Dario Fo",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "15666e54ea10fd4d0dcc0af222b98fdd5ce8569e62709c32eb414ca420d7d329",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - san khau y\r\n",
+            "  - hai kich\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-1998.md": {
+      "before": "63a322aeefe73ff310eb43d8fb727a13a2e43007016e4bc1bbe5e7024fe6e4f4",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nhan vat tieu thuyet, van hoc bo dao nha.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 1998 của José Saramago",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "9d8d47022d1e9a6a63124fc0acfe05f251c95190ae945413d12a0e6dfd98be79",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - nhan vat tieu thuyet\r\n",
+            "  - van hoc bo dao nha\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-1999.md": {
+      "before": "7928ba275e57566d78f534227b61fa58767c4cdc95a8411093a4bfe8e0d5399f",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: van hoc duc, truyen dang nhieu ky.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 1999 của Günter Grass",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "6f998df32180439b5f5b60a9eea17a17972dfd5b1c4cc32feb63933485c80520",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - van hoc duc\r\n",
+            "  - truyen dang nhieu ky\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-2000.md": {
+      "before": "6b6519580a20c80768bae848f95c2cbe0bb7a32a60ec90effd4cd67413d83ad2",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: linh son, tu do sang tac.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 2000 của Cao Hành Kiện",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "5673ee97569912dfa3ffe38607f8f12aaca27c7ef5a850edaa4b93cb9bd226a7",
+      "delta": [
+        [
+          18,
+          0,
+          [
+            "  - linh son\r\n",
+            "  - tu do sang tac\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-2001.md": {
+      "before": "c9239b7d77ad7da1b7053789117c2d7abd69c3f25d9fe7cb3ae3512a3a37d4cb",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: hai the gioi, van hoc trinidad.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 2001 của V. S. Naipaul",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "1f6ff51178388848f13dd261b186710a341455be10961d521c64aa2f4e485236",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - hai the gioi\r\n",
+            "  - van hoc trinidad\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-2002.md": {
+      "before": "f00554d73be8a7629487e4e1c734cbfa434f874d8d022d5af4a1f409022bd187",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: khong so phan, van hoc hungary.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 2002 của Imre Kertész",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "0cadaceff0d3149807d60a7c04a33eadb351aa2709d5630d3844967f6c82a70f",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - khong so phan\r\n",
+            "  - van hoc hungary\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-2003.md": {
+      "before": "7299afee8eee12ef3256ce3f9a2bec2b9ee56137f89d8043fb814d6663579cd7",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: robinson crusoe, van hoc nam phi.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 2003 của J. M. Coetzee",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "4659f154a3defe4d150e5a111da6046c430ebbb78078ea9ca8f9cf2eceadbb6a",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - robinson crusoe\r\n",
+            "  - van hoc nam phi\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-2004.md": {
+      "before": "b2b48eb170775c9efc0c977d7b81681de0cd962bad8a9e9948a900bb5a71a4e7",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: van hoc ao, ngon ngu van chuong.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 2004 của Elfriede Jelinek",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "63b523a40c9f3f4ca6194dc0ad759573d625771181fdd98f81b6176266dcb81e",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - van hoc ao\r\n",
+            "  - ngon ngu van chuong\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-2005.md": {
+      "before": "51535857f346beda18471ca40d0681dd01e39db1f152d5b1c440836d39ffddc0",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: nghe thuat su that va chinh tri, kich anh.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 2005 của Harold Pinter",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "9c30585aa122cde8b2959fa4fcabed92b772ec9cc5e39053289ae7e670b38771",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - nghe thuat su that va chinh tri\r\n",
+            "  - kich anh\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-2006.md": {
+      "before": "2d605383a1cfe7d9530fd773dba44a7fbaf4e07842337ad580662c45511b2f7b",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: chiec va li cua cha toi, van hoc tho nhi ky.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 2006 của Orhan Pamuk",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "438ec34999a35de6d312a6e308c0b5e96c921f25f3e4f74c4333c34916467db2",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - chiec va li cua cha toi\r\n",
+            "  - van hoc tho nhi ky\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-2007.md": {
+      "before": "66b5c12388114b31756df79519395267a91777bd7ad47f6874462c0047644e93",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: van hoa doc, giao duc o zimbabwe.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 2007 của Doris Lessing",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a9120cb6384a8eb38c08589a6c5be2d84e888cf2b31478b7f267e98c6e27eb67",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - van hoa doc\r\n",
+            "  - giao duc o zimbabwe\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-2008.md": {
+      "before": "f73d288973d6cf56e5bed1cb1ed10580320a167156af3ee3fbebaccf06b2bfc9",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: trong khu rung cua nhung nghich ly, van hoc phap.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 2008 của J. M. G. Le Clézio",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "784c33b1d8784448447e11db354fcfd5860eccf45bf6dff3b486b1f017fdf3fd",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - trong khu rung cua nhung nghich ly\r\n",
+            "  - van hoc phap\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-2009.md": {
+      "before": "441a2f926ae4c2e462ead3b9c15921112aa7d16a52dcf5c4a61cb91825546681",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: chiec khan tay, van hoc duc.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 2009 của Herta Müller",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "e8f03da66114b223c76bad666c4f050e1755054b83c64529dbd39838f564daf6",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - chiec khan tay\r\n",
+            "  - van hoc duc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc-2025.md": {
+      "before": "d7997d349543e92140a6cc3f11a323c359eb082f4c155de756a28698f2925443",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: van hoc hungary, pham gia con nguoi.",
+      "reason": "Phân loại theo chủ đề bài Diễn từ Nobel Văn học 2025 của László Krasznahorkai",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "0c89440403b65c69327e8ff986a91f873b44d0650ba21e475e3a1f75cf44572e",
+      "delta": [
+        [
+          17,
+          0,
+          [
+            "  - van hoc hungary\r\n",
+            "  - pham gia con nguoi\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "dien-tu-van-hoc.md": {
+      "before": "ff545a31dddc900513c318a41f260a01a965387ae61512906fe02adf3f1b03d4",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: giai nobel van hoc, tuyen tap dien tu.",
+      "reason": "Phân loại theo chủ đề bài 20 diễn từ Nobel Văn học từ 1990 đến 2009",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-003020"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f4fb34f2f3ba5c672987394647636def04d2500b2f37eba0a3278fea3463562b",
+      "delta": [
+        [
+          52,
+          0,
+          [
+            "  - giai nobel van hoc\r\n",
+            "  - tuyen tap dien tu\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "bieu-cam.md": {
+      "before": "00a8e9590a4a4f2133c96a412e9ce68150e4da2f1b10d086962aa60fb76e54cd",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: bieu cam truc tiep, bieu cam gian tiep.",
+      "reason": "Phân loại theo chủ đề bài Văn biểu cảm và hai cách biểu đạt cảm xúc",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "854eb78507ee0263e6b393f36b6eaf12da384c590c358ce10e763c42573bd649",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - bieu cam truc tiep\r\n",
+            "  - bieu cam gian tiep\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "cach-viet-tieu-thuyet.md": {
+      "before": "d9959bcc2c11523a03e52ddc0fc08bc9459cfa13f263f7d964a61d92a9200a8f",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: cau truc ba hoi, hanh trinh anh hung.",
+      "reason": "Phân loại theo chủ đề bài Cách viết tiểu thuyết và xây dựng cốt truyện",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "178433df1070c3669a2d74ae5eb87eaf4798c8ebd628db94e6e0154c827d874c",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - cau truc ba hoi\r\n",
+            "  - hanh trinh anh hung\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "cai-thien-viet-lach.md": {
+      "before": "57b42cadd12e6d32480605947d0aaa16654a14026490f286d7f0bd0092b78674",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: cai thien ky nang viet, tu bien tap, luyen viet.",
+      "reason": "Phân loại theo chủ đề bài 3 bước cải thiện kỹ năng viết",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "edd717e56227f906de7d4bc375c734c40321cd8bb1dd647f315d8a46081c583a",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - cai thien ky nang viet\r\n",
+            "  - tu bien tap\r\n",
+            "  - luyen viet\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "cam-nang-viet-sach.md": {
+      "before": "b9c2b86c0b7cdb3f86333dc6bfb5adfa3fdc4c018a887897eda6294ece04ca5c",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: de cuong sach, xuat ban sach dau tay.",
+      "reason": "Phân loại theo chủ đề bài Cách viết sách và xuất bản sách đầu tay",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "86d8a2897a74296f5043b4397b3d1e27675a0ecea46d24b714d4e3d0923c0b2c",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - de cuong sach\r\n",
+            "  - xuat ban sach dau tay\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "cau-truc-doan-van.md": {
+      "before": "b14e235883e5683b2c41a3b3f01c4644c36f83d69d02f8f290a2a94309148130",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: cau chu de, doan van dien dich, doan van quy nap.",
+      "reason": "Phân loại theo chủ đề bài Cấu trúc đoạn văn và cách viết câu chủ đề",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ec0d0d1495a24ffa008dc0a9022f78c4afc2cf2caa539547528b378cdab4944b",
+      "delta": [
+        [
+          16,
+          0,
+          [
+            "  - cau chu de\r\n",
+            "  - doan van dien dich\r\n",
+            "  - doan van quy nap\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "gui-ban-thao-sach.md": {
+      "before": "504344677ca1b9302eb598760a3c9231aaa120f092b4cfa39ee2bcd8cba4f2cd",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: thu gui nha xuat ban, tom tat ban thao.",
+      "reason": "Phân loại theo chủ đề bài Cách gửi bản thảo cho nhà xuất bản",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "32e4cd1a439b5c58824bb04695e8f9b1516f15c1ecd05ccd514241433104da4e",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - thu gui nha xuat ban\r\n",
+            "  - tom tat ban thao\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ho-tro-viet-lach.md": {
+      "before": "84ada76f29db938b8bb4d0c943cd1747153d2ac0090661eea6c1703a09258215",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ai ho tro viet lach, kiem chung thong tin, sua ban thao.",
+      "reason": "Phân loại theo chủ đề bài Dùng AI hỗ trợ viết lách và sửa bản thảo",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "c3c544bef60cd040dce3d85b1b7a1e1bf529edd340205d21776bfc00bce25876",
+      "delta": [
+        [
+          11,
+          0,
+          [
+            "  - ai ho tro viet lach\r\n",
+            "  - kiem chung thong tin\r\n",
+            "  - sua ban thao\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "huong-dan-tan-van.md": {
+      "before": "2eeffc7accdd8926c55cc71d1f00f7768ae53a996ea530cc26adebb0d90fa8d3",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: cach viet tan van, tuy but, giong ke.",
+      "reason": "Phân loại theo chủ đề bài Tản văn là gì và cách viết tản văn hay",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "1ed3533bc660e70dd3a2fc220aa89fc7740af18e8b4e54bc2408d3d8e284dc1d",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - cach viet tan van\r\n",
+            "  - tuy but\r\n",
+            "  - giong ke\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ky-luat-viet-lach.md": {
+      "before": "2ffbaca53da4af5bcdc419352807102cf54e70c9b14a85d8e45b07dd568b77bc",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: thoi quen viet lach, lich viet, hoan thanh ban thao.",
+      "reason": "Phân loại theo chủ đề bài Thói quen viết lách để hoàn thành bản thảo",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "8cb4ef15dc50abe32eff087f35b6af7efbc1f008e14ef6e2e8494721ac11e784",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - thoi quen viet lach\r\n",
+            "  - lich viet\r\n",
+            "  - hoan thanh ban thao\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ky-nang-bien-tap.md": {
+      "before": "f94cf239a2df1e268e48f6464c115154a3dc653c98a4f340d9a2f8e3ac9decce",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: tu bien tap, sua ban thao, nhip cau.",
+      "reason": "Phân loại theo chủ đề bài Kỹ năng biên tập và cách sửa bản thảo",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "3ef75ec429d784caa9c464db84952152ec02215f7598f55060c970c437d867dd",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - tu bien tap\r\n",
+            "  - sua ban thao\r\n",
+            "  - nhip cau\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ky-nang-ke-chuyen.md": {
+      "before": "1401eb73a9a73b1d9f509081af6a2d3f6e2e18d82389f7809160878cd61f564c",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: xung dot trong truyen, dong co nhan vat.",
+      "reason": "Phân loại theo chủ đề bài Kỹ năng kể chuyện qua nhân vật và xung đột",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "e5bcb83c7810aaf7ad90f7f024b6bc771476908036de48a8b02aad841ce51dd5",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - xung dot trong truyen\r\n",
+            "  - dong co nhan vat\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ky-nang-nghien-cuu.md": {
+      "before": "869b028c9898f510af5320bd57698ae635adec9560c894b0e06a4f38a90ddcf6",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: kiem chung nguon tin, tim kiem tai lieu.",
+      "reason": "Phân loại theo chủ đề bài Kỹ năng nghiên cứu và kiểm chứng tài liệu",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2ce8138d511085b6ac8cfab7c74f1f9daa18c20154d75b04d606947468a1f549",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - kiem chung nguon tin\r\n",
+            "  - tim kiem tai lieu\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ky-nang-viet-tieu-de.md": {
+      "before": "97ec05bdfe2f9f81a02e23833c3bcfb15516f54bae0e6d9661b821786fc0665b",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: dat tieu de bai viet, tieu de seo, tieu de giat gan.",
+      "reason": "Phân loại theo chủ đề bài 3 công thức viết tiêu đề hay và ví dụ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "12f66c41b963fd66b3ad783921e2586703fec241d1c0fadbcde641f456e298b6",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - dat tieu de bai viet\r\n",
+            "  - tieu de seo\r\n",
+            "  - tieu de giat gan\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "mieu-ta.md": {
+      "before": "c9dcf5c87b9fca029b997ad2a39c4e547640b1962de1d376bfb0ea92b7a77c0c",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ta nguoi, ta canh, diem quan sat.",
+      "reason": "Phân loại theo chủ đề bài Văn miêu tả và cách tả người, tả cảnh",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "46c0ad3cee710b69b2fc98bbbe9b56681c087b33d10702c5985eb1054a2d4de1",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - ta nguoi\r\n",
+            "  - ta canh\r\n",
+            "  - diem quan sat\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "mo-bai-cuon-hut.md": {
+      "before": "94462415760e010730cce924cb8337392057f2ae8702b9ba8376669ff630016a",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: cach viet mo bai, cach viet ket bai, mo bai truc tiep.",
+      "reason": "Phân loại theo chủ đề bài Cách viết mở bài và kết bài qua ví dụ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "87ce0361c55e66b8227fd8920036f881f97f7fa19e46b6c302e2c9433df93421",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - cach viet mo bai\r\n",
+            "  - cach viet ket bai\r\n",
+            "  - mo bai truc tiep\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nghi-luan.md": {
+      "before": "cb164719280dc2ff9c36f1e50a02d3e2bd7e3e3c10061a739aadb94a49be5da4",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: luan diem, li le va dan chung.",
+      "reason": "Phân loại theo chủ đề bài Văn nghị luận là gì? Luận điểm và dẫn chứng",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "bdfd69d78ddbbc19a2a9628c685420792c639e38b9cf783d84a2feabfa773d8e",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - luan diem\r\n",
+            "  - li le va dan chung\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ngon-ngu-bao-chi.md": {
+      "before": "713a742e1fde023b24fc7a8099937e51318b203fc78dfbfe01ffd08a032aa8f6",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: viet ban tin, phong su.",
+      "reason": "Phân loại theo chủ đề bài Phong cách ngôn ngữ báo chí và ví dụ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "829093e7b59799eeb6ad493dc3ad855b1a28a9d3b3e21985a38c3fec0959f398",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - viet ban tin\r\n",
+            "  - phong su\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ngon-ngu-chinh-luan.md": {
+      "before": "cf7f82824d5fbdf9f06d267946605510a832baf23926745e5cea2e6de0a28e47",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: van ban chinh luan, loi keu goi.",
+      "reason": "Phân loại theo chủ đề bài Phong cách ngôn ngữ chính luận và ví dụ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "386acda7ed9e0efd6f9592a2166fef99db6949e540e9d10380f9a252dc5c804b",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - van ban chinh luan\r\n",
+            "  - loi keu goi\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ngon-ngu-hanh-chinh.md": {
+      "before": "18a9c8ab6888f9396ae896f4cb6132e8671ddf72292b32c87bf1bf72c9fbfdf0",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: van ban hanh chinh, cach viet thong bao.",
+      "reason": "Phân loại theo chủ đề bài Phong cách ngôn ngữ hành chính và ví dụ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "72079d33fff01c6a2cb22891c4cda692ed068cbb8fd98d4b4a71bf396e9a6ab4",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - van ban hanh chinh\r\n",
+            "  - cach viet thong bao\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ngon-ngu-khoa-hoc.md": {
+      "before": "728017c5da870ad6d6ffe1af4d388784f3093ec0be106417e4151a3053bc632a",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: thuat ngu khoa hoc, van ban khoa hoc.",
+      "reason": "Phân loại theo chủ đề bài Phong cách ngôn ngữ khoa học qua ví dụ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a4bc6d0331b513a279833c6d0a638a5f24f652c739809d4a4d2fc071e21c9eb6",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - thuat ngu khoa hoc\r\n",
+            "  - van ban khoa hoc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ngon-ngu-nghe-thuat.md": {
+      "before": "dbd523420441716129cd81de7111d7391a78db8cd8bcfda151c20bb6daedbe5d",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: tinh hinh tuong, tinh truyen cam.",
+      "reason": "Phân loại theo chủ đề bài Phong cách ngôn ngữ nghệ thuật và ví dụ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d0d7da4dced4e4fadf18e10d93356dfb3cb4614a43f2b9b19fbeb245f29844e0",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - tinh hinh tuong\r\n",
+            "  - tinh truyen cam\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ngon-ngu-sinh-hoat.md": {
+      "before": "6cbf0baeb1188825c51ad03c55d241f2c6d350fb3a61fc62326bf76d34abc7df",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ngon ngu hoi thoai, hoan canh giao tiep.",
+      "reason": "Phân loại theo chủ đề bài Phong cách ngôn ngữ sinh hoạt qua ví dụ",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a00c4477d1f8e4a2b0cd230b285454c31af1ea0525c4770bc7f4ca12ce1db74d",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - ngon ngu hoi thoai\r\n",
+            "  - hoan canh giao tiep\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "qua-trinh-sang-tac.md": {
+      "before": "d931387ce8d15bbb42e2091c1bda4fa1e4a230dd3585a56bd951fb32dcfe282f",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: sang tac van hoc, hu cau van hoc, ngoi ke.",
+      "reason": "Phân loại theo chủ đề bài Nghề nhà văn và quá trình sáng tác văn học",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "cd04e0de03bef06741770a8bb4e85cd3a65afd9221c6a5339247b7698c8c2532",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - sang tac van hoc\r\n",
+            "  - hu cau van hoc\r\n",
+            "  - ngoi ke\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "trao-doi-von-tu.md": {
+      "before": "5e0c62d8a2cbcadb72c544f74d2eb6e2646e03afa229cc95c8a5d59e3e173052",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: tu gan nghia, sac thai nghia.",
+      "reason": "Phân loại theo chủ đề bài Cách trau dồi vốn từ tiếng Việt qua ngữ cảnh",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "51945a5f879a366cc66a54adc3b7c5e1406d4773439100081f4e7117887f3671",
+      "delta": [
+        [
+          16,
+          0,
+          [
+            "  - tu gan nghia\r\n",
+            "  - sac thai nghia\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tu-duy-viet-van.md": {
+      "before": "52eef8c9d8d1a8acd141d86f240486bdaed2acb163dc0b615a281808265299fb",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: cach lap dan y, so do tu duy, mo hinh 5w1h.",
+      "reason": "Phân loại theo chủ đề bài Cách lập dàn ý bài viết với 3 mô hình tư duy",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "0cb041681f4f336e4684ee39bdbecc5bfee76e63f207fb103c94d4767ea0bf77",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - cach lap dan y\r\n",
+            "  - so do tu duy\r\n",
+            "  - mo hinh 5w1h\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tu-su.md": {
+      "before": "2b2d4b3a873e687fa55bcfe104700f6ba4420980c4e2a8f211df68674fa28bc6",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ngoi ke, nguoi ke chuyen, mach ke.",
+      "reason": "Phân loại theo chủ đề bài Tự sự là gì và cách chọn ngôi kể",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "bf853e8e56eaf25800847abaf14ff6d533447d13923cbc2864bbf829ababdaa8",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - ngoi ke\r\n",
+            "  - nguoi ke chuyen\r\n",
+            "  - mach ke\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ty-le-vang-dan-trang.md": {
+      "before": "75aa04460a2fb7b93902ba37d7a749d6fa89fdeaa0180ba84c46beda6f34833d",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: khung chu, le sach, phep dung van de graaf.",
+      "reason": "Phân loại theo chủ đề bài Tỷ lệ vàng trong dàn trang sách và chia lề",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f4fabc5845332b7e8c949b3d1a35248894bbc3f233c8dd3b5f524e3fc7bfc7e8",
+      "delta": [
+        [
+          16,
+          0,
+          [
+            "  - khung chu\r\n",
+            "  - le sach\r\n",
+            "  - phep dung van de graaf\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "viet-sach-kiem-tien.md": {
+      "before": "840e9bd7bad0406de041e52b52c3b9862bc1d02a3ce98a47c6802279dc4b087e",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: cach tinh nhuan but, hop dong xuat ban.",
+      "reason": "Phân loại theo chủ đề bài Viết sách kiếm tiền và cách tính nhuận bút",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "687b3aad97748d4318fe92312eacab3b92ea1646533824ce4a432358a290130f",
+      "delta": [
+        [
+          14,
+          0,
+          [
+            "  - cach tinh nhuan but\r\n",
+            "  - hop dong xuat ban\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "xay-dung-nhan-vat.md": {
+      "before": "4267e7dbdd7e059a05dcbbcf18b55ce1a8b7477190a91117c8fa8d45605677b5",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: dong co nhan vat, xung dot noi tam.",
+      "reason": "Phân loại theo chủ đề bài Cách xây dựng nhân vật trong tiểu thuyết",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-061401"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f1c8139a508aec4bc614c9feb704d5a3254a8b1f0d64c9e414392974e13f8da3",
+      "delta": [
+        [
+          13,
+          0,
+          [
+            "  - dong co nhan vat\r\n",
+            "  - xung dot noi tam\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "du-lich-hue.md": {
+      "before": "5d22dd74ee8bf178a37290a8e667ba98434fd0547a95ef5f39f88d3eac3a9619",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: am thuc hue, dia diem tham quan hue.",
+      "reason": "Phân loại theo chủ đề bài Khám phá Huế qua nhịp sống người địa phương",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "0e3990983601f83fe6d547fcf727f8556fca2d30bfb698a6dc911de460bd81e2",
+      "delta": [
+        [
+          15,
+          0,
+          [
+            "  - am thuc hue\r\n",
+            "  - dia diem tham quan hue\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "ke-truyen-ngu-ngon.md": {
+      "before": "e94ecc0e73fd783cd11c97a8928de1e77d1e66a998ebc4eb82a2981e5aab1145",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: y nghia truyen ngu ngon, hinh tuong loai vat.",
+      "reason": "Phân loại theo chủ đề bài Truyện ngụ ngôn phản ánh gì về con người?",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a748ad530e19fee7f3bd9d39e11f791666977290e6828b19c1ec4656f9e86b0d",
+      "delta": [
+        [
+          9,
+          0,
+          [
+            "  - y nghia truyen ngu ngon\r\n",
+            "  - hinh tuong loai vat\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nhat-ky-ifhue-2016.md": {
+      "before": "b4c0c044b95b0019b8aa69d9c24c437ce1c0b4a0d06504a65ed1c78d0288dfda",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: dien dan tuoi tre kien tao 2016, hoi cho asean, tranh bien.",
+      "reason": "Phân loại theo chủ đề bài Nhật ký Diễn đàn Tuổi trẻ Kiến tạo 2016",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d28dfa91f069e2a3841855ff05d56d35bd1cf9d7d278ca9d15a7b53082af37ab",
+      "delta": [
+        [
+          18,
+          0,
+          [
+            "  - dien dan tuoi tre kien tao 2016\r\n",
+            "  - hoi cho asean\r\n",
+            "  - tranh bien\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "nhat-ky-linh-hon.md": {
+      "before": "2952f9cbfc29741269266c79da1522f4804541f2aa7b2f151d06596a2d0b3520",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: truyen dau thai, the gioi ben kia.",
+      "reason": "Phân loại theo chủ đề bài Nhật ký linh hồn của một hồn ma chờ đầu thai",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "3d65983f367cf653cd5bd82b0efc886b152ef3ff26d9cdc4ab1976ce874eafcf",
+      "delta": [
+        [
+          12,
+          0,
+          [
+            "  - truyen dau thai\r\n",
+            "  - the gioi ben kia\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tuyen-tap-van-2018.md": {
+      "before": "a99f1af85b01d9d150cafdec02d4fcf87d8b911b24a6dff7023af03db2a8909a",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ghi chep ha noi, truong thanh sau dai hoc.",
+      "reason": "Phân loại theo chủ đề bài Tuyển tập viết văn 2018 của nhavantuonglai",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "06dfb0db3d034c05b90a34c24896d07786965416be93cadb111f28ed6fab5ecf",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "  - ghi chep ha noi\r\n",
+            "  - truong thanh sau dai hoc\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tuyen-tap-van-2019.md": {
+      "before": "e3b3e8643a64de68ff0d2e5efe53758c59035067cb2d95fee38c9539bec8f350",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: roi da nang, noi nho hue.",
+      "reason": "Phân loại theo chủ đề bài Tuyển tập viết văn 2019 của nhavantuonglai",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f8806b42dc21c5e82889ab8c0f452ab82e06a9c3bbe5c53241d2d01c88a0f6da",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "  - roi da nang\r\n",
+            "  - noi nho hue\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tuyen-tap-van-2020.md": {
+      "before": "0ff4160bcc100530dfaaf326f34354360c6516c532e5c5c9dfc547c8b9501028",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ghi chep da lat, mua xuan o hue.",
+      "reason": "Phân loại theo chủ đề bài Tuyển tập viết văn 2020 của nhavantuonglai",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "7367fd24a84626536b0d753977b74f3c4fad09a7dc145e36b5d3254947766f77",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "  - ghi chep da lat\r\n",
+            "  - mua xuan o hue\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tuyen-tap-van-2021.md": {
+      "before": "9d3eaec5c57acc4192953a10c966058b73fded0ab8e9119c8d6538034140c51a",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ky uc sai gon, tan van ve mua.",
+      "reason": "Phân loại theo chủ đề bài Tuyển tập viết văn 2021 của nhavantuonglai",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f0b3faaa65f77804e790c6fb9db86f3176649c58e867b53fd6b4abd2f00259b5",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "  - ky uc sai gon\r\n",
+            "  - tan van ve mua\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tuyen-tap-van-2022.md": {
+      "before": "c4a4c98e787d9d7f3edd4ff4b46e49a222b25a0d37478457f470e849b5c7c332",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: khoang cach the he, tan van mua dong.",
+      "reason": "Phân loại theo chủ đề bài Tuyển tập viết văn 2022 của nhavantuonglai",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "922329d4b2eb12e39873915c14a81f832dd747c287039c16212077da2561fbf9",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "  - khoang cach the he\r\n",
+            "  - tan van mua dong\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tuyen-tap-van-2023.md": {
+      "before": "55e9b6a44da7fa071ce8eeae326c2db056d8d253a22ba525529129d791f688c7",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ky uc ve ong noi, nhiep anh.",
+      "reason": "Phân loại theo chủ đề bài Tuyển tập viết văn 2023 của nhavantuonglai",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "915f04052a3dbcb66073126b2b8c07fe1e4e9670e18b3fd19b6cee4e966fb1c2",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "  - ky uc ve ong noi\r\n",
+            "  - nhiep anh\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tuyen-tap-van-2024.md": {
+      "before": "10da51e56876e9d77cc396d6c0f01754993af50041e8cb355611eac868bb71d4",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: ky uc gia dinh, chuyen van phong.",
+      "reason": "Phân loại theo chủ đề bài Tuyển tập viết văn 2024 của nhavantuonglai",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "87f17ff7ce99e69ba3b975f8472e606245986087a8b027a10fd8ced1c413b7fb",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "  - ky uc gia dinh\r\n",
+            "  - chuyen van phong\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tuyen-tap-van-2025.md": {
+      "before": "64f18bd4815f5c51560a7cb6bc1334440b2ede2f04820e35ad270bb968ac5e97",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: mua dong o hue, ky uc ban be.",
+      "reason": "Phân loại theo chủ đề bài Tuyển tập viết văn 2025 của nhavantuonglai",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "4318d6f4624dfdf5b8d21d7e7febc8a59a68e7d6ee03168c820d8a7a0b5f606b",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "  - mua dong o hue\r\n",
+            "  - ky uc ban be\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    },
+    "tuyen-tap-van-2026.md": {
+      "before": "07780cd00f1c033f35c980617d2257f53155c6a5fc303bdf13e7de38d845a3c4",
+      "state": "qa-required",
+      "summary": "Bổ sung tags: meo hoang sai gon, tro ve da nang.",
+      "reason": "Phân loại theo chủ đề bài Tuyển tập viết văn 2026 của nhavantuonglai",
+      "checks": [
+        "SHA-256 bản sao khớp. Chỉ chèn dòng thẻ, giữ nguyên nội dung và thứ tự thẻ cũ. Không gán lượng tìm kiếm cho nhãn chủ đề.",
+        "Căn cứ chủ đề bài và dữ liệu Planner cùng ngày trong phiên 20261230-062359"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2d489fdde8b3b0491c29b26df80e02980fa443eb02ace6e1b2b52a5405b1cd45",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "  - meo hoang sai gon\r\n",
+            "  - tro ve da nang\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T07:02:40.645215+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "Nhóm A – Bổ sung từ khóa trong tags cho 116 bài theo v1.3.9",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-30T07:02:40.645215+07:00"
+}

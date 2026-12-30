@@ -1,0 +1,111 @@
+{
+  "session_id": "20261230-070259",
+  "started": "2026-12-30T07:02:59.202541+07:00",
+  "version": "1.3.9",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "am-thanh-bien-mat.md": {
+      "before": "411341eb6f522bd0b1aacdbba39007006d77005e0078abb08451d649218f019f",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ban-sac-tan-phai.md": {
+      "before": "8cb18cd9588a730529f956338516d31b450406cc403a256a113941e85f239846",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "bua-com-vang-nguoi.md": {
+      "before": "4a316133ff12bdb0deb3d16fcac62bb23e238b140067a3073307033d0300974d",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "cau-truc-gia-dinh.md": {
+      "before": "88a4db5ec09bf773a0fff5dc96088cfdadaba36d88b10798f8ece08ed4a9a8f0",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "dam-ma-voi-vang.md": {
+      "before": "b8905524c92066354309821f47dbc361ffc7b344f303965b86af5aed08e4514f",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "di-cu-van-hoa.md": {
+      "before": "d8bdf986345e4c512e89ad34b3dd86032289a7e71eb52ee4cdfa60fc7279d3a2",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "doi-thoai-the-he.md": {
+      "before": "554a780e891e7a1ce686055cc67689cdd20a20d377c883bd1df516c24a6a6ee8",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "dong-hoa-ban-sac.md": {
+      "before": "de158791fb3b31ee8f030ff89d79a14125d88a70fc423d739cd05d2d9d0f2402",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ky-uc-cong-dong.md": {
+      "before": "47cada145b812f86434cc040b7d8eb4d272023e84f71c6bce33ea7ef173be07f",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ky-uc-lang-quen.md": {
+      "before": "062ee869a49405341f56a62031ca30bbfa5a203cc555d196e397811e15d4d1ab",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ky-uc-tap-the.md": {
+      "before": "af0da023f52292464ad6551672032d1a3c47c2e318351a932eddb23fbc7aecb7",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nghi-le-cong-dong.md": {
+      "before": "82c18184d439dc3f3acb2d5e6e960eb0495adbd045a770d1fa87b5d3b9783503",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ngon-ngu-mai-mot.md": {
+      "before": "7963072f8bcaed6922956912367498413a1fbd1b33bdc497f56a0036c637629e",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nguoi-di-xe-dap.md": {
+      "before": "f30136f2af63f7719de46cb180076dca80f76429e15cb0297d7845c2e4f040fb",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nguoi-gia-tram-lang.md": {
+      "before": "0b3d6522e324c1f7fd415bda008fbe5b3438a1bb975dfe0132345f0b7efdfcc2",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nguoi-tre-khong-que.md": {
+      "before": "53f439a700453ba32fc9d69ffdca6bb29abdc1b75ee4589d83215a7992de91e2",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "rung-thieng-on-ao.md": {
+      "before": "48aee8fd391b1c063925664cad6dd4532e6d81c876bd4e1cb7dfb542f84e7df9",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "tai-thiet-ban-sac.md": {
+      "before": "0a13fabe199f79c2db41b67029c3406e27cad57871e84a800b2927b27ae3a557",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "tieu-chuan-hinh-the.md": {
+      "before": "4d7523ac692f69f8db806fb08c0b3b03d94fa368bb0d911353da8d07f3702407",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoa-di-san.md": {
+      "before": "cadb01bbc2d6e350b39d06744f527e25210d659f2c17f55c93ba666be53f8504",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    }
+  },
+  "kind": "edit",
+  "task": "G07 – Biên tập 20 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF",
+  "next": "Hoàn tất biên tập và tự kiểm"
+}

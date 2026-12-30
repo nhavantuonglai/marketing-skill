@@ -255,6 +255,10 @@ python marketing.py check
 
 ## Lịch sử phiên bản
 
+### v1.3.9 – 30/12/2026 – bo-sung-tags
+
+Bổ sung từ khóa vào danh sách tags từng bài, giữ thẻ cũ theo thứ tự tương đối, kiểm tra trùng và ghi căn cứ trong phiên.
+
 ### v1.3.8 – 30/12/2026 – lexical-hyphens
 
 Chuyển dấu nối nội từ sang cảnh báo đối chiếu chính tả. Vẫn báo lỗi dấu gạch ngang ASCII dùng trong văn xuôi.
