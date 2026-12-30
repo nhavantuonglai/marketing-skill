@@ -7,7 +7,7 @@
     "bai-toan-learning-with-errors.md": {
       "before": "1d63518a9952cc916c14dea43923374f26e552170aa6beff6569062d9aa26534",
       "state": "editing",
-      "summary": "Đặt ký hiệu vành trong mã nội dòng và phân biệt tên bài toán, phương án dự tuyển và tiêu chuẩn. Tách ký hiệu khỏi văn xuôi trong phần chi phí tính toán và lưu trữ, giới hạn so sánh ở phép toán được biểu diễn. Đối chiếu vai trò của 3 tiêu chuẩn do NIST công bố năm 2024. Làm rõ câu hỏi mở bài và mô tả tìm kiếm. Trong tài liệu về tiêu chuẩn, cần phân biệt tên một bài toán, tên một họ cấu trúc toán học và tên cơ chế đã được chuẩn hóa. Bổ sung tags: thuat ngu mat ma, mat ma hau luong tu, tieu chuan nist.",
+      "summary": "Điều chỉnh cách trình bày phần lịch sử hoặc kiến thức nền, giữ nguyên phạm vi nội dung chuyên biệt. Đặt ký hiệu vành trong mã nội dòng và phân biệt tên bài toán, phương án dự tuyển và tiêu chuẩn. Tách ký hiệu khỏi văn xuôi trong phần chi phí tính toán và lưu trữ, giới hạn so sánh ở phép toán được biểu diễn. Đối chiếu vai trò của 3 tiêu chuẩn do NIST công bố năm 2024. Làm rõ câu hỏi mở bài và mô tả tìm kiếm. Trong tài liệu về tiêu chuẩn, cần phân biệt tên một bài toán, tên một họ cấu trúc toán học và tên cơ chế đã được chuẩn hóa. Bổ sung tags: thuat ngu mat ma, mat ma hau luong tu, tieu chuan nist.",
       "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Phân biệt truy vấn tra cứu với thẻ chủ đề.",
       "checks": [
         "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
@@ -53,7 +53,7 @@
         "https://csrc.nist.gov/pubs/fips/205/final",
         "https://ads.google.com/aw/keywordplanner/home"
       ],
-      "after": "71b94db3fda70b036fc66823721b013f9284eb284357eca8f2c70826f1fd04e2",
+      "after": "46f1b5c90bd379c8abb2351ab71ced4c2644559582acc1216ced551b73283f90",
       "delta": [
         [
           4,
@@ -104,7 +104,7 @@
           119,
           1,
           [
-            "Năm 2010, Vadim Lyubashevsky, Chris Peikert và Oded Regev giới thiệu biến thể Ring – LWE. Thay cho cách biểu diễn bằng vectơ trong `ℤ_qⁿ`, ví dụ dưới đây dùng vành đa thức thương `R = ℤ_q[X]/(Xⁿ + 1)`.\r\n"
+            "Năm 2010, Vadim Lyubashevsky, Chris Peikert và Oded Regev giới thiệu biến thể Ring – LWE. Thay vì biểu diễn dữ liệu dưới dạng vectơ gồm n tọa độ theo môđun q, ví dụ này dùng đa thức có hệ số theo môđun q. Các phép tính trên đa thức được lấy theo môđun X mũ n cộng 1.\r\n"
           ]
         ],
         [
@@ -118,14 +118,14 @@
           129,
           1,
           [
-            "Trong phép nhân đa thức, ký hiệu `O(n log n)` và `O(n²)` mô tả cách số phép tính tăng theo kích thước đầu vào. Khi vành và tham số phù hợp, có thể dùng biến đổi số học NTT để nhân đa thức với độ phức tạp `O(n log n)`, thay cho `O(n²)` của cách nhân trực tiếp.\r\n"
+            "Nếu nhân trực tiếp 2 đa thức có n hệ số, số phép nhân hệ số tăng theo bình phương của n. Khi vành và tham số phù hợp, biến đổi số học NTT cho phép thực hiện phép nhân đa thức với số phép tính tăng theo n nhân với logarit của n.\r\n"
           ]
         ],
         [
           131,
           1,
           [
-            "Về dung lượng lưu trữ, một ma trận vuông cấp n có n² phần tử. Nếu ma trận biểu diễn phép nhân với một đa thức cố định trong vành thương đã chọn, ta có thể lưu n hệ số của đa thức thay vì ghi riêng từng phần tử của ma trận. Mức giảm từ `O(n²)` xuống `O(n)` ở đây chỉ nói về cách lưu phép nhân đó.\r\n"
+            "Một ma trận vuông cấp n có n bình phương phần tử. Nếu ma trận biểu diễn phép nhân với một đa thức cố định trong vành thương đã chọn, ta có thể lưu n hệ số của đa thức thay vì ghi riêng từng phần tử của ma trận. So sánh này chỉ nói về dung lượng lưu trữ của phép nhân đó.\r\n"
           ]
         ],
         [
@@ -220,7 +220,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "ban-thao-voynich.md": {
       "before": "17204498f210a1f600e805a61a291dde1726d211a2dfb447892f48e996a1854f",
@@ -370,7 +370,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "bao-mat-sieu-du-lieu.md": {
       "before": "93b6828da1c4faf26d0de2ee2d040dfe28da77ffdced5a52b58b224eb84b8273",
@@ -672,7 +672,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "co-gioi-bi-mat.md": {
       "before": "9ee70f0ea77d5fcfa2d73e9478982f25a9f47ec31e870210eb2c9e13922bed1e",
@@ -976,7 +976,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "cong-pha-enigma.md": {
       "before": "36f3f9efdc9c968626a033db101a5a48d33488e1e57bff368f3b572c2f94666d",
@@ -1245,7 +1245,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "giao-thuc-crystals-kyber.md": {
       "before": "c9dd854171fbc8e6c151069e9f89c5d14a7a9c0a1e2c5eedb43ef796c7e770aa",
@@ -1489,7 +1489,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "giao-thuc-hkdf.md": {
       "before": "aa1810d7648253f458f1365598388b82e62a299da871bf13119359431f7d8305",
@@ -1838,7 +1838,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "giao-thuc-pqxdh.md": {
       "before": "2d2e85d2d5d153de61da33d6d622f862f29022d898fd9375bea0172824a39233",
@@ -2110,7 +2110,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "giao-thuc-signal-protocol.md": {
       "before": "dee1a5a71da3b5c6ceb84d7f84039ad515a8fd52cbf1d077495d832b74f034e0",
@@ -2209,7 +2209,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "giao-thuc-x3dh.md": {
       "before": "20d0eb3265b06cec30030ab28d38e5369c94ac481a6b0137720d8edb7a950ca0",
@@ -2425,12 +2425,12 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "le-chiffre-indechiffrable.md": {
       "before": "fcc1847df562113fbe0cc118465689baa4610e5973d224b174addb0b60976d5e",
       "state": "editing",
-      "summary": "Làm rõ danh từ trong câu chuyện ở cột nhắn tin. Bỏ từ bị lặp và viết số thứ tự bằng chữ trong phần kể chuyện lịch sử. Sắp lại niên biểu 3 thiết kế của Babbage và vai trò của Ada Lovelace. Làm rõ câu hỏi mở bài và mô tả tìm kiếm. Lời khen dành cho một hệ thống trong thư từ ngoại giao trước hết cho ta biết người đương thời tin tưởng điều gì. Bổ sung tags: lich su mat ma chau au, charles babbage.",
+      "summary": "Điều chỉnh cách trình bày phần lịch sử hoặc kiến thức nền, giữ nguyên phạm vi nội dung chuyên biệt. Làm rõ danh từ trong câu chuyện ở cột nhắn tin. Bỏ từ bị lặp và viết số thứ tự bằng chữ trong phần kể chuyện lịch sử. Sắp lại niên biểu 3 thiết kế của Babbage và vai trò của Ada Lovelace. Làm rõ câu hỏi mở bài và mô tả tìm kiếm. Lời khen dành cho một hệ thống trong thư từ ngoại giao trước hết cho ta biết người đương thời tin tưởng điều gì. Bổ sung tags: lich su mat ma chau au, charles babbage.",
       "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Phân biệt truy vấn tra cứu với thẻ chủ đề.",
       "checks": [
         "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
@@ -2450,23 +2450,23 @@
         "  W L215: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
         "  E L215: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
         "  W L225: kiểm tra thuật ngữ có thông dụng: XIV",
-        "  W L233: kiểm tra thuật ngữ có thông dụng: XIV",
-        "  W L245: kiểm tra thuật ngữ có thông dụng: XIV",
-        "  W L259: kiểm tra thuật ngữ có thông dụng: XIV",
-        "  W L273: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
-        "  W L279: kiểm tra thuật ngữ có thông dụng: XV",
-        "  W L299: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
-        "  W L303: Kiểm tra chữ đầu câu và tên riêng",
-        "  W L347: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
-        "  W L413: kiểm tra thuật ngữ có thông dụng: BUK",
-        "  W L423: Viết số thứ tự bằng chữ",
-        "  W L431: Viết số thứ tự bằng chữ",
-        "  W L433: Viết số thứ tự bằng chữ",
+        "  W L235: kiểm tra thuật ngữ có thông dụng: XIV",
+        "  W L247: kiểm tra thuật ngữ có thông dụng: XIV",
+        "  W L261: kiểm tra thuật ngữ có thông dụng: XIV",
+        "  W L275: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "  W L281: kiểm tra thuật ngữ có thông dụng: XV",
+        "  W L301: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
+        "  W L305: Kiểm tra chữ đầu câu và tên riêng",
+        "  W L351: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "  W L417: kiểm tra thuật ngữ có thông dụng: BUK",
+        "  W L427: Viết số thứ tự bằng chữ",
         "  W L435: Viết số thứ tự bằng chữ",
-        "  W L435: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
-        "  W L441: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
-        "  W L461: Viết số thứ tự bằng chữ",
-        "  W L461: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
+        "  W L437: Viết số thứ tự bằng chữ",
+        "  W L439: Viết số thứ tự bằng chữ",
+        "  W L439: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
+        "  W L445: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
+        "  W L465: Viết số thứ tự bằng chữ",
+        "  W L465: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
         "Bổ sung tags: lich su mat ma chau au, charles babbage."
       ],
       "sources": [
@@ -2474,7 +2474,7 @@
         "https://www.computerhistory.org/babbage/adalovelace/",
         "https://ads.google.com/aw/keywordplanner/home"
       ],
-      "after": "7d3d2632a9923e27607a626b6a3efceba3a4a9472be8422b302468c49ab3ee8c",
+      "after": "bdbc57b5579936b0ca041120dda2ee2aa16bc2e5d7e7d9eccaade852a8c6f586",
       "delta": [
         [
           4,
@@ -2566,7 +2566,9 @@
           223,
           1,
           [
-            "Tư liệu mới được giải mã này đã làm các nhà lịch sử rất phấn khởi, bởi họ đang tập trung vào một lá thư đặc biệt đã trêu ngươi họ bấy lâu. Nó dường như đã giải quyết được một trong những điều bí ẩn nhất của thế kỷ XVII: Đó là bộ mặt thật của Người Đeo Mặt Nạ Sắt.\r\n"
+            "Tư liệu mới được giải mã này đã làm các nhà lịch sử rất phấn khởi, bởi họ đang tập trung vào một lá thư đặc biệt đã trêu ngươi họ bấy lâu. Nó dường như đã giải quyết được một trong những điều bí ẩn nhất của thế kỷ XVII: Đó là bộ mặt thật của Người Đeo Mặt Nạ Sắt.\r\n",
+            "\r\n",
+            "### Những giả thuyết về người đeo mặt nạ sắt\r\n"
           ]
         ],
         [
@@ -2602,6 +2604,14 @@
           1,
           [
             "Mật mã dùng nhiều bảng chữ cái của Vigenère rõ ràng là cách tốt nhất để bảo đảm an toàn cho những thông tin kinh doanh quan trọng. Nó được xem như một mật mã là không thể giải nổi, và được biết đến dưới cái tên _le chiffre indéchiffrable_ – mật mã không thể phá nổi. Các nhà tạo mã rõ ràng là đã, ít nhất là trong lúc này, dẫn trước các nhà giải mã.\r\n"
+          ]
+        ],
+        [
+          341,
+          0,
+          [
+            "### Charles Babbage và ước mơ chế tạo máy tính\r\n",
+            "\r\n"
           ]
         ],
         [
@@ -2759,6 +2769,14 @@
           ]
         ],
         [
+          606,
+          0,
+          [
+            "\r\n",
+            "### Từ truyện của Edgar Allan Poe đến kho báu Beale\r\n"
+          ]
+        ],
+        [
           617,
           1,
           [
@@ -2857,7 +2875,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "lich-su-mat-ma.md": {
       "before": "aaff57f9be6f5f5348def812e5147b001e794ec335d013570e544c86255d9401",
@@ -2984,12 +3002,12 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "ma-khoa-cong-khai.md": {
       "before": "1529f636e83f902ad22d29ff362f153d633bd149d005a1a51ea6cb6a097f5bb2",
       "state": "editing",
-      "summary": "Sửa số thứ tự, khoảng trắng ở bản tin lịch sử và cách hiển thị số mũ trong đoạn giới thiệu trao đổi khóa của Alice và Bob. Sửa ký hiệu 2⁷, phân biệt mã ký tự với mã hóa và sửa phép chia lấy dư trên mặt đồng hồ. Làm rõ câu hỏi mở bài và mô tả tìm kiếm. Trong ví dụ chiếc khóa, ai cũng có thể gửi đồ cho Bob. Bổ sung tags: ma hoa bat doi xung, alice va bob.",
+      "summary": "Điều chỉnh cách trình bày phần lịch sử hoặc kiến thức nền, giữ nguyên phạm vi nội dung chuyên biệt. Sửa số thứ tự, khoảng trắng ở bản tin lịch sử và cách hiển thị số mũ trong đoạn giới thiệu trao đổi khóa của Alice và Bob. Sửa ký hiệu 2⁷, phân biệt mã ký tự với mã hóa và sửa phép chia lấy dư trên mặt đồng hồ. Làm rõ câu hỏi mở bài và mô tả tìm kiếm. Trong ví dụ chiếc khóa, ai cũng có thể gửi đồ cho Bob. Bổ sung tags: ma hoa bat doi xung, alice va bob.",
       "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Phân biệt truy vấn tra cứu với thẻ chủ đề.",
       "checks": [
         "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
@@ -2997,42 +3015,42 @@
         "5 lỗi Markdown",
         "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: mã hóa bất đối xứng = 100 – 1 N · Phân biệt truy vấn tra cứu với thẻ chủ đề.",
         "  W L34: kiểm tra thuật ngữ có thông dụng: II",
-        "  W L56: kiểm tra thuật ngữ có thông dụng: ENIAC",
         "  W L58: kiểm tra thuật ngữ có thông dụng: ENIAC",
-        "  W L76: Viết số thứ tự bằng chữ",
-        "  W L78: kiểm tra thuật ngữ có thông dụng: ASCII",
+        "  W L60: kiểm tra thuật ngữ có thông dụng: ENIAC",
+        "  W L78: Viết số thứ tự bằng chữ",
         "  W L80: kiểm tra thuật ngữ có thông dụng: ASCII",
-        "  W L84: kiểm tra thuật ngữ có thông dụng: ASCII",
-        "  W L86: Viết số thứ tự bằng chữ",
-        "  W L88: kiểm tra thuật ngữ có thông dụng: ASCII",
-        "  W L92: Viết số thứ tự bằng chữ",
-        "  W L92: kiểm tra thuật ngữ có thông dụng: ASCII",
+        "  W L82: kiểm tra thuật ngữ có thông dụng: ASCII",
+        "  W L86: kiểm tra thuật ngữ có thông dụng: ASCII",
+        "  W L88: Viết số thứ tự bằng chữ",
+        "  W L90: kiểm tra thuật ngữ có thông dụng: ASCII",
+        "  W L94: Viết số thứ tự bằng chữ",
         "  W L94: kiểm tra thuật ngữ có thông dụng: ASCII",
         "  W L96: kiểm tra thuật ngữ có thông dụng: ASCII",
-        "  W L102: kiểm tra thuật ngữ có thông dụng: ASCII",
-        "  W L102: kiểm tra thuật ngữ có thông dụng: DAVID",
-        "  W L106: kiểm tra thuật ngữ có thông dụng: AT",
-        "  W L110: kiểm tra thuật ngữ có thông dụng: IBM",
-        "  W L120: kiểm tra thuật ngữ có thông dụng: IBM",
-        "  W L124: kiểm tra thuật ngữ có thông dụng: NSA",
+        "  W L98: kiểm tra thuật ngữ có thông dụng: ASCII",
+        "  W L104: kiểm tra thuật ngữ có thông dụng: ASCII",
+        "  W L104: kiểm tra thuật ngữ có thông dụng: DAVID",
+        "  W L108: kiểm tra thuật ngữ có thông dụng: AT",
+        "  W L112: kiểm tra thuật ngữ có thông dụng: IBM",
+        "  W L122: kiểm tra thuật ngữ có thông dụng: IBM",
         "  W L126: kiểm tra thuật ngữ có thông dụng: NSA",
         "  W L128: kiểm tra thuật ngữ có thông dụng: NSA",
-        "  W L130: kiểm tra thuật ngữ có thông dụng: IBM",
-        "  W L132: Viết số thứ tự bằng chữ",
+        "  W L130: kiểm tra thuật ngữ có thông dụng: NSA",
+        "  W L132: kiểm tra thuật ngữ có thông dụng: IBM",
         "  W L134: Viết số thứ tự bằng chữ",
-        "  W L146: kiểm tra thuật ngữ có thông dụng: NSA",
+        "  W L136: Viết số thứ tự bằng chữ",
         "  W L148: kiểm tra thuật ngữ có thông dụng: NSA",
         "  W L150: kiểm tra thuật ngữ có thông dụng: NSA",
-        "  W L158: kiểm tra thuật ngữ có thông dụng: NSA",
+        "  W L152: kiểm tra thuật ngữ có thông dụng: NSA",
         "  W L160: kiểm tra thuật ngữ có thông dụng: NSA",
         "  W L162: kiểm tra thuật ngữ có thông dụng: NSA",
+        "  W L164: kiểm tra thuật ngữ có thông dụng: NSA",
         "Bổ sung tags: ma hoa bat doi xung, alice va bob."
       ],
       "sources": [
         "https://www.rfc-editor.org/rfc/rfc20.txt",
         "https://ads.google.com/aw/keywordplanner/home"
       ],
-      "after": "5517d76b81fcd57f93baed83b1cc065220b4a29f3ae9fe59134d93eab9348221",
+      "after": "fd54c6a416a194fa5060792fcf87577941feeceb3733cdec4dff8c4f8178cfda",
       "delta": [
         [
           17,
@@ -3054,6 +3072,8 @@
           52,
           1,
           [
+            "### Máy tính điện tử sau chiến tranh\r\n",
+            "\r\n",
             "Năm 1945, J. Presper Eckert và John W. Mauchly ở Đại học Pennsylvania đã hoàn thành chiếc máy ENIAC _Electronic Numerical Integrator and Calculator_ – Máy tính và tích phân số điện tử, chứa tới 18.000 đèn điện tử, có thể thực hiện 5.000 phép tính trong một giây.\r\n"
           ]
         ],
@@ -3107,10 +3127,25 @@
           ]
         ],
         [
+          198,
+          1,
+          [
+            "## Whitfield Diffie và Martin Hellman\r\n"
+          ]
+        ],
+        [
           204,
           1,
           [
             "Tuy nhiên, mái tóc dài ngang vai và bộ râu trắng dài lại cho thấy trái tim ông vẫn thuộc về những năm 1960. Ông dành nhiều thời gian cho phòng máy tính song trông ông rất thư thái như thể ở trong một _ashram_ ở Bombay `(_ashram_ là nơi các thầy tu ở và truyền đạo ở Ấn Độ, có thể là một hang nhỏ trong núi hoặc lều tre)`.\r\n"
+          ]
+        ],
+        [
+          208,
+          0,
+          [
+            "### Tuổi trẻ của Whitfield Diffie\r\n",
+            "\r\n"
           ]
         ],
         [
@@ -3132,6 +3167,14 @@
           1,
           [
             "Trở lại những năm 1960, Bộ Quốc phòng Mỹ bắt đầu tài trợ cho một tổ chức nghiên cứu được gọi là Cơ quan Dự án Nghiên cứu Tiên tiến – ARPA, và một trong các dự án hàng đầu của ARPA là tìm ra cách nối mạng các máy tính quân sự trên những khoảng cách lớn.\r\n"
+          ]
+        ],
+        [
+          241,
+          0,
+          [
+            "\r\n",
+            "### Cuộc gặp ở Stanford\r\n"
           ]
         ],
         [
@@ -3180,7 +3223,7 @@
           374,
           1,
           [
-            "Bắt đầu ở số 9, đi thêm 8 vị trí theo chiều kim đồng hồ, ta dừng ở số 5. Viết theo ký hiệu toán học, `9 + 8 ≡ 5 (mod 12)`. Dấu ≡ cho biết 17 và 5 có cùng số dư khi chia cho 12.\r\n"
+            "Bắt đầu ở số 9 trên mặt đồng hồ, đi thêm 8 vị trí theo chiều kim đồng hồ, ta dừng ở số 5. Tổng của 9 và 8 là 17. Khi chia cho 12, cả 17 và 5 đều có số dư là 5.\r\n"
           ]
         ],
         [
@@ -3194,21 +3237,21 @@
           378,
           1,
           [
-            "Ta cũng có thể hình dung một vòng gồm 13 vị trí. Với phép nhân 11 × 9, ta được 99. Vì 99 = 7 × 13 + 8 nên `11 × 9 ≡ 8 (mod 13)`.\r\n"
+            "Ta cũng có thể hình dung một vòng gồm 13 vị trí. Lấy 11 nhân với 9, ta được 99. Chia 99 cho 13, ta được thương là 7 và số dư là 8.\r\n"
           ]
         ],
         [
           406,
           1,
           [
-            "Trong vòng một tiếng rưỡi đồng hồ viết nguệch ngoạc một cách điên rồ trên bảng, ông đã chứng minh rằng Alice và Bob có thể thống nhất một chìa khóa mã mà không cần gặp nhau, nhờ đó đã đánh bại một chân lý đã tồn tại hàng thế kỷ nay. Ý tưởng của Hellman dựa trên hàm số một chiều có dạng `Yˣ mod P`.\r\n"
+            "Trong vòng một tiếng rưỡi đồng hồ viết nguệch ngoạc một cách điên rồ trên bảng, ông đã chứng minh rằng Alice và Bob có thể thống nhất một chìa khóa mã mà không cần gặp nhau, nhờ đó đã đánh bại một chân lý đã tồn tại hàng thế kỷ nay. Ý tưởng của Hellman dựa trên hàm số một chiều có dạng lấy Y mũ x rồi tìm số dư khi chia cho P.\r\n"
           ]
         ],
         [
           410,
           1,
           [
-            "Như vậy, Alice và Bob giờ đã thống nhất hàm số một chiều `7ˣ mod 11`. Lúc này, họ có thể bắt đầu quá trình thử thiết lập một chìa khóa mã mà không cần gặp nhau. Vì họ làm song song nên tôi giải thích hành động của họ ở 2 cột như trong bảng minh họa.\r\n"
+            "Như vậy, Alice và Bob giờ đã thống nhất cách tính sau: Lấy 7 mũ x rồi tìm số dư khi chia cho 11. Lúc này, họ có thể bắt đầu quá trình thử thiết lập một chìa khóa mã mà không cần gặp nhau. Vì họ làm song song nên tôi giải thích hành động của họ ở 2 cột như trong bảng minh họa.\r\n"
           ]
         ],
         [
@@ -3318,10 +3361,25 @@
           ]
         ],
         [
+          663,
+          1,
+          [
+            "## Lịch sử mật mã khóa công khai tại Anh\r\n"
+          ]
+        ],
+        [
           667,
           1,
           [
             "Theo Chính phủ Anh, mật mã chìa khóa công khai thực sự đã được phát minh đầu tiên ở Tổng hành dinh Thông tin Liên lạc của Chính phủ – GCHQ – ở Cheltenham, một cơ quan tối mật được hình thành từ bộ phận còn lại của Bletchley Park sau Thế chiến II.\r\n"
+          ]
+        ],
+        [
+          670,
+          0,
+          [
+            "\r\n",
+            "### James Ellis và nhu cầu liên lạc cuối thập niên 1960\r\n"
           ]
         ],
         [
@@ -3346,6 +3404,14 @@
           ]
         ],
         [
+          807,
+          0,
+          [
+            "### Khi các công trình ở Mỹ được công bố\r\n",
+            "\r\n"
+          ]
+        ],
+        [
           827,
           1,
           [
@@ -3360,7 +3426,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "mat-ma-duong-cong.md": {
       "before": "9256bb609e24d2da4fb6a717bf2c5ea5c91cc689acd0d354280d961b08305aca",
@@ -3908,7 +3974,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "mat-ma-luong-tu.md": {
       "before": "f7f9862cefd50769d01d81fc9b4e2e7c75e291bf6a25197fd395704ea4dd6c80",
@@ -4114,12 +4180,12 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "mat-ma-nu-hoang.md": {
       "before": "13730076d90c9f6b6a97c4714576ce685132e9e46f18cf550bda296f61723548",
       "state": "editing",
-      "summary": "Chuẩn hóa số thứ tự trong phần lịch sử, tách nguyên ngữ và phân biệt ký tự minh họa với dấu định dạng. Đối chiếu ngày xử tử và 2 nơi an táng Mary Stuart. Làm rõ câu hỏi mở bài và mô tả tìm kiếm. Mary Stuart là Nữ hoàng Scotland, nhưng phiên tòa năm 1586 diễn ra khi bà đang bị giam ở Anh. Bổ sung tags: mary stuart, anthony babington.",
+      "summary": "Điều chỉnh cách trình bày phần lịch sử hoặc kiến thức nền, giữ nguyên phạm vi nội dung chuyên biệt. Chuẩn hóa số thứ tự trong phần lịch sử, tách nguyên ngữ và phân biệt ký tự minh họa với dấu định dạng. Đối chiếu ngày xử tử và 2 nơi an táng Mary Stuart. Làm rõ câu hỏi mở bài và mô tả tìm kiếm. Mary Stuart là Nữ hoàng Scotland, nhưng phiên tòa năm 1586 diễn ra khi bà đang bị giam ở Anh. Bổ sung tags: mary stuart, anthony babington.",
       "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Phân biệt truy vấn tra cứu với thẻ chủ đề.",
       "checks": [
         "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
@@ -4162,7 +4228,7 @@
         "https://www.royal.uk/mary-queen-scots-r1542-1567",
         "https://ads.google.com/aw/keywordplanner/home"
       ],
-      "after": "728a2f352949895b6039ccc8af0d56a8eb5b7cd5044e7eb80b4ed9033c771bf5",
+      "after": "7a933a09a4a08277a7dbbf4ec9bc2c9b722713cf3538d1199c84a6d3d9065283",
       "delta": [
         [
           4,
@@ -4394,7 +4460,9 @@
           509,
           1,
           [
-            "Cuộc hôn nhân tiếp theo của Mary với James Hepburn, Bá tước thứ tư của dòng họ Bothwell, cũng chẳng tốt đẹp hơn.\r\n"
+            "Cuộc hôn nhân tiếp theo của Mary với James Hepburn, Bá tước thứ tư của dòng họ Bothwell, cũng chẳng tốt đẹp hơn.\r\n",
+            "\r\n",
+            "### Mary rời Scotland\r\n"
           ]
         ],
         [
@@ -4402,6 +4470,14 @@
           1,
           [
             "Tuy nhiên, theo những người Thiên chúa giáo, Elizabeth không thích hợp vì bà là con gái của Anne Boleyn, người vợ thứ hai của Henry sau khi ông ta ly dị Catherine của xứ Aragon, bất chấp cả Đức Giáo hoàng.\r\n"
+          ]
+        ],
+        [
+          537,
+          0,
+          [
+            "### Những năm bị giam giữ ở Anh\r\n",
+            "\r\n"
           ]
         ],
         [
@@ -4426,6 +4502,14 @@
           ]
         ],
         [
+          568,
+          0,
+          [
+            "\r\n",
+            "### Anthony Babington và âm mưu năm 1586\r\n"
+          ]
+        ],
+        [
           587,
           1,
           [
@@ -4444,6 +4528,14 @@
           1,
           [
             "Sự hành hình họ cực kỳ khủng khiếp. Theo nhà viết sử của Elizabeth là William Camden, _tất cả họ đều bị chặt đầu, chỗ kín bị cắt, bị moi ruột – lúc họ – còn sống và nhìn thấy, và bị phanh thây._\r\n"
+          ]
+        ],
+        [
+          681,
+          0,
+          [
+            "### Phiên tòa và những ngày cuối của Mary Stuart\r\n",
+            "\r\n"
           ]
         ],
         [
@@ -4469,7 +4561,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "ngau-nhien-may-tinh.md": {
       "before": "cf4a8f685e3740efb4ec610c20355674f63844de636c3d634d11ba9350cce08d",
@@ -4704,7 +4796,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "nhan-tin-bao-mat.md": {
       "before": "570e4fc1d733dd8d146cc526482ebbb6cf371151b8b43119fbca1cade012adcd",
@@ -4798,7 +4890,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "rao-can-ngon-ngu.md": {
       "before": "cb613aa1f4cb7fd90a799f2452831fbf8e254beef1a4536fd9607d709a7ca81e",
@@ -5405,7 +5497,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "rieng-tu-tot-dep.md": {
       "before": "e3ce25ce8058c3c0d69bf216218f1832b8ef246747aa2ab01e715dd839fc5401",
@@ -5578,7 +5670,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "tan-cong-thiet-bi-dau-cuoi.md": {
       "before": "fbc3547ba12034d75c840ee7ae121589f272689da48c668e0f16fcc7a5b27438",
@@ -6030,7 +6122,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "thuat-toan-aead.md": {
       "before": "d5c77017137585a6691c98bb2017b99d753bd9ead3669d289516bd71a0d1fc2d",
@@ -6712,7 +6804,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "thuat-toan-double-ratchet.md": {
       "before": "5777269f42456bf40e7269867805a976c300c40a90b5747e0e323cbe151ad5ac",
@@ -7010,7 +7102,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "thuat-toan-eddsa.md": {
       "before": "64786f9a05a8c04e99aa0d7e559bfe36deb999daa1385b0adfda23a25de24873",
@@ -7757,7 +7849,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "thuat-toan-sesame.md": {
       "before": "cc857646260ce14b4d99f555886e1abb295c3cd81826996f9e256f403b487dbc",
@@ -8225,12 +8317,12 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     },
     "thuat-toan-shor.md": {
       "before": "770c6b43588d09f4f7da3d0031685b05f2898b5dd4ac5d790cc6471215aff4c3",
       "state": "editing",
-      "summary": "Trình bày lại ví dụ vật lý về trạng thái Bell và rút gọn đề mục về thiết bị, chuyển đổi hệ thống. Phân biệt ngày chọn thuật toán và ngày ban hành tiêu chuẩn NIST. Làm rõ câu hỏi mở bài và mô tả tìm kiếm. Khi đọc một mốc lịch sử của điện toán lượng tử, cần phân biệt ngày công bố công trình với ngày có thiết bị trình diễn một thí nghiệm. Bổ sung tags: peter shor, lich su dien toan luong tu.",
+      "summary": "Điều chỉnh cách trình bày phần lịch sử hoặc kiến thức nền, giữ nguyên phạm vi nội dung chuyên biệt. Trình bày lại ví dụ vật lý về trạng thái Bell và rút gọn đề mục về thiết bị, chuyển đổi hệ thống. Phân biệt ngày chọn thuật toán và ngày ban hành tiêu chuẩn NIST. Làm rõ câu hỏi mở bài và mô tả tìm kiếm. Khi đọc một mốc lịch sử của điện toán lượng tử, cần phân biệt ngày công bố công trình với ngày có thiết bị trình diễn một thí nghiệm. Bổ sung tags: peter shor, lich su dien toan luong tu.",
       "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Phân biệt truy vấn tra cứu với thẻ chủ đề.",
       "checks": [
         "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
@@ -8277,7 +8369,7 @@
         "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption",
         "https://ads.google.com/aw/keywordplanner/home"
       ],
-      "after": "36d69435dc3294b0086aca7b5436c20f810a689903b5c22c7252e10c5e06a622",
+      "after": "f110fe9d68bf0013a528dd6fe5c0bbba6ae4605ffcd871c9774ddae385faae41",
       "delta": [
         [
           4,
@@ -8331,6 +8423,20 @@
           ]
         ],
         [
+          53,
+          1,
+          [
+            "## Những khái niệm vật lý lượng tử\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "### Qubit và trạng thái chồng chập\r\n"
+          ]
+        ],
+        [
           71,
           1,
           [
@@ -8376,7 +8482,7 @@
           109,
           1,
           [
-            "Vướng víu lượng tử, tiếng Anh là _quantum entanglement,_ là hiện tượng trong đó trạng thái chung của hệ không thể mô tả đầy đủ bằng các trạng thái riêng rẽ, độc lập của từng phần. Một ví dụ là trạng thái Bell `(|00⟩ + |11⟩)/√2`. Khi đo cả 2 qubit trong cơ sở tính toán, ta thu được `00` hoặc `11`, mỗi kết quả có xác suất 50%.\r\n"
+            "Vướng víu lượng tử, tiếng Anh là _quantum entanglement,_ là hiện tượng trong đó trạng thái chung của hệ không thể mô tả đầy đủ bằng các trạng thái riêng rẽ, độc lập của từng phần. Chẳng hạn, ở một trong 4 trạng thái Bell, khi đo cả 2 qubit trong cơ sở tính toán, ta có thể thu được 2 số 0 hoặc 2 số 1. Mỗi kết quả có xác suất 50%.\r\n"
           ]
         ],
         [
@@ -8482,6 +8588,13 @@
           1,
           [
             "Một vài luận điểm phản biện mang tính báo động cho rằng các tiến bộ về bộ lặp lượng tử – quantum repeater – có thể biến mô hình QSA thành hiện thực trong mạng lưới internet tương lai.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "## Máy tính lượng tử đã tiến tới đâu?\r\n"
           ]
         ],
         [
@@ -8681,7 +8794,7 @@
           ]
         ]
       ],
-      "saved": "2026-12-31T03:34:04.332844+07:00"
+      "saved": "2026-12-31T05:23:47.469324+07:00"
     }
   },
   "kind": "edit",
