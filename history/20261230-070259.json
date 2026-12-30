@@ -6,106 +6,3962 @@
   "articles": {
     "am-thanh-bien-mat.md": {
       "before": "411341eb6f522bd0b1aacdbba39007006d77005e0078abb08451d649218f019f",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: khong gian van hoa cong chieng tay nguyen, am nhac nghi le, truyen day cong chieng.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. không gian văn hóa cồng chiêng tây nguyên, âm nhạc nghi lễ, truyền dạy cồng chiêng.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "4 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: không gian văn hóa cồng chiêng tây nguyên = 1 N – 10 N · Không gán dữ liệu từ khóa rộng cho nhan đề. không gian văn hóa cồng chiêng tây nguyên, âm nhạc nghi lễ, truyền dạy cồng chiêng.",
+        "  W L155: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L351: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L353: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "Bổ sung tags: khong gian van hoa cong chieng tay nguyen, am nhac nghi le, truyen day cong chieng."
+      ],
+      "sources": [
+        "https://ich.unesco.org/en/RL/space-of-gong-culture-00120",
+        "https://ich.unesco.org/en/convention",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2273a7ad5d475eb2df3dc69ca576a0da9621fb3b4cb7cc1f4de88201aef28684",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Điều gì mất đi khi tiếng cồng chiêng chỉ còn vang trên sân khấu? Từ chuyện người giữ nhịp đến cách buôn làng tạo dịp để người trẻ học đánh chiêng cùng nhau.\r\n"
+          ]
+        ],
+        [
+          23,
+          0,
+          [
+            "  - khong gian van hoa cong chieng tay nguyen\r\n",
+            "  - am nhac nghi le\r\n",
+            "  - truyen day cong chieng\r\n"
+          ]
+        ],
+        [
+          35,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Khi chiêng im tiếng trong những đám tang hiện đại – thay thế bằng loa thùng phát nhạc hoặc đơn giản là sự im lặng – người chết không chỉ ra đi thiếu sự tiễn đưa đúng nghi thức.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Nhà nhân học âm nhạc người Mỹ Steven Feld đã phát triển khái niệm _âm thanh học sinh thái_ – acoustic ecology – để mô tả cách thức mà âm thanh trở thành phương tiện để con người tương tác với môi trường và với nhau trong những cộng đồng bản địa.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "UNESCO công bố Không gian văn hóa cồng chiêng Tây Nguyên năm 2005 và ghi danh vào Danh sách di sản văn hóa phi vật thể đại diện của nhân loại năm 2008. Hồ sơ mô tả cách diễn tấu thay đổi tùy làng và từng dịp nghi lễ. Trường hợp này cần phân biệt với câu chuyện minh họa ở Điện Biên đầu bài.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Khi một gia đình đổi cách thực hành tín ngưỡng, những dịp dùng chiêng trong nhà có thể thay đổi theo. Muốn biết tiếng chiêng còn vang ở đâu, cần hỏi cả về những dịp mới mà người trong buôn đã chọn.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Thông qua việc học âm nhạc nghi lễ, người trẻ không chỉ học kỹ năng âm nhạc mà còn học lịch sử cộng đồng – được mã hóa trong lời hát, học giá trị đạo đức – được thể hiện qua những câu chuyện trong những bài Then, những bài sử thi được hát, học về vũ trụ quan và thế giới quan của dân tộc mình – được diễn đạt qua những biểu tượng và hình ảnh trong âm nhạc nghi lễ, và học cách ứng xử trong các mối quan hệ xã hội và tâm linh quan trọng.\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "Một bản thu cho biết bài chiêng nghe ra sao. Để biết người mới học nhập vào dàn chiêng thế nào, hãy theo dõi ai ra hiệu, ai chờ và ai đánh lại một nhịp khi người bên cạnh lỡ tay.\r\n"
+          ]
+        ],
+        [
+          342,
+          39,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          384,
+          2,
+          []
+        ],
+        [
+          388,
+          1,
+          [
+            "– UNESCO. _Space of gong culture._ Hồ sơ 00120, ghi danh năm 2008.\r\n"
+          ]
+        ],
+        [
+          390,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          392,
+          137,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          532,
+          1,
+          [
+            "– [Vì sao người trẻ khó hiểu lời khấn của ông bà?](https://nhavan.vn/bai-viet/doi-thoai-the-he)\r\n"
+          ]
+        ],
+        [
+          534,
+          65,
+          [
+            "– [Khi nghi lễ cộng đồng lên sân khấu](https://nhavan.vn/bai-viet/nghi-le-cong-dong)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "ban-sac-tan-phai.md": {
       "before": "8cb18cd9588a730529f956338516d31b450406cc403a256a113941e85f239846",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: ban sac lang que, dia danh lang xa, ky uc dia phuong.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. bản sắc làng quê, địa danh làng xã, ký ức địa phương.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "5 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: bản sắc làng quê = Không thấy hàng · Không gán dữ liệu từ khóa rộng cho nhan đề. bản sắc làng quê, địa danh làng xã, ký ức địa phương.",
+        "Bổ sung tags: ban sac lang que, dia danh lang xa, ky uc dia phuong."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "95dff3cd91309f1f6dac4b41a1ee870ac1f78ed93fb9e9c257afc114c5cf2ff9",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Tên xóm, sân đình và những ngày cùng làm việc làng lưu giữ bản sắc làng quê ra sao? Nhìn lại điều thay đổi khi người dân đi xa và cảnh cũ dần khác trước.\r\n"
+          ]
+        ],
+        [
+          33,
+          0,
+          [
+            "  - ban sac lang que\r\n",
+            "  - dia danh lang xa\r\n",
+            "  - ky uc dia phuong\r\n"
+          ]
+        ],
+        [
+          44,
+          0,
+          [
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Ông Nguyễn Văn Hùng, 78 tuổi, người trưởng thôn cuối cùng còn thuộc hết các nghi thức tế lễ của làng, ngồi nhìn về phía sân đình và nói không thành tiếng: _Ngày xưa, mỗi buổi chiều như thế này, tiếng trẻ con đùa nghịch vang cả làng. Bây giờ, có hôm cả ngày tôi không nghe một tiếng người._\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "## Quê hương – Nơi từng là trung tâm ký ức cộng đồng\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "### Đình làng, lễ hội, tiếng trống hội – Những biểu tượng của ký ức chung\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Nhà nghiên cứu Trần Quốc Vượng, 1934 – 2005, đã mô tả đình làng là _bộ nhớ vật chất_ của cộng đồng – nơi tất cả những gì cộng đồng cho là quan trọng đủ để được ghi nhớ đều được thể hiện theo những cách nào đó. Thần thờ trong đình là ai phản ánh lịch sử của làng. Cách bài trí không gian phản ánh quan niệm về thứ bậc xã hội.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "### Người già – Những thư viện sống dần im tiếng\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "### Không gian làng xã – Nơi lưu giữ kỷ niệm tập thể đang thay đổi\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "### Người trẻ – Ký ức rời rạc, bản sắc rời xa\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Sự rời xa bản sắc không chỉ là vấn đề kiến thức hay kỹ năng – đó còn là vấn đề cảm xúc và tâm lý. Nhà xã hội học người Mỹ Robert Putnam trong công trình _Bowling Alone_ – Chơi bóng một mình, 2000 – đã chỉ ra rằng những người không có sự gắn kết cộng đồng mạnh mẽ thường có sức khỏe tâm thần kém hơn, hạnh phúc chủ quan thấp hơn và khả năng đối phó với khủng hoảng yếu hơn.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "### Từ cư dân đến khách viếng thăm – Khoảng cách với quê hương ngày càng rộng\r\n"
+          ]
+        ],
+        [
+          396,
+          1,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          398,
+          1,
+          [
+            "– Halbwachs, Maurice. _La Mémoire collective_ – Ký ức tập thể. Presses Universitaires de France, 1950.\r\n"
+          ]
+        ],
+        [
+          400,
+          107,
+          [
+            "– Nora, Pierre. _Les Lieux de mémoire_ – Những nơi chốn ký ức, 3 tập. Gallimard, 1984 – 1992.\r\n"
+          ]
+        ],
+        [
+          510,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          512,
+          71,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          586,
+          1,
+          [
+            "– [Sáp nhập xã và ký ức về tên làng cũ](https://nhavan.vn/bai-viet/ky-uc-tap-the)\r\n"
+          ]
+        ],
+        [
+          588,
+          65,
+          [
+            "– [Di cư và sự mai một tri thức làng quê](https://nhavan.vn/bai-viet/di-cu-van-hoa)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "bua-com-vang-nguoi.md": {
       "before": "4a316133ff12bdb0deb3d16fcac62bb23e238b140067a3073307033d0300974d",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: giao duc gia dinh, ung xu tren ban an.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. bữa cơm gia đình, giáo dục gia đình, ứng xử trên bàn ăn.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "5 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: bữa cơm gia đình = 1 N – 10 N · Không gán dữ liệu từ khóa rộng cho nhan đề. bữa cơm gia đình, giáo dục gia đình, ứng xử trên bàn ăn.",
+        "  W L195: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "Bổ sung tags: giao duc gia dinh, ung xu tren ban an."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "9411d0bea77b46710e347342223b385cf49790fc027ee51344d13cbd9bfa1e0e",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Trẻ học cách chờ nhau, lắng nghe và chia phần trong bữa cơm gia đình. Khi cha mẹ làm lệch ca, những thói quen ấy có thể tiếp tục bằng cách nào trong ngày?\r\n"
+          ]
+        ],
+        [
+          26,
+          0,
+          [
+            "  - giao duc gia dinh\r\n",
+            "  - ung xu tren ban an\r\n"
+          ]
+        ],
+        [
+          38,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "### Từ ăn đến sống cùng – Bữa cơm và vai trò định hình văn hóa\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Việc sửa soạn bữa ăn bắt đầu trước lúc mọi người ngồi xuống. Người đi chợ phải nhớ hôm nay ai về muộn, ai đang ốm và món nào có thể để dành.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Nhìn xem ai xới cơm, ai được mời trước và ai đứng dậy lấy thêm bát cũng có thể hiểu đôi điều về cách một gia đình phân chia công việc.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "### Từ sự kính trọng đến gắn kết cộng đồng – Những giá trị cốt lõi của bữa ăn gia đình\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Một món đặt giữa mâm buộc người gắp tính đến phần của người khác. Bài học ấy đến từ cách người lớn chia thức ăn trước mắt trẻ, có khi không cần một lời dặn.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Đứa trẻ cũng có thể hỏi vì sao hôm nay phải để riêng một bát canh. Qua câu trả lời, nó biết người về muộn vẫn được tính một phần trong bữa cơm.\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "### Người lớn bận rộn, trẻ con ăn một mình – Gia đình chia nhỏ\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Muốn hiểu lịch ăn của gia đình chị Hồng, hãy thử ghi giờ về của từng người trong một tuần. Ngày nào có thể đợi nhau 15 phút? Ngày nào đứa trẻ sẽ phải nhịn đói quá lâu nếu chờ đủ người?\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Không thể chỉ đếm số bữa ăn chung để kết luận về sức khỏe hay khả năng giao tiếp của trẻ. Còn phải hỏi trong bữa ăn ấy trẻ có được lên tiếng và có ai lắng nghe không.\r\n"
+          ]
+        ],
+        [
+          201,
+          1,
+          [
+            "Ông Lê Văn Phú, 75 tuổi ở Đà Nẵng, nhớ lại cách ông đã truyền cho con cháu những câu chuyện gia đình: _Hồi các con và cháu còn nhỏ, mỗi tối chúng tôi đều ăn cơm cùng nhau. Tôi thường kể cho chúng nghe về ông nội, về những năm chiến tranh khó khăn, về cách gia đình đã vượt qua những thời điểm khắc nghiệt. Không phải tôi ngồi xuống và nói _bây giờ tôi sẽ kể cho các cháu nghe lịch sử gia đình_ – những câu chuyện đó tự nhiên nảy sinh trong bữa ăn, từ một câu hỏi ngây thơ của đứa cháu nhỏ, từ một món ăn gợi nhớ kỷ niệm._\r\n"
+          ]
+        ],
+        [
+          203,
+          1,
+          [
+            "_Bây giờ, các cháu lớn rồi, mỗi đứa một nơi, bữa cơm chung chỉ còn vào dịp Tết. Tôi không biết chúng có nhớ những câu chuyện tôi đã kể không._ Sự lo lắng của ông Phú không phải là lo lắng của người già tiếc nuối quá khứ – đó là lo lắng của người đang chứng kiến chuỗi truyền tải ký ức bị đứt gãy, như đã phân tích trong nhiều bài trước của chuỗi nghiên cứu này.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "Một gia đình có giờ làm ổn định có thể vừa dễ ăn cùng nhau vừa có nhiều thời gian trò chuyện. Nếu chỉ nhìn vào bữa cơm, ta dễ bỏ qua điều kiện đã giúp cả 2 việc ấy cùng diễn ra.\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "Bữa cơm mất đi để lại khoảng trống nào còn tùy gia đình. Có nhà vẫn gặp nhau trên đường đưa đón con. Có nhà lại chẳng còn lúc nào cả nhà cùng ngồi xuống.\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "### Biết nhưng không làm – Khoảng cách giữa nhận thức và thực hành\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Anh Trần Văn Khoa, 40 tuổi, kỹ sư tại Hà Nội và là cha của hai đứa con, thừa nhận với sự tự phê bình chân thực: _Tôi biết rất rõ rằng ăn cơm cùng gia đình là quan trọng. Vợ tôi cũng biết. Chúng tôi nói chuyện về điều này nhiều lần. Nhưng rồi lại có cuộc họp muộn, rồi lại có giao thông tắc nghẽn, rồi lại có dự án khẩn cấp. Dần dần, cái mà chúng tôi gọi là ngoại lệ trở thành quy tắc._\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "_Tôi không tự hào về điều này, nhưng tôi cũng không biết phải làm gì khác trong hoàn cảnh hiện tại._ Sự thành thật của anh Khoa chỉ ra rằng giải pháp không chỉ nằm ở việc nâng cao nhận thức hay khuyến khích thiện chí – những điều đó đã có. Giải pháp nằm ở việc giải quyết những cấu trúc và điều kiện đang tạo ra khoảng cách giữa ý định và thực hành.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Ngồi đủ quanh mâm cũng chưa chắc đã gặp nhau. Thử nhớ lại ai đã nói hết một câu chuyện trong bữa cơm gần nhất và ai còn nhớ để hôm sau hỏi tiếp.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "### Ít hơn nhưng có chất lượng hơn – Thiết kế những bữa cơm có ý nghĩa\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "Với người làm lệch ca, một bữa sáng đã hẹn trước đôi khi dễ giữ hơn lời hứa sẽ về sớm mỗi tối.\r\n"
+          ]
+        ],
+        [
+          317,
+          107,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          429,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          431,
+          73,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          507,
+          1,
+          [
+            "– [Đô thị hóa và quan hệ giữa các thế hệ](https://nhavan.vn/bai-viet/cau-truc-gia-dinh)\r\n"
+          ]
+        ],
+        [
+          509,
+          65,
+          [
+            "– [Khi người già không còn kể chuyện nhà](https://nhavan.vn/bai-viet/nguoi-gia-tram-lang)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "cau-truc-gia-dinh.md": {
       "before": "88a4db5ec09bf773a0fff5dc96088cfdadaba36d88b10798f8ece08ed4a9a8f0",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: do thi hoa, gia dinh nhieu the he, cham soc lien the he.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. đô thị hóa, gia đình nhiều thế hệ, chăm sóc liên thế hệ.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "4 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: đô thị hóa = 1 N – 10 N · Không gán dữ liệu từ khóa rộng cho nhan đề. đô thị hóa, gia đình nhiều thế hệ, chăm sóc liên thế hệ.",
+        "Bổ sung tags: do thi hoa, gia dinh nhieu the he, cham soc lien the he."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "dd07675272100733da791736bd8e4f48e9c34a000a14ef67f5d0f9c0c2ece92e",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Đô thị hóa làm thay đổi quan hệ giữa các thế hệ ra sao? Khi ông bà và con cháu sống ở 2 nơi, ai chăm trẻ, quyết định việc nhà và có mặt lúc người thân cần?\r\n"
+          ]
+        ],
+        [
+          21,
+          0,
+          [
+            "  - do thi hoa\r\n",
+            "  - gia dinh nhieu the he\r\n",
+            "  - cham soc lien the he\r\n"
+          ]
+        ],
+        [
+          32,
+          0,
+          [
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "30 năm trước, bữa cơm nhà ông có 12 người ngồi quây quần – ba thế hệ, mỗi người một vai trò rõ ràng. Bây giờ chỉ còn hai ông bà, và đôi khi ngay cả ông bà cũng ăn riêng vì lịch sinh hoạt khác nhau.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "## Gia đình truyền thống – Một hình mẫu đang bị đặt lại\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "### Những trụ cột giá trị xưa – Hiếu thảo, hy sinh và dưỡng già\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Gia đình truyền thống Việt Nam vận hành theo một hệ thống nghi thức và chu kỳ thời gian đặc trưng, gắn liền với văn hóa nông nghiệp lúa nước và tín ngưỡng thờ cúng tổ tiên.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "## Gia đình hiện đại – Cá nhân hóa và phân tách thế hệ\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "### Vai trò đảo ngược – Khi con cái dẫn dắt cha mẹ\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "### Không gian sống thay đổi – Nguồn gốc của tái cấu trúc gia đình\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Căn hộ đủ chỗ ngủ cho một cặp vợ chồng và con nhỏ chưa chắc có chỗ để ông bà ở lại khi con ốm.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Một trong những hệ quả đau đớn nhất của quá trình tái cấu trúc gia đình là tình trạng cô đơn ngày càng phổ biến trong người cao tuổi, kể cả những người sống trong những gia đình có vẻ đầy đủ về mặt vật chất.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Vì thế, ngoài câu hỏi _Ông bà đang ở với ai,_ hãy hỏi thêm _Khi có chuyện muốn kể, ông bà thường tìm ai trước?_ Câu thứ hai có thể làm hiện ra một người hàng xóm hoặc người bạn cũ mà danh sách thành viên trong nhà không ghi.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Nếu cuộc gọi nào cũng chỉ để hỏi ai đón cháu, ai mua thuốc, người trong nhà có thể rất thạo lịch của nhau mà ít biết nhau đang vui buồn chuyện gì.\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "### Công nghệ như cầu nối thế hệ – Tiềm năng và giới hạn\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Một chuyến xe thuận đường hoặc một khoảng sân có ghế ngồi có thể quyết định ông bà có đưa cháu đi chơi thường xuyên được không.\r\n"
+          ]
+        ],
+        [
+          278,
+          1,
+          [
+            "Mỗi nhà có thể bắt đầu từ 3 câu hỏi: Ai đang làm phần việc này? Ai muốn giúp? Điều gì đang ngăn họ làm được?\r\n"
+          ]
+        ],
+        [
+          322,
+          65,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          390,
+          8,
+          []
+        ],
+        [
+          400,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          402,
+          107,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          512,
+          1,
+          [
+            "– [Bữa cơm gia đình dạy trẻ những gì?](https://nhavan.vn/bai-viet/bua-com-vang-nguoi)\r\n"
+          ]
+        ],
+        [
+          514,
+          65,
+          [
+            "– [Người trẻ xa quê và cảm giác thuộc về](https://nhavan.vn/bai-viet/nguoi-tre-khong-que)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "dam-ma-voi-vang.md": {
       "before": "b8905524c92066354309821f47dbc361ffc7b344f303965b86af5aed08e4514f",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: dich vu tang le, nghi thuc tang le, tuong nho nguoi da khuat.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. dịch vụ tang lễ, nghi thức tang lễ, tưởng nhớ người đã khuất.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "4 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: dịch vụ tang lễ trọn gói = 100 – 1 N · Không gán dữ liệu từ khóa rộng cho nhan đề. dịch vụ tang lễ, nghi thức tang lễ, tưởng nhớ người đã khuất.",
+        "  W L193: kiểm tra thuật ngữ có thông dụng: LED",
+        "Bổ sung tags: dich vu tang le, nghi thuc tang le, tuong nho nguoi da khuat."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d78911c8467b96e11e30492fa6079c8efa7b8d451c07a82beb1b49c18a19df3b",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Dịch vụ tang lễ trọn gói có thể đỡ đần khâu tổ chức. Gia đình muốn tự tay làm gì để có thời gian từ biệt, đón người đến viếng và kể về người thân đã khuất?\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "  - dich vu tang le\r\n",
+            "  - nghi thuc tang le\r\n",
+            "  - tuong nho nguoi da khuat\r\n"
+          ]
+        ],
+        [
+          39,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "### Tang lễ – Nơi thể hiện vai trò, tầng lớp và triết lý sống\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "### Nghi thức tiễn biệt – Một phần của quá trình chữa lành\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Nghi thức tiễn biệt trong tang lễ truyền thống không chỉ là những hình thức bên ngoài mà còn đóng vai trò quan trọng trong việc hỗ trợ tâm lý cho người ở lại đối diện với mất mát. Mỗi bước trong tang lễ – từ khâm liệm, nhập quan, cúng cơm, thức đêm bên linh cữu đến đưa tang, hạ huyệt – đều tạo ra không gian và thời gian cho quá trình chia tay, giúp người thân dần dần chấp nhận sự thật đau đớn về cái chết của người thân yêu.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Có người muốn được ngồi lại bên linh cữu, có người chỉ muốn được tự tay chọn tấm ảnh đặt trên bàn thờ. Không có một cách từ biệt chung cho tất cả.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "### Lễ tang – Quá trình chuyển đổi trạng thái cho người sống và người chết\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Ở những nhà có tục đốt vàng mã, quần áo hay đồ dùng bằng giấy gợi lại cả những nhu cầu rất đời thường của người đã mất.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "## Công nghiệp hóa cái chết – Quá trình và hệ quả\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "### Tang lễ công nghiệp – Khi quy trình thay thế nghi lễ\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Không thể từ độ dài một đám tang mà đoán được người thân sẽ đau buồn trong bao lâu. Điều đáng hỏi là họ có được tự chọn cách tiễn biệt hay không.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Một đám tang có thể chu tất về xe cộ, chỗ ngồi và giờ giấc mà người con vẫn tiếc vì không kịp nói vài lời về cha.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Một số nền văn hóa và cộng đồng đã tìm ra những cách sáng tạo để duy trì tính nhân văn trong tang lễ ngay cả trong bối cảnh hiện đại. Phong trào _death positive_ – tích cực với cái chết – ở các nước phương Tây đang khuyến khích những cuộc trò chuyện cởi mở về cái chết và về nhu cầu của con người khi đối mặt với sự mất mát.\r\n"
+          ]
+        ],
+        [
+          272,
+          1,
+          [
+            "Khi người thân còn có thể nói rõ mong muốn, một câu hỏi về nơi an táng hay người cần báo tin sẽ giúp gia đình bớt phải đoán thay về sau.\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "Điều đó có thể có nhiều hình thức: Những trung tâm cộng đồng có không gian phù hợp cho tang lễ cộng đồng; những chính sách làm việc cho phép người lao động có đủ thời gian không chỉ để tham dự tang lễ mà còn để thực sự đau buồn và hồi phục; những sáng kiến văn hóa khuyến khích những cuộc trò chuyện cởi mở về cái chết và mất mát; và những chương trình hỗ trợ người đang đau buồn không chỉ ngay sau khi tang lễ kết thúc mà trong suốt quá trình hồi phục kéo dài nhiều tháng.\r\n"
+          ]
+        ],
+        [
+          300,
+          67,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          370,
+          1,
+          [
+            "– Turner, Victor. _The Ritual Process: Structure and Anti-Structure._ Aldine, 1969.\r\n"
+          ]
+        ],
+        [
+          372,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          374,
+          113,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          490,
+          1,
+          [
+            "– [Khi người già không còn kể chuyện nhà](https://nhavan.vn/bai-viet/nguoi-gia-tram-lang)\r\n"
+          ]
+        ],
+        [
+          492,
+          65,
+          [
+            "– [Đô thị hóa và quan hệ giữa các thế hệ](https://nhavan.vn/bai-viet/cau-truc-gia-dinh)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "di-cu-van-hoa.md": {
       "before": "d8bdf986345e4c512e89ad34b3dd86032289a7e71eb52ee4cdfa60fc7279d3a2",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: di cu nong thon, truyen nghe, tri thuc mua vu.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. di cư nông thôn, truyền nghề, tri thức mùa vụ.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "3 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: di cư = 100 – 1 N · Không gán dữ liệu từ khóa rộng cho nhan đề. di cư nông thôn, truyền nghề, tri thức mùa vụ.",
+        "Bổ sung tags: di cu nong thon, truyen nghe, tri thuc mua vu."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "3cec8198548a7d6f1be587988d62807d228a1bade9752154c5fc057cb4b61862",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Người di cư đi xa vẫn gửi tiền và gọi điện về làng. Khi người trẻ rời quê, những kỹ năng cần cùng làm qua nhiều mùa vụ được trao lại cho ai và bằng cách nào?\r\n"
+          ]
+        ],
+        [
+          32,
+          0,
+          [
+            "  - di cu nong thon\r\n",
+            "  - truyen nghe\r\n",
+            "  - tri thuc mua vu\r\n"
+          ]
+        ],
+        [
+          44,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "## Làng quê Việt Nam – Những gì đang được bỏ lại\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "### Làng như một hệ sinh thái văn hóa – Cấu trúc và chức năng\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "## Quy mô và động lực của di cư nông thôn – Đô thị\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "### Những lực đẩy và lực hút – Tại sao người trẻ rời đi\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "### Đặc điểm của làng bị bỏ lại – Già hóa, phụ nữ hóa và trẻ em không có cha mẹ\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Tiền gửi về có thể ghi thành con số. Những buổi người mới học nghề lẽ ra được ngồi cạnh thợ cả thì không có trong sổ thu chi.\r\n"
+          ]
+        ],
+        [
+          209,
+          1,
+          [
+            "Nếu có thể trở về đúng vụ và ở lại đủ lâu, người đi xa vẫn có cơ hội học tiếp. Vấn đề nằm cả ở số ngày nghỉ và thời điểm được nghỉ.\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "Một số cộng đồng đã tìm cách tạo ra những không gian mới cho sự kết nối cộng đồng phù hợp với điều kiện dân số đã thay đổi – thay vì những hoạt động đòi hỏi sự tham gia đông đảo của người trong độ tuổi lao động, họ tổ chức những hoạt động phù hợp với cấu trúc dân số thực tế của làng: Những câu lạc bộ người cao tuổi năng động, những nhóm phụ nữ đa năng, những dự án cộng đồng có thể thực hiện với số người ít hơn.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Tiền gửi về có thể giúp gia đình trả học phí, sửa nhà hoặc thuê người làm đất. Mỗi khoản ấy cần được tính đến khi bàn về quyết định đi xa.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "Khi chỉ còn một người biết nhận ra dấu hiệu sâu bệnh trên lá, việc cần làm ngay có thể là mời người ấy cùng ra đồng với người sẽ chăm ruộng vụ sau.\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "### Phát triển kinh tế nông thôn – Tạo lý do để người trẻ ở lại hoặc trở về\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "### Tái kết nối cộng đồng bị phân tán – Những mô hình đang xuất hiện\r\n"
+          ]
+        ],
+        [
+          327,
+          65,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          395,
+          8,
+          []
+        ],
+        [
+          405,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          407,
+          107,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          517,
+          1,
+          [
+            "– [Bản sắc làng quê khi ký ức dần phai](https://nhavan.vn/bai-viet/ban-sac-tan-phai)\r\n"
+          ]
+        ],
+        [
+          519,
+          65,
+          [
+            "– [Người trẻ xa quê và cảm giác thuộc về](https://nhavan.vn/bai-viet/nguoi-tre-khong-que)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "doi-thoai-the-he.md": {
       "before": "554a780e891e7a1ce686055cc67689cdd20a20d377c883bd1df516c24a6a6ee8",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: ngon ngu nghi le, loi khan, doi thoai giua cac the he.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. ngôn ngữ nghi lễ, lời khấn, đối thoại giữa các thế hệ.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "7 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: đối thoại giữa các thế hệ = Không thấy hàng · Không gán dữ liệu từ khóa rộng cho nhan đề. ngôn ngữ nghi lễ, lời khấn, đối thoại giữa các thế hệ.",
+        "Bổ sung tags: ngon ngu nghi le, loi khan, doi thoai giua cac the he."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "49eae147c8bc10c1208474d107fedc99a56b97087dbad3bcc45df7d592385687",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Biết tiếng mẹ đẻ chưa chắc đã hiểu lời khấn của ông bà. Từ cách xưng hô đến nhịp đọc, người trẻ học ngôn ngữ nghi lễ trong gia đình và cộng đồng ra sao?\r\n"
+          ]
+        ],
+        [
+          19,
+          0,
+          [
+            "  - ngon ngu nghi le\r\n",
+            "  - loi khan\r\n",
+            "  - doi thoai giua cac the he\r\n"
+          ]
+        ],
+        [
+          29,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Biết tên một vật bằng tiếng mẹ đẻ và biết vì sao người chủ lễ gọi vật ấy bằng một tên khác là 2 mức hiểu khác nhau.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Bởi vậy, có khi ông bà và cháu vẫn trò chuyện mỗi ngày mà đến buổi lễ, người cháu chỉ biết đứng nhìn.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "### Giữa nghe hiểu và sử dụng thành thạo – Khoảng cách ngày càng rộng\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Một ngôn ngữ có thể còn được nghe trong buổi lễ nhưng đã ít được dùng để dặn con, hỏi đường hay trao đổi lúc làm việc.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "### Cộng đồng giữa hai ngôn ngữ – Trạng thái không thuộc về đâu\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Phạm Văn Tú, 28 tuổi, người dân tộc Tày đã sống và làm việc tại Thành phố Hồ Chí Minh được 8 năm, mô tả trải nghiệm sống trong khoảng giữa này: _Ở Sài Gòn, mọi người vẫn coi tôi là người miền núi khi tôi nói tiếng Việt với giọng địa phương. Khi về quê ở Bắc Kạn, bà con trong làng lại nói tôi đã thành người thành phố vì cách nói chuyện và lối suy nghĩ đã thay đổi._\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "_Nhưng điều khiến tôi buồn hơn là khi ông nội tôi hát Then, tôi hiểu được những từ đơn giản nhưng không hiểu được cả bài._\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "_Tôi cảm thấy mình đang nhìn vào một cánh cửa đang khép dần mà không có chìa khóa để mở._ Trong tình huống này, anh Tú vẫn nghe ra từng từ. Điều anh chưa theo được là mạch của cả bài hát.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Nếu một cách ví von nhắc đến công đoạn làm nương mà người nghe chưa từng làm, dịch từng từ vẫn chưa giúp họ hình dung được điều người hát muốn nói.\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Nhà ngôn ngữ học xã hội Joshua Fishman, 1926 – 2015, trong công trình kinh điển _Đảo ngược dịch chuyển ngôn ngữ_ – Reversing Language Shift, 1991, đã phân tích những cơ chế mà qua đó áp lực đồng hóa ngôn ngữ vận hành ngay cả trong những hệ thống không có chính sách phân biệt đối xử rõ ràng.\r\n"
+          ]
+        ],
+        [
+          264,
+          1,
+          [
+            "Muốn trao lại [quyền kể chuyện cho cộng đồng](https://nhavan.vn/bai-viet/ky-uc-cong-dong), còn phải tìm cách để người trẻ nghe hiểu và kể lại được câu chuyện bằng tiếng của ông bà.\r\n"
+          ]
+        ],
+        [
+          274,
+          1,
+          [
+            "Một trong những mô hình bảo tồn và hồi sinh ngôn ngữ được đánh giá là hiệu quả nhất trên thế giới là mô hình _tổ ấm ngôn ngữ_ – language nest – những môi trường học tập không chính thức nơi trẻ nhỏ được đắm mình hoàn toàn trong ngôn ngữ bản địa với sự hướng dẫn của những người cao tuổi thành thạo ngôn ngữ.\r\n"
+          ]
+        ],
+        [
+          340,
+          23,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          370,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          372,
+          155,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          530,
+          1,
+          [
+            "– [Khi tiếng mẹ đẻ mất dần người sử dụng](https://nhavan.vn/bai-viet/ngon-ngu-mai-mot)\r\n"
+          ]
+        ],
+        [
+          532,
+          65,
+          [
+            "– [Khi tiếng cồng chiêng thưa dần trong buôn](https://nhavan.vn/bai-viet/am-thanh-bien-mat)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "dong-hoa-ban-sac.md": {
       "before": "de158791fb3b31ee8f030ff89d79a14125d88a70fc423d739cd05d2d9d0f2402",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: trang phuc dan toc, nghe det truyen thong, hoa van tho cam.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. trang phục dân tộc, nghề dệt truyền thống, hoa văn thổ cẩm.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "5 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: trang phục dân tộc = 1 N – 10 N · Không gán dữ liệu từ khóa rộng cho nhan đề. trang phục dân tộc, nghề dệt truyền thống, hoa văn thổ cẩm.",
+        "  W L293: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L317: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "Bổ sung tags: trang phuc dan toc, nghe det truyen thong, hoa van tho cam."
+      ],
+      "sources": [
+        "https://ich.unesco.org/en/convention",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d5775ff838b207975292ca497f980737912790ff743082c137cb79e2dcdc583e",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Khi cả đoàn cùng mặc một mẫu trang phục dân tộc, người xem còn nhận ra điều gì về vùng đất, nghề dệt, hoa văn và cách mặc của từng cộng đồng địa phương?\r\n"
+          ]
+        ],
+        [
+          23,
+          0,
+          [
+            "  - trang phuc dan toc\r\n",
+            "  - nghe det truyen thong\r\n",
+            "  - hoa van tho cam\r\n"
+          ]
+        ],
+        [
+          35,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Một tấm áo cũ còn giữ được đường chỉ. Muốn biết vì sao đến chỗ ấy phải đổi màu hoặc đếm lại sợi, cần có người làm mẫu cho người học.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Đặt những bộ áo một người đã mặc ở các tuổi khác nhau cạnh nhau, ta có thể hỏi về dịp may, người tặng vải và lúc người mặc quyết định sửa lại áo.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Với áo dùng trong nghi lễ, cần hỏi người thực hành xem chi tiết nào có thể giới thiệu công khai và chi tiết nào chỉ nên giải thích trong phạm vi buổi lễ.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Khi những nghi thức như vậy bị đơn giản hóa hay bỏ qua vì chúng quá phức tạp hay tốn kém, không chỉ một phong tục biến mất – cả một cách hiểu về mối quan hệ giữa người sống và người chết, giữa cá nhân và cộng đồng, cũng dần mờ nhạt.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Trong khuôn mẫu chung, người thêu vẫn có thể chọn cách phối màu hoặc thay đổi một đường viền. Người cùng nghề thường nhận ra những lựa chọn ấy trước khách xem.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "### Du lịch và kinh tế thị trường – Những áp lực thúc đẩy chuẩn hóa\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Nếu người đặt hàng quyết định cả màu, dáng và cách mặc, người làm ra tấm áo còn được chọn phần nào trong hình ảnh đại diện cho mình?\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "### Từ đồng phục hóa đến đa dạng hóa – Thay đổi cách nhìn nhận về bảo tồn\r\n"
+          ]
+        ],
+        [
+          310,
+          43,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          356,
+          1,
+          [
+            "– Ngô Đức Thịnh, chủ biên. _Văn hóa vùng và phân vùng văn hóa Việt Nam._ Nhà xuất bản Trẻ, 2004.\r\n"
+          ]
+        ],
+        [
+          358,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          360,
+          137,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          500,
+          1,
+          [
+            "– [Khi nghi lễ cộng đồng lên sân khấu](https://nhavan.vn/bai-viet/nghi-le-cong-dong)\r\n"
+          ]
+        ],
+        [
+          502,
+          65,
+          [
+            "– [Ký ức cộng đồng và quyền kể chuyện](https://nhavan.vn/bai-viet/ky-uc-cong-dong)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "ky-uc-cong-dong.md": {
       "before": "47cada145b812f86434cc040b7d8eb4d272023e84f71c6bce33ea7ef173be07f",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: quyen ke chuyen, luu tru cong dong, ghi am su thi.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. quyền kể chuyện, lưu trữ cộng đồng, ghi âm sử thi.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "6 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: ký ức cộng đồng = Không thấy hàng · Không gán dữ liệu từ khóa rộng cho nhan đề. quyền kể chuyện, lưu trữ cộng đồng, ghi âm sử thi.",
+        "  W L337: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L343: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "Bổ sung tags: quyen ke chuyen, luu tru cong dong, ghi am su thi."
+      ],
+      "sources": [
+        "https://mandates.un.org/mandate/A/RES/61/295",
+        "https://ich.unesco.org/en/convention",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "c678a6506b68d0c8aa029662f796e70d899743d6d21756400d33f86a4e9a43e2",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Ai có quyền kể chuyện và lưu giữ ký ức cộng đồng? Từ bản ghi âm sử thi đến lời chú thích trong bảo tàng, tìm hiểu ai được chọn, dịch và công bố lời kể.\r\n"
+          ]
+        ],
+        [
+          25,
+          0,
+          [
+            "  - quyen ke chuyen\r\n",
+            "  - luu tru cong dong\r\n",
+            "  - ghi am su thi\r\n"
+          ]
+        ],
+        [
+          35,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Đó là bản đồ định hướng cho mọi quyết định quan trọng trong đời sống hiện tại: Khi nào được phép phá một khoảnh rừng, cách ứng xử với người lạ đến làng, nghi thức nào cần thực hiện trước khi bắt đầu mùa vụ.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "### Người kể chuyện – Những kho tư liệu sống của cộng đồng thiểu số\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Trong hầu hết các cộng đồng dân tộc thiểu số truyền thống, ký ức không được lưu giữ trong sách vở hay kho lưu trữ mà được lưu giữ trong con người – cụ thể là trong một nhóm nhỏ những người kể chuyện và thực hành nghi lễ, những người đã dành một phần lớn cuộc đời để học và ghi nhớ những câu chuyện, nghi thức và tri thức của cộng đồng.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "### Người giữ văn tự – Những bảo quản viên cuối cùng của ngôn ngữ cổ\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Một mô hình nhà sàn trong bảo tàng cho thấy vị trí bếp và cầu thang. Ai được ngồi cạnh bếp trong ngày lễ lại là chuyện cần hỏi những người từng sống ở đó.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Khi lời chú thích chỉ còn tên gọi và niên đại, một vật vẫn dùng hằng ngày dễ bị người xem tưởng là dấu tích của một đời sống đã kết thúc.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Nhà xã hội học Dean MacCannell gọi một cách tổ chức trải nghiệm cho khách là _tính xác thực được dàn dựng._ Khi xem một buổi giới thiệu văn hóa, ta có thể hỏi người trong cuộc đã chọn phần nào để khách được nhìn thấy.\r\n"
+          ]
+        ],
+        [
+          262,
+          1,
+          [
+            "Mô hình _nghiên cứu dựa trên cộng đồng_ – community – based research – đã được áp dụng thành công trong nhiều bối cảnh quốc tế, đặc biệt là tại Australia và Canada trong công tác ghi chép văn hóa và ngôn ngữ bản địa.\r\n"
+          ]
+        ],
+        [
+          294,
+          1,
+          [
+            "Điều này đòi hỏi những chương trình học nghề – apprenticeship – đặc biệt, nơi người trẻ có thể dành thời gian học với các già làng và nghệ nhân theo phương pháp truyền thống, được hỗ trợ bởi nguồn lực từ nhà nước hoặc các tổ chức phi chính phủ để bù đắp cho cơ hội kinh tế bị bỏ lỡ trong thời gian học nghề.\r\n"
+          ]
+        ],
+        [
+          314,
+          1,
+          [
+            "Năm 2007, Đại hội đồng Liên Hợp Quốc thông qua Tuyên bố về quyền của các dân tộc bản địa. Điều 31 nêu quyền duy trì, kiểm soát, bảo vệ và phát triển di sản văn hóa, tri thức truyền thống và các hình thức biểu đạt văn hóa truyền thống của họ.\r\n"
+          ]
+        ],
+        [
+          316,
+          1,
+          [
+            "Với một dự án ghi âm tại Việt Nam, câu hỏi thực tế là người kể có thể nghe lại, sửa lời dịch hoặc từ chối công bố một đoạn hay không. Không thể chỉ dựa vào tên một nhóm dân cư để suy ra địa vị pháp lý của họ theo văn kiện này.\r\n"
+          ]
+        ],
+        [
+          334,
+          1,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          336,
+          41,
+          [
+            "– Halbwachs, Maurice. _La Mémoire collective_ – Ký ức tập thể. Presses Universitaires de France, 1950.\r\n"
+          ]
+        ],
+        [
+          380,
+          10,
+          []
+        ],
+        [
+          392,
+          1,
+          [
+            "– Liên Hợp Quốc. _Tuyên bố về quyền của các dân tộc bản địa,_ năm 2007, Điều 31.\r\n"
+          ]
+        ],
+        [
+          394,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          396,
+          125,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          524,
+          1,
+          [
+            "– [Ký ức cộng đồng và những câu chuyện bị quên](https://nhavan.vn/bai-viet/ky-uc-lang-quen)\r\n"
+          ]
+        ],
+        [
+          526,
+          65,
+          [
+            "– [Khi tiếng mẹ đẻ mất dần người sử dụng](https://nhavan.vn/bai-viet/ngon-ngu-mai-mot)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "ky-uc-lang-quen.md": {
       "before": "062ee869a49405341f56a62031ca30bbfa5a203cc555d196e397811e15d4d1ab",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: ky uc tap the, lich su truyen mieng, su lang quen.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. ký ức tập thể, lịch sử truyền miệng, sự lãng quên.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "5 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: ký ức tập thể = Không thấy hàng · Không gán dữ liệu từ khóa rộng cho nhan đề. ký ức tập thể, lịch sử truyền miệng, sự lãng quên.",
+        "  W L92: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "Bổ sung tags: ky uc tap the, lich su truyen mieng, su lang quen."
+      ],
+      "sources": [
+        "https://www.nobelprize.org/prizes/peace/1984/tutu/biographical/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2314c31c67b03491dfa96bad55008e6fb258018de6c9ccc25cf9ad93048a166b",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Vì sao có chuyện được nhắc trong lễ kỷ niệm nhưng có chuyện chỉ kể trong nhà? Cách đọc lời kể, hồ sơ và những khoảng trống trong ký ức chung của cộng đồng.\r\n"
+          ]
+        ],
+        [
+          25,
+          0,
+          [
+            "  - ky uc tap the\r\n",
+            "  - lich su truyen mieng\r\n",
+            "  - su lang quen\r\n"
+          ]
+        ],
+        [
+          34,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Nhà triết học người Pháp Paul Ricœur, 1913 – 2005, trong công trình _Ký ức, lịch sử, sự lãng quên_ – La mémoire, l'histoire, l'oubli, 2000 – đã phân biệt hai dạng lãng quên căn bản: Lãng quên thụ động, diễn ra khi thông tin không được củng cố và dần phai nhạt theo thời gian, và lãng quên chủ động, khi cộng đồng hoặc cá nhân tích cực chọn không nhớ lại, không kể lại và không truyền tải một phần nào đó của quá khứ.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Các nhà tâm lý học nghiên cứu về chấn thương thế hệ – intergenerational trauma – đã chỉ ra rằng sự im lặng về chấn thương, dù xuất phát từ mong muốn bảo vệ thế hệ sau, thực chất lại có thể truyền tải chấn thương theo những cách tinh tế và khó nhận diện hơn – qua những lo lắng không rõ nguyên do, qua những phản ứng cảm xúc không tương xứng với sự kiện, qua cảm giác không an toàn mơ hồ mà người trẻ mang theo mà không hiểu từ đâu đến.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Nhà sử học Pháp Pierre Nora dùng khái niệm _nơi chốn ký ức_ để nói tới những điểm tựa mà một tập thể chọn để ghi nhớ. Một ngày kỷ niệm cũng có thể là điểm tựa như thế.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "### Ký ức bị kiểm soát trong bối cảnh biến động chính trị – Xã hội\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Nhà nhân học Avery Gordon đã mô tả hiện tượng này là _sự ám ảnh của những điều không được nói_ – những ký ức bị kìm nén không biến mất mà tiếp tục hiện diện dưới những hình thức biến đổi, định hình hành vi và cảm xúc của thế hệ sau theo những cách không được nhận diện và không được hiểu.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Đây là điều mà nhà xã hội học người Pháp Pierre Bourdieu, 1930 – 2002, gọi là _bạo lực biểu tượng_ – một dạng quyền lực tinh vi vận hành không qua cưỡng bức mà qua sự chấp nhận tự nhiên rằng câu chuyện của một số nhóm người có giá trị hơn câu chuyện của những nhóm khác.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Nhà sử học người Israel Yosef Hayim Yerushalmi, 1932 – 2009, trong công trình _Zachor – Ký ức Do Thái và lịch sử Do Thái_ – Zachor – Jewish History and Jewish Memory, 1982 – đã chỉ ra rằng trong truyền thống Do Thái, hành động nhớ lại có tính chất gần như tôn giáo – quên lãng không chỉ là thất bại của trí nhớ mà còn là hành động phản đạo đức, vì nó từ bỏ trách nhiệm với người đã khuất và với thế hệ tương lai.\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "Nhà tâm lý học người Pháp Nicolas Abraham, 1919 – 1975, và Maria Torok, 1925 – 1998, đã phát triển khái niệm _bóng ma thế hệ_ – transgenerational phantom – để mô tả hiện tượng khi những bí mật và những điều không được nói trong một thế hệ tiếp tục ám ảnh thế hệ sau dưới những hình thức không thể giải thích bằng kinh nghiệm cá nhân của họ.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Nhà tư tưởng người Jamaica Stuart Hall, 1932 – 2014, đã chỉ ra rằng việc kiểm soát ký ức lịch sử là một hình thức quyền lực căn bản – ai kiểm soát được câu chuyện về quá khứ sẽ có lợi thế đáng kể trong việc định hình hiểu biết về hiện tại và kỳ vọng về tương lai.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Tuy nhiên, ký ức truyền miệng cũng có những giới hạn quan trọng. Nó phụ thuộc vào sự hiện diện của những người kể chuyện – khi những người cao tuổi nắm giữ ký ức đó ra đi mà không có người kế thừa thực sự, cả một kho tàng ký ức phi chính thức có thể biến mất trong vòng một thế hệ.\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "Ở cấp độ cộng đồng địa phương, một số sáng kiến đáng ghi nhận đã xuất hiện. Tại nhiều nơi, các dự án _lịch sử truyền miệng_ – oral history – do các nhà nghiên cứu đại học và tổ chức phi chính phủ thực hiện đã tạo ra cơ hội để người dân kể lại những câu chuyện của mình – những câu chuyện về cuộc sống hàng ngày, về những quyết định khó khăn trong những giai đoạn lịch sử đầy biến động, về những mất mát và những hy vọng.\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "Tại Nam Phi, Tổng giám mục Desmond Tutu làm Chủ tịch Ủy ban Sự thật và Hòa giải. Việc một người có cơ hội nói công khai về điều từng xảy ra với mình khác với việc người ấy có muốn tha thứ hay không.\r\n"
+          ]
+        ],
+        [
+          289,
+          1,
+          [
+            "Có khi chú thích trung thực nhất dưới bức ảnh chỉ là _chưa rõ tên người đứng cuối hàng._ Chỗ còn trống mời người biết chuyện bổ sung. Còn nếu người trong ảnh muốn giữ kín tên, tôn trọng lựa chọn ấy cũng là một phần trách nhiệm của người lưu giữ.\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "– Halbwachs, Maurice. _La Mémoire collective_ – Ký ức tập thể. Presses Universitaires de France, 1950.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "– Nora, Pierre. _Les Lieux de mémoire_ – Những nơi chốn ký ức, 3 tập. Gallimard, 1984 – 1992.\r\n"
+          ]
+        ],
+        [
+          297,
+          1,
+          [
+            "– Ricœur, Paul. _La Mémoire, l'histoire, l'oubli_ – Ký ức, lịch sử, sự lãng quên. Éditions du Seuil, 2000.\r\n"
+          ]
+        ],
+        [
+          299,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          301,
+          177,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          481,
+          1,
+          [
+            "– [Ký ức cộng đồng và quyền kể chuyện](https://nhavan.vn/bai-viet/ky-uc-cong-dong)\r\n"
+          ]
+        ],
+        [
+          483,
+          65,
+          [
+            "– [Sáp nhập xã và ký ức về tên làng cũ](https://nhavan.vn/bai-viet/ky-uc-tap-the)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "ky-uc-tap-the.md": {
       "before": "af0da023f52292464ad6551672032d1a3c47c2e318351a932eddb23fbc7aecb7",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: sap nhap xa, ten lang cu, dia gioi hanh chinh.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. sáp nhập xã, tên làng cũ, địa giới hành chính.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "6 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: sáp nhập xã = 1 N – 10 N · Không gán dữ liệu từ khóa rộng cho nhan đề. sáp nhập xã, tên làng cũ, địa giới hành chính.",
+        "  W L160: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L170: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L240: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L330: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "Bổ sung tags: sap nhap xa, ten lang cu, dia gioi hanh chinh."
+      ],
+      "sources": [
+        "https://vanban.chinhphu.vn/?pageid=27160&docid=213930",
+        "https://ich.unesco.org/en/RL/quan-ho-bac-ninh-folk-songs-00183",
+        "https://ich.unesco.org/en/convention",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "552f1683ac12c653aa04a55774933d3ac271683cc1cc12bc2b6f606327e60bcf",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Khi sáp nhập xã, làm thế nào để tra lại tên làng cũ, nối địa chỉ mới với hồ sơ gia đình và giữ những cách gọi quen thuộc của người dân qua nhiều thế hệ?\r\n"
+          ]
+        ],
+        [
+          20,
+          0,
+          [
+            "  - sap nhap xa\r\n",
+            "  - ten lang cu\r\n",
+            "  - dia gioi hanh chinh\r\n"
+          ]
+        ],
+        [
+          32,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Trong _Les Cadres sociaux de la mémoire_ năm 1925 và _La Mémoire collective_ xuất bản sau khi ông mất, năm 1950, nhà xã hội học Pháp Maurice Halbwachs phân tích vai trò của các nhóm xã hội trong cách con người nhớ lại quá khứ.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Nhà sử học Pháp Pierre Nora gọi những điểm tựa của việc ghi nhớ trong cộng đồng là _lieux de mémoire_ – những nơi chốn ký ức. Đó có thể là một công trình, một biểu tượng hoặc một ngày kỷ niệm.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "Có thể lần theo ký ức làng qua 4 dấu vết thường đan xen với nhau.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Một khoảng sân có thể vừa là chỗ họp chợ của đời trước vừa là nơi trẻ con chơi bóng của đời sau. Ghi lại một tên gọi chưa đủ để nhận ra cả 2 lớp ký ức ấy.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Yếu tố thứ hai là _văn hóa – phong tục_ – những nghi lễ, lễ hội, tập quán và thực hành văn hóa được lưu truyền qua nhiều thế hệ. Nhà nghiên cứu Trần Quốc Vượng, 1934 – 2005, từng nhận định rằng các lễ hội dân gian chính là _bảo tàng sống_ của làng xã Việt Nam, nơi ký ức tập thể được tái hiện và củng cố định kỳ.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Lịch sử một làng có khi được kể qua chuyện vị thành hoàng, một lần dời làng hay những năm người dân cùng đắp lại con đê.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Làng nghề truyền thống là một ví dụ khác về cách ký ức tập thể vận hành tại Việt Nam. Tại những nơi như làng lụa Vạn Phúc – Hà Đông, làng gốm Bát Tràng – Hà Nội – hay làng mộc Kim Bồng – Hội An, ký ức tập thể không chỉ tồn tại trong câu chuyện và nghi lễ mà còn được mã hóa trong từng kỹ thuật sản xuất, từng công đoạn nghề nghiệp được truyền từ thế hệ này sang thế hệ khác.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Muốn biết tên làng nghề còn có nghĩa gì, hãy hỏi người thợ sẽ ghi địa chỉ nào trên nhãn hàng và sẽ tự giới thiệu quê mình ra sao với người mua.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "Ngày hội làng còn là dịp những người đã đi xa trở về nhận việc, gặp họ hàng và hỏi xem năm nay ai thay người chủ trì cũ.\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Nhiều nghiên cứu về sức bền cộng đồng – community resilience – đã chỉ ra mối tương quan giữa sức mạnh của ký ức tập thể – thể hiện qua mức độ gắn kết xã hội, tần suất tham gia lễ hội và nghi lễ, và sự hiện diện của những người cao tuổi kể chuyện – với khả năng tự tổ chức và hỗ trợ nhau trong khủng hoảng.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Lễ hội có thể được công nhận di sản văn hóa phi vật thể quốc gia, nhưng nếu cộng đồng không còn hiểu ý nghĩa của từng nghi thức và không còn cảm thấy những nghi thức đó là của mình, thì việc công nhận chỉ là một tờ giấy chứng nhận.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Trong thập niên gần đây, giới nghiên cứu về phát triển bền vững ngày càng nhận ra rằng ký ức tập thể và vốn xã hội – social capital – mạng lưới các mối quan hệ tin tưởng, chuẩn mực chia sẻ và hợp tác trong một cộng đồng – có mối liên hệ chặt chẽ với nhau.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Chuyện cùng đắp đê trong một trận lụt cũ có thể gợi cho người dân hôm nay nhớ lại cách cha ông từng phân công và gọi nhau đi giúp.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Nếu tấm biển mới chỉ ghi tên xã, người đi xa trở về có thể phải hỏi thêm tên thôn, tên xóm mới tìm được đường vào nhà cũ.\r\n"
+          ]
+        ],
+        [
+          207,
+          1,
+          [
+            "Khi nhiều làng cùng thuộc một xã mới, ai giữ chìa khóa đình và ai đứng ra bàn việc tu sửa vẫn là những câu hỏi cần hỏi từng làng.\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Đọc quyết định sắp xếp địa giới chỉ cho biết những đơn vị nào được nhập lại. Muốn biết người dân có đồng thuận về tên gọi hay không, cần xem thêm biên bản lấy ý kiến và nghe người ở từng nơi kể.\r\n"
+          ]
+        ],
+        [
+          319,
+          1,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          321,
+          1,
+          [
+            "– Halbwachs, Maurice. _La Mémoire collective_ – Ký ức tập thể. Presses Universitaires de France, 1950.\r\n"
+          ]
+        ],
+        [
+          323,
+          39,
+          [
+            "– Nora, Pierre. _Les Lieux de mémoire_ – Những nơi chốn ký ức, 3 tập. Gallimard, 1984 – 1992.\r\n"
+          ]
+        ],
+        [
+          365,
+          66,
+          []
+        ],
+        [
+          433,
+          1,
+          [
+            "– Quốc hội. Nghị quyết 202/2025/QH15 ngày 12 tháng 6 năm 2025 về sắp xếp đơn vị hành chính cấp tỉnh.\r\n"
+          ]
+        ],
+        [
+          435,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          437,
+          69,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          509,
+          1,
+          [
+            "– [Bản sắc làng quê khi ký ức dần phai](https://nhavan.vn/bai-viet/ban-sac-tan-phai)\r\n"
+          ]
+        ],
+        [
+          511,
+          65,
+          [
+            "– [Ký ức cộng đồng và những câu chuyện bị quên](https://nhavan.vn/bai-viet/ky-uc-lang-quen)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "nghi-le-cong-dong.md": {
       "before": "82c18184d439dc3f3acb2d5e6e960eb0495adbd045a770d1fa87b5d3b9783503",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: san khau hoa le hoi, trinh dien di san.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. sân khấu hóa lễ hội, nghi lễ cộng đồng, trình diễn di sản.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "4 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: nghi lễ cộng đồng = Không thấy hàng · Không gán dữ liệu từ khóa rộng cho nhan đề. sân khấu hóa lễ hội, nghi lễ cộng đồng, trình diễn di sản.",
+        "  W L134: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L250: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L318: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "Bổ sung tags: san khau hoa le hoi, trinh dien di san."
+      ],
+      "sources": [
+        "https://ich.unesco.org/en/convention",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "66bf92f660ab7f3dfd9e38862b341efc084a70a215f2f47fd51922f75fc8c975",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Đưa nghi lễ cộng đồng lên sân khấu làm thay đổi thời gian, người chủ trì và người tham dự ra sao? Cách phân biệt một buổi trình diễn với phần lễ của làng.\r\n"
+          ]
+        ],
+        [
+          21,
+          0,
+          [
+            "  - san khau hoa le hoi\r\n",
+            "  - trinh dien di san\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "### Lễ hội là thời gian thiêng – Tạm thoát khỏi quy luật đời thường\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Nhà nhân học tôn giáo Mircea Eliade, 1907 – 1986, đã phân tích trong công trình _Cái thiêng và cái tục_ – Le Sacré et le Profane, 1957 – rằng con người không thể sống mãi trong thời gian đồng nhất của đời thường – họ cần những khoảng thời gian thiêng, những điểm đứt gãy trong dòng chảy bình thường của thời gian để tái kết nối với nguồn gốc, với những lực lượng tạo ra và duy trì thế giới.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Nhà nhân học người Anh Max Gluckman, 1911 – 1975, đã phân tích trong công trình của mình về những nghi lễ _phản loạn_ – những dịp trong đó những người thấp hơn trong hệ thống thứ bậc được phép thách thức quyền lực của những người cao hơn theo những cách được kiểm soát và nghi thức hóa – như là cơ chế xã hội giúp giảm áp lực của những bất mãn tích tụ mà không đe dọa trật tự xã hội căn bản.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "### Lễ hội được viết sẵn – Khi chương trình thay thế nghi thức\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Nếu lịch đón khách trùng với giờ làm lễ, người tổ chức và người chủ lễ cần ngồi lại để chọn phần nào có thể đổi giờ.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Với người đến dự để cầu an, khoảng lặng trước lúc hành lễ có thể quan trọng hơn cả phần khách du lịch muốn xem.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Khi giới thiệu lễ hội cho khách, người trong làng có thể phải giải thích những việc trước đây ai có mặt cũng đã hiểu. Cách giải thích ấy rồi có khi đi ngược trở vào lời kể trong làng.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Thử đặt lịch lễ của 2 năm cạnh nhau. Một phần việc chỉ rút ngắn vài phút mỗi lần có thể đến một năm nào đó không còn tên trong chương trình.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "### Trả lại quyền kiểm soát cho cộng đồng – Điều kiện tiên quyết\r\n"
+          ]
+        ],
+        [
+          262,
+          1,
+          [
+            "Điều kiện quan trọng thứ hai là sự tồn tại và được công nhận của những người nắm giữ tri thức về lễ hội – những người không chỉ biết thực hiện các nghi thức mà còn hiểu sâu về ý nghĩa của chúng và có thẩm quyền để truyền tải ý nghĩa đó cho thế hệ kế tiếp.\r\n"
+          ]
+        ],
+        [
+          312,
+          43,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          358,
+          1,
+          [
+            "– Turner, Victor. _The Ritual Process: Structure and Anti-Structure._ Aldine, 1969.\r\n"
+          ]
+        ],
+        [
+          360,
+          1,
+          [
+            "– Đinh Gia Khánh & Lê Hữu Tầng, chủ biên. _Lễ hội truyền thống trong đời sống xã hội hiện đại._ Nhà xuất bản Khoa học Xã hội, 1993.\r\n"
+          ]
+        ],
+        [
+          362,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          364,
+          135,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          502,
+          1,
+          [
+            "– [Du lịch thay đổi không gian thiêng ra sao?](https://nhavan.vn/bai-viet/rung-thieng-on-ao)\r\n"
+          ]
+        ],
+        [
+          504,
+          65,
+          [
+            "– [Khi tiếng cồng chiêng thưa dần trong buôn](https://nhavan.vn/bai-viet/am-thanh-bien-mat)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "ngon-ngu-mai-mot.md": {
       "before": "7963072f8bcaed6922956912367498413a1fbd1b33bdc497f56a0036c637629e",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: tieng me de, giao duc song ngu.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. tiếng mẹ đẻ, giáo dục song ngữ, bảo tồn ngôn ngữ.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "4 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: tiếng mẹ đẻ = 100 – 1 N · Không gán dữ liệu từ khóa rộng cho nhan đề. tiếng mẹ đẻ, giáo dục song ngữ, bảo tồn ngôn ngữ.",
+        "  W L241: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L277: kiểm tra thuật ngữ có thông dụng: UNICEF",
+        "  W L281: kiểm tra thuật ngữ có thông dụng: UNICEF",
+        "  W L329: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L331: kiểm tra thuật ngữ có thông dụng: UNICEF",
+        "Bổ sung tags: tieng me de, giao duc song ngu."
+      ],
+      "sources": [
+        "https://unicef.org/vietnam/vi/nguoi-thay-dua-tieng-me-de-lop-hoc",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "6ad75723510120c26576af429c4ec9105e501d08a2f5adbf388fde48a992d244",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Khi trẻ nghe hiểu nhưng ít nói tiếng mẹ đẻ, tri thức nào có thể mai một? Tìm hiểu vai trò của gia đình, việc ghi âm và giáo dục song ngữ trong trường học.\r\n"
+          ]
+        ],
+        [
+          20,
+          0,
+          [
+            "  - tieng me de\r\n",
+            "  - giao duc song ngu\r\n"
+          ]
+        ],
+        [
+          33,
+          0,
+          [
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "## Ngôn ngữ – Vùng lưu trữ ký ức và tri thức dân gian\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "### Tục ngữ, lời hát, câu chuyện – Mọi thứ sống trong ngôn ngữ\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Muốn biết một người gọi tên những cơn mưa trong rừng thế nào, có thể cùng họ nghe lại tiếng mưa. Khi nào họ quyết định đi tiếp, khi nào họ tìm chỗ trú?\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "### Ngôn ngữ là cách nhìn thế giới – Mỗi tiếng nói là một bản đồ văn hóa\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Thay vì ép một cách gọi mùa vụ vào một tháng cố định, người ghi chép có thể hỏi người làm nương nhìn dấu hiệu nào ở cây, đất và nước để biết đã đến lúc thu hoạch.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "Nhà ngôn ngữ học người Đức Wilhelm von Humboldt, 1767 – 1835, đã đề xuất từ thế kỷ XIX rằng mỗi ngôn ngữ không chỉ là công cụ để biểu đạt tư tưởng mà còn định hình tư tưởng theo những cách nhất định.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Nếu người nói dùng 2 từ khác nhau để chỉ màu của lá, hãy xin họ chỉ ngay trên cây. Một từ có thể còn cho biết lá non hay già, dùng được hay chưa.\r\n"
+          ]
+        ],
+        [
+          209,
+          1,
+          [
+            "Cô Lò Thị Mai, giáo viên một trường tiểu học ở Điện Biên, mô tả thực tế mà cô đang đối mặt hàng ngày: _Nhiều em học sinh người Thái, người HMông khi mới vào lớp 1 hầu như không biết tiếng Việt. Các em phải vừa học ngôn ngữ mới vừa học kiến thức, nên tiến độ học tập chậm hơn so với các em người Kinh. Điều đáng lo ngại là sau khi học tiếng Việt thành thạo, nhiều em lại dần quên đi tiếng mẹ đẻ của mình, đặc biệt là khả năng đọc và viết. Kết quả là các em không thể tiếp cận được với những tài liệu văn hóa, lịch sử của dân tộc mình viết bằng chữ cổ._ Hiện tượng này tạo ra một thế hệ mà các nhà ngôn ngữ học gọi là _người nói bán ngôn ngữ_ – semi – speaker – những người không hoàn toàn thành thạo trong bất kỳ ngôn ngữ nào, không đủ tiếng mẹ đẻ để tiếp cận di sản văn hóa của mình và không đủ tiếng Việt hay tiếng Anh để cạnh tranh hiệu quả trên thị trường lao động.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Một thứ tiếng vẫn vang lên trong nghi lễ chưa hẳn còn là tiếng trẻ dùng để rủ bạn đi chơi. Cần quan sát cả 2 hoàn cảnh.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Thứ nhất, trẻ có học nói từ những người trong nhà và dùng tiếng ấy với em nhỏ hơn không? Thứ hai, hiện có bao nhiêu người sử dụng? Thứ ba, họ chiếm bao nhiêu trong cộng đồng đang xét? Hai câu sau cần đi đôi. Cùng 100 người nói có thể là gần cả một bản hoặc chỉ là một nhóm nhỏ giữa nhiều nghìn cư dân.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "### Ghi chép và số hóa – Những nỗ lực đang diễn ra\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "### Giáo dục song ngữ – Tiềm năng và thách thức\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "Hãy thử hình dung một bài toán chia đều 12 quả cho 3 bạn. Một em xếp đúng ba phần nhưng chưa biết nói bằng tiếng Việt mình vừa làm gì. Nếu giáo viên chỉ nghe câu trả lời bằng tiếng Việt, chỗ vướng về từ ngữ rất dễ bị hiểu thành chỗ vướng về phép chia.\r\n"
+          ]
+        ],
+        [
+          273,
+          1,
+          [
+            "Theo UNICEF Việt Nam, từ năm 2008 đến năm 2015, Bộ Giáo dục và Đào tạo với sự hỗ trợ của UNICEF đã thí điểm giáo dục song ngữ trên cơ sở tiếng mẹ đẻ ở Lào Cai, Gia Lai và Trà Vinh với các tiếng Mông, Jrai và Khmer.\r\n"
+          ]
+        ],
+        [
+          275,
+          1,
+          [
+            "Chương trình theo hai nhóm học sinh, mỗi nhóm học một năm mẫu giáo rồi năm năm tiểu học. Nhóm đầu hoàn thành vào năm học 2013 – 2014, nhóm sau vào năm học 2014 – 2015. Đó là lý do thời gian thực hiện thí điểm dài hơn hành trình của từng em.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "Phong trào hồi sinh bắt đầu từ chính cộng đồng, với sáng kiến _kōhanga reo_ – tổ ấm ngôn ngữ – những nhóm học tập cho trẻ nhỏ nơi những người cao tuổi nói tiếng Maori thành thạo truyền dạy ngôn ngữ và văn hóa trong môi trường tự nhiên và đầm ấm.\r\n"
+          ]
+        ],
+        [
+          317,
+          23,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          349,
+          1,
+          [
+            "– UNICEF Việt Nam. _Người thầy đưa tiếng mẹ đẻ vào lớp học._\r\n"
+          ]
+        ],
+        [
+          351,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          353,
+          151,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          507,
+          1,
+          [
+            "– [Vì sao người trẻ khó hiểu lời khấn của ông bà?](https://nhavan.vn/bai-viet/doi-thoai-the-he)\r\n"
+          ]
+        ],
+        [
+          509,
+          65,
+          [
+            "– [Ký ức cộng đồng và quyền kể chuyện](https://nhavan.vn/bai-viet/ky-uc-cong-dong)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "nguoi-di-xe-dap.md": {
       "before": "f30136f2af63f7719de46cb180076dca80f76429e15cb0297d7845c2e4f040fb",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Đối chiếu McCullough, phân biệt ghi chép hành trình với thành tích thi đấu. Bổ sung tags: lich su xe dap, old wheelways, robert mccullough.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. lịch sử xe đạp, old wheelways, robert mccullough.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "0 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: lịch sử xe đạp = 10 – 100 · Không gán dữ liệu từ khóa rộng cho nhan đề. lịch sử xe đạp, old wheelways, robert mccullough.",
+        "  W L228: kiểm tra thuật ngữ có thông dụng: LAW",
+        "  W L250: kiểm tra thuật ngữ có thông dụng: LAW",
+        "Bổ sung tags: lich su xe dap, old wheelways, robert mccullough."
+      ],
+      "sources": [
+        "https://thereader.mitpress.mit.edu/the-19th-century-cyclists-who-rediscovered-the-american-landscape",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "fc737185ef000c3b80779c5d40db4821588807b7cf3c674338ad2deb82c78cc7",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Từ 2 cuốn sổ của nhóm The Thirteen Cyclers ở Baltimore năm 1894, nhìn lại cách người đi xe đạp ở Mỹ ghi chép những con đường, cảnh vật và chỗ dừng chân.\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - lich su xe dap\r\n",
+            "  - old wheelways\r\n",
+            "  - robert mccullough\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Trong _Old Wheelways,_ Robert L. McCullough đọc những ghi chép ấy như tư liệu về cảnh quan. Có những lối nhỏ không còn trên bản đồ ngày nay nhưng vẫn hiện ra qua lời kể của người từng phải xuống xe dắt bộ.\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "## Những người đi xe đạp ở Baltimore cuối thế kỷ XIX\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "Tên hội dễ khiến người ta chú ý đến con số 13. Điều các cuốn sổ cho biết rõ hơn là cách nhóm chọn đường. Họ muốn mở rộng phạm vi những chuyến đi nhưng vẫn phải tính đến mặt đường, bữa ăn và giờ trở về.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "Trong 2 cuốn sổ viết tay, _Route Book_ và _Book of Runs,_ có thể lần theo cả lộ trình lẫn những chuyện xảy ra giữa đường. Robert L. McCullough dùng những chi tiết ấy để đọc lại cảnh quan quanh Baltimore.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Những trang sổ này cho biết khá rõ mặt đường, độ dốc và chỗ dừng chân. Người đọc có thể đặt lộ trình cạnh bản đồ để tìm xem chỗ nào người viết phải vòng xa vì đường xấu.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Tham vọng thám hiểm to lớn của nhóm The Thirteen Cyclers nhanh chóng vấp phải một thực tế vô cùng khắc nghiệt: Sự yếu kém tồi tệ của hệ thống cơ sở hạ tầng giao thông vùng nông thôn Hoa Kỳ vào cuối thế kỷ XIX.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Một dẫn chứng tiêu biểu cho sự chuyển đổi tinh tế này là khi thảo luận về các tác phẩm văn chương lãng mạn kinh điển của Sir Walter Scott, nhà văn vĩ đại Robert Louis Stevenson đã không ngần ngại mô tả Scott chính là _một người mơ mộng vĩ đại, một người thấy được những tầm nhìn phù hợp, đẹp đẽ và hài hước._ Việc ghép hậu tố này vào từ _land_ – đất đai – để tạo ra thuật ngữ mới là một bước đột phá về mặt lý thuyết, định hình nên một danh tính hoàn toàn mới cho những người sử dụng xe đạp.\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Điển hình như Charles Pratt, một trong những thành viên sáng lập của Liên đoàn Người đi xe đạp Mỹ – LAW – vào năm 1880, đồng thời là một ngòi bút đóng góp thường xuyên, đầy tâm huyết cho các ấn phẩm văn học du lịch về chủ đề xe đạp, đã từng đưa ra một lời nhắc nhở sắc bén dành cho độc giả của mình: Ông cho rằng mặc dù khoảng cách xa xôi thường mang đến một sự mê hoặc nhất định, nhưng những mê hoặc thực sự và bền vững nhất không phải lúc nào cũng nằm ở những nơi xa xôi.\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "## Từ ghi chép đường đi đến phong trào cải thiện đường sá\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Phong trào Đường tốt – Good Roads Movement, ban đầu được khởi xướng và tài trợ bởi những người yêu thích xe đạp và Liên đoàn Người đi xe đạp Mỹ – LAW, đã buộc các cấp chính quyền địa phương và liên bang phải thay đổi hoàn toàn tư duy quản lý hạ tầng giao thông.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "nguoi-gia-tram-lang.md": {
       "before": "0b3d6522e324c1f7fd415bda008fbe5b3438a1bb975dfe0132345f0b7efdfcc2",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: ky uc gia dinh, chuyen ke gia dinh, lang nghe nguoi cao tuoi.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. ký ức gia đình, chuyện kể gia đình, lắng nghe người cao tuổi.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "4 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: ký ức gia đình = Không thấy hàng · Không gán dữ liệu từ khóa rộng cho nhan đề. ký ức gia đình, chuyện kể gia đình, lắng nghe người cao tuổi.",
+        "Bổ sung tags: ky uc gia dinh, chuyen ke gia dinh, lang nghe nguoi cao tuoi."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "b32252c42641385a1e43ef57ecfff5c614b1bf2a99175fc93f64a901f8bdc009",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Vì sao ông bà ít kể chuyện hơn dù con cháu vẫn về thăm? Cách bắt đầu một cuộc trò chuyện, nghe lại và lưu giữ ký ức gia đình theo mong muốn của người kể.\r\n"
+          ]
+        ],
+        [
+          22,
+          0,
+          [
+            "  - ky uc gia dinh\r\n",
+            "  - chuyen ke gia dinh\r\n",
+            "  - lang nghe nguoi cao tuoi\r\n"
+          ]
+        ],
+        [
+          34,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "### Từ ông bà đến cha mẹ – Vai trò của người truyền kinh nghiệm sống\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Khi gia đình chưa có ảnh chụp hay sổ ghi chép, có khi chỉ người lớn tuổi nhất còn nhớ vì sao cả nhà từng dời đi.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "### Lời kể, lời ru – Ký ức sống động qua miệng người già\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "### Sự kế thừa kiến thức bản địa – Tri thức không được ghi chép\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "Nếu người nghe vừa xem điện thoại vừa đáp qua loa, người kể khó biết có nên tiếp tục câu chuyện không.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Một lần bị ngắt lời có thể chỉ vì bận. Sau nhiều lần như vậy, người kể có thể thôi nhắc đến chuyện cũ ngay cả khi cả nhà đang rảnh.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "### Xung đột giá trị giữa các thế hệ – Khoảng cách không thể lấp đầy?\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Khi một người thôi kể, người thân cũng mất đi một dịp nhận ra họ đang cần được hỏi thăm hay giúp đỡ.\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "Trong gia đình truyền thống, người già không chỉ là người kể chuyện hay người cho lời khuyên – họ còn là những người thực thi và truyền tải những chuẩn mực đạo đức của cộng đồng theo những cách mà hệ thống giáo dục chính thức không thể thay thế.\r\n"
+          ]
+        ],
+        [
+          207,
+          1,
+          [
+            "Qua chuyện ông bà từng sợ hãi, thất bại và làm lại, trẻ có thể tìm được lời để nói về một nỗi lo của chính mình.\r\n"
+          ]
+        ],
+        [
+          211,
+          1,
+          [
+            "## Khôi phục tiếng nói – Những điều kiện để người già được lắng nghe lại\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Có người chỉ muốn ngồi yên bên con cháu. Được chọn lúc kể và lúc dừng cũng là một phần của việc được lắng nghe.\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          273,
+          63,
+          [
+            "– Halbwachs, Maurice. _La Mémoire collective_ – Ký ức tập thể. Presses Universitaires de France, 1950.\r\n"
+          ]
+        ],
+        [
+          339,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          341,
+          117,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          461,
+          1,
+          [
+            "– [Bữa cơm gia đình dạy trẻ những gì?](https://nhavan.vn/bai-viet/bua-com-vang-nguoi)\r\n"
+          ]
+        ],
+        [
+          463,
+          65,
+          [
+            "– [Khi gia đình thuê dịch vụ tang lễ trọn gói](https://nhavan.vn/bai-viet/dam-ma-voi-vang)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "nguoi-tre-khong-que.md": {
       "before": "53f439a700453ba32fc9d69ffdca6bb29abdc1b75ee4589d83215a7992de91e2",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: cam giac thuoc ve, nguoi tre xa que, que huong va can tinh.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. cảm giác thuộc về, người trẻ xa quê, quê hương và căn tính.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "4 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: cảm giác thuộc về = 10 – 100 · Không gán dữ liệu từ khóa rộng cho nhan đề. cảm giác thuộc về, người trẻ xa quê, quê hương và căn tính.",
+        "  W L173: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "Bổ sung tags: cam giac thuoc ve, nguoi tre xa que, que huong va can tinh."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ed93a03ffeb3b26367a455404329b34d7559644b9bf76750cc64a27e5318b0f3",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Sinh ở một nơi, lớn lên ở nơi khác, người trẻ gọi đâu là quê? Những lần về Tết, quan hệ họ hàng và bạn bè ở thành phố gợi ra nhiều cách hiểu về quê hương.\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "  - cam giac thuoc ve\r\n",
+            "  - nguoi tre xa que\r\n",
+            "  - que huong va can tinh\r\n"
+          ]
+        ],
+        [
+          39,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "## Căn tính và quê hương – Mối quan hệ nền tảng\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "### Bản sắc không hình thành trong chân không – Vai trò của cộng đồng và lịch sử gia đình\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Triết gia người Canada Charles Taylor, trong công trình _Nguồn gốc của bản thân_ – Sources of the Self, 1989, đã lập luận rằng căn tính của một người không thể hình thành trong sự cô lập mà luôn được định nghĩa trong mối quan hệ với một cộng đồng, một lịch sử và một tập hợp các câu chuyện mang ý nghĩa. _Tôi là ai_ không bao giờ có thể được trả lời đầy đủ chỉ bằng những đặc điểm cá nhân – nghề nghiệp, sở thích, tính cách – mà cần đến những tham chiếu về nguồn gốc, về những người đã định hình mình và về những câu chuyện mà mình là một phần của chúng.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Nhà tâm lý học phát triển Erik Erikson, 1902 – 1994, người đã xây dựng lý thuyết về các giai đoạn phát triển căn tính, nhấn mạnh rằng giai đoạn thanh thiếu niên là thời điểm quan trọng nhất trong quá trình hình thành căn tính – khi người trẻ cần có đủ vật liệu tâm lý để trả lời câu hỏi _tôi là ai_ theo những cách ổn định và có ý nghĩa.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Một câu trả lời về quê quán thường cho người hỏi biết thêm mình thuộc về những ai.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Có người tìm chỗ dựa ở họ hàng trong làng, người khác tìm thấy điều ấy trong nhóm bạn ở nơi mình lớn lên.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Nhà triết học người Pháp Gaston Bachelard, 1884 – 1962, trong công trình _Thi học của không gian_ – La Poétique de l'espace, 1958 – đã phân tích cách thức ngôi nhà – với những góc tối, những bậc cầu thang, những căn phòng mang ký ức – trở thành nền tảng của ý thức và tưởng tượng.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Ra thành phố, một người có thể mất nhiều năm mới tìm được người mình có thể nhờ đón con hoặc trông nhà lúc đi vắng.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "## Thế hệ không quê – Chân dung và trải nghiệm\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "### Người ở giữa hai thế giới – Không hoàn toàn thuộc về đâu\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Trên giấy tờ, quê quán có thể rất rõ. Còn để biết đường sang nhà bà con hay cách xưng hô trong một đám giỗ, người trẻ cần những lần có mặt.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "### Thành phố – Không gian mới nhưng không phải cộng đồng mới\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Kết quả là một sự cô đơn đặc biệt – không phải cô đơn vì thiếu người xung quanh mà cô đơn vì thiếu cảm giác thuộc về một tập thể có ý nghĩa và có thể dựa vào được trong những lúc khó khăn.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "### Tìm kiếm bản sắc qua những kênh thay thế – Mạng xã hội, nhóm đồng hương và văn hóa đại chúng\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Chọn cách trả lời nào cũng có lúc khiến người nói thấy mình bỏ sót một phần đời.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "### Tìm lại câu chuyện gia đình – Chủ động ghi chép và tái kết nối\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Gắn bó với nơi đang sống không buộc người ta phải từ bỏ nơi gia đình từng sống.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Nhà tư tưởng hậu thực dân Homi K. Bhabha đã phát triển khái niệm _the third space_ – không gian thứ ba – để mô tả những bản sắc văn hóa được tạo ra trong sự gặp gỡ và đan xen giữa các nền văn hóa, không thuần túy thuộc về bên này hay bên kia mà tạo ra điều gì đó mới và không thể quy về bất kỳ nguồn gốc đơn thuần nào.\r\n"
+          ]
+        ],
+        [
+          278,
+          13,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          294,
+          53,
+          [
+            "– Bachelard, Gaston. _La Poétique de l'espace_ – Thi học của không gian. Presses Universitaires de France, 1958.\r\n"
+          ]
+        ],
+        [
+          350,
+          8,
+          []
+        ],
+        [
+          360,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          362,
+          103,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          468,
+          1,
+          [
+            "– [Di cư và sự mai một tri thức làng quê](https://nhavan.vn/bai-viet/di-cu-van-hoa)\r\n"
+          ]
+        ],
+        [
+          470,
+          65,
+          [
+            "– [Đô thị hóa và quan hệ giữa các thế hệ](https://nhavan.vn/bai-viet/cau-truc-gia-dinh)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "rung-thieng-on-ao.md": {
       "before": "48aee8fd391b1c063925664cad6dd4532e6d81c876bd4e1cb7dfb542f84e7df9",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: khong gian thieng, du lich cong dong, quy tac tham quan.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. không gian thiêng, du lịch cộng đồng, quy tắc tham quan.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "4 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: du lịch tâm linh = 100 – 1 N · Không gán dữ liệu từ khóa rộng cho nhan đề. không gian thiêng, du lịch cộng đồng, quy tắc tham quan.",
+        "  W L255: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "Bổ sung tags: khong gian thieng, du lich cong dong, quy tac tham quan."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d13bda066707ce00759811a89cf11372048e571d70c1c7e873a252c1409fffe3",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Khi nhà rông, rừng thiêng và nơi hành lễ đón khách du lịch, ai quyết định lối vào của khách, giờ tham quan và những lúc người đến thăm cần cất máy ảnh đi?\r\n"
+          ]
+        ],
+        [
+          19,
+          0,
+          [
+            "  - khong gian thieng\r\n",
+            "  - du lich cong dong\r\n",
+            "  - quy tac tham quan\r\n"
+          ]
+        ],
+        [
+          29,
+          0,
+          [
+            "\r\n",
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Ở nơi có nhà rông, cần hỏi dân làng những dịp nào ngôi nhà được dùng để họp, khi nào để làm lễ và ai có thể vào.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Trong một ngôi nhà đón khách, nếu gian thờ nằm trên lối đi chung, gia chủ có thể phải đổi giờ cúng hoặc xin khách chờ bên ngoài.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Không gian trong các cộng đồng truyền thống không phải là không gian trung lập, đồng nhất – đó là hệ thống phân tầng phức tạp trong đó một số nơi chốn thiêng hơn, mạnh hơn và nguy hiểm hơn những nơi khác, và mỗi tầng bậc đó đòi hỏi những cách ứng xử, những nghi thức và những điều kiện cụ thể để có thể tiếp cận một cách an toàn và đúng đắn.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "### Từ không gian thiêng đến điểm checkin – Cơ chế của sự biến đổi\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Một cách kiểm tra là hỏi người chủ lễ sẽ gọi nơi ấy thế nào khi nói với con cháu, rồi so với tên dùng trong tờ giới thiệu du lịch.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Ở một khu rừng có cả nội quy tham quan và quy ước của làng, hãy thử hỏi ai được đặt biển, ai có thể đóng lối vào và ai xử lý khi khách đi sai đường.\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Câu trả lời giúp phân biệt một quy ước còn được thực hành với một quy ước chỉ còn được kể lại cho khách nghe.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Một khoảnh rừng được kiêng chặt cây có thể đồng thời giữ nguồn nước của làng. Muốn đánh giá tác dụng ấy phải xem cả địa hình, dòng nước và cách người dân sử dụng rừng.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "## Cân bằng giữa mở cửa và gìn giữ – Những hướng tiếp cận khả thi\r\n"
+          ]
+        ],
+        [
+          272,
+          1,
+          [
+            "Sau một mùa đón khách, có thể mời người trông coi, người làm lễ và người dẫn đường cùng xem lại những hôm phải đổi lịch hoặc khép cửa.\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "### Giáo dục và nhận thức – Xây dựng nền tảng cho sự thay đổi\r\n"
+          ]
+        ],
+        [
+          314,
+          1,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          316,
+          1,
+          [
+            "– Eliade, Mircea. _Le Sacré et le Profane_ – Cái thiêng và cái tục. Gallimard, 1957.\r\n"
+          ]
+        ],
+        [
+          318,
+          51,
+          [
+            "– Turner, Victor. _The Ritual Process: Structure and Anti-Structure._ Aldine, 1969.\r\n"
+          ]
+        ],
+        [
+          372,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          374,
+          127,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          504,
+          1,
+          [
+            "– [Khi nghi lễ cộng đồng lên sân khấu](https://nhavan.vn/bai-viet/nghi-le-cong-dong)\r\n"
+          ]
+        ],
+        [
+          506,
+          65,
+          [
+            "– [Khi trang phục dân tộc thành đồng phục](https://nhavan.vn/bai-viet/dong-hoa-ban-sac)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "tai-thiet-ban-sac.md": {
       "before": "0a13fabe199f79c2db41b67029c3406e27cad57871e84a800b2927b27ae3a557",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Tổ chức phần giới thiệu và mục lục chung của dự án, nối 17 bài còn lại. Bổ sung tags: van hoa dan toc mong, tieng mong, mu cang chai.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. văn hóa dân tộc mông, tiếng mông, mù cang chải.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "23 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: văn hóa dân tộc mông = 10 – 100 · Không gán dữ liệu từ khóa rộng cho nhan đề. văn hóa dân tộc mông, tiếng mông, mù cang chải.",
+        "  W L247: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L445: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L449: kiểm tra thuật ngữ có thông dụng: SIL",
+        "  W L457: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L577: kiểm tra thuật ngữ có thông dụng: GDP",
+        "Bổ sung tags: van hoa dan toc mong, tieng mong, mu cang chai."
+      ],
+      "sources": [
+        "https://ich.unesco.org/en/convention",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "c8512bc683569506f56be58b296ab7634e7d2c325cfdc0a2392742bafc753183",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Từ buổi gặp ở Mù Cang Chải đến những bản ghi tiếng Mông, người trẻ có thể cùng người kể quyết định cách lưu, dịch và trao lại ký ức cho cộng đồng ra sao?\r\n"
+          ]
+        ],
+        [
+          33,
+          0,
+          [
+            "  - van hoa dan toc mong\r\n",
+            "  - tieng mong\r\n",
+            "  - mu cang chai\r\n"
+          ]
+        ],
+        [
+          44,
+          0,
+          [
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Đó là một buổi chiều mà 17 người trẻ người Mông – sinh viên đại học, công nhân khu công nghiệp và nhân viên văn phòng đang sống ở Hà Nội và Thành phố Hồ Chí Minh – đã tự thuê xe về quê để ngồi với 7 người già trong bản, những người già cuối cùng còn nhớ đầy đủ những điệu khèn cổ, những bài hát nghi lễ và những câu chuyện nguồn gốc của dòng họ.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Đó là nỗ lực đặt câu hỏi căn bản nhất: Sau tất cả những gì đã được nhìn nhận và phân tích qua 17 bài viết về sự phai mờ, đứt gãy và mất mát văn hóa – về ký ức tập thể, ngôn ngữ, âm nhạc, không gian thiêng, lễ hội, gia đình, tang lễ, [di cư](https://nhavan.vn/bai-viet/di-cu-van-hoa) và cơ thể – điều gì thực sự cần được làm?\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "## Nhìn lại toàn cảnh – Những gì đã được nhận diện\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Khi người duy nhất còn nhớ một bài hát muốn truyền lại, chuyện đầu tiên là tìm được người chịu đến nghe nhiều lần.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "## Tái thiết là gì – Và không phải là gì?\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "### Không phải bảo tồn theo nghĩa đông cứng – Tái thiết là quá trình sống động\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Một cách làm cũ chỉ có thể tiếp tục nếu người đang sống với nó còn thấy cần và có thể điều chỉnh nó trong hoàn cảnh mới.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "### Không phải áp đặt từ bên ngoài – Tái thiết phải xuất phát từ bên trong\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "### Không phải chối bỏ hiện đại – Tái thiết là đàm phán có ý thức với hiện đại\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "### Điều kiện thứ nhất – Nhận thức về giá trị, không chỉ về sự mất mát\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "### Điều kiện thứ hai – Không gian và thời gian cho thực hành, không chỉ cho triển lãm\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "### Điều kiện thứ ba – Chuỗi liên thế hệ được phục hồi và tăng cường\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "### Điều kiện thứ tư – Quyền tự quyết văn hóa và sự công nhận thể chế\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "### Tự trao quyền văn hóa – Khi cộng đồng tự quyết định\r\n"
+          ]
+        ],
+        [
+          304,
+          1,
+          [
+            "### Cá nhân và gia đình – Những lựa chọn hàng ngày tạo nên tổng thể\r\n"
+          ]
+        ],
+        [
+          312,
+          1,
+          [
+            "Muốn học nghề, người trẻ còn cần thời gian, nguyên liệu và một người sẵn lòng dạy. Những thứ ấy ít khi do một mình người học quyết định.\r\n"
+          ]
+        ],
+        [
+          316,
+          1,
+          [
+            "### Nhà nghiên cứu và học giả – Từ quan sát sang tham gia\r\n"
+          ]
+        ],
+        [
+          328,
+          1,
+          [
+            "### Nhà nước – Từ quản lý sang tạo điều kiện\r\n"
+          ]
+        ],
+        [
+          368,
+          1,
+          [
+            "Nhà triết học Edmund Burke, 1729 – 1797, đã viết về xã hội như là một khế ước không chỉ giữa những người đang sống mà còn giữa người đang sống, người đã chết và người chưa được sinh ra. Quan điểm đó – về trách nhiệm của thế hệ hiện tại với cả quá khứ và tương lai – có thể được áp dụng hoàn toàn phù hợp vào câu chuyện về ký ức văn hóa.\r\n"
+          ]
+        ],
+        [
+          384,
+          1,
+          [
+            "Nhà ngôn ngữ học Daniel Nettle và nhà nhân học Suzanne Romaine, trong công trình _Nếm sự tuyệt chủng_ – Vanishing Voices, 2000, đã chỉ ra mối liên hệ chặt chẽ giữa sự đa dạng ngôn ngữ và sự đa dạng sinh học – những vùng có ngôn ngữ phong phú nhất thường cũng là những vùng có đa dạng sinh học phong phú nhất vì cùng những điều kiện sinh thái phức tạp tạo ra cả hai.\r\n"
+          ]
+        ],
+        [
+          406,
+          1,
+          [
+            "Buổi chiều ở Mù Cang Chải, khi 17 người trẻ ngồi với 7 người già và những câu chuyện bắt đầu chảy từ phía người già sang phía người trẻ, điều đang xảy ra không chỉ là sự truyền tải thông tin. Đó là sự phục hồi của một chuỗi liên tục – chuỗi kết nối những người đang sống với những người đã sống và với những người sẽ sống.\r\n"
+          ]
+        ],
+        [
+          416,
+          1,
+          [
+            "Danh mục dưới đây dùng chung cho dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại._ Các tài liệu được xếp theo vấn đề để người đọc có thể tìm lại khái niệm hoặc đối chiếu cách tiếp cận của từng ngành.\r\n"
+          ]
+        ],
+        [
+          422,
+          1,
+          [
+            "– Halbwachs, Maurice. _La Mémoire collective_ – Ký ức tập thể. Presses Universitaires de France, 1950.\r\n"
+          ]
+        ],
+        [
+          424,
+          1,
+          [
+            "– Nora, Pierre. _Les Lieux de mémoire_ – Những nơi chốn ký ức, 3 tập. Gallimard, 1984 – 1992.\r\n"
+          ]
+        ],
+        [
+          426,
+          1,
+          [
+            "– Ricœur, Paul. _La Mémoire, l'histoire, l'oubli_ – Ký ức, lịch sử, sự lãng quên. Éditions du Seuil, 2000.\r\n"
+          ]
+        ],
+        [
+          429,
+          4,
+          []
+        ],
+        [
+          450,
+          2,
+          []
+        ],
+        [
+          456,
+          1,
+          [
+            "– Hood, Mantle. _The Ethnomusicologist._ McGraw-Hill, 1971.\r\n"
+          ]
+        ],
+        [
+          460,
+          4,
+          []
+        ],
+        [
+          466,
+          1,
+          [
+            "– Eliade, Mircea. _Le Sacré et le Profane_ – Cái thiêng và cái tục. Gallimard, 1957.\r\n"
+          ]
+        ],
+        [
+          468,
+          1,
+          [
+            "– Turner, Victor. _The Ritual Process: Structure and Anti-Structure._ Aldine, 1969.\r\n"
+          ]
+        ],
+        [
+          472,
+          5,
+          [
+            "– Bachelard, Gaston. _La Poétique de l'espace_ – Thi học của không gian. Presses Universitaires de France, 1958.\r\n"
+          ]
+        ],
+        [
+          486,
+          4,
+          []
+        ],
+        [
+          496,
+          8,
+          []
+        ],
+        [
+          506,
+          1,
+          [
+            "– Debord, Guy. _La Société du spectacle_ – Xã hội của màn diễn. Buchet-Chastel, 1967.\r\n"
+          ]
+        ],
+        [
+          508,
+          7,
+          [
+            "– Bourdieu, Pierre. _La Distinction: Critique sociale du jugement_ – Sự phân biệt: Phê phán xã hội về phán đoán thẩm mỹ. Minuit, 1979.\r\n"
+          ]
+        ],
+        [
+          518,
+          3,
+          [
+            "– Ngô Đức Thịnh, chủ biên. _Văn hóa vùng và phân vùng văn hóa Việt Nam._ Nhà xuất bản Trẻ, 2004.\r\n"
+          ]
+        ],
+        [
+          528,
+          1,
+          [
+            "– Đinh Gia Khánh & Lê Hữu Tầng, chủ biên. _Lễ hội truyền thống trong đời sống xã hội hiện đại._ Nhà xuất bản Khoa học Xã hội, 1993.\r\n"
+          ]
+        ],
+        [
+          532,
+          6,
+          []
+        ],
+        [
+          540,
+          1,
+          [
+            "Nguyễn Đan Nguyên và các cộng sự thực hiện dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ từ năm 2025. Câu hỏi nối 18 bài viết là ai còn cơ hội thực hành, ai được học và ai quyết định điều gì sẽ được trao lại.\r\n"
+          ]
+        ],
+        [
+          622,
+          1,
+          [
+            "– [Sáp nhập xã và ký ức về tên làng cũ](https://nhavan.vn/bai-viet/ky-uc-tap-the)\r\n"
+          ]
+        ],
+        [
+          624,
+          1,
+          [
+            "– [Ký ức cộng đồng và những câu chuyện bị quên](https://nhavan.vn/bai-viet/ky-uc-lang-quen)\r\n"
+          ]
+        ],
+        [
+          626,
+          1,
+          [
+            "– [Ký ức cộng đồng và quyền kể chuyện](https://nhavan.vn/bai-viet/ky-uc-cong-dong)\r\n"
+          ]
+        ],
+        [
+          628,
+          1,
+          [
+            "– [Bản sắc làng quê khi ký ức dần phai](https://nhavan.vn/bai-viet/ban-sac-tan-phai)\r\n"
+          ]
+        ],
+        [
+          632,
+          1,
+          [
+            "– [Khi tiếng mẹ đẻ mất dần người sử dụng](https://nhavan.vn/bai-viet/ngon-ngu-mai-mot)\r\n"
+          ]
+        ],
+        [
+          634,
+          1,
+          [
+            "– [Vì sao người trẻ khó hiểu lời khấn của ông bà?](https://nhavan.vn/bai-viet/doi-thoai-the-he)\r\n"
+          ]
+        ],
+        [
+          636,
+          1,
+          [
+            "– [Khi tiếng cồng chiêng thưa dần trong buôn](https://nhavan.vn/bai-viet/am-thanh-bien-mat)\r\n"
+          ]
+        ],
+        [
+          640,
+          1,
+          [
+            "– [Khi trang phục dân tộc thành đồng phục](https://nhavan.vn/bai-viet/dong-hoa-ban-sac)\r\n"
+          ]
+        ],
+        [
+          642,
+          1,
+          [
+            "– [Du lịch thay đổi không gian thiêng ra sao?](https://nhavan.vn/bai-viet/rung-thieng-on-ao)\r\n"
+          ]
+        ],
+        [
+          644,
+          1,
+          [
+            "– [Khi nghi lễ cộng đồng lên sân khấu](https://nhavan.vn/bai-viet/nghi-le-cong-dong)\r\n"
+          ]
+        ],
+        [
+          648,
+          1,
+          [
+            "– [Đô thị hóa và quan hệ giữa các thế hệ](https://nhavan.vn/bai-viet/cau-truc-gia-dinh)\r\n"
+          ]
+        ],
+        [
+          650,
+          1,
+          [
+            "– [Bữa cơm gia đình dạy trẻ những gì?](https://nhavan.vn/bai-viet/bua-com-vang-nguoi)\r\n"
+          ]
+        ],
+        [
+          652,
+          1,
+          [
+            "– [Khi người già không còn kể chuyện nhà](https://nhavan.vn/bai-viet/nguoi-gia-tram-lang)\r\n"
+          ]
+        ],
+        [
+          654,
+          1,
+          [
+            "– [Khi gia đình thuê dịch vụ tang lễ trọn gói](https://nhavan.vn/bai-viet/dam-ma-voi-vang)\r\n"
+          ]
+        ],
+        [
+          658,
+          1,
+          [
+            "– [Di cư và sự mai một tri thức làng quê](https://nhavan.vn/bai-viet/di-cu-van-hoa)\r\n"
+          ]
+        ],
+        [
+          660,
+          1,
+          [
+            "– [Người trẻ xa quê và cảm giác thuộc về](https://nhavan.vn/bai-viet/nguoi-tre-khong-que)\r\n"
+          ]
+        ],
+        [
+          662,
+          1,
+          [
+            "– [Mạng xã hội và áp lực về ngoại hình](https://nhavan.vn/bai-viet/tieu-chuan-hinh-the)\r\n"
+          ]
+        ],
+        [
+          666,
+          1,
+          [
+            "– Người trẻ Mông gìn giữ ký ức cộng đồng\r\n"
+          ]
+        ],
+        [
+          668,
+          1,
+          [
+            "18 bài trong dự án có thể đọc theo từng chủ đề hoặc theo những mối liên hệ giữa chúng. Một cuộc di cư có thể làm đổi giờ ăn của một gia đình, cách ông bà nói chuyện với cháu và cả dịp những người đi xa trở về dự lễ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "tieu-chuan-hinh-the.md": {
       "before": "4d7523ac692f69f8db806fb08c0b3b03d94fa368bb0d911353da8d07f3702407",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Chọn tài liệu theo chủ đề và liên kết tới danh mục chung. Đưa phạm vi minh họa lên trước lời kể, thay phát biểu thiếu nguồn bằng tình huống có thể đối chiếu. Bổ sung tags: ap luc ngoai hinh, hinh anh co the, bo loc anh.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. áp lực ngoại hình, hình ảnh cơ thể, bộ lọc ảnh.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "3 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: áp lực ngoại hình = Không thấy hàng · Không gán dữ liệu từ khóa rộng cho nhan đề. áp lực ngoại hình, hình ảnh cơ thể, bộ lọc ảnh.",
+        "  W L92: kiểm tra thuật ngữ có thông dụng: USD",
+        "  W L238: kiểm tra thuật ngữ có thông dụng: THCS",
+        "Bổ sung tags: ap luc ngoai hinh, hinh anh co the, bo loc anh."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d90e3bbd64cd3517a71e9b695f9c5ec5d6c872d0de15867127691782fb53afa5",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Bộ lọc ảnh, quảng cáo và thói quen so sánh trên mạng xã hội tác động thế nào đến cách ta nhìn cơ thể mình? Cách nhận ra lời mời mua hàng sau lời khuyên làm đẹp.\r\n"
+          ]
+        ],
+        [
+          20,
+          0,
+          [
+            "  - ap luc ngoai hinh\r\n",
+            "  - hinh anh co the\r\n",
+            "  - bo loc anh\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._\r\n",
+            "\r\n",
+            "Mỗi sáng, trước khi ra khỏi giường, Trần Thị Ngọc Anh, 24 tuổi, mở điện thoại và dành khoảng 15 phút lướt qua Instagram.\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "## Cơ thể như vốn xã hội – Từ truyền thống đến thị trường\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "### Cơ thể trong văn hóa truyền thống Việt Nam – Biểu tượng và ý nghĩa cộng đồng\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "### Từ cơ thể sống đến cơ thể được nhìn – Sự chuyển dịch trong thời đại truyền thông\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Nhà xã hội học người Pháp Guy Debord, 1931 – 1994, trong công trình _Xã hội của màn diễn_ – La Société du spectacle, 1967 – đã phân tích một quá trình mà ông gọi là sự chuyển dịch từ _being_ sang _having_ sang _appearing_ – từ _tồn tại_ sang _có_ sang _trông như có._ Trong xã hội của màn diễn, điều quan trọng không phải là bạn là ai hay bạn có gì, mà là bạn trông như thế nào trong mắt người khác.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Hãy nhìn xem ai trả tiền để hình ảnh ấy xuất hiện và món hàng nào được đặt cạnh nó.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "### Kinh tế học của sự không hài lòng – Ai được lợi từ bất an về cơ thể\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Khi cùng một quảng cáo vừa chỉ ra khuyết điểm vừa bán cách khắc phục, cảm giác không hài lòng của người xem có thể đem lại lợi ích cho người bán.\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Khi so mình với một người có ngoại hình mà ta mong muốn, ta thường chỉ thấy bức ảnh họ chọn đăng. Ánh sáng, tư thế, góc chụp và những lần chỉnh sửa trước đó lại nằm ngoài khung hình.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Không thể nhìn một tấm ảnh hay một lần bỏ bữa để kết luận ai đó mắc rối loạn ăn uống. Điều cần lưu ý là nỗi lo về hình thể có ảnh hưởng đến việc ăn uống và sinh hoạt hằng ngày hay không.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Nếu nỗi lo ấy kéo dài, người trong cuộc có thể tìm đến nhân viên y tế để được đánh giá và hỗ trợ.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Trước đây người xem có thể bắt gặp một hình mẫu trên bìa tạp chí. Nay họ còn có thể đặt khuôn mặt mình cạnh một phiên bản đã được bộ lọc sửa ngay trên điện thoại.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Khi ấy, người được đem ra so sánh với ta có khi chính là ta ở bức ảnh vừa chỉnh.\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Có người không gặp khó khăn trong ăn uống nhưng lại ngại xuất hiện trong ảnh chung, tránh đến chỗ đông người hoặc mất nhiều thời gian chỉnh ảnh trước khi đăng.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Một hướng tiếp cận tâm lý quan trọng là giúp người ta xây dựng mối quan hệ với cơ thể dựa trên những gì cơ thể có thể làm hơn là trên những gì cơ thể trông như thế nào – một sự chuyển dịch từ _body image_ – hình ảnh cơ thể – sang _body functionality_ – chức năng cơ thể.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Có thể bắt đầu bằng việc để ý sau khi xem những tài khoản nào mình thấy dễ chịu, sau những tài khoản nào mình chỉ muốn tìm lỗi trên gương mặt.\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "## Tài liệu đọc thêm\r\n"
+          ]
+        ],
+        [
+          279,
+          1,
+          [
+            "– Debord, Guy. _La Société du spectacle_ – Xã hội của màn diễn. Buchet-Chastel, 1967.\r\n"
+          ]
+        ],
+        [
+          281,
+          1,
+          [
+            "– Bourdieu, Pierre. _La Distinction: Critique sociale du jugement_ – Sự phân biệt: Phê phán xã hội về phán đoán thẩm mỹ. Minuit, 1979.\r\n"
+          ]
+        ],
+        [
+          283,
+          1,
+          [
+            "## Đọc tiếp trong dự án Di sản sống\r\n"
+          ]
+        ],
+        [
+          285,
+          179,
+          [
+            "Bài viết thuộc dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại_ của Nguyễn Đan Nguyên và các cộng sự. Phần giới thiệu phương pháp, tài liệu chung và danh mục 18 bài nằm cuối bài [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac).\r\n"
+          ]
+        ],
+        [
+          467,
+          1,
+          [
+            "– [Khi trang phục dân tộc thành đồng phục](https://nhavan.vn/bai-viet/dong-hoa-ban-sac)\r\n"
+          ]
+        ],
+        [
+          469,
+          65,
+          [
+            "– [Người trẻ xa quê và cảm giác thuộc về](https://nhavan.vn/bai-viet/nguoi-tre-khong-que)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     },
     "van-hoa-di-san.md": {
       "before": "cadb01bbc2d6e350b39d06744f527e25210d659f2c17f55c93ba666be53f8504",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Tách phụ lục bảng hỏi năm 2016, giữ lựa chọn nguyên bản, bỏ so sánh số nhà vườn không cùng cơ sở. Bổ sung tags: di san van hoa hue, nguoi tre hue, lang nghe truyen thong.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không gán dữ liệu từ khóa rộng cho nhan đề. di sản văn hóa huế, người trẻ huế, làng nghề truyền thống.",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "0 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 30/12/2026 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · trung bình tháng: di sản văn hóa huế = 10 – 100 · Không gán dữ liệu từ khóa rộng cho nhan đề. di sản văn hóa huế, người trẻ huế, làng nghề truyền thống.",
+        "  W L88: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L98: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L100: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L122: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L124: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L340: kiểm tra thuật ngữ có thông dụng: HCM",
+        "  W L340: kiểm tra thuật ngữ có thông dụng: TP",
+        "  W L346: kiểm tra thuật ngữ có thông dụng: AR",
+        "  W L346: kiểm tra thuật ngữ có thông dụng: VR",
+        "  W L348: kiểm tra thuật ngữ có thông dụng: VR",
+        "  W L366: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L370: kiểm tra thuật ngữ có thông dụng: EDM",
+        "  W L456: kiểm tra thuật ngữ có thông dụng: TP",
+        "  W L462: kiểm tra thuật ngữ có thông dụng: UNESCO",
+        "  W L538: kiểm tra thuật ngữ có thông dụng: VN",
+        "Bổ sung tags: di san van hoa hue, nguoi tre hue, lang nghe truyen thong."
+      ],
+      "sources": [
+        "https://ich.unesco.org/en/RL/nha-nhac-vietnamese-court-music-00074",
+        "https://ich.unesco.org/en/convention",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d05b86b511ae297126b1f30138efd7b7ca84d03eed37cce9d68c4c3e27243811",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Từ bảng hỏi năm 2016 của nhóm Vân Tím đến hoạt động ở làng nghề, tìm hiểu cách người trẻ Huế tiếp cận di tích, âm nhạc và nghề thủ công của địa phương.\r\n"
+          ]
+        ],
+        [
+          19,
+          0,
+          [
+            "  - di san van hoa hue\r\n",
+            "  - nguoi tre hue\r\n",
+            "  - lang nghe truyen thong\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Xây dựng mô hình: Đề xuất một mô hình hợp tác đa bên – multi stakeholder model – giữa chính quyền, nhà trường, gia đình, doanh nghiệp, và cộng đồng thanh niên để bảo tồn di sản Huế một cách bền vững.\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "### Khái niệm văn hóa – Di sản\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "Văn hóa – culture – được UNESCO định nghĩa là _tập hợp các đặc điểm riêng biệt về tinh thần, vật chất, trí tuệ và cảm xúc, tạo nên bản sắc của một xã hội hoặc một nhóm xã hội_ – UNESCO, 1982.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Theo nhà nghiên cứu văn hóa Việt Nam Trần Ngọc Thêm năm 1996, văn hóa là _hệ thống hữu cơ các giá trị vật chất và tinh thần do con người sáng tạo và tích lũy trong quá trình hoạt động xã hội._ Tại Huế, văn hóa được thể hiện qua các giá trị đặc trưng như kiến trúc nhà rường, ẩm thực cung đình với các món như bánh bèo, bánh khoái, và chè Huế, cũng như các loại hình nghệ thuật như Nhã nhạc cung đình, ca Huế, và các lễ hội truyền thống như lễ tế Nam Giao.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Di sản văn hóa – cultural heritage – bao gồm các giá trị được truyền từ thế hệ này sang thế hệ khác, chia thành hai loại chính: Di sản vật thể – tangible heritage – và di sản phi vật thể – intangible heritage.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Ở Huế, có thể đối chiếu Quần thể di tích Cố đô Huế với Nhã nhạc cung đình Việt Nam. Một bên giúp ta tìm hiểu những không gian kiến trúc còn lại, bên kia đòi hỏi phải lắng nghe và tìm hiểu cách nghệ nhân trao truyền âm nhạc.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "### Tình hình bảo tồn văn hóa – Di sản tại Huế hiện nay\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "#### Lý thuyết hành vi có kế hoạch – Theory of Planned Behavior\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "### Đặc điểm tâm lý – Xã hội của người trẻ Huế\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "### Thái độ – Quan điểm của người trẻ Huế về việc bảo tồn văn hóa – di sản\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "Nhịp sống bận rộn và sự thay đổi trong cấu trúc gia đình – nhiều gia đình hạt nhân thay vì gia đình đa thế hệ – đã khiến các hoạt động truyền thống như kể chuyện về lịch sử Huế, dạy con cháu về ca Huế, hay học nghề thủ công không còn phổ biến.\r\n"
+          ]
+        ],
+        [
+          305,
+          1,
+          [
+            "## Giải pháp để bảo tồn văn hóa – Di sản tại Huế gắn với người trẻ\r\n"
+          ]
+        ],
+        [
+          309,
+          1,
+          [
+            "### Đổi mới phương pháp truyền thông – Giáo dục về văn hóa\r\n"
+          ]
+        ],
+        [
+          331,
+          1,
+          [
+            "### Khuyến khích người trẻ làm chủ di sản thông qua khởi nghiệp – Sáng tạo\r\n"
+          ]
+        ],
+        [
+          335,
+          1,
+          [
+            "Chính quyền và doanh nghiệp có thể hỗ trợ thanh niên bằng cách cung cấp các quỹ đầu tư, không gian làm việc chung – co – working space, và các chương trình đào tạo về khởi nghiệp văn hóa.\r\n"
+          ]
+        ],
+        [
+          343,
+          1,
+          [
+            "Công nghệ là công cụ mạnh mẽ để thu hút thanh niên, đặc biệt trong bối cảnh cách mạng công nghiệp 4.0. Các ứng dụng thực tế ảo – VR – và thực tế tăng cường – AR – có thể tái hiện các di tích như Kinh thành Huế thời Nguyễn, cho phép thanh niên khám phá di sản một cách sinh động.\r\n"
+          ]
+        ],
+        [
+          347,
+          1,
+          [
+            "Ngoài ra, các trò chơi điện tử – video games – lấy cảm hứng từ di sản cũng là một cách tiếp cận sáng tạo. Một ví dụ thành công là trò chơi _Lạc Việt_ tại Hà Nội, nơi người chơi khám phá văn hóa Việt Nam qua các nhiệm vụ lịch sử. Huế có thể phát triển một trò chơi tương tự, như _Hành Trình Cố Đô,_ để thanh niên vừa giải trí vừa học về di sản.\r\n"
+          ]
+        ],
+        [
+          369,
+          1,
+          [
+            "Các không gian như phố đi bộ Nguyễn Đình Chiểu, cầu Trường Tiền, hoặc các quán cà phê văn hóa – như Lục Tỉnh, Cà Phê Mắt Biếc – có thể trở thành nơi tổ chức các sự kiện này.\r\n"
+          ]
+        ],
+        [
+          403,
+          1,
+          [
+            "Mô hình này có thể được triển khai thông qua một _Liên minh Bảo tồn Di sản Huế_ – Hue Heritage Alliance, với sự phối hợp giữa Trung tâm Bảo tồn Di tích Cố đô Huế, Đại học Huế, và các tổ chức thanh niên như Đoàn Thanh niên.\r\n"
+          ]
+        ],
+        [
+          405,
+          1,
+          [
+            "Liên minh này sẽ tổ chức các hội thảo, chương trình đào tạo, và các dự án cộng đồng để kết nối các bên và thúc đẩy sự tham gia của thanh niên.\r\n"
+          ]
+        ],
+        [
+          411,
+          1,
+          [
+            "### Vai trò then chốt của người trẻ trong bảo tồn văn hóa – Di sản\r\n"
+          ]
+        ],
+        [
+          433,
+          1,
+          [
+            "Có thể bắt đầu bằng ba câu hỏi ngắn. Trong 12 tháng qua bạn đã đến đâu? Ở lần gần nhất, bạn đã làm gì tại đó? Có lần nào bạn định đi mà cuối cùng không đi được không? Với câu cuối, nên để người trả lời tự nêu lý do trước khi đưa ra các phương án có sẵn.\r\n"
+          ]
+        ],
+        [
+          447,
+          1,
+          [
+            "– So sánh cách tiếp cận bảo tồn di sản giữa Huế và các địa phương khác như Hội An, Hà Nội, hoặc Kyoto – Nhật Bản.\r\n"
+          ]
+        ],
+        [
+          453,
+          1,
+          [
+            "Năm 1998, Cục Bảo tồn bảo tàng và Trường Đại học nữ Chiêu Hòa – Nhật Bản – đã có một cuộc điều tra và xác định được, toàn tỉnh Thừa Thiên – Huế có 690 ngôi nhà có niên đại từ năm 1900 trở về trước, trong đó TP Huế có 330 nhà.\r\n"
+          ]
+        ],
+        [
+          455,
+          1,
+          [
+            "Khi so sánh số nhà vườn ở Huế qua các năm, cần biết mỗi đợt kiểm kê dùng tiêu chí nào và khảo sát trong địa giới nào.\r\n"
+          ]
+        ],
+        [
+          457,
+          1,
+          [
+            "Một ngôi nhà có thể đồng thời là nhà rường và nằm trong khuôn viên nhà vườn. Không nên cộng các nhóm ấy hoặc suy ra số nhà đã mất từ 2 danh sách khác phạm vi.\r\n"
+          ]
+        ],
+        [
+          463,
+          1,
+          [
+            "Bạn có bao giờ nghe đến làng nghề như rèn sắt Hiền Lương, đúc đồng ở Võng Trì, kéo dây thép Mậu Tài, mài khí giới An Lưu, làm đinh Hà Thanh, nghề đan lát mây tre Bao La, kim hoàn Kế Môn, chạm khắc gỗ Mỹ Xuyên, khảm cẩn xà cừ Bao Vinh, vẽ tranh thờ Lại Ân – Sình, hoa giấy Thanh Tiên, làm giấy Lương Cổ, làm mực ở Hoài Tài, trướng liễn ở An Truyền, dệt tơ ở Phủ Cam, dệt gấm Phú Xuân, dệt lụa An Lưu, dệt mũ Quảng Yên, dệt vải Đồng Di, vôi hàu Nghi Giang, gạch ngói Xóm Ngõa, nung vôi đá Nguyệt Biều?\r\n"
+          ]
+        ],
+        [
+          501,
+          1,
+          [
+            "## Bảng hỏi về di sản văn hóa Huế năm 2016\r\n",
+            "\r\n",
+            "### Bạn muốn được gọi là\r\n"
+          ]
+        ],
+        [
+          507,
+          1,
+          [
+            "### Bạn thuộc nhóm tuổi nào dưới đây?\r\n"
+          ]
+        ],
+        [
+          515,
+          1,
+          [
+            "### Bạn hiện đang là sinh viên trường nào?\r\n"
+          ]
+        ],
+        [
+          517,
+          1,
+          [
+            "– …\r\n"
+          ]
+        ],
+        [
+          519,
+          1,
+          [
+            "### Mức độ quan tâm của các bạn tới các thông tin về di sản văn hóa Việt Nam ra sao?\r\n"
+          ]
+        ],
+        [
+          541,
+          1,
+          [
+            "### Đánh giá sự quan tâm dựa trên quan điểm\r\n"
+          ]
+        ],
+        [
+          555,
+          1,
+          [
+            "### Các yếu tố về tiếp cận thông tin\r\n"
+          ]
+        ],
+        [
+          565,
+          1,
+          [
+            "### Các yếu tố về xã hội\r\n"
+          ]
+        ],
+        [
+          577,
+          1,
+          [
+            "### Các yếu tố thuộc về tâm lý – Cá nhân\r\n"
+          ]
+        ],
+        [
+          587,
+          1,
+          [
+            "### Các yếu tố thuộc về điều kiện hỗ trợ\r\n"
+          ]
+        ],
+        [
+          611,
+          1,
+          [
+            "### Các yếu tố về quyết định hành động\r\n"
+          ]
+        ],
+        [
+          631,
+          1,
+          [
+            "Một là, bản thân mỗi thanh niên nên tìm hiểu thật kỹ về văn hóa tại địa phương, các danh lam thắng cảnh, văn hóa – di sản. Muốn bảo tồn trước hết phải hiểu được tất cả các giá trị của di sản, bao gồm cả phần cơ sở vật chất – trùng tu, sửa chữa, bảo tồn di sản – và phần văn hóa – lối sống, truyền thống địa phương… .\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-30T18:29:36.160936+07:00"
     }
   },
   "kind": "edit",
   "task": "G07 – Biên tập 20 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF",
-  "next": "Hoàn tất biên tập và tự kiểm"
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-30T18:29:36.160936+07:00"
 }

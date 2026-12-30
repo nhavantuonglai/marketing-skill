@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `3277f4bc4fc2` · 2026-12-30T00:03:00+00:00 · 68 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `60482810f741` · 2026-12-30T20:34:07+00:00 · 101 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: G07 – Biên tập 20 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Hoàn tất biên tập và tự kiểm
+Lần ghi cuối: G08 – Biên tập 26 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Tiếp tục phiên 20261230 – 183053 và chốt các tệp còn lại
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -12,7 +12,33 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đang làm, chờ duyệt và bị chặn
 
-– `van-20261230-070259` · Đang làm · G07 – Biên tập 20 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Hoàn tất biên tập và tự kiểm
+– `van-20261230-183053` · Đang làm · G08 – Biên tập 26 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → Tiếp tục phiên 20261230 – 183053 và chốt các tệp còn lại
+
+– `van-20261231-032616` · Chờ duyệt · G20 ? ?i ch?a, th?p nhang v? ? ngh?a c?a c?u nguy?n → QA độc lập các tệp đã sửa
+
+– `van-20261231-032122` · Chờ duyệt · G19 ? Ch?nh ni?m trong sinh ho?t, c?ng vi?c v? thi?n t?p → QA độc lập các tệp đã sửa
+
+– `van-20261231-031357` · Chờ duyệt · G18 ? Bi?n t?p 15 b?i gi?o l? v? th?c h?nh Ph?t gi?o, ph?n bi?t kh?i ni?m, ??i chi?u kinh v?n → QA độc lập các tệp đã sửa
+
+– `van-20261231-030003` · Chờ duyệt · G17 ? S? tay s?c kh?e t?m th?n, t? ch?c l?i ?? m?c v? k?t n?i 40 b?i theo nhu c?u ng??i ??c → QA độc lập các tệp đã sửa
+
+– `van-20261230-201245` · Chờ duyệt · G16 – Biên tập 29 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
+
+– `van-20261230-200557` · Chờ duyệt · G15 – Biên tập 13 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
+
+– `van-20261230-200007` · Chờ duyệt · G14 – Biên tập 9 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
+
+– `van-20261230-195031` · Chờ duyệt · G13 – Biên tập 15 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
+
+– `van-20261230-194330` · Chờ duyệt · G12 – Biên tập 11 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
+
+– `van-20261230-190748` · Chờ duyệt · G11 – Biên tập 10 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
+
+– `van-20261230-185353` · Chờ duyệt · G10 – Biên tập 33 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
+
+– `van-20261230-184255` · Chờ duyệt · G09 – Biên tập 20 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
+
+– `van-20261230-070259` · Chờ duyệt · G07 – Biên tập 20 bài theo bản hiện hành, tra Google trên Edge và kiểm tra EOF → QA độc lập các tệp đã sửa
 
 – `van-20261230-070020` · Chờ duyệt · Nhóm A – Bổ sung từ khóa trong tags cho 116 bài theo v1.3.9 → QA độc lập các tệp đã sửa
 
