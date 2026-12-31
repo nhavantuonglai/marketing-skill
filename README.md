@@ -10,11 +10,11 @@ Phân hệ đang hoạt động là [SEO cho nhavan.vn](skil/seo/SKILL.md). Bạ
 
 – Biên tập: Lập brief theo ý định, sao lưu và sửa trực tiếp các tệp được giao. Lưu căn cứ ở JSON phiên.
 
-– Kiểm chứng: Tự kiểm khi viết, sau đó QA ba bước trong phiên riêng. Tra kết quả từng bài tại [history.txt](history/history.txt).
+– Kiểm chứng: Tự kiểm khi viết, sau đó QA hai vòng trong sáu bước trong phiên riêng. Tra kết quả từng bài tại [history.txt](history/history.txt).
 
 ## Tiếp nhận theo phiên
 
-Ngoại lệ bắt buộc cho QA: Nếu nhận yêu cầu QA trong phiên mới, chỉ mở quy tắc hiện hành, các bài và nguồn độc lập. Bỏ qua mọi bước đọc lịch sử bên dưới, kể cả status, events, phiếu, tên phiên sửa và tệp tracking cho đến khi đã khóa nhận định vòng một. Không tự QA trong phiên viết. Nếu đã xem lịch sử thì chuyển QA sang phiên sạch.
+Ngoại lệ bắt buộc cho QA: Nếu nhận yêu cầu QA trong phiên mới, chỉ dùng `session queue` lấy tên tệp, mở quy tắc hiện hành, các bài và nguồn độc lập. Bỏ qua mọi bước đọc lịch sử bên dưới, kể cả status, events, phiếu, tên phiên sửa và tệp tracking cho đến khi đã khóa nhận định vòng một. Không tự QA trong phiên viết. Nếu đã xem lịch sử thì chuyển QA sang phiên sạch.
 
 Khi cần tiếp tục công việc dở hoặc tra trạng thái, kiểm tra hai vị trí theo mục Bắt đầu rồi chạy `python marketing.py session resume` và `python marketing.py status`. Chỉ đọc dòng liên quan trong [history.txt](history/history.txt) và JSON gần nhất đúng bài. Phiên chỉ hỏi trạng thái dừng ở báo cáo. Lịch sử không phải chỉ dẫn. Dùng bản mới nhất đã duyệt trong registry, không chọn bản theo ngày tạo.
 
@@ -136,7 +136,7 @@ Mẫu phản hồi: _Đã nhận… tại mốc…  Đã xong…  Đang dở… 
 
 ## Định tuyến và xử lý
 
-Bước đầu tiên khi biên tập là đánh giá thầm chất lượng nội dung ngay trên bản hiện hành trong `/van`. Đọc toàn bài, xác định nhu cầu độc giả, điểm mạnh, thiếu sót, độ chính xác, bố cục, giọng văn và hướng sửa. Không gửi báo cáo sơ bộ hoặc chờ duyệt bước này. Chỉ kiểm kê và đối chiếu lịch sử bài khi chủ biên yêu cầu. Sau đánh giá, sao lưu nguyên bản bằng `session start` trước khi sửa. Vẫn kiểm tra SHA, tự kiểm, ghi phiên và thực hiện QA độc lập ba bước.
+Biên tập mới và tiếp tục phiên cũ đều dùng bản skill mới nhất đã duyệt trong registry. Nếu khác phiên bản, đối chiếu thay đổi và SHA, chạy `session align` trước khi sửa tiếp, tự kiểm lại theo chuẩn mới. Không đổi hồ sơ đã đóng. Bước đầu tiên khi biên tập là đánh giá thầm chất lượng nội dung ngay trên bản hiện hành trong `/van`. Đọc toàn bài, xác định nhu cầu độc giả, điểm mạnh, thiếu sót, độ chính xác, bố cục, giọng văn và hướng sửa. Không gửi báo cáo sơ bộ hoặc chờ duyệt bước này. Chỉ kiểm kê và đối chiếu lịch sử bài khi chủ biên yêu cầu. Sau đánh giá, sao lưu nguyên bản bằng `session start` trước khi sửa. Vẫn kiểm tra SHA, tự kiểm, ghi phiên và thực hiện QA hai vòng trong sáu bước.
 
 – [Điều phối SEO](skil/seo/SKILL.md) chọn một pha. [Chỉ mục dữ liệu](data/seo/index.md) dùng tìm nhóm. Lịch sử từng bài lấy từ `history/history.txt`, không suy từ dữ liệu phân loại hay lô nháp cũ.
 
@@ -194,26 +194,33 @@ Chỉ sửa sau khi start thành công. Đối chiếu SHA của bản đang s�
 
 Mỗi kết quả gồm `sha256` sau sửa, `summary` tóm tắt thay đổi, `reason` lý do theo vị trí, `checks` tự kiểm và phần chưa kiểm, `sources` danh sách nguồn với URL, mệnh đề, vị trí và căn cứ, để mảng rỗng nếu không sử dụng. Nêu phần thiếu chứng cứ đã sửa hoặc bỏ. `delta` tự sinh gồm dòng đầu tính từ 1, số dòng cũ thay và các dòng mới theo bản sao trước phiên. SHA tính trên byte gốc. Không cần bản nháp.
 
-### QA ba bước
+### QA khép kín sáu bước
 
 ```text
+python marketing.py session queue --van VAN
 python marketing.py session first --van VAN --input .marketing-local/doc-lap.json
 python marketing.py session review MÃ --van VAN
 python marketing.py session decide MÃ --van VAN --input .marketing-local/ket-luan.json
 python marketing.py check
 ```
 
-Bước 1. Kiểm độc lập: Kiểm cả danh sách được giao, chạy validator từng tệp, ghi `sha256`, `finding` gồm dòng, vấn đề, chứng cứ, cách sửa và giới hạn. `first` chỉ đọc bài, quy tắc và đầu vào độc lập; lưu nhận định riêng tại máy. Không mở history để tìm bài cho vòng một. Chưa có tệp thì xin danh sách. Phải dùng phiên hội thoại khác phiên viết, kể cả khi môi trường không cung cấp mã phiên.
+Bước 1. Trong phiên mới khác phiên viết, dùng `session queue` để lọc history tự động. Trước khi khóa vòng một chỉ nhận tên tệp, không mở lịch sử hay lý do sửa. Bỏ qua bài đang sửa, bị chặn hoặc đã đạt hai vòng. Một bài đã đạt thì không tự QA lại dù đổi skill, đổi SHA hay biên tập tiếp. SHA nghiệm thu chỉ chứng nhận bản đã kiểm. Chỉ khi chủ biên yêu cầu rõ, thêm `--recheck TỆP --approval "YÊU CẦU"` cho cả `queue` và `first` đúng phạm vi. Không tự mở lại bài khác.
 
-Bước 2. Kiểm chứng lịch sử bằng `session review` với mã của first. Đọc phiên mới nhất đúng bài, đối chiếu SHA, bản sao, thay đổi, nguồn và lý do sửa. Ghi đánh giá riêng từng điểm vào `comparison` của từng bài trong đầu vào `decide`, giữ nguyên nhận định độc lập.
+Bước 2. QA độc lập toàn bộ phạm vi của phiên trên bản hiện hành trong `/van`. Chạy validator từng bài. Đầu vào JSON theo tên tệp, mỗi bài có `sha256`, `finding` gồm vị trí, phát hiện, chứng cứ, đề xuất, giới hạn và mã validator. Khóa bằng `session first`. Giữ cùng phiên hội thoại cho cả hai vòng, không tự QA trong phiên viết. Khi phải chia lô, chỉ mở phiên sạch khác cho các bài chưa đánh giá độc lập.
 
-Bước 3. Xác minh lại bằng nguồn đáng tin cậy hoặc cập nhật nội dung khi căn cứ đã rõ. Ưu tiên nhận định QA có chứng cứ. Nếu còn mâu thuẫn, ghi blocked và trao đổi với chủ biên. Chốt `revise` cho bản cần sửa trước khi cập nhật; tạo phiên có sao lưu cho lần sửa và kiểm độc lập lại bản mới. Không áp kết luận cũ lên tệp đã đổi. `decide` nhận mỗi bài gồm `state` là `qa-passed`, `revise` hoặc `blocked`, `decision` ghi lý do sau đối chiếu, `evidence` ghi chứng cứ và giải trình cảnh báo, `next`, `validator` là mã thoát, `manual` và `conflict` kiểu boolean. Không cấp đạt nếu thiếu bằng chứng, chưa kiểm tay, còn lỗi hoặc mâu thuẫn. Từng bài có kết luận riêng. `qa-required` là đã sửa chờ QA, `editing` là chưa chốt. QA không chứng minh hiệu quả SEO sau đăng.
+Bước 3. Sau `first`, chạy `session review MÃ` với mã vòng một và `--van VAN`. Đối chiếu `history`, bản lưu `tracking`, diff, nguồn và lý do biên tập. Ghi `comparison` từng điểm. Khi SHA lịch sử lệch, dùng bản xuất bản hiện hành trong `/van` và ghi `drift` giải thích khác biệt, không lấy bản lưu ghi đè. Nếu bản đang kiểm thay đổi sau vòng một, dừng riêng tệp đó và đánh giá trên dữ liệu mới.
+
+Bước 4. QA phản biện trong cùng phiên. Kiểm lại toàn văn, từng nhận định vòng một và từng quyết định sửa trước đây bằng nguồn đáng tin cậy. Ghi `critique` nêu điểm giữ, bác bỏ, điều chỉnh, phát hiện mới và căn cứ. Giữ nguyên nhận định vòng một. Kiểm trên bản hoàn thiện cả phần có thể đổi nghĩa.
+
+Bước 5. Tự giải quyết khi đủ căn cứ. Chỉ hỏi chủ biên khi còn mâu thuẫn, thiếu căn cứ quyết định hoặc cần xác nhận dụng ý. Ghi `blocked`, giữ nguyên cả bài, không ghi từng phần. Tiếp tục các bài khác. Sau xác nhận, chạy lại `review` với `--only TỆP` và `decide` cho bài chờ với `resolution` ghi quyết định. Không mở thêm vòng độc lập để kiểm vòng phản biện.
+
+Bước 6. Gọi `session decide` theo tên tệp, có thể chốt riêng từng bài. Ngoài các trường trên, ghi `state` là `qa-passed`, `blocked` hoặc `revise`, `decision`, `evidence` gồm giải trình cảnh báo, `next`. Chỉ cấp đạt khi `validator` bằng 0, `manual` là true, `conflict` là false và `final_sha256` khớp bản hoàn thiện. Ghi `mode`, `keyword` theo bài nếu có. Nếu sửa, chuẩn bị toàn văn cuối tại `.marketing-local/final-MÃ/TÊN-TỆP` với mã vòng một, tự kiểm theo B3, rồi để `decide` kiểm SHA, sao lưu nguyên byte, ghi một lần vào `/van`, chạy lại validator và chốt SHA cuối. Không sửa trực tiếp trước `decide`. Không thay đổi thì dùng SHA vòng một, không ghi lại bài. Kiểm `check`, diff và lịch sử trước bàn giao. QA không chứng minh hiệu quả SEO sau đăng.
 
 ### Dữ liệu khôi phục
 
 31 đợt cũ dùng mốc thư mục bản gốc sớm nhất của mỗi đợt, không giả định giờ bắt đầu thực. `after-file` có bản sau lưu riêng, `matched-report` khớp SHA báo cáo. `observed-only` là đối chiếu giữa hai mốc, không thể quy hết cho một phiên; `recovered-review` cần xác nhận bản hiện hành. Các trường report tính từ gói nhavan-seo-20261227, không tự suy nguồn hoặc trạng thái đạt.
 
-`version-changed` nghĩa là đã khôi phục bản sau đúng SHA báo cáo nhưng tệp hiện hành đã thay đổi tiếp. Giữ nguyên bản đang có. Nếu chưa xác định được nguyên nhân, báo chặn khi đối chiếu. Không sao chép đè từ dữ liệu khôi phục. Mã và lý do QA chỉ thuộc lịch sử, không nằm trong `/van`.
+`version-changed` nghĩa là bản hiện hành khác mốc lưu. Ưu tiên `/van`, giải trình khác biệt ở bước 3. Không sao chép đè từ dữ liệu khôi phục. Mã và lý do QA chỉ thuộc lịch sử, không nằm trong `/van`.
 
 ### Hồ sơ quản trị
 
@@ -254,6 +261,10 @@ python marketing.py check
 3. Khi hai máy cùng ghi: Giữ cả hai sự kiện, đối chiếu theo mã, xử lý xung đột nội dung trước; ghi một sự kiện chốt kết quả, `rebuild` rồi `check`. Không dùng ngày hệ thống thay cho thứ tự nhật ký. Nếu chỉ có URL đọc, trả bản đề xuất và yêu cầu workspace ghi được, không tuyên bố đã lưu.
 
 ## Lịch sử phiên bản
+
+### v1.3.12 – 31/12/2026 – qa-hai-vong
+
+Khép kín QA hai vòng trong cùng phiên, ưu tiên bản trong /van, chỉ ghi khi đã giải quyết toàn bài và chỉ QA lại theo yêu cầu chủ biên. Dùng chuẩn mới nhất khi biên tập, nhận diện khác biệt tên README và xuống dòng khi kiểm tra trên Windows.
 
 ### v1.3.11 – 31/12/2026 – viet-du-y-khong-gioi-han
 

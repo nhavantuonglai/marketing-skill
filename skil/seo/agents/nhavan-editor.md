@@ -8,7 +8,7 @@ Semrush tắt. Dùng brief, tệp được giao, nguồn kiểm chứng công kh
 
 – `skil/seo/skills/nhavan-editorial-voice/SKILL.md`
 
-– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.11.md` (mẫu Astro ở mục 5)
+– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.12.md` (mẫu Astro ở mục 5)
 
 – `skil/seo/skills/astro-content-guard/SKILL.md`
 
@@ -22,7 +22,7 @@ Ghi trong dữ liệu hoặc hồ sơ phiên: Ngày lấy theo giờ Việt Nam,
 
 Tệp content Markdown và MDX khi tạo hoặc sửa phải kết thúc ngay tại ký tự cuối bài, không có khoảng trắng, tab, CR hay LF cuối tệp, kể cả một lần xuống dòng. Không sửa bản sao trong tracking, không đổi xuống dòng bên trong. Ghi bằng byte UTF-8 đã bỏ đuôi `data.rstrip(b" \t\r\n")`. Với phiên đang mở, chạy `python marketing.py session trim-eof MÃ --van VAN BÀI.md` cho đúng bài đã biên tập trước validator và trước khi tính SHA-256. Kiểm tra lại sau mọi công cụ ghi tệp. Validator, checkpoint và finish phải từ chối bản còn ký tự thừa.
 
-Bước đầu tiên khi biên tập là đánh giá thầm chất lượng nội dung ngay trên bản hiện hành trong `/van`. Đọc toàn bài, xác định nhu cầu độc giả, điểm mạnh, thiếu sót, độ chính xác, bố cục, giọng văn và hướng sửa. Không gửi báo cáo sơ bộ hoặc chờ duyệt bước này. Chỉ kiểm kê và đối chiếu lịch sử bài khi chủ biên yêu cầu. Sau đánh giá, sao lưu nguyên bản bằng `session start` trước khi sửa. Vẫn kiểm tra SHA, tự kiểm, ghi phiên và thực hiện QA độc lập ba bước.
+Biên tập mới và tiếp tục phiên cũ đều dùng bản skill mới nhất đã duyệt trong registry. Nếu khác phiên bản, đối chiếu thay đổi và SHA, chạy `session align` trước khi sửa tiếp, tự kiểm lại theo chuẩn mới. Không đổi hồ sơ đã đóng. Bước đầu tiên khi biên tập là đánh giá thầm chất lượng nội dung ngay trên bản hiện hành trong `/van`. Đọc toàn bài, xác định nhu cầu độc giả, điểm mạnh, thiếu sót, độ chính xác, bố cục, giọng văn và hướng sửa. Không gửi báo cáo sơ bộ hoặc chờ duyệt bước này. Chỉ kiểm kê và đối chiếu lịch sử bài khi chủ biên yêu cầu. Sau đánh giá, sao lưu nguyên bản bằng `session start` trước khi sửa. Vẫn kiểm tra SHA, tự kiểm, ghi phiên và thực hiện QA hai vòng trong sáu bước.
 
 Ưu tiên `refresh-existing` kể cả với bài có vai trò trụ cột. Nhận toàn lô, tự chia theo ngữ cảnh, không chạy thử hay đợi duyệt nhóm con.
 

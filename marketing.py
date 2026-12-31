@@ -99,6 +99,19 @@ def differences(rows):
             else:
                 tracked[name] = value
     current = {n: digest(n) for n in files()}
+    # Git on Windows may retain the original case of a renamed README.
+    for name in list(current):
+        canonical = name.removesuffix('readme.md')+'README.md'
+        if (Path(name).name=='readme.md' and name not in tracked
+                and canonical in tracked and canonical not in current):
+            current[canonical]=current.pop(name)
+    for name in (SEO+'/references/new-article/source-promt-seo.txt', SEO+'/scripts/planner_rows.ps1'):
+        if name in current and name in tracked and current[name]!=tracked[name]:
+            raw=(ROOT/name).read_bytes()
+            lf=raw.replace(b'\r\n',b'\n')
+            variants=(lf,lf.replace(b'\n',b'\r\n'))
+            if raw in variants and any(hashlib.sha256(v).hexdigest()==tracked[name] for v in variants):
+                current[name]=tracked[name]
     prompt=SEO+'/references/source-promt-seo.txt'
     if current.get(prompt)=='f0b55ea3bd9daa61b6b255baa1f3d7fe2d5a338e26a13320c6c5ecb5c83a4138' and tracked.get(prompt)=='7439a9665600395ae593e31e1b619844a79312852ce10d907bc807a422f7cd6d':
         print('Lưu ý: prompt lưu trữ checkout LF, đã kiểm đúng bản CRLF theo SHA-256. Không sửa nguồn.')

@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `2e5777625179` · 2026-12-30T23:17:27+00:00 · 126 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `c41efb70eb5f` · 2026-12-31T02:42:03+00:00 · 127 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: G22 – Biên tập bài 8 đến 14 theo hàng đợi 20261231 → Hoàn tất biên tập và tự kiểm
+Lần ghi cuối: Khép kín QA hai vòng trong cùng phiên, ưu tiên bản trong /van, chỉ ghi khi đã giải quyết toàn bài và chỉ QA lại theo yêu cầu chủ biên. Dùng chuẩn mới nhất khi biên tập, nhận diện khác biệt tên README và xuống dòng khi kiểm tra trên Windows. → Dùng session queue trong phiên QA sạch. Đối chiếu phiên biên tập đang mở bằng session align trước khi sửa tiếp.
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -102,6 +102,8 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
+– `qa-hai-vong` · Đã xong · Khép kín QA hai vòng trong cùng phiên, ưu tiên bản trong /van, chỉ ghi khi đã giải quyết toàn bài và chỉ QA lại theo yêu cầu chủ biên. Dùng chuẩn mới nhất khi biên tập, nhận diện khác biệt tên README và xuống dòng khi kiểm tra trên Windows. → Dùng session queue trong phiên QA sạch. Đối chiếu phiên biên tập đang mở bằng session align trước khi sửa tiếp.
+
 – `viet-du-y-khong-gioi-han` · Đã xong · Bỏ khung dung lượng cố định cho chuyên khảo. Viết đủ ý và chứng cứ, không cắt theo trần chữ. → Áp dụng cho bài mới khi được giao.
 
 – `nhom-va-hoc-thuyet` · Đã xong · Phân 856 bài chưa có phiên vào 18 nhóm. Đánh mã theo tuyến lý thuyết và lưu vị trí bài dẫn. Khôi phục 19 CSV Planner từ hồ sơ G02 đến G20. → Chọn mã chủ đề để viết mới sau khi kiểm tra bài đích.
@@ -119,8 +121,6 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 – `g02-planner` · Đã xong · G02 – Tra 40 cụm qua Google Keyword Planner trên Edge. 31 có khoảng, 9 chưa có hàng. Không gán số từ biến thể. → Đọc theo đúng cụm và kỳ, tra bổ sung nếu cần.
 
 – `content-eof-google-planner` · Đã xong · Bỏ CR và LF cuối content trước khi xác minh. Bắt buộc truy vấn Google Keyword Planner qua Edge ngoài khi nghiên cứu hoặc thiếu căn cứ biên tập, ghi đúng số đo, không suy đoán. → Áp dụng cho phiên G02 đang mở và các phiên sau.
-
-– `silent-editorial-assessment` · Đã xong · Đánh giá thầm bản hiện hành trong /van trước khi sửa. Kiểm kê và đối chiếu lịch sử theo yêu cầu. → Áp dụng cho G01.
 
 ## Bàn giao theo việc đang mở
 

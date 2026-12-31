@@ -6,6 +6,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -123,7 +124,20 @@ def check(rows):
             if doc['kind']=='qa':
                 need(item.get('blind') and item.get('decision'), sid+name)
                 need(item['state']==item['decision']['state'], sid+name)
-                if item['state']=='qa-passed':
+                if doc.get('rounds')==2:
+                    need(item['decision'].get('critique') and item['before']==item['blind']['sha256'], sid+name)
+                    need((item['edit'],name) in edits and item['historical_after']==edits[item['edit'],name], sid+name)
+                    if item['state']=='qa-passed':
+                        need(item['after']==item['decision']['final_sha256'], sid+name)
+                    else:
+                        need(item['before']==item['after'], sid+name)
+                    if item['before']!=item['after']:
+                        p=T/sid/name
+                        expected.add(p)
+                        need(p.is_file() and not p.is_symlink() and p.resolve().is_relative_to(T), str(p))
+                        raw=p.read_bytes()
+                        need(sha(raw)==item['before'] and sha(restore_bytes(raw,item['delta']))==item['after'], sid+name)
+                elif item['state']=='qa-passed':
                     need(edits.get((item['edit'],name))==item['blind']['sha256'], 'QA sai phiên '+name)
                 continue
             edits[sid,name]=item.get('after')
@@ -161,7 +175,7 @@ def publish(doc, new=False):
     if doc['kind']=='edit' and all(i['state']=='unchanged' for i in doc['articles'].values()):
         state='done'
     try:
-        subprocess.run([sys.executable,str(ROOT/'marketing.py'),'record','--kind','report',
+        subprocess.run([sys.executable,'-X','utf8',str(ROOT/'marketing.py'),'record','--kind','report',
                         '--id','van-'+doc.get('target',sid),'--state',state,'--summary',doc['task'],
                         '--next',doc['next'],'--file','history/'+p.name],check=True)
     except subprocess.CalledProcessError:
@@ -188,17 +202,97 @@ def latest(name, ids):
     raise ValueError('Thiếu phiên biên tập '+name)
 
 
+def queue(van, requested=()):
+    """Only expose filenames, never earlier findings or edit summaries."""
+    completed=set()
+    for path in H.glob('*.json'):
+        if re.fullmatch(STAMP,path.stem):
+            doc=load(path)
+            if doc.get('rounds')==2 and doc['kind']=='qa':
+                completed.update(n for n,i in doc['articles'].items() if i['state']=='qa-passed')
+    for line in (H/'history.txt').read_text('utf8').splitlines():
+        title,state,_,_=line.rsplit(' | ',3)
+        name=title.split(' – ',1)[0]
+        if state=='editing' or (requested and name not in requested):
+            continue
+        if not requested and (name in completed or state not in ('qa-required','version-changed','revise','recovered-review')):
+            continue
+        source(van,name)
+        yield name
+
+
+def validate_final(path, note):
+    cmd=[sys.executable,'-X','utf8',str(ROOT/'skil/seo/scripts/validate_nhavan_md.py'),
+         '--mode',note.get('mode','auto')]
+    if note.get('keyword'):
+        cmd.extend(['--keyword',note['keyword']])
+    need(subprocess.run(cmd+[str(path)]).returncode==0,'Validator không đạt: '+path.name)
+
+
+def replace_article(van, name, expected, data):
+    with tempfile.NamedTemporaryFile(dir=van,delete=False) as out:
+        tmp=Path(out.name)
+        out.write(data)
+    try:
+        need(source(van,name)==expected,'Bản hiện hành vừa đổi: '+name)
+        tmp.replace(van/name)
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
+def close_qa(van, doc, changes):
+    sid=doc['session_id']
+    folder=T/sid
+    need(not (H/(sid+'.json')).exists() and not folder.exists(),'Trùng mã phiên, thử lại')
+    saved=[]
+    written=[]
+    try:
+        if changes:
+            folder.mkdir()
+        for name,(old,new) in changes.items():
+            with (folder/name).open('xb') as out:
+                saved.append(name)
+                out.write(old)
+            need((folder/name).read_bytes()==old,'Sai bản sao '+name)
+            replace_article(van,name,old,new)
+            written.append(name)
+            validate_final(van/name,doc['articles'][name]['decision'])
+        for name,item in doc['articles'].items():
+            need(sha(source(van,name))==item['after'],'Bản cuối vừa đổi: '+name)
+        publish(doc,True)
+    except Exception:
+        path=H/(sid+'.json')
+        # Once the event exists, retain its evidence even if rebuilding views failed.
+        if path.exists() and sha(path.read_bytes()) in (ROOT/'events.jsonl').read_text('utf8'):
+            raise
+        for name in reversed(written):
+            old,new=changes[name]
+            replace_article(van,name,new,old)
+        if path.exists() and load(path)==doc:
+            path.unlink()
+        for name in saved:
+            (folder/name).unlink()
+        if saved:
+            folder.rmdir()
+        raise
+
+
 def main(argv):
     parser = argparse.ArgumentParser()
     commands=parser.add_subparsers(dest='cmd',required=True)
-    for cmd in ('start','finish','checkpoint','first','review','decide','resume','trim-eof','align'):
+    for cmd in ('start','finish','checkpoint','queue','first','review','decide','resume','trim-eof','align'):
         p=commands.add_parser(cmd)
         if cmd!='resume':
             p.add_argument('--van',type=Path,required=True)
         if cmd in ('first','finish','checkpoint','decide'):
             p.add_argument('--input',type=Path,required=True)
+        if cmd in ('queue','first'):
+            p.add_argument('--recheck',nargs='+',default=[])
+            p.add_argument('--approval',default='')
         if cmd in ('finish','checkpoint','review','decide','trim-eof','align'):
             p.add_argument('sid')
+        if cmd=='review':
+            p.add_argument('--only',nargs='+')
         if cmd=='trim-eof':
             p.add_argument('names',nargs='+')
         if cmd=='align':
@@ -225,6 +319,13 @@ def main(argv):
             print('\n'.join(sorted(lines,key=lambda s:s[-15:],reverse=True)[:5]))
         return
     van=a.van.resolve()
+    if a.cmd in ('queue','first'):
+        need(not a.recheck or a.approval.strip(),'Cần yêu cầu QA lại của chủ biên')
+        eligible=set(queue(van,a.recheck))
+        if a.cmd=='queue':
+            for name in sorted(eligible):
+                print(name)
+            return
     if hasattr(a,'sid'):
         need(re.fullmatch(STAMP,a.sid), 'Sai mã phiên')
     if hasattr(a,'input'):
@@ -234,10 +335,12 @@ def main(argv):
     sid=t.strftime('%Y%m%d-%H%M%S')
     doc=dict(session_id=sid,started=t.isoformat(),version=version(),actor=actor(),articles={})
     if a.cmd=='first':
+        need(notes.keys()<=eligible,'Có bài ngoài hàng đợi QA')
+        need(len({os.path.normcase(n) for n in notes})==len(notes),'Trùng tệp trong danh sách QA')
         for name, note in notes.items():
             raw=source(van,name)
             need(note.get('finding') and note.get('sha256')==sha(raw), 'Thiếu kết luận độc lập hoặc lệch phiên bản '+name)
-        doc.update(blind=notes)
+        doc.update(blind=notes,approval=a.approval if a.recheck else None,van=str(van))
         write(ROOT/'.marketing-local'/('first-'+sid+'.json'),doc,True)
         print(sid)
         return
@@ -318,21 +421,42 @@ def main(argv):
         return
     first=load(ROOT/'.marketing-local'/('first-'+a.sid+'.json'))
     need(first['actor']==actor() and first['version']==version(),'Khác phiên QA hoặc phiên bản quy tắc')
+    need(first.get('van')==str(van),'Khác thư mục đã kiểm độc lập')
+    scope=set(first['blind'])
+    if a.cmd=='review' and a.only:
+        scope=set(a.only)
+        need(scope<=first['blind'].keys(),'Ngoài phạm vi QA')
     if a.cmd=='decide':
-        need(notes.keys()==first['blind'].keys(),'Thiếu kết quả QA')
+        need(notes.keys()<=first['blind'].keys(),'Ngoài phạm vi QA')
+        scope=set(notes)
+        # A blocked article can be resolved later in the same QA conversation.
+        snapshot=load(ROOT/'.marketing-local'/('review-'+a.sid+'.json'))
+        need(notes.keys()<=snapshot.keys(),'Thiếu đối chiếu')
+    changes={}
     targets=set()
     review_path=ROOT/'.marketing-local'/('review-'+a.sid+'.json')
     reviewed={}
     for name,blind in first['blind'].items():
+        if name not in scope:
+            continue
         ids=selected(name)
         edit,item=latest(name,ids)
+        previous=load(H/(ids[-1]+'.json'))
+        prior=previous['articles'][name]
+        if previous.get('qa_first')==a.sid and prior['state']=='qa-passed':
+            need(a.cmd=='review','Đã chốt bài '+name)
+            continue
+        need(first.get('approval') or prior['state']!='qa-passed','Cần chủ biên yêu cầu QA lại')
         targets.add(edit['session_id'])
         need(not actor() or edit.get('actor')!=actor(),'Cần phiên QA khác phiên viết')
-        need(item['state']!='editing' and blind['sha256']==sha(source(van,name)), 'Khác bản đã đọc '+name)
+        raw=source(van,name)
+        need(item['state']!='editing' and blind['sha256']==sha(raw), 'Khác bản đã đọc '+name)
+        need(sha((T/edit['session_id']/name).read_bytes())==item['before'],'Sai bản lưu '+name)
         unmatched=item.get('after')!=blind['sha256']
         if unmatched:
-            print('Bản hiện hành không có mã sau khớp lịch sử. Chỉ cho phép blocked:',name)
-        reviewed[name]=[ids[-1],sha((H/(edit['session_id']+'.json')).read_bytes())]
+            print('Ưu tiên bản trong /van, giải trình khác biệt:',name)
+        reviewed[name]=[ids[-1],sha((H/(edit['session_id']+'.json')).read_bytes()),
+                        sha((H/(ids[-1]+'.json')).read_bytes()),sha(json.dumps(blind,sort_keys=True).encode())]
         if a.cmd=='review':
             print(name,ids[-1],edit['session_id'],json.dumps({k:v for k,v in item.items() if k!='delta'},ensure_ascii=False))
             if ids[-1]!=edit['session_id']:
@@ -341,19 +465,38 @@ def main(argv):
         note=notes[name]
         need(isinstance(note.get('comparison'),str) and note['comparison'].strip(),'Thiếu đánh giá đối chiếu lịch sử: '+name)
         state=note['state']
-        need(not unmatched or state=='blocked','Không thể nghiệm thu lệch phiên bản')
+        need(str(note.get('critique') or '').strip(),'Thiếu phản biện vòng hai: '+name)
+        need(not unmatched or str(note.get('drift') or '').strip(),'Thiếu đối chiếu bản /van: '+name)
         need(state in ('qa-passed','revise','blocked') and note['decision'] and note['evidence'] and note['next'],name)
         need(state!='qa-passed' or (type(note.get('validator')) is int and note['validator']==0 and note.get('manual') is True and note.get('conflict') is False),name)
-        doc['articles'][name]=dict(summary='QA '+note['decision'],blind=blind,state=state,next=note['next'],
-                                   decision=note,edit=edit['session_id'],previous=ids[-1])
+        result=dict(summary='QA '+note['decision'],blind=blind,state=state,next=note['next'],
+                    decision=note,edit=edit['session_id'],previous=ids[-1],historical_after=item.get('after'),
+                    before=sha(raw),after=sha(raw))
+        if state=='qa-passed':
+            need(re.fullmatch('[0-9a-f]{64}',note.get('final_sha256') or ''),'Thiếu SHA bản cuối '+name)
+            if prior['state']=='blocked':
+                need(str(note.get('resolution') or '').strip(),'Thiếu căn cứ gỡ chặn '+name)
+            final_path=van/name
+            if note.get('final_sha256')!=sha(raw):
+                final_path=ROOT/'.marketing-local'/('final-'+a.sid)/name
+                need(final_path.is_file() and not final_path.is_symlink(),'Thiếu bản cuối '+name)
+                final=final_path.read_bytes()
+                need(sha(final)==note.get('final_sha256') and final and final==final.rstrip(b' \t\r\n'),'Sai SHA hoặc EOF '+name)
+                result.update(after=sha(final),delta=delta(raw,final))
+                changes[name]=(raw,final)
+            validate_final(final_path,note)
+        doc['articles'][name]=result
     if a.cmd=='review':
+        if a.only and review_path.exists():
+            reviewed={**load(review_path),**reviewed}
         write(review_path,reviewed)
         return
-    need(load(review_path)==reviewed,'Cần đối chiếu lại sau vòng độc lập')
-    doc.update(kind='qa',started=first['started'],closed=t.isoformat(),task='QA độc lập '+a.sid,next='Xem kết luận từng tệp trong history.txt')
+    need(all(snapshot[n]==v for n,v in reviewed.items()),'Cần đối chiếu lại sau vòng độc lập')
+    doc.update(kind='qa',rounds=2,qa_first=a.sid,approval=first.get('approval'),started=first['started'],
+               closed=t.isoformat(),task='QA hai vòng '+a.sid,next='Xem kết luận từng tệp trong history.txt')
     if len(targets)==1:
         target=targets.pop()
         all_names={n for n,i in load(H/(target+'.json'))['articles'].items() if i['state']!='unchanged'}
         if set(doc['articles'])==all_names:
             doc['target']=target
-    publish(doc,True)
+    close_qa(van,doc,changes)
