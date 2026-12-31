@@ -1,0 +1,1258 @@
+{
+  "session_id": "20261231-210412",
+  "started": "2026-12-31T21:04:12.030899+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "trich-dan-dau-kho.md": {
+      "before": "c581246340fd36048b53e50c19552f6fea876c6a0d18fe40f09ad46be59828ff",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: trich dan phat giao, chuyen hoa kho dau.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. 10 trích dẫn về khổ đau trong Phật giáo",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · trích dẫn phật giáo về khổ đau = Chưa gửi được truy vấn · 20261231-210422.csv · 10 trích dẫn về khổ đau trong Phật giáo",
+        "Bổ sung tags: trich dan phat giao, chuyen hoa kho dau."
+      ],
+      "sources": [
+        "https://bigthink.com/thinking/what-does-buddhism-say-about-suffering/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "090d504ecb01f3ba0b0de36363330441a0d3487b79aa3fe34afc9979024448a3",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: 10 trích dẫn về khổ đau trong Phật giáo\r\n",
+            "description: Từ Stephen Batchelor đến Đức Đạt Lai Lạt Ma, cùng đọc 10 đoạn trích về khổ đau, cách nhận ra phản ứng quen thuộc và khoảng tự do trước khi ta hành động.\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - trich dan phat giao\r\n",
+            "  - chuyen hoa kho dau\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Khi một lời nói làm ta tổn thương, ý muốn đáp trả có thể đến rất nhanh. Có nhất thiết phải nói ngay câu vừa hiện ra trong đầu? Stephen Batchelor tìm thấy ở khoảng ngập ngừng ấy một cách hiểu về tự do._\r\n"
+          ]
+        ],
+        [
+          20,
+          17,
+          [
+            "Trong tuyển chọn của Derek Beres trên Big Think, 10 đoạn trích dưới đây đến từ sách của các thiền sư, học giả, nhà văn và người nghiên cứu tâm lý. Đây là những cách đọc Phật giáo của từng tác giả. Khi nhắc đến Đức Phật, họ đang diễn giải giáo lý, không nhất thiết dẫn nguyên văn lời trong kinh.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "## Từ lúc thấy khổ đến lúc phản ứng\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Batchelor gọi niết bàn là một bước ngoặt. Trong cách đọc của ông, điều thay đổi là quan hệ giữa một thôi thúc và hành động tiếp theo.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "_Trải nghiệm niết bàn đánh dấu một bước ngoặt trong cuộc đời của một cá nhân, không phải là mục tiêu cuối cùng và không thể thay đổi. Sau trải nghiệm, người ta biết rằng mình được tự do không cần phải hành động theo những xung động tự nhiên phát sinh trong phản ứng với một tình huống cụ thể. Việc một người chọn hành động theo xung động đó hay không lại là chuyện khác._\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "– Stephen Batchelor, _After Buddhism._\r\n"
+          ]
+        ],
+        [
+          48,
+          21,
+          [
+            "Nhận ra mình có thể im lặng chưa có nghĩa lần nào ta cũng im lặng đúng lúc. Câu cuối của đoạn trích dành chỗ cho cả những lần ta đã hiểu ra mà vẫn lỡ lời.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "### Khi câu hỏi cũng là cách trì hoãn\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Trong một số dòng Thiền, người học sống với một công án qua nhiều lần gặp thầy. Suzuki lưu ý đến thói quen đứng ngoài việc thực hành để đoán trước đáp án.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "_Đo lường công án bằng tiêu chuẩn trí tuệ, như bạn thường làm với những thứ khác, sống cuộc đời của bạn lên xuống trong dòng chảy của sinh tử, luôn bị tấn công bởi những cảm xúc sợ hãi, lo lắng, và bất định, tất cả điều này là trí tưởng tượng và suy tính của bạn. Bạn nên biết cách vượt qua những chuyện vặt vãnh của cuộc sống, nơi mà hầu hết mọi người đều đang tự đắm chìm. Đừng lãng phí thời gian hỏi làm thế nào để làm điều đó, chỉ cần đặt toàn bộ tâm hồn của bạn vào công việc._\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "– D. T. Suzuki, _Zen Buddhism._\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Có khi ta dành cả buổi để tìm cách lắng nghe tốt hơn, còn người đang cần nói chuyện với ta vẫn ngồi chờ.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "### Không cần xua đuổi mọi ý nghĩ\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Là bác sĩ tâm thần, Epstein chú ý đến một nghịch lý. Người đang khổ có thể tự trách mình thêm vì đã cố gắng mà vẫn chưa hết buồn.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "_Sự tự do mà Đức Phật hình dung không đến từ việc loại bỏ những suy nghĩ và cảm xúc giam cầm hay từ việc từ bỏ bản ngã đang đau khổ; nó đến từ việc học cách giữ tất cả những điều đó theo một cách khác, thay vì bám chặt vào hiện thực cuối cùng của chúng._\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "– Mark Epstein, _The Trauma of Everyday Life._\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Tôi đang buồn và đời tôi từ nay chỉ còn nỗi buồn là 2 nhận xét khác nhau. Ta có thể thừa nhận điều đầu mà chưa cần tin điều sau.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "## Đối diện với điều mình muốn tránh\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Kapleau viết về khả năng nhận ra nỗi đau ở người bên cạnh sau khi chính mình đã trải qua một quãng khó khăn.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "_Nỗi đau khi được chấp nhận dũng cảm là một phương tiện giải thoát vì nó giải phóng sự đồng cảm và lòng từ bi tự nhiên của chúng ta, đồng thời giúp chúng ta trải nghiệm niềm vui và hạnh phúc ở một độ sâu và thuần khiết mới._\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "– Philip Kapleau, _The Three Pillars of Zen._\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Một người từng chờ kết quả khám có thể hiểu vì sao bạn mình không muốn nghe thêm lời đoán bệnh. Có khi điều hữu ích nhất họ làm được là cùng ngồi chờ.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "### Việc đang làm trong hiện tại\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Mishra chuyển sự chú ý từ câu hỏi ai tạo ra thế giới sang những hành động đang làm thay đổi đời sống chung.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "_Đối với Đức Phật, không phải Chúa hay bất cứ thứ gì khác đã tạo ra thế giới; thay vào đó, thế giới liên tục được tạo ra bởi hành động, tốt hoặc xấu, của con người. Ngài không chú trọng vào những câu hỏi trừu tượng lớn, mà thích thúc đẩy cá nhân đối diện với hoàn cảnh hiện tại của mình._\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "– Pankaj Mishra, _An End to Suffering._\r\n"
+          ]
+        ],
+        [
+          110,
+          71,
+          [
+            "Đọc đoạn này như một lời nhắc về phần việc mình còn làm được khác hẳn với việc cho rằng ai gặp bất hạnh cũng tự gây ra bất hạnh ấy.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "### Nỗi sợ còn đó khi ta quay đi\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Watts diễn tả thật ngắn điều xảy ra khi ta tìm đến tôn giáo chỉ để khỏi phải đối diện với một sự thật.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "_Một người đang trốn chạy khỏi thực tại sẽ luôn cảm thấy nỗi kinh hoàng của nó._\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "– Alan Watts, _Buddhism: The Religion of No-Religion._\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Tạm nghỉ để có sức quay lại giải quyết một chuyện khó khác với hy vọng chỉ cần không nhắc đến thì chuyện ấy sẽ tự mất đi.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "### Khi không còn cần đến chiếc bè\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Hình ảnh chiếc bè giúp ta đọc đoạn văn có vẻ nghịch lý của Zimmer. Khi còn ở bờ bên này, ta hình dung rất nhiều về chuyện đến được bờ bên kia.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "_Về phần Bậc giác ngộ, khái niệm về Giác ngộ thực chất vô nghĩa như khái niệm về một trạng thái mơ mộng trước đó – trạng thái của cuộc sống bình thường – thái độ và bầu không khí của chúng ta. Nó không thực. Nó không tồn tại. Đó là cánh buồm của chiếc bè không tồn tại. Hành giả Phật giáo được dạy, thông qua các kỷ luật, nhận ra, bên trong, một sự bình yên như khi người ta nhìn ra ngoài vào thế giới đạo đức bao la với những biểu hiện cao cả của các hình thức thoáng qua._\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "– Heinrich Zimmer, _Philosophies of India._\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Nếu đã qua sông, người đi đường không nhất thiết mang chiếc bè trên vai để chứng tỏ mình từng vượt sông.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "## Tâm trí góp phần tạo nên điều ta thấy\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Trong cuốn sách về những chuyến đi của Đức Đạt Lai Lạt Ma, Iyer ghi lại một lời nhắc về khoảng cách giữa điều ta cần và hoàn cảnh trước mắt.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "_Đừng mong đợi thế giới đáp ứng nhu cầu của bạn; hãy điều chỉnh nhu cầu của bạn theo hoàn cảnh của thế giới._\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "– Pico Iyer, _The Open Road._\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Nếu chuyến tàu đã trễ, ta có thể báo lại giờ hẹn. Đổi kế hoạch hôm nay không ngăn ta yêu cầu nhà ga cải thiện dịch vụ ngày mai.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "### Điều ta thấy và điều ta đoán\r\n"
+          ]
+        ],
+        [
+          216,
+          55,
+          [
+            "Goleman và Davidson cùng quan tâm đến việc tâm trí chọn một số chi tiết rồi bổ sung phần còn thiếu theo kinh nghiệm có trước.\r\n"
+          ]
+        ],
+        [
+          274,
+          1,
+          [
+            "_Chúng ta sống trong một thế giới mà tâm trí chúng ta xây dựng thay vì thực sự cảm nhận những chi tiết vô tận của những gì đang diễn ra._\r\n"
+          ]
+        ],
+        [
+          276,
+          1,
+          [
+            "– Daniel Goleman và Richard J. Davidson, _Altered Traits._\r\n"
+          ]
+        ],
+        [
+          278,
+          1,
+          [
+            "Một tin nhắn chưa được trả lời là điều ta quan sát được. Người kia đang giận là phần ta thêm vào. Khi đang lo, ta rất dễ đọc cả 2 như một sự việc duy nhất.\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "### Những phần việc khác nhau của người chăm sóc\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "Đoạn cuối đặt cạnh nhau khả năng làm dịu đau đớn thể chất và công việc chăm sóc đời sống tinh thần.\r\n"
+          ]
+        ],
+        [
+          284,
+          1,
+          [
+            "_Lợi ích lớn nhất của khoa học là nó có thể đóng góp to lớn vào việc giảm bớt đau khổ ở mức độ vật lý, nhưng chỉ thông qua việc nuôi dưỡng các phẩm chất của trái tim con người và chuyển hóa những thái độ mà chúng ta mới bắt đầu giải quyết và vượt qua nỗi đau tinh thần của mình._\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "– Đức Đạt Lai Lạt Ma, _The Universe in a Single Atom._\r\n"
+          ]
+        ],
+        [
+          288,
+          1,
+          [
+            "Người đang đau có thể cần cả thuốc giảm đau lẫn một người chịu nghe mình nói về nỗi sợ. Đọc lời này như một lời mời chăm sóc cả 2 mặt sẽ tránh biến tu tập thành lý do để từ chối điều trị.\r\n"
+          ]
+        ],
+        [
+          290,
+          1,
+          [
+            "## Một lần dừng lại\r\n"
+          ]
+        ],
+        [
+          292,
+          1,
+          [
+            "Hãy thử đọc lại câu cuối của Batchelor sau một lần vừa cãi nhau. Ta đã thấy ý muốn đáp trả vào lúc nào? Trước khi nói, ngay lúc nói hay đến khi nhìn thấy vẻ mặt của người nghe? Mỗi câu trả lời cho ta biết lần tới nên chú ý từ đâu.\r\n"
+          ]
+        ],
+        [
+          294,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          296,
+          1,
+          [
+            "– [Hiểu chữ khổ trong Phật giáo thế nào?](https://nhavan.vn/bai-viet/hieu-ve-kho-dau)\r\n"
+          ]
+        ],
+        [
+          298,
+          39,
+          [
+            "– [Mọi đau khổ của con người đều bắt nguồn từ ý chí sinh tồn](https://nhavan.vn/bai-viet/khoi-nguon-kho-dau)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:08:06.131763+07:00"
+    },
+    "triet-gia-dao-duc.md": {
+      "before": "7f30789a8d02f6ba4ec9ae57e03ffbbca379a9fe91693fcb4fb31d4d74e13b5e",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: dao duc duc hanh, le va nhan.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Khổng Tử và Aristotle bàn về đức hạnh",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · khổng tử và aristotle = Chưa gửi được truy vấn · 20261231-210422.csv · Khổng Tử và Aristotle bàn về đức hạnh",
+        "Bổ sung tags: dao duc duc hanh, le va nhan."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/confucius/",
+        "https://plato.stanford.edu/entries/aristotle-ethics/",
+        "https://bigthink.com/thinking/confucius-aristotle/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "29e1663233573ed8fb9504202367458d9ace53048d9d04a32e350caa36baae03",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Khổng Tử và Aristotle bàn về đức hạnh\r\n",
+            "description: Học làm người tốt bắt đầu từ đâu? Qua chữ lễ của Khổng Tử và đức trung dung của Aristotle, tìm hiểu vai trò của thói quen, cảm xúc và phán đoán trong đời sống.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - dao duc duc hanh\r\n",
+            "  - le va nhan\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Một đứa trẻ đứng lên nhường ghế vì được cha mẹ nhắc. Vài năm sau, chưa ai kịp nhắc, em đã tự đứng lên. Đến bao giờ ta có thể nói em là người biết nghĩ cho người khác?_\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Khổng Tử và Aristotle đều dành nhiều chỗ cho những việc ta làm đi làm lại khi học cách cư xử. Nhưng nếu chỉ cần làm đúng một động tác đủ nhiều lần, một người rất thạo phép lịch sự mà chẳng hề quan tâm đến ai cũng có thể thành người đức hạnh.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "## Khổng Tử và việc học lễ\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Khổng Tử sống vào cuối thời Xuân Thu, khi trật tự giữa các nước chư hầu và ngay trong những gia tộc lớn thường xuyên bị tranh chấp. Trong _Luận ngữ,_ câu hỏi về cách trị nước nhiều lần trở về với cách người ta đối đãi với cha mẹ, bạn bè và người dưới quyền.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "### Chữ lễ trong những việc thường ngày\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Lễ có mặt trong tang lễ và tế lễ, nhưng cũng có trong cách chào hỏi, nhường lời và đón khách. Người mới học có thể chưa biết biểu lộ sự kính trọng thế nào. Một khuôn phép có sẵn cho họ chỗ bắt đầu.\r\n"
+          ]
+        ],
+        [
+          32,
+          47,
+          [
+            "Trong thiên _Vi chính,_ khi bàn về đạo hiếu, Khổng Tử phân biệt việc nuôi dưỡng cha mẹ với lòng kính. Lo đủ cơm áo mà mỗi lần mang cơm đến lại tỏ ý người nhận là gánh nặng thì điều quan trọng vẫn còn thiếu.\r\n"
+          ]
+        ],
+        [
+          82,
+          19,
+          [
+            "Cách đưa bát cơm không phải một chi tiết trang trí thêm cho việc nuôi dưỡng. Đối với người phải nhờ con cái mỗi ngày, nét mặt của người mang cơm đến có thể quyết định họ có dám mở lời nhờ một việc nữa hay không.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "### Khi lễ thiếu lòng nhân\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Trong thiên _Bát dật,_ Khổng Tử đặt vấn đề người thiếu lòng nhân thì thực hành lễ và nhạc để làm gì. Câu hỏi ấy ngăn ta hiểu lễ như một danh sách động tác mà chỉ cần làm đủ là xong.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Người học lễ vì thế phải để ý cả người trước mặt. Có lúc đứng dậy đón khách là phải phép. Nhưng nếu cứ bắt vị khách vừa đi đường xa đứng chờ cho chủ nhà làm đủ thủ tục chào hỏi, ta đã quên mất người đang mệt.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "## Aristotle và thói quen lựa chọn\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Trong quyển thứ hai của _Đạo đức học Nicomachean,_ Aristotle so sánh việc học đức hạnh với học nghề. Người ta thành thợ xây bằng cách xây, thành người chơi đàn bằng cách chơi đàn. Cũng vậy, ta học công bằng bằng cách làm những việc công bằng.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "### Làm đúng và trở thành người công bằng\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Nếu phải là người công bằng mới làm được việc công bằng, ta bắt đầu học bằng cách nào? Aristotle phân biệt phẩm chất của hành động với trạng thái của người hành động.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Một người chia phần đúng vì có người giám sát. Người khác biết vì sao cách chia ấy công bằng, chọn nó vì chính điều đó và có thể tin cậy được cả những lần sau. Nhìn riêng những phần đã chia, ta không thấy khác biệt. Nhìn vào cách mỗi người lựa chọn, sự khác biệt mới rõ.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "### Niềm vui và sự khó chịu khi tập luyện\r\n"
+          ]
+        ],
+        [
+          122,
+          83,
+          [
+            "Người mới tập có thể thấy rất khó chịu khi phải nhường phần hơn cho bạn. Qua nhiều lần, họ dần nhận ra niềm vui khi cả nhóm đều được đối xử công bằng. Với Aristotle, những điều khiến ta vui hay bực cũng cho thấy tính cách đang được rèn theo hướng nào.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Điều này giải thích vì sao môi trường giáo dục quan trọng. Nếu một lớp luôn khen người giành phần nói nhiều nhất, học sinh sẽ có nhiều dịp tập giành lời hơn tập lắng nghe.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "## Khi nào một cử chỉ trở nên đúng mực?\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Hãy trở lại chiếc ghế. Một hành khách lớn tuổi bước lên xe, hai tay đang xách đồ. Một em nhỏ đứng lên nhường. Người khách mỉm cười từ chối vì sắp xuống. Em nên làm gì tiếp theo?\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "### Biết lúc nào nên dừng\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Nếu điều em học được chỉ là phải làm cho người lớn tuổi ngồi xuống, em có thể khăng khăng nài ép. Nếu điều em quan tâm là người khách đi lại thuận tiện, em có thể lùi sang bên để họ dễ ra cửa.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Cùng một sự kính trọng có thể hiện ra trong 2 việc trái nhau. Lúc đầu là mời ngồi, lúc sau là thôi mời. Hiểu lễ đòi hỏi nhận ra vì sao người kia đã trả lời như vậy.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "### Trung dung có phải là chia đôi?\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Aristotle dùng hình ảnh khoảng giữa khi bàn về nhiều đức hạnh. Can đảm khác với cả hèn nhát lẫn liều lĩnh. Nhưng muốn tìm hành động can đảm, ta không thể cộng 2 mức nguy hiểm rồi chia đôi.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Một người biết bơi và một người chưa từng xuống nước đứng trước cùng một dòng sông có thể phải làm những việc khác nhau để cứu người. Biết gọi cứu hộ đúng lúc cũng đòi hỏi phán đoán. Aristotle gọi năng lực suy xét trong những hoàn cảnh cụ thể như thế là trí khôn thực hành.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "### Điều 2 cách học cùng đòi hỏi\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Khuôn phép giúp người mới tập nhận ra có việc cần làm. Phán đoán giúp họ hiểu khi nào cách làm quen thuộc đã không còn hợp với người trước mặt. Chữ lễ và quan niệm trung dung không đồng nghĩa, nhưng đọc cạnh nhau giúp ta nhìn rõ giới hạn của một lời dạy thuộc lòng.\r\n"
+          ]
+        ],
+        [
+          230,
+          1,
+          [
+            "## Học từ người bên cạnh\r\n"
+          ]
+        ],
+        [
+          232,
+          87,
+          [
+            "Khổng Tử thường trả lời từng học trò trong từng hoàn cảnh. Trong thiên _Tiên tiến,_ khi 2 học trò hỏi có nên làm ngay điều vừa nghe không, ông khuyên người này nên hỏi thêm, người kia nên làm. Một người vốn hay xông tới, người kia lại dễ chùn bước.\r\n"
+          ]
+        ],
+        [
+          322,
+          1,
+          [
+            "Aristotle cũng lưu ý rằng người đang nghiêng về một cực cần tự kéo mình về hướng ngược lại, như người uốn thanh gỗ cong. Lời khuyên hữu ích với người hay nóng nảy có thể khiến người vốn sợ va chạm càng khó lên tiếng.\r\n"
+          ]
+        ],
+        [
+          324,
+          1,
+          [
+            "### Một buổi họp có thể dạy điều gì?\r\n"
+          ]
+        ],
+        [
+          326,
+          1,
+          [
+            "Người chủ trì muốn đồng nghiệp trẻ mạnh dạn phát biểu. Họ đặt lệ mỗi người có một lượt nói trước khi cả nhóm tranh luận. Lệ ấy giúp người thường bị ngắt lời có một khoảng thời gian được lắng nghe.\r\n"
+          ]
+        ],
+        [
+          328,
+          1,
+          [
+            "Nhưng nếu có người cần xem lại số liệu, cho họ gửi ý kiến sau buổi họp có thể tốt hơn ép họ nói cho đủ lượt. Lúc ấy, người chủ trì phải nhớ vì sao mình đặt ra quy ước ban đầu.\r\n"
+          ]
+        ],
+        [
+          330,
+          1,
+          [
+            "## Khi không có ai nhắc\r\n"
+          ]
+        ],
+        [
+          332,
+          1,
+          [
+            "Khi em nhỏ đứng lên nhường ghế, người lớn có thể vui vì em đã nhớ lời dạy. Khi em nghe người khách từ chối rồi lùi sang nhường lối, ta có thêm lý do để vui. Em đã biết nhìn xem người kia thực sự cần gì.\r\n"
+          ]
+        ],
+        [
+          334,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          336,
+          1,
+          [
+            "– [Sống có đạo đức có cần đến tôn giáo?](https://nhavan.vn/bai-viet/tro-nen-dao-duc)\r\n"
+          ]
+        ],
+        [
+          338,
+          67,
+          [
+            "– [Sáu cấp độ phát triển đạo đức theo Kohlberg](https://nhavan.vn/bai-viet/dao-duc-hanh-vi)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:08:06.131763+07:00"
+    },
+    "triet-hoc-nhat-ban.md": {
+      "before": "cf89af3ffeed2f75343c833ff848e03bed4b6a5a9195a765c2bfa16b34ceabd4",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: nishi amane, truong phai kyoto.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Triết học Nhật Bản có từ bao giờ?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · triết học nhật bản = Chưa gửi được truy vấn · 20261231-210422.csv · Triết học Nhật Bản có từ bao giờ?",
+        "Bổ sung tags: nishi amane, truong phai kyoto."
+      ],
+      "sources": [
+        "https://bigthink.com/thinking/does-japanese-philosophy-exist/",
+        "https://plato.stanford.edu/entries/japanese-philosophy/",
+        "https://plato.stanford.edu/entries/kyoto-school/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a01f355f34999125490422ed668a690dc42d1868bc560960acff23f77f34df04",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Triết học Nhật Bản có từ bao giờ?\r\n",
+            "description: Từ khi Nishi Amane đặt tên cho triết học đến tranh luận về trường phái Kyoto, tìm hiểu vì sao người Nhật từng hỏi mình có truyền thống triết học hay không.\r\n"
+          ]
+        ],
+        [
+          12,
+          0,
+          [
+            "  - nishi amane\r\n",
+            "  - truong phai kyoto\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Năm 1901, Nakae Chōmin cho rằng từ xưa đến thời ông, Nhật Bản chưa từng có triết học. Điều lạ là khi đưa ra nhận xét ấy, ông đã có sẵn một từ tiếng Nhật để gọi chính thứ ông bảo nước mình còn thiếu._\r\n"
+          ]
+        ],
+        [
+          18,
+          33,
+          [
+            "Từ ấy là _tetsugaku,_ triết học. Nishi Amane dùng nó vào đầu thời Minh Trị để chuyển một thuật ngữ châu Âu sang tiếng Nhật. Có thể tìm được mốc ra đời của một tên gọi. Xác định từ bao giờ người Nhật bắt đầu đặt những câu hỏi triết học lại là việc khác.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "## Một từ mới trong thời Minh Trị\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Trước thời Minh Trị, người Nhật đã tiếp xúc với tri thức châu Âu qua nhiều con đường, trong đó có sách tiếng Hà Lan. Đến thế kỷ XIX, việc dịch cả một hệ thống môn học để đưa vào trường lớp đặt ra một khó khăn mới. Người dịch phải quyết định những trước tác nào sẽ nằm cạnh nhau trên cùng một giá sách.\r\n"
+          ]
+        ],
+        [
+          58,
+          15,
+          [
+            "Năm 1874 thường được nhắc đến trong câu chuyện Nishi Amane phổ biến từ _tetsugaku._ Hai chữ Hán dùng để viết từ này cũng là những chữ mà người Việt đọc là triết học. Một tên gọi đi qua nhiều ngôn ngữ mang theo cả cách phân chia tri thức của thời đại dịch thuật.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "### Khi tên môn học trở thành tiêu chuẩn\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Nếu triết học là tên của một ngành đại học có chương trình, giáo trình và vị trí giảng dạy riêng theo mẫu châu Âu, việc không tìm thấy một khoa như thế ở Nhật Bản thời trung đại chẳng có gì lạ. Nhưng nếu ta hỏi các tác giả thời ấy hiểu quan hệ giữa ngôn ngữ và thực tại ra sao, danh sách tài liệu cần đọc lập tức thay đổi.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Thomas P. Kasulis cho rằng việc dùng duy nhất thước đo từ bên ngoài có thể khiến người Nhật không nhận ra truyền thống suy tư của chính mình. Dù vậy, vẫn cần đọc lý do mà từng học giả Nhật Bản đưa ra. Họ không nhất thiết phủ nhận cùng một điều.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "## Vì sao có học giả phủ nhận triết học Nhật Bản?\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Một lý do liên quan đến lịch sử của từ Hy Lạp _philosophia._ Theo cách hiểu hẹp, đó là tên riêng của một truyền thống có thể lần ngược qua các thế hệ tác giả châu Âu về Hy Lạp cổ đại. Watanabe Jirō là một trong những học giả được nhắc đến trong cuộc tranh luận về cách dùng ấy.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Giữ tên gọi cho một dòng lịch sử là một lựa chọn có thể hiểu được. Nhưng nó không giúp ta quyết định lập luận của một người ngoài dòng lịch sử ấy có chặt chẽ hay không.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "### Khi người lập luận cũng là nhà tu hành\r\n"
+          ]
+        ],
+        [
+          90,
+          81,
+          [
+            "Nishimura Shigeki đặt vấn đề về giới hạn của lý trí trong Phật giáo. Nếu một giáo lý được chấp nhận chỉ vì uy tín của người truyền dạy, người đọc có thể hỏi còn chỗ nào cho việc chất vấn.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Câu hỏi ấy cũng cần được đặt ra khi đọc Thomas Aquinas. Việc ông là một nhà thần học Kitô giáo không ngăn người học triết phân tích từng tiền đề trong lập luận của ông. Với một văn bản Phật giáo, cũng có thể hỏi tác giả chấp nhận điều gì từ truyền thống và đưa ra lý do riêng ở đâu.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "### Vay mượn có loại trừ sáng tạo?\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Một phản bác khác, được Sakamoto Hyakudai nêu ra, là quá nhiều tư tưởng tại Nhật có nguồn gốc bên ngoài. Phật giáo đến từ Ấn Độ qua nhiều trung tâm truyền dịch. Kinh điển Nho gia đến từ Trung Quốc. Về sau, người Nhật lại dịch triết học châu Âu.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Nhưng biết một cuốn sách đến từ đâu chưa cho biết điều gì xảy ra khi người ta đem nó vào một cuộc tranh luận mới. Muốn trả lời phản bác ấy, ta cần theo dõi cách một tác giả dùng và sửa những khái niệm đã mượn.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "## Người Nhật làm gì với những tư tưởng du nhập?\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Năm 1911, Nishida Kitarō xuất bản _Nghiên cứu về cái thiện._ Một điểm xuất phát của ông là kinh nghiệm thuần túy. Trước khi ta tách người biết khỏi vật được biết, kinh nghiệm có hình thức như thế nào?\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "### Nghe một âm thanh\r\n"
+          ]
+        ],
+        [
+          188,
+          73,
+          [
+            "Hãy thử nhớ lúc một tiếng chuông bất ngờ vang lên. Ta có thể kể lại rằng mình nghe tiếng chuông. Câu kể đã có người nghe và vật phát tiếng. Nishida quan tâm đến khoảnh khắc trước khi ta phân chia kinh nghiệm theo cách câu văn vừa làm.\r\n"
+          ]
+        ],
+        [
+          264,
+          1,
+          [
+            "Người đọc có thể liên hệ câu hỏi ấy với việc thực hành Thiền và với khái niệm kinh nghiệm thuần túy ở William James. Nêu được cả 2 nguồn vẫn chưa thay cho việc đọc cách Nishida đi từ kinh nghiệm đến câu hỏi về thực tại và điều thiện.\r\n"
+          ]
+        ],
+        [
+          266,
+          1,
+          [
+            "### Một trường phái có nhiều bất đồng\r\n"
+          ]
+        ],
+        [
+          268,
+          1,
+          [
+            "Tên gọi trường phái Kyoto thường gắn với Nishida, Tanabe Hajime và Nishitani Keiji. Họ không lặp lại cùng một hệ thống. Chính việc các thế hệ sau chất vấn giới hạn trong cách đặt vấn đề của người đi trước cho ta một lịch sử tranh luận để lần theo.\r\n"
+          ]
+        ],
+        [
+          270,
+          1,
+          [
+            "Nếu chỉ tìm một đặc tính có ở mọi người Nhật và không hề có ở nơi nào khác, ta sẽ khó nhận ra lịch sử ấy. Các tác giả đọc sách nước ngoài, dạy học ở Nhật, phản bác đồng nghiệp và thay đổi cách dùng từ trong suốt đời mình.\r\n"
+          ]
+        ],
+        [
+          272,
+          1,
+          [
+            "## Đọc một văn bản trước khi đặt tên cho nó\r\n"
+          ]
+        ],
+        [
+          274,
+          1,
+          [
+            "Có thể ghi năm 1874 bên cạnh lịch sử từ _tetsugaku_ và năm 1911 bên cạnh một cuốn sách của Nishida. Còn nếu muốn biết một nhà tư tưởng sống trước cả 2 mốc ấy có làm triết học hay không, hãy thử tìm trong văn bản một câu hỏi, một lý do và một ý kiến mà tác giả đã phải trả lời.\r\n"
+          ]
+        ],
+        [
+          276,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          278,
+          1,
+          [
+            "– [Có một nền triết học phương Đông không?](https://nhavan.vn/bai-viet/triet-hoc-phuong-dong)\r\n"
+          ]
+        ],
+        [
+          280,
+          43,
+          [
+            "– [3 câu hỏi triết học đã giúp khoa học tiến bộ](https://nhavan.vn/bai-viet/tien-bo-triet-hoc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:08:06.131763+07:00"
+    },
+    "triet-hoc-phuong-dong.md": {
+      "before": "e9e8bfcb4d36d5fe54340c048c2fc4a6125e4a5f10c4df88da40c2397332769a",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: triet hoc so sanh, logic an do.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Có một nền triết học phương Đông không?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · triết học phương đông = Chưa gửi được truy vấn · 20261231-210422.csv · Có một nền triết học phương Đông không?",
+        "Bổ sung tags: triet hoc so sanh, logic an do."
+      ],
+      "sources": [
+        "https://bigthink.com/thinking/eastern-philosophy/",
+        "https://plato.stanford.edu/entries/logic-india/",
+        "https://plato.stanford.edu/entries/confucius/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "1f540406dbaf81c1fed82e34ca74765ac4e423d1eedde8e66ed4912ef0ad968c",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Có một nền triết học phương Đông không?\r\n",
+            "description: Vì sao cách gọi triết học phương Đông vừa tiện lợi vừa dễ gây nhầm lẫn? Đối chiếu tranh luận về logic, tôn giáo và cách đọc các truyền thống tư tưởng châu Á.\r\n"
+          ]
+        ],
+        [
+          12,
+          0,
+          [
+            "  - triet hoc so sanh\r\n",
+            "  - logic an do\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Một người muốn học triết học phương Đông được giới thiệu cả Luận ngữ, kinh Phật và những khảo luận Ấn Độ về phép suy luận. Đọc hết trang đầu của mỗi cuốn, người ấy có lẽ sẽ hỏi vì sao chúng được xếp cùng một ngăn._\r\n"
+          ]
+        ],
+        [
+          18,
+          15,
+          [
+            "Tên gọi triết học phương Đông có thể giúp ta tìm một giá sách. Khó khăn bắt đầu khi ta dùng tên của giá sách để đoán trước rằng mọi tác giả trên đó đều coi trọng trực giác hơn lý luận, hoặc đều muốn dạy người đọc một cách sống giống nhau.\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "## Phương Đông nhìn từ đâu?\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Với một giáo trình bắt đầu ở Hy Lạp rồi đi qua các đại học châu Âu, phần viết về Ấn Độ và Trung Quốc thường được đặt ở cuối như một chuyến đi ra ngoài tuyến chính. Vị trí của chương sách làm người đọc có cảm tưởng những cuộc tranh luận ấy cũng đến sau.\r\n"
+          ]
+        ],
+        [
+          40,
+          33,
+          [
+            "Thử bắt đầu từ một câu hỏi khác. Bằng cách nào ta biết điều mình chưa trực tiếp nhìn thấy? Lúc ấy người lập giáo trình phải tìm đến những truyền thống từng tranh luận về tri giác, lời chứng và suy luận, bất kể chúng nằm ở đâu trên bản đồ.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "### Một lịch sử của tên gọi\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Từ triết học trong nhiều ngôn ngữ Đông Á hiện đại có liên hệ với công việc dịch thuật ở Nhật Bản thế kỷ XIX. Một người đọc _Luận ngữ_ trước đó không cần đến tên ngành học hiện đại mới có thể chất vấn thế nào là cai trị chính đáng.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Ở chiều ngược lại, nếu gọi tất cả những gì người xưa để lại là triết học, ta cũng bỏ qua việc họ phân biệt một bài thơ, một lời răn, một cuộc biện luận và một bản chú giải ra sao. Lịch sử của tên gọi giúp ta đặt câu hỏi, nhưng không làm thay phần đọc văn bản.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "## Lý luận và đức tin có chia nhau theo địa lý?\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Một ví dụ quen thuộc trong truyền thống Nyāya của Ấn Độ là nhìn thấy khói trên đồi và suy ra có lửa. Người đứng ở xa thấy khói, chưa nhìn thấy ngọn lửa. Điều gì cho phép họ đi từ điều thứ nhất đến điều thứ hai?\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "### Từ khói đến lửa\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Người biện luận có thể dẫn ra bếp lửa, nơi người nghe đã thấy khói đi cùng lửa. Nhưng nếu trên đồi chỉ có một đám bụi trông giống khói thì sao? Khi ấy, điều cần xét lại trước tiên là quan sát ban đầu. Nếu đã nhận đúng là khói, ta còn phải giải thích vì sao mối liên hệ từng thấy ở bếp cũng áp dụng được trên đồi.\r\n"
+          ]
+        ],
+        [
+          90,
+          57,
+          [
+            "Những câu hỏi ấy đưa ta vào một lịch sử lâu dài của việc phân biệt lý do tốt với lý do chỉ có vẻ thuyết phục. Gọi cả truyền thống ấy là trực giác phương Đông không giúp người học nhận ra một bước nào trong lập luận.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "### Một nhà thần học có thể làm triết học không?\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Ở châu Âu thời trung đại, Thomas Aquinas bàn về sự tồn tại của Thiên Chúa trong một công trình thần học. Người đọc vẫn có thể hỏi từ sự biến đổi mà ta thấy quanh mình, ông đã đi qua những bước nào để nói đến một nguyên nhân đầu tiên.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Cũng vậy, một tác giả Phật giáo có thể muốn giúp con người bớt khổ và đồng thời đưa ra lý lẽ về việc có hay không một cái tôi thường hằng. Động cơ tu tập không cho biết trước lý lẽ ấy đúng hay sai.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Nếu sẵn sàng phân tích lập luận của Aquinas mà lại xếp mọi tranh luận Phật giáo vào mục tín ngưỡng chỉ vì tác giả là nhà tu hành, ta đã thay đổi tiêu chuẩn giữa chừng.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "## So sánh các truyền thống mà không xóa khác biệt\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Một cách bắt đầu là chọn một bất đồng đủ hẹp để biết mình cần tìm gì. Chẳng hạn, con người học cách cư xử tốt bằng việc thuộc quy tắc hay bằng cách tập hành động trong những tình huống cụ thể?\r\n"
+          ]
+        ],
+        [
+          162,
+          65,
+          [
+            "Đọc Khổng Tử cạnh Aristotle, ta sẽ gặp cả vai trò của thói quen lẫn câu hỏi về cảm xúc của người làm điều đúng. Nhưng chữ lễ trong quan hệ gia đình và đời sống chính trị thời Xuân Thu không thể tùy tiện thay bằng một từ Hy Lạp chỉ đức hạnh.\r\n"
+          ]
+        ],
+        [
+          230,
+          1,
+          [
+            "### Đọc cả người phản đối\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "Nếu chỉ đọc Khổng Tử rồi chuyển ngay sang Aristotle, ta dễ gán cho cả Trung Quốc những gì vừa thấy trong một cuốn sách. Đọc thêm Mặc Tử, ta gặp một cách chất vấn việc đặt nặng sự phân biệt thân sơ khi chăm lo cho người khác. Bất đồng hiện ra ngay trong phần tưởng là cùng một phía.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "### Khi tìm văn bản trên mạng\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "Một bản dịch đưa ta đến cuộc tranh luận rất nhanh. Trước khi dùng một câu làm đại diện cho cả truyền thống, hãy tìm tên thiên hoặc chương, người dịch và câu hỏi ngay trước lời đáp. Nếu 2 bản dịch dùng những từ khác nhau, chính chỗ lệch ấy có thể đáng đọc hơn một bảng liệt kê đặc điểm Đông và Tây.\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "## Trở lại với giá sách\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Ta vẫn có thể giữ tấm biển triết học phương Đông trên giá sách. Nhưng sau khi chọn được cuốn đầu tiên, hãy tìm cuốn thứ hai bằng một câu hỏi cụ thể hơn. Ai đã đọc tác giả này, không đồng ý với ông ở điểm nào và đưa ra lý lẽ gì?\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "– [Triết học Nhật Bản có từ bao giờ?](https://nhavan.vn/bai-viet/triet-hoc-nhat-ban)\r\n"
+          ]
+        ],
+        [
+          246,
+          31,
+          [
+            "– [Khổng Tử và Aristotle bàn về đức hạnh](https://nhavan.vn/bai-viet/triet-gia-dao-duc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:08:06.131763+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G23 – Biên tập bài 49 đến 52 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T21:08:06.131763+07:00"
+}

@@ -1,0 +1,1184 @@
+{
+  "session_id": "20261231-205923",
+  "started": "2026-12-31T20:59:23.947745+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "thuc-pham-lanh-manh.md": {
+      "before": "1f3e345ac2d29c28985115d643409520c9bcea7ceaaa54d70d58c0047a8a25cf",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: am thuc california.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. The Source Family và món chay ở Los Angeles",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · the source family = Chưa gửi được truy vấn · 20261231-210008.csv · The Source Family và món chay ở Los Angeles",
+        "Bổ sung tags: am thuc california."
+      ],
+      "sources": [
+        "https://www.atlasobscura.com/articles/the-source-family-father-yod-cult-roots-of-health-food",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2eab3709e9ba4dfd4698e71dc92d65e8e806d1c340ba842af631c2fcfe8e058e",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: The Source Family và món chay ở Los Angeles\r\n",
+            "description: Từ quán hamburger cũ trên đại lộ Sunset đến bữa tiệc tái hiện năm 2023, câu chuyện về The Source Family và những món chay từng làm thực khách Los Angeles tò mò.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - am thuc california\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Giữa đĩa xà lách có một quả quýt đã bóc vỏ, còn nguyên múi. Xung quanh là những lá rau nhỏ, mầm cỏ linh lăng, hoa sen cạn và kem bơ. Điều khiến người dự tiệc nhớ mãi lại là chuyện có ai đó đã ngồi bóc quýt cho mình._\r\n"
+          ]
+        ],
+        [
+          22,
+          3,
+          [
+            "Đĩa rau ấy được dọn trong một bữa tiệc năm 2023 tái hiện thực đơn của The Source, nhà hàng chay từng thu hút khách trên đại lộ Sunset ở Los Angeles. Muốn biết vì sao một món giản dị như thế từng gây xôn xao, phải trở về căn bếp của một cộng đồng mang tên The Source Family.\r\n"
+          ]
+        ],
+        [
+          28,
+          9,
+          [
+            "Những bức ảnh còn lại của nhà hàng cho thấy cả khách ngồi ăn lẫn những người làm việc ở đó. Nửa thế kỷ sau, vài người từng đứng trong bếp lại có dịp ngồi vào bàn, lần này để nếm món người khác nấu theo ký ức của mình.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "## Bữa tiệc dưới chân núi Santa Monica\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Ngày 25 tháng 3 năm 2023, Gastro Obscura và Atlas Obscura cùng Liz Birnbaum, người sáng lập The Curated Feast, và đầu bếp John Harry tổ chức một buổi gặp gợi lại không khí California thập niên 1970.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Trong bài tường thuật của Gastro Obscura, mặt trời vừa khuất dần sau dãy Santa Monica thì Venus Aquarian đứng lên. Ánh chiều hắt lên mái tóc trắng và những viên pha lê trên nền nhung tím. Bên cạnh bà, Isis Aquarian giơ tay hướng lên trời. Galaxy Aquarian cũng đứng dậy.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Với khách dự tiệc, áo choàng và những cái tên có thể là một phần của màn tái hiện. Với 3 người phụ nữ ấy, chúng gắn với một thời họ đã sống cùng nhau.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "## Những người cùng mang họ Aquarian\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Người đứng đầu The Source Family là Jim Baker. Những thành viên trẻ gọi ông là Father Yod. Isis, người lưu giữ tư liệu của nhóm, giải thích cách gọi ấy bằng khoảng cách tuổi tác giữa Baker và những người tìm đến ông.\r\n"
+          ]
+        ],
+        [
+          52,
+          31,
+          [
+            "Họ lấy họ Aquarian, cùng sống, làm việc và chơi nhạc. Ai sưu tầm đĩa nhạc rock thể nghiệm có thể biết đến nhóm qua ban nhạc Ya Ho Wha 13. Còn nhiều người dân Los Angeles gặp họ lần đầu khi bước vào quán gọi món.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Có người gọi đó là một công xã, có người gọi là giáo phái. Mỗi cách gọi nhấn vào một phần khác nhau của đời sống chung. Câu chuyện của những người từng nấu ăn ở đây vừa có niềm vui được cùng làm một việc vừa có bóng dáng quyền lực của người được cả nhóm gọi là cha.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "## Món chay trên đại lộ Sunset\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "The Source phục vụ món chay, phần lớn dùng nguyên liệu tươi không qua nấu chín. Có cả bánh phô mai và kem làm với sữa, mật ong. Gọi toàn bộ thực đơn là thuần chay sẽ bỏ sót những món mà khách quen vẫn nhớ.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Nước dưa hấu được ép lạnh khi khách gọi. Trên bàn là đĩa rau vun cao, có nhiều loại lá trồng quanh vùng. Với người từng quen món xà lách chỉ có vài lá rau diếp giòn chịu được vận chuyển đường dài, đĩa rau ấy đã là một điều lạ.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "## Trước khi có The Source\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Người Mỹ đã tranh luận về quan hệ giữa ăn uống và đời sống tinh thần từ trước khi Baker ra đời. Vào thế kỷ XIX, mục sư Sylvester Graham cổ vũ việc dùng ngũ cốc nguyên hạt. Với ông, kỷ luật trong bữa ăn còn gắn với việc tiết chế ham muốn.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Đầu thế kỷ XX, Rudolf Steiner trình bày những ý tưởng về nông nghiệp sinh động lực. Người trồng theo truyền thống ấy nhìn trang trại như một chỉnh thể có đất, cây cối và vật nuôi liên hệ với nhau.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Những trào lưu đó khác nhau về cả mục đích lẫn cách thực hành. Điều gặp lại ở The Source là niềm tin rằng lựa chọn thứ đặt lên bàn ăn cũng là lựa chọn một cách sống. Nhà hàng không phát minh ra lối ăn chay hay khái niệm thực phẩm lành mạnh.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "## Jim Baker và những nhà hàng đầu tiên\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Jim Baker sinh năm 1922, từng phục vụ trong lực lượng thủy quân lục chiến Mỹ. Trước khi trở thành người hướng dẫn tinh thần của một nhóm thanh niên, ông đã biết cách điều hành nhà hàng. Ông cũng từng bị kết án vì làm chết người.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Trong những câu chuyện về Baker, chiếc Rolls Royce màu tím và ban nhạc thường được nhắc tới nhiều hơn kinh nghiệm nhà bếp. Nhưng để một khách tò mò trở thành khách quen, ông còn cần biết mua nguyên liệu ở đâu, giữ chúng tươi bao lâu và dọn món thế nào.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "## Những người tìm về thiên nhiên ở California\r\n"
+          ]
+        ],
+        [
+          110,
+          45,
+          [
+            "Tại California, Baker tiếp xúc với nhiều lối thực hành, từ yoga đến những quan niệm về dinh dưỡng đặt rau quả tươi ở trung tâm bữa ăn.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Trước đó, những thanh niên được gọi là _Nature Boys_ đã gây chú ý với mái tóc dài, lối sinh hoạt ngoài trời và sở thích ăn thực phẩm ít chế biến. Khí hậu miền nam California cho phép người ta dành nhiều thời gian ngoài trời và tìm mua rau quả địa phương trong nhiều tháng.\r\n"
+          ]
+        ],
+        [
+          160,
+          17,
+          [
+            "Một phần sức hút của The Source nằm ở chỗ người tò mò có thể thử lối ăn ấy ngay trong giờ nghỉ trưa. Không cần chuyển đến sống cùng một cộng đồng mới biết một chiếc bánh mì kẹp rau có đủ làm mình no hay không.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "## Từ quán hamburger đến chỗ ngồi thiền\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Năm 1969, sau khi mất những nhà hàng từng đem lại thành công cho mình, Baker sửa một quán hamburger cũ trên Sunset Strip thành The Source. Thực đơn mới có xà lách và bánh mì kẹp rau. Sáng Chủ nhật, ngay bãi đỗ xe lại thành nơi ông hướng dẫn mọi người ngồi thiền.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Cùng một địa chỉ nhưng có nhiều cách lui tới. Có người ghé trước giờ làm, người khác đến ăn rồi nán lại trò chuyện. Ranh giới giữa khách quen và người muốn tìm hiểu đời sống của nhóm bắt đầu từ những lần nán lại ấy.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "## Khi thực khách cũng muốn gặp người nấu\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "John Lennon, Steve McQueen và Marlon Brando nằm trong số khách từng lui tới. Nhà hàng còn xuất hiện trong phim _Annie Hall_ qua một lời gọi món có mầm cỏ linh lăng và men nghiền.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Nhưng khách nổi tiếng không phải những người duy nhất khiến thực khách nhìn quanh. Những người bưng thức ăn từ bếp ra cũng dễ nhận thấy qua mái tóc, trang phục và cách họ gọi nhau bằng những cái tên khác lạ.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "## Lời mời gia nhập cộng đồng\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Venus từng làm việc trong nhà hát. Theo lời bà kể, ban đầu điều đưa bà đến The Source là thức ăn. Những câu chuyện về việc nhận ra nhau từ một kiếp trước thuộc về bầu không khí mà bà gặp ở đó.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Nghe một người xa lạ nói rằng họ đã biết mình từ lâu có thể đem lại cảm giác được đón nhận rất nhanh. Với một người vừa đến thành phố, lời mời cùng ăn và cùng làm việc còn giải quyết những nhu cầu thiết thực hơn nhiều.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "## Ai quyết định cách sống của cả nhà?\r\n"
+          ]
+        ],
+        [
+          200,
+          29,
+          [
+            "Baker vừa đứng đầu việc kinh doanh vừa là người hướng dẫn tinh thần. Ông tự nhận mình là thần và có 14 người vợ tinh thần. Những quan hệ ấy đặt ra câu hỏi về quyền của từng thành viên khi muốn làm khác ý người đứng đầu.\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "Lời kể của một thành viên về niềm vui trong bếp không thể thay cho lời kể của những người khác về đời sống chung. Điều đáng quý trong kho tư liệu của Isis là nó cho phép người đến sau nhìn thấy những con người cụ thể phía sau một cái tên tập thể.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "## Một ngày trong bếp của Venus\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "Venus kể ngày nào bà cũng xay ngũ cốc nguyên hạt và hạnh nhân. Dùng thực phẩm ít chế biến không có nghĩa là người đứng bếp ít việc. Những thứ khách chỉ cần vài phút để ăn phải được chọn, rửa, xay hoặc ép ngay trong ngày.\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "Theo Venus, nhà hàng mua hàng của những người trồng theo phương pháp hữu cơ khi đầu ra cho họ còn hạn chế. Đơn đặt hàng đều đặn của một căn bếp đông khách có ý nghĩa khác với vài người thỉnh thoảng ghé mua một bó rau.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Khi được hỏi vì sao người ta vẫn nhắc đến những đĩa xà lách cũ, Isis nhớ nhất độ tươi và cách dọn rau mà ngày ấy khó tìm được ở nhà hàng khác.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "## Sau khi nhà hàng đổi chủ\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Sau khi bán nhà hàng, cộng đồng chuyển đến Hawaii. Năm 1975, Baker chết sau một tai nạn khi bay bằng tàu lượn treo. Ông 53 tuổi. Những thành viên còn lại dần đi theo những con đường riêng.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Isis giữ lại ảnh, bản ghi và giấy tờ của nhóm. Đến lúc dựng lại một bữa ăn, có một thứ tưởng dễ lưu giữ hơn cả mà mọi người lại nhớ khác nhau. Không ai thống nhất được công thức nước trộn xà lách.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "## Quả quýt ở giữa đĩa rau\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Ở bữa tiệc năm 2023, đầu bếp dùng sốt mè tahini, khá nhiều mật ong và một chút giấm táo. Đó là một cách làm lại món cũ theo trí nhớ, chứ chưa chắc đúng từng thìa với món Venus từng dọn.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "Còn quả quýt thì chẳng cần công thức. Trước khi đĩa rau được đặt xuống, một người trong bếp đã dành thời gian bóc sạch vỏ, gỡ từng sợi xơ và giữ cho các múi vẫn liền nhau.\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "– [Tại sao một số triết gia nghĩ rằng bạn nên ăn chay?](https://nhavan.vn/bai-viet/ly-do-an-chay)\r\n"
+          ]
+        ],
+        [
+          258,
+          25,
+          [
+            "– [6 cách đơn giản để chuyển sang chế độ ăn thuần chay](https://nhavan.vn/bai-viet/thoi-quen-thuan-chay)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:03:49.738295+07:00"
+    },
+    "thuc-tai-khach-quan.md": {
+      "before": "b6af647835f1a88933ad430c9bc27291eef4a27aa8757c6cf8b708a52510125d",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: nghich ly euthyphro, menh lenh than linh.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Không có Chúa, còn đúng sai khách quan không?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · nghịch lý euthyphro = Chưa gửi được truy vấn · 20261231-210008.csv · Không có Chúa, còn đúng sai khách quan không?",
+        "Bổ sung tags: nghich ly euthyphro, menh lenh than linh."
+      ],
+      "sources": [
+        "https://iep.utm.edu/divine-command-theory/",
+        "https://plato.stanford.edu/entries/moral-realism/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "15b28a4a4e5026f2d49ea389297b77d1d475dfd04b532ae74b59b8ceaf0a46c5",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Không có Chúa, còn đúng sai khách quan không?\r\n",
+            "description: Qua cuộc đối thoại Euthyphro của Plato, tìm hiểu vì sao câu hỏi điều gì khiến một hành động đúng khác với câu hỏi ai có quyền ra lệnh cho ta làm điều ấy.\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - nghich ly euthyphro\r\n",
+            "  - menh lenh than linh\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Nếu một người trả lại ví tiền vì Chúa truyền phải trung thực, ta đã hiểu vì sao người ấy làm vậy. Nhưng ta đã biết điều gì khiến việc trả lại ví là đúng chưa?_\r\n"
+          ]
+        ],
+        [
+          23,
+          17,
+          [
+            "Trong đối thoại _Euthyphro,_ Plato để Socrates đặt một câu hỏi về lòng sùng kính. Khi chuyển câu hỏi ấy sang đạo đức học, ta gặp một vấn đề vẫn còn gây tranh luận. Điều thiện có phụ thuộc vào mệnh lệnh của Chúa không?\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "## Khi bổn phận được hiểu như một mệnh lệnh\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "Trong bi kịch _Antigone_ của Sophocles, vua Creon cấm mai táng Polynices. Antigone vẫn làm lễ cho anh mình. Với nàng, bổn phận đối với người đã khuất có trước và cao hơn lệnh của nhà vua.\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Nếu chỉ hỏi ai có quyền trừng phạt Antigone, câu trả lời khá rõ. Creon có quân lính và nhà ngục. Nhưng khi hỏi Antigone có làm điều đúng không, ta phải tìm một tiêu chuẩn khác với khả năng cưỡng chế.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "### Điều gì tạo nên nghĩa vụ?\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Theo một dạng của thuyết mệnh lệnh thần linh, một hành động trở thành nghĩa vụ vì Chúa truyền phải làm. Mệnh lệnh ở đây có vai trò mạnh hơn lời chỉ dẫn của một người biết rõ điều gì tốt cho ta.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Một bác sĩ có thể bảo bệnh nhân tránh một loại thuốc vì họ dị ứng với nó. Lời dặn giúp người bệnh biết đến nguy cơ. Nó không tạo ra sự dị ứng. Nếu hiểu lời Chúa theo cách tương tự, ta đang nói Chúa cho con người biết một lý do vốn có để hành động.\r\n"
+          ]
+        ],
+        [
+          55,
+          3,
+          [
+            "Còn nếu chính việc ban lệnh tạo ra nghĩa vụ, quan hệ giữa lời nói và việc phải làm gần với một lời hứa hơn. Trước khi hứa đón bạn ở ga, tôi có thể tùy ý sắp xếp buổi tối. Sau khi hứa, tôi có một lý do mới để có mặt đúng giờ.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "## 2 ngả của câu hỏi Euthyphro\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "Socrates gặp Euthyphro khi cả 2 có việc ở tòa. Euthyphro đang truy tố chính cha mình vì một cái chết. Ông tin mình hiểu lòng sùng kính đủ rõ để làm một việc khiến những người trong gia đình bất bình.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "Khi Euthyphro nói điều sùng kính là điều được các thần yêu mến, Socrates hỏi về chiều của lời giải thích. Các thần yêu điều ấy vì nó sùng kính, hay nó trở thành sùng kính vì được các thần yêu?\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "### Nếu mệnh lệnh làm nên điều đúng\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Giả sử giữ lời hứa là đúng chỉ vì có lệnh phải giữ. Nếu có lệnh ngược lại, việc bội tín có trở thành nghĩa vụ không? Điều làm người đọc ngần ngại là dường như nỗi thiệt thòi của người đã tin vào lời hứa không còn tự nó có trọng lượng.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Người theo thuyết mệnh lệnh có thể phản đối rằng ta đang giả định một điều bất khả. Một Thiên Chúa nhân từ không thể tùy hứng buộc con người phản bội nhau. Lời phản đối ấy đưa bản tính của Chúa vào cuộc tranh luận.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "### Nếu Chúa truyền vì điều ấy đúng\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Ở ngả thứ hai, ta có thể nói Chúa truyền phải giữ lời vì người khác có lý do để trông cậy vào ta. Chúa biết trọn vẹn những lý do ấy và chỉ cho ta thấy cả hậu quả mà ta dễ bỏ qua.\r\n"
+          ]
+        ],
+        [
+          77,
+          47,
+          [
+            "Cái giá của lời giải thích này là phải từ bỏ ý kiến cho rằng chỉ riêng mệnh lệnh tạo ra mọi lý do đạo đức. Tuy nhiên, nó vẫn để ngỏ vai trò của đức tin trong việc nhận ra điều đúng và tìm can đảm để làm theo.\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "## Đạo đức khách quan cần đến điều gì?\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Cuộc đối thoại của Plato bàn về các vị thần và lòng sùng kính. Phiên bản nói về một Thiên Chúa và nghĩa vụ đạo đức là cách các triết gia về sau vận dụng câu hỏi cũ. Không thể lấy kết thúc đối thoại làm phán quyết sẵn cho mọi quan niệm về Chúa.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "### Phân biệt điều tốt với điều bắt buộc\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Một hướng trả lời, thường gắn với Robert Merrihew Adams, coi tình yêu thương trong bản tính của Chúa là giới hạn đối với những gì có thể được truyền lệnh. Theo cách tiếp cận này, phải phân biệt điều gì có giá trị với điều gì trở thành nghĩa vụ.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Trở lại chuyện ở ga. Giúp một người lạ mang hành lý là việc tốt. Việc tôi đón người bạn đã hẹn còn có một tính chất khác. Nếu tôi không đến và cũng không báo, người ấy có quyền trách tôi đã thất hứa. Sự phân biệt giữa việc tốt và việc bắt buộc cho thấy vì sao có người chỉ dùng thuyết mệnh lệnh để giải thích vế sau.\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "### Nếu người giữ lời không tin vào Chúa\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "Người không tin vào Chúa có thể cho rằng sự trông cậy của người bạn là một lý do có thực, ngay cả khi đến tối tôi lại thích ở nhà. Người ấy đã từ chối một cách giải thích nguồn gốc của nghĩa vụ, chứ chưa nhất thiết từ chối mọi nghĩa vụ khách quan.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Dĩ nhiên, họ vẫn phải giải thích vì sao lợi ích của người khác có sức ràng buộc đối với mình. Người tin vào Chúa cũng phải giải thích cách nhận ra một mệnh lệnh đích thực khi những người cùng đức tin đọc một bản văn theo những cách trái ngược nhau.\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Câu hỏi của Socrates giúp tách 3 việc thường lẫn vào nhau. Điều gì khiến một việc là đúng? Làm sao ta biết nó đúng? Và vì sao ta chịu làm điều ấy khi phải thiệt phần mình?\r\n"
+          ]
+        ],
+        [
+          145,
+          83,
+          [
+            "Không tin vào Chúa chưa đủ để kết luận đúng sai chỉ là sở thích. Tin vào Chúa cũng chưa tự nó cho biết trong 3 câu hỏi trên, ta đang dùng đức tin để trả lời câu nào.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "– [Tôn giáo có làm con người đạo đức hơn vô thần không?](https://nhavan.vn/bai-viet/vo-than-dao-duc)\r\n"
+          ]
+        ],
+        [
+          235,
+          49,
+          [
+            "– [Chọn đạo đức bằng lý trí hay cảm xúc?](https://nhavan.vn/bai-viet/lua-chon-dao-duc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:03:49.738295+07:00"
+    },
+    "thuong-yeu-dong-vat.md": {
+      "before": "a9e2ea8fb8aac7339c5d21809b394345cf09a84a733fa231128270db7945b97f",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: nuoi thu cung, ton giao o my.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Đi lễ thường xuyên có liên quan đến nuôi mèo?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · tôn giáo và thú cưng = Chưa gửi được truy vấn · 20261231-210008.csv · Đi lễ thường xuyên có liên quan đến nuôi mèo?",
+        "Bổ sung tags: nuoi thu cung, ton giao o my."
+      ],
+      "sources": [
+        "https://doi.org/10.1111/jssr.12637",
+        "https://bigthink.com/thinking/religion-cats/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "b950a3ee29b65e7fdcea5c551ca3ebc687496550c3f326bae31b61ce91453682",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Đi lễ thường xuyên có liên quan đến nuôi mèo?\r\n",
+            "description: Khảo sát tại Mỹ cho thấy mối liên hệ nào giữa việc đi lễ và nuôi chó mèo? Phân biệt chuyện có vật nuôi trong nhà với tình cảm một người dành cho động vật.\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - nuoi thu cung\r\n",
+            "  - ton giao o my\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Một người dừng lại vuốt ve mọi con mèo gặp trên đường nhưng không nuôi con nào vì chủ nhà trọ không cho phép. Nếu bảng khảo sát chỉ hỏi nhà có mèo không, ta sẽ biết gì về tình yêu mèo của người ấy?_\r\n"
+          ]
+        ],
+        [
+          23,
+          13,
+          [
+            "Từ dữ liệu khảo sát xã hội Mỹ năm 2018, Samuel Perry và Ryan Burge nhận thấy người dự lễ tôn giáo thường xuyên ít có khả năng cho biết mình nuôi mèo hơn. Kết quả thú vị nhất cũng là chỗ dễ bị diễn giải quá xa. Câu hỏi trong khảo sát liên quan đến việc nuôi thú cưng, không đo mức độ yêu thích chúng.\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "## Từ hình tượng con vật đến chuyện nuôi trong nhà\r\n"
+          ]
+        ],
+        [
+          41,
+          1,
+          [
+            "Trong nghệ thuật Ai Cập cổ đại, nữ thần Bastet có khi mang dáng sư tử cái, có khi hiện ra dưới hình mèo hoặc người phụ nữ đầu mèo. Nhìn những tượng mèo còn lại, người đời sau dễ tưởng tượng ra một xã hội mà nhà nào cũng quý mèo.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "Nhưng một hình tượng được thờ phụng cho biết rất ít về cách một gia đình cụ thể đối xử với con vật sống bên cạnh mình. Muốn biết nhà nào có mèo, ai chăm nó và vì sao họ chọn nuôi, ta cần những bằng chứng khác.\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "### Ai có điều kiện nuôi chó mèo?\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Một gia đình ở vùng nông thôn có khoảng sân rộng có thể nuôi chó để trông nhà. Một người ở căn hộ nhỏ phải tính đến quy định của tòa nhà, giờ đi làm và việc nhờ ai chăm con vật lúc đi xa. Cả 2 có thể yêu chó như nhau mà đi đến những quyết định khác nhau.\r\n"
+          ]
+        ],
+        [
+          49,
+          15,
+          [
+            "Những điều kiện sống ấy còn có thể đi cùng sự khác biệt về sinh hoạt tôn giáo. Nếu so sánh 2 nhóm mà không xét nơi cư trú, ta dễ quy cho tôn giáo một khác biệt vốn có liên quan đến chuyện người ta sống ở đâu.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "## Khảo sát ở Mỹ cho thấy điều gì?\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Perry và Burge dùng dữ liệu của cuộc Tổng khảo sát xã hội Mỹ năm 2018. Họ xem xét việc có thú cưng nói chung rồi tách riêng chuyện nuôi mèo và nuôi chó. Trong phân tích, họ tính đến những yếu tố như sống ở đô thị hay nông thôn và khuynh hướng chính trị.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "### Theo tôn giáo nào và đi lễ bao lâu một lần\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Một người có thể tự nhận thuộc một truyền thống tôn giáo nhưng rất ít dự lễ. Người khác có thể dành nhiều buổi trong tuần để gặp gỡ cộng đồng. Xếp cả 2 vào cùng một ô theo tên tôn giáo sẽ bỏ qua sự khác biệt ấy.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Nhìn chung, truyền thống tôn giáo và việc hiểu Kinh Thánh theo nghĩa đen không giúp dự đoán rõ rệt chuyện có vật nuôi. Trong khi đó, những người dự lễ thường xuyên và nhóm tín hữu Tin Lành Phúc âm bảo thủ nhất cho biết họ nuôi ít thú cưng hơn.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "### Riêng với mèo thì sao?\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Các tác giả nhấn mạnh mối liên hệ nghịch giữa tần suất dự lễ và việc nuôi mèo. Muốn diễn đạt kết quả ấy cho đúng, cần giữ cả 2 vế. Đổi tần suất dự lễ thành mức độ mộ đạo hay đổi việc nuôi mèo thành tình yêu mèo đều làm câu hỏi khác đi.\r\n"
+          ]
+        ],
+        [
+          81,
+          61,
+          [
+            "Việc một nhóm ít nuôi mèo hơn cũng không có nghĩa là họ đã chọn chó thay cho mèo. Một nhà có thể có cả chó lẫn mèo, chỉ nuôi cá hoặc không nuôi con vật nào cả.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "## Vì sao người dự lễ thường xuyên ít nuôi mèo hơn?\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "Các tác giả nêu vài cách giải thích để nghiên cứu tiếp. Một khả năng là có những nét tính cách vừa khiến một người thích sinh hoạt cộng đồng vừa ảnh hưởng đến lựa chọn nuôi con vật nào. Khi ấy, 2 lựa chọn đi cùng nhau mà không nhất thiết cái này gây ra cái kia.\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "### Một ngày có bao nhiêu thời gian cho việc chăm sóc?\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Một cách giải thích khác liên quan đến nhu cầu bầu bạn và quỹ thời gian. Người thường xuyên gặp bạn bè trong cộng đồng tôn giáo có thể đã có nhiều dịp trò chuyện. Họ cũng có thể ít ở nhà hơn. Đó là 2 lý do khác nhau, dù cùng dẫn đến câu trả lời không nuôi mèo.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Cũng có thể nghĩ theo chiều ngược lại. Người phải cho một con mèo già uống thuốc đúng giờ có thể bớt đi một số buổi gặp buổi tối. Một cuộc khảo sát tại một thời điểm không cho biết trong đời từng người, thay đổi nào đến trước.\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "### Con mèo nào cũng thích ở một mình?\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Gọi mèo là bạn cùng phòng độc lập là một cách ví von. Ai từng được một con mèo đợi trước cửa hoặc gọi dậy vào đúng một giờ mỗi sáng đều có thể kể một câu chuyện khác. Mỗi con vật có nếp sinh hoạt riêng, mỗi gia đình cũng có cách chia việc khác nhau.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Muốn kiểm tra giả thuyết về sự bầu bạn, có thể hỏi thêm người nuôi thường chơi với mèo vào lúc nào, ai trong nhà nhận nuôi nó và điều gì đã thay đổi từ khi nó đến.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "## Một câu hỏi khác dành cho người yêu mèo\r\n"
+          ]
+        ],
+        [
+          163,
+          47,
+          [
+            "Thử hỏi người không nuôi mèo rằng họ có muốn nuôi nếu chỗ ở cho phép không. Chỉ thêm một câu ấy, ta đã có cách phân biệt người không thích mèo với người chiều nào cũng ghé thăm con mèo nhà bên.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "– [Để hiểu về đời sống nội tâm của loài vật](https://nhavan.vn/bai-viet/dong-vat-noi-tam)\r\n"
+          ]
+        ],
+        [
+          217,
+          5,
+          [
+            "– [Tại sao động vật lại chơi đùa?](https://nhavan.vn/bai-viet/dong-vat-choi-dua)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:03:49.738295+07:00"
+    },
+    "tien-bo-triet-hoc.md": {
+      "before": "bf9944beaf2aad9a601a833d84fa0ece2912e495ebb0f95624a9450ccfb4a19e",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: triet hoc khoa hoc, phuong phap quy nap.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. 3 câu hỏi triết học đã giúp khoa học tiến bộ",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · triết học và khoa học = Chưa gửi được truy vấn · 20261231-210008.csv · 3 câu hỏi triết học đã giúp khoa học tiến bộ",
+        "Bổ sung tags: triet hoc khoa hoc, phuong phap quy nap."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/francis-bacon/",
+        "https://plato.stanford.edu/entries/church-turing/",
+        "https://plato.stanford.edu/entries/linguistics/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "377c24e59f3e5005d49ff7adac42bea754712fb816c0a41979c3c6ecfc8ebe48",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: 3 câu hỏi triết học đã giúp khoa học tiến bộ\r\n",
+            "description: Từ cách Bacon tìm hiểu sức nóng đến luận đề Church và Turing cùng tranh luận về ngôn ngữ của Chomsky, xem triết học đã thay đổi cách đặt câu hỏi ra sao.\r\n"
+          ]
+        ],
+        [
+          21,
+          0,
+          [
+            "  - triet hoc khoa hoc\r\n",
+            "  - phuong phap quy nap\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "_Muốn tìm hiểu sức nóng, ta nên gom thật nhiều vật nóng hay tìm cả những thứ phát sáng mà không làm tay ta ấm lên? Cách chọn trường hợp để quan sát đã chứa một quan niệm về thế nào là bằng chứng._\r\n"
+          ]
+        ],
+        [
+          27,
+          25,
+          [
+            "Francis Bacon đặt vấn đề ấy khi bàn về phương pháp tìm hiểu tự nhiên. Vài thế kỷ sau, Alonzo Church và Alan Turing hỏi thế nào là tính toán theo quy tắc. Noam Chomsky lại hỏi một đứa trẻ biết gì khi nói được những câu chưa từng nghe. Mỗi câu hỏi buộc người nghiên cứu nói rõ hơn mình đang tìm kiếm điều gì.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "## Bacon tìm hiểu sức nóng bằng cách nào?\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Trong _Novum Organum_ xuất bản năm 1620, Bacon dành nhiều trang cho một ví dụ cụ thể. Nếu muốn tìm bản chất của nhiệt, hãy bắt đầu bằng việc sắp các quan sát thành những bảng có thể đối chiếu.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "### Khi nào có nhiệt và khi nào không?\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Ánh nắng làm ta thấy ấm. Lửa cũng vừa sáng vừa nóng. Nếu chỉ nối dài danh sách bằng những vật tương tự, ta dễ nghĩ ánh sáng và nhiệt bao giờ cũng đi đôi.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "Bacon đưa vào bảng thứ hai những trường hợp gần giống nhưng thiếu đặc điểm đang xét. Ánh trăng cũng chiếu sáng mà người đứng dưới trăng khó cảm được hơi ấm như khi phơi nắng. Ngược lại, 2 vật cọ xát có thể nóng lên trước khi có bất cứ dấu hiệu phát sáng nào.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "### Khi nào nhiệt tăng hoặc giảm?\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Một bảng khác dành cho mức độ. Nếu cọ mạnh hơn hoặc lâu hơn, vật có nóng hơn không? Thay vì chỉ xếp vật vào 2 nhóm nóng và lạnh, người quan sát bắt đầu theo dõi những thay đổi đi cùng nhau.\r\n",
+            "\r\n",
+            "Bacon dùng các bảng để lần lượt gạt bỏ những cách giải thích không phù hợp. Ông đi tới một nhận định sơ bộ về nhiệt như một dạng chuyển động. Chữ sơ bộ ở đây quan trọng. Nó dành chỗ cho những quan sát và phép thử tiếp theo.\r\n",
+            "\r\n",
+            "### Điều một bảng quan sát chưa làm được\r\n",
+            "\r\n",
+            "Không cảm thấy ấm dưới ánh trăng khác với đo được rằng không có năng lượng truyền đến. Giới hạn của giác quan và dụng cụ ảnh hưởng đến việc xếp một trường hợp vào bảng nào. Đọc Bacon hôm nay, ta có thể giữ câu hỏi về cách chọn trường hợp đối chiếu mà vẫn sửa cách đo của ông.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "## Thế nào là một thủ tục tính toán?\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Giả sử bạn viết hướng dẫn cộng 2 số có nhiều chữ số cho một người chỉ biết làm theo từng bước. Người ấy cần biết bắt đầu từ cột nào, khi nào phải nhớ sang cột bên cạnh và khi nào được dừng. Nếu đến giữa trang bạn viết cứ nhìn là biết, thủ tục còn thiếu một bước.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "### Hình dung người làm tính trên giấy\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "Năm 1936, Alan Turing phân tích công việc của một người làm tính theo quy tắc. Mỗi lúc người ấy chỉ chú ý đến một phần nhỏ của trang giấy, nhận ra một số ký hiệu và thực hiện một thao tác trước khi chuyển sang bước tiếp theo.\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Trong mô hình của Turing, trang giấy trở thành một dải ô. Tùy ký hiệu đang đọc và trạng thái hiện tại, máy có thể ghi ký hiệu, dịch sang ô bên cạnh và đổi trạng thái. Những chỉ dẫn rất ngắn có thể được lặp lại trên một dải dài tùy nhu cầu.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "### Vì sao tên Church đi cùng tên Turing?\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Alonzo Church tiếp cận vấn đề bằng phép tính lambda, một hệ hình thức mô tả hàm và cách áp dụng hàm. Bề ngoài, biến đổi một biểu thức khác hẳn việc di chuyển trên dải ô. Tuy nhiên, 2 mô hình xác định cùng một lớp hàm tính được.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "Sự tương đương giữa các mô hình hình thức là điều có thể chứng minh. Luận đề Church và Turing đi thêm một bước khi nối khái niệm hình thức ấy với ý niệm quen thuộc về việc làm theo một thủ tục hữu hiệu. Một đầu của phép nối vẫn là khái niệm trực giác mà ta đang muốn làm rõ.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "### Tính được khác với tính nhanh\r\n"
+          ]
+        ],
+        [
+          89,
+          67,
+          [
+            "Một thủ tục có thể cho kết quả sau hữu hạn bước với mỗi đầu vào mà vẫn mất quá nhiều thời gian trên những dữ liệu ta quan tâm. Câu hỏi có thủ tục hay không và câu hỏi phải dành bao nhiêu thời gian cho nó vì thế dẫn đến những hướng nghiên cứu khác nhau.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "## Một đứa trẻ học được gì khi học nói?\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Một đứa trẻ nghe người lớn nói rất nhiều câu, nhưng đến một ngày nó có thể kể chuyện chưa ai kể cho nó bằng một câu chưa ai nói trước mặt nó. Nếu việc học chỉ là ghi nhớ rồi lặp lại, câu mới ấy từ đâu đến?\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "### Từ phản ứng quan sát được đến tri thức ngôn ngữ\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Trong cuốn _Verbal Behavior,_ B. F. Skinner phân tích hành vi ngôn ngữ trong quan hệ với hoàn cảnh và lịch sử củng cố hành vi. Năm 1959, Chomsky đăng bài điểm sách chất vấn khả năng dùng những khái niệm ấy để giải thích đầy đủ việc con người hiểu và tạo câu mới.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Hãy so sánh 2 câu. Con mèo đuổi con chó. Con chó đuổi con mèo. Một đứa trẻ biết nghĩa từng từ vẫn cần nhận ra cách sắp xếp chúng mới biết con nào đang chạy theo con nào.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "### Một số hữu hạn quy tắc và những câu chưa từng nghe\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Một hướng nghiên cứu của ngữ pháp tạo sinh là mô tả hệ quy tắc cho phép người nói tạo và hiểu rất nhiều câu từ một vốn từ hữu hạn. Chẳng hạn, sau câu Lan biết trời mưa, ta có thể thêm một lớp thành Nam nghĩ Lan biết trời mưa. Cách mở rộng ấy có thể lặp lại.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Nhưng người nghe sẽ sớm lúng túng nếu ta lồng thêm quá nhiều lớp. Sự khác biệt giữa khả năng mà một mô hình ngữ pháp cho phép và điều người nghe thật sự xử lý được dẫn đến những câu hỏi về trí nhớ và sự chú ý.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "### Điều gì còn gây tranh luận?\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Thừa nhận trẻ có thể nói câu mới chưa quyết định sẵn bao nhiêu tri thức có từ lúc sinh và bao nhiêu được học qua tiếp xúc. Các cách tiếp cận khác nhau còn phải giải thích trẻ nghe được những mẫu câu nào, mắc những lỗi gì và khi nào thôi mắc chúng.\r\n"
+          ]
+        ],
+        [
+          179,
+          87,
+          [
+            "Bài phê bình của Chomsky góp phần vào sự chuyển hướng của khoa học nhận thức. Sẽ khó hiểu sự thay đổi đó nếu kể nó như chuyện một bài điểm sách duy nhất đã kết thúc cả một trường phái tâm lý học.\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "## Khi một câu hỏi trở nên đủ rõ để nghiên cứu\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "Với Bacon, một trường hợp vắng mặt có thể đáng tìm như một trường hợp hiện diện. Với Church và Turing, trước khi hỏi máy làm được gì, cần nói rõ thế nào là làm theo quy tắc. Với Chomsky, một câu trẻ chưa từng nghe có thể cho biết nhiều về việc học hơn một câu trẻ nhắc lại nguyên vẹn.\r\n"
+          ]
+        ],
+        [
+          273,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          275,
+          1,
+          [
+            "– [5 lý thuyết khoa học kỳ quặc nhất trong lịch sử](https://nhavan.vn/bai-viet/gia-thuyet-khoa-hoc)\r\n"
+          ]
+        ],
+        [
+          277,
+          31,
+          [
+            "– [Phong cách ngôn ngữ khoa học qua ví dụ](https://nhavan.vn/bai-viet/ngon-ngu-khoa-hoc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:03:49.738295+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G23 – Biên tập bài 45 đến 48 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T21:03:49.738295+07:00"
+}

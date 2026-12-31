@@ -1,0 +1,773 @@
+{
+  "session_id": "20261231-211934",
+  "started": "2026-12-31T21:19:34.632290+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "bai-hoc-cuoi-nam-2016.md": {
+      "before": "e5fef5ac6c9d0939c6830a0f140d5ab86fb0513d891c94762c91a9cd0d61e224",
+      "state": "qa-required",
+      "summary": "Giữ lời kể, ảnh và trật tự hồi ức, chỉnh lỗi chữ, số, dấu câu và nối các kỳ Bài học cuối năm. Bổ sung tags: doi sinh vien, thu vien mien phi.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Thời sinh viên đã qua, nhìn lại 4 năm đại học",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · nhìn lại 4 năm đại học · Edge chưa gửi được truy vấn, chưa xác minh bộ lọc · 20261231-211946.csv · Thời sinh viên đã qua, nhìn lại 4 năm đại học",
+        "  W L48: kiểm tra thuật ngữ có thông dụng: TVMP",
+        "  W L54: kiểm tra thuật ngữ có thông dụng: TVMP",
+        "  W L58: kiểm tra thuật ngữ có thông dụng: TVMP",
+        "  W L68: kiểm tra thuật ngữ có thông dụng: HUCE",
+        "  W L70: kiểm tra thuật ngữ có thông dụng: HOE",
+        "  W L78: kiểm tra thuật ngữ có thông dụng: CANI",
+        "  W L78: kiểm tra thuật ngữ có thông dụng: CTV",
+        "  W L80: kiểm tra thuật ngữ có thông dụng: CANI",
+        "  W L82: kiểm tra thuật ngữ có thông dụng: CTXH",
+        "  W L124: kiểm tra thuật ngữ có thông dụng: CEDAW",
+        "  W L124: kiểm tra thuật ngữ có thông dụng: UN",
+        "  W L130: kiểm tra thuật ngữ có thông dụng: BTC",
+        "Bổ sung tags: doi sinh vien, thu vien mien phi."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "cf82992b0a7f75d868db23af10acda8c8df6c9ad2e98f9f494fcc9d0cc0593fb",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: 4 năm đại học của tôi có những ngày đi học, những buổi trưng bày sách cùng Thư Viện Miễn Phí, những chuyến đi và cả những người chỉ kịp bước qua đời nhau.\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - doi sinh vien\r\n",
+            "  - thu vien mien phi\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Tôi ngồi viết lại những gì mình đã trải qua thời sinh viên. Đằng đẵng 4 năm mà có gì hay?_\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Bởi ngay từ khi nhận được giấy báo vào Đại học, tôi đã xác định đi học không vì điểm số hay lấy điểm số là cái mốc để phấn đấu chăm chỉ. Trải nghiệm và những điều hay ho cần phải hướng đến. Vì thế mà cả bốn năm đi học tôi không chuyên tâm nhiều vào mảng học tập trên trường cho lắm, để dành thời gian cho những trải nghiệm và học những điều thích học.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Sang học kỳ hai năm hai, bắt đầu bị lôi kéo vào con đường hoạt động xã hội, bắt đầu hay nghỉ học, ban đầu là những ngày quá sức là cấn lịch hay quá mệt, sau là những ngày bị chèn lịch với nhác đi học, tiếp nữa là nghỉ vì thích thì nghỉ mà thôi: 3 Càng về sau nghỉ học càng nhiều.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Có thời kỳ hoàng kim, có người chị đã hỏi tôi đang tham gia bao nhiêu câu lạc bộ, đội nhóm, lúc ấy thật thà bảo là năm, chị hoảng.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Thư Viện Miễn Phí là câu lạc bộ tôi vẫn còn ở lại đến bây giờ. TVMP tạo nên một không gian chia sẻ những cuốn sách và lan tỏa giá trị đọc sách đến mọi người. Hoạt động chính của câu lạc bộ là trưng bày sách vào mỗi thứ ba và thứ sáu hằng tuần. Ở đó, các bạn sinh viên có thể mượn lấy những đầu sách đem về đọc mà không mất bất kỳ khoản phí nào.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Tình yêu với sách với và văn chương là một trong những tác nhân khiến tôi vẫn còn bám trụ lại, bên cạnh những mối quan hệ cực kỳ tuyệt vời. Tôi nhớ cái lần đầu tiên biết đến TVMP là hôm khai giảng muộn, chạy ra ngoài có việc thì thấy bên Trực sách đang trưng mẫu đơn đăng ký, thấy hay hay liền lấy một tờ rồi đăng ký, phỏng vấn xong rồi vào tham gia.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Đi với thời gian là những lần lên xuống của cảm xúc, ở trong Thư Viện Miễn Phí thì đủ cả, nhiều lần muốn bay ra ngay lập tức, nhưng chả hiểu sao bây giờ vẫn còn chút vấn vương ở đấy. Bốn năm không phải là quãng thời gian dài, nhưng ít nhiều tôi cũng sống đủ thăng thầm với nó từ cái lúc hoàng kim cho đến khi khủng hoảng ngập tràn…\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Hạt Nhân là một câu lạc bộ thiên về kỹ năng thanh niên, là câu lạc bộ tôi tham gia sau này, sau TVMP một thời gian ngắn. Tham gia với một lý do vô cùng lãng xẹt: Tìm thông tin của một người bạn học khoa Lý bị mất liên lạc, mà Hạt Nhân những ngày đầu là câu lạc bộ của khoa Lý, giai đoạn sau trở thành câu lạc bộ trực thuộc Đoàn trường.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Kết quả tìm kiếm không như mong muốn, đáng ra sau khi không đạt mục đích thì rút, nhưng thấy Hạt Nhân hấp dẫn quá nên ở lại.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Những ngày đi trại đầy khắc nghiệt hay những lần trong vòng tròn sinh hoạt tập thể là những lần tôi sống gần hơn với con người thật của chính tôi. Được vui, được buồn, được làm việc và thể hiện hết cái tôi với những đam mê.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Đi thu thập với phỏng vấn vui phải biết, bản thân cứ như một người khác ấy. Nhớ nhất là cái dịp 20 tháng 10 cách đây 2 năm, tối hôm trước Thỏ nảy ra ý tưởng đi mua bông về tặng các cô dì lao công, giữ xe trong trường rồi rủ tôi, làm hoạt động cho HOE luôn.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Nói là làm, sáng sớm hôm sau hai đứa co ro chạy về chợ đầu mối lượn lờ tìm bông nhưng không ưng ý, bèn chạy lên chùa Thiên Mụ ngồi cắt với vẽ thiệp, tranh thủ đợi bình minh lên. Bình minh lên rồi có thêm Diệu góp sức, cả ba đứa te te chạy khắp trường tặng bông hết người này đến người kia, vui phải hết biết, không chỉ tôi mà còn cả người nhận nữa, thấy nụ cười rạng rỡ mà tôi với mấy đứa cũng vui lây, hạnh phúc phải hết nói Sau cũng vì ngẫu hứng, nên tiếp tục là vô cùng khó khăn, chẳng đứa nào đủ sức với thời gian để tiếp tục, nên giờ cứ để nó chìm dần, chìm dần.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Tháng 11, lần đầu tiên được đi máy bay, lần đầu tiên vào Sài Gòn. Tháng này và tháng 3 tháng 4 hằng năm là dịp mà tôi có nhiều trải nghiệm nhất. Đợt ấy đi Sài Gòn để tham gia một khóa tập huấn về nhân quyền, khi đi về bản thân thay đổi rất nhiều thứ, đặc biệt là trong nhận thức.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Đầu tháng 1 quay trở lại Hanoi và Hòa Bình để tham gia một khóa tập huấn, ít nhiều cũng có liên quan đến thực hành nhân quyền. Mục đích và ý nghĩa của chuyến đi ấy với tôi khác xa những gì BTC mong muốn và đem lại. Nhưng không vì thế mà nhạt nhòa, ngược lại là vô cùng đáng nhớ và vô cùng đáng trân trọng, đặc biệt là khoảng thời gian vô cùng ngắn ngủi trong những ngày lang thang ở Hanoi.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Chuyện tình cảm trong bốn năm qua cũng khá là éo le và hơi bị trắc trở.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Cũng có đôi lần hẹn hò, tìm hiểu nhưng chẳng đi đến đâu. Điều may mắn và tốt đẹp nhất sau cùng là khi tình cờ gặp mặt nhau ở đâu đấy vẫn có thể mỉm cười chào nhau một cái rồi biến mất.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Những chuyến đi hay những khoảng lặng, những khi thất bại hay những lúc chán nản, những khi vui hay khi buồn, tôi đều luôn trân trọng. Có những điều ấy là tôi rằng tôi đang sống, sống rất trọn vẹn, không vì sợ mà không dám thử, không vì đắn đo mà bỏ qua.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "4 năm đại học, không hề hối hận.\r\n",
+            "\r\n",
+            "_Cùng đọc Bài học cuối năm._\r\n",
+            "\r\n",
+            "– [Tuổi trẻ này đẹp nhất là những ngày nào?](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2018)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:21:24.314645+07:00"
+    },
+    "bai-hoc-cuoi-nam-2018.md": {
+      "before": "3be8832f05f3eaded79ce86c0bb74de92f2f9fe880a6f7b80a603a058fafc03b",
+      "state": "qa-required",
+      "summary": "Giữ lời kể, ảnh và trật tự hồi ức, chỉnh lỗi chữ, số, dấu câu và nối các kỳ Bài học cuối năm. Bổ sung tags: ky uc tuoi tre, tet xa nha.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Tuổi trẻ này đẹp nhất là những ngày nào?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "4 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · tuổi trẻ và ngày về tết · Edge chưa gửi được truy vấn, chưa xác minh bộ lọc · 20261231-211946.csv · Tuổi trẻ này đẹp nhất là những ngày nào?",
+        "  W L81: kiểm tra thuật ngữ có thông dụng: FDI",
+        "Bổ sung tags: ky uc tuoi tre, tet xa nha."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "4b5df6b66700cf4817754deb61fe1a1196de8e2f564e5c3ac3f8bcc0202439b8",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Nhìn lại năm 2018 qua những bức ảnh mình chọn từ hơn 10.000 lần bấm máy, từ ngày đợi về nhà ăn Tết đến buổi dỡ Quái vật nhựa và những lần hẹn gặp ở Huế.\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - ky uc tuoi tre\r\n",
+            "  - tet xa nha\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Vốn dĩ mọi năm mình sẽ đánh dấu những gì đã xảy ra trong năm cũ bằng một bộ lịch ảnh, kèm theo đó là những câu chuyện. Năm nay mình nghĩ khác, vì bao lần làm lịch xong chẳng có dùng, rất phí và tốn thời gian. Năm nay mình vẫn sẽ chọn ảnh, vẫn sẽ kể chuyện, mình làm đơn giản thôi, không cần cầu kỳ hình thức, để dành thời gian cho những dòng viết. Như mọi năm vẫn nói: Đây không phải là những bức hình đẹp nhất mà mình đã chụp, trong hơn 10.000 lần bấm máy, nhưng đó là những bức hình đem đến cho mình nhiều cảm xúc và phía sau nó là những câu chuyện riêng._\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Hồi còn sinh viên, mình thật sự không cảm được cái không khí đón đợi ngày về của những đứa bạn. Có những đứa một lần rời nhà là một lần rơm rớm nước mắt, bởi ngày về xa xôi đến 300 ngày tiếp theo. Có người nói, nhà là nơi trú ngụ sau cùng giữa những cơn bão cuộc sống. Cảm giác đi học với mình là một trải nghiệm, nên mọi thứ rất bình yên và nhẹ nhàng, nên cái gọi là cảm giác trụ ấy ấy rất là mờ nhạt.\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "Tụi mình gặp nhau vào giữa mùa đông, và kết thúc khi mùa hè cận kề, một năm hai tháng cho một câu chuyện buồn.\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Một hôm, giữa muôn vàn vấn đề cần phải nói nhưng chưa thể nói, mình và bạn nói chuyện với nhau, theo cách chẳng giống hai người thương nhau nói chuyện với nhau chút nào. Cảm giác giồng lên, hay phải vô vẽ một chiếc mặt nạ để nhìn nhau, giờ chẳng còn nữa, chẳng còn phải thể hiện một điều gì, chẳng còn phải né tránh một điều chi.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Hai tiếng, nói và lắng nghe, sau cùng, sau hết mọi yêu thương cuồng nhiệt của những tháng ngày bên nhau, khi nhìn lại mình và bạn chẳng thấy sự đồng điệu nào giữa hai đứa. Có phải cảm xúc nó che mờ hết tất cả nhìn nhận lý tính, nó phủ nhận hết mọi khó khăn và điều không thể khi hai đứa đến với nhau.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Giữa tháng tám, mình về Huế, gặp một người bạn xong nói chuyện. Bạn mới chia tay một mối quan hệ, mối quan hệ mà những con người trong đó nhìn thấy được cả sự bất ổn, và mịt mờ khi đi cùng nhau. Một chút nhè nhẹ, mình thấy câu chuyện của mình trong những lời bạn kể. Hết chuyện kể, bạn nói giờ bạn ghét người cũ lắm, dù biết đó là điều không phải, nhưng bạn không thể dừng nghĩ xấu về người cũ, với vô vàn cảm xúc chẳng tích cực chút nào.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "Có một điều, mà mình không nghĩ mình sẽ tiếp tục, là đi theo con đường hoạt động xã hội khi đặt chân vào Đà Nẵng. Đà Nẵng, vốn dĩ nó là một thành phố của sự chuyển tiếp, giữa những ngày rong ruổi với nhiệt huyết tuổi trẻ, và những cảm giác trách nhiệm với cuộc sống và tương lai.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Ngày cuối cùng của triển lãm, tất cả cùng buông tay, mỉm cười nhìn khối kiến trúc mang tên Quái vật nhựa. Mất đến 2 tháng chuẩn bị, vậy mà chỉ chừng 30 phút sau, mọi người đã dỡ xong cả mô hình.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Khi một ai đó hỏi chuyện xem công việc dạo này thế nào, mình đều bảo rằng nó rất áp lực, nhưng nó khiến mình thấy vui và hạnh phúc, bởi những gì mỗi ngày mình và mọi người ở văn phòng làm, là vô cùng tốt đẹp, và mình nhìn thấy sự tốt đẹp ấy hiển hiện như thế nào ở những nơi mình đi qua. Nhưng mà, hết giờ làm mình chẳng biết đi đâu nữa cả, những người bạn cùng lứa, hoặc đi quá xa, hoặc chẳng còn hứng thú với hoạt động xã hội, những câu chuyện khi tụi mình gặp nhau là những câu chuyện vô cùng hời hợt, mình đâu cùng công việc với bạn mà có thể hiểu hay chia sẻ sâu sắc được.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "Mình vẫn muốn ở trong một nhóm nhỏ, vẫn muốn lắng nghe và nói về những chuyện buồn vui làm dự án cùng nhau, chọn rồi loại từng bạn tuyển một, xong lại cãi nhau suốt buổi để làm cái này và bỏ cái kia. Bạn mình, có đứa nó lựa chọn ngoài giờ làm đi học tiếng, học đàn, đi ngắm cảnh hay đi dạy thêm, với những mục đích và nhu cầu khác nhau, nhưng tựu chung lại đều tìm cách cân bằng giữa công việc và trải nghiệm.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Giữa những cái lưng chừng cảm xúc và hoài niệm như vậy, hơn một lần mình tự hỏi, và được hỏi đến lúc nào sẽ phải dừng lại? Ngày nào là ngày đẹp nhất và ký ức nào đáng để giữ lại nhất? Cho đến gần đây mình mới dám đưa ra câu trả lời, khi cảm thấy rằng chẳng còn một chút nào thiếu sót của tuổi trẻ mà chưa làm được.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Một mục tiêu mà mọi năm mình đều cố gắng thực hiện, là: _Sách đọc trong năm nay phải nhiều hơn năm ngoái_¸ cái mục tiêu ấy năm nay chỉ mất sáu tháng để mình hoàn thành, và hiện tại con số sách đã đọc được đã lên hơn 40 cuốn, cảm giác vui và tự hào trôi qua rất nhanh, khi mình nhìn thấy một vấn đề lớn: Mình chìm đắm trong những sách quá nhiều, để bỏ quên đi những gì đang diễn ra trong trực tại.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "## Huế ơi, ta có nên hẹn gặp nhau vào ngày cuối cùng của cuộc đời hay không?\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Mình vẫn nghe tới, nghe lui câu trích dẫn rằng _Khi ta ở đất là chỉ là nơi ở, Khi ta đi đất bỗng hóa tâm hồn._ Mình không cần đợi đến ngày những người bạn rời đi mới cảm nhận được câu thơ ấy, nhưng mà vào cái ngày mình trở về, tìm quanh không thấy một ai để hẹn ngồi xuống mà tâm sự, mình lại thấy thêm chua chát.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Huế với mình không chỉ là nơi mình lớn lên, nó còn là nơi nuôi dưỡng tâm hồn và định hình con người của chính mình.\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Hà Nội, trong tâm hồn mình là trạm dừng chân của tuổi trẻ. Là nơi chứa đựng những điều đẹp đẽ nhất mà mình có thể làm. Là trạm khởi hành cho những chuyến hành trình khám phá và thể hiện mình. Là nơi có những người, mà tuyến phòng thủ cuối cùng để đối mặt với mọi chuyện trong cuộc sống của mình – cái tôi vô cùng lớn, trở nên không còn quan trọng và chẳng còn chút nghĩa lý nào.\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "Khi tỉnh giấc, suy nghĩ đầu tiên xuất hiện trong đầu là muốn đi học lại. Điều buồn cười, mục tiêu của mong muốn ấy không phải là hoàn tất việc học còn dang dở, hay làm yên lòng cho rất nhiều người khi biết mình chưa có bằng Đại học, mà chỉ vì mình muốn sống lại những cảm xúc ngày tới giảng đường. Bạn đến đúng giờ, bạn chưa ăn và mình cũng thế.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Ngày mình nghĩ về chuyện đi xa hơn, thì điều đầu tiên mình muốn là học chấp nhận dần sự ồn ào và náo nhiệt. Bởi vì vậy mình quyết định rằng nếu muốn sống tốt ở một thành phố lớn, thì phải sống quen ở Đà Nẵng, từ ngày rời Huế đến nay đã hơn một năm rưỡi. Một năm rưỡi Đà Nẵng cưu mang mình, cho mình sấp mặt không biết bao lần, nhưng cũng nuôi dưỡng mình và chở che chừng ấy lần.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Từ ngày khó chịu với tiếng xe cộ và khung cảnh kẹt xe đoạn đường hầm Nguyễn Tri Phương, thì nay mình đã thấy yên bình khi nhìn những cây cầu nhấp nháy xanh đỏ từ Thư viện tổng hợp. Nói là quen thuộc cũng được, hay chấp nhận cũng chẳng sai. Nhưng điều quan trọng, là mình đã biết cách sống tốt, sống hòa hợp ở một nơi không phải là Huế, đó là một thành công, và điều khiến mình nghĩ nhiều về chuyện tiếp tục hành trình phía trước.\r\n"
+          ]
+        ],
+        [
+          163,
+          0,
+          [
+            "_Cùng đọc Bài học cuối năm._\r\n",
+            "\r\n",
+            "– [Thời sinh viên đã qua, nhìn lại 4 năm đại học](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2016)\r\n",
+            "\r\n",
+            "– [Cuối năm 2019, học cách nói lời chia tay](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2019)\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:21:24.314645+07:00"
+    },
+    "bai-hoc-cuoi-nam-2019.md": {
+      "before": "888e9a1c1e5e400aa4da60ad7a3852714fd53f3f2f303c15bbd04a6a02bdc3ed",
+      "state": "qa-required",
+      "summary": "Giữ lời kể, ảnh và trật tự hồi ức, chỉnh lỗi chữ, số, dấu câu và nối các kỳ Bài học cuối năm. Bỏ đoạn dẫn bị cắt lặp với đoạn kế. Bổ sung tags: chia tay, du an cong dong.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Cuối năm 2019, học cách nói lời chia tay",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "3 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · bài học cuối năm 2019 · Edge chưa gửi được truy vấn, chưa xác minh bộ lọc · 20261231-211946.csv · Cuối năm 2019, học cách nói lời chia tay",
+        "  W L69: kiểm tra thuật ngữ có thông dụng: CECR",
+        "  W L81: kiểm tra thuật ngữ có thông dụng: CV",
+        "Bổ sung tags: chia tay, du an cong dong."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "aed2281a183d81f6593248aaa8188c48d1fcc6356b47ee13e3a0668966d110de",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Cuối năm 2019, học cách nói lời chia tay\r\n",
+            "description: Nhìn lại năm 2019, mình kể chuyện những ngày làm dự án cộng đồng ở Đà Nẵng, những lần chia tay và câu hỏi cứ trở đi trở lại mỗi lần đi xa. Liệu có về Huế?\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - chia tay\r\n",
+            "  - du an cong dong\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Khi ai đó hỏi điều gì khiến mình tự tin nhất, mình trả lời rằng ấy là con chữ và hình ảnh. Bước vào một môi trường có nhiều người giỏi hơn, mình vẫn giữ nguyên câu trả lời ấy, bởi nếu bản thân mình không ý thức và tự tin với những gì mình có, thì ai sẽ là người làm điều ấy cho mình?_\r\n"
+          ]
+        ],
+        [
+          21,
+          3,
+          [
+            "Rewind in 2019 – Bước về phía bầu trời, theo cách chúng ta muốn là một cái note mang màu sắc cá nhân của mình, ở đây có những con chữ mình viết, ảnh mình chụp trong năm qua. Những dòng tiếp theo dưới đây mình sẽ viết nhiều về quyết định đặt chân vào Sài Gòn cùng việc quy ẩn hoàn toàn với các hoạt động xã hội, bên cạnh đó là những mối quan hệ giữa người với người, đặc biệt là chuyện tình cảm.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Một trong những điều đáng để nhìn lại nhất trong năm qua, đó là việc mình quyết định sẽ dừng hẳn việc tham gia hoạt động xã hội. Tức là mình sẽ không còn dành thời gian để đồng hành cùng các dự án, chương trình hướng đến cộng đồng nữa. Không phải vì mình không tìm thấy ý nghĩa hay không còn thấy là việc nên làm.\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Lúc mình mới vào Sài Gòn, có hẹn các bạn hồi trước gặp để nói chuyện. Có một cậu bạn hồi trước gặp mình ở một chương trình thúc đẩy nhận thức về bất bình đẳng. Bạn ấy nói từ hồi đó đến nay bạn không còn nhiều thời gian để làm cộng đồng nữa. Nhưng như thế là không có nghĩa bạn không quan tâm đến cộng đồng hay những vấn đề ngoài kia.\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "2 năm trước, lúc mới vào Đà Nẵng đúng là một giai đoạn cực kỳ khó khăn. Khó để chấp nhận và thích nghi một cuộc sống với phong cách mới, và chẳng có ai ở bên cạnh để nói với mình hãy cố gắng vượt qua cả. Lúc ấy là lúc mới đi làm, mới học cách làm quen với giờ giấc văn phòng, không bùng làm nghỉ làm để ưu tiên họp nhóm bàn cái này cái kia như hồi còn đi học.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Đó là bởi chúng mình lỡ đi cùng một con đường, trên cái hành trình mưu cầu sự học để phát triển chính mình, rồi tới khi đủ lông đủ cánh rồi mỗi đứa sẽ theo một phương để tiếp tục cái hành trình ấy. Và lúc đó, những cuộc trò chuyện hay gặp gỡ là những thứ trở nên xa xỉ, một phần bởi tám tiếng trên văn phòng hút gần hết sinh lực, phần nữa là khoảng cách địa lý.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Bởi vì thế, mình xem việc tiếp tục làm cộng đồng, vừa để xoa dịu sự cô đơn, vừa là sự chuyển tiếp để quen dần với việc phải có trách nhiệm hơn với chính mình. Và mình đã dây dưa như thế trọn 2 năm ở Đà Nẵng. Giờ phải nhìn lại, mình không thấy hối hận với điều đó, dù rằng cùng xuất phát điểm bắt đầu đi làm với bạn, thì mình tụt lại phía sau so với những thành tựu của bạn đạt được.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Nhưng trước những vấn đề, áp lực từ công việc ảnh hưởng đến cuộc sống thì mình đối mặt và xoa dịu dễ hơn bạn rất nhiều. Người để lắng nghe những lời than thở, buông lơi sự mệt nhọc cũng chính là mình chứ không có ngược lại. Mình xem đấy là một sự chuyển tiếp cần có, dù đoạn đầu sẽ đi chậm hơn, nhưng nếu đi lâu thì đấy là cách hóa giải những bất ổn trong lòng.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Năm qua mình có một _công việc trong mơ_ – như lời bạn cảm thán khi mình kể với nó – đó là làm việc tại NGOs, ở đấy mình cùng các chị cấp trên triển khai một dự án thúc đẩy nhận thức trong người dân về vấn đề rác thải nhựa. Đó là một công việc cực kỳ áp lực và vô cùng thử thách. Thử thách mình nhận mỗi ngày đủ áp lực đến mức bây giờ bước vào một môi trường gấp gáp năng động hơn, nhưng vẫn thấy dễ thở hơn lúc còn làm việc ở Đà Nẵng.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Những ngày ấy, mình sống trọn 12 tiếng một ngày cho cộng đồng: 8 đến 9 tiếng ở văn phòng cho công việc và 3 tiếng ở nhà cho dự án bên ngoài. Cái lúc ấy, mệt mỏi và kiệt sức nhiều lắm nhưng nó thật sự là vui, là giá trị. Khi mình biết những điều mà mình đang làm, là thực sự có ý nghĩa, và đang thay đổi rất tích cực đến cộng đồng.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Cuộc trò chuyện ấy đến vào lúc mình sắp nghỉ việc ở CECR, mình cũng tính vào lúc ấy sẽ ngưng luôn ở Greenhero. Cuộc trò chuyện đến không là lý do, mà nó là điều hợp lý để mình giải thích với người khác tại sao mình lại làm thế. Chung quy lại, bản thân không thể theo đuổi và lo nghĩ cho cuộc sống của người khác mãi được, khi mà bản thân mình cùng những trách nhiệm ngày một lớn dần theo năm tháng.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Bởi vì cái liệu ấy, tại sao chúng ta không cười thật lòng, vui vẻ với những cảm xúc thật lòng cho nhau đi? Bởi vì mình đã thật lòng vui, thật lòng buồn với những cảm xúc của những chuyện đã trải qua, cho nên giờ nhìn lại cả hành trình dài sáu năm, thật lòng mình không hối tiếc hay muốn làm khác đi một điều gì khác.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Đoạn năm cuối của Đại học, trong những cuộc trò chuyện giữa bạn và mình phần nhiều là những chuyện sẽ xảy ra trong tương lai. Là đã chuẩn bị CV đến đâu rồi, tìm được nơi nào để bước tiếp chưa, là đi hay tiếp tục ở lại để học lên. Trong những lần trò chuyện ấy, bạn vẫn cứ day dứt rằng rời khỏi Huế rồi bạn mới thấy mình nặng tình với Huế.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Bạn vẫn chưa sẵn lòng để rời khỏi thành phố này, nhưng cũng chẳng biết ở lại để làm gì vì chẳng có điều chi níu kéo. Cứ như thế, biết sẽ nhớ sẽ thương nhiều lắm, nhưng khi còn ở lại nơi này thì chẳng biết phải đối xử với Huế như thế nào. Bạn nói, đó là cảm giác khi bạn đã sống quá quen ở một nơi nào đó, nay phải rời đi mà chẳng hẹn ngày về.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Thật ra mình tin rằng không phải cứ càng đông đúc là càng cô đơn, sự cô đơn đến là khi chúng ta không biết đang tìm kiếm điều gì ở con người. Bởi vì thế nếu mình phát ra đúng tần số, ắt sẽ có người bắt được điệu, sẽ có người để đồng điệu. Mà kể khi có điều ấy xảy ra đi chăng nữa, mình vẫn không dám kết thân, nói chuyện trải lòng nhiều với ai.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Phải mất một năm ròng sau đó, mình mới từng chút một bước ra được cái cảm giác ấy, để mà chấp nhận những con người xung quanh của thực tại.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Nhưng điều ấy không có nghĩa mình hờ hững với mọi người ở đây, mình vẫn tìm cơ hội để gặp gỡ bạn bè, hẹn cùng đi dạo hay đi dạo khắp chốn. Sài Gòn xô bồ náo nhiệt đến thế nhưng cũng có đủ văn hóa và lịch sử để mình tìm hiểu. Bên cạnh một phố đi bộ đầy ồn ào náo nhiệt, lại có một khu chung cư cũ để mình lần vào từng góc.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Mình đặt chân vào Sài Gòn, điều quan trọng bậc nhất đó là kiếm tiền, đi sau đó là phát triển chuyên môn. Cái điều trước là sự trách nhiệm, sau là vì định hướng tương lai. Mình sẽ nói nhiều hơn về ý sau… Huế của bây giờ khác với Huế của ba bốn năm trước, dù có đi vào bờ Bắc thì mọi thứ vẫn thế, vẫn cổ kính vẫn trầm tư không có nét gì mới mẻ, nhưng sâu trong nội tại của nó là một sự chuyển mình. _Mỗi sớm tinh mơ, rảo bước trên đường Lê Lợi, qua cầu Trường Tiền, ngang qua Đại Nội, bạn sẽ cảm nhận được vẻ đẹp tinh khôi, bình yên của Huế. Huế vẫn thế, yên bình và thơ mộng nhưng Huế đang thay đổi từng ngày…_ những dòng này không phải của mình viết, mà của bác Thọ – Chủ tịch đương nhiệm của Thừa Thiên Huế viết.\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "Mình ngay khi còn ở Đà Nẵng, đã bắt đầu nhận ra sự _thay đổi từng ngày_ mà bác nói, đó là hệ thống đường sá được nâng cấp – dù rằng hơi ba chấm trong suốt mấy năm liền, là những công trình công cộng được đưa vào sử dụng thực tế, là những công trình cao lớn nhìn từ ngoại ô đã thấy cái đỉnh, và tận sâu bên trong là thay đổi tư duy.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "Mình không biết liệu cuốn tạp chí ấy có phát hành đủ nhiều để thu hết tâm tư của những người con xa quê hay không. Nhưng trong cuốn ấy, có một đoạn, đại ý là: _Không một người con của Huế nào muốn tha phương cầu thực ở một nơi xa quê cả, nhiều người không lựa chọn Huế là nơi mình lập nghiệp không phải vì họ ghét bỏ quê hương, mà bởi nơi ấy chưa đủ sức để nuôi họ sống mỗi ngày. Lá cuội rồi cũng về nguồn, chim đi xa rồi cũng về lại tổ. Có những người đến cuối đời, tâm nguyện của họ là được nằm cạnh ông bà tổ tiên, được rải đám tro trên mảnh đất của quê hương mình Không một ai, không một ai muốn chết ở một nơi xa xôi cả._\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "Huế của 20 mấy năm trước và của 3, 4 năm trước gần như tương tự nhau, nhưng nếu chạy tới thêm một đoạn là năm này hay năm ngoái thôi thì rất là xa nhau. Mình thực sự tin vào sự phát triển của Huế, vào cách điều hành và phát triển chính sách của Huế. Cái ngày mà bác Thọ phát đi tâm thư gửi cho toàn người dân của Huế, bạn mình nó chia sẻ một cách đầy tự hào, rằng nó là một trong những người con sinh ra, lớn lên và sẽ tiếp tục làm việc ở Huế.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Bởi vì thế, những ngày đầu tiên rời Sư phạm, mình quyết định rằng hiện tại không phải là lúc để mình chọn Huế là nơi phát triển bản thân, mình phải đi ra bên ngoài, cho bản thân được vẫy vùng và hoàn thiện, đợi đến lúc Huế phát triển như ý mình muốn rồi về cũng chưa muộn. Cho nên ở thời điểm hiện tại, hành trình mình đi xa quê hương này, là một hành trình để mưu cầu sự phát triển cho chính mình, để cho ngày về mình được tự tin, mình có thể trọn vẹn sống và làm việc ở Huế như cái điều mình mong muốn mà không bị quá nhiều điều trong cuộc sống chi phối.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Bản thân mình của thời điểm hiện tại, đã không còn nhiều chất thơ và mộng mơ như những ngày học ở Huế. Giờ mình sống và làm việc với những mục tiêu nó thực tế hơn. Và điều thực tế lớn nhất, duy nhất để mình cố gắng, kiên định để đối mặt với những khó khăn đang gặp phải từng ngày, ấy là về Huế để cống hiến.\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "## Mình yêu nhau 1 phút thôi cũng được, miễn 60 giây đó là thật lòng…\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Tối ngày 14 tháng 2 là ngày lễ Tình nhân, mình chạy xe ngoài đường đến điểm hẹn, dọc đường thấy toàn đôi toàn ôm ấp. Giá như cái lúc ấy có một ai đó đang đợi mình, cùng hẹn hò để đi chơi tối hôm ấy thì thật là vui. Nhưng không, mình đến gặp đứa bạn để an ủi nó trước quyết định chia tay người yêu.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Sau cùng cũng chia tay thật, nó buồn với mắt cay cay mấy hồi gặp mình tiếp. Đã từng yêu, đã từng sâu đậm và đã từng dừng lại nên mình hiểu cái sự cay cay những lúc ấy. Trong một năm vừa qua, đa phần những đứa nào gặp khúc mắc chuyện tình cảm mà tìm đến mình thì phần lớn mình điều khuyên tụi nó… chia tay.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Trong phim _Trời sáng rồi ta ngủ đi thôi,_ ra mắt năm 2019, có một chi tiết mà mình nhớ mãi. Đấy là đoạn cuối cùng của phim, khi hai nhân vật chính ở hai góc trong phòng, người đàn người hát một bài xong nữ chính nói, _Còn ít phút nữa thôi, xe sắp lăn bánh rồi, để em chở anh ra bến._ Nam chính ừ rồi cả hai cùng bước đi.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Xe lăn bánh rồi là hai người xa nhau mãi mãi, cái hẹn ngày cùng gặp lại cũng chẳng thấy đâu. Đó là một kết thúc mở không hẹn ước, không mong đợi, chẳng hy vọng nhưng cũng chẳng có gì là tuyệt vọng, mọi thứ đến tự nhiên và những con người ấy chấp nhận những điều ấy như điều sẽ đến. _Cái đoạn này mình không viết vào review của phim, không vì dành cho cái Rewind này, mà vì mãi về sau mới cảm nhận được vẻ đẹp của đoạn kết ấy._\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Và mình với bạn cũng có một kết thúc gần lửng lơ như thế. Ngày cuối cùng, mình chở bạn ra sân bay để kết thúc chuyến công tác của bạn, kết thúc luôn hành trình khám phá thành phố này cùng mình. Trong lúc đợi vào trước khi vào cửa an ninh, mình nói với bạn những suy nghĩ trong lòng, một chút thôi nhưng cũng đủ để bạn biết tình cảm của mình.\r\n"
+          ]
+        ],
+        [
+          209,
+          0,
+          [
+            "_Cùng đọc Bài học cuối năm._\r\n",
+            "\r\n",
+            "– [Tuổi trẻ này đẹp nhất là những ngày nào?](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2018)\r\n",
+            "\r\n",
+            "– [Nhìn lại năm 2020 giữa Covid và những chọn lựa](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2020)\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:21:24.314645+07:00"
+    },
+    "bai-hoc-cuoi-nam-2020.md": {
+      "before": "6af40be081d04736b0722bc970c6a081eb3d4dcbe51630505134ee2b4dfbdd00",
+      "state": "qa-required",
+      "summary": "Giữ lời kể, ảnh và trật tự hồi ức, chỉnh lỗi chữ, số, dấu câu và nối các kỳ Bài học cuối năm. Bỏ đoạn dẫn bị cắt lặp với đoạn kế. Bổ sung tags: deo hai van, da nang.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Nhìn lại năm 2020 giữa Covid và những chọn lựa",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "1 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · nhìn lại năm 2020 · Edge chưa gửi được truy vấn, chưa xác minh bộ lọc · 20261231-211946.csv · Nhìn lại năm 2020 giữa Covid và những chọn lựa",
+        "Bổ sung tags: deo hai van, da nang."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "60a99377f8b4c84923329bb02b09538a27d50b9c23d6fe29e1c04fd6456155ea",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Nhìn lại năm 2020, mình ngược đèo Hải Vân vào Đà Nẵng, nghĩ về công việc mẹ mong mình gắn bó cả đời và những điều thân thuộc phải tạm biệt khi vào Sài Gòn.\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - deo hai van\r\n",
+            "  - da nang\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Đến hẹn lại lên, cứ mỗi cuối năm mình lại dành thời gian để chia sẻ những trải nghiệm, suy nghĩ đầy tính cá nhân về năm qua. Năm nay, vì chuyện gia đình lẫn cá nhân nên mọi thứ khá chậm trễ, Rewind 2020 không thể xuất bản đúng hạn là cuối tháng 12._\r\n"
+          ]
+        ],
+        [
+          21,
+          3,
+          [
+            "_Nếu như bạn có quên, hay đây là lần đầu tiên đọc Rewind của mình, thì có 2 điều ngắn gọn sau mình rào đón trước, đầu tiên – những chia sẻ trong đây là hết sức cá nhân, và mình cũng không nghĩ sẽ tạo nên cảm hứng hay lan tỏa một thông điệp nào, chỉ là đôi điều tâm tình cuối năm; và sau nữa, những bức ảnh trong đây, có thể bạn sẽ thấy rất bình thường hoặc tầm thường, nhưng với mình – khi chọn và đặt vào thì không vì nó đẹp hay hoàn hảo trọn vẹn, mà bởi cảm xúc nó đem lại, ngay khi nhìn ngắm lẫn lúc bấm máy._\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "## Những lựa chọn giữa mùa dịch\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Tháng 3, đợt cách ly đầu tiên, mình dọn máy về nhà và làm việc ở đó. Ngày nối ngày và đêm nối đêm ở chỉ mãi trong phòng. Vốn trước đến nay, điều ấy với mình không có gì là khó khăn, khi việc đi ra ngoài và tận hưởng sự ồn ào là điều mình rất hạn chế, chỉ trừ khi hứng khởi vô cùng với một kế hoạch nào đó.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "_Những câu chữ tiếp theo đây sẽ có lúc lẫn với câu chuyện về Đà Nẵng trong phần thứ hai, nhưng mình vẫn sẽ cố gắng để rạch ròi mà kể mỗi chuyện dịch bệnh._\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Trong khoảnh khắc khi ở trên chuyến tàu đêm ấy, mình cảm tưởng như nó là chuyến đi ngược lại quá khứ, đi ngược đèo Hải Vân vào với Đà Nẵng, không như những đêm tăm tối – _theo nghĩa đen_ – năm nào từ Đà Nẵng về lại quê nhà. Đến nơi, điện thoại pin yếu, hiện lên gần 2 giờ sáng, đường phố vắng ngắt và gợi mình nhớ về những ngày vắng vẻ trong đợt cách ly tháng 3 của Sài Gòn, dù rằng lý trí vẫn biết đang là rạng sáng, thì đường phố im ắng cũng là thường tình.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "May mắn rằng, chuyến trở về lại Sài Gòn ấy là suôn sẻ, không gặp nhiều trắc trở. Mình tự cách ly và làm việc tại nhà trong 3 tuần, trong đó có 2 tuần sau là xét nghiệm là đợi nhận kết quả. Cũng khi về rồi, mình mới hay bản thân trong những ngày ở Đà Nẵng là F3. Bạn mình là F2, đi học trên lớp và tiếp xúc với giáo viên là F1. Giáo viên ấy trực tiếp giảng dạy cho một bệnh nhân F0.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Mình không định hướng làm việc môi trường nhà nước, hay được biên chế. Bởi cảm thấy rằng nó thui chột sự phát triển, và không tạo nên thử thách cho bản thân mình. Nó được mẹ mình diễn giải đơn giản bằng thắc mắc, rằng công việc mình đang theo đuổi có làm được cả đời không? Cái làm được cả đời của mẹ, chính là một công việc để gắn bó dài lâu, ổn định và không bị lung lay theo năm tháng.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Khi mình trên chuyến bay về lại Đà Nẵng trước dịp Tết để gặp bạn bè và hít chút không khí thân thuộc, nhìn ngoài ô cửa sổ là đường biển như sóng lượn cùng vô vàn ánh đèn lấp lánh, mình biết rằng nay là bầu trời của Đà Nẵng, và dưới kia là những điều vô cùng thân thuộc. Khi ấy, lòng tự nhiên trào dâng một sự xúc động, xốn xang lạ kỳ không thể giải thích ngay được. _Về rồi, về lại với Đà Nẵng rồi._ Suy nghĩ ấy hiển hiện rõ ràng, lặp lại liên tục và dần trở nên rõ nét cho đến khi máy bay dừng hẳn trên đường băng.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Máy bay ổn định trên đường băng mà tâm trí vẫn như là trên mây, rồi giật mình mà luống cuống lấy hành lý rồi rảo bước ra ngoài kia, để quay lại với những điều quen thuộc. Sự trở về lúc ấy, diễn giải đơn giản thì là sự nhớ nhung vào một nơi đã từng rất gắn bó theo thời gian. Có thể nói rằng, mình lớn lên ở Huế, nhưng trưởng thành là từ Đà Nẵng, do vậy – nơi này vẫn luôn có ý nghĩa vô cùng quan trọng trong đời sống tinh thần của mình.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Thời gian cứ trôi qua chậm rãi, từ tốn những phút giây cuối cùng, nhìn nắng dần tàn rồi bạn đang ngồi ở đó, thật lòng mình không rõ liệu bản thân đang mong đợi điều gì, đang cảm nhận điều chi đang chảy qua đây. Trước khi bay, bạn kéo sang nhà để nấu cho tô mỳ ăn lót dạ, xong rồi cùng đi bộ mà ra sân bay, tại nhà bạn ở gần ngay đó.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Thời gian gấp gáp, và cảm giác sợ cơ hội tuột mất – _hay đúng hơn, là sợ sau sẽ không thể quyết thêm một lần khác_ – khiến mình tạm biệt vội vàng với tất cả.\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "Do thế, lên Đà Lạt rồi xuống Sài Gòn, mình trong một tâm thế là sẽ quay lại, sẽ sớm thôi điều ấy mà hiện thực. Có lẽ vậy, mà ký ức của mình về Sài Gòn là tương đối mờ nhạt _trong hiện tại._ Những góc ẩn ẩn hiện hiện, những câu chuyện rời rạc không đầu chẳng đuôi, trộn lẫn với nhau nối thành ngày dài và trao cho mình, tạo nên sự lộn xộn đơn điệu, đơn sắc trong những ở đây.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Sự tồn tại của mình ở Sài Gòn tất nhiên không như cái bóng, vẫn hiện hữu nhưng hiện hữu không rõ ràng, mình vừa không dung hòa được nhịp, lại chẳng muốn hòa vào cái nhịp ấy. Vừa chưa tìm được ai đồng điệu – _như lời Minh Thỏ bảo lúc mới gặp đây,_ lại từ chối san sẻ tâm hồn mình cho người khác thấu.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "_Nếu bạn đang đợi thêm những gì tiếp theo, thì ngay lúc này mình không còn gì để viết nữa. Vốn định chia sẻ về sự chữa lành những vết thương trong lòng, và con đường viết lách mà mình đang theo đuổi. Nhưng rồi khi viết ra lại không đủ chữ nghĩa để diễn giải những vấn đề. Và cũng một phần nào đó, những điều ấy chưa đủ sức tạo nên sự tiêu biểu của mình trong năm qua. Rewind năm nay ngắn hơn mọi năm, chất lượng cũng có thể không bằng. Nhưng mình hy vọng bạn cảm thông và chấp nhận rằng, những dòng chữ mình viết ở đây – phần nhiều là dành chính bản thân mình, chứ không cho ai hết cả. Nói như vậy, không phải phũ phàng gì với ai, mà chỉ muốn san sẻ cảm giác chân thật và đơn điệu mà mình có trong suốt năm qua._\r\n"
+          ]
+        ],
+        [
+          163,
+          0,
+          [
+            "_Cùng đọc Bài học cuối năm._\r\n",
+            "\r\n",
+            "– [Cuối năm 2019, học cách nói lời chia tay](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2019)\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:21:24.314645+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G24 – Biên tập bài 1 đến 4 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T21:21:24.314645+07:00"
+}

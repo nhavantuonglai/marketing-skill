@@ -1,0 +1,2397 @@
+{
+  "session_id": "20261231-213608",
+  "started": "2026-12-31T21:36:08.797954+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "ky-thi-tuoi-gia.md": {
+      "before": "9a97be5e81392d961116f952e6ae9ba851c476a8bf884aa034779b95cf0de4b4",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: giao tiep lien the he.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao xã hội kỳ thị người cao tuổi?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · kỳ thị tuổi tác = 10 – 100 · 20261231-213647.csv · Vì sao xã hội kỳ thị người cao tuổi?",
+        "  W L195: kiểm tra thuật ngữ có thông dụng: MIT",
+        "  W L331: kiểm tra thuật ngữ có thông dụng: AD",
+        "  W L357: kiểm tra thuật ngữ có thông dụng: MIT",
+        "Bổ sung tags: giao tiep lien the he."
+      ],
+      "sources": [
+        "https://www.who.int/publications/i/item/9789240016866",
+        "https://www.who.int/news-room/questions-and-answers/item/ageing-ageism",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ce9673e934dfc72fd4b1ed894468a41ff66fcc0b1db4868e5da9af5ac56fcf61",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Kỳ thị tuổi tác đi vào cách nói chuyện, tuyển dụng và chăm sóc người cao tuổi ra sao? Nhận diện lúc sự quan tâm vô tình tước mất quyền tự quyết của người nhận.\r\n"
+          ]
+        ],
+        [
+          20,
+          0,
+          [
+            "  - giao tiep lien the he\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "_Bác sĩ hỏi người con rằng mẹ anh dạo này ngủ được không. Người mẹ ngồi ngay bên cạnh, nghe rõ từng chữ. Chỉ trong một câu hỏi, bà đã từ người đi khám thành người được nói đến._\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Kỳ thị tuổi tác xuất hiện khi ta lấy số tuổi làm căn cứ để đoán một người có thể hiểu gì, muốn gì và còn làm được những việc nào. Có khi định kiến biểu hiện thành lời coi thường. Có khi nó đi cùng ý định chăm sóc rất chân thành.\r\n"
+          ]
+        ],
+        [
+          28,
+          7,
+          [
+            "Tổ chức Y tế Thế giới phân biệt những khuôn mẫu ta nghĩ về một nhóm tuổi, cảm xúc ta dành cho họ và cách ta đối xử với họ. 3 điều có liên quan nhưng không phải lúc nào cũng đi cùng nhau. Một người có thể rất quý cha mẹ mà vẫn mặc nhiên quyết định thay họ.\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Robert Butler dùng thuật ngữ _ageism_ năm 1969 để gọi tên sự phân biệt dựa trên tuổi tác. Người trẻ cũng có thể gặp hiện tượng này. Ở đây, câu hỏi là chuyện gì xảy ra khi một người bắt đầu bị xếp vào nhóm quá già để được tự chọn.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "## Khi người ta tin điều từng nghe về tuổi già\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Một nhân viên có thể nghe suốt nhiều năm rằng người lớn tuổi học công nghệ chậm. Đến khi chính mình được mời học một phần mềm mới, người ấy từ chối vì nghĩ đã quá tuổi. Câu nhận xét ngày trước của người khác nay trở thành lời tự đánh giá.\r\n"
+          ]
+        ],
+        [
+          44,
+          15,
+          [
+            "Trong các nghiên cứu của Becca Levy, điều đáng chú ý là những quan niệm về tuổi già có thể được tiếp nhận từ lâu trước khi một người coi mình là già. Vì thế, chỉ hỏi người lớn tuổi nghĩ gì về bản thân ở thời điểm hiện tại có thể bỏ qua cả quá trình hình thành nhận định ấy.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Từ chối một lớp học không tự nó là dấu hiệu tự kỳ thị. Có thể lớp diễn ra đúng giờ đón cháu hoặc nội dung không cần cho công việc. Điều cần hỏi là nếu được học theo cách phù hợp, người ấy có muốn thử không.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "## Định kiến đi vào quyết định tuyển dụng và chăm sóc\r\n"
+          ]
+        ],
+        [
+          66,
+          7,
+          [
+            "Người vừa nghỉ hưu ở tuổi 60 và người đã 90 tuổi có thể cách nhau cả một thế hệ. Gộp họ vào một nhãn người già làm mất những khác biệt về sức khỏe, nghề nghiệp và kinh nghiệm sử dụng công nghệ.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "### Khi một lần quên tên có 2 cách giải thích\r\n"
+          ]
+        ],
+        [
+          78,
+          9,
+          [
+            "Một đồng nghiệp trẻ quên tên khách hàng, ta nghĩ có lẽ anh vừa phải tiếp quá nhiều người. Một đồng nghiệp lớn tuổi quên cùng cái tên, ta lại nghĩ trí nhớ của ông đã giảm. Tình huống giống nhau, điều khác nhau là loại nguyên nhân ta tìm đến đầu tiên.\r\n"
+          ]
+        ],
+        [
+          90,
+          15,
+          [
+            "Nếu người lớn tuổi nhớ đúng, ta có thể còn khen trí nhớ tốt so với tuổi. Câu khen ấy vẫn giữ nguyên giả định ban đầu. Thành công được xếp thành ngoại lệ, còn lần quên kế tiếp được dùng làm bằng chứng cho quy luật.\r\n"
+          ]
+        ],
+        [
+          108,
+          3,
+          [
+            "Khi công ty đổi quy trình, ai được cử đi học trước? Nếu người quản lý chỉ chọn nhân viên trẻ vì cho rằng họ học nhanh, vài tháng sau chính nhóm được chọn sẽ có nhiều kinh nghiệm vận hành hơn. Kết quả lúc đó không còn là phép so sánh công bằng về khả năng ban đầu.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "### Thử thay tiêu chí tuổi bằng yêu cầu thực tế\r\n"
+          ]
+        ],
+        [
+          116,
+          23,
+          [
+            "Nếu vị trí cần khả năng đọc bản vẽ trên máy tính bảng, hãy để ứng viên thử đọc cùng một bản vẽ với hướng dẫn như nhau. Ghi lại lỗi nào do chưa quen giao diện, lỗi nào liên quan đến hiểu bản vẽ. Người tuyển sẽ biết có thể đào tạo phần nào thay vì phải đoán qua năm sinh.\r\n"
+          ]
+        ],
+        [
+          142,
+          21,
+          [
+            "Trong chăm sóc sức khỏe, tuổi có thể liên quan đến nguy cơ của một số bệnh. Nhưng một nguy cơ ở cấp nhóm cần được đặt cạnh tình trạng sức khỏe, thuốc đang dùng và nguyện vọng của từng người. Nếu cơn đau mới xuất hiện bị gạt đi chỉ vì già thì phải đau, người bệnh có thể mất cơ hội được đánh giá đúng lúc.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Cũng cần tách việc có người đi cùng khỏi việc mất khả năng quyết định. Có người nhờ con đưa đi vì không tiện lái xe, có người cần giúp nhớ tên thuốc. Chỉ từ chỗ người con ngồi trong phòng khám, ta chưa biết người mẹ muốn con tham gia vào phần nào của cuộc trao đổi.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "## Cách nói khiến người lớn tuổi thấy mình bị coi như trẻ nhỏ\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Trong nghiên cứu giao tiếp, _elderspeak_ chỉ lối nói với người cao tuổi như thể họ là trẻ nhỏ. Người nói có thể lên giọng quá mức, dùng cách gọi thân mật chưa được đồng ý hoặc chuyển từ lời đề nghị sang lời dỗ dành.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "### Khi nào nói chậm là hữu ích?\r\n"
+          ]
+        ],
+        [
+          174,
+          27,
+          [
+            "Nếu người nghe cho biết họ khó theo kịp, nói chậm hơn, giảm tiếng ồn và ngồi ở vị trí họ nhìn rõ mặt có thể giúp ích. Vấn đề xuất hiện khi người nói tự động đổi giọng chỉ vì thấy tóc bạc, không hề hỏi người nghe có cần không.\r\n"
+          ]
+        ],
+        [
+          204,
+          17,
+          [
+            "Trong một nhà dưỡng lão, câu hôm nay chúng mình ngoan, ăn hết bát cháo nhé có thể khiến người đưa cháo thấy thân tình. Người nhận có thể nghe trong đó một lời nhắc rằng họ phải làm vừa lòng người chăm sóc. Câu bác muốn ăn bây giờ hay đợi một lát cho họ một lựa chọn thực tế hơn.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "### Vòng lặp trong một cuộc trò chuyện\r\n"
+          ]
+        ],
+        [
+          226,
+          19,
+          [
+            "Người nghe thấy khó chịu nên đáp ngắn dần. Người nói lại hiểu câu trả lời ngắn là dấu hiệu người kia không theo kịp, bèn đơn giản hóa thêm và chuyển sang hỏi người đi cùng. Càng ít được mời nói, người lớn tuổi càng có ít dịp cho thấy mình hiểu đến đâu.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Có thể thử đảo trình tự. Hỏi trực tiếp người cần hỗ trợ, đợi họ trả lời, rồi hỏi họ có muốn người thân bổ sung điều gì không. Nếu cần giải thích lại, hãy thử cách diễn đạt khác trước khi kết luận người nghe không thể hiểu.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "## Tuổi trên giấy tờ và tuổi một người tự cảm nhận\r\n"
+          ]
+        ],
+        [
+          252,
+          29,
+          [
+            "Có người đã nghỉ hưu mà vẫn thấy mình là người thợ đang học thêm một nghề. Có người còn đi làm nhưng sau một trận ốm mới nhận ra mình phải tính lại sức khi leo cầu thang. Tuổi tự cảm nhận có thể khác nhau ngay ở cùng một người tùy việc đang làm.\r\n"
+          ]
+        ],
+        [
+          284,
+          1,
+          [
+            "### Con người mình còn có thể trở thành\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "Tâm lý học dùng khái niệm cái tôi khả dĩ để nói về những hình dung của một người đối với tương lai của mình. Có người muốn trở thành người biết chơi đàn sau khi nghỉ hưu. Có người sợ sẽ phải nhờ con cái trong mọi việc. Cả mong muốn lẫn nỗi sợ đều có thể ảnh hưởng đến lựa chọn hôm nay.\r\n"
+          ]
+        ],
+        [
+          288,
+          1,
+          [
+            "Nếu lớp nhạc chỉ dùng hình ảnh trẻ em và người trẻ trong thông báo tuyển sinh, người mới nghỉ hưu có thể tự loại mình trước khi hỏi. Đôi khi điều mở ra một khả năng chỉ là thông tin lớp nhận cả người lớn bắt đầu từ đầu.\r\n"
+          ]
+        ],
+        [
+          290,
+          1,
+          [
+            "### Khi bài kiểm tra trở thành lời nhắc về tuổi\r\n"
+          ]
+        ],
+        [
+          292,
+          1,
+          [
+            "Một người bước vào bài kiểm tra trí nhớ với nỗi lo rằng chỉ cần sai là sẽ xác nhận điều mọi người vẫn nghĩ về người già. Mối bận tâm đó có thể chiếm một phần sự chú ý cần cho bài làm. Các nghiên cứu về đe dọa định kiến tìm hiểu ảnh hưởng của hoàn cảnh đánh giá như vậy.\r\n"
+          ]
+        ],
+        [
+          294,
+          1,
+          [
+            "Hiệu ứng này phụ thuộc vào nhiệm vụ và cách tổ chức. Không thể dùng nó để phủ nhận mọi thay đổi về trí nhớ theo tuổi, cũng không thể từ một lần làm bài kém mà suy ra năng lực của một người đã suy giảm lâu dài.\r\n"
+          ]
+        ],
+        [
+          296,
+          1,
+          [
+            "## Người lớn tuổi ứng phó ra sao?\r\n"
+          ]
+        ],
+        [
+          298,
+          1,
+          [
+            "Khi thấy khó nghe trong quán đông người, một người có thể chọn quán yên hơn hoặc gặp bạn vào buổi sáng. Họ vẫn muốn giữ cuộc hẹn. Điều thay đổi là cách sắp xếp để tiếp tục làm việc mình coi trọng.\r\n"
+          ]
+        ],
+        [
+          300,
+          1,
+          [
+            "### Chọn ít cuộc hẹn hơn\r\n"
+          ]
+        ],
+        [
+          302,
+          1,
+          [
+            "Theo lý thuyết chọn lọc cảm xúc xã hội, khi cảm thấy thời gian phía trước ngắn lại, người ta có thể dành ưu tiên cho những quan hệ có ý nghĩa trong hiện tại. Một nhóm bạn nhỏ đi chưa đủ để kết luận một người cô đơn.\r\n"
+          ]
+        ],
+        [
+          304,
+          91,
+          [
+            "Cần phân biệt người tự chọn gặp vài bạn thân với người rất muốn ra ngoài nhưng tuyến xe quen đã ngừng chạy. Tổ chức thêm một buổi sinh hoạt không giúp được người thứ hai nếu họ vẫn không đến được.\r\n"
+          ]
+        ],
+        [
+          398,
+          1,
+          [
+            "### Cái giá của việc luôn phải chứng minh mình còn trẻ\r\n"
+          ]
+        ],
+        [
+          400,
+          1,
+          [
+            "Có người thích được khen trông trẻ hơn tuổi. Nhưng nếu mỗi lời khen đều dựa vào việc họ khác những người già khác, tuổi già vẫn bị đặt ở phía đáng tránh. Khi một ngày họ cần chống gậy, chính nỗi sợ bị xếp lại vào nhóm ấy có thể khiến họ ngần ngại nhận hỗ trợ.\r\n"
+          ]
+        ],
+        [
+          402,
+          1,
+          [
+            "Giữ quyền tự chủ không nhất thiết là tự tay làm hết mọi việc. Một người có thể nhờ người khác lái xe và vẫn tự quyết định đi đâu, lúc nào và gặp ai.\r\n"
+          ]
+        ],
+        [
+          404,
+          1,
+          [
+            "## Trao lại quyền trả lời\r\n"
+          ]
+        ],
+        [
+          406,
+          1,
+          [
+            "Báo cáo toàn cầu về kỳ thị tuổi tác của Tổ chức Y tế Thế giới nêu 3 hướng can thiệp có bằng chứng hỗ trợ. Đó là chính sách và pháp luật, giáo dục và hoạt động tạo cơ hội tiếp xúc giữa các thế hệ.\r\n"
+          ]
+        ],
+        [
+          408,
+          1,
+          [
+            "Một dự án lịch sử địa phương có thể kết hợp cả việc học và tiếp xúc. Người lớn tuổi chọn câu chuyện muốn kể và xem lại bản ghi. Học sinh tìm tài liệu, đối chiếu ngày tháng rồi cùng người kể quyết định cách giới thiệu trước lớp. Cả 2 đều có phần việc và có quyền sửa bản cuối.\r\n"
+          ]
+        ],
+        [
+          410,
+          1,
+          [
+            "Còn trong phòng khám ở đầu bài, có một việc làm được ngay. Bác sĩ có thể quay sang người mẹ, hỏi đêm qua bà ngủ thế nào rồi chờ câu trả lời của bà.\r\n"
+          ]
+        ],
+        [
+          412,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          414,
+          1,
+          [
+            "– [Tuổi già có phải là hiện tượng hiện đại không?](https://nhavan.vn/bai-viet/tuoi-gia-hien-dai)\r\n"
+          ]
+        ],
+        [
+          416,
+          47,
+          [
+            "– [Vì sao người trẻ khó hiểu lời khấn của ông bà?](https://nhavan.vn/bai-viet/doi-thoai-the-he)\r\n"
+          ]
+        ],
+        [
+          466,
+          1,
+          [
+            "– Adams, C. Labouvie – Vief, G. Hobart, C. J. & Dorosz, M., 1990. Adult age group differences in story recall style. _Journal of Gerontology, 45,_ số 1, P17 – P27.\r\n"
+          ]
+        ],
+        [
+          468,
+          1,
+          [
+            "– Adelman, R. D. Greene, M. G. & Charon, R., 1991. Issues in the physician – elderly patient interaction. _Aging and Society, 2,_ 127 – 148.\r\n"
+          ]
+        ],
+        [
+          470,
+          1,
+          [
+            "– Allport, G. W., 1954. _The nature of prejudice._ Addison – Wesley.\r\n"
+          ]
+        ],
+        [
+          472,
+          1,
+          [
+            "– Ashburn, G. & Gordon, A., 1981. Features of a simplified register in speech to elderly conversationalists. _International Journal of Psycholinguistics, 8,_ 7 – 31.\r\n"
+          ]
+        ],
+        [
+          474,
+          1,
+          [
+            "– Bengtson, V. L. Reedy, M. N. & Gordon, C., 1985. Aging and self – conceptions: Personality processes and social contexts. Trong J. Birren & K. Schaie – Biên tập, _Handbook of the psychology of aging_ – tr. 544 – 593. Van Nostrand Reinhold.\r\n"
+          ]
+        ],
+        [
+          476,
+          1,
+          [
+            "– Bieman – Copland, S. & Ryan, E. B., 1998. Age – biased interpretation of memory successes and failures in adulthood. _Journal of Gerontology: Psychological Sciences, 53,_ số 2, P105 – P111.\r\n"
+          ]
+        ],
+        [
+          478,
+          1,
+          [
+            "– Blair, I. V. Ma, J. E. & Lenton, A. P., 2001. Imagining stereotypes away: The moderation of implicit stereotypes through mental imagery. _Journal of Personality and Social Psychology, 81,_ 828 – 841.\r\n"
+          ]
+        ],
+        [
+          480,
+          1,
+          [
+            "– Brewer, M. B. Dull, V. & Lui, L. L., 1981. Perceptions of the elderly: Stereotypes as prototypes. _Journal of Personality and Social Psychology, 41,_ 656 – 670.\r\n"
+          ]
+        ],
+        [
+          482,
+          1,
+          [
+            "– Brewer, M. B. & Lui, L. N., 1984. Categorization of the elderly by elderly: Effects of perceiver's category membership. _Personality and Social Psychology Bulletin, 10,_ 585 – 595.\r\n"
+          ]
+        ],
+        [
+          484,
+          1,
+          [
+            "– Butler, R. N., 1969. Age – ism: Another form of bigotry. _Gerontologist, 9,_ 243 – 246.\r\n"
+          ]
+        ],
+        [
+          486,
+          1,
+          [
+            "– Caporael, L. R., 1981. The paralanguage of caregiving: Baby talk to the institutionalized aged. _Journal of Personality and Social Psychology, 40,_ 876 – 884.\r\n"
+          ]
+        ],
+        [
+          488,
+          1,
+          [
+            "– Caporael, L. R. & Culbertson, G. H., 1986. Verbal response modes of baby talk and other speech at institutions for the aged. _Language and Communication, 6,_ 99 – 112.\r\n"
+          ]
+        ],
+        [
+          490,
+          1,
+          [
+            "– Caporael, L. R. Lukaszewski, M. & Culbertson, G., 1983. Secondary baby talk: Judgments by institutionalized elderly and their caregivers. _Journal of Personality and Social Psychology, 44,_ 746 – 754.\r\n"
+          ]
+        ],
+        [
+          492,
+          1,
+          [
+            "– Carstensen, L. L., 1991. Selectivity theory: Social activity in life – span context. _Annual Review of Gerontology and Geriatrics, 11,_ 195 – 217.\r\n"
+          ]
+        ],
+        [
+          494,
+          1,
+          [
+            "– Carstensen, L. L., 1995. Evidence for a life – span theory of socioemotional selectivity. _Current Directions in Psychological Science, 4,_ 151 – 156.\r\n"
+          ]
+        ],
+        [
+          496,
+          1,
+          [
+            "– Carver, C. S. & de la Garza, N. H., 1984. Schema – guided information search in stereotyping and the elderly. _Journal of Applied Social Psychology, 14,_ 69 – 81.\r\n"
+          ]
+        ],
+        [
+          498,
+          1,
+          [
+            "– Celejewski, I. & Dion, K. K., 1998. Self – perception and perception of age groups as a function of the perceiver's category membership. _International Journal of Aging and Human Development, 47,_ 205 – 216.\r\n"
+          ]
+        ],
+        [
+          500,
+          1,
+          [
+            "– Chasteen, A. L., 2000. The role of age and age – related attitudes in perceptions of elderly individuals. _Basic and Applied Social Psychology, 22,_ 147 – 156.\r\n"
+          ]
+        ],
+        [
+          502,
+          1,
+          [
+            "– Chasteen, A. L. & Lambert, A. J., 1997. Perceptions of disadvantage versus conventionality: Political values and attitudes toward the elderly versus blacks. _Personality and Social Psychology Bulletin, 23,_ 469 – 481.\r\n"
+          ]
+        ],
+        [
+          504,
+          1,
+          [
+            "– Coleman, P. G. Aubin, A. Ivani – Chalian, C. Robinson, M. & Briggs, R., 1993. Predictors of depressive symptoms and low self – esteem in a follow – up study of elderly people over ten years. _International Journal of Geriatric Psychiatry, 8,_ 343 – 349.\r\n"
+          ]
+        ],
+        [
+          506,
+          1,
+          [
+            "– Colonia – Willner, R., 1998. Practical intelligence at work: Relationship between aging and cognitive efficiency among managers in a bank environment. _Psychology of Aging, 13,_ 45 – 57.\r\n"
+          ]
+        ],
+        [
+          508,
+          1,
+          [
+            "– Cross, S. & Markus, H. R., 1991. Possible selves across the life span. _Human Development, 34,_ 230 – 255.\r\n"
+          ]
+        ],
+        [
+          510,
+          1,
+          [
+            "– Cuddy, A. J. C. & Fiske, S. T., 2002. Doddering but dear: Process, content, and function in stereotyping of older persons. Trong T. D. Nelson – Biên tập, _Stereotyping and prejudice against older persons_ – tr. 3 – 26. MIT Press.\r\n"
+          ]
+        ],
+        [
+          512,
+          1,
+          [
+            "– Dasgupta, N. & Greenwald, A. G., 2001. On the malleability of automatic attitudes: Combating automatic prejudice with images of admired and disliked individuals. _Journal of Personality and Social Psychology, 81,_ 800 – 814.\r\n"
+          ]
+        ],
+        [
+          514,
+          1,
+          [
+            "– DePaola, S. J. Neimeyer, R. A. Lupfer, M. B. & Feidler, J., 1992. Death concern and attitudes towards the elderly in nursing home personnel. _Death Studies, 16,_ 537 – 555.\r\n"
+          ]
+        ],
+        [
+          516,
+          1,
+          [
+            "– Derby, S. E., 1991. Ageism in cancer care of the elderly. _Oncology Nursing Forum, 18,_ 921 – 926.\r\n"
+          ]
+        ],
+        [
+          518,
+          1,
+          [
+            "– Diener, E. & Shuh, E., 1998. Age and subjective well – being: An international analysis. _Annual Review of Gerontology and Geriatrics, 17,_ 304 – 324.\r\n"
+          ]
+        ],
+        [
+          520,
+          1,
+          [
+            "– Erber, J. T. Szuchman, L. T. & Prager, I. G., 2001. Ain't misbehavin&apos;: The effects of age and intentionality on judgments about misconduct. _Psychology and Aging, 16,_ 85 – 95.\r\n"
+          ]
+        ],
+        [
+          522,
+          1,
+          [
+            "– Erber, J. T. Szuchman, L. T. & Rothberg, S. T., 1990. Everyday memory failure: Age differences in appraisal and attribution. _Psychology and Aging, 5,_ 236 – 241.\r\n"
+          ]
+        ],
+        [
+          524,
+          1,
+          [
+            "– Fazio, R. H. Jackson, J. R. Dunton, B. C. & Williams, C. J., 1995. Variability in automatic activation as an unobtrusive measure of racial attitudes: A bona fide pipeline? _Journal of Personality and Social Psychology, 69,_ 1013 – 1027.\r\n"
+          ]
+        ],
+        [
+          526,
+          1,
+          [
+            "– Finkelstein, L. M. Burke, M. J. & Raju, N. S., 1995. Age discrimination in simulated employment contexts: An integrative analysis. _Journal of Applied Psychology, 60,_ 652 – 663.\r\n"
+          ]
+        ],
+        [
+          528,
+          1,
+          [
+            "– Fiske, S. T. Cuddy, A. J. C. Glick, P. & Xu, J., 2002. A model of stereotype content as often mixed: Separate dimensions of competence and warmth respectively follow from status and competition. _Journal of Personality and Social Psychology, 82,_ 878 – 902.\r\n"
+          ]
+        ],
+        [
+          530,
+          1,
+          [
+            "– Franklyn – Stokes, A. Harriman, J. Giles, H. & Coupland, N., 1988. Information seeking across the lifespan. _Journal of Social Psychology, 128,_ 419 – 421.\r\n"
+          ]
+        ],
+        [
+          532,
+          1,
+          [
+            "– Frazier, L. D. Hooker, K. Johnson, P. M. & Kaus, C. R., 2000. Continuity and change in possible selves in later life: A 5 – year longitudinal study. _Basic and Applied Social Psychology, 22,_ 237 – 243.\r\n"
+          ]
+        ],
+        [
+          534,
+          1,
+          [
+            "– Fredrickson, B. L. & Carstensen, L. L., 1990. Choosing social partners: How old age and anticipated endings make us more selective. _Psychology and Aging, 5,_ 335 – 347.\r\n"
+          ]
+        ],
+        [
+          536,
+          1,
+          [
+            "– Gagliese, L. & Melzack, R., 1997. Chronic pain in elderly people. _Pain, 70,_ 3 – 14.\r\n"
+          ]
+        ],
+        [
+          538,
+          1,
+          [
+            "– Garstka, T. A. Schmitt, M. T. Branscombe, N. R. & Hummert, M. L., 2004. How young and older adults differ in their responses to perceived age discrimination. _Psychology and Aging, 19,_ 326 – 335.\r\n"
+          ]
+        ],
+        [
+          540,
+          1,
+          [
+            "– Grant, L. D., 1996. Effects of ageism on individual and health care providers&apos; responses to healthy aging. _Health and Social Work, 21,_ 9 – 15.\r\n"
+          ]
+        ],
+        [
+          542,
+          1,
+          [
+            "– Greene, M. G. Adelman, R. Charon, R. & Hoffman, S., 1986. Ageism in the medical encounter: An exploratory study of the doctor – elderly relationship. _Language and Communication, 6,_ 113 – 124.\r\n"
+          ]
+        ],
+        [
+          544,
+          1,
+          [
+            "– Hallberg, L. & Carlsson, S., 1991. A qualitative study of strategies for managing a hearing impairment. _British Journal of Audiology, 25,_ 201 – 211.\r\n"
+          ]
+        ],
+        [
+          546,
+          1,
+          [
+            "– Hausdorff, J. M. Levy, B. R. & Wei, J. Y., 1999. The power of ageism on physical function of older persons: Reversibility of age – related gait changes. _Journal of the American Geriatrics Society, 47,_ 1346 – 1349.\r\n"
+          ]
+        ],
+        [
+          548,
+          1,
+          [
+            "– Heckhausen, J. & Brim, O. G., 1997. Perceived problems for self and others: Self – protection by social downgrading throughout adulthood. _Psychology and Aging, 12,_ 610 – 619.\r\n"
+          ]
+        ],
+        [
+          550,
+          1,
+          [
+            "– Heckhausen, J. & Krueger, J., 1993. Developmental expectations for the self and most other people: Age grading in three functions of social comparison. _Developmental Psychology, 29,_ 539 – 548.\r\n"
+          ]
+        ],
+        [
+          552,
+          1,
+          [
+            "– Hess, T. Auman, C. Colcombe, S. & Rahhal, T., 2003. The impact of stereotype threat on age differences in memory performance. _Journal of Gerontology: Psychological Sciences, 58,_ số 1, P3 – P11.\r\n"
+          ]
+        ],
+        [
+          554,
+          1,
+          [
+            "– Holahan, C. K., 1988. Relation of life goals at age 70 to activity participation and health and psychological well – being among Terman's gifted men and women. _Psychology and Aging, 3,_ 286 – 291.\r\n"
+          ]
+        ],
+        [
+          556,
+          1,
+          [
+            "– Hooker, K., 1992. Possible selves and perceived health in older adults and college students. _Journal of Gerontology, 47,_ 85 – 95.\r\n"
+          ]
+        ],
+        [
+          558,
+          1,
+          [
+            "– Hooker, K. & Kaus, C. R., 1994. Health – related possible selves in young and middle adulthood. _Psychology and Aging, 9,_ 126 – 133.\r\n"
+          ]
+        ],
+        [
+          560,
+          1,
+          [
+            "– Hummert, M. L., 1994. Physiognomic cues and the activation of stereotypes of the elderly in interaction. _International Journal of Aging and Human Development, 39,_ 5 – 20.\r\n"
+          ]
+        ],
+        [
+          562,
+          1,
+          [
+            "– Hummert, M. L. Garstka, T. A. O'Brien, L. T. Greenwald, A. G. & Mellott, D. S., 2002. Using the Implicit Association Test to measure age differences in implicit social cognitions. _Psychology and Aging, 17,_ 482 – 495.\r\n"
+          ]
+        ],
+        [
+          564,
+          1,
+          [
+            "– Hummert, M. L. Garstka, T. A. & Shaner, J. L., 1997. Stereotyping of older adults: The role of target facial cues and perceiver characteristics. _Psychology and Aging, 12,_ 107 – 114.\r\n"
+          ]
+        ],
+        [
+          566,
+          1,
+          [
+            "– Hummert, M. L. Garstka, T. A. Shaner, J. L. & Strahm, S., 1994. Stereotypes of the elderly held by young, middle – aged, and elderly adults. _Journal of Gerontology: Psychological Sciences, 49,_ số 5, P240 – P249.\r\n"
+          ]
+        ],
+        [
+          568,
+          1,
+          [
+            "– Hummert, M. L. Shaner, J. L. Garstka, T. A. & Henry, C., 1998. Communication with older adults: The influence of age stereotypes, context and communicator age. _Human Communication Research, 25,_ 124 – 151.\r\n"
+          ]
+        ],
+        [
+          570,
+          1,
+          [
+            "– Isaacs, L. & Bearison, D., 1986. The development of children's prejudice against the aged. _International Journal of Aging and Human Development, 23,_ 175 – 194.\r\n"
+          ]
+        ],
+        [
+          572,
+          1,
+          [
+            "– Jelenec, P. & Steffens, M. C., 2002. Implicit attitudes toward elderly women and men. _Current Research in Social Psychology, 7,_ 275 – 293.\r\n"
+          ]
+        ],
+        [
+          574,
+          1,
+          [
+            "– Kahana, E. & Kiyak, H., 1984. Attitudes and behavior of staff in facilities of the aged. _Research on Aging, 6,_ 395 – 416.\r\n"
+          ]
+        ],
+        [
+          576,
+          1,
+          [
+            "– Kemper, S., 1994. Elderspeak: Speech accommodations to older adults. _Aging and Cognition, 1,_ 17 – 28.\r\n"
+          ]
+        ],
+        [
+          578,
+          1,
+          [
+            "– Kemper, S. Finter – Urczyk, A. Ferrell, P. Harden, T. & Billington, C., 1998. Using elderspeak with older adults. _Discourse Processes, 25,_ 55 – 73.\r\n"
+          ]
+        ],
+        [
+          580,
+          1,
+          [
+            "– Kemper, S. & Harden, T., 1999. Experimentally disentangling what's beneficial about elderspeak from what's not. _Psychology and Aging, 14,_ 656 – 670.\r\n"
+          ]
+        ],
+        [
+          582,
+          1,
+          [
+            "– Kemper, S. Vandeputte, D. Rice, K. Cheung, H. & Gubarchuk, J., 1995. Spontaneous adoption of elderspeak during referential communication tasks. _Journal of Language and Social Psychology, 14,_ 40 – 59.\r\n"
+          ]
+        ],
+        [
+          584,
+          1,
+          [
+            "– Knox, V. J. Gekoski, W. L. & Johnson, E. A., 1986. Contact with and perceptions of the elderly. _The Gerontologist, 26,_ 309 – 313.\r\n"
+          ]
+        ],
+        [
+          586,
+          1,
+          [
+            "– Lamberty, G. J. & Bieliauskas, L. A., 1993. Distinguishing between depression and dementia in the elderly: A review of neuropsychological findings. _Archives of Clinical Neurology, 8,_ 149 – 170.\r\n"
+          ]
+        ],
+        [
+          588,
+          1,
+          [
+            "– Lang, F. R. & Carstensen, L. L., 1994. Close emotional relationships in late life: Further support for proactive aging in the social domain. _Psychology and Aging, 9,_ 315 – 324.\r\n"
+          ]
+        ],
+        [
+          590,
+          1,
+          [
+            "– Learman, L. A. Avorn, J. Everitt, D. E. & Rosenthal, R., 1990. Pygmalion in the nursing home: The effects of caregiver expectations on patient outcomes. _Journal of the American Geriatric Society, 38,_ 797 – 803.\r\n"
+          ]
+        ],
+        [
+          592,
+          1,
+          [
+            "– Leary, M. R. & Kowalski, R. M., 1990. Impression management: A literature review and two – component model. _Psychological Bulletin, 107,_ 34 – 47.\r\n"
+          ]
+        ],
+        [
+          594,
+          1,
+          [
+            "– Levy, B. R., 1996. Improving memory in old age through implicit self – stereotyping. _Journal of Personality and Social Psychology, 71,_ 1092 – 1107.\r\n"
+          ]
+        ],
+        [
+          596,
+          1,
+          [
+            "– Levy, B. R., 2000. Handwriting as a reflection of aging self – stereotypes. _Journal of Geriatric Psychiatry, 33,_ 81 – 94.\r\n"
+          ]
+        ],
+        [
+          598,
+          1,
+          [
+            "– Levy, B. R. Ashman, O. & Dror, I., 1999 – 2000. To be or not to be: The effects of aging self – stereotypes on the will – to – live. _Omega: Journal of Death and Dying, 40,_ 409 – 420.\r\n"
+          ]
+        ],
+        [
+          600,
+          1,
+          [
+            "– Levy, B. R. Hausdorff, J. M. Hencke, R. & Wei, J. Y., 2000. Reducing cardiovascular stress with positive self – stereotypes of aging. _Journal of Gerontology: Psychological Sciences, 55,_ số 4, P205 – P213.\r\n"
+          ]
+        ],
+        [
+          602,
+          1,
+          [
+            "– Levy, B. R. & Langer, E., 1994. Aging free from negative stereotypes: Successful memory in China and among the American deaf. _Journal of Personality and Social Psychology, 66,_ 989 – 997.\r\n"
+          ]
+        ],
+        [
+          604,
+          1,
+          [
+            "– Levy, B. R. Slade, M. D. & Kasl, S. V., 2002. Longitudinal benefit of positive self – perceptions of aging on functional health. _Journal of Gerontology: Psychological Sciences, 57,_ số 5, P409 – P417.\r\n"
+          ]
+        ],
+        [
+          606,
+          1,
+          [
+            "– Levy, B. R. Slade, M. D. Kunkel, S. R. & Kasl, S. V., 2002. Longevity increased by positive self – perceptions of aging. _Journal of Personality and Social Psychology, 83,_ 261 – 270.\r\n"
+          ]
+        ],
+        [
+          608,
+          1,
+          [
+            "– Linn, M. & Hunter, K., 1979. Perception of age in the elderly. _Journal of Gerontology, 34,_ 46 – 53.\r\n"
+          ]
+        ],
+        [
+          610,
+          1,
+          [
+            "– Lowery, B. S. Hardin, C. & Sinclair, S., 2001. Social influence effects on automatic racial prejudice. _Journal of Personality and Social Psychology, 81,_ 842 – 855.\r\n"
+          ]
+        ],
+        [
+          612,
+          1,
+          [
+            "– Luszcz, M. A., 1985 – 1986. Characterizing adolescents, middle – aged, and elderly adults: Putting the elderly into perspective. _International Journal of Aging and Human Development, 22,_ 105 – 121.\r\n"
+          ]
+        ],
+        [
+          614,
+          1,
+          [
+            "– Markus, H. R. & Herzog, A. R., 1991. The role of the self – concept in aging. _Annual Review of Gerontology and Geriatrics, 11,_ 110 – 143.\r\n"
+          ]
+        ],
+        [
+          616,
+          1,
+          [
+            "– Markus, H. R. & Nurius, P., 1986. Possible selves. _American Psychologist, 41,_ 954 – 969.\r\n"
+          ]
+        ],
+        [
+          618,
+          1,
+          [
+            "– Martin, K. A. Leary, M. R. & Rejeski, W. J., 2000. Self – presentational concerns in older adults: Implications for health and well – being. _Basic and Applied Social Psychology, 22,_ 169 – 179.\r\n"
+          ]
+        ],
+        [
+          620,
+          1,
+          [
+            "– Miller, C. T. & Meyers, A. M., 1998. Compensating for prejudice: How heavyweight people – and others – control outcomes despite prejudice. Trong J. Swim & C. Stangor – Biên tập, _Prejudice: The target's perspective._ Academic Press.\r\n"
+          ]
+        ],
+        [
+          622,
+          1,
+          [
+            "– Mitteness, L. S., 1987. The management of urinary incontinence by community – living elderly. _The Gerontologist, 27,_ 185 – 193.\r\n"
+          ]
+        ],
+        [
+          624,
+          1,
+          [
+            "– Mroczek, D. K. & Kolarz, C. M., 1998. The effect of age on positive and negative affect: A developmental perspective on happiness. _Journal of Personality and Social Psychology, 75,_ 1333 – 1349.\r\n"
+          ]
+        ],
+        [
+          626,
+          1,
+          [
+            "– Mueller, J. H. Wonderlich, S. & Dugan, K., 1986. Self – referent processing of age – specific material. _Psychology and Aging, 1,_ 293 – 299.\r\n"
+          ]
+        ],
+        [
+          628,
+          1,
+          [
+            "– Neugarten, B. – 1974, tháng 9. Age groups in American society and the rise of the young – old. _Annals of the American Academy of Political and Social Science,_ 187 – 198.\r\n"
+          ]
+        ],
+        [
+          630,
+          1,
+          [
+            "– Neugarten, B. L. & Hagestad, G. O., 1976. Age and the life course. Trong R. H. Binstock & E. Shanas – Biên tập, _Handbook of aging and the social sciences._ Van Nostrand Reinhold.\r\n"
+          ]
+        ],
+        [
+          632,
+          1,
+          [
+            "– Nosek, B. A. Banaji, M. R. & Greenwald, A. G., 2002. Harvesting implicit group attitudes and beliefs from a demonstration website. _Group Dynamics, 6,_ 101 – 115.\r\n"
+          ]
+        ],
+        [
+          634,
+          1,
+          [
+            "– O'Connor, B. P. & Rigby, H., 1996. Perceptions of baby talk, frequency of receiving baby talk, and self – esteem among community and nursing home residents. _Psychology and Aging, 11,_ 147 – 154.\r\n"
+          ]
+        ],
+        [
+          636,
+          1,
+          [
+            "– Page, S., 1997. Accommodating the elderly: Words and actions in the community. _Journal of Housing for the Elderly, 12,_ 55 – 61.\r\n"
+          ]
+        ],
+        [
+          638,
+          1,
+          [
+            "– Pasupathi, M. Carstensen, L. L. & Tsai, J. L., 1995. Ageism in interpersonal settings. Trong B. Lott & D. Maluso – Biên tập, _The social psychology of interpersonal discrimination_ – tr. 160 – 182. Guilford Press.\r\n"
+          ]
+        ],
+        [
+          640,
+          1,
+          [
+            "– Perdue, C. W. & Gurtman, M. B., 1990. Evidence for the automaticity of ageism. _Journal of Experimental Social Psychology, 26,_ 199 – 216.\r\n"
+          ]
+        ],
+        [
+          642,
+          1,
+          [
+            "– Perlmutter, M., 1988. Cognitive potential throughout life. Trong J. Birren & V. Bengtson – Biên tập, _Emergent theories of aging_ – tr. 247 – 268. Springer.\r\n"
+          ]
+        ],
+        [
+          644,
+          1,
+          [
+            "– Pinquart, M., 2002. Good news about the effects of bad old – age stereotypes. _Experimental Aging Research, 28,_ 317 – 336.\r\n"
+          ]
+        ],
+        [
+          646,
+          1,
+          [
+            "– Ripich, D. N., 1994. Functional communication with AD patients: A caregiver training program. _Alzheimer's Disease and Related Disorders, 8,_ 95 – 109.\r\n"
+          ]
+        ],
+        [
+          648,
+          1,
+          [
+            "– Rosen, B. & Jerdee, T. H., 1976. The nature of job – related age stereotypes. _Journal of Applied Psychology, 61,_ 180 – 183.\r\n"
+          ]
+        ],
+        [
+          650,
+          1,
+          [
+            "– Ryan, E. B. Hamilton, J. M. & Kwong See, S., 1994. Patronizing the old: How do younger and older adults respond to baby talk in the nursing home? _International Journal of Aging and Human Development, 39,_ 21 – 32.\r\n"
+          ]
+        ],
+        [
+          652,
+          1,
+          [
+            "– Ryan, E. B. Hummert, M. L. & Boich, L. H., 1995. Communication predicaments of aging: Patronizing behavior toward older adults. _Journal of Language and Social Psychology, 14,_ 144 – 166.\r\n"
+          ]
+        ],
+        [
+          654,
+          1,
+          [
+            "– Ryff, C. D., 1989. In the eye of the beholder: Views of psychological well – being among middle – aged and older adults. _Psychology and Aging, 4,_ 195 – 210.\r\n"
+          ]
+        ],
+        [
+          656,
+          1,
+          [
+            "– Salthouse, T. A. Hambrick, D. Z. & McGuthry, K. E., 1998. Shared age – related influences on cognitive and noncognitive variables. _Psychology and Aging, 13,_ 486 – 500.\r\n"
+          ]
+        ],
+        [
+          658,
+          1,
+          [
+            "– Seccombe, K. & Ishii Kuntz, M., 1991. Perceptions of problems associated with aging: Comparisons among four older age cohorts. _Gerontologist, 31,_ 527 – 533.\r\n"
+          ]
+        ],
+        [
+          660,
+          1,
+          [
+            "– Small, J. A. Kemper, S. & Lyons, K., 1997. Sentence comprehension in Alzheimer's disease: Effects of grammatical complexity, speech rate, and repetition. _Psychology and Aging, 12,_ 1 – 11.\r\n"
+          ]
+        ],
+        [
+          662,
+          1,
+          [
+            "– Sontag, S., 1979. The double standard of aging. Trong J. Williams – Biên tập, _Psychology of women_ – tr. 462 – 478. Academic Press.\r\n"
+          ]
+        ],
+        [
+          664,
+          1,
+          [
+            "– Steele, C. M., 1997. A threat in the air: How stereotypes shape intellectual identity and performance. _American Psychologist, 52,_ 613 – 629.\r\n"
+          ]
+        ],
+        [
+          666,
+          1,
+          [
+            "– Steele, C. M. Spencer, S. & Aronson, J., 2002. Contending with group image: The psychology of stereotype and social identity threat. Trong M. P. Zanna – Biên tập, _Advances in experimental social psychology_ – Tập 34, tr. 379 – 440. Academic Press.\r\n"
+          ]
+        ],
+        [
+          668,
+          1,
+          [
+            "– Stein, R. Blanchard – Fields, F. & Herzog, C., 2002. The effects of age – stereotype priming on the memory performance of older adults. _Experimental Aging Research, 28,_ 169 – 181.\r\n"
+          ]
+        ],
+        [
+          670,
+          1,
+          [
+            "– Suls, J. & Mullen, B., 1982. From the cradle to the grave: Comparison and self – evaluation across the life span. Trong J. Suls – Biên tập, _Psychological perspectives on the self_ – Tập 1, tr. 97 – 128. Lawrence Erlbaum.\r\n"
+          ]
+        ],
+        [
+          672,
+          1,
+          [
+            "– Whitbourne, S. K. & Sneed, J. R., 2002. The paradox of well – being, identity processes, and stereotype threat: Ageism and its potential relationships to the self in later life. Trong T. Nelson – Biên tập, _Ageism: Stereotypes and prejudice against older persons_ – tr. 247 – 273. MIT Press.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:41:54.472688+07:00"
+    },
+    "nghe-thuat-mo-ho.md": {
+      "before": "860bba2aa185b5176787ca1bf56a977189dc2ad1544f229e9240af675856ef39",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: doi song rieng, so thich ca nhan.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Nghệ thuật của sự mơ hồ trong tình yêu",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · sự mơ hồ trong tình yêu = 0 – 10 · 20261231-213647.csv · Nghệ thuật của sự mơ hồ trong tình yêu",
+        "Bổ sung tags: doi song rieng, so thich ca nhan."
+      ],
+      "sources": [
+        "https://www.gutenberg.org/files/1342/1342-h/1342-h.htm",
+        "https://www.gutenberg.org/files/1260/1260-h/1260-h.htm",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "4ad38f1fe52cc72fc3ccaa207c67185cda856fe0e2cfb46ea26b2d2f13c2f7a9",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Điều gì khiến ta say mê một người có thế giới riêng? Từ Elizabeth Bennet đến những giờ học đàn, nghĩ về khoảng cách giữa sống cho mình và cố tình làm ai đó chờ.\r\n"
+          ]
+        ],
+        [
+          12,
+          0,
+          [
+            "  - doi song rieng\r\n",
+            "  - so thich ca nhan\r\n"
+          ]
+        ],
+        [
+          15,
+          1,
+          [
+            "_Có một sức quyến rũ rất riêng ở người đang mải mê làm một việc đến quên cả bạn. Bạn nhìn những ngón tay họ dò lại một đoạn đàn, thấy họ nhíu mày rồi mỉm cười. Bỗng bạn muốn biết họ vừa nghe ra điều gì._\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "Sự mơ hồ tôi muốn nói đến nằm trong khoảnh khắc ấy. Mình ở đủ gần để thấy người kia vui, nhưng vẫn còn cả một quãng đời phải hỏi họ mới biết vì sao mấy nốt nhạc này lại quan trọng đến thế.\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "## Khi cả ngày chỉ còn một cuộc hẹn\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Một buổi hẹn vào tối thứ bảy có thể làm ta vui từ thứ hai. Nhưng nếu từ sáng thứ bảy ta đã không dám đi đâu vì sợ người kia bất chợt đổi giờ, đến chiều niềm vui ban đầu rất dễ biến thành sốt ruột.\r\n"
+          ]
+        ],
+        [
+          23,
+          43,
+          [
+            "Rồi cuộc hẹn bị hủy. Điều làm ta buồn có thể còn là cuốn sách đã không mở, chuyến đi đã từ chối và một ngày nghỉ mình để trống đến tận tối.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "### Elizabeth Bennet đi bộ đến Netherfield\r\n"
+          ]
+        ],
+        [
+          71,
+          11,
+          [
+            "Trong _Kiêu hãnh và định kiến_ của Jane Austen, Elizabeth đi bộ qua những con đường lầy để thăm chị Jane đang ốm. Gấu váy lấm bùn khiến những người có mặt ở Netherfield bàn tán. Với Elizabeth, có một việc quan trọng hơn chuyện mình trông thế nào khi tới nơi.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "Đọc cảnh ấy như một bí quyết gây ấn tượng với Darcy sẽ làm mất điều đáng yêu nhất của nó. Elizabeth lên đường vì lo cho chị. Nếu Darcy không có ở đó, ta vẫn có thể hình dung cô đi hết quãng đường ấy.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "## Sức hút của một đời sống riêng\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Người chơi đàn lâu năm có thể nghe một khoảng ngừng rất nhỏ trong bản thu quen và kể vì sao hôm nay họ thích nó hơn lần trước. Người làm vườn nhìn thấy một mầm cây mà khách đến chơi có thể bước qua. Ta được mời vào một thế giới có những dấu hiệu riêng.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "### Những lớp thời gian trong câu chuyện\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Một người nói mình thích trồng húng quế. Mãi sau bạn mới biết ban đầu họ chỉ giâm một cành mang về từ căn bếp của bà. Rồi bạn biết những lần họ chuyển nhà, cái chậu nhỏ ấy đã đi cùng. Chẳng có bí mật nào được tính toán ở đây. Chỉ là một câu chuyện cần nhiều dịp mới kể hết.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Trong _Jane Eyre_ của Charlotte Brontë, Jane yêu Rochester nhưng có những điều cô không chịu đánh đổi để ở lại. Đời sống riêng còn gồm cả những điều một người cho là đúng và sẵn lòng bảo vệ khi chính người họ yêu muốn họ làm khác.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "## Vắng mặt và cố tình để người khác chờ\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Một người báo trước rằng tối nay mình đi tập đàn và sẽ gọi sau khi về. Người khác đọc tin nhắn rồi cố ý đợi thật lâu mới trả lời vì muốn biết bên kia có sốt ruột không. Màn hình trong cả 2 trường hợp đều im. Cảm giác của người đợi lại có thể khác hẳn.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "### Ta không cần biết hết để có thể yên tâm\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Bạn không nhất thiết phải biết từng phút trong buổi tập. Nhưng nếu cả 2 đã hẹn đi ăn, bạn có lý do để muốn biết người kia có đến không. Giữ một phần đời sống cho riêng mình khác với để người khác phải đoán một việc liên quan đến thời gian của họ.\r\n"
+          ]
+        ],
+        [
+          105,
+          89,
+          [
+            "Một lời hẹn rõ ràng đôi khi còn làm cho khoảng riêng rộng hơn. Khi biết tối nay không cần canh điện thoại, người ở nhà có thể ra ngoài gặp bạn, đọc tiếp cuốn sách hoặc đi ngủ sớm.\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "## Một chỗ để trở về khi ở một mình\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "Có người bước vào xưởng gốm sau giờ làm chỉ vì thích cảm giác đất còn ẩm dưới tay. Trong mấy tiếng ấy, họ không cần kể cho ai mình đang ổn hay không. Nếu miệng bát nghiêng, họ nhìn thấy ngay phía nào bàn tay vừa tì mạnh quá.\r\n"
+          ]
+        ],
+        [
+          201,
+          23,
+          [
+            "Nhà tâm lý học Mihaly Csikszentmihalyi dùng khái niệm dòng chảy để mô tả lúc ta chú tâm vào một hoạt động đến mức ít để ý thời gian. Người từng mải sửa một câu văn hoặc tập một ô nhịp có lẽ nhận ra phần nào cảm giác ấy.\r\n"
+          ]
+        ],
+        [
+          227,
+          1,
+          [
+            "### Một buổi tối không có gì để khoe\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Có hôm chiếc bát sụp xuống trước khi thành hình. Người thợ đem đất cất lại, rửa tay và về nhà. Nếu phải chụp một bức ảnh thật đẹp để chứng minh buổi tối có ích, có lẽ họ sẽ thất vọng.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Nhưng họ vẫn nhớ lúc đất bắt đầu chao đi. Tuần sau, ngồi xuống bàn xoay, họ đã biết mình muốn thử lại từ đâu.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "## Nếu sở thích chẳng đem lại lợi ích gì thì sao?\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Một sở thích có thể thành nghề. Cũng có thể sau nhiều năm, bạn vẫn chỉ đủ sức đàn một bài cho mấy người bạn nghe sau bữa tối. Đặt câu hỏi bao giờ việc này kiếm ra tiền đôi khi làm ta bỏ mất lý do đầu tiên mình đến với nó.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "### Người được gặp khi cùng làm một việc\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Ở một lớp vẽ, tuần nào cũng có người ngồi cùng bạn dưới một ngọn đèn. Qua mấy lần mượn màu, bạn biết họ thích vẽ những căn nhà sắp bị phá. Rồi một hôm họ rủ bạn ghé con ngõ ấy trước khi căn nhà cuối cùng biến mất.\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "Mối quan hệ mới không cần phải dẫn đến chuyện yêu đương. Nó chỉ nhắc ta rằng bên ngoài mối tình đang làm mình bận lòng, vẫn còn những người mong gặp mình vì một việc rất cụ thể.\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "## Những việc từng thích trước khi gặp nhau\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Thử nhớ lại một việc mình thường làm trước khi có thói quen cầm điện thoại lên mỗi lúc rảnh. Có thể bạn từng chép những câu văn hay vào cuối vở. Có thể ngày nào đi qua một hiệu đàn bạn cũng dừng lại nhìn.\r\n"
+          ]
+        ],
+        [
+          247,
+          83,
+          [
+            "Không nhất thiết phải đăng ký một khóa học dài. Tìm lại cuốn sổ ấy, đọc vài trang xem bây giờ mình còn thích câu nào. Nếu không còn thích, thử viết xuống điều khiến mình đổi ý.\r\n"
+          ]
+        ],
+        [
+          333,
+          1,
+          [
+            "### Một từ chưa dễ dịch\r\n"
+          ]
+        ],
+        [
+          335,
+          1,
+          [
+            "Tiếng Đức có từ _Weltschmerz_ gợi nỗi buồn trước khoảng cách giữa thế giới người ta mong muốn và đời sống thực. Có người thích học ngoại ngữ vì những lần bắt gặp một từ như vậy. Điều mình từng mất cả đoạn dài để tả, hóa ra có thể gọi tên rất ngắn.\r\n"
+          ]
+        ],
+        [
+          337,
+          1,
+          [
+            "Tối gặp lại, bạn có thể kể về từ ấy. Cũng có thể hai người bận nói một chuyện khác và đến vài tháng sau nó mới trở lại, đúng lúc người kia đang tìm lời cho một nỗi buồn.\r\n"
+          ]
+        ],
+        [
+          339,
+          1,
+          [
+            "## Cuộc hẹn tiếp theo\r\n"
+          ]
+        ],
+        [
+          341,
+          1,
+          [
+            "Rồi sẽ có hôm người tập đàn gọi bạn vào nghe. Đoạn nhạc chỉ dài vài giây. Họ đàn lại, hỏi bạn có nghe thấy chỗ vừa đổi không. Bạn kéo ghế đến gần hơn.\r\n"
+          ]
+        ],
+        [
+          343,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          345,
+          1,
+          [
+            "– [Im lặng trong tình yêu có phải là xa xỉ?](https://nhavan.vn/bai-viet/im-lang-dung-nguoi)\r\n"
+          ]
+        ],
+        [
+          347,
+          37,
+          [
+            "– [Gu thẩm mỹ cá nhân trong thời đại thuật toán](https://nhavan.vn/bai-viet/nghe-thuat-so-thich)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:41:54.472688+07:00"
+    },
+    "nha-hat-descartes.md": {
+      "before": "849aec1b9c3c50f2a724ddbf01d2f54cbc18a9bf05dc85e38b047cedcbd797bb",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: daniel dennett.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Nhà hát Descartes và người xem trong đầu",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · nhà hát descartes = Không thấy hàng trên màn hình · 20261231-213647.csv · Nhà hát Descartes và người xem trong đầu",
+        "  W L163: kiểm tra thuật ngữ có thông dụng: MIT",
+        "  W L219: Kiểm tra chữ đầu câu và tên riêng",
+        "  W L223: Kiểm tra chữ đầu câu và tên riêng",
+        "  W L223: kiểm tra thuật ngữ có thông dụng: IV",
+        "  W L223: kiểm tra thuật ngữ có thông dụng: TCN",
+        "  W L225: Kiểm tra chữ đầu câu và tên riêng",
+        "  W L225: kiểm tra thuật ngữ có thông dụng: SCN",
+        "Bổ sung tags: daniel dennett."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/consciousness/",
+        "https://plato.stanford.edu/entries/dualism/",
+        "https://plato.stanford.edu/entries/freewill/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "446f68af02c1c52e82288663bc6e42dcb88c60b64cd514a17bf70858d57fc38f",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Nhà hát Descartes và người xem trong đầu\r\n",
+            "description: Khi bạn nhìn một cảnh vật, có ai trong đầu đang xem lại hình ảnh ấy? Từ ẩn dụ nhà hát của Daniel Dennett, tìm hiểu ý thức, cảm giác về cái tôi và tự do ý chí.\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - daniel dennett\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Khi đọc câu này, có thể bạn nghe một giọng nói trong đầu. Nếu giọng ấy là của bạn thì ai đang ngồi nghe?_\r\n"
+          ]
+        ],
+        [
+          20,
+          11,
+          [
+            "Daniel Dennett gọi một cách hình dung quen thuộc về ý thức là nhà hát Descartes. Dường như mắt và tai chuyển tin về một sân khấu trong não, rồi một khán giả bên trong xem tất cả. Nhưng nếu phải có khán giả ấy mới giải thích được vì sao ta thấy, ai sẽ giải thích việc khán giả nhìn thấy sân khấu?\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Câu hỏi ấy không làm giọng đọc trong đầu biến mất. Nó chỉ cho thấy ta đã dùng thêm một người nghe để giải thích việc nghe, trong khi khả năng nghe của người thứ hai cũng bí ẩn như của người đầu tiên.\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "## Nhà hát Descartes là gì?\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Trong _Consciousness Explained_ xuất bản năm 1991, Dennett phê bình ý tưởng rằng phải có một nơi đặc biệt trong não, nơi những gì đã được xử lý ở nhiều vùng khác nhau cùng xuất hiện để trở thành kinh nghiệm có ý thức.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Tên gọi dễ gây hiểu lầm. René Descartes phân biệt tâm trí với vật thể có quảng tính và từng dành một vai trò đặc biệt cho tuyến tùng trong quan hệ giữa tâm trí và cơ thể. Còn hình ảnh nhà hát là cách Dennett mô tả mục tiêu phê bình của mình, không phải tên một mô hình do Descartes đặt ra.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "### Bỏ linh hồn vẫn có thể giữ nguyên sân khấu\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Một người có thể tin mọi hoạt động tâm trí đều có cơ sở vật chất nhưng vẫn đi tìm một điểm trong não nơi bức tranh cuối cùng được trình lên. Theo Dennett, thay khán giả bằng một bộ phận não mà vẫn để bộ phận ấy làm mọi việc của người xem chưa giải quyết được khó khăn.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "## Vì sao ta dễ hình dung một người xem bên trong?\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Tôi nhìn thấy một chiếc xe đi qua, nghe tiếng còi và giật mình lùi lại. Trong lời kể chỉ có một chữ tôi. Vậy nên ta dễ hình dung có một nơi nhận cả hình ảnh, âm thanh lẫn mệnh lệnh vận động, giống như bàn làm việc của một người điều phối.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "### Lời kể có thứ tự, quá trình xử lý có thể chồng lên nhau\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Để kể lại sự việc, ta phải đặt câu này trước câu kia. Nhưng việc phân biệt hướng chuyển động, nhận ra tiếng còi và chuẩn bị bước lùi có thể diễn ra trong những khoảng thời gian giao nhau. Trật tự của câu chuyện kể sau đó không tự cho ta sơ đồ của hoạt động thần kinh.\r\n"
+          ]
+        ],
+        [
+          54,
+          67,
+          [
+            "Gilbert Ryle từng phê bình hình ảnh bóng ma trong cỗ máy. Nếu sau khi được dẫn đi xem thư viện, lớp học và phòng thí nghiệm của một trường đại học, vị khách còn hỏi tòa nhà nào mới là trường đại học, ông đã chờ gặp toàn thể tổ chức dưới dạng thêm một tòa nhà.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "Phép so sánh của Ryle không chứng minh rằng ta đã hiểu hết ý thức. Nó nhắc người hỏi kiểm tra xem mình có đang đi tìm thêm một bộ phận để làm lại công việc mà quan hệ giữa nhiều bộ phận đã đảm nhiệm hay không.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "### Nhiều bản thảo của cùng một sự việc\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Trong mô hình nhiều bản thảo của Dennett, thông tin được xử lý và sửa đổi ở nhiều nơi. Một số nội dung ảnh hưởng đến việc ta nói, nhớ hay hành động. Không cần giả định mọi nội dung phải chờ đến lượt xuất hiện trên cùng một màn hình mới có ảnh hưởng.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Hãy nghĩ đến một câu chuyện được nhiều người cùng biên tập. Một bản có thể đã được dùng để sửa tiêu đề trong khi một bản khác đang được đối chiếu số liệu. Hình ảnh này chỉ giúp hình dung sự chồng lấn. Não không có một tòa soạn thu nhỏ với người duyệt bản cuối.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "## Từ hoạt động của não đến trải nghiệm chủ quan\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Nếu giải thích được bằng cách nào ta phân biệt 2 màu, gọi tên màu và nhớ lại vật vừa thấy, ta đã giải thích xong cảm giác nhìn màu đỏ chưa? David Chalmers dùng câu hỏi kiểu này để phân biệt những vấn đề về chức năng với vấn đề khó của ý thức.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "### Chữ dễ có nghĩa gì?\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Gọi một vấn đề là dễ theo cách phân loại này không có nghĩa nhà khoa học có thể giải nó trong vài ngày. Việc mô tả một hệ thống nhận diện lời nói giữa căn phòng đông người đã hết sức phức tạp. Điểm chính là ta biết loại khả năng nào cần được giải thích và có thể thiết kế phép thử xem hệ thống có làm được việc ấy không.\r\n"
+          ]
+        ],
+        [
+          140,
+          51,
+          [
+            "Với trải nghiệm chủ quan, Chalmers còn muốn biết tại sao một quá trình vật lý như vậy lại đi cùng cảm giác đối với người trải qua nó. Dennett không chấp nhận mọi giả định đứng sau cách đặt vấn đề ấy. Bác bỏ một khán giả bên trong chưa kết thúc cuộc bất đồng.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "### Các mô hình đang giải thích cùng một điều không?\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Lý thuyết không gian làm việc toàn cục chú ý đến lúc một thông tin trở nên sẵn dùng cho nhiều hoạt động như suy luận, ghi nhớ và báo cáo. Lý thuyết thông tin tích hợp lại bắt đầu từ những đặc điểm được cho là có trong trải nghiệm và hỏi cấu trúc nhân quả nào có thể tương ứng với chúng.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Chữ toàn cục dễ gợi lại sân khấu. Tuy nhiên, một nội dung được nhiều hệ thống sử dụng khác với một nội dung được chiếu cho một người xem duy nhất. Muốn đánh giá một mô hình, cần xem nó dự đoán điều gì khi người tham gia có thể nhận ra kích thích nhưng không được yêu cầu báo lại ngay.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Trong y học, một bệnh nhân không đáp lời có thể gặp khó khăn ở khâu nghe, hiểu hoặc vận động. Không quan sát được lời trả lời chưa đủ để khẳng định không có trải nghiệm. Cũng không nên từ một tín hiệu não đơn lẻ suy ra chính xác người bệnh đang cảm thấy gì.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "## Ai chịu trách nhiệm khi tôi lựa chọn?\r\n"
+          ]
+        ],
+        [
+          204,
+          33,
+          [
+            "Nếu không có người điều khiển ngồi tách khỏi các quá trình trong não, phải chăng khi tôi hứa rồi thất hứa, chẳng có ai chịu trách nhiệm? Cách hỏi này đã giả định chỉ người điều khiển tưởng tượng kia mới có thể là tác giả của một hành động.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Người bạn đợi tôi ở ga không cần biết có trung tâm chỉ huy nào trong đầu tôi. Họ muốn biết tôi có nhớ giờ hẹn, có thể gọi báo trễ và đã làm gì khi nhận ra mình không tới kịp. Đó đều là những khả năng có thể hỏi về chính người đã hứa.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "### Một quyết định có lịch sử\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Tôi có thể đổi ý khi biết chuyến tàu đến sớm. Khả năng nhận thông tin mới, cân nhắc và điều chỉnh kế hoạch là điều người theo thuyết tương hợp chú ý khi nói đến tự do. Người phản đối còn đòi hỏi phải có khả năng chọn khác trong cùng điều kiện quá khứ.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Việc một quyết định dựa vào nhiều quá trình không tự nó giải quyết tranh luận ấy. Câu hỏi não tổ chức thông tin thế nào khác với câu hỏi cần những điều kiện gì để quy trách nhiệm cho một người.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "## Sống thế nào khi không có sẵn một vai diễn?\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Người không còn hình dung một cái tôi bất biến đôi khi lo rằng mọi lựa chọn đều mất ý nghĩa. Nhưng chính khi chưa có một vai diễn viết sẵn, ta mới phải trả lời mình định sống ra sao.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "### Sartre và điều ta làm với hoàn cảnh\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "Trong triết học hiện sinh của Jean Paul Sartre, con người luôn thấy mình ở giữa những điều đã có trước lựa chọn. Ta không chọn được nơi mình sinh ra. Điều khó là nhận ra cả phần hoàn cảnh giới hạn mình lẫn phần mình đang tiếp tục bằng những quyết định hôm nay.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Một người có thể nói công việc buộc mình phải cư xử như thế. Có lúc đó là nhận xét đúng về một sức ép có thật. Có lúc câu nói giúp họ khỏi nhìn vào một lựa chọn tuy tốn kém nhưng vẫn còn mở.\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "### Camus và công việc lặp lại\r\n"
+          ]
+        ],
+        [
+          260,
+          101,
+          [
+            "Trong _Huyền thoại Sisyphus,_ Albert Camus trở lại với người phải đẩy tảng đá lên dốc rồi nhìn nó lăn xuống. Ông đặc biệt chú ý đến quãng đường Sisyphus đi xuống để bắt đầu lại. Đó là lúc nhân vật biết rõ điều đang chờ mình.\r\n"
+          ]
+        ],
+        [
+          364,
+          1,
+          [
+            "Viktor Frankl đặt trọng tâm vào ý nghĩa mà một người có thể tìm thấy trong hoàn cảnh cụ thể. Một cuộc hẹn ngày mai với người đang cần mình có thể đem lại một phương hướng mà câu trả lời chung cho toàn bộ đời sống chưa chắc đem lại được.\r\n"
+          ]
+        ],
+        [
+          366,
+          1,
+          [
+            "Những cách đọc này thuộc về câu hỏi nên sống thế nào. Không thể dùng hình ảnh Sisyphus làm bằng chứng cho một mô hình hoạt động của não, cũng như không thể đọc trên bản chụp não điều một người nên dành đời mình để làm.\r\n"
+          ]
+        ],
+        [
+          368,
+          1,
+          [
+            "## Vô ngã và câu hỏi về người đang trải nghiệm\r\n"
+          ]
+        ],
+        [
+          370,
+          1,
+          [
+            "Trong nhiều cách trình bày Phật giáo, quán vô ngã là xem xét thân thể, cảm thọ, tri giác và những hoạt động tâm trí mà ta quen nhận là mình. Cái nào trong số ấy tồn tại độc lập, không thay đổi và hoàn toàn làm theo ý muốn của ta?\r\n"
+          ]
+        ],
+        [
+          372,
+          1,
+          [
+            "So sánh với Dennett có một điểm gợi mở. Cả 2 đều khiến người đọc xét lại thói quen đặt sau dòng kinh nghiệm một chủ thể tách biệt. Nhưng mục đích tu tập nhằm hiểu và giảm khổ khác với việc xây dựng một mô hình giải thích báo cáo của người tham gia thí nghiệm.\r\n"
+          ]
+        ],
+        [
+          374,
+          1,
+          [
+            "### Không bất biến vẫn có thể nối tiếp\r\n"
+          ]
+        ],
+        [
+          376,
+          1,
+          [
+            "Người đã hứa hôm qua và người ra ga hôm nay không có từng ý nghĩ giống hệt nhau. Ký ức về lời hẹn, những việc đã chuẩn bị và sự trông đợi của người bạn nối 2 thời điểm lại. Muốn nói đến sự tiếp nối ấy, không nhất thiết phải tìm một vật nhỏ trong đầu còn nguyên từ hôm qua.\r\n"
+          ]
+        ],
+        [
+          378,
+          1,
+          [
+            "Trong truyền thống khắc kỷ, lời nhắc phân biệt ấn tượng ban đầu với phán đoán ta dành cho nó cũng cho người đọc một cách quan sát. Thấy tin nhắn trễ và nghĩ người kia coi thường mình là 2 bước, dù chúng thường xảy ra rất gần nhau.\r\n"
+          ]
+        ],
+        [
+          380,
+          1,
+          [
+            "## Trở lại với những việc thường ngày\r\n"
+          ]
+        ],
+        [
+          382,
+          89,
+          [
+            "Có thể thử đọc lại một đoạn văn trong lúc ngoài đường có tiếng xe. Có lúc mắt vẫn đi đến cuối dòng mà ta không biết câu vừa rồi nói gì. Đọc lần nữa, tiếng xe còn đó nhưng lần này ta theo được ý tác giả.\r\n"
+          ]
+        ],
+        [
+          474,
+          1,
+          [
+            "### Mình vừa nhận ra điều gì?\r\n"
+          ]
+        ],
+        [
+          476,
+          1,
+          [
+            "Khi kể lại, ta thường nói mình vừa kéo sự chú ý trở về. Cách nói ấy rất tiện. Chỉ khi dùng nó để giải thích cơ chế chú ý, ta mới cần hỏi cụ thể hơn. Chi tiết nào làm ta nhận ra mình đã bỏ lỡ câu trước? Vì sao mắt quay lại đúng chỗ ấy?\r\n"
+          ]
+        ],
+        [
+          478,
+          1,
+          [
+            "Một cuộc trò chuyện cũng có những lúc như vậy. Tiếng người đối diện vẫn lọt vào tai, ta vẫn gật đầu, nhưng trong đầu lại đang soạn sẵn lời phản bác. Một câu hỏi ngoài dự kiến làm ta nhận ra mình đã thôi lắng nghe từ lâu.\r\n"
+          ]
+        ],
+        [
+          480,
+          33,
+          [
+            "Thay vì giả vờ hiểu, ta có thể nói mình vừa bỏ mất một đoạn và xin người kia nhắc lại. Điều có ích ở đây là phát hiện được sự gián đoạn đủ sớm để thay đổi việc mình đang làm.\r\n"
+          ]
+        ],
+        [
+          516,
+          1,
+          [
+            "## Khi đọc đến dòng cuối\r\n"
+          ]
+        ],
+        [
+          518,
+          1,
+          [
+            "Giọng đọc trong đầu có thể đã đổi tốc độ nhiều lần từ đầu bài đến đây. Có đoạn bạn bỏ qua, có chữ khiến bạn quay lại, có lúc bạn quên hẳn giọng đọc vì đang nghĩ tới một lần lỡ hẹn của mình.\r\n"
+          ]
+        ],
+        [
+          520,
+          8,
+          [
+            "Ẩn dụ nhà hát khiến ta muốn hỏi ai vừa xem tất cả những việc ấy. Một hướng khác là lần theo từng việc. Điều gì được nhận ra, điều gì được nhớ, điều gì khiến mắt quay lại dòng trước? Còn tại sao những quá trình ấy lại cho ta cảm giác đang là người đọc, đó vẫn là một câu hỏi mở.\r\n"
+          ]
+        ],
+        [
+          529,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          531,
+          1,
+          [
+            "– [Bằng chứng nào cho ý thức lượng tử?](https://nhavan.vn/bai-viet/giai-thich-y-thuc)\r\n"
+          ]
+        ],
+        [
+          533,
+          5,
+          [
+            "– [Thuyết tất định có bác bỏ ý chí tự do?](https://nhavan.vn/bai-viet/y-chi-co-dien)\r\n"
+          ]
+        ],
+        [
+          541,
+          1,
+          [
+            "– Descartes, R., 1641. _Meditationes de prima philosophia_ – Những suy niệm về triết học đệ nhất. Michel Soly.\r\n"
+          ]
+        ],
+        [
+          543,
+          1,
+          [
+            "– Ryle, G., 1949. _The concept of mind._ Hutchinson & Co.\r\n"
+          ]
+        ],
+        [
+          545,
+          1,
+          [
+            "– Dennett, D. C., 1991. _Consciousness explained._ Little, Brown and Company.\r\n"
+          ]
+        ],
+        [
+          547,
+          1,
+          [
+            "– Chalmers, D. J., 1995. Facing up to the problem of consciousness. _Journal of Consciousness Studies, 2,_ số 3, 200 – 219.\r\n"
+          ]
+        ],
+        [
+          549,
+          1,
+          [
+            "– Chalmers, D. J., 1996. _The conscious mind: In search of a fundamental theory._ Oxford University Press.\r\n"
+          ]
+        ],
+        [
+          551,
+          1,
+          [
+            "– Metzinger, T., 2003. _Being no one: The self – model theory of subjectivity._ MIT Press.\r\n"
+          ]
+        ],
+        [
+          553,
+          1,
+          [
+            "– Swinburne, R., 1986. _The evolution of the soul._ Oxford University Press.\r\n"
+          ]
+        ],
+        [
+          555,
+          1,
+          [
+            "– Baars, B. J., 1988. _A cognitive theory of consciousness._ Cambridge University Press.\r\n"
+          ]
+        ],
+        [
+          557,
+          1,
+          [
+            "– Dehaene, S., 2014. _Consciousness and the brain: Deciphering how the brain codes our thoughts._ Viking.\r\n"
+          ]
+        ],
+        [
+          559,
+          1,
+          [
+            "– Friston, K., 2010. The free – energy principle: A unified brain theory? _Nature Reviews Neuroscience, 11,_ số 2, 127 – 138.\r\n"
+          ]
+        ],
+        [
+          561,
+          1,
+          [
+            "– Clark, A., 2016. _Surfing uncertainty: Prediction, action, and the embodied mind._ Oxford University Press.\r\n"
+          ]
+        ],
+        [
+          563,
+          1,
+          [
+            "– Tononi, G., 2004. An information integration theory of consciousness. _BMC Neuroscience, 5,_ 42.\r\n"
+          ]
+        ],
+        [
+          565,
+          1,
+          [
+            "– Tononi, G. & Koch, C., 2015. Consciousness: Here, there and everywhere? _Philosophical Transactions of the Royal Society B, 370_ – 1668.\r\n"
+          ]
+        ],
+        [
+          567,
+          1,
+          [
+            "– Harris, S., 2012. _Free will._ Free Press.\r\n"
+          ]
+        ],
+        [
+          569,
+          1,
+          [
+            "– Sperry, R. W., 1968. Hemisphere deconnection and unity in conscious awareness. _American Psychologist, 23,_ số 10, 723 – 733.\r\n"
+          ]
+        ],
+        [
+          571,
+          1,
+          [
+            "– Gazzaniga, M. S., 1967. The split brain in man. _Scientific American, 217,_ số 2, 24 – 29.\r\n"
+          ]
+        ],
+        [
+          573,
+          1,
+          [
+            "– Libet, B. Gleason, C. A. Wright, E. W. & Pearl, D. K., 1983. Time of conscious intention to act in relation to onset of cerebral activity – readiness – potential. _Brain, 106,_ số 3, 623 – 642.\r\n"
+          ]
+        ],
+        [
+          575,
+          1,
+          [
+            "– Harlow, J. M., 1868. Recovery from the passage of an iron bar through the head. _Publications of the Massachusetts Medical Society, 2,_ 327 – 347.\r\n"
+          ]
+        ],
+        [
+          577,
+          1,
+          [
+            "– Penfield, W. & Perot, P., 1963. The brain's record of auditory and visual experience. _Brain, 86,_ số 4, 595 – 696.\r\n"
+          ]
+        ],
+        [
+          579,
+          1,
+          [
+            "– Boyer, P., 2001. _Religion explained: The evolutionary origins of religious thought._ Basic Books.\r\n"
+          ]
+        ],
+        [
+          581,
+          1,
+          [
+            "– Becker, E., 1973. _The denial of death._ Free Press.\r\n"
+          ]
+        ],
+        [
+          583,
+          1,
+          [
+            "– Solomon, S. Greenberg, J. & Pyszczynski, T., 1991. A terror management theory of social behavior: The psychological functions of self – esteem and cultural worldviews. _Advances in Experimental Social Psychology, 24,_ 93 – 159.\r\n"
+          ]
+        ],
+        [
+          585,
+          1,
+          [
+            "– Gould, S. J. & Lewontin, R. C., 1979. The spandrels of San Marco and the Panglossian paradigm. _Proceedings of the Royal Society of London B, 205,_ số 1161, 581 – 598.\r\n"
+          ]
+        ],
+        [
+          587,
+          1,
+          [
+            "– Sartre, J. – P., 1946. _L'existentialisme est un humanisme_ – Chủ nghĩa hiện sinh là một chủ nghĩa nhân văn. Nagel.\r\n"
+          ]
+        ],
+        [
+          589,
+          1,
+          [
+            "– Camus, A., 1942. _Le mythe de Sisyphe_ – Huyền thoại Sisyphus. Gallimard.\r\n"
+          ]
+        ],
+        [
+          591,
+          1,
+          [
+            "– De Beauvoir, S., 1947. _Pour une morale de l'ambiguïté_ – Đạo đức của sự mơ hồ. Gallimard.\r\n"
+          ]
+        ],
+        [
+          593,
+          1,
+          [
+            "– Heidegger, M., 1927. _Sein und Zeit_ – Hữu thể và thời gian. Max Niemeyer Verlag.\r\n"
+          ]
+        ],
+        [
+          595,
+          1,
+          [
+            "– Nietzsche, F., 1882. _Die fröhliche Wissenschaft_ – Tri thức vui. E. W. Fritzsch.\r\n"
+          ]
+        ],
+        [
+          597,
+          1,
+          [
+            "– Nietzsche, F., 1908. _Ecce homo._ Insel – Verlag.\r\n"
+          ]
+        ],
+        [
+          599,
+          1,
+          [
+            "– Frankl, V. E., 1946. _Ein Psycholog erlebt das Konzentrationslager_ – Đi tìm lẽ sống. Österreichische Dokumente.\r\n"
+          ]
+        ],
+        [
+          601,
+          1,
+          [
+            "– Paul, L. A., 2014. _Transformative experience._ Oxford University Press.\r\n"
+          ]
+        ],
+        [
+          603,
+          1,
+          [
+            "– Yalom, I. D., 1980. _Existential psychotherapy._ Basic Books.\r\n"
+          ]
+        ],
+        [
+          605,
+          1,
+          [
+            "– Rahula, W., 1959. _What the Buddha taught._ Gordon Fraser.\r\n"
+          ]
+        ],
+        [
+          607,
+          1,
+          [
+            "– Nāgārjuna. – khoảng thế kỷ II. _Mūlamadhyamakakārikā_ – Trung quán luận tụng.\r\n"
+          ]
+        ],
+        [
+          609,
+          1,
+          [
+            "– Marcus Aurelius. – 170 – 180. _Tà eis heauton_ – Suy tưởng.\r\n"
+          ]
+        ],
+        [
+          611,
+          1,
+          [
+            "– Lão Tử. – khoảng thế kỷ VI – IV TCN. _Đạo Đức Kinh._\r\n"
+          ]
+        ],
+        [
+          613,
+          1,
+          [
+            "– Epictetus. – khoảng 125 SCN. _Enchiridion_ – Cẩm nang sống.\r\n"
+          ]
+        ],
+        [
+          615,
+          1,
+          [
+            "– Kabat – Zinn, J., 1990. _Full catastrophe living: Using the wisdom of your body and mind to face stress, pain, and illness._ Delacorte Press.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:41:54.472688+07:00"
+    },
+    "sau-luy-tre-lang.md": {
+      "before": "c7d7042d659e6ab2461699fd87fc6e3c0ac9e48385b4ea2894541a31f716133e",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: lich su hang hai, thuong cang hoi an.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Người Việt có chỉ sống sau lũy tre làng?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · lũy tre làng = 100 – 1 N · 20261231-213647.csv · Người Việt có chỉ sống sau lũy tre làng?",
+        "Bổ sung tags: lich su hang hai, thuong cang hoi an."
+      ],
+      "sources": [
+        "https://www.archives.go.jp/event/jp_vn45/english/ch02.html",
+        "https://vietnam.travel/places-to-go/central-vietnam/hoi-an",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "92f9237b53d11839edf38fc02619320c006d3e621ba7376d84c55334cda9da25",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Người Việt có chỉ sống sau lũy tre làng?\r\n",
+            "description: Từ thư Nguyễn Hoàng gửi sang Nhật đến câu chuyện người thợ làm đồng hồ trong Phủ biên tạp lục, lần theo những chuyến đi vượt khỏi lũy tre làng của người Việt.\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - lich su hang hai\r\n",
+            "  - thuong cang hoi an\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Một lá thư vượt biển, một chiếc thuyền gặp nạn và một người thợ biết sửa đồng hồ cho ta 3 cách nhìn ra ngoài lũy tre làng._\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Có người đi vì được giao việc, có người đi buôn, cũng có người bị gió đẩy đến nơi chưa từng định tới. Đọc dấu vết của họ trong sử liệu, cần phân biệt nơi một con thuyền xuất phát, người sở hữu nó và những người thực sự có mặt trên thuyền.\r\n"
+          ]
+        ],
+        [
+          22,
+          27,
+          [
+            "## Từ hình thuyền Đông Sơn đến những chuyến đi có ghi chép\r\n"
+          ]
+        ],
+        [
+          52,
+          25,
+          [
+            "Muốn nói về một hành trình cụ thể, cần tìm thêm dấu tích bến cảng, hàng hóa có thể truy nguồn hoặc ghi chép của người đã đi. Một món đồ tìm được ở rất xa nơi sản xuất có thể đã qua tay nhiều người. Người làm ra nó chưa chắc đi hết con đường của món hàng.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Với giai đoạn có thư từ ngoại giao và giấy phép buôn bán, câu hỏi có thể đặt hẹp hơn. Ai gửi thư cho ai, xin phép điều gì và nhờ ai chuyển lời? Những tư liệu về quan hệ với Nhật Bản đầu thế kỷ XVII cho phép ta hỏi như vậy.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "## Thư từ và tàu buôn giữa Nhật Bản với Đàng Trong\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Trong triển lãm tư liệu chung về lịch sử quan hệ Nhật Bản và Việt Nam, Cơ quan Lưu trữ Quốc gia Nhật Bản giới thiệu bản sao thư của Nguyễn Hoàng gửi sang Nhật. Các thư cho thấy việc đi biển còn cần những người có thể xác nhận thân phận thương nhân và duy trì quan hệ giữa 2 bên.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "### Tàu mang dấu son\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Giấy phép mang dấu son giúp phân biệt các đoàn buôn được công nhận với người đi biển không có giấy phép. Theo phần giới thiệu của triển lãm, trong tổng số 350 tàu được nêu cho thời kỳ buôn bán châu ấn, 130 tàu giao thương với Việt Nam.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Điều cần giữ đúng ở đây là chiều của chứng cứ. Số liệu kể về hoạt động của thuyền buôn có giấy phép từ phía Nhật. Không thể đổi nó thành số tàu do người Việt chỉ huy sang Nhật.\r\n"
+          ]
+        ],
+        [
+          92,
+          31,
+          [
+            "Ở Hội An, người đến bằng đường biển gặp cả một mạng lưới những người làm việc trên bờ. Hàng phải được tập kết, định giá, thông dịch và chuyển tiếp. Một cảng có thể nối với nhiều nơi mà không đòi hỏi mỗi thương nhân ở cảng phải tự mình vượt biển.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "### Một chuyến đi nhìn từ người gặp nạn\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Trong _Phiêu hải lục_ của Trương Hán Triết, người đảo Jeju, chuyến đi bắt đầu cuối năm 1770 đưa người kể vào cảnh trôi dạt. Bản kể về cuộc gặp thuyền buôn đầu năm 1771 nhắc đến cả người An Nam và người Minh Hương.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Đối với người gặp nạn, điều cấp bách là ai hiểu được lời mình và ai có thể quyết định cho lên thuyền. Chính những chi tiết về việc thông ngôn và thương lượng cho thấy một con thuyền có thể quy tụ những người khác nguồn gốc. Tên gọi chung của thuyền chưa đủ để định danh từng người trong đoàn.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "## Chuyện người thợ Nguyễn Văn Tú\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Trong _Phủ biên tạp lục,_ Lê Quý Đôn nhắc đến Nguyễn Văn Tú, người xã Đại Hào, huyện Đăng Xương. Theo lời sách, ông học nghề từ nhỏ, sau 2 năm đã biết làm đồng hồ và kính thiên lý.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "### Học được nghề và biết sửa đồ\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Ghi chép về việc học nghề có nhắc đến Hà Lan. Để dựng lại chính xác lộ trình của Nguyễn Văn Tú, còn phải đối chiếu cách gọi địa danh, người dạy và những nơi ông từng đến. Từ một đoạn thuật ngắn, ta không nên tự điền thêm tên cảng hay những chặng vượt biển.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Phần kể về chiếc đồng hồ cho ta một đầu mối khác. Khi máy gặp trục trặc, người thợ phải biết bộ phận nào làm việc gì, tháo ra sao và sau khi lắp lại thì kiểm tra bằng cách nào. Theo sách, người ta đem giờ đồng hồ so với bóng mặt trời.\r\n"
+          ]
+        ],
+        [
+          142,
+          47,
+          [
+            "Một chiếc đồng hồ nhập về có thể làm người xem ngạc nhiên. Còn việc sửa được nó cho thấy tại chỗ đã có người biết vận dụng một kỹ năng. Đó là 2 mức độ tiếp nhận kỹ thuật khác nhau.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "### Điều còn thiếu trong tiểu sử người thợ\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Nguyễn Văn Tú có truyền nghề cho ai, lấy vật liệu từ đâu và những chiếc đồng hồ ấy được dùng ở những nơi nào? Câu chuyện còn lại đủ để đặt các câu hỏi này, chưa đủ để kết luận cả một nghề đã phổ biến trong dân chúng.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "## Lũy tre che khuất những ai?\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Lũy tre là một hình ảnh có sức gợi khi nói về quan hệ làng xóm và những ràng buộc của người ở lại. Dùng nó để mô tả mọi người Việt trong mọi thời kỳ, ta sẽ không còn thấy người chuyển thư, người phiên dịch, người theo thuyền và người mang một nghề mới về làng.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Cũng không cần biến vài chuyến đi có ghi chép thành bằng chứng ai cũng quen đi xa. Chỉ cần đọc kỹ từng dấu vết để biết trong câu chuyện ấy, ai đã đi, ai ở lại và thứ gì được chuyển từ người này sang người khác.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "– [Di sản Trung Hoa đã đổi thay ra sao ở Đông Á?](https://nhavan.vn/bai-viet/di-san-trung-hoa)\r\n"
+          ]
+        ],
+        [
+          206,
+          13,
+          [
+            "– [Tâm học Vương Dương Minh có cản khoa học?](https://nhavan.vn/bai-viet/kim-ham-khoa-hoc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:41:54.472688+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G24 – Biên tập bài 17 đến 20 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T21:41:54.472688+07:00"
+}

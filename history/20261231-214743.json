@@ -1,0 +1,61 @@
+{
+  "session_id": "20261231-214743",
+  "started": "2026-12-31T21:47:43.412441+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "cam-nang-seo.md": {
+      "before": "768b67b6d0097a51af80c6815ac7f92b1233b9719b64f51f785a82d07049f2f8",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm.",
+      "reason": "Tiêu đề đích đã thay đổi trong G24.",
+      "checks": [
+        "Khớp SHA, đổi 2 nhãn, giữ URL, 0 lỗi Markdown."
+      ],
+      "sources": [],
+      "after": "3bd02017976a0e6f1e1178eb18efc825572a2cba0a776f83921b00d69beef07e",
+      "delta": [
+        [
+          140,
+          1,
+          [
+            "– [Cẩm nang SEO cho website trên Google](https://nhavan.vn/bai-viet/toi-uu-seo)\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "– [Cách tối ưu nội dung cho Google AI Overviews](https://nhavan.vn/bai-viet/toi-uu-aio)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:47:49.362569+07:00"
+    },
+    "can-bang-cuoi-tuan.md": {
+      "before": "4b8452b81c88603f503c121d6c3f37a06391607c5fe8d9da8123ebe13e6e743e",
+      "state": "qa-required",
+      "summary": "Đồng bộ nhãn đọc thêm.",
+      "reason": "Tiêu đề đích đã thay đổi trong G24.",
+      "checks": [
+        "Khớp SHA, đổi 1 nhãn, giữ URL, 0 lỗi Markdown."
+      ],
+      "sources": [],
+      "after": "0128b30e6aa6387a3aded786346b15d8ffdde0b8ee651597289326dd368f8416",
+      "delta": [
+        [
+          82,
+          1,
+          [
+            "– [Vì sao xã hội cần học cách thất bại?](https://nhavan.vn/bai-viet/hoc-cach-that-bai)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:47:49.362569+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G24 – Đồng bộ 3 nhãn đọc thêm sau khi chốt 24 bài",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T21:47:49.362569+07:00"
+}

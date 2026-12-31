@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `d03e7ec1f601` · 2026-12-31T02:58:42+00:00 · 128 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `d8707bf14717` · 2026-12-31T14:48:05+00:00 · 175 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: QA hai vòng 20261231 – 095715 → Xem kết luận từng tệp trong history.txt
+Lần ghi cuối: G25 – Biên tập bài 1 đến 4 theo hàng đợi 20261231 → Hoàn tất biên tập và tự kiểm
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -12,9 +12,55 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đang làm, chờ duyệt và bị chặn
 
-– `van-20261231-095842` · Chờ duyệt · QA hai vòng 20261231 – 095715 → Xem kết luận từng tệp trong history.txt
+– `van-20261231-214805` · Đang làm · G25 – Biên tập bài 1 đến 4 theo hàng đợi 20261231 → Hoàn tất biên tập và tự kiểm
 
-– `van-20261231-061727` · Đang làm · G22 – Biên tập bài 8 đến 14 theo hàng đợi 20261231 → Hoàn tất biên tập và tự kiểm
+– `van-20261231-214743` · Chờ duyệt · G24 – Đồng bộ 3 nhãn đọc thêm sau khi chốt 24 bài → QA độc lập các tệp đã sửa
+
+– `van-20261231-214208` · Chờ duyệt · G24 – Biên tập bài 21 đến 24 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-213608` · Chờ duyệt · G24 – Biên tập bài 17 đến 20 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-213147` · Chờ duyệt · G24 – Biên tập bài 13 đến 16 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-212630` · Chờ duyệt · G24 – Biên tập bài 9 đến 12 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-212144` · Chờ duyệt · G24 – Biên tập bài 5 đến 8 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-211934` · Chờ duyệt · G24 – Biên tập bài 1 đến 4 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-211911` · Chờ duyệt · G23 – Đối chiếu nhãn đọc thêm sau khi hoàn thành 62 bài → QA độc lập các tệp đã sửa
+
+– `van-20261231-211334` · Chờ duyệt · G23 – Biên tập bài 58 đến 62 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-210821` · Chờ duyệt · G23 – Biên tập bài 53 đến 57 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-210412` · Chờ duyệt · G23 – Biên tập bài 49 đến 52 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-205923` · Chờ duyệt · G23 – Biên tập bài 45 đến 48 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-204327` · Chờ duyệt · G23 – Biên tập bài 41 đến 44 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-203833` · Chờ duyệt · G23 – Biên tập bài 37 đến 40 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-203238` · Chờ duyệt · G23 – Biên tập bài 31 đến 36 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-201933` · Chờ duyệt · G23 – Biên tập bài 25 đến 30 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-200605` · Chờ duyệt · G23 – Biên tập bài 21 đến 24 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-195835` · Chờ duyệt · G23 – Biên tập bài 16 đến 20 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-194940` · Chờ duyệt · G23 – Biên tập bài 10 đến 15 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-193117` · Chờ duyệt · G23 – Biên tập bài 7 đến 9 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-192813` · Chờ duyệt · G23 – Biên tập bài 4 đến 6 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-192426` · Chờ duyệt · G23 – Biên tập bài 1 đến 3 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-061727` · Chờ duyệt · G22 – Biên tập bài 8 đến 14 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-095842` · Chờ duyệt · QA hai vòng 20261231 – 095715 → Xem kết luận từng tệp trong history.txt
 
 – `van-20261231-061329` · Chờ duyệt · G22 – Biên tập bài 1 đến 7 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
 

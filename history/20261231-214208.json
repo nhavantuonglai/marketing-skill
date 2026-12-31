@@ -1,0 +1,1227 @@
+{
+  "session_id": "20261231-214208",
+  "started": "2026-12-31T21:42:08.062838+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "thoi-gian-triet-hoc.md": {
+      "before": "fc22ec947b21361e6a178c687a325996ed0ba58067bea8089601b81d327d8dc3",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung. Thời gian là đường thẳng hay vòng tròn? Trên tờ lịch, ta có thể thấy cả 2 Bổ sung tags: thoi gian tuan hoan, julian baggini.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Triết học phương Tây dạy gì về thời gian?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · thời gian trong triết học = 0 – 10 · 20261231-214321.csv · Triết học phương Tây dạy gì về thời gian?",
+        "Bổ sung tags: thoi gian tuan hoan, julian baggini."
+      ],
+      "sources": [
+        "https://www.theguardian.com/news/2018/sep/25/about-time-why-western-philosophy-can-only-teach-us-so-much",
+        "https://julianbaggini.com/how-the-world-thinks/",
+        "https://plato.stanford.edu/entries/time/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "9ea184a85432220561ec6ee074a89abf49a3e66c1dc806b13941d0374a1b6da9",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Vì sao có lúc ta hình dung thời gian như đường thẳng, lúc lại như vòng tròn? Cùng Julian Baggini tìm hiểu những cách gắn thời gian với nơi chốn và ký ức.\r\n"
+          ]
+        ],
+        [
+          13,
+          0,
+          [
+            "  - thoi gian tuan hoan\r\n",
+            "  - julian baggini\r\n"
+          ]
+        ],
+        [
+          17,
+          11,
+          [
+            "_Ngày giỗ mỗi năm trở lại một lần. Nhưng đứa trẻ từng đứng nép bên mẹ trong ngày giỗ năm nào, đến lượt mình đã là người đứng ra lo giỗ. Thời gian trong câu chuyện này đi theo đường thẳng hay vòng tròn?_\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "## Thời gian là đường thẳng hay vòng tròn?\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Trên tờ lịch, ta có thể thấy cả 2. Các năm nối nhau theo một chiều, còn ngày tháng cứ trở lại. Trong bài _About time_ đăng trên _The Guardian_ năm 2018, triết gia Julian Baggini gợi thêm một câu hỏi. Nếu muốn hiểu một ngày có ý nghĩa gì với một người, liệu có thể bỏ qua nơi người ấy đang đứng?\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "### Một việc chỉ xảy ra một lần\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Đường thẳng cho phép ta đặt những sự kiện rất xa nhau vào cùng một trật tự. Có thể hỏi một bản thảo ra đời trước hay sau một cuộc chiến, rồi dựa vào câu trả lời để xem tác giả đã biết những gì khi viết.\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "Trong cách kể lịch sử cứu độ của Kitô giáo, sự sáng tạo và ngày phán xét cho lịch sử một hướng đi. Nhưng ngay trong truyền thống ấy, năm phụng vụ lại đưa người tín hữu trở về với những lễ đã cử hành năm trước. Cái lặp lại là dịp tưởng niệm. Sự kiện được tưởng niệm vẫn có thể được hiểu là chỉ xảy ra một lần.\r\n"
+          ]
+        ],
+        [
+          41,
+          1,
+          [
+            "### Một vòng lớn đến đâu?\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "Khi hình dung thời gian không có điểm đầu, ta có thể lần ngược trên một đường thẳng mãi mà không gặp điểm dừng. Với một vòng tròn, ta cũng có thể đi mãi, nhưng rồi sẽ qua nơi mình đã đi qua. Cả 2 hình ảnh đều gợi cái vô tận, mỗi hình lại đặt ra một câu hỏi khác.\r\n"
+          ]
+        ],
+        [
+          45,
+          17,
+          [
+            "Trong một số truyền thống Ấn Độ, cả sự hình thành và tan rã của thế giới cũng được đặt trong những chu kỳ rất dài. Baggini nhắc đến cách Sarvepalli Radhakrishnan bàn về những chu kỳ ấy. Quy mô của chúng khác hẳn nhịp mùa màng mà ta có thể quan sát trong một đời người.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "### Những vòng lặp có một hướng đi\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Khi trao đổi với Baggini về Hồi giáo, Seyyed Hossein Nasr nói đến những chu kỳ gắn với các nhà tiên tri. Dù một khuôn mẫu có thể trở lại qua nhiều thời kỳ, lịch sử trong cách trình bày ấy vẫn có điểm kết thúc.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Bởi vậy, nếu chỉ chia phương Tây vào đường thẳng và phương Đông vào vòng tròn, ta phải bỏ qua những phần khá quan trọng của chính các truyền thống đang định mô tả. Trước khi chọn hình vẽ, cần hỏi điều gì đang trở lại. Một mùa, một nghi lễ, một kiểu biến cố hay toàn thể thế giới?\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "## Khi thời gian gắn với một nơi chốn\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Một ngày giỗ có thể tổ chức đúng ngày ở bất cứ thành phố nào. Dẫu vậy, với người đã đi xa, về căn nhà cũ có khi là phần quan trọng nhất của việc giỗ. Khoảng sân còn đó cho họ biết ngày trước ai thường ngồi ở đâu. Đổi nơi, có những chuyện sẽ không ai chợt nhớ để kể.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "### Quá khứ vẫn có mặt ở đây\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "Khi bàn về một số truyền thống bản địa ở Australia, nhà nhân học David Maybury-Lewis chú ý đến cách một địa điểm có thể quy tụ những gì người kể phân biệt là quá khứ, hiện tại và tương lai. Stephen Muecke cũng đặt nơi chốn ở trung tâm trong cuốn _Ancient and Modern._\r\n"
+          ]
+        ],
+        [
+          79,
+          23,
+          [
+            "Điều đó không có nghĩa các cộng đồng ấy không phân biệt hôm qua với hôm nay. Cũng không thể lấy một cách mô tả để nói thay cho mọi dân tộc bản địa ở Australia. Câu hỏi ở đây là điều gì mất đi khi ta chỉ lấy ngày tháng ra khỏi câu chuyện rồi xếp chúng lên một niên biểu.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "### Một địa điểm còn là một mối quan hệ\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Ở New Zealand, khi giải thích tư tưởng Māori với Baggini, Hirini Kaa bắt đầu từ quan hệ họ hàng và sự gắn bó giữa con người với thế giới tự nhiên. Biển trong lời ông kể còn gắn với Tangaroa. Chỉ gọi biển là một nguồn tài nguyên sẽ để mất phần quan hệ ấy.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "David Mowaljarlai, một trưởng lão Ngarinyin ở Tây Australia, dùng hình ảnh những mô thức liên kết để nói về quan hệ giữa thế giới tự nhiên và đời sống xã hội. Một nơi có thể cho người ta biết mình có quan hệ với ai và có bổn phận gì ở đó.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Đặt cạnh nhau những cách nói này, ta thấy bản đồ và niên biểu đều giữ lại rất ít. Chúng cho ta biết có thể đến nơi ấy bằng lối nào, sự việc diễn ra vào năm nào. Còn vì sao có người phải trở về, ta cần nghe câu chuyện của họ.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "## Điều chung hiện ra qua một câu chuyện riêng\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Một cuốn tiểu thuyết không cần kể hết mọi đám tang trên đời để người đọc nhận ra nỗi mất mát. Có khi chỉ cần một người vẫn vô tình đặt thêm bát đũa ở chỗ trống. Càng nhìn rõ thói quen của gia đình này, người đọc càng dễ nhớ ra một cử chỉ khác trong nhà mình.\r\n"
+          ]
+        ],
+        [
+          117,
+          53,
+          [
+            "Đó cũng là một cách đọc triết học so sánh. Ta bắt đầu từ câu hỏi của một người ở một nơi cụ thể, tìm hiểu những từ họ dùng rồi mới thử đem câu hỏi ấy về đặt trong hoàn cảnh của mình. Nếu vội dịch mọi cách hiểu thành cùng một công thức, ta sẽ khó nhận ra điều khiến mình phải nghĩ lại.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Với chiếc đồng hồ, 2 người cùng đến trễ 10 phút. Với người đợi, 10 phút trước lúc tàu chạy và 10 phút sau khi tàu đã rời ga không thể đổi chỗ cho nhau. Phép đo vẫn đúng. Nó chỉ chưa nói điều ta muốn biết về sự chờ đợi.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "## Đổi khung nhìn về thời gian\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Trở lại ngày giỗ, năm nay đến lượt ai thắp hương, ai phải đi một quãng xa mới về được và ai đã vắng mặt? Những câu hỏi ấy đưa cả đường thẳng, vòng tròn và căn nhà cũ vào cùng một buổi sáng.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "– [Thời gian có tồn tại hay chỉ là ảo giác?](https://nhavan.vn/bai-viet/ao-giac-thoi-gian)\r\n"
+          ]
+        ],
+        [
+          183,
+          13,
+          [
+            "– [Mâu thuẫn lạ lùng của mũi tên thời gian](https://nhavan.vn/bai-viet/mui-ten-thoi-gian)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:47:07.753643+07:00"
+    },
+    "tinh-yeu-trao-em.md": {
+      "before": "91d9f3f7fe682e6d99dc893ed5b4e09a438f797be5945ab2b0b840f67af417a3",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: ky vat tinh yeu, sau chia tay.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Tình yêu tôi trao là của em mãi mãi",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · tình yêu sau chia tay = 10 – 100 · 20261231-214321.csv · Tình yêu tôi trao là của em mãi mãi",
+        "Bổ sung tags: ky vat tinh yeu, sau chia tay."
+      ],
+      "sources": [
+        "https://doi.org/10.1037/0022-3514.63.4.596",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a9e3c5bcfd709b2e0d95bd99dc9dc4cd86f0e1ce1856af48d16e7456b53e3f4c",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Sau chia tay, một cánh hồng khô và vầng trăng gợi lại điều gì? Từ những kỷ vật còn ở lại, nghĩ về phần đời đã trao cho nhau và điều ta có thể buông tay.\r\n"
+          ]
+        ],
+        [
+          13,
+          0,
+          [
+            "  - ky vat tinh yeu\r\n",
+            "  - sau chia tay\r\n"
+          ]
+        ],
+        [
+          19,
+          7,
+          [
+            "Người ta có thể trả nhau một cuốn sách, một chiếc áo, cả chùm chìa khóa từng mở cửa nhà nhau. Còn những buổi chiều đã ngồi đợi, những lần đã vui vì nghe tiếng người kia, biết trả về đâu?\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Có một chỗ rất lạ trong câu chuyện về cánh hoa. Người giữ nó muốn có bằng chứng rằng một điều đã xảy ra. Bằng chứng ấy cần cho ai, khi chính mình là người đã ở đó?\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "## Cánh hoa còn lại sau chia tay\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Giữa lúc còn yêu, chưa chắc ta đã nhìn kỹ bông hồng. Còn có người tặng hoa đứng trước mặt. Mãi sau này, khi chỉ còn một cánh ép khô, từng vệt sẫm ở mép cánh lại trở nên đáng nhìn.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "### Vật kỷ niệm làm được gì?\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Một bức ảnh giữ được màu áo. Nó không cho biết trước khi bấm máy, người cầm máy đã nói gì khiến người kia bật cười. Nhưng nhìn thấy màu áo ấy, ta có thể nhớ ra cả câu đùa tưởng đã quên.\r\n"
+          ]
+        ],
+        [
+          39,
+          19,
+          [
+            "Nhà phân tâm Donald Winnicott từng viết về những vật trẻ nhỏ quyến luyến trong quá trình học cách chịu đựng sự vắng mặt của người chăm sóc. Mượn câu chuyện ấy để nghĩ về kỷ vật của người lớn, có lẽ điều đáng chú ý là bàn tay ta có thể chạm vào một vật trong lúc người ta nhớ không còn ở gần.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Một cánh hoa trong trang sách có thể nằm yên suốt mấy năm. Rồi một hôm nó rơi ra, ta bỗng nhớ rất rõ hôm ấy mình đã mong đợi điều gì. Có khi điều làm ta ngỡ ngàng lại là bây giờ mình không còn mong như thế nữa.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "### Dưới cùng một vầng trăng\r\n"
+          ]
+        ],
+        [
+          65,
+          19,
+          [
+            "Có lúc người vừa chia tay nhìn lên trăng và tự hỏi ở nơi khác người kia có đang nhìn không. Giữa bao nhiêu điều không thể biết về một ngày của nhau, còn một thứ cả 2 có thể cùng thấy.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Nhưng trăng không nói hộ người vắng mặt. Người kia có thể đang ngủ, đang trên đường về hoặc đã quên hẳn thói quen ngước nhìn trời. Điều ta biết chắc hơn cả là trong khoảnh khắc ấy mình vẫn còn muốn chia sẻ một điều đẹp với họ.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "### Khi nào thì nên cất đi?\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Có người cất ảnh vào hộp để thôi nhìn thấy mỗi sáng. Có người vẫn để nguyên, đến một ngày đi ngang mới nhận ra lâu rồi mình không dừng lại. Nếu lấy ngày vứt tấm ảnh làm ngày hết yêu, ta sẽ khó hiểu cả 2 người.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Có lẽ nên hỏi sau khi mở chiếc hộp, ta còn làm được việc đang định làm hôm nay không. Nếu lần nào cũng phải bỏ dở cả buổi để đọc lại những lá thư cũ, lúc ấy đóng nắp hộp lại cũng là một cách chăm sóc mình.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "## Những điều ta học từ người mình yêu\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Đôi khi ta chỉ biết mình đã học ở một người bao nhiêu điều khi họ không còn ngồi bên cạnh. Đang kể chuyện, ta chợt nghe trong giọng mình một cách ngắt câu rất quen. Trước kia cứ đến chỗ ấy là người kia ngừng một lát, chờ ta đoán.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "### Hai vòng tròn trong một câu hỏi\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Năm 1992, Arthur Aron, Elaine Aron và Danny Smollan công bố một thang đo sự gần gũi. Người trả lời chọn giữa những cặp vòng tròn chồng lên nhau ở các mức khác nhau để diễn tả mối quan hệ của mình với một người khác.\r\n"
+          ]
+        ],
+        [
+          103,
+          49,
+          [
+            "Điều khiến hình vẽ ấy dễ nhớ là ngay cả khi phần chung rất lớn, ta vẫn nhận ra đường viền của từng vòng tròn. Còn câu hỏi sau chia tay lại nằm ngoài điều thang đo này có thể trả lời. Những gì đã thành thói quen của mình có cần bỏ đi chỉ vì ngày trước đã học từ người ấy không?\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "### Điều ta từng nhìn thấy ở nhau\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Khi yêu, ta có thể nhìn thấy ở người kia cả điều mình mong một ngày sẽ có. Một người thích cách bạn đời thong thả ăn sáng, vì đã nhiều năm mình chỉ kịp uống vội một cốc nước rồi đi làm. Đến lúc sống một mình, họ vẫn có thể dậy sớm hơn để ngồi xuống ăn.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Vẫn có những điều chỉ người ấy mới làm được theo cách ấy. Tự chuẩn bị bữa sáng không đem lại tiếng cười ở phía bên kia bàn. Nhận ra mình đã học được cách sống khác không khiến nỗi nhớ trở nên vô lý.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "### Những ngày tưởng đã qua\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Một ngày bất chợt thấy buồn không xóa hết những ngày đã sống yên ổn. Đôi khi nó chỉ cho thấy có một dịp mình chưa từng trải qua một mình kể từ khi chia tay. Sinh nhật đầu tiên, chuyến tàu đầu tiên về quê, lần đầu có tin vui mà không gọi số điện thoại quen.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "## Tình yêu đã trao có đòi lại được không?\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Gọi điều đã trao là mãi mãi, có lẽ vì nó đã có một chỗ trong đời 2 người mà hôm nay không thể quay lại sửa. Chữ mãi mãi ấy không buộc ai phải đợi, cũng không phải một lời hẹn sẽ trở về.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Sau một cuộc tình không trọn vẹn, người ta đôi khi tiếc cả lòng tốt của mình. Giá hôm ấy đừng thức khuya chờ điện thoại, đừng đi xa đến thế, đừng nói ra những điều khiến bây giờ nhớ lại thấy mình quá đỗi cả tin.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Sự hối tiếc có thể giúp ta nhận ra lần sau cần biết dừng ở đâu. Nhưng nếu muốn thu lại tất cả, ta sẽ phải xóa luôn niềm vui đã có lúc tự mình chọn mua một món quà và hình dung vẻ mặt người nhận.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "### Phần thuộc về em, phần thuộc về tôi\r\n"
+          ]
+        ],
+        [
+          175,
+          75,
+          [
+            "Một món quà đã trao có một đời sống mình không còn quyết định được. Em có thể giữ, cũng có thể đã để thất lạc trong một lần chuyển nhà. Tôi có thể nhớ rất rõ buổi đi chọn nó mà không cần em phải nhớ cùng tôi.\r\n"
+          ]
+        ],
+        [
+          253,
+          25,
+          [
+            "Cánh hoa thì ở lại với người đã cất nó. Một ngày nào đó cánh hoa có thể vụn ra, để lại trên giấy một vệt mờ. Điều nó từng làm chứng đâu vì thế mà chưa từng xảy ra.\r\n"
+          ]
+        ],
+        [
+          281,
+          0,
+          [
+            "_Đọc thêm._\r\n",
+            "\r\n",
+            "– [Im lặng trong tình yêu có phải là xa xỉ?](https://nhavan.vn/bai-viet/im-lang-dung-nguoi)\r\n",
+            "\r\n",
+            "– [Nghệ thuật của sự mơ hồ trong tình yêu](https://nhavan.vn/bai-viet/nghe-thuat-mo-ho)\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:47:07.753643+07:00"
+    },
+    "toi-uu-aio.md": {
+      "before": "d1e3a163a8094521d6e9252aff73b4ebf66aa23ee8be07c7299319f3b46a68ae",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: ai overviews, ai mode.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Cách tối ưu nội dung cho Google AI Overviews",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · tối ưu ai overviews = 0 – 10 · 20261231-214321.csv · Cách tối ưu nội dung cho Google AI Overviews",
+        "  W L34: kiểm tra thuật ngữ có thông dụng: URL",
+        "  W L42: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
+        "Bổ sung tags: ai overviews, ai mode."
+      ],
+      "sources": [
+        "https://developers.google.com/search/docs/appearance/ai-features",
+        "https://support.google.com/webmasters/answer/16984139",
+        "https://support.google.com/webmasters/answer/16908024",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "6bf78a2a990edf76cdbe781a9bc5ac0b64a9b53cc9c56d542e47dca75682b974",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Cách tối ưu nội dung cho Google AI Overviews\r\n",
+            "description: Điều kiện để bài viết có thể xuất hiện trong AI Overviews, cách trình bày nguồn và ví dụ, kiểm tra quyền hiển thị và đọc báo cáo AI trong Search Console.\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - ai overviews\r\n",
+            "  - ai mode\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Một bài đã có mặt trên Google nhưng chưa từng được bạn thấy trong AI Overviews. Trước khi viết lại, hãy kiểm tra trang có đủ điều kiện hiển thị kèm đoạn trích và website có cho phép Google dùng nội dung trong các tính năng AI tạo sinh hay không._\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Google không yêu cầu một định dạng bài riêng cho phần tổng quan do AI tạo. Đủ điều kiện cũng không bảo đảm bài sẽ được chọn. Với người biên tập, việc đáng làm trước hết là tìm xem trong bài có thông tin nào người đọc cần đến tận trang gốc để kiểm tra, hiểu sâu hơn hoặc tự làm thử.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "## Điều kiện để xuất hiện trong AI Overviews\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Theo hướng dẫn của Google Search Central, trang cần được lập chỉ mục và đủ điều kiện xuất hiện trên Google Tìm kiếm kèm đoạn trích. Còn ở cấp website, cần kiểm tra lựa chọn về việc tham gia các tính năng AI tạo sinh trong Search Console.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "### Bắt đầu từ đúng đường dẫn\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Mở công cụ kiểm tra URL, nhập địa chỉ bài và đối chiếu URL chính Google đã chọn. Nếu Google đang lập chỉ mục một bản khác, hãy mở bản đó để biết người tìm thực sự có thể đọc gì. Bản xem trước trong hệ quản trị có thể đã khác bản Google thu thập gần nhất.\r\n"
+          ]
+        ],
+        [
+          34,
+          31,
+          [
+            "Nếu bài chưa được lập chỉ mục, kiểm tra phản hồi máy chủ, yêu cầu đăng nhập, quyền thu thập và chỉ dẫn lập chỉ mục. Khi văn bản chỉ hiện sau một thao tác trên trang, hãy xem nội dung Google kết xuất có chứa đoạn quan trọng không.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "### Ai quyết định phần nào được hiển thị?\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Chỉ dẫn _nosnippet_ ngăn hiển thị đoạn trích. Thuộc tính _data-nosnippet_ cho phép giới hạn một phần nội dung cụ thể. Trước khi đề nghị sửa, cần hỏi vì sao giới hạn được đặt ra. Một trang có thể chủ ý dành phần bình giải cho người đăng ký.\r\n"
+          ]
+        ],
+        [
+          72,
+          11,
+          [
+            "Trong Search Console, xem lựa chọn về AI tạo sinh cho đúng thuộc tính website. Thuộc tính con có thể kế thừa lựa chọn của cấp trên. Nếu tòa soạn đã chọn loại trừ, sửa câu mở đầu sẽ không thay đổi quyết định ấy.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "### Khi một câu hỏi có nhiều phần\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Người hỏi bản dịch nào phù hợp để đọc lần đầu có thể cần biết dịch giả, văn bản nền, cách chú giải và độ khó của lời văn. Một bài có bảng đối chiếu ấn bản và ví dụ cụ thể sẽ giúp họ chọn sách. Việc lặp lại tên tác phẩm ở mọi đề mục không cung cấp những căn cứ đó.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Các hệ thống tìm kiếm có thể khai thác những truy vấn liên quan để tìm tài liệu. Người viết không nhìn thấy toàn bộ quá trình lựa chọn nguồn của một câu trả lời cụ thể. Đừng biến phỏng đoán về các truy vấn ấy thành danh sách bài bắt buộc phải viết.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "## Viết một đoạn có thể kiểm chứng\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Giả sử một bài so sánh 2 bản dịch kết luận bản sau dễ đọc hơn. Trước khi sửa câu chữ, hãy hỏi người viết đang dựa vào bản in nào và dễ hơn ở điểm nào. Người đọc mới có thể cần chú thích tên riêng, trong khi người đã biết cốt truyện lại quan tâm nhịp câu.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "### Đặt bằng chứng cạnh nhận định\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Nêu tên dịch giả, nhà xuất bản, năm in và vị trí đoạn đang xét. Nếu có quyền trích dẫn, đặt 2 cách dịch cạnh nhau, giữ nguyên dấu câu và tách phần bình của người viết. Nếu chỉ đối chiếu một chương, nói rõ giới hạn đó ngay trong kết luận.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Thử đọc riêng câu nhận xét. Nhận xét _Bản này dễ đọc hơn_ sẽ mất nghĩa khi rời khỏi bảng. Nhận xét _Bản dịch thứ hai chú thích tên nhân vật ngay lần đầu họ xuất hiện trong chương mở đầu_ cho biết người đọc có thể tự kiểm tra điều gì. Đây là ví dụ về cách diễn đạt, chưa phải nhận xét về một ấn bản cụ thể.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "### Khi nào cần một trang khác?\r\n"
+          ]
+        ],
+        [
+          104,
+          65,
+          [
+            "Nếu độc giả muốn biết lịch sử xuất bản của từng bản dịch, một niên biểu có nguồn có thể đứng riêng. Bài so sánh vẫn cần ghi đủ thông tin nhận diện các bản đang bàn. Đặt liên kết tới niên biểu ở chỗ người đọc bắt đầu cần lần về những lần tái bản.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Với ảnh chụp trang sách, ghi chú rõ đó là bản nào và phần nào cần nhìn. Đừng để điều quan trọng chỉ tồn tại trong ảnh. Bản chữ còn giúp người dùng trình đọc màn hình theo dõi sự khác biệt mà người bình đang chỉ ra.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "## Có cần tệp riêng hay viết lại mọi đề mục?\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Google cho biết không cần tạo tệp _llms.txt,_ bản Markdown công khai hay loại dữ liệu có cấu trúc đặc biệt để đủ điều kiện xuất hiện trong các tính năng AI của Google Tìm kiếm. Nếu một dịch vụ khác dùng tệp riêng, hãy đánh giá nó theo tài liệu của chính dịch vụ đó.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "### Đừng tách câu trả lời khỏi điều kiện đi kèm\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Một đoạn ngắn có ích khi người đọc cần tìm nhanh năm xuất bản. Nhưng khi nhận xét về giọng kể, cắt phần giải thích thành nhiều mẩu rời có thể làm người đọc tưởng lời nhân vật là quan điểm tác giả. Giữ câu dẫn, văn cảnh và nhận định đủ gần để đọc liền.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Không có lý do bắt mọi tiêu đề phụ thành câu hỏi. Với một niên biểu, năm tháng có thể là nhãn dễ tra nhất. Với một bài thực hành, tên thao tác giúp người đọc quay lại đúng bước đang vướng.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "### Nội dung nào đáng để mở trang gốc?\r\n"
+          ]
+        ],
+        [
+          186,
+          59,
+          [
+            "Một bản đối chiếu có chỉ dẫn tra cứu giúp độc giả tự kiểm tra lời bình. Một bài hướng dẫn có tập dữ liệu mẫu giúp họ làm thử. Một khảo cứu chỉ ra 2 nguồn bất đồng ở đâu cho họ lý do đọc cả 2. Hãy dành công biên tập cho phần việc ấy trước khi viết thêm một đoạn tóm tắt.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Nếu dùng công cụ tạo sinh để hỗ trợ soạn bài, đối chiếu lại từng tên sách, số trang và lời dẫn với bản thực sự đã đọc. Một chú thích trông đúng quy cách vẫn có thể trỏ đến một ấn bản không chứa đoạn được dẫn.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "### Kiểm tra khi câu trả lời bị hiểu sai\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "Ghi lại truy vấn, ngày, ngôn ngữ và liên kết mà phần tổng quan hiển thị. Đọc trang đích, xem mệnh đề gây nhầm lẫn có thật sự nằm ở đó không. Nếu bài thiếu điều kiện giới hạn, bổ sung ngay cạnh nhận định. Nếu bài đã rõ, lưu bằng chứng trước khi quyết định sửa.\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "## Đo hiệu quả bằng Search Console\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Trong Search Console, báo cáo hiệu suất AI tạo sinh cho biết lượt nhấp và lượt hiển thị từ các tính năng như AI Overviews và AI Mode. Xem theo trang, quốc gia và thiết bị. Đừng gán toàn bộ số liệu gộp cho riêng AI Overviews.\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "Nếu chưa thấy báo cáo, hãy kiểm tra lựa chọn tham gia và lưu ý rằng thuộc tính có thể chưa nhận đủ lượt hiển thị để báo cáo xuất hiện. Ghi chưa có dữ liệu thay vì điền số 0.\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "So 2 kỳ có cùng độ dài và bộ lọc, ghi ngày Google thu thập lại bản mới. Với bài so sánh sách, có thể xem thêm bao nhiêu người mở bảng đối chiếu hoặc lần theo nguồn nếu website đã đo các thao tác ấy. Lượt hiển thị không cho biết người đọc đã chọn được cuốn sách họ cần.\r\n"
+          ]
+        ],
+        [
+          262,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          264,
+          1,
+          [
+            "– [Cẩm nang SEO cho website trên Google](https://nhavan.vn/bai-viet/toi-uu-seo)\r\n"
+          ]
+        ],
+        [
+          266,
+          39,
+          [
+            "– [Cẩm nang SEO cho người viết và biên tập](https://nhavan.vn/bai-viet/cam-nang-seo)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:47:07.753643+07:00"
+    },
+    "toi-uu-seo.md": {
+      "before": "3de336e23ad18acbef80ba4f69b9509aadde51e400730f9cd33068cd1bc95713",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: lap chi muc, google search console.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Cẩm nang SEO cho website trên Google",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · tối ưu seo google = 0 – 10 · 20261231-214321.csv · Cẩm nang SEO cho website trên Google",
+        "  W L33: kiểm tra thuật ngữ có thông dụng: URL",
+        "  W L45: kiểm tra thuật ngữ có thông dụng: URL",
+        "  W L63: kiểm tra thuật ngữ có thông dụng: URL",
+        "  W L129: kiểm tra thuật ngữ có thông dụng: URL",
+        "Bổ sung tags: lap chi muc, google search console."
+      ],
+      "sources": [
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "https://developers.google.com/search/docs/crawling-indexing/block-indexing",
+        "https://developers.google.com/search/docs/appearance/title-link",
+        "https://developers.google.com/search/docs/appearance/snippet",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a7a8e1093ebf573e36e3fb19df5d221913af91e40cb1966943c1e724f76b08cd",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Cẩm nang SEO cho website trên Google\r\n",
+            "description: Từ lúc Google tìm thấy đường dẫn đến khi trang xuất hiện trên kết quả tìm kiếm, cách kiểm tra lập chỉ mục, URL chính, liên kết, tiêu đề, hình ảnh và video.\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - lap chi muc\r\n",
+            "  - google search console\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Một bài mới đã đăng nhưng tìm trên Google chưa thấy. Một bài khác vẫn có trong kết quả, song tiêu đề lại khác với bản vừa sửa. Hai tình huống ấy cần 2 cách kiểm tra khác nhau._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "SEO giúp công cụ tìm kiếm tìm thấy, đọc và hiểu trang, đồng thời giúp người tìm nhận ra trang nào đáp ứng nhu cầu của họ. Muốn biết nên sửa gì, hãy lần theo đường đi của một bài từ liên kết đầu tiên dẫn tới nó đến kết quả người đọc nhìn thấy.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "## Google đã tìm thấy và lập chỉ mục bài chưa?\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Một bài có thể mở được khi bạn dán địa chỉ vào trình duyệt nhưng không có đường dẫn nào từ mục lục hay chuyên mục. Thử đi từ trang chủ đến bài bằng các liên kết có sẵn. Nếu bạn phải dùng ô tìm kiếm nội bộ mới đến được bài, hãy xem có một trang chủ đề thích hợp để giới thiệu bài hay không.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "### Phát hiện đường dẫn và thu thập trang\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Google có thể biết địa chỉ mới qua liên kết và sơ đồ trang. Có mặt trong sơ đồ không bảo đảm trang sẽ được thu thập hay lập chỉ mục. Trong Search Console, nhập đúng URL vào công cụ kiểm tra để xem trạng thái Google đã ghi nhận.\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Nếu chưa lấy được trang, kiểm tra máy chủ có trả về nội dung thật không. Một trang báo lỗi vẫn có thể trả mã 200. Ngược lại, khi máy chủ liên tục trả lỗi 5xx, chỉnh tiêu đề chưa giúp Google đọc được bài.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "### Phân biệt bản đã lưu với bản đang chạy\r\n"
+          ]
+        ],
+        [
+          37,
+          37,
+          [
+            "Kết quả kiểm tra trực tiếp cho biết Google có thể truy cập bản hiện thời hay không. Trạng thái trong chỉ mục phản ánh dữ liệu đã xử lý trước đó. Sau khi sửa lỗi, 2 kết quả có thể khác nhau cho đến lần thu thập và xử lý tiếp theo.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "### Chặn thu thập khác với ngăn lập chỉ mục\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Tệp _robots.txt_ điều hướng việc thu thập. Một URL bị chặn vẫn có thể được biết đến qua liên kết từ nơi khác. Muốn Google đọc chỉ dẫn _noindex_ trên một trang công khai, cần cho phép Google truy cập trang ấy.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Với bản thảo riêng, hãy dùng quyền truy cập phù hợp. Chỉ dẫn dành cho công cụ tìm kiếm không thay thế việc kiểm soát ai được đọc tài liệu.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Nếu đã lấy được trang nhưng chưa lập chỉ mục, xem bản kết xuất có đủ thân bài, tiêu đề và liên kết hay chỉ có khung giao diện. Sau đó kiểm tra có bản nào khác được chọn làm đại diện không.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "## Chọn một địa chỉ chính cho mỗi bài\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Giả sử cùng một bài có địa chỉ trong chuyên mục, một bản in và nhiều đường dẫn có tham số theo dõi. Người đọc có thể thấy cùng nội dung ở cả 3 nơi. Công cụ tìm kiếm phải chọn một địa chỉ đại diện.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "### Khi đường dẫn cũ vẫn còn người dùng\r\n"
+          ]
+        ],
+        [
+          91,
+          31,
+          [
+            "Nếu bài đã chuyển hẳn sang địa chỉ mới, dùng chuyển hướng vĩnh viễn đến chính bài tương ứng. Sửa cả liên kết từ mục lục và các bài liên quan để người đọc khỏi đi vòng. Tránh đưa mọi địa chỉ cũ về trang chủ vì ở đó họ phải tìm lại từ đầu.\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "### Khi cần giữ nhiều phiên bản\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Nếu bản in vẫn cần cho độc giả, có thể khai báo URL chính bằng thuộc tính _canonical_ trỏ về bản bài đầy đủ. Đây là tín hiệu ưu tiên. Hãy đối chiếu địa chỉ Google chọn với địa chỉ website đề xuất thay vì mặc nhiên cho rằng chúng luôn giống nhau.\r\n"
+          ]
+        ],
+        [
+          129,
+          15,
+          [
+            "Liên kết nội bộ, sơ đồ trang và địa chỉ chính nên cùng chỉ về bản muốn giới thiệu. Nếu mỗi nơi chỉ một địa chỉ khác nhau, hãy sửa nguyên nhân ở mẫu dựng trang trước khi sửa từng bài.\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "### Trùng chủ đề có phải trùng nội dung?\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "Bài giới thiệu một tập thơ và bài phân tích riêng một bài thơ trong tập có thể cùng nhắc tên tác giả và năm xuất bản. Người đọc cần 2 việc khác nhau. Không nên dùng chỉ dẫn chọn bản chính để làm một trong 2 bài biến mất chỉ vì chúng có chung vài từ khóa.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Khi cân nhắc gộp, đặt cạnh nhau lời hứa ở nhan đề, phần trả lời chính và những tư liệu chỉ một bản có. Nếu còn lý do để độc giả đọc cả 2, một liên kết đúng chỗ có thể hữu ích hơn chuyển hướng.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "## Liên kết nào giúp người đọc đi tiếp?\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "Người vừa đọc xong tiểu sử nhà thơ có thể muốn xem văn bản một tác phẩm được nhắc tới. Nhãn liên kết nên cho họ biết sẽ gặp toàn văn, bản dịch hay bài bình. Dùng tên tác phẩm kèm loại tài liệu khi có nhiều trang cùng nói về tác phẩm ấy.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "### Kiểm tra đường dẫn như một người đọc\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Mở thử liên kết từ chính đoạn văn. Có đến đúng bản đang được dẫn không? Có phải đăng nhập mới thấy nội dung không? Nếu trang đích đã thay văn bản, tìm lại nguồn trước khi giữ lời dẫn cũ.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Về kỹ thuật, một liên kết thông thường cần có địa chỉ đích mà trình duyệt có thể mở. Nếu tiêu đề bài trong danh mục chỉ kích hoạt một thao tác bằng mã trên trang, hãy kiểm tra trong bản kết xuất xem còn một đường dẫn thật để đi theo không.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "### Đọc trên màn hình nhỏ\r\n"
+          ]
+        ],
+        [
+          165,
+          69,
+          [
+            "Mở bài trên điện thoại, thử nhảy từ mục lục tới một đoạn ở giữa. Thanh đầu trang có che đề mục không? Quảng cáo hoặc khung đăng ký có khiến người đọc mất chỗ đang đọc không? Nếu ảnh tải muộn đẩy cả đoạn văn đi, nên dành trước không gian phù hợp cho ảnh.\r\n"
+          ]
+        ],
+        [
+          237,
+          5,
+          [
+            "Trang chủ đề có ích khi nó cho người đọc biết nên bắt đầu từ đâu. Một danh sách vài trăm bài xếp theo ngày có thể rất tốt cho người muốn xem bài mới, nhưng lại khó dùng cho người muốn đọc một loạt bài theo thứ tự.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Khi thêm kỳ mới, cập nhật cả đường dẫn từ kỳ trước và trang mục lục. Sau đó thử đi ngược từ kỳ mới về đầu loạt. Đây cũng là cách phát hiện bài có trong kho nhưng bị bỏ quên khi đổi giao diện.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "## Tiêu đề, đoạn trích, hình ảnh và video\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Google có thể tạo tiêu đề kết quả từ nhiều tín hiệu, gồm tiêu đề trang và đề mục nổi bật. Nếu kết quả vẫn mang tên của kỳ trước, xem lại cả thẻ tiêu đề, nhan đề hiển thị, nhãn liên kết và ngày thu thập gần nhất.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "### Một trang có thể có nhiều đoạn trích\r\n"
+          ]
+        ],
+        [
+          253,
+          19,
+          [
+            "Với truy vấn về tác giả, Google có thể lấy đoạn giới thiệu tiểu sử. Với truy vấn về năm xuất bản, đoạn chứa thông tin ấn bản có thể phù hợp hơn. Mô tả trang nên tóm tắt đúng nội dung, nhưng không phải lời cam kết Google luôn dùng nguyên văn.\r\n"
+          ]
+        ],
+        [
+          275,
+          1,
+          [
+            "Quy định độ dài tiêu đề và mô tả giúp tòa soạn biên tập nhất quán. Google có thể cắt ngắn theo không gian hiển thị. Đưa thông tin phân biệt các kỳ lên trước sẽ giúp độc giả nhận ra bài ngay cả khi phần cuối không hiện đủ.\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "### Ảnh nào cần lời mô tả?\r\n"
+          ]
+        ],
+        [
+          279,
+          1,
+          [
+            "Với ảnh một bản thảo, nếu điều đang bàn là dòng bị gạch bỏ, hãy mô tả chi tiết ấy và chép lại phần chữ cần phân tích bên cạnh ảnh. Một dòng chỉ ghi ảnh bản thảo không giúp người không nhìn thấy ảnh hiểu lập luận.\r\n"
+          ]
+        ],
+        [
+          281,
+          23,
+          [
+            "Ảnh thuần trang trí có thể để văn bản thay thế trống. Với ảnh mang nội dung, viết theo vai trò trong bài. Cùng một bức chân dung, bài về tác giả có thể chỉ cần tên người, còn bài về nhiếp ảnh cần nói đến ánh sáng và bố cục.\r\n"
+          ]
+        ],
+        [
+          307,
+          1,
+          [
+            "### Video là nội dung chính hay tư liệu minh họa?\r\n"
+          ]
+        ],
+        [
+          309,
+          1,
+          [
+            "Một trang dành để nghe tác giả đọc thơ nên đặt bản ghi ở vị trí dễ thấy, có nhan đề riêng, ảnh đại diện rõ và thông tin về buổi đọc. Kiểm tra xem người xem có phát được video trên điện thoại không.\r\n"
+          ]
+        ],
+        [
+          311,
+          25,
+          [
+            "Nếu video chỉ minh họa một đoạn trong bài bình, hãy dẫn người đọc tới đúng chỗ cần nghe. Ghi thời điểm đổi giọng và giải thích nó liên quan thế nào đến câu thơ. Bài bình và trang xem video có thể bổ sung cho nhau.\r\n"
+          ]
+        ],
+        [
+          339,
+          1,
+          [
+            "Khi có bản chép lời được phép sử dụng, đặt đường dẫn đến bản ấy gần trình phát. Với một buổi trò chuyện dài, danh sách mốc thời gian giúp người nghe tìm lại câu trả lời cụ thể mà không phải dò cả buổi.\r\n"
+          ]
+        ],
+        [
+          341,
+          1,
+          [
+            "## Kiểm tra lại sau khi sửa\r\n"
+          ]
+        ],
+        [
+          343,
+          1,
+          [
+            "Ghi lại URL, ngày sửa, vấn đề ban đầu và thay đổi đã thực hiện. Với lỗi truy cập, thử mở trang và kiểm tra trực tiếp. Với việc chọn bản chính, đợi Google xử lý lại rồi đối chiếu URL. Với tiêu đề, xem kết quả theo truy vấn từng gây nhầm lẫn.\r\n"
+          ]
+        ],
+        [
+          345,
+          1,
+          [
+            "Khi đã có đủ dữ liệu, so cùng trang và nhóm truy vấn trong 2 kỳ tương đương. Một bài vừa được lập chỉ mục đã giải quyết được vấn đề kỹ thuật đầu tiên. Người đọc có tìm thấy và chọn bài ấy hay không cần thêm bằng chứng từ lượt hiển thị và lượt nhấp.\r\n"
+          ]
+        ],
+        [
+          347,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          349,
+          1,
+          [
+            "– [Cẩm nang SEO cho người viết và biên tập](https://nhavan.vn/bai-viet/cam-nang-seo)\r\n"
+          ]
+        ],
+        [
+          351,
+          11,
+          [
+            "– [Cách tối ưu nội dung cho Google AI Overviews](https://nhavan.vn/bai-viet/toi-uu-aio)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:47:07.753643+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G24 – Biên tập bài 21 đến 24 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T21:47:07.753643+07:00"
+}

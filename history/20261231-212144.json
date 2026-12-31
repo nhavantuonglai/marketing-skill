@@ -1,0 +1,1268 @@
+{
+  "session_id": "20261231-212144",
+  "started": "2026-12-31T21:21:44.703560+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "bong-bong-nft.md": {
+      "before": "37d9c0ef73bc6e7c521ef276e1f686816441608c3b2c6ead5b98806b9ddb9508",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: ban quyen tac pham, dau co.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. NFT có phải bong bóng đầu cơ không?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · nft có phải bong bóng = Chưa gửi được truy vấn · 20261231-212206.csv · NFT có phải bong bóng đầu cơ không?",
+        "  W L22: kiểm tra thuật ngữ có thông dụng: NFT",
+        "  W L24: kiểm tra thuật ngữ có thông dụng: NFT",
+        "  W L28: kiểm tra thuật ngữ có thông dụng: NFT",
+        "  W L30: kiểm tra thuật ngữ có thông dụng: ERC",
+        "  W L30: kiểm tra thuật ngữ có thông dụng: NFT",
+        "  W L44: kiểm tra thuật ngữ có thông dụng: NFT",
+        "  W L48: kiểm tra thuật ngữ có thông dụng: NFT",
+        "  W L52: kiểm tra thuật ngữ có thông dụng: ERC",
+        "  W L70: kiểm tra thuật ngữ có thông dụng: NFT",
+        "Bổ sung tags: ban quyen tac pham, dau co."
+      ],
+      "sources": [
+        "https://eips.ethereum.org/EIPS/eip-721",
+        "https://eips.ethereum.org/EIPS/eip-2981",
+        "https://www.copyright.gov/policy/nft-study/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "abeeb96ec130138c4b056669b0a7574a01c7c29ac17d82cf4e3173fc9d71c2b9",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: NFT có phải bong bóng đầu cơ không?\r\n",
+            "description: Mua NFT có đồng nghĩa với sở hữu bản quyền bức tranh? Tách giá giao dịch, quyền sử dụng tác phẩm và khả năng truy cập tệp để hiểu giá trị người mua nhận được.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - ban quyen tac pham\r\n",
+            "  - dau co\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Một bức tranh được bán kèm NFT. Sáng hôm sau, người mua thấy hàng trăm bản sao của bức tranh trên mạng. Họ có thể yêu cầu mọi người gỡ ảnh không? Câu trả lời nằm ở thỏa thuận mua bán nhiều hơn ở giá vừa trả._\r\n"
+          ]
+        ],
+        [
+          22,
+          17,
+          [
+            "Giá của một bộ sưu tập NFT có thể tăng vì người mua tin rằng sẽ có người trả cao hơn. Đó là lý do để xem xét khả năng hình thành bong bóng đầu cơ. Còn để biết công nghệ này làm được gì sau khi cơn sốt qua đi, hãy tách 3 thứ thường được rao bán cùng nhau. Đó là mã ghi trên chuỗi khối, tệp tác phẩm và quyền sử dụng tác phẩm.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "## Mua NFT là mua gì?\r\n"
+          ]
+        ],
+        [
+          44,
+          17,
+          [
+            "NFT là một loại mã đại diện cho một đơn vị có thể được nhận diện riêng. Với chuẩn ERC 721 trên Ethereum, cần biết cả địa chỉ hợp đồng và mã định danh của đơn vị ấy. Cùng số 27 có thể xuất hiện trong nhiều bộ sưu tập do các hợp đồng khác nhau phát hành.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "### Bản ghi và bức tranh nằm ở đâu?\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Một hợp đồng có thể cung cấp đường dẫn tới phần mô tả gồm tên, thuộc tính và địa chỉ của ảnh. Nếu ảnh ở máy chủ riêng của nhà phát hành, máy chủ ấy có thể ngừng hoạt động trong khi bản ghi chuyển nhượng vẫn còn. Cũng có dự án lưu dữ liệu trực tiếp trên chuỗi. Muốn biết mình sẽ truy cập được gì, phải xem cách dự án cụ thể lưu tác phẩm.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Một mã định danh riêng không làm cho các điểm ảnh trong tệp trở nên không thể sao chép. Người khác có thể lưu một bản ảnh hoặc tạo mã khác trỏ tới cùng tệp. Điều cần xác minh là người phát hành có quyền làm vậy hay không.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "### Ai có quyền in tranh lên áo?\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Hãy hình dung họa sĩ cho phép người mua trưng bày tác phẩm trên trang cá nhân. Muốn in tranh lên áo để bán, người mua phải xem giấy phép có bao gồm khai thác thương mại hay không. Lịch sử chuyển nhượng tự nó không trả lời câu hỏi đó.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Báo cáo chung năm 2024 của cơ quan bản quyền và cơ quan sáng chế, nhãn hiệu Mỹ phân tích sự nhầm lẫn giữa quyền đối với NFT và quyền sở hữu trí tuệ liên quan. Kết luận về một giao dịch cụ thể còn phụ thuộc hợp đồng và pháp luật áp dụng.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "## Nghệ sĩ, người sưu tầm và nhà phát hành trò chơi\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Một họa sĩ phát hành 30 bản đánh số của cùng một tác phẩm có thể dùng NFT để người sưu tầm theo dõi đường đi của từng bản. Người mua vẫn cần một cách độc lập để biết địa chỉ phát hành nào thực sự do họa sĩ công bố.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "### Nghệ sĩ có được trả tiền mỗi lần bán lại?\r\n"
+          ]
+        ],
+        [
+          82,
+          49,
+          [
+            "Chuẩn ERC 2981 cho phép bên mua bán tra cứu người nhận và khoản tiền bản quyền đề xuất theo giá bán. Việc một nơi giao dịch đọc thông tin đó và thực sự chuyển tiền là bước khác.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Giả sử mức đề xuất là 5% và bản số 27 được bán lại với giá 2 triệu đồng. Khoản dự kiến là 100.000 đồng nếu nơi giao dịch áp dụng mức ấy. Một lần chuyển giữa 2 ví của cùng một người lại không nhất thiết là giao dịch mua bán. Chỉ đếm số lần chuyển sẽ không tính được thu nhập của họa sĩ.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "### Khi mã đi kèm một món đồ thật\r\n"
+          ]
+        ],
+        [
+          138,
+          23,
+          [
+            "Một nhãn hàng có thể phát hành chứng nhận cho một chiếc túi. Muốn đối chiếu chiếc túi cũ với chứng nhận, người mua phải biết dấu hiệu nào gắn 2 thứ với nhau. Nếu chiếc túi đổi chủ mà chứng nhận vẫn ở người bán, hoặc ngược lại, lịch sử của chúng đã tách ra.\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "### Vật phẩm còn dùng được khi trò chơi đóng cửa không?\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Những trò chơi như Axie Infinity và các thế giới ảo như The Sandbox khiến nhiều người chú ý đến khả năng chuyển nhượng vật phẩm. Tuy nhiên, hình dáng, công dụng và luật sử dụng vật phẩm vẫn phụ thuộc vào phần mềm nhận biết nó.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Giả sử một trò chơi cho phép nhân vật mang chiếc áo đặc biệt khi tài khoản có một mã nhất định. Sau khi máy chủ đóng cửa, người chơi có thể vẫn giữ mã. Để mặc được áo ở trò chơi khác, nhà phát triển thứ hai phải tạo hình chiếc áo và quyết định cho phép sử dụng. Không có gì trong bản ghi chuyển nhượng buộc họ làm việc ấy.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "## Khi nào giá NFT mang dấu hiệu đầu cơ?\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Giá tăng nhanh chưa đủ để kết luận có bong bóng. Cần xem người mua kỳ vọng nhận được gì, có bao nhiêu giao dịch độc lập và mức giá được nhắc tới là giá chào bán hay giá đã có người trả.\r\n"
+          ]
+        ],
+        [
+          174,
+          41,
+          [
+            "Một bộ sưu tập có 1.000 mã. Bản hiếm nhất vừa được mua với giá 50 triệu đồng. Nhân con số đó với 1.000 sẽ cho ra 50 tỷ đồng, nhưng không hề cho biết có bao nhiêu người sẵn sàng mua các bản còn lại ở cùng mức giá.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "### Giá niêm yết và khả năng bán lại\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Ngay cả giá chào thấp nhất trong bộ sưu tập cũng là điều người bán mong nhận. Nếu không có ai đặt mua, chủ sở hữu muốn bán ngay có thể phải chấp nhận mức thấp hơn nhiều.\r\n"
+          ]
+        ],
+        [
+          222,
+          25,
+          [
+            "Một bản ghi giao dịch còn cho thấy các địa chỉ tham gia chứ không tự chứng minh những địa chỉ ấy thuộc về những người độc lập. Vì thế, tổng giá trị chuyển nhượng lớn chưa đủ để kết luận có đông người mua thực.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "### Điều gì còn lại sau cơn sốt?\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "Một người sưu tầm có thể muốn giữ bản số 27 vì đã theo dõi họa sĩ từ buổi triển lãm đầu tiên. Người khác mua cùng giá chỉ vì tin tuần sau sẽ bán được gấp đôi. Họ đang chịu những rủi ro khác nhau dù nhìn vào cùng một bảng giá.\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "Với người đầu tiên, khả năng tìm lại tác phẩm và chứng cứ về nguồn gốc quan trọng ngay cả lúc thị trường im ắng. Với người thứ hai, chỉ cần không còn người mua tiếp là lý do ban đầu để xuống tiền đã mất.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "## Nếu ngày mai không bán lại được\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "Thử gác bảng giá sang một bên rồi đọc lại lời chào bán. Bạn còn xem được tác phẩm ở đâu, được dùng nó vào việc gì và ai có trách nhiệm duy trì dịch vụ đi kèm? Nếu cả 3 câu đều chưa có lời đáp, giá của lần giao dịch trước khó cho biết bạn đang nhận được gì.\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          262,
+          1,
+          [
+            "– [Danh tính kỹ thuật số trong kỷ nguyên Web3](https://nhavan.vn/bai-viet/danh-tinh-ky-thuat)\r\n"
+          ]
+        ],
+        [
+          264,
+          33,
+          [
+            "– [Bên trong khung cảnh nghệ thuật trí tuệ nhân tạo kỳ lạ mới nổi tại London](https://nhavan.vn/bai-viet/nghe-thuat-ai)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:26:00.417784+07:00"
+    },
+    "cam-nang-seo.md": {
+      "before": "c63efe4b7744edbfca81996fdc92f37336af5900e663dba166c5a7713c9eaefa",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: search console, y dinh tim kiem.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Cẩm nang SEO cho người viết và biên tập",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · cẩm nang seo cho người viết = Chưa gửi được truy vấn · 20261231-212206.csv · Cẩm nang SEO cho người viết và biên tập",
+        "  W L28: kiểm tra thuật ngữ có thông dụng: URL",
+        "  W L42: kiểm tra thuật ngữ có thông dụng: URL",
+        "  W L88: kiểm tra thuật ngữ có thông dụng: URL",
+        "  W L130: kiểm tra thuật ngữ có thông dụng: URL",
+        "Bổ sung tags: search console, y dinh tim kiem."
+      ],
+      "sources": [
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "https://developers.google.com/search/docs/appearance/title-link",
+        "https://developers.google.com/search/docs/appearance/snippet",
+        "https://support.google.com/webmasters/answer/7576553?hl=vi",
+        "https://support.google.com/google-ads/answer/7337243?hl=vi",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "768b67b6d0097a51af80c6815ac7f92b1233b9719b64f51f785a82d07049f2f8",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Cẩm nang SEO cho người viết và biên tập\r\n",
+            "description: Cách dùng Search Console và Keyword Planner để chọn bài cần sửa, xác định nhu cầu tìm kiếm, lập dàn ý, đặt liên kết nội bộ và đo hiệu quả sau khi cập nhật.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - search console\r\n",
+            "  - y dinh tim kiem\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Một bài hướng dẫn đọc thơ có nhiều lượt hiển thị cho câu hỏi cách ngắt nhịp thơ lục bát. Người đọc bấm vào lại phải đi qua 6 mục về lịch sử thể thơ mới gặp ví dụ đầu tiên. Nên sửa bài cũ hay viết một bài khác?_\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Để quyết định, hãy mở cùng lúc trang bài viết và báo cáo truy vấn của đúng trang ấy. Một bên cho biết ta đang hứa và đang trả lời điều gì. Bên kia cho biết với những câu hỏi nào Google đã hiển thị trang. Ví dụ đọc thơ dưới đây là tình huống minh họa cho quy trình biên tập SEO.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "## Chọn trang cần sửa trong Search Console\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Trong báo cáo hiệu suất kết quả tìm kiếm, chọn loại tìm kiếm trên web, lọc theo URL chính xác rồi mở bảng truy vấn. Ghi lại thời gian, quốc gia và thiết bị nếu có lọc. Đừng lấy một truy vấn nổi bật của toàn website làm bằng chứng rằng bài đang đọc nhận được truy vấn ấy.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "### Đọc 4 chỉ số cùng nhau\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Lượt hiển thị cho biết kết quả đã xuất hiện theo cách Google ghi nhận. Lượt nhấp cho biết số lần người tìm đi từ kết quả đến trang. Tỷ lệ nhấp bằng số lượt nhấp chia cho số lượt hiển thị. Vị trí trung bình có thể thay đổi khi trang bắt đầu xuất hiện cho nhiều câu hỏi mới.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Giả sử kỳ đầu có 40 lượt nhấp trên 1.000 lượt hiển thị. Kỳ sau có 60 lượt nhấp trên 2.000 lượt hiển thị. Tỷ lệ nhấp giảm từ 4% xuống 3%, trong khi số lần người đọc đến trang tăng thêm 20. Trước khi đổi tiêu đề, hãy xem nhóm truy vấn nào tạo ra 1.000 lượt hiển thị tăng thêm.\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "### Đối chiếu trên cùng điều kiện\r\n"
+          ]
+        ],
+        [
+          36,
+          49,
+          [
+            "Có thể bắt đầu bằng 2 kỳ 28 ngày liền nhau có đủ dữ liệu. Với bài phục vụ mùa thi, nên nhìn thêm cùng giai đoạn năm trước nếu có. Đừng so một tuần sát kỳ thi với một tuần nghỉ hè rồi quy toàn bộ chênh lệch cho lần sửa bài.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Nếu trang từng đổi đường dẫn, ghi riêng dữ liệu của đường dẫn cũ và mới. Kiểm tra URL mà Google chọn làm bản chính. Một bộ lọc chứa vài chữ trong đường dẫn có thể lấy cả những bài khác có tên gần giống.\r\n"
+          ]
+        ],
+        [
+          90,
+          9,
+          [
+            "Google ẩn một số truy vấn để bảo vệ quyền riêng tư. Tổng các dòng nhìn thấy vì thế có thể thấp hơn tổng trên biểu đồ. Một câu không xuất hiện trong bảng chưa đủ để kết luận chưa ai tìm.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "### Lập phiếu biên tập\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Với bài đọc thơ, phiếu cần ghi câu hỏi về ngắt nhịp, vị trí hiện tại của ví dụ, phần lịch sử cần giữ và việc định làm. Chẳng hạn, đưa một cặp câu có đánh dấu nhịp lên trước, sau đó mới giải thích những trường hợp có thể đọc khác. Ghi ngày sửa để lần sau còn biết đang so với bản nào.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "## Tìm và phân loại truy vấn với Keyword Planner\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Trong Công cụ lập kế hoạch từ khóa của Google Ads, bắt đầu với vài cách diễn đạt lấy từ bài, câu hỏi của độc giả và báo cáo truy vấn. Chẳng hạn, cách ngắt nhịp thơ lục bát, nhịp 2/2/2 và cách đọc thơ 6/8. Chọn đúng địa điểm, ngôn ngữ, mạng tìm kiếm và kỳ thống kê.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Lưu danh sách đã nhập cùng bảng kết quả. Ghi riêng cụm được gộp với biến thể gần nghĩa, cụm không thấy dòng và cụm chưa gửi được. Không điền số 0 thay cho dữ liệu vắng mặt.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "### Dữ liệu quảng cáo trả lời câu hỏi nào?\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Lượng tìm kiếm trung bình phản ánh ước tính theo phạm vi đã chọn. Nó không phải dự báo số lượt một website sẽ nhận. Mức cạnh tranh trong công cụ này liên quan đến nhà quảng cáo, không đo độ khó để một bài viết xuất hiện trong kết quả tự nhiên.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Nếu một truy vấn rất cụ thể đã đưa người đọc đến bài nhưng công cụ quảng cáo không tách được số liệu, hãy giữ lại bằng chứng từ Search Console. Mỗi nguồn trả lời một câu hỏi khác nhau.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "### Đọc kết quả tìm kiếm như một người cần lời giải\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Mở vài kết quả phù hợp bằng tiếng Việt. Ghi xem người đọc gặp định nghĩa, bài mẫu, video đọc thành tiếng hay bài tập. Đọc đến chỗ lời hứa ở tiêu đề được thực hiện. Nếu đa số chỉ liệt kê các kiểu nhịp, một ví dụ cho thấy đổi chỗ ngắt làm đổi nghĩa câu thơ có thể hữu ích.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Với bài hướng dẫn, người đọc cần tự làm được một việc. Với bài so sánh, họ cần căn cứ để chọn. Với người tìm tên một tác phẩm cụ thể, đưa họ đến đúng văn bản và nguồn có thể quan trọng hơn viết thêm một phần dẫn dài.\r\n"
+          ]
+        ],
+        [
+          124,
+          77,
+          [
+            "Không cần cố đưa mọi biến thể từ khóa vào đề mục. Nếu 3 cách hỏi đều được giải quyết bằng cùng một ví dụ, hãy viết một câu dẫn tự nhiên rồi dành chỗ cho ví dụ ấy.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "## Khi nào nên tách bài trong một cụm chủ đề?\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Bài tổng quan về đọc thơ có thể giới thiệu vần, nhịp, hình ảnh và giọng điệu. Một bài chuyên về lục bát có thể cần nhiều cặp câu, bản đọc và bài tập. Chúng có thể dùng chung thuật ngữ mà vẫn phục vụ 2 nhu cầu khác nhau.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "### Sửa ngay trong bài khi câu trả lời còn thiếu một bước\r\n"
+          ]
+        ],
+        [
+          210,
+          27,
+          [
+            "Nếu chỉ cần người đọc nhìn thấy vị trí dừng trong một câu 6 tiếng, thêm một ví dụ vào phần nhịp có thể đã đủ. Một trang mới chỉ nhắc lại cùng định nghĩa sẽ buộc người đọc mở thêm trang để nhận rất ít thông tin.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "### Tách bài khi có một công việc độc lập\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Nếu độc giả muốn luyện đọc, so sánh nhiều cách ngắt và tự kiểm tra, một bài thực hành có thể đứng riêng. Bài tổng quan vẫn nên có một ví dụ hoàn chỉnh rồi mới dẫn người muốn luyện tiếp sang bài kia.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Với truy vấn nghi có nhiều trang cùng trả lời, lọc truy vấn rồi mở bảng trang trong Search Console. Đọc từng URL và xem các trang có thay nhau xuất hiện cho cùng một mục đích hay không. Chỉ có vài từ giống nhau trong tiêu đề chưa đủ lý do để gộp bài.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "### Đặt liên kết ở chỗ câu hỏi mới nảy sinh\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Khi đang giải thích vì sao dấu phẩy không phải lúc nào cũng là chỗ ngắt nhịp, một liên kết đến bài đọc thành tiếng có ích hơn liên kết trên chữ thơ ở đầu trang. Dùng nhãn cho biết người đọc sẽ gặp gì và mở thử trang đích để kiểm tra.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "## Lập dàn ý từ việc người đọc cần làm\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "Trước khi viết đề mục, hãy hoàn thành một câu. Đọc xong, người đọc có thể tự đánh dấu chỗ ngắt trong một cặp lục bát và giải thích vì sao họ chọn cách đọc ấy. Câu này giúp người viết nhận ra phần nào cần ví dụ, phần nào chỉ là kiến thức bổ sung.\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "### Một dàn ý mẫu cho bài thực hành\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Mở bằng một cặp câu có nguồn, ghi rõ bản đang dùng. Cho người đọc thử đọc thành tiếng trước khi xem đáp án. Sau đó giới thiệu cách đếm tiếng, đánh dấu nhịp và đọc lại để nghe chỗ đổi giọng.\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "Ở phần tiếp theo, đặt 2 cách ngắt cạnh nhau. Giải thích mỗi cách làm nổi bật từ nào và vì sao một cách có thể không hợp với mạch câu. Kết thúc bằng một cặp câu khác để người đọc tự thử, kèm lời giải có thể đối chiếu.\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "### Chuẩn bị nguồn trước khi viết lời bình\r\n"
+          ]
+        ],
+        [
+          262,
+          1,
+          [
+            "Với thơ, kiểm tra tên tác giả, ấn bản, dấu câu và cách xuống dòng. Nếu 2 bản in khác nhau, ghi rõ bản nào được dùng để phân tích. Dấu gạch đánh nhịp do người biên tập thêm nên nằm ở bản minh họa, tách khỏi nguyên văn.\r\n"
+          ]
+        ],
+        [
+          264,
+          1,
+          [
+            "Với số liệu, ghi đơn vị, thời gian, phạm vi và nguồn ngay lúc thu thập. Một con số không còn truy được mẫu số thì chưa nên dùng làm luận cứ.\r\n"
+          ]
+        ],
+        [
+          266,
+          1,
+          [
+            "### Đọc thử từ giữa bài\r\n"
+          ]
+        ],
+        [
+          268,
+          1,
+          [
+            "Người tìm kiếm có thể đến thẳng một mục qua liên kết được chia sẻ. Hãy đọc riêng mục ấy. Nếu câu đầu mở bằng như đã nói ở trên, thử thay bằng tên thao tác hoặc đối tượng đang được giải thích.\r\n"
+          ]
+        ],
+        [
+          270,
+          1,
+          [
+            "## Biên tập và kiểm tra trước khi đăng\r\n"
+          ]
+        ],
+        [
+          272,
+          1,
+          [
+            "Viết tiêu đề sau khi đã biết bài thực hiện được lời hứa nào. Với ví dụ này, _Cách ngắt nhịp thơ lục bát qua 2 cách đọc_ mô tả rõ hơn một nhan đề chỉ ghi _Thơ lục bát._ Nếu bài chỉ có một ví dụ, đừng hứa một bộ bài tập.\r\n"
+          ]
+        ],
+        [
+          274,
+          101,
+          [
+            "Mô tả trang có thể cho biết độc giả sẽ được thử đánh dấu nhịp và so sánh lời giải. Google có thể chọn đoạn khác trong bài để tạo phần trích theo từng truy vấn. Giới hạn ký tự của tòa soạn là quy ước biên tập, không bảo đảm kết quả sẽ hiển thị nguyên văn.\r\n"
+          ]
+        ],
+        [
+          378,
+          1,
+          [
+            "### Kiểm tra trên màn hình nhỏ\r\n"
+          ]
+        ],
+        [
+          380,
+          1,
+          [
+            "Đọc thử đoạn mở, mở mục lục và chạm vào từng đường dẫn quan trọng. Với bài thơ, nhìn kỹ những câu tự xuống hàng vì màn hình hẹp. Người đọc có phân biệt được dòng thơ mới với phần còn lại của dòng trước không?\r\n"
+          ]
+        ],
+        [
+          382,
+          1,
+          [
+            "Nếu dùng ảnh có đánh dấu nhịp, cung cấp cả bản chữ để người không nhìn được ảnh vẫn theo dõi được. Phần mô tả ảnh nói rõ điều có ý nghĩa trong ảnh thay vì lặp danh sách từ khóa.\r\n"
+          ]
+        ],
+        [
+          384,
+          1,
+          [
+            "### Lưu lại điều đã sửa\r\n"
+          ]
+        ],
+        [
+          386,
+          1,
+          [
+            "Ghi tiêu đề cũ và mới, đoạn đã di chuyển, liên kết đã đổi, nguồn bổ sung cùng ngày cập nhật. Kiểm tra trang có thể truy cập, liên kết chính trỏ đúng URL và không có chỉ dẫn vô tình ngăn lập chỉ mục. Khi trang đã lên mạng, dùng công cụ kiểm tra URL để xem trạng thái Google ghi nhận.\r\n"
+          ]
+        ],
+        [
+          388,
+          1,
+          [
+            "## Đo lại sau khi Google thu thập bản mới\r\n"
+          ]
+        ],
+        [
+          390,
+          1,
+          [
+            "Đợi đủ dữ liệu sau lần thu thập mới rồi so cùng trang, cùng nhóm truy vấn và cùng bộ lọc. Nếu lượt nhấp tăng chủ yếu nhờ một câu hỏi ngoài dự kiến, hãy đọc xem bài đã trả lời câu ấy đến đâu. Nếu mẫu vẫn quá nhỏ, ghi nhận chưa đủ dữ liệu.\r\n"
+          ]
+        ],
+        [
+          392,
+          1,
+          [
+            "Với bài đọc thơ, còn một phép thử không có trong báo cáo tìm kiếm. Đưa cặp câu cuối cho người chưa đọc lời giải. Họ có tự đánh dấu được nhịp và giải thích lựa chọn của mình không?\r\n"
+          ]
+        ],
+        [
+          394,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          396,
+          1,
+          [
+            "– [Cẩm nang tối ưu thuật toán tìm kiếm của Google](https://nhavan.vn/bai-viet/toi-uu-seo)\r\n"
+          ]
+        ],
+        [
+          398,
+          49,
+          [
+            "– [Cẩm nang tối ưu AI Overviews cho nội dung Google](https://nhavan.vn/bai-viet/toi-uu-aio)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:26:00.417784+07:00"
+    },
+    "can-bang-cuoi-tuan.md": {
+      "before": "f87df23538510a75a31a77b7a663f7ae069b699d98b5faa43f55e7244e05805a",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: nghi ngoi cuoi tuan, phuc hoi sau gio lam.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Làm sao để cuối tuần thật sự được nghỉ?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · cân bằng công việc cuối tuần = Chưa gửi được truy vấn · 20261231-212206.csv · Làm sao để cuối tuần thật sự được nghỉ?",
+        "Bổ sung tags: nghi ngoi cuoi tuan, phuc hoi sau gio lam."
+      ],
+      "sources": [
+        "https://doi.org/10.1037/1076-8998.12.3.204",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "4b8452b81c88603f503c121d6c3f37a06391607c5fe8d9da8123ebe13e6e743e",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Làm sao để cuối tuần thật sự được nghỉ?\r\n",
+            "description: Vẽ một bức tranh, tập nói vài câu ngoại ngữ hay dọn lại góc phòng, chọn việc gì để tạm rời công việc mà không biến cuối tuần thành một danh sách nhiệm vụ?\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - nghi ngoi cuoi tuan\r\n",
+            "  - phuc hoi sau gio lam\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Chiều thứ sáu, bạn khép máy tính sau một tuần nghe người khác kể chuyện xin nghỉ, chuyển việc và những bất hòa trong nhóm. Sáng thứ bảy, đang rửa cốc, bạn chợt nghĩ ra câu đáng lẽ nên nói trong buổi gặp hôm qua._\r\n"
+          ]
+        ],
+        [
+          20,
+          13,
+          [
+            "Với người làm nhân sự, rời văn phòng chưa chắc đã là rời công việc. Vẽ, học thêm một thứ tiếng hay dọn lại góc phòng đều có thể giúp mình chuyển sự chú ý sang việc khác. Nên chọn việc nào còn tùy sau tuần vừa rồi mình đang thiếu điều gì.\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "## Vẽ một bức tranh không cần nộp cho ai\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Trong nghiên cứu về phục hồi sau giờ làm, Sabine Sonnentag và Charlotte Fritz phân biệt 4 trải nghiệm. Đó là tạm tách khỏi công việc trong suy nghĩ, thư giãn, làm chủ một kỹ năng và có quyền chọn cách dùng thời gian của mình. Cùng một hoạt động có thể đáp ứng điều này mà lại gây khó cho điều khác.\r\n"
+          ]
+        ],
+        [
+          40,
+          25,
+          [
+            "Chẳng hạn, sau một tuần phải đánh giá hồ sơ, bạn muốn làm một việc không cần phân loại tốt xấu. Thử lấy bút chì vẽ cái cốc trên bàn. Chỗ quai cốc nối với thân ở đâu? Phần bóng đổ chạm tới mép bàn chưa? Muốn vẽ tiếp, bạn phải nhìn lại vật vẫn cầm mỗi ngày.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "### Khi nào mình quên nhìn đồng hồ?\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Nhà tâm lý học Mihaly Csikszentmihalyi dùng khái niệm dòng chảy để mô tả trạng thái mải mê với việc đang làm. Một thử thách vừa sức và phản hồi mà ta nhận ra ngay có thể giúp duy trì sự chú ý. Nét chì vừa đặt xuống đã cho bạn biết chiếc quai đang quá rộng hay quá hẹp.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Nếu vẽ cả căn phòng khiến mình nản, chỉ vẽ một vật. Nếu đã quen vẽ, thử cùng một vật lúc nắng mới vào cửa và khi trời sắp tối. Có thể bạn sẽ thích thú vì thấy 2 màu khác nhau trên một cái cốc vẫn tưởng là trắng.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Và nếu hôm nay chỉ muốn ngồi tô màu theo hình có sẵn, chẳng có lý do gì phải tự giao thêm một bài khó. Quyền chọn mức độ cố gắng cũng là một phần của ngày nghỉ.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "## Học ngoại ngữ khi không có kỳ thi\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Ngày thường, bạn là người được hỏi về những từ viết tắt trong quy định công ty. Cuối tuần, đến lượt bạn phải hỏi lại một từ trong câu chuyện rất đơn giản. Được làm người mới học đôi khi dễ chịu vì mình không phải có sẵn câu trả lời.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "### Bắt đầu từ một việc mình vốn thích\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Người thích nấu ăn có thể xem một đoạn hướng dẫn bằng thứ tiếng đang học. Xem lần đầu để biết người đầu bếp làm gì. Xem lại đoạn mình tò mò để nghe cách họ gọi động tác thái mỏng, đảo đều hay vặn nhỏ lửa.\r\n"
+          ]
+        ],
+        [
+          84,
+          57,
+          [
+            "Đến lúc làm bếp, thử nói lại một câu vừa nghe. Nếu nhớ được câu ấy khi đang cầm dao thái hành, bạn đã có một tình huống để dùng từ mà không cần tự kiểm tra cả danh sách.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Với người cả tuần học để thi chứng chỉ phục vụ công việc, mở thêm một ứng dụng học từ có thể chỉ kéo dài cảm giác đang chạy cho kịp hạn. Hôm ấy, nghe một câu chuyện bằng tiếng mẹ đẻ cũng được. Chỉ người nghỉ mới biết việc nào còn khiến mình thấy hứng thú.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "## Dọn một góc phòng để có chỗ nghỉ\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Có khi sáng thứ bảy ta vẫn nghĩ đến công việc vì ngay cạnh chỗ ăn sáng là chồng hồ sơ chưa xong. Trước khi cất chúng đi, thử ghi một dòng về việc đầu tiên cần làm khi trở lại. Ghi đủ cụ thể để thứ hai không phải ngồi nhớ mình đã dừng ở đâu.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "### Chọn một chỗ có thể dùng ngay sau khi dọn\r\n"
+          ]
+        ],
+        [
+          152,
+          31,
+          [
+            "Nếu muốn có chỗ ngồi đọc, bắt đầu từ chiếc ghế đang chất quần áo. Cất quần áo, kéo ghế ra chỗ đủ sáng rồi ngồi xuống đọc. Cả căn phòng có thể chưa ngăn nắp nhưng bạn đã có thứ mình cần.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Một số người thích những việc lặp lại như rửa bát, gấp khăn hay lau lá cây. Kết quả hiện ra ngay dưới tay. Nhưng với người đã làm gần hết việc nhà suốt tuần, thêm một buổi tổng vệ sinh khó gọi là nghỉ ngơi.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "### Ai được nghỉ khi nhà đã sạch?\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Nếu cả nhà cùng dùng căn bếp, có thể chia cả phần nghĩ xem cần mua gì, phần đi chợ và phần dọn sau bữa ăn. Người vẫn phải nhắc từng việc có thể chưa thật sự được nghỉ dù đã có người giúp rửa bát.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Ở cơ quan cũng vậy. Nếu cuối tuần nào nhóm nhân sự cũng phải giải quyết tin nhắn gấp, cần xem lại cách phân công trực, việc nào có thể chờ và ai có quyền xử lý. Một sở thích cá nhân khó bù cho lịch làm việc không có lúc ngắt.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "## Để dành một khoảng trống cho cuối tuần\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Tuần này có thể bạn muốn vẽ, tuần sau lại muốn đi bộ cùng một người bạn. Nếu tới cuối ngày mới nhận ra cả buổi chiều mình không nghĩ đến cuộc họp hôm thứ sáu, cứ để buổi chiều ấy kết thúc như vậy. Không cần chấm điểm nó.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "– [Gu thẩm mỹ cá nhân trong thời đại thuật toán](https://nhavan.vn/bai-viet/nghe-thuat-so-thich)\r\n"
+          ]
+        ],
+        [
+          202,
+          21,
+          [
+            "– [Vì sao xã hội phải học lại cách thất bại để khôn ngoan hơn?](https://nhavan.vn/bai-viet/hoc-cach-that-bai)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:26:00.417784+07:00"
+    },
+    "chua-hieu-phu-nu.md": {
+      "before": "5c6cf3dee46607bd49d32d950ba0c1fe3692967ab29e8a5c7491baf724f97969",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: lang nghe trong tinh yeu, dinh kien gioi.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao đàn ông thường hiểu sai về phụ nữ?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · vì sao đàn ông không hiểu phụ nữ = Chưa gửi được truy vấn · 20261231-212206.csv · Vì sao đàn ông thường hiểu sai về phụ nữ?",
+        "Bổ sung tags: lang nghe trong tinh yeu, dinh kien gioi."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/beauvoir/",
+        "https://www.theguardian.com/books/2021/dec/15/bell-hooks-best-quotes-feminism-race",
+        "https://www.gutenberg.net.au/ebooks02/0200931h.html",
+        "https://en.wikiquote.org/wiki/Carl_Jung",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ad4eb225a395c9d1c17338c4b3bc03142e46a5ab6ad30340c64871d15345bd06",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Từ thói quen đoán ý đến việc vội đưa lời khuyên, nhìn lại những điều khiến một người đàn ông khó lắng nghe người phụ nữ ngay bên cạnh mình trong cuộc sống.\r\n"
+          ]
+        ],
+        [
+          19,
+          0,
+          [
+            "  - lang nghe trong tinh yeu\r\n",
+            "  - dinh kien gioi\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Cô ấy kể rằng hôm nay phải ở lại cơ quan đến tối. Anh mở điện thoại tìm ngay mấy chỗ đang tuyển người. Cô im lặng. Anh nghĩ mình vừa làm điều có ích, còn cô vẫn đang đợi anh hỏi chuyện gì đã xảy ra._\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Gọi phụ nữ là một bí ẩn nghe có vẻ lãng mạn. Nhưng một khi đã tin người trước mặt vốn khó hiểu, ta dễ bỏ qua những lúc cô ấy nói rất rõ mà mình lại mải trả lời một câu hỏi khác.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "## Những vai đã được phân từ trước\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Một đứa trẻ được khen là biết ý vì thấy khách đến đã tự đi lấy nước. Đứa khác được khen là tháo vát vì sửa được cái quạt. Nếu gia đình cứ giao cho con gái việc nhìn xem ai cần gì, còn con trai việc sửa cái gì đã hỏng, mỗi đứa sẽ có nhiều năm luyện một kiểu chú ý riêng.\r\n"
+          ]
+        ],
+        [
+          31,
+          43,
+          [
+            "Khi lớn lên, một người có thể thấy rõ sự mệt mỏi của bạn đời trước khi nghe lời than. Người kia lại sốt ruột chờ một vấn đề cụ thể để bắt tay giải quyết. Đó là những thói quen có thể học và thay đổi, không phải số phận gắn với giới tính.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "### Ai là người được quyền định nghĩa người kia?\r\n"
+          ]
+        ],
+        [
+          79,
+          11,
+          [
+            "Trong _Giới tính thứ hai,_ Simone de Beauvoir phân tích cách đàn ông được coi là chủ thể mặc nhiên, còn phụ nữ được mô tả trong tương quan với họ. Một biểu hiện gần gũi là khi ta chỉ kể về một người qua những gì cô ấy đem lại cho chồng con.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Một người mẹ rất tận tụy có thể vừa nhận được lời mời đi học xa. Nếu mọi câu hỏi đều xoay quanh ai sẽ nấu cơm và đưa con đến trường, cả nhà có thể bàn hết một buổi mà không ai biết cô muốn học điều gì.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "### Phần việc phải nhớ thay người khác\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Người đặt lịch khám cho con thường còn phải nhớ lần trước bác sĩ dặn gì, hôm nào con thi, đường nào hay tắc và trong nhà ai có thể xin nghỉ. Khi một người nói cứ bảo anh làm gì cũng được, họ có thể thật lòng muốn giúp mà vẫn để toàn bộ phần tính toán cho bạn đời.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Thử nhận trọn một việc, kể cả nhớ ngày, chuẩn bị giấy tờ và hỏi lại kết quả. Lúc đó mới dễ hiểu vì sao một việc tưởng chỉ mất nửa giờ lại khiến người kia bận tâm từ nhiều hôm trước.\r\n"
+          ]
+        ],
+        [
+          101,
+          53,
+          [
+            "Có người rất muốn ngồi nghe nhưng chỉ chịu được vài phút im lặng trước nỗi buồn của người bên cạnh. Đề nghị một giải pháp giúp họ bớt lúng túng. Muốn hiểu phản ứng ấy, cũng nên hỏi chính họ đã được đón nhận ra sao những lần để lộ nỗi buồn.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "## Người đàn ông học cách giấu cảm xúc từ đâu?\r\n"
+          ]
+        ],
+        [
+          159,
+          13,
+          [
+            "Trong _The Will to Change,_ bell hooks viết về cái giá mà con trai phải trả khi được dạy rằng muốn thành đàn ông thì phải dập tắt một phần đời sống cảm xúc của mình.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "Một cậu bé ngã đau, vừa khóc đã được nhắc con trai không khóc. Cậu học cách nín trước khi học cách nói mình đau ở đâu. Nhiều năm sau, đứng trước nước mắt của người yêu, câu đầu tiên bật ra có thể vẫn là đừng khóc nữa.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Hiểu thói quen ấy từ đâu đến không xóa trách nhiệm của người đang làm người khác tổn thương. Nhưng nó cho anh một chỗ để tập lại. Thay vì cố làm nước mắt ngừng rơi, anh có thể hỏi em có muốn anh ngồi đây một lát không.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "### Khi một lời khuyên đến quá sớm\r\n"
+          ]
+        ],
+        [
+          181,
+          57,
+          [
+            "Nếu người kia thực sự muốn đổi việc, danh sách tuyển dụng có thể hữu ích. Nhưng giả sử điều làm cô buồn là đồng nghiệp nhận hết công lao của cả nhóm. Gợi ý nghỉ việc ngay lúc ấy có thể khiến cô nghĩ anh cũng không muốn nghe đến phần công sức của mình.\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "Trong _Modern Man in Search of a Soul,_ Carl Jung dùng một so sánh về phản ứng hóa học để nói đến điều xảy ra khi 2 người thực sự gặp nhau.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Điều đáng chú ý trong so sánh ấy là cả 2 cùng thay đổi. Nếu bước vào cuộc trò chuyện chỉ để tìm cách thuyết phục cô ấy nhận giải pháp mình đã chọn, anh đã quyết định từ trước ai là người cần thay đổi.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Có thể sau khi nghe, anh nhận ra chính mình từng vô tình nói thay cô trong một bữa cơm gia đình. Lúc ấy việc cần làm ngay không phải là tìm một câu an ủi hay hơn mà là trả lại cho cô quyền tự trả lời ở lần sau.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "## Khi sự ngưỡng mộ che khuất người thật\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Một lời khen cũng có thể trở thành gánh nặng. Người quen nghe câu em lúc nào cũng mạnh mẽ có thể băn khoăn liệu mình còn được phép nói hôm nay em không làm nổi nữa không.\r\n"
+          ]
+        ],
+        [
+          253,
+          75,
+          [
+            "Thử nghĩ đến người phụ nữ được cả nhà khen là lo được mọi việc. Khi cô nhờ người khác đón con, điều cô cần có lẽ là một câu xác nhận giờ đón. Nhắc lại cô giỏi xoay xở thế nào có thể khiến cô phải làm nốt việc vừa nhờ.\r\n"
+          ]
+        ],
+        [
+          331,
+          1,
+          [
+            "### Một tiếng nói không đại diện cho tất cả\r\n"
+          ]
+        ],
+        [
+          333,
+          7,
+          [
+            "Trong _Three Guineas,_ Virginia Woolf đặt lời sau vào miệng một người đứng ngoài khi bàn về lòng yêu nước, chiến tranh và vị trí của phụ nữ trong xã hội Anh.\r\n"
+          ]
+        ],
+        [
+          343,
+          1,
+          [
+            "Nếu tách câu ấy khỏi cuộc tranh luận về quốc gia và chiến tranh, ta dễ biến nó thành một tuyên bố chung rằng phụ nữ không gắn bó với quê hương. Đó cũng là một cách nghe sai. Điều cần hỏi là người đang nói từng được trao những quyền gì và giờ đây được yêu cầu hy sinh cho điều gì.\r\n"
+          ]
+        ],
+        [
+          345,
+          1,
+          [
+            "## Đứng bên cạnh một người có thể tự lo cho mình\r\n"
+          ]
+        ],
+        [
+          347,
+          1,
+          [
+            "Một người có thể tự kiếm sống, tự quyết định và vẫn muốn có bạn đồng hành. Tôn trọng khả năng tự lo của cô không có nghĩa cứ thấy cô đang làm được thì để cô làm một mình.\r\n"
+          ]
+        ],
+        [
+          349,
+          1,
+          [
+            "Khi cô kể hôm nay sẽ về muộn, anh có thể hỏi tối nay em muốn anh nghe chuyện hay cùng nghĩ cách xử lý. Cũng có lúc chẳng cần hỏi thêm điều lớn lao nào. Anh biết cả 2 đều phải ăn tối nên nhận phần nấu cơm.\r\n"
+          ]
+        ],
+        [
+          351,
+          35,
+          [
+            "Nếu muốn nói thành lời điều mình mong làm cho người kia, có thể bắt đầu như thế này.\r\n"
+          ]
+        ],
+        [
+          389,
+          1,
+          [
+            "Nhưng người nghe có thể đáp rằng tối nay cô không cần ai đứng nhìn và ngưỡng mộ. Cô cần một người cùng dọn bếp. Câu trả lời ấy đáng được lắng nghe như bất cứ lời tâm sự nào khác.\r\n"
+          ]
+        ],
+        [
+          391,
+          1,
+          [
+            "## Một câu hỏi có thể nói ngay tối nay\r\n"
+          ]
+        ],
+        [
+          393,
+          1,
+          [
+            "Quay lại với chiếc điện thoại đang mở trang tuyển dụng. Anh có thể đặt nó xuống và nói hình như anh đã vội quá, em kể tiếp đi. Rồi chờ đủ lâu để cô kể nốt.\r\n"
+          ]
+        ],
+        [
+          395,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          397,
+          1,
+          [
+            "– [Nỗi im lặng và gánh nặng thầm kín của đàn ông](https://nhavan.vn/bai-viet/chua-hieu-dan-ong)\r\n"
+          ]
+        ],
+        [
+          399,
+          15,
+          [
+            "– [Nói ra điều thầm kín khi im lặng đau đớn](https://nhavan.vn/bai-viet/noi-dieu-tham-kin)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:26:00.417784+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G24 – Biên tập bài 5 đến 8 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T21:26:00.417784+07:00"
+}

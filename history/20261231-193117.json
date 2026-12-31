@@ -1,0 +1,1614 @@
+{
+  "session_id": "20261231-193117",
+  "started": "2026-12-31T19:31:17.825641+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "chu-nghia-tam-linh.md": {
+      "before": "0e59b03c18a303c1fe66228d0c54f38b69647c14b74a8a68f48b253a34688a67",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: eileen garrett, humphry osmond.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Chất gây ảo giác và trải nghiệm tâm linh",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · chất gây ảo giác = 10 – 100 · 20261231-193149.csv · Chất gây ảo giác và trải nghiệm tâm linh",
+        "  W L74: kiểm tra thuật ngữ có thông dụng: XX",
+        "  W L126: kiểm tra thuật ngữ có thông dụng: LSD",
+        "  W L138: kiểm tra thuật ngữ có thông dụng: LSD",
+        "  W L144: có thể Title Case; kiểm tra tên riêng",
+        "  W L178: kiểm tra thuật ngữ có thông dụng: LSD",
+        "Bổ sung tags: eileen garrett, humphry osmond."
+      ],
+      "sources": [
+        "https://parapsychology.org/our-history/",
+        "https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs",
+        "https://nsarchive.gwu.edu/briefing-book/intelligence/2024-12-23/cia-behavior-control-experiments-focus-new-scholarly",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "9d80db0daaf3d007ebda6a6172fb6178c62a9a0757b6f3c28ea58516d1e9b3dd",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Chất gây ảo giác và trải nghiệm tâm linh\r\n",
+            "description: Vì sao một số nhà nghiên cứu thế kỷ XX quan tâm đến trải nghiệm tâm linh khi dùng chất gây ảo giác? Lần theo câu chuyện của Eileen Garrett và Humphry Osmond.\r\n"
+          ]
+        ],
+        [
+          12,
+          0,
+          [
+            "  - eileen garrett\r\n",
+            "  - humphry osmond\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Một người kể rằng trong vài phút họ không còn cảm thấy ranh giới giữa mình và cảnh vật. Người nghe có thể ghi lại lời kể ấy. Nhưng làm sao biết người kể đã gặp điều gì ở bên ngoài tâm trí mình?_\r\n"
+          ]
+        ],
+        [
+          18,
+          17,
+          [
+            "Trong khảo cứu về lịch sử các chất gây ảo giác, Erika Dyck lần theo những cuộc gặp giữa các nhà tâm thần học, nhà văn và người nghiên cứu hiện tượng ngoại cảm. Ở giữa thế kỷ XX, họ tìm đến nhau vì cùng quan tâm đến những biến đổi của tri giác, dù không nhất trí về cách giải thích.\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "## Từ thuật thôi miên đến nghiên cứu ngoại cảm\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Sự dịch chuyển của chất kích thích ảo giác từ môi trường của những nghệ sĩ du mục sang các phòng thí nghiệm tâm lý học và các tổ chức nghiên cứu tâm linh không diễn ra một cách ngẫu nhiên, mà nó là kết quả tất yếu của một sự bế tắc trong các hệ hình khoa học – scientific paradigm – đương thời. Vào thời điểm bấy giờ, khi các phương pháp nghiên cứu tâm lý truyền thống bắt đầu bộc lộ những giới hạn rõ rệt trong việc giải thích các hiện tượng siêu nghiệm hay các trạng thái ngây ngất của ý thức, những người đam mê nghiên cứu chất kích thích ảo giác đã buộc phải thúc đẩy bản thân tìm kiếm câu trả lời ở những vùng đất mới, nằm ngoài lĩnh vực chuyên môn chật hẹp của họ.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Khát vọng truy cầu chân lý này mãnh liệt đến mức nó thúc đẩy các nhà tư tưởng dũng cảm bước ra khỏi các hình thức kiến thức đã được tổ chức hóa và thể chế hóa, vốn thường bị kìm kẹp bởi tư duy duy vật cơ giới, để tìm kiếm những khuôn khổ giải thích bao trùm hơn cho hiện tượng ảo giác. Trong bối cảnh phân mảnh đó, hai hướng đi chính đã hình thành: Trong khi các nhà nhân chủng học và các nhà nghiên cứu thực vật dân tộc học cố gắng tìm kiếm câu trả lời thông qua sự tương tác và học hỏi từ các nền văn hóa bản địa xa xôi, thì một nhóm những người đam mê chất kích thích ảo giác khác lại quyết định chuyển hướng ánh nhìn của mình về phía các hiện tượng siêu nhiên, coi đó như một nguồn cảm hứng vô tận để giải mã tâm trí.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Sự lựa chọn hướng về chủ nghĩa tâm linh này đã khơi mào cho một cuộc đối thoại phức tạp và kéo dài giữa y học thực chứng và những năng lực tiềm ẩn của ý thức con người.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "### Những trải nghiệm khó mô tả\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Trong suốt những thập niên đầu của thế kỷ XX, tư tưởng phương Tây được định hình mạnh mẽ bởi chủ nghĩa thực chứng logic, một hệ thống triết học đặt niềm tin tuyệt đối vào tính ưu việt của lý trí và những dữ liệu có thể quan sát được bằng giác quan vật lý. Trong bầu không khí học thuật ngột ngạt đó, bất kỳ một trải nghiệm tâm lý nào trệch ra khỏi chuẩn mực của sự tỉnh táo đều bị y học chính thống dán nhãn là bệnh lý tâm thần, ảo giác hoang tưởng, hoặc những sai lệch sinh hóa cần được loại bỏ bằng thuốc an thần.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Khi họ trực tiếp quan sát và đôi khi tự mình trải nghiệm các chất gây ảo giác, họ nhận ra rằng những trạng thái ý thức phi thường này không hề mang tính hỗn loạn vô nghĩa, mà ẩn chứa một cấu trúc logic nội tại tinh vi, có khả năng bóc trần cách thức hoạt động của tâm trí con người ở những tầng sâu nhất.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Việc đẩy ranh giới của tư tưởng phương Tây chấp nhận được không chỉ là một hành động nổi loạn học thuật, mà là một nỗ lực khẩn thiết nhằm cứu rỗi ngành tâm lý học khỏi sự thiển cận của chính nó.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Các nhà tư tưởng này lập luận rằng, nếu muốn lập bản đồ toàn diện về đại dương tâm trí, con người không thể chỉ đứng trên bờ biển của trạng thái bình thường mà đo đạc, mà bắt buộc phải dong buồm đi vào những vùng nước xoáy của các trạng thái phi thường, nơi chất kích thích đóng vai trò như một cỗ máy thám hiểm đáy biển.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Đối lập với hình ảnh những nghệ sĩ sống cuộc sống phóng túng chỉ sử dụng ma túy như một chất xúc tác để giải phóng những ẩn ức cá nhân hoặc kích thích sự sáng tạo nghệ thuật mang tính cá biệt, các nhà tâm lý học và tâm thần học tiếp cận các hợp chất này với một sự cẩn trọng và tính phương pháp luận vô cùng nghiêm ngặt.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Họ ghi chép tỉ mỉ về sự thay đổi của nhận thức thời gian, không gian, sự hòa tan của bản ngã, và sự xuất hiện của các nguyên mẫu hình ảnh – archetypes – xuất phát từ vô thức tập thể.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Mặc dù có những ý định khác biệt với các chất gây ảo giác, sự gặp gỡ giữa khao khát tự do của giới nghệ sĩ và tính hệ thống của giới khoa học đã vô tình tạo ra một lực đẩy cộng hưởng, biến những thập niên giữa thế kỷ XX trở thành kỷ nguyên vàng của những cuộc thám hiểm ý thức. Tuy nhiên, phong trào này cũng vấp phải những sự phản biện gay gắt từ giới khoa học bảo thủ.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Họ đặt ra câu hỏi về tính khách quan của những dữ liệu thu thập được khi bản thân người quan sát cũng đang nằm dưới sự chi phối của hóa chất, tạo ra một vòng lặp tự xác nhận – confirmation bias – khó có thể kiểm chứng.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Bất chấp những nghi ngờ và rào cản mang tính nhận thức luận đó, sự tiên phong của các nhà tư tưởng trong thế kỷ XX đã để lại một di sản không thể phai mờ. Bằng cách không nhất thiết coi chúng là thuốc chữa bệnh, họ đã giải phóng chất kích thích ảo giác khỏi mô hình y tế chật hẹp, mở đường cho những nghiên cứu hiện đại về vai trò của chúng trong việc nâng cao chất lượng sống, thúc đẩy sự sáng tạo tâm linh và thấu hiểu các chiều kích triết học của sự tồn tại.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Nó khẳng định rằng, trong công cuộc giải mã những bí ẩn sâu thẳm nhất của vũ trụ bên trong, khoa học không thể tự trói buộc mình vào những công cụ khô khan, mà phải sẵn sàng dung nạp những phương tiện cực đoan nhất để phá vỡ lớp vỏ bọc kiên cố của một trạng thái bình thường vốn dĩ chỉ là một ảo tưởng được kiến tạo bởi văn hóa.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "### Franz Mesmer và lịch sử thôi miên\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Để hiểu rõ nguồn gốc sâu xa của sự giao thoa giữa các nghiên cứu ý thức hiện đại và các hiện tượng siêu nhiên, chúng ta bắt buộc phải quay ngược bánh xe lịch sử về lại cuối thế kỷ XVIII, thời điểm chứng kiến sự xuất hiện của một trong những nhân vật gây tranh cãi nhất trong lịch sử y học: Bác sĩ người Đức Franz Mesmer, 1734 – 1815.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Bằng một trực giác vượt trước thời đại, Mesmer đã phổ biến các ý tưởng mang tính đột phá về sự tồn tại của các dạng năng lượng tâm linh, đặc biệt là khi ông táo bạo áp dụng khái niệm từ tính vào lĩnh vực sinh lý học con người.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Hệ thống lý thuyết của ông dựa trên một tiền đề cơ bản rằng vũ trụ được lấp đầy bởi một dòng lưu chất từ tính tinh tế, và sự tắc nghẽn của dòng chảy năng lượng này trong cơ thể con người chính là nguyên nhân gốc rễ gây ra mọi loại bệnh tật. Thông qua các phương pháp truyền năng lượng và tương tác bằng tay, ông đã phát triển một sự quan tâm mãnh liệt đến các kỹ thuật tác động lên tâm trí, tạo ra một thuật ngữ y học mang chính tên ông: Mesmerism – thôi miên.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Sức hút của mesmerism không nằm ở tính chính xác của các phương trình vật lý, mà nằm ở ý tưởng đầy mê hoặc rằng các lực vô hình của năng lượng có khả năng thu hút con người và động vật lại với nhau trong một mạng lưới tương tác khổng lồ. Khái niệm này đã đánh trúng vào khao khát sâu thẳm của nhân loại muốn tìm lại sự kết nối với tự nhiên vốn đã bị đứt gãy bởi cuộc cách mạng công nghiệp.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Ý tưởng về một sức mạnh vô hình liên kết vạn vật đã thu hút một lượng lớn những người theo dõi mesmerism, và điều đáng kinh ngạc là trong số đó có không ít các nhà khoa học và bác sĩ nghiêm túc, những người đang khao khát tìm kiếm lời giải thích hợp lý cho những hiện tượng có vẻ thần bí hoặc thậm chí chỉ là bí ẩn chưa có lời giải đáp.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Từ lăng kính phản biện lịch sử, sự phát triển của chủ nghĩa tâm linh mang trong mình những nghịch lý sâu sắc. Một mặt, với sự ảnh hưởng hỗn hợp từ nhiều nguồn tri thức đa dạng khác nhau, trải dài từ các khám phá về điện học, những tiến bộ trong sinh lý học cho đến triết học phương Đông và thuyết huyền bí, chủ nghĩa tâm linh đã tạo ra một nền tảng đối thoại liên ngành phong phú hiếm có.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Bất chấp trạng thái tồn tại ngắn ngủi và thường xuyên bị gạt ra bên lề đó, chủ nghĩa tâm linh đã hoàn thành sứ mệnh lịch sử của nó khi nuôi dưỡng những nghiên cứu về ý thức theo cách quan trọng. Nó đã chuẩn bị sẵn một mảnh đất màu mỡ về mặt khái niệm và phương pháp luận, để khi các chất kích thích ảo giác chính thức xuất hiện vào giữa thế kỷ XX, các nhà nghiên cứu đã có sẵn một hệ thống ngôn ngữ và một tư duy mở để tiếp nhận và diễn giải những trải nghiệm siêu việt mà hóa chất mang lại.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "### Có thể kiểm chứng thần giao cách cảm không?\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Một người có thể tin rằng mình vừa nhận được ý nghĩ của một người ở rất xa. Muốn xem có thông tin nào thật sự được truyền đi, người nghiên cứu phải biết người ấy đã nói gì trước khi nghe câu trả lời, có thể tiếp cận thông tin bằng cách nào khác và đã đoán sai bao nhiêu lần.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Một lời kể chỉ ghi lại lần trùng hợp gây kinh ngạc sẽ bỏ sót chính những dữ kiện cần cho việc so sánh. Cảm giác chắc chắn của người kể, dù chân thành, cũng không thay thế được các dữ kiện ấy.\r\n"
+          ]
+        ],
+        [
+          104,
+          17,
+          [
+            "## Eileen Garrett và những người hoài nghi\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "### Những trải nghiệm Garrett kể lại\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Eileen Garrett sinh tại Ireland. Trong những hồi ức về tuổi thơ và về sau này, bà kể lại nhiều lần thấy hoặc nghe những điều người xung quanh không nhận thấy. Bà dần được công chúng biết đến với vai trò người đồng cốt.\r\n"
+          ]
+        ],
+        [
+          132,
+          13,
+          [
+            "Với người đọc tiểu sử, có một khác biệt đáng lưu ý. Hồi ức cho biết Garrett hiểu những biến cố trong đời mình như thế nào. Dùng chính lời kể ấy để xác nhận bà có khả năng giao tiếp với người đã khuất lại là một bước suy luận khác.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Sự quan tâm của Garrett đến việc kiểm chứng các lời kể đưa bà từ vị trí người được quan sát sang vai trò tổ chức nghiên cứu.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "### Tổ chức nghiên cứu và vai trò của người hoài nghi\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Theo lịch sử do Parapsychology Foundation công bố, Eileen Garrett và Frances Bolton cùng thành lập tổ chức này năm 1951. Họ muốn tạo điều kiện để các học giả khảo sát những hiện tượng như thần giao cách cảm.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Tài liệu của tổ chức giúp xác định người sáng lập, thời điểm và mục tiêu tài trợ. Còn muốn biết một thí nghiệm cụ thể cho kết quả gì, ta phải trở lại với cách tiến hành, dữ liệu và những lần thử lại của nhóm khác.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "### Tạp chí Tomorrow\r\n"
+          ]
+        ],
+        [
+          158,
+          15,
+          [
+            "Nhận thức được rằng những khám phá về thế giới tâm linh và các trạng thái biến đổi của ý thức sẽ không bao giờ được chấp nhận nếu chỉ tồn tại dưới dạng những giai thoại truyền miệng, Eileen Garrett đã quyết định thể chế hóa phong trào này bằng cách tạo ra các nền tảng truyền thông trí thức. Vào năm 1941, giữa bối cảnh thế giới đang chìm trong sự tàn khốc của Thế chiến thứ hai, cô đã dũng cảm thành lập tạp chí _Tomorrow,_ một tạp chí hàng tháng được thiết kế để giới thiệu văn học chất lượng cao và đăng tải các bài viết chuyên sâu về các vấn đề công cộng liên quan đến tương lai của nhân loại và những bí ẩn của tâm trí.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Việc thu hút được sự tham gia của những bộ óc sắc bén như Huxley và Graves đã mang lại cho _Tomorrow_ một tính hợp pháp vô giá, biến nó thành ngọn hải đăng cho những ai đang khao khát tìm kiếm một ý nghĩa tâm linh mới mẻ giữa một thế giới bị tàn phá bởi chiến tranh và sự trỗi dậy của chủ nghĩa duy vật vô thần.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Đối với cộng đồng những nhà nghiên cứu chất kích thích ảo giác đang chập chững những bước đi đầu tiên, sự hiện diện của Eileen Garrett không chỉ mang ý nghĩa như một người bạn quý giá và cộng tác viên đáng tin cậy, mà bà còn đóng vai trò như một kiến trúc sư kiến tạo nên một cấu trúc triết học mới mẻ để diễn giải các trải nghiệm kỳ lạ của họ.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Chính nhờ năng lực xuất chúng và mạng lưới quan hệ sâu rộng của người mà những ý tưởng về nghiên cứu tâm linh đã được truyền tải mạnh mẽ, giúp mở rộng cuộc trò chuyện học thuật ra khỏi các lý thuyết chính thống về tâm trí vốn đã trở nên xơ cứng và thiếu sức sống.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Thông qua các trang báo của _Tomorrow,_ những báo cáo về trải nghiệm ảo giác do mescaline hay LSD mang lại không bị xếp xó như những cơn say thuốc điên rồ, mà được đặt lên bàn cân triết học để so sánh với những trạng thái xuất thần của các nhà huyền môn, sự mặc khải tôn giáo và các kỹ thuật yoga phương Đông.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Bằng cách thiết lập một không gian an toàn cho những ý tưởng dị giáo được phát triển và tranh luận, Eileen Garrett đã chuẩn bị một hệ sinh thái tri thức hoàn hảo.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "## Khi tâm thần học gặp nghiên cứu tâm linh\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Quá trình này không chỉ tạo ra những khám phá chấn động về tiềm năng vô hạn của tâm trí con người, mà còn dẫn đến những bi kịch lịch sử tăm tối nhất khi những công cụ mở khóa nhận thức này lọt vào tay các cơ quan tình báo quân sự.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Việc phân tích sự tương tác giữa Humphry Osmond, Aldous Huxley và Eileen Garrett cung cấp một bài học sâu sắc về sự mong manh của ranh giới giữa việc theo đuổi sự giác ngộ tâm linh thuần khiết và việc lạm dụng hóa chất cho các mục đích kiểm soát tàn bạo, đồng thời làm nổi bật sức mạnh dai dẳng của sự kết nối tâm linh trước những biến cố sinh tử của cuộc đời.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "### Humphry Osmond, Aldous Huxley và Eileen Garrett\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Sự phát triển của phong trào nghiên cứu ý thức bước sang một giai đoạn tổ chức hóa cao hơn vào những năm 1950, khi Eileen Garrett đã có một bước đi chiến lược bằng việc tạo ra Quỹ Nghiên cứu Tâm linh – Parapsychology Foundation, một tổ chức đóng vai trò như một nền tảng tài chính và học thuật vững chắc, giúp bà mở rộng mạng lưới ảnh hưởng của cô với các nhà nghiên cứu chất kích thích ảo giác trên toàn thế giới.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Trong mạng lưới rộng lớn này, mối quan hệ trí tuệ của cô với văn hào Aldous Huxley đã nở rộ mạnh mẽ, dựa trên sự đồng điệu về quan điểm rằng ý thức con người là một vùng lãnh thổ chưa được khám phá đầy đủ, và chính thông qua sự giới thiệu đầy nhiệt huyết của Huxley, bà đã được kết nối với người bạn thân và đồng nghiệp vĩ đại của ông, nhà tâm thần học tiên phong Humphry Osmond.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Sự quan tâm sâu sắc và lòng say mê mãnh liệt của Maria đến các hiện tượng siêu nhiên không chỉ dừng lại ở việc đọc sách, mà đã thúc đẩy bà trực tiếp tham gia vào các buổi gọi hồn huyền bí và không mệt mỏi tìm kiếm những trải nghiệm thần bí do các pháp sư bản địa ở khu vực miền Tây nước Mỹ dẫn dắt. Lịch sử thường ghi nhận Aldous Huxley như một tượng đài triết học của phong trào ảo giác, nhưng thực tế có thể khẳng định rằng chính sự tò mò vô tận của Maria trong những lĩnh vực tâm linh bị gạt ra ngoài lề này đã từng bước thu hút sự chú ý của Aldous đối với một số chủ đề huyền bí này.\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Quan trọng hơn cả, chính sự thúc đẩy và khuyến khích không ngừng của bà đã tạo ra động lực quyết định khiến Aldous dũng cảm mời bác sĩ Humphry Osmond đến nhà họ để chính thức tham gia vào trải nghiệm mescaline đầu tiên trong đời ông – sự kiện mang tính bước ngoặt đã sản sinh ra tác phẩm kinh điển _The Doors of Perception_ – Cánh cửa nhận thức.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Thay vì ép buộc hiện tượng vào một khung lý thuyết duy nhất, họ sử dụng cả ống kính của tâm thần học lâm sàng – Osmond, triết học ngôn ngữ – Huxley – và trực giác ngoại cảm – Garrett – để bao quát trọn vẹn hiện tượng nhận thức bị biến đổi. Sự giao thoa này chứng minh rằng, để giải mã tận cùng bản chất của sự tồn tại, khoa học và chủ nghĩa tâm linh không được phép coi nhau là kẻ thù, mà phải trở thành những mảnh ghép bổ sung cho nhau trong một bức tranh toàn cảnh về đại dương tâm thức của nhân loại.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "### Cảm giác nhìn thế giới bằng con mắt khác\r\n"
+          ]
+        ],
+        [
+          224,
+          7,
+          [
+            "Trong _The Doors of Perception,_ Huxley tả sự thay đổi trong cách ông nhìn những vật quen thuộc sau khi dùng mescaline. Màu sắc và hình dáng vốn chỉ được để ý thoáng qua bỗng giữ ông lại rất lâu. Với nhà văn, tìm được chữ để tả kinh nghiệm ấy đã là một vấn đề.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Với người nghiên cứu, còn có câu hỏi về cách đọc văn bản. Huxley viết sau trải nghiệm và dùng những khái niệm ông đã biết để sắp xếp điều mình nhớ. Cuốn sách vì vậy vừa là lời kể vừa là một cách diễn giải.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "Viện Quốc gia Hoa Kỳ về Lạm dụng Ma túy ghi nhận các chất gây ảo giác có thể làm thay đổi tâm trạng, suy nghĩ và tri giác. Điều đó giúp giải thích vì sao một vật quen thuộc bỗng trở nên khác lạ, nhưng chưa xác nhận cách lý giải siêu nhiên về trải nghiệm ấy.\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "### Dự án MKUltra và quyền đồng ý tham gia\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Tư liệu về dự án MKUltra do National Security Archive thuộc Đại học George Washington công bố cho thấy có những người bị cho dùng LSD mà không hề hay biết. Họ không có cơ hội cân nhắc rủi ro và quyết định có muốn tham gia hay không.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Cùng một chất có thể xuất hiện trong hồi ký của một người tự nguyện trải nghiệm và trong hồ sơ về một người bị đưa vào thí nghiệm mà không biết. Khi đọc lại những tư liệu này, ngoài câu hỏi người ấy đã trải qua điều gì, còn phải hỏi ai quyết định, ai ghi chép và người tham gia có quyền dừng lại hay không.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "## Điều có thể biết từ lời kể\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Đọc Garrett hay Huxley, ta có thể dừng ở một chi tiết nhỏ và hỏi họ đã thấy gì, đã tìm chữ nào để kể lại và người nghe hiểu chữ ấy ra sao. Chỉ riêng khoảng cách giữa 3 câu hỏi này đã đáng để người viết lịch sử tìm hiểu.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "– [Tâm lý học giải thích sức hút của nhà ngoại cảm](https://nhavan.vn/bai-viet/tam-ly-ngoai-cam)\r\n"
+          ]
+        ],
+        [
+          252,
+          27,
+          [
+            "– [Hiện tượng siêu nhiên do hạ âm và khí gas nấm mốc?](https://nhavan.vn/bai-viet/ao-giac-sieu-nhien)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T19:34:20.026322+07:00"
+    },
+    "chua-troi-hoan-hao.md": {
+      "before": "88c5f9a68a5b1e3db5620eab5de65d4522d7e18788188899976b33984686be60",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: van de cai ac, james sterba.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao Chúa để con người chịu đau khổ?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · vấn đề cái ác = 0 – 10 · 20261231-193149.csv · Vì sao Chúa để con người chịu đau khổ?",
+        "Bổ sung tags: van de cai ac, james sterba."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/evil/",
+        "https://plato.stanford.edu/entries/double-effect/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "1e4e08315714bff11859458ef9065b98289b5348b9a16886091935c28a8aad23",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao Chúa để con người chịu đau khổ?\r\n",
+            "description: Nếu Chúa toàn năng và tốt lành, vì sao Ngài không ngăn những hậu quả nghiêm trọng của cái ác? Đọc lập luận của James Sterba và các ý kiến phản biện tiêu biểu.\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - van de cai ac\r\n",
+            "  - james sterba\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Một người định làm hại người khác. Nếu ta có thể ngăn hậu quả mà không cần thay đổi ý định của người gây hại, ta có nên can thiệp không? James Sterba đặt một câu hỏi tương tự về Thiên Chúa._\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Trong triết học tôn giáo, vấn đề cái ác nảy sinh khi ta đặt niềm tin vào một Thiên Chúa toàn năng, toàn tri và hoàn toàn tốt lành bên cạnh những đau khổ có thật. Sterba chọn xem xét một phần của vấn đề ấy. Vì sao những hành vi xấu lại được phép gây ra hậu quả đặc biệt nghiêm trọng cho nạn nhân?\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "## Tự do lựa chọn và hậu quả của cái ác\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Giả sử một người cố ý khóa cửa để người khác không ra được. Một người thứ ba đến mở cửa. Việc giải cứu không xóa được ý định ban đầu, nhưng nó làm thay đổi điều xảy ra với người bị nhốt. Phân biệt 2 việc ấy giúp ta theo dõi cuộc tranh luận về tự do ý chí.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "### Toàn năng có nghĩa là gì?\r\n"
+          ]
+        ],
+        [
+          28,
+          19,
+          [
+            "Trong nền tảng giáo lý của các tôn giáo Abraham, hình tượng đấng tối cao được xây dựng và củng cố vững chắc dựa trên ba thuộc tính tuyệt đối không thể tách rời: Toàn tri, toàn năng và toàn thiện. Sự định hình này thiết lập một tiêu chuẩn hoàn hảo, nơi đấng sáng tạo không chỉ thấu hiểu mọi ngóc ngách của không gian và thời gian, sở hữu sức mạnh vô song để can thiệp vào mọi quy luật vật lý, mà còn mang trong mình một tình yêu thương và lòng từ bi vô hạn đối với vạn vật.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Nếu chúng ta thừa nhận một sự thật khách quan rằng cái ác thực sự tồn tại, một điểm mà ngay cả những người lạc quan nhất cũng khó mà phủ nhận được, và đồng thời chúng ta cũng kiên định với niềm tin rằng Chúa là đấng toàn năng và toàn tri, thì về mặt suy luận logic, chúng ta đã mặc nhiên thừa nhận một tiền đề vô cùng rủi ro đối với hệ thống thần học.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Chúng ta đang khẳng định rằng vị thần này – và để xác định rõ ràng hơn phạm vi của cuộc tranh luận, chúng ta đang trực tiếp nói về hình tượng Chúa của các tôn giáo Abraham – có đầy đủ khả năng và trí tuệ để biết chính xác thời điểm và địa điểm khi nào điều ác tồn tại, cũng như nắm trong tay toàn bộ khả năng vật lý và siêu nhiên để loại bỏ nó tận gốc.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Sự căng thẳng của nghịch lý này đạt đến đỉnh điểm khi chúng ta buộc phải giải thích cho sự vắng mặt của những hành động can thiệp từ phía đấng tối cao. Dựa trên các nguyên lý của logic hình thức, nếu Chúa hoàn toàn không thể ngăn chặn được sự bùng phát của cái ác, thì thuộc tính đầu tiên của Ngài sẽ bị phủ nhận: Ngài không hề toàn năng như những gì các kinh điển đã tuyên xưng.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Ở chiều hướng ngược lại, nếu Ngài thực sự có thể ngăn chặn cái ác một cách dễ dàng nhưng lại không chọn làm điều đó, cho phép những đau khổ tột cùng tiếp tục giày vò nhân loại, thì chúng ta đang phải đối diện với một hệ quả vô cùng đáng sợ về mặt đạo đức: Chúng ta đang đối diện với một Chúa ác.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Sự giằng xé giữa hai khả năng này khiến cho nỗ lực xây dựng một hệ thống biện thần luận trở nên vô cùng gian nan. Các nhà thần học đã nỗ lực đưa ra vô số lý thuyết để bào chữa, chẳng hạn như lập luận về ý chí tự do, cho rằng cái ác là cái giá bắt buộc phải trả để con người có được quyền tự quyết.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Tuy nhiên, những lập luận này thường thất bại trong việc giải thích tại sao một đấng toàn thiện lại có thể dung túng cho những tội ác mang tính diệt chủng hoặc những thảm họa vượt quá khả năng chịu đựng của con người, chỉ để bảo vệ một ý niệm trừu tượng về sự tự do.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Một vị thần có giới tính thì dường như là dễ định nghĩa hơn, nhưng sự dễ dãi trong định nghĩa này lại dẫn đến ảo tưởng rằng con người thực sự hiểu thấu được tâm lý và ý chí của đấng tối cao.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Khi các tín đồ khẳng định rằng mọi thảm kịch đều nằm trong một kế hoạch bí ẩn và tốt đẹp nào đó của Chúa mà con người không thể thấu hiểu, họ đang sử dụng chính sự vô minh của mình như một tấm khiên để bảo vệ cho niềm tin. Tuy nhiên, nếu trí tuệ con người thực sự quá nhỏ bé để hiểu được lý do tại sao Chúa cho phép cái ác xảy ra, thì làm sao trí tuệ ấy lại đủ thẩm quyền để khẳng định rằng bản chất của Ngài là hoàn toàn tốt đẹp?\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "### Ý định của người gây hại và điều xảy ra với nạn nhân\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Để thoát khỏi những vòng lặp tranh luận luẩn quẩn của biện thần luận truyền thống, nhà tư tưởng gần đây nhất đã dũng cảm giải quyết câu hỏi đầy ám ảnh này là James Sterba, một giáo sư triết học uy tín làm việc tại Đại học Notre Dame. Ông là tác giả của một công trình nghiên cứu mang tính đột phá được đặt tên là _Một Chúa tốt có hợp lý không?,_ – Is a good God logically possible?.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Trong tác phẩm này, Sterba không cố gắng giải quyết toàn bộ phổ rộng của các loại hình đau khổ trên thế giới, mà mặc dù nhiều hình thức của cái ác có thể được đem ra mổ xẻ và thảo luận trong bối cảnh triết học này, ông đã lựa chọn xây dựng hệ thống lập luận của mình tập trung vào một lĩnh vực vô cùng cụ thể, đúng như những gì ông đã giải thích một cách cặn kẽ gần đây.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Ông tuyên bố rõ ràng rằng đối tượng nghiên cứu cốt lõi của ông là khái niệm về cái ác đạo đức. Khác với các thảm họa tự nhiên, đây là loại hình cái ác đặc thù do chính bàn tay và ý chí của con người trực tiếp gây ra cho đồng loại của mình. Hơn thế nữa, Sterba nhấn mạnh rằng ông hoàn toàn không nghĩ về toàn bộ các khía cạnh tâm lý học hay động cơ sâu xa của một hành động cụ thể, mà ông chỉ dành sự lo lắng đặc biệt và sự tập trung cao độ vào những hậu quả bên ngoài của hành động đó.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Để minh họa một cách trực quan và sinh động cho cấu trúc lý luận của mình, Sterba đã sử dụng một ví dụ vô cùng thực tế và rùng rợn về một vụ giết người bằng súng. Ông phác họa cảnh tượng một người đàn ông mang dã tâm tàn độc, cầm trên tay một khẩu súng, tiến hành nạp đạn, cẩn thận nhắm bắn vào mục tiêu và cuối cùng là lạnh lùng bóp cò.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Trong tiến trình vật lý này, việc viên đạn bay ra khỏi nòng súng là hệ quả tất yếu của một chuỗi các ý tưởng và ý định đen tối phát sinh từ bên trong não bộ: Ông ta thực sự muốn tước đoạt sinh mạng của ai đó.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Khi phân tích quá trình này, Sterba khẳng định rằng ông hoàn toàn không quan tâm đến vai trò hay sự can thiệp của Chúa vào trong quá trình tư duy nội tâm vốn dĩ đã dẫn dắt hung thủ đến quyết định mua và sử dụng vũ khí. Theo góc nhìn triết học của ông, những suy nghĩ tự do, dù là đồi bại nhất, vẫn là lãnh địa độc quyền thuộc về quyền tự quyết của con người, và việc tước bỏ chúng sẽ vi phạm nguyên tắc ý chí tự do.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Tuy nhiên, ông đặt ra một câu hỏi sắc lẹm: Tại sao một đấng tối cao toàn năng lại không can thiệp để ngăn chặn hậu quả bên ngoài của vụ bắn, chẳng hạn như làm cho viên đạn tan thành nước hoặc làm cho thuốc súng không thể phát nổ?\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Sự phân định rạch ròi giữa quá trình tư duy nội tâm và hệ quả bên ngoài này đã phá vỡ hoàn toàn tấm khiên phòng ngự của lập luận về ý chí tự do. Một người vẫn có thể giữ nguyên vẹn ý chí tự do của mình khi muốn thực hiện một hành vi tàn ác, nhưng việc họ có thành công trong việc gây ra sát thương lên cơ thể của người khác hay không lại phụ thuộc vào các điều kiện vật lý của môi trường – thứ vốn dĩ nằm trong quyền kiểm soát tuyệt đối của một đấng toàn năng.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Do đó, đối với một người theo đạo có tư duy phản biện, sự bất động của đấng tối cao trước khoảnh khắc sinh tử này sẽ không được nhìn nhận như một biểu hiện của sự khôn ngoan sâu xa, mà nó sẽ bị coi là một hành động báng bổ tồi tệ nhất đối với chính những giá trị đạo đức mà tôn giáo đó đang rao giảng.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "### Ngăn hậu quả có tước mất tự do không?\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Để đối phó với những lập luận sắc bén của James Sterba, một số nhà thần học đã cố gắng sử dụng các công cụ của logic học hình thức để thiết lập một hàng rào bảo vệ mới cho hình tượng đấng tối cao. Họ đưa ra một giả thuyết mang tính nhượng bộ rằng: Có thể lượng cái ác đang tồn tại trên thế giới này là quá nhiều và quá phức tạp, dẫn đến việc Chúa thực sự không thể can thiệp để ngăn chặn tất cả những điều đó.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Lập luận này cố gắng vớt vát lại danh dự cho đấng sáng tạo bằng cách diễn giải rằng, nếu thực tế là như vậy, thì Ngài vẫn hoàn toàn giữ được thuộc tính là toàn năng, chỉ có điều là Ngài không thể ngăn chặn cái ác theo những quy luật của logic, giống như việc ngay cả một đấng toàn năng cũng không thể tạo ra một hòn đá quá nặng đến mức chính Ngài không thể nâng nổi, hay không thể tạo ra một hình vuông có hình dạng của một hình tròn.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Bằng cách phân loại việc ngăn chặn cái ác vào nhóm những nhiệm vụ bất khả thi về mặt logic, các nhà thần học hy vọng có thể chứng minh rằng sự vắng mặt của sự can thiệp thần thánh không hề làm suy giảm đi sự vĩ đại của Chúa, mà chỉ phản ánh cấu trúc toán học và logic chặt chẽ của vũ trụ.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Một hệ thống tư pháp hoạt động hiệu quả, những lực lượng bảo vệ hòa bình quốc tế, hay thậm chí chỉ là sự can thiệp kịp thời của một người đi đường có lòng dũng cảm, đều có khả năng ngăn chặn thành công những hệ quả bên ngoài của các hành vi bạo lực. Nếu cấu trúc của vũ trụ được thiết kế theo cách mà một đấng tối cao bị ràng buộc một cách chặt chẽ bởi các khả năng logic khắc nghiệt trong việc cứu rỗi nạn nhân, trong khi loài người chúng ta lại chỉ bị ràng buộc bởi các khả năng nhân quả vật lý và vẫn có thể tìm cách vượt qua chúng để cứu người, thì hệ quả tất yếu là Ngài lại tỏ ra yếu đuối hơn chúng ta rất nhiều lần trong việc thực thi công lý.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Sự sụp đổ của lập luận về sự bất lực logic này đã đẩy các nhà thần học truyền thống vào một ngõ cụt không lối thoát. Khái niệm về một Chúa truyền thống, đấng được suy tôn là nguồn cội của mọi sức mạnh và trí tuệ trong vũ trụ, tuyệt đối không thể nào lại trở nên yếu hơn hay bất lực hơn chính những sáng tạo hữu hạn của chúng ta được.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "## Có thể để mặc người khác chịu hại vì lợi ích chung?\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Khi vượt ra khỏi ranh giới của những cuộc tranh luận siêu hình học thuần túy về bản chất của đấng tối cao, vấn đề của cái ác tiếp tục mở rộng tầm ảnh hưởng sâu sắc của nó vào lĩnh vực triết học đạo đức, đặc biệt là trong cách thức con người ứng dụng các nguyên tắc luân lý tôn giáo vào đời sống thực tiễn.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Sự mâu thuẫn tiêu chuẩn kép này không chỉ làm suy yếu nền tảng logic của lý thuyết thần học mà còn gây ra những hệ lụy thảm khốc trong lịch sử chính trị và xã hội nhân loại. Dưới đây, chúng ta sẽ lần lượt mổ xẻ nguyên tắc Pauline, giới hạn của học thuyết về tác động kép, và lý do tại sao những giới hạn nhân quả của con người không thể được dùng để làm bình phong che đậy cho sự bất động của một đấng toàn năng.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "### Điều thiện có biện minh cho phương tiện xấu?\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Nguyên tắc thường gắn với lời thánh Phaolô trong thư gửi tín hữu Rôma, chương 3, câu 8, bác bỏ việc làm điều xấu để đạt điều tốt. Khi vận dụng nguyên tắc ấy, Sterba còn đặt câu hỏi về những hậu quả nghiêm trọng mà người có khả năng can thiệp đã để mặc cho xảy ra.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Giả sử một người lấy lý do rằng nghịch cảnh sẽ giúp nạn nhân trưởng thành. Ai được quyền quyết định người khác phải trả giá ấy? Và nếu có cách giúp họ trưởng thành mà không phải chịu tổn hại tương tự, lý do ban đầu còn đứng vững không?\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Người theo chủ nghĩa vị lợi cũng phải tính đến thiệt hại của nạn nhân và những phương án ít gây hại hơn. Điểm bất đồng là liệu có hành vi nào ta phải khước từ ngay cả khi dự tính tổng lợi ích sẽ lớn hơn hay không.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "### Nguyên tắc song hiệu và bài toán xe điện\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "Trong một phiên bản của bài toán xe điện, người đứng bên đường có thể gạt cần để chuyển đoàn xe từ đường ray có 5 người sang đường ray có 1 người. Trong phiên bản khác, cách chặn xe là đẩy một người từ trên cầu xuống đường ray. Vì sao nhiều người sẵn lòng gạt cần nhưng phản đối việc đẩy người?\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Nguyên tắc song hiệu phân biệt hậu quả xấu mà người hành động thấy trước với điều xấu họ chủ ý dùng làm phương tiện. Ở tình huống thứ nhất, giả sử người đứng trên đường ray phụ kịp thoát, việc chuyển hướng vẫn cứu được 5 người. Ở tình huống thứ hai, chính việc dùng thân thể một người để chặn xe là phương tiện được lựa chọn.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Đây là một cách lý giải sự khác nhau giữa 2 trực giác. Những người phản bác còn đặt câu hỏi về cách xác định ý định và mức tổn hại có thể chấp nhận.\r\n"
+          ]
+        ],
+        [
+          148,
+          33,
+          [
+            "### Giới hạn của người cứu giúp\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Sự khác biệt này không chỉ là sự khác biệt về mặt mức độ quyền lực, mà nó là sự khác biệt hoàn toàn về mặt bản thể luận: Con người là tù nhân của nhân quả, trong khi đấng tối cao lại chính là người thiết kế và hoàn toàn vượt lên trên các quy luật nhân quả đó.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Từ góc nhìn triết học sâu sắc này, _Chúa,_ ông tiếp tục mở rộng lập luận của mình, _tuyệt đối không nên và không bao giờ bị hạn chế về mặt các quy luật nhân quả vật lý, hay bị trói buộc bởi những tính toán logic của sự đánh đổi để ngăn chặn cái ác trên thế giới, nếu như Ngài thực sự muốn làm điều đó._ Không có bất kỳ một định lý toán học nào hay một định luật vật lý lượng tử nào có thể đóng vai trò như một sợi dây xích trói buộc bàn tay của đấng sáng tạo.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Việc Ngài không can thiệp vào các vụ thảm sát, các hành vi bạo hành hay những tội ác diệt chủng không thể được giải thích bằng việc Ngài đang bận rộn cân nhắc một bài toán xe điện ở quy mô vũ trụ.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Sự sắc bén trong lập luận của Sterba không nhằm mục đích công kích niềm tin cá nhân, mà nhằm yêu cầu một sự trung thực về mặt trí tuệ: Con người không thể tiếp tục lừa dối bản thân bằng cách gán ghép sự hoàn hảo cho một thực thể mà các hành vi của nó – hoặc sự thiếu vắng của các hành vi – lại liên tục vi phạm những tiêu chuẩn đạo đức sơ đẳng nhất mà chính thực thể đó đã yêu cầu con người phải tuân theo.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "## Đau khổ do thiên tai và bệnh tật\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Các thảm họa thiên nhiên, dịch bệnh, sự khắc nghiệt của khí hậu và các giới hạn sinh học của cơ thể con người là những tác nhân gây ra sự đau khổ khổng lồ mà không một ai có thể đổ lỗi cho những lựa chọn sai lầm của nạn nhân.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "### Cái ác tự nhiên khác cái ác do con người ra sao?\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Hãy lấy hiện tượng biến đổi khí hậu tàn khốc đang diễn ra hiện nay làm một ví dụ điển hình cho sự mất cân bằng này.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Bên cạnh việc phải đối mặt với sự gia tăng chóng mặt về tần suất và cường độ của các thảm họa môi trường do chính bàn tay con người góp phần thúc đẩy, có một sự thật phũ phàng về mặt cổ sinh học và địa chất học mà chúng ta phải thừa nhận: Hành tinh xanh này thực sự chưa bao giờ là một ngôi nhà hoàn toàn thân thiện và an toàn đối với sự sinh tồn của con người. Lịch sử hình thành và phát triển của Trái Đất là một chuỗi dài đẫm máu của những biến động địa chấn kinh hoàng, những đợt phun trào núi lửa làm tối đen bầu trời và những kỷ băng hà lạnh giá kéo dài hàng vạn năm.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Đối mặt với những câu hỏi nhức nhối này, các nhà thần học thường viện đến lập luận rằng thế giới tự nhiên, với tất cả sự khắc nghiệt của nó, được thiết kế như một _thung lũng của quá trình nhào nặn linh hồn_ – như cách diễn đạt của triết gia Irenaeus. Theo quan điểm này, những đau khổ do thiên tai và bệnh tật mang lại là những nguyên liệu cần thiết, những bài kiểm tra rèn luyện lòng dũng cảm, sự kiên nhẫn và lòng trắc ẩn của con người, giúp nhân loại trưởng thành về mặt đạo đức và tâm linh.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Tuy nhiên, lập luận này bộc lộ sự nhẫn tâm tột độ khi đối chiếu với thực tế của hàng triệu trẻ em chết chìm trong các trận sóng thần hoặc bị cơn đói hành hạ cho đến chết trước khi chúng có cơ hội phát triển bất kỳ một khái niệm đạo đức nào.\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Quy mô của sự đau khổ tự nhiên quá đồ sộ và quá vô nghĩa để có thể được biện minh bằng bất kỳ một giáo trình rèn luyện nhân cách nào. Một đấng toàn thiện hoàn toàn có thể tìm ra những phương pháp tinh tế hơn và ít chết chóc hơn để dạy cho nhân loại những bài học về lòng vị tha, thay vì sử dụng những trận động đất nghiền nát hàng chục ngàn sinh mạng vô tội dưới những đống đổ nát của các thành phố.\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "### Những lý do ta có thể chưa biết\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Khi đi sâu vào mê cung của các cuộc tranh luận về cái ác đạo đức và cái ác tự nhiên, giới triết học hàn lâm buộc phải đối diện với một thực tại đáng thất vọng về khả năng nhận thức của chính mình. Sự thật là, có thể sẽ không bao giờ có được một câu trả lời cuối cùng, hoàn hảo và thuyết phục được tất cả các phe phái cho những câu hỏi mang tính bản thể luận tột cùng như vậy, phần lớn là bởi tính chất gây tranh cãi gay gắt, đụng chạm đến những niềm tin cốt lõi nhất của nhân loại trong toàn bộ cuộc thảo luận này.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Trong bối cảnh bế tắc và phân cực đó, mặc dù Sterba đã đi đến những chiều sâu triết học vô cùng to lớn, sử dụng những công cụ phân tích logic tinh vi nhất để suy ngẫm và phẫu thuật vấn đề cái ác, nhưng sự vĩ đại thực sự trong phương pháp luận của ông lại nằm ở chỗ ông cũng đồng thời biết cách đặt những suy nghĩ và các giả thuyết trừu tượng của mình dựa trên nền tảng của các hành động thực tiễn và tính khả thi trong đời sống xã hội.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Hơn thế nữa, sự bế tắc của các giải pháp biện thần luận còn phản ánh một sự giằng xé nội tâm sâu sắc giữa khao khát được duy trì đức tin tôn giáo như một điểm tựa an ủi tinh thần, và yêu cầu phải tuân thủ sự chặt chẽ của lý trí khoa học. Rất nhiều trí thức tín đồ phải sống trong một trạng thái phân ly nhận thức, nơi họ phải tạm thời đình chỉ tư duy phản biện khi bước vào không gian của nhà thờ, và chỉ kích hoạt lại nó khi quay trở về với các phòng thí nghiệm hay các giảng đường đại học.\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "Sterba, bằng cách phơi bày sự yếu kém của logic biện thần, không nhằm mục đích tiêu diệt tôn giáo, mà ông đang yêu cầu tôn giáo phải thực hiện một cuộc cải cách triệt để về mặt nhận thức: Ngừng sử dụng quyền năng và sự trừng phạt của thần linh như những công cụ để giải thích cho sự đau khổ, và bắt đầu quay trở lại với chức năng nguyên thủy nhất của mình là nuôi dưỡng lòng trắc ẩn, thúc đẩy sự đoàn kết và truyền cảm hứng cho những hành động xoa dịu nỗi đau của đồng loại ngay tại thế giới trần tục này.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "### Khi chính ta có thể giúp đỡ\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "Vượt lên trên mọi đống tro tàn của các cuộc tranh luận thần học và những hệ tư tưởng giáo điều đã sụp đổ, một chân lý mang tính hiện sinh sáng chói và vững chắc nhất đã được khẳng định: Quyền năng và trách nhiệm định đoạt diện mạo của thế giới này nằm hoàn toàn trong lòng bàn tay của nhân loại.\r\n"
+          ]
+        ],
+        [
+          264,
+          1,
+          [
+            "Lời kêu gọi hành động này không phủ nhận hoàn toàn các giá trị tâm linh, nhưng nó tái định vị lại vai trò của con người trong mối quan hệ với các lực lượng vĩ mô. Như chính triết gia Sterba đã đưa ra một tuyên ngôn vô cùng mạnh mẽ và thấm đẫm tinh thần nhân bản: _Ngay cả trong trường hợp chúng ta vẫn kiên định nghĩ rằng Chúa thực sự là người đứng sau và chi phối mọi thứ đang diễn ra trong vũ trụ này, thì chúng ta, với tư cách là những sinh vật có lý trí và lòng trắc ẩn, vẫn phải luôn chủ động nỗ lực làm tất cả những gì có thể trong giới hạn vật lý của mình để bảo vệ sự sống và tôn nghiêm của con người._\r\n"
+          ]
+        ],
+        [
+          268,
+          1,
+          [
+            "Nếu đấng tối cao không làm cho Trái Đất bớt khắc nghiệt hơn, thì con người phải sử dụng trí tuệ của mình để chế tạo vắc – xin chống lại dịch bệnh, xây dựng những hệ thống đê điều vững chãi chống lại bão lũ và thay đổi phương thức sản xuất để ngăn chặn sự ấm lên toàn cầu. Trách nhiệm hiện sinh của nhân loại là tự mình trở thành đấng cứu thế của chính mình, lấp đầy những khoảng trống đạo đức và vật lý mà thần linh đã bỏ lại.\r\n"
+          ]
+        ],
+        [
+          270,
+          1,
+          [
+            "Cuối cùng, việc dời trọng tâm từ sự thụ động chờ đợi phép màu sang sự can dấn hành động thực tiễn chính là con đường duy nhất để mang lại ý nghĩa cho sự tồn tại giữa một thế giới đầy rẫy sự phi lý và đau khổ. Khi chúng ta từ chối việc đổ lỗi cho một kế hoạch thần thánh vô hình hay phó mặc số phận cho các thảm họa tự nhiên, chúng ta giành lại được sức mạnh và phẩm giá của một loài sinh vật có ý thức.\r\n"
+          ]
+        ],
+        [
+          272,
+          1,
+          [
+            "Cuộc chiến chống lại cái ác, dù là do bản ngã tăm tối của con người gây ra hay do sự khắc nghiệt của tạo hóa mang lại, không bao giờ là một cuộc chiến dễ dàng và cũng không bao giờ có điểm dừng.\r\n"
+          ]
+        ],
+        [
+          276,
+          1,
+          [
+            "## Trách nhiệm của người có thể can thiệp\r\n"
+          ]
+        ],
+        [
+          278,
+          1,
+          [
+            "Người đứng trước cánh cửa bị khóa không cần giải quyết xong cuộc tranh luận về sự toàn năng mới biết mình có lý do để mở cửa. Chính trực giác ấy khiến câu hỏi của Sterba khó bỏ qua. Liệu nghĩa vụ ngăn một tổn hại nghiêm trọng có thay đổi khi người có thể can thiệp là Thiên Chúa?\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "– [Thần học Do Thái sau Holocaust](https://nhavan.vn/bai-viet/than-hoc-holocaust)\r\n"
+          ]
+        ],
+        [
+          284,
+          7,
+          [
+            "– [5 lập luận ủng hộ và phản đối Thượng Đế](https://nhavan.vn/bai-viet/lap-luan-chua-troi)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T19:34:20.026322+07:00"
+    },
+    "chua-troi-kinh-thanh.md": {
+      "before": "3b69c075c6686e769e5fbf245050da0132e479902d237b6c4a50de9fdfcb4c26",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: linh hung kinh thanh, dei verbum.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Ai viết Kinh Thánh theo quan điểm Công giáo?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · ai viết kinh thánh = Không thấy hàng trên màn hình · 20261231-193149.csv · Ai viết Kinh Thánh theo quan điểm Công giáo?",
+        "  W L89: kiểm tra thuật ngữ có thông dụng: II",
+        "Bổ sung tags: linh hung kinh thanh, dei verbum."
+      ],
+      "sources": [
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html",
+        "https://www.newadvent.org/summa/1001.htm",
+        "https://bible.usccb.org/bible/exodus/3",
+        "https://www.biblegateway.com/passage/?search=Psalm%20114&version=NRSVUE",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2847a65bf9836ced8e49a9e5d19828c10329397ace6610d5f377cb248d05ca3e",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Ai viết Kinh Thánh theo quan điểm Công giáo?\r\n",
+            "description: Nếu Thiên Chúa linh hứng Kinh Thánh, người viết có vai trò gì? Tìm hiểu cách Công giáo nhìn nhận tác giả, thể loại văn chương và bối cảnh lịch sử của bản văn.\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - linh hung kinh thanh\r\n",
+            "  - dei verbum\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Theo quan điểm Công giáo, những người viết Kinh Thánh là tác giả thực sự. Khi nói Thiên Chúa linh hứng cho họ, Giáo hội vẫn nhìn nhận vai trò của ngôn ngữ, tài năng và hoàn cảnh sống của từng người viết._\r\n"
+          ]
+        ],
+        [
+          21,
+          11,
+          [
+            "Vì sao một bài thánh vịnh có thể nói đến những ngọn núi nhảy múa mà người đọc không cần tìm bằng chứng địa chất về biến cố ấy? Câu hỏi nghe có vẻ đơn giản cho đến khi ta phải xác định một đoạn khác đang kể chuyện, làm thơ hay dùng hình ảnh để giảng dạy.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "## Linh hứng có phải là đọc cho người khác chép?\r\n"
+          ]
+        ],
+        [
+          37,
+          7,
+          [
+            "Nếu một người đọc từng chữ còn người kia chỉ chép lại, khi cần biết vì sao câu văn được viết như thế, ta sẽ hỏi người đọc. Nhưng nếu người viết tự chọn cách kể, vốn từ và hình ảnh, chính những lựa chọn ấy cũng cần được tìm hiểu.\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Trong số rất nhiều các giả thuyết được đưa ra, có một mô hình tiếp cận đã từng chiếm ưu thế tuyệt đối trong tư duy của quần chúng tín hữu do sự đơn giản và tính chất tuyệt đối hóa của nó, đó chính là mô hình coi văn bản thánh như một bản ghi âm lời phán trực tiếp của Đấng Tối Cao.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Mặc dù mang lại một cảm giác an toàn về mặt tâm lý cho những người có đức tin thuần thành, mô hình này lại đang bộc lộ những giới hạn nghiêm trọng và tạo ra những hệ lụy khôn lường khi phải đối thoại với các ngành khoa học hiện đại, đặc biệt là khi diễn giải các câu chuyện về nguồn gốc vũ trụ.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "### Hình ảnh người chép chính tả\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Dựa trên những đúc kết từ kinh nghiệm thực tiễn của một linh mục thuộc Giáo hội Công giáo trong quá trình tiếp xúc với cộng đồng tín hữu, một trong những quan điểm được lan truyền phổ biến nhất về cơ chế của sự cảm hứng trong Kinh Thánh chính là niềm tin cho rằng Chúa đã thực hiện việc _đọc_ Kinh Thánh cho con người viết lại.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Hệ thống tư tưởng này, theo cách gọi của giới nghiên cứu học thuật chuyên sâu, đôi khi được định danh là lý thuyết đọc trực tiếp, một lý thuyết mô tả quá trình hình thành văn bản thánh như một hành vi chuyển giao thông tin một chiều tuyệt đối từ cõi thần linh xuống trần thế.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Theo lăng kính của quan điểm này, Đấng Tối Cao đóng vai trò như một người đang đọc chính tả, Ngài cất lời đọc từng từ ngữ, từng câu chữ cụ thể trong văn bản thánh cho một tác giả mang bản tính con người nghe, và nhiệm vụ duy nhất của người này chỉ đơn giản là ghi chép lại một cách máy móc và chính xác tuyệt đối những âm thanh đó lên các cuộn giấy da.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Một điểm đáng chú ý và mang tính cốt lõi nhất trong quan điểm này là nó tước đoạt hoàn toàn vị thế chủ thể của người cầm bút; tác giả con người hoàn toàn không thực sự là tác giả đích thực của văn bản thánh.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Anh ta bị giáng cấp xuống chỉ còn là một người ghi lại lời nói, hoạt động với một cơ chế thụ động giống hệt như cách một thư ký y tế đang cắm cúi ghi lại những lời dặn dò chuyên môn từ một vị bác sĩ. Trong một hệ quy chiếu như vậy, con người vĩnh viễn không được phép tham gia vào quá trình tư duy, lựa chọn từ vựng hay cấu trúc ngữ pháp; anh ta chỉ là một công cụ vô tri vô giác được sử dụng với mục đích duy nhất là để truyền đạt lại thông điệp chính xác của Chúa một cách không sai lệch dù chỉ là một dấu chấm hay dấu phẩy.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "Việc triệt tiêu tính nhân loại ra khỏi văn bản đã biến Kinh Thánh thành một dạng thiên thạch rơi thẳng từ thiên đường xuống trái đất, không chịu bất kỳ một sự tác động nào từ môi trường khí quyển của lịch sử và văn hóa nhân loại.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Mặc dù việc tin tưởng vào một văn bản được đọc trực tiếp từ miệng của Đấng Tối Cao mang lại một sự an tâm tuyệt đối cho nhiều tín hữu về tính không thể sai lầm của Kinh Thánh, nhưng nó lại xây dựng nên một nhà tù nhận thức vô cùng kiên cố, giam hãm khả năng thấu hiểu sự sâu sắc của thần học. Khi buộc phải đọc mọi thứ _như nó là,_ người tín hữu bị tước đoạt đi khả năng cảm thụ những phép ẩn dụ tinh tế, những áng thơ ca tráng lệ hay những câu chuyện ngụ ngôn mang ý nghĩa luân lý sâu xa vốn dĩ là đặc trưng của văn học cổ đại.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Khát vọng bảo vệ sự thuần khiết tuyệt đối của lời Chúa thông qua chủ nghĩa nguyên nghĩa thực chất lại là một sự hạ thấp giá trị của sự mặc khải, biến một thông điệp tình yêu mang tính tương tác sống động thành một bản báo cáo hành chính khô khan. Hơn thế nữa, việc loại bỏ vai trò của trí tuệ con người ra khỏi tiến trình sáng tác văn bản cũng đi ngược lại với chính bản chất của tiến trình lịch sử cứu độ, nơi Đấng Tối Cao luôn luôn lựa chọn phương thức đồng hành, mời gọi sự cộng tác và tôn trọng sự tự do ý chí của các cá nhân được tuyển chọn, thay vì biến họ thành những con rối vô hồn bị thao túng trên sân khấu của vũ trụ.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "### Khi đặt câu hỏi khoa học cho bản văn cổ\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "Hệ quả tàn khốc nhất của việc áp dụng lý thuyết đọc trực tiếp và phương pháp đọc nguyên nghĩa đen bắt đầu bộc lộ một cách rõ nét và dữ dội nhất khi nền thần học truyền thống buộc phải đối mặt với sự trỗi dậy mạnh mẽ của các ngành khoa học thực nghiệm trong các thế kỷ gần đây. Khi các nhà khoa học sử dụng kính viễn vọng không gian để đo lường tuổi của vũ trụ lên đến hàng chục tỷ năm, hay sử dụng các bằng chứng hóa thạch và phân tích bộ gen để phác thảo lại quá trình tiến hóa của sinh giới kéo dài hàng triệu năm, một cuộc đụng độ nảy lửa với các văn bản Sáng thế là điều không thể tránh khỏi.\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Chẳng hạn, 6 ngày sáng tạo trong chương đầu sách Sáng Thế có phải là 6 khoảng thời gian, mỗi khoảng dài 24 giờ? Cách đặt câu hỏi ấy đã giả định người kể muốn cung cấp một niên biểu. Ta cần tìm hiểu xem giả định đó dựa vào đâu.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Tuy nhiên, nếu khăng khăng bảo vệ con số sáu ngày vật lý, họ lại buộc phải nhắm mắt làm ngơ trước vô vàn những bằng chứng địa chất học và vật lý học lượng tử không thể chối cãi, tự cô lập bản thân và tôn giáo của mình ra khỏi dòng chảy phát triển tri thức của nhân loại.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Và nghiêm trọng hơn nữa, hai nhân vật Adam và Eve có thực sự phải là các nhân vật lịch sử bằng xương bằng thịt, là tổ tiên sinh học trực tiếp và duy nhất của toàn bộ nhân loại hiện đại hay không? Đối với lý thuyết đọc trực tiếp, câu trả lời bắt buộc phải là có.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Việc coi Adam và Eve chỉ là những nguyên mẫu mang tính biểu tượng thần học đại diện cho bản chất con người bị coi là một sự phỉ báng đối với tính chân thật của lời Chúa. Tuy nhiên, di truyền học quần thể hiện đại đã chứng minh một cách toán học rằng sự đa dạng di truyền của nhân loại ngày nay không thể nào được bắt nguồn từ một cặp vợ chồng duy nhất sinh sống cách đây vài ngàn năm.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Sự bế tắc trong việc tìm kiếm câu trả lời đã đẩy hàng triệu người vào một lựa chọn bi thảm: Hoặc là phải từ bỏ lý trí khoa học để giữ lấy đức tin mù quáng, hoặc là phải từ bỏ tôn giáo vì cho rằng nó phản khoa học và mê tín dị đoan.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Khi đọc trình thuật sáng tạo, người đọc còn có thể chú ý đến nhịp lặp của lời phán, việc đặt tên và sự chuyển tiếp từ buổi chiều sang buổi sáng. Những chi tiết tổ chức lời kể này dễ bị bỏ qua nếu ta chỉ tìm trong đó tuổi của vũ trụ.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Việc khăng khăng đòi hỏi tính chính xác về mặt khoa học thực chứng từ những tác giả sống cách chúng ta hàng ngàn năm là một sự bất công về mặt lịch sử và là một sự bóp méo ý đồ thực sự của văn bản. Khủng hoảng này chính là hồi chuông cảnh tỉnh mạnh mẽ nhất, báo hiệu sự phá sản của chủ nghĩa nguyên nghĩa đen và lý thuyết đọc trực tiếp, đồng thời đặt ra một yêu cầu cấp bách phải kiến tạo nên một phương pháp luận giải kinh mới, một phương pháp có khả năng dung hợp được tính thiêng liêng của mặc khải với những thành tựu vĩ đại mà lý trí con người đã đạt được thông qua nghiên cứu khoa học.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "### Hiến chế Dei Verbum nói gì?\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Hiến chế _Dei Verbum_ của Công đồng Vaticanô II bàn trực tiếp đến vấn đề này ở số 11. Khi trình bày giáo huấn về linh hứng, văn kiện nói đến những con người sử dụng năng lực và khả năng riêng để viết. Văn kiện gọi họ là những tác giả thực sự.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Số 12 đưa ra hệ quả cho người đọc. Phải tìm hiểu điều các tác giả muốn diễn đạt, chú ý đến thể loại văn chương, thời đại và những lối nói quen thuộc trong nền văn hóa của họ. Một lời tiên tri, một bài thơ và một trình thuật lịch sử có những cách diễn đạt khác nhau.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "## Thomas Aquinas và vai trò của người viết\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Để có thể vượt qua được cuộc khủng hoảng phương pháp luận do lý thuyết đọc trực tiếp gây ra, cũng như thiết lập một nền tảng vững chắc cho quá trình đối thoại giữa đức tin và khoa học, giới thần học đương đại cần phải tìm kiếm một khung tham chiếu triết học hoàn thiện hơn. Trong nỗ lực giải quyết vấn đề nan giải này, tác giả bài viết – với tư cách là một nhà thần học Công giáo – đã quyết định dựa vào những suy ngẫm uyên thâm của thánh Thomas Aquinas, 1225 – 1274.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Di sản tư tưởng khổng lồ của vị tiến sĩ Hội Thánh thời Trung Cổ này không chỉ cung cấp một hệ thống ngôn ngữ phân tích sắc bén, mà còn kiến tạo nên một mô hình siêu hình học vô cùng tinh vi để lý giải mối tương quan giữa Đấng Sáng Tạo vô hạn và các thụ tạo hữu hạn.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Thay vì hình dung Thượng Đế như một vị sếp đang đứng thao thao bất tuyệt đọc chính tả cho người thư ký ghi chép, hệ thống triết học của Thomas Aquinas, 1225 – 1274 đề xuất một cách hiểu sâu sắc hơn rất nhiều về sự hiện diện và sự can thiệp của Đấng Tối Cao vào trong trật tự của thế giới tự nhiên. Bằng cách tái định nghĩa bản chất của sự tồn tại và phân chia các cấp độ tác động của nguyên nhân, mô hình này cho phép chúng ta giải thích một cách hợp lý cách thức mà Thượng Đế có thể sử dụng con người làm tác giả thực sự của văn bản thiêng liêng, mà không hề làm tổn hại đến sự tự do ý chí hay xóa nhòa đi những giới hạn mang tính lịch sử, văn hóa của họ.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "### Thiên Chúa và hoạt động của con người\r\n"
+          ]
+        ],
+        [
+          117,
+          15,
+          [
+            "Nền tảng đầu tiên và quan trọng nhất trong hệ thống tư duy của Thomas Aquinas, 1225 – 1274 khi tiếp cận vấn đề cảm hứng Kinh Thánh chính là sự thấu hiểu về bản chất của Đấng Tối Cao. Khác với các thực thể trong vũ trụ vốn dĩ chỉ đang sở hữu sự tồn tại được ban phát, nhà triết học này đã nhận thức về Chúa như là bản thể tự tồn tại.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Một bản văn thường được nhắc đến trong cuộc thảo luận này là sách Xuất Hành, chương 3. Tại núi Horeb, Môsê hỏi ông phải trả lời thế nào nếu dân Israel muốn biết danh của Đấng sai ông đến. Câu trả lời ở câu 14 đã gợi ra nhiều cách diễn giải thần học về sự hiện hữu của Thiên Chúa.\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "Chính nhận thức sâu sắc về bản chất siêu việt của Chúa đã cho phép Thomas Aquinas, 1225 – 1274 đề xuất một quan điểm về sự cảm hứng thần linh vô cùng độc đáo, một quan điểm mà giới học thuật không chỉ thấy thuyết phục mà còn cho phép con người hiện đại có thể đọc Kinh Thánh theo cách nhận ra sự tinh vi, vẻ đẹp và sự khôn ngoan sâu thẳm của nó.\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "Bởi vì Đấng Tối Cao là nguyên nhân nội tại duy trì sự tồn tại của mọi vạn vật trong từng khoảnh khắc, Ngài không cần phải phá vỡ các định luật tự nhiên hay tước đoạt ý thức của con người để có thể truyền đạt ý muốn của mình. Ngài hoạt động từ bên trong chính bản thể của sự vật, kích hoạt và định hướng các năng lực tự nhiên của thụ tạo để chúng hoàn thành những mục đích siêu nhiên.\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Trong _Tổng luận thần học,_ phần thứ nhất, vấn đề thứ nhất, mục 10, Thomas Aquinas bàn về Thiên Chúa với tư cách tác giả Kinh Thánh và về những tầng nghĩa của bản văn. Để hiểu cách Công giáo ngày nay nói về vai trò của con người trong việc viết sách, cần đọc thêm các số 11 và 12 của _Dei Verbum._\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "Sự công nhận vai trò _tác giả thật sự_ của con người là một bước tiến vĩ đại về mặt nhận thức luận, đập tan hoàn toàn lý thuyết đọc trực tiếp. Nó khẳng định rằng sự linh hứng không phải là sự chiếm đoạt trí não, mà là sự nâng đỡ và thánh hóa các năng lực trí tuệ, trí tưởng tượng và vốn từ vựng của người viết, để từ chính những chất liệu trần tục đó, lời hằng sống của Thượng Đế có thể được vang lên một cách chân thực và sống động nhất.\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "### Ví dụ về một bức thư cảm ơn\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Cả tác giả con người và cây bút vô tri vô giác đều đã tham gia vào việc viết lá thư, nhưng vai trò của chúng trong chuỗi nhân quả là hoàn toàn bất bình đẳng: Trong đó tác giả đóng vai trò là nguyên nhân chính và cây bút đóng vai trò là nguyên nhân phụ. Nguyên nhân chính – tác giả – là khởi nguồn của ý tưởng, là người thiết lập cấu trúc và định hướng toàn bộ nội dung thông điệp; trong khi đó, nguyên nhân phụ – cây bút – là công cụ vật lý bắt buộc phải có để chuyển hóa những ý tưởng vô hình đó thành những nét mực hữu hình có thể đọc được trên mặt giấy.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Đặc điểm kỳ diệu của mối quan hệ nhân quả kép này nằm ở chỗ thành phẩm cuối cùng sẽ mang đậm dấu ấn của cả hai yếu tố cấu thành. Vì có sự song hành trong quá trình tác động này, bức thư cảm ơn khi hoàn tất sẽ mang cả đặc điểm của tác giả – chẳng hạn như nét chữ viết tay uốn lượn đặc trưng của anh ấy – và đặc điểm của cây bút – chẳng hạn như màu mực xanh hay đen của nó.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Một cây bút máy ngòi to sẽ tạo ra những nét chữ đậm và mạnh mẽ, trong khi một cây bút bi ngòi nhỏ sẽ tạo ra những nét thanh mảnh và sắc bén; tác giả, dù là nguyên nhân chính yếu, vẫn bị giới hạn và phải nương theo các thuộc tính vật lý đặc thù của chính công cụ mà mình đã lựa chọn để sử dụng.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Với phép so sánh trực quan này trong tâm trí, chúng ta hoàn toàn có thể đề xuất một cách giải thích thấu đáo và hợp lý nhất về việc Chúa đã viết Kinh Thánh như thế nào để vượt qua cái bẫy của chủ nghĩa nguyên nghĩa đen. Trong mô hình này, Chúa chính là nguyên nhân chính của Kinh Thánh, ngài chủ động tiến hành truyền cảm hứng cho các tác giả con người để họ đóng vai trò như những nguyên nhân phụ nhằm viết ra văn bản thánh.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Sự vĩ đại của Đấng Tối Cao thể hiện ở chỗ, khi làm như vậy, ngài hoàn toàn tôn trọng sự tự do ý chí, các tài năng văn chương thiên bẩm và cả những giới hạn về mặt nhận thức lịch sử mà ngài đã ban cho họ.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Ngài không biến một người du mục chăn cừu thời cổ đại thành một giáo sư vật lý lượng tử để viết về sự hình thành của vũ trụ, mà Ngài sử dụng chính ngôn ngữ thơ ca, các hình ảnh biểu tượng vũ trụ quan thô sơ của người chăn cừu đó để truyền tải một thông điệp chân lý tuyệt đối về việc vạn vật đều có nguồn gốc từ tình yêu thương của một Đấng Sáng Tạo duy nhất.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "### Dấu ấn của từng tác giả\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Một tác giả chọn kể kỹ một cuộc gặp, trong khi tác giả khác chỉ nhắc đến bằng vài dòng. Người đọc có thể hỏi chi tiết được giữ lại làm nổi bật điều gì và độc giả đầu tiên cần biết gì để hiểu lời kể.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "Trong cách đọc Công giáo, những câu hỏi về kỹ thuật viết không làm lu mờ vấn đề linh hứng. Chúng xuất phát từ chính việc thừa nhận người viết đã dùng khả năng phán đoán và cách diễn đạt riêng.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "## Đọc Kinh Thánh theo thể loại và hoàn cảnh\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Sau khi đã xác lập thành công bản tính kép của Kinh Thánh dựa trên triết học về cơ chế nguyên nhân, nhiệm vụ tiếp theo và mang tính thực tiễn nhất của giới nghiên cứu học thuật cũng như cộng đồng tín hữu là phải thiết lập một hệ thống phương pháp luận giải kinh tương thích với bản chất đó. Trong quan điểm toàn diện này, các chiều kích thần linh và con người của Kinh Thánh đều phải được khám phá và hiểu một cách thấu đáo nếu chúng ta thực sự muốn hiểu đúng đắn ý nghĩa của Kinh Thánh.\r\n"
+          ]
+        ],
+        [
+          181,
+          15,
+          [
+            "Việc chỉ tập trung vào một trong hai chiều kích sẽ dẫn đến những hậu quả tai hại: Nếu chỉ nhấn mạnh chiều kích thần linh, chúng ta sẽ rơi vào chủ nghĩa nguyên nghĩa đen cực đoan; ngược lại, nếu chỉ coi trọng chiều kích con người, Kinh Thánh sẽ bị giáng cấp xuống thành một tài liệu lịch sử khảo cổ khô khan, mất đi toàn bộ sức mạnh biến đổi tâm hồn.\r\n"
+          ]
+        ],
+        [
+          201,
+          1,
+          [
+            "### Đọc từng đoạn trong toàn bộ Kinh Thánh\r\n"
+          ]
+        ],
+        [
+          203,
+          1,
+          [
+            "Chiều kích đầu tiên và cao trọng nhất trong phương pháp luận diễn giải đa chiều chính là nỗ lực thấu hiểu tâm trí của Đấng Tạo Hóa. Tuy nhiên, khác với việc nghiên cứu một cuốn sách triết học hay một tài liệu khoa học thông thường nơi trí tuệ logic là công cụ duy nhất cần thiết, việc tiếp cận Kinh Thánh để tìm kiếm ý định của Thượng Đế đòi hỏi một năng lực nhận thức hoàn toàn khác biệt.\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "Để hiểu được tác giả thần linh, chúng ta bắt buộc cần phải cầu nguyện và phát triển sự thánh thiện trong sự hợp tác với ân sủng của Chúa để chúng ta có thể thực sự biết được tâm trí của Chúa.\r\n"
+          ]
+        ],
+        [
+          211,
+          1,
+          [
+            "Tư tưởng này đã được các nhà thần học thời sơ khai và các vị tông đồ nhấn mạnh một cách liên tục trong các trước tác của mình. Cụ thể, việc thấu hiểu tâm trí Thượng Đế đòi hỏi con người phải được đồng hóa với tâm trí của Đấng Cứu Thế – tham khảo Thư thứ nhất gửi tín hữu Cô – rin – tô chương 2 câu 16.\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "Sự thánh thiện không phải là một thứ trang sức đạo đức phụ thêm, mà nó chính là chìa khóa nhận thức luận – epistemological key – bắt buộc phải có. Khi một người tín hữu thực hành đời sống cầu nguyện, họ đang nới rộng không gian nội tâm của mình, cho phép ân sủng của Đấng Tối Cao thâm nhập và điều chỉnh lại lăng kính quan sát của họ, từ đó giúp họ có khả năng đọc các câu chuyện cổ xưa không phải bằng con mắt phán xét của một nhà sử học hoài nghi, mà bằng con mắt đầy thấu cảm của một người con đang lắng nghe lời răn dạy từ người cha nhân lành.\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "Hơn thế nữa, sự hợp tác với ân sủng trong quá trình đọc Kinh Thánh còn giúp cộng đồng tín hữu tránh khỏi những sự diễn giải mang tính cá nhân chủ nghĩa, lệch lạc và chia rẽ. Tâm trí của Chúa không bao giờ mâu thuẫn với chính Ngài. Khi một người tiếp cận văn bản thánh với một đời sống tâm linh sâu sắc, họ sẽ luôn luôn tìm thấy sự thống nhất và tính toàn vẹn của toàn bộ thông điệp cứu độ trải dài từ Cựu Ước sang Tân Ước.\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "### Tìm hiểu người viết và người nghe đầu tiên\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Đây là lãnh địa nơi lý trí, khoa học khảo cổ, ngôn ngữ học cổ đại và các phương pháp phê bình lịch sử – historical – critical method – phát huy sức mạnh to lớn nhất của chúng.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Thế giới của một người làm thơ ở Israel cổ đại khác với thế giới của một tác giả viết thư cho cộng đoàn Kitô hữu sống trong một thành phố thuộc Đế quốc La Mã. Muốn hiểu một hình ảnh hay một lời khuyên, trước hết cần biết tác giả đang nói với ai.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "Nếu chúng ta nhổ bật gốc các câu chữ của họ ra khỏi mảnh đất lịch sử đó và cấy ghép chúng vào hệ thống khái niệm của thế kỷ XXI, chúng ta sẽ tàn phá hoàn toàn ý nghĩa nguyên thủy của thông điệp.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Ngay cả khi đã có bản dịch, ta vẫn có thể cần đến chú giải về một phong tục hay một địa danh mà độc giả đầu tiên vốn đã quen thuộc.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Một từ cũng có thể đổi nghĩa qua thời gian. So sánh những lần từ ấy xuất hiện trong các văn bản cùng thời giúp người dịch cân nhắc giữa vài cách hiểu đều có vẻ hợp lý.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Điều này có nghĩa là chúng ta phải nỗ lực tái tạo lại thế giới quan của người viết, phải hiểu được các quy luật của các thể loại văn học cổ xưa – ví dụ như văn chương khải huyền với những hình ảnh quái thú nhiều sừng nhiều mắt hoàn toàn là những ẩn dụ chính trị thần học, chứ không phải là sự miêu tả sinh học về các loài động vật đột biến gen.\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "Chúng ta phải nắm bắt chính xác ý nghĩa của các từ ngữ như chúng đã được định nghĩa và sử dụng bởi cộng đồng ngôn ngữ nguyên thủy đó.\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "Khi việc nghiên cứu lịch sử và văn hóa được thực hiện một cách chuyên sâu, nó sẽ mang lại một sự giải phóng trí tuệ vô giá. Nó giúp chúng ta phân biệt được đâu là phần cốt lõi của chân lý cứu độ vĩnh cửu, và đâu chỉ là lớp vỏ bọc văn hóa tạm thời mang tính chất chuyên chở. Chẳng hạn, khi đọc các chương mở đầu của sách Sáng thế, các nghiên cứu lịch sử đã chỉ ra rằng tác giả con người đang sử dụng cấu trúc văn học đối xứng – chia 6 ngày thành 3 ngày phân rẽ không gian và 3 ngày lấp đầy các vật thể – để đối trọng lại với các thần thoại sáng thế của người Babylon, nhằm khẳng định quyền năng độc tôn của Đức Chúa Trời chứ không hề có ý định viết một báo cáo địa chất học.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "### Phép so sánh với mầu nhiệm Nhập thể\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Khi kết nối toàn bộ các chiều kích phân tích về cơ chế cảm hứng và phương pháp luận giải kinh, chúng ta chạm đến một trong những khái niệm nền tảng và vĩ đại nhất của thần học Cơ Đốc. Cuối cùng, tôi nghĩ rằng điều quan trọng và cần thiết là phải thừa nhận rằng cách giải thích về sự cảm hứng trong Kinh Thánh, khi nhận ra cả sự tồn tại của nguyên nhân chính và nguyên nhân phụ của văn bản thánh, là cực kỳ liên quan và tương đồng sâu sắc với bản tính nhập thể.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Khái niệm _nhập thể_ – Incarnation – không chỉ là một sự kiện lịch sử biệt lập xảy ra tại một thời điểm cụ thể trong quá khứ, mà nó chính là nguyên lý vận hành cốt lõi chi phối toàn bộ cách thức Đấng Tối Cao tương tác với vũ trụ vật chất.\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Trong Mầu nhiệm Nhập thể, bản tính thần linh vĩnh cửu không hề tiêu diệt hay lấn át bản tính nhân loại hữu hạn; Chúa Jesus vẫn trải qua sự mệt mỏi, cơn đói khát, vẫn sử dụng ngôn ngữ Aramaic của thế kỷ thứ nhất để giảng dạy, và vẫn chịu sự giới hạn của thể xác vật lý, nhưng thông qua chính sự hữu hạn tột cùng đó, quyền năng cứu rỗi vô hạn đã được thực hiện.\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "Từ sự đối chiếu triết học này, chúng ta đi đến một kết luận chói lọi định hình toàn bộ thái độ của người tín hữu đối với Kinh Thánh: Giống như Chúa Jesus là Lời nhập thể trong bản chất con người, Kinh Thánh chính là lời của Chúa được nhập thể trong ngôn ngữ con người.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "Nhận thức này yêu cầu chúng ta phải đối xử với Kinh Thánh bằng một sự tôn kính tuyệt đối, nhưng không phải là sự tôn kính của sự mê tín mù quáng bám víu vào từng ký tự vật lý, mà là sự tôn kính dành cho một thực thể sống động mang trong mình sức mạnh cứu rỗi.\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "Việc giải phẫu các văn bản Kinh Thánh bằng các công cụ khoa học lịch sử và văn bản học không phải là hành vi báng bổ, mà giống hệt như việc các bác sĩ giải phẫu y khoa nghiên cứu về cơ thể vật lý của con người; nó chỉ làm cho chúng ta thêm kinh ngạc trước sự tinh vi của sự sống. Bằng cách ôm trọn lấy cả sự vĩ đại siêu việt của Đấng Tác Giả thần linh và những giới hạn mong manh của những tác giả con người, phương pháp luận diễn giải đa chiều đã thành công trong việc kiến tạo nên một chiếc cầu nối vững chắc, nơi các chân lý của thần học và những khám phá của lý trí khoa học hiện đại có thể gặp gỡ, đối thoại và làm phong phú lẫn nhau trong công cuộc đi tìm kiếm chân lý tối hậu của nhân loại.\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "## Trở lại với những ngọn núi\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "Trong Thánh vịnh 114, núi non nhảy nhót như chiên và dòng sông Giođan chảy ngược. Đọc những hình ảnh ấy cạnh lời kể về cuộc xuất hành khỏi Ai Cập, ta nhận ra người làm thơ đã mời cả cảnh vật cùng dự vào niềm vui của đoàn người thoát khỏi cảnh nô lệ.\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          273,
+          1,
+          [
+            "– [Israel cổ đại trong Kinh Thánh và lịch sử](https://nhavan.vn/bai-viet/hanh-trinh-kinh-thanh)\r\n",
+            "\r\n",
+            "– [Vì sao Chúa để con người chịu đau khổ?](https://nhavan.vn/bai-viet/chua-troi-hoan-hao)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T19:34:20.026322+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G23 – Biên tập bài 7 đến 9 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T19:34:20.026322+07:00"
+}

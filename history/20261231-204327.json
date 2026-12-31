@@ -1,0 +1,1172 @@
+{
+  "session_id": "20261231-204327",
+  "started": "2026-12-31T20:43:27.805679+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "tham-vong-dao-duc.md": {
+      "before": "b20e74239d085d2ee79a7ab017749b3ba3dbcd3bc5d466e0d8d7b41a662cf4bf",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: vi tha hieu qua.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Tham vọng đạo đức là gì?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · tham vọng đạo đức = Chưa gửi được truy vấn · 20261231-204328.csv · Tham vọng đạo đức là gì?",
+        "Bổ sung tags: vi tha hieu qua."
+      ],
+      "sources": [
+        "https://bigthink.com/high-culture/effective-altruism-moral-ambition/",
+        "https://doi.org/10.2139/ssrn.3162569",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "459c8960637d5a409b25b726c20d71b0b6ad0c47eebfa1cc37b73827558eac6c",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Tham vọng đạo đức là gì?\r\n",
+            "description: Từ chuyện Thomas Clarkson đi tìm chứng cứ về nạn buôn người, Rutger Bregman đặt lại câu hỏi về thành công và cách ta dùng tài năng để giúp ích cho người khác.\r\n"
+          ]
+        ],
+        [
+          13,
+          0,
+          [
+            "  - vi tha hieu qua\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "_Năm 1785, Thomas Clarkson dự một cuộc thi viết luận bằng tiếng Latin ở Cambridge. Đề bài hỏi liệu có chính đáng khi biến người khác thành nô lệ trái ý họ. Clarkson đoạt giải. Rắc rối là sau khi nộp bài, ông không sao gác câu hỏi ấy lại._\r\n"
+          ]
+        ],
+        [
+          19,
+          15,
+          [
+            "Nếu những điều ông vừa đọc là thật, ai sẽ đứng ra ngăn việc buôn bán nô lệ? Trong _Tham vọng đạo đức,_ nhà sử học Hà Lan Rutger Bregman kể lại bước ngoặt của Clarkson để hỏi người đọc một câu gần hơn với đời sống hôm nay. Sau bao năm học cách làm thật giỏi một việc, ta định dùng khả năng ấy vào việc gì?\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "## Chủ nghĩa vị tha hiệu quả đặt câu hỏi gì?\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "Giả sử bạn muốn góp tiền phòng bệnh sốt rét. Một tổ chức báo đã mua được bao nhiêu chiếc màn. Một tổ chức khác cho biết bao nhiêu hộ trong vùng có màn còn dùng được, bao nhiêu người ngủ màn và khi nào cần thay. Con số đầu dễ kiểm tra hơn. Những con số sau gần với mục đích của khoản tiền hơn.\r\n"
+          ]
+        ],
+        [
+          41,
+          19,
+          [
+            "Đó là một mối quan tâm của phong trào vị tha hiệu quả. Nếu cùng một khoản tiền có thể giúp được nhiều người hơn khi dùng theo cách khác, người muốn giúp có lý do để tìm hiểu sự khác biệt. Câu hỏi ấy cũng có trong lập luận của triết gia Peter Singer về bổn phận cứu giúp người ở xa.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "### Điều gì sẽ xảy ra nếu thiếu khoản hỗ trợ?\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "Đếm số màn mua được vẫn chưa cho biết người dân sẽ ra sao nếu không có khoản quyên góp. Có nơi sắp được cấp màn từ một chương trình khác. Có nơi xe chở hàng chỉ vào được trước mùa mưa. Cùng một chuyến xe, đi sớm hơn vài tuần có thể làm thay đổi cả kết quả.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Khó khăn tăng lên khi so sánh việc có kết quả sớm với việc mất nhiều năm mới thấy tác dụng. Một chiến dịch đòi sửa luật có thể thất bại. Nếu thành công, rất khó chia phần công lao cho từng người đã tham gia. Bỏ qua những việc khó đo cũng là một lựa chọn về giá trị.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "### Kiếm tiền để cho đi\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Một đề xuất từng gây tranh luận là chọn công việc lương cao để có thể cho đi nhiều hơn. Lập luận này hấp dẫn vì người giỏi một nghề có thể tiếp tục làm nghề ấy mà vẫn góp tiền cho những việc mình coi trọng.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Nhưng hãy tính cả những giờ làm ra khoản tiền đó. Nếu người lao động phải thuyết phục khách mua một sản phẩm mà chính họ biết là bất lợi cho khách, việc quyên góp cuối tháng không xóa được thiệt hại đã gây ra. Còn nếu công việc hằng ngày đã giúp giải quyết một vấn đề khó, chỉ nhìn vào khoản tiền cho đi lại bỏ sót phần đóng góp lớn nhất.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "## Tham vọng đạo đức trong lựa chọn nghề nghiệp\r\n"
+          ]
+        ],
+        [
+          77,
+          37,
+          [
+            "Bregman muốn đưa vào phép tính cả quãng đời làm việc. Người có tài tổ chức có thể quyên góp cho một hội từ thiện. Cũng có thể điều hội ấy đang thiếu nhất lại là người biết sắp lịch để hàng tới đúng lúc.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "### Khi người làm không thấy ích lợi của công việc\r\n"
+          ]
+        ],
+        [
+          119,
+          1,
+          [
+            "Trong công trình _Socially Useless Jobs,_ Robert Dur và Max van Lent tìm hiểu cách người lao động đánh giá ích lợi xã hội của công việc mình làm. Cần phân biệt người cho rằng công việc không có ích với người chưa chắc nó có ích hay không. Cả 2 câu trả lời đều phản ánh nhận định của người được hỏi.\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "Chẳng hạn, người phụ trách đối chiếu số liệu ở kho thuốc ít gặp bệnh nhân. Đến khi một lô hàng bị thu hồi, danh sách địa chỉ họ vẫn cập nhật mỗi chiều mới giúp các phòng khám kịp ngừng sử dụng. Làm một công việc khó thấy kết quả và làm một công việc vô ích là 2 chuyện khác nhau.\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "David Graeber từng đặt vấn đề về những công việc mà chính người đảm nhiệm cũng khó biện minh cho sự tồn tại của chúng. Muốn thử câu hỏi ấy ở một cơ quan cụ thể, có thể bắt đầu từ bản báo cáo tuần. Ai đọc nó và lần gần nhất có người dựa vào đó để đổi một quyết định là khi nào?\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "### Ai thu xếp những chuyến xe thay thế?\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Trong phong trào dân quyền Mỹ, người ta thường nhớ đến Rosa Parks từ lần bà từ chối nhường chỗ trên xe buýt ở Montgomery. Để cuộc tẩy chay xe buýt kéo dài, nhiều người còn phải thu xếp phương tiện thay thế cho những người vẫn cần đi làm mỗi sáng.\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Việc tổ chức một chuyến xe có vẻ nhỏ nếu đứng riêng. Đặt vào hoàn cảnh hàng nghìn người cần duy trì một cam kết chung, khả năng tìm tài xế, nối các tuyến đường và giữ đúng giờ lại trở thành một phần của cuộc đấu tranh.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "### Từ vận động gây quỹ đến vận động sửa luật\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Bregman đề nghị đem sự tháo vát mà người ta vẫn trọng ở giới khởi nghiệp vào những việc có ích cho xã hội. Rob Mather từng làm tư vấn chiến lược ở London. Một lần xem truyền hình, anh biết chuyện một nạn nhân bị bỏng và đứng ra tổ chức bơi gây quỹ giúp người ấy.\r\n"
+          ]
+        ],
+        [
+          135,
+          47,
+          [
+            "Sau này Mather lập tổ chức Against Malaria Foundation để phòng chống sốt rét. Từ việc mời người khác cùng bơi đến việc thu xếp cho màn chống muỗi đến được những nơi cần dùng, có một năng lực mà người làm tư vấn có thể mang theo. Đó là biết chia một việc lớn thành những phần mà từng người có thể nhận làm.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Clarkson đã đi đến các cảng, tìm gặp thủy thủ và thu thập chứng cứ về những chuyến tàu chở người bị bắt làm nô lệ. Những gì ông đem về giúp người ở xa bến cảng hình dung chuyện xảy ra trên tàu.\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Năm 1807, Quốc hội Anh thông qua đạo luật cấm buôn bán nô lệ. Đạo luật ấy chưa giải phóng những người vẫn đang sống trong cảnh nô lệ. Phân biệt 2 việc cũng giúp ta thấy vì sao một thắng lợi lập pháp vẫn để lại nhiều việc cho thế hệ sau.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "## Sau khi bài luận đoạt giải\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "Giải thưởng xác nhận Clarkson viết được một bài luận hay. Để biết bài luận có ích gì cho những người ông viết về, phải theo ông ra tận bến cảng.\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          195,
+          1,
+          [
+            "– [Vì sao loài người vị tha, góc nhìn tiến hóa](https://nhavan.vn/bai-viet/loai-nguoi-vi-tha)\r\n"
+          ]
+        ],
+        [
+          197,
+          19,
+          [
+            "– [Chọn đạo đức bằng lý trí hay cảm xúc?](https://nhavan.vn/bai-viet/lua-chon-dao-duc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T20:48:48.018558+07:00"
+    },
+    "than-kinh-ton-giao.md": {
+      "before": "b3ee3980486a91a62c49dd87456785c328a262b917109aad98611ffeccbd5639",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: than kinh than hoc, trai nghiem tam linh.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Não bộ khi con người trải nghiệm tôn giáo",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · khoa học thần kinh và tôn giáo = Chưa gửi được truy vấn · 20261231-204328.csv · Não bộ khi con người trải nghiệm tôn giáo",
+        "Bổ sung tags: than kinh than hoc, trai nghiem tam linh."
+      ],
+      "sources": [
+        "https://doi.org/10.1093/cercor/bhy102",
+        "https://bigthink.com/people/andrewnewberg/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "4222fc68335d64c65f4f4deaff7723ba1c9ca1ce2034acd920594939a3a6f167",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Não bộ khi con người trải nghiệm tôn giáo\r\n",
+            "description: Khi nhớ lại một trải nghiệm tâm linh, hoạt động não thay đổi ra sao? Tìm hiểu cách các nhà nghiên cứu đo tín hiệu não và giới hạn của việc diễn giải kết quả.\r\n"
+          ]
+        ],
+        [
+          25,
+          0,
+          [
+            "  - than kinh than hoc\r\n",
+            "  - trai nghiem tam linh\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "_Một người nhớ lại khoảnh khắc mình thấy gần gũi với Chúa. Người khác nhớ lúc đứng giữa thiên nhiên và bỗng thấy ranh giới giữa mình với cảnh vật nhòa đi. Làm thế nào để so sánh 2 trải nghiệm riêng tư như thế trong phòng chụp não?_\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Một cách là để từng người kể lại sự việc bằng lời của mình rồi dùng chính câu chuyện ấy để gợi nhớ khi chụp. Nhờ vậy, nhà nghiên cứu có thể so sánh hoạt động não của cùng một người lúc nhớ lại trải nghiệm tâm linh và lúc nhớ một buổi nghỉ ngơi bình thường.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "## Khoa học thần kinh nghiên cứu tôn giáo ra sao?\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Thuật ngữ _neurotheology_ thường được dịch là thần kinh thần học. Andrew Newberg là một trong những người phổ biến cách tiếp cận này qua những nghiên cứu về thiền và cầu nguyện. Một khó khăn của lĩnh vực này nằm ngay ở cách gọi tên đối tượng nghiên cứu.\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "Cầu nguyện có thể là đọc thuộc một đoạn kinh, thầm xin giúp đỡ hoặc ngồi yên lắng nghe. Người nghiên cứu phải mô tả người tham gia đã làm gì, trong bao lâu và so với khi nào. Nếu chỉ ghi một chữ cầu nguyện, người khác rất khó lặp lại phép so sánh.\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "### Bản chụp cho thấy sự khác biệt nào?\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Chụp cộng hưởng từ chức năng dựa vào những thay đổi liên quan đến lượng oxy trong máu. Đó là một chỉ dấu gián tiếp của hoạt động thần kinh. Trên bản đồ não, một vùng được tô màu thường biểu thị sự khác biệt giữa những điều kiện đã chọn để so sánh.\r\n"
+          ]
+        ],
+        [
+          42,
+          41,
+          [
+            "Hãy thử đối chiếu việc đọc kinh thành tiếng với ngồi im. Một phần khác biệt có thể đến từ cử động môi, nhịp thở và việc nghe giọng mình. Nếu thay ngồi im bằng đọc một đoạn văn quen thuộc, câu hỏi nghiên cứu đã khác.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Cũng vì thế, từ việc một vùng não tham gia vào quá trình chú ý, ta không thể kết luận người trong máy đang tập trung cao độ mỗi khi thấy tín hiệu ở vùng ấy thay đổi. Cùng một vùng có thể tham gia vào nhiều hoạt động.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "## Khi người tham gia nhớ lại một trải nghiệm tâm linh\r\n"
+          ]
+        ],
+        [
+          90,
+          17,
+          [
+            "Lisa Miller và cộng sự chọn cách để người tham gia xác định trải nghiệm nào có ý nghĩa tâm linh với chính họ. Bài nghiên cứu được công bố trực tuyến năm 2018 trên tạp chí _Cerebral Cortex._\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "### Vì sao cần đến 2 mốc đối chiếu?\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Nhóm nghiên cứu dùng những đoạn dẫn gợi lại 3 loại trải nghiệm cá nhân. Ngoài kỷ niệm tâm linh, mỗi người còn nhớ lại một tình huống căng thẳng và một lúc thư giãn bình thường. Nhờ có 2 mốc đối chiếu, ta biết rõ hơn mỗi kết quả đang trả lời câu hỏi nào.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "So với khi nhớ lại lúc thư giãn, trong điều kiện gợi nhớ trải nghiệm tâm linh, nhóm ghi nhận hoạt động thấp hơn ở tiểu thùy đỉnh dưới bên trái. Các tác giả đặt kết quả này trong mối liên hệ với cách ta xử lý thông tin tri giác và hình dung về mình trong quan hệ với người khác.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Khi đổi mốc so sánh sang ký ức căng thẳng, nhóm ghi nhận đáp ứng thấp hơn ở phần trong của đồi thị và nhân đuôi. Sẽ sai nếu gom các vùng này thành một danh sách rồi nói rằng cứ có trải nghiệm tâm linh là tất cả đều giảm hoạt động.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "### Trải nghiệm tôn giáo và động kinh thùy thái dương\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Một số người mắc động kinh thùy thái dương kể lại những cảm giác lạ có ý nghĩa tôn giáo đối với họ. Từ sự trùng hợp trong một số ca bệnh, không thể suy ngược rằng người thuật lại một khoảnh khắc thiêng liêng đã trải qua cơn động kinh.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Trong bệnh sử, bác sĩ còn cần biết cảm giác ấy bắt đầu thế nào, có lặp lại theo cùng một trình tự không và người bệnh có nhớ được điều xảy ra trong lúc đó không. Nội dung tôn giáo trong lời kể không tự nó cho ta một chẩn đoán.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "### Nhớ lại khác với trải qua lần đầu\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Có một khoảng cách giữa lần đầu trải qua một sự kiện và lần nhớ lại nó trong máy chụp. Một người có thể đã kể chuyện ấy cho bạn bè, đọc thêm về nó và dần tìm được từ để gọi tên cảm giác ban đầu. Khi nghe đoạn dẫn, họ nhớ lại sự kiện cùng với những cách hiểu đã tích lũy về sau.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Đổi lại, cách làm này cho phép người ít khi dự lễ cũng tham gia mà không phải đọc một lời kinh xa lạ. Chính điều làm cho phép đo gần hơn với đời sống từng người lại khiến việc so sánh giữa người này với người kia cần thận trọng hơn.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "## Từ phòng chụp não đến nơi thực hành tôn giáo\r\n"
+          ]
+        ],
+        [
+          132,
+          69,
+          [
+            "Một người hướng dẫn thiền có thể muốn biết nên thay đổi buổi học thế nào sau khi đọc nghiên cứu. Trước hết, cần xem câu hỏi của lớp học có trùng với điều nhóm nghiên cứu đã đo không.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "### Người học làm gì, cảm thấy gì và thay đổi ra sao?\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Có thể ghi lại riêng 3 điều. Người học đã thực hành ra sao? Họ kể mình cảm thấy gì? Và sau một thời gian, điều gì thay đổi trong sinh hoạt của họ? Một người tập đều có thể vẫn thấy khó chịu khi ngồi lâu nhưng đã biết lúc nào cần nghỉ.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Nếu mục tiêu là giúp người học lắng nghe nhau, hãy quan sát cả cuộc trò chuyện sau giờ tập. Thời gian ngồi yên hay một tín hiệu sinh lý đơn lẻ không cho biết người ấy có để người khác nói hết câu hay không.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "### Thử điều chỉnh một buổi sinh hoạt\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Giả sử một nhóm muốn thử thêm vài phút im lặng trước giờ đọc kinh. Có thể hỏi người dự điều gì giúp họ tập trung, ai thấy thời gian chờ quá dài và người mới đến có hiểu mình được mời làm gì không.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Thay đổi một buổi sinh hoạt theo góp ý của người dự khác với việc can thiệp vào hoạt động não để tạo cảm giác thiêng liêng. Nghiên cứu gợi nhớ không thử nghiệm một biện pháp can thiệp như thế.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "### Một bài tập đọc kết quả nghiên cứu\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Trong lớp học, giáo viên có thể đưa ra 2 câu cùng nói về một kết quả. Câu đầu cho biết tín hiệu ở một vùng thấp hơn khi người tham gia nhớ kỷ niệm tâm linh so với lúc nhớ cảnh thư giãn. Câu sau nói rằng cảm giác về bản thân đã biến mất.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Học sinh thử chỉ ra ta cần hỏi thêm điều gì để đi từ câu đầu đến câu sau. Có ai hỏi người tham gia về cảm giác ấy không? Họ nói nó yếu đi hay mất hẳn? Câu trả lời có giống nhau ở tất cả mọi người không?\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "## Công nghệ có thể đo được điều gì?\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Trên ứng dụng thiền, số ngày tập liên tục là một dữ kiện dễ hiển thị. Với người đang tập lại sau một đợt ốm, con số trở về 0 có thể khiến họ nản dù khả năng nhận biết giới hạn của mình đã tốt hơn trước.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Nếu ứng dụng cho phép ghi chép riêng, người dùng có thể nhận ra hôm nào mình dễ buồn ngủ, hôm nào tiếng ồn làm mình phân tâm. Quyền quyết định có chia sẻ nhật ký ấy hay không đặc biệt quan trọng khi trong đó có lời cầu nguyện và chuyện gia đình.\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "### Khi thiết bị chấm điểm sự bình an\r\n"
+          ]
+        ],
+        [
+          230,
+          91,
+          [
+            "Một thiết bị phản hồi sinh học có thể giúp người tập nhận ra nhịp thở đang nhanh dần. Nếu mục tiêu là tập thở chậm hơn, người ấy có thể đối chiếu cảm nhận của mình với số đo.\r\n"
+          ]
+        ],
+        [
+          324,
+          1,
+          [
+            "Nhưng khi màn hình chấm điểm sự bình an, người dùng cần biết điểm đó được tính từ những tín hiệu nào. Nhịp thở đều hơn chưa cho biết họ vừa tìm được câu trả lời cho điều đang day dứt hay chỉ đang cố làm theo nhịp trên màn hình.\r\n"
+          ]
+        ],
+        [
+          326,
+          1,
+          [
+            "### Giữ lại cách gọi của người trong cuộc\r\n"
+          ]
+        ],
+        [
+          328,
+          1,
+          [
+            "Khi lập kho tư liệu để so sánh các truyền thống, một lựa chọn hữu ích là lưu cả cách gọi của người kể lẫn mô tả của nhà nghiên cứu. Người dự lễ có thể nói mình được an ủi. Người quan sát ghi nhận họ đã ngồi im một lúc rồi khóc.\r\n"
+          ]
+        ],
+        [
+          330,
+          1,
+          [
+            "Nếu thay cả 2 lời kể bằng một nhãn cảm xúc tích cực hay tiêu cực, ta đánh mất điều đáng tìm hiểu nhất. Vì sao nước mắt lại đi cùng cảm giác được an ủi?\r\n"
+          ]
+        ],
+        [
+          332,
+          1,
+          [
+            "## Trở lại với lời kể ban đầu\r\n"
+          ]
+        ],
+        [
+          334,
+          1,
+          [
+            "Người đọc bản chụp có thể chỉ ra sự khác biệt giữa 2 lần gợi nhớ. Còn muốn biết vì sao một lần đứng giữa thiên nhiên trở thành dấu mốc trong đời, ta vẫn cần nghe người đã đứng ở đó kể tiếp.\r\n"
+          ]
+        ],
+        [
+          336,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          338,
+          1,
+          [
+            "– [Não bộ khi thiền và cầu nguyện](https://nhavan.vn/bai-viet/than-kinh-tam-tri)\r\n"
+          ]
+        ],
+        [
+          340,
+          43,
+          [
+            "– [Trải nghiệm tâm linh qua màn hình](https://nhavan.vn/bai-viet/tam-linh-truc-tuyen)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T20:48:48.018558+07:00"
+    },
+    "thi-nghiem-tu-tuong.md": {
+      "before": "7ca79289a6b6b9c230f9ced632211e4df3f142b514cd5ff38c40c1c016277f61",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: dong thuan, dao duc dong vat.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Đồng thuận và giới hạn của thí nghiệm tư tưởng",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · đồng thuận trong đạo đức học = Chưa gửi được truy vấn · 20261231-204328.csv · Đồng thuận và giới hạn của thí nghiệm tư tưởng",
+        "Bổ sung tags: dong thuan, dao duc dong vat."
+      ],
+      "sources": [
+        "https://doi.org/10.35995/jci03020005",
+        "https://plato.stanford.edu/entries/moral-animal/",
+        "https://doi.org/10.3389/fanim.2022.800186",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "5ea8568cd7b9a9e17d6bd11edd6b3624e614b6a6aa0abc61fa4ede1caeb6a43f",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Đồng thuận và giới hạn của thí nghiệm tư tưởng\r\n",
+            "description: Qua tranh luận về giả định của Fira Bensto, phân biệt cảm giác dễ chịu với sự đồng thuận và xem xét trách nhiệm của con người đối với động vật mình chăm sóc.\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - dong thuan\r\n",
+            "  - dao duc dong vat\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Trong một thí nghiệm tư tưởng, tác giả có thể yêu cầu ta tạm chấp nhận rằng không ai bị đau. Nhưng nếu câu hỏi đang xét là một hành vi có được đồng thuận hay không, giả định ấy giải quyết được bao nhiêu phần của vấn đề?_\r\n"
+          ]
+        ],
+        [
+          21,
+          27,
+          [
+            "Năm 2023, một tác giả dùng bút danh Fira Bensto đăng trên _Journal of Controversial Ideas_ một lập luận về quan hệ tình dục giữa người và động vật. Trong tình huống giả định, Alice diễn giải hành vi của con chó mình nuôi như biểu hiện của một quan hệ tự nguyện. Chính quyền diễn giải mà Alice tự dành cho mình là điều cần xem xét.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "## Không thấy tổn thương có đủ để kết luận?\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Có thể bắt đầu từ nguyên tắc tránh gây hại. Nếu một hành động gây đau đớn, đó là lý do để ngăn nó. Nhưng từ mệnh đề này không thể suy ra rằng hễ ta không nhìn thấy đau đớn thì hành động ấy được phép.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Có 2 chỗ lập luận đã đi quá nhanh. Người quan sát có thể nhận biết thiếu sót những dấu hiệu căng thẳng. Và ngay cả trong một giả định loại bỏ mọi đau đớn, ta vẫn chưa trả lời câu hỏi ai có quyền quyết định điều sẽ xảy ra với cơ thể của bên kia.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "### Cảm giác dễ chịu khác với sự cho phép\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Cảm giác dễ chịu là một trải nghiệm. Đồng thuận là sự cho phép tự nguyện đối với một việc cụ thể, có thể được rút lại. Nhầm 2 điều này khiến người quan sát lấy điều mình đoán về cảm giác của bên kia làm giấy phép cho hành động của chính mình.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Động vật có thể biểu lộ sở thích, tìm đến một người quen hoặc tránh một tình huống khiến chúng sợ. Tôn trọng những biểu hiện đó là một phần của việc chăm sóc. Chúng không xác lập sự đồng thuận tình dục với con người.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "### Vị thế của người chăm sóc\r\n"
+          ]
+        ],
+        [
+          65,
+          39,
+          [
+            "Alice quyết định giờ ăn, chỗ ở và việc chăm sóc con vật khi nó bị bệnh. Cô cũng là người kể cho ta biết nó muốn gì. Nếu chấp nhận nguyên vẹn lời kể của cô, người có lợi ích trong kết luận lại là người duy nhất được phép cung cấp bằng chứng.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Sự phụ thuộc ấy làm tăng nghĩa vụ bảo vệ của người chăm sóc. Quyền đưa một con vật bị thương đi chữa trị xuất phát từ lợi ích của nó. Quyền ấy không mở rộng sang việc dùng cơ thể nó để thỏa mãn nhu cầu của người nuôi.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "## Thí nghiệm tư tưởng loại bỏ những dữ kiện nào?\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Thử đọc tình huống theo 2 cách. Ở cách thứ nhất, tác giả chỉ yêu cầu ta tin rằng Alice thành thật. Một người thành thật vẫn có thể hiểu sai hành vi của con vật. Ta có thêm thông tin về Alice, chưa có thêm thông tin độc lập về con chó.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Ở cách thứ hai, tác giả yêu cầu ta công nhận ngay từ đầu rằng con vật đã đồng thuận theo nghĩa cần thiết. Khi ấy, chính điều đang bị chất vấn đã được đưa vào giả thiết. Kết luận chỉ đúng trong câu chuyện được dựng theo cách đó.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Đây là chỗ một thí nghiệm tư tưởng có thể hữu ích dù ta bác bỏ kết luận của người đề xuất. Nó giúp nhận ra rằng giữa các bên còn có bất đồng về tiêu chuẩn xác định sự cho phép, bên cạnh bất đồng về tác hại.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "### Phản ứng ghê sợ cho ta biết gì?\r\n"
+          ]
+        ],
+        [
+          119,
+          53,
+          [
+            "Có người sẽ đáp rằng chỉ cần nghĩ tới tình huống ấy họ đã thấy ghê sợ. Cảm giác ghê sợ có thể khiến ta dừng lại trước một nguy cơ. Nhưng nó cũng từng được dùng để đối xử bất công với những người có lối sống khác số đông.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "Vì thế, điều đáng làm sau phản ứng đầu tiên là tìm một lý do mà người không có cùng cảm giác vẫn có thể cân nhắc. Trong chuyện của Alice, đó là sự lệ thuộc của con vật, giới hạn của bằng chứng và nghĩa vụ của người nuôi.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "### Giới hạn của phép so sánh lịch sử\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Lịch sử có nhiều trường hợp xã hội từng lên án những quan hệ tự nguyện giữa người trưởng thành. Nhìn lại những bất công ấy giúp ta nhận ra rằng một điều bị cấm lâu đời chưa chắc đã sai về đạo đức.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Nhưng muốn dùng một tiền lệ để biện hộ cho trường hợp khác, cần chỉ ra điểm giống nhau có liên quan đến kết luận. Khả năng tự quyết và bày tỏ sự đồng thuận của những người trưởng thành chính là phần không thể bỏ qua trong phép so sánh này.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "## Trách nhiệm khi đưa một giả định ra tranh luận\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Một bài báo gây tranh cãi có ít nhất 3 người đọc khác nhau. Người phản biện xem các tiền đề có dẫn tới kết luận không. Người chăm sóc động vật hỏi kết luận ấy sẽ ảnh hưởng thế nào đến con vật. Người chỉ đọc nhan đề có thể tưởng tác giả vừa báo cáo một phát hiện thực nghiệm.\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Khi thuật lại cuộc tranh luận, cần cho biết đâu là dữ kiện được quan sát và đâu là điều tác giả yêu cầu người đọc tưởng tượng. Alice là nhân vật trong một lập luận. Câu chuyện của cô không phải hồ sơ nghiên cứu hành vi động vật.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "### Công bố có đồng nghĩa với tán thành?\r\n"
+          ]
+        ],
+        [
+          191,
+          85,
+          [
+            "Việc một tạp chí đăng bài cho phép người khác đọc và phản biện lý lẽ của tác giả. Nó không chứng nhận rằng giới nghiên cứu đã đồng ý với kết luận, càng không trao cho người đọc quyền áp dụng giả định ấy ngoài đời.\r\n"
+          ]
+        ],
+        [
+          279,
+          1,
+          [
+            "Cũng cần phân biệt người chủ trương cho công bố một lập luận với người tán thành nó. Nếu muốn biết quan điểm của một biên tập viên, ta cần đọc điều người ấy thực sự viết thay vì suy ra từ tên họ trên trang tạp chí.\r\n"
+          ]
+        ],
+        [
+          281,
+          1,
+          [
+            "### Thử đặt mình vào vị trí người phản biện\r\n"
+          ]
+        ],
+        [
+          283,
+          1,
+          [
+            "Một cách đọc công bằng là thử trình bày phiên bản mạnh nhất của ý kiến đối lập. Giả sử người chăm sóc thực sự quan tâm đến con vật và không nhận thấy tổn thương nào. Vì sao họ vẫn phải dừng lại?\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "Vì không có căn cứ để lấy hành vi gắn bó làm sự cho phép tình dục. Khi người có quyền quyết định cũng là người hưởng lợi, sự thiếu chắc chắn ấy không thể được giải quyết bằng cách đẩy rủi ro sang bên phụ thuộc.\r\n"
+          ]
+        ],
+        [
+          287,
+          1,
+          [
+            "## Ai có quyền nói thay?\r\n"
+          ]
+        ],
+        [
+          289,
+          1,
+          [
+            "Điều còn thiếu trong câu chuyện của Alice là một tiếng nói độc lập với mong muốn của cô. Nếu chỉ cần Alice khẳng định mình đã hiểu đúng là đủ, thì dù con vật làm gì, quyền quyết định vẫn nằm cả ở một phía.\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "– [Sở thú có thực sự vì mục đích bảo tồn?](https://nhavan.vn/bai-viet/dao-duc-so-thu)\r\n"
+          ]
+        ],
+        [
+          295,
+          59,
+          [
+            "– [Để hiểu về đời sống nội tâm của loài vật](https://nhavan.vn/bai-viet/dong-vat-noi-tam)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T20:48:48.018558+07:00"
+    },
+    "thien-kien-sac-dep.md": {
+      "before": "f781651c0789379fb2229615770202d123ccdf37c32487b6c44d7f620b28784c",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: hieu ung hao quang, thien kien ngoai hinh.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao ta dễ nghĩ người đẹp cũng tốt bụng?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · hiệu ứng hào quang ngoại hình = Chưa gửi được truy vấn · 20261231-204328.csv · Vì sao ta dễ nghĩ người đẹp cũng tốt bụng?",
+        "Bổ sung tags: hieu ung hao quang, thien kien ngoai hinh."
+      ],
+      "sources": [
+        "https://doi.org/10.1037/h0033731",
+        "https://link.springer.com/article/10.1007/s10919-021-00388-w",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f071799bfbf4cee297271040fa1af41dcb36351af903220f81acb8c34f203aa5",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao ta dễ nghĩ người đẹp cũng tốt bụng?\r\n",
+            "description: Hiệu ứng hào quang khiến ta suy đoán lòng tốt qua một khuôn mặt ra sao? Tìm hiểu nghiên cứu về sức hấp dẫn, phán đoán đạo đức và cách tự kiểm tra ấn tượng đầu.\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - hieu ung hao quang\r\n",
+            "  - thien kien ngoai hinh\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Chỉ nhìn một tấm ảnh, bạn có thể nói mình thấy người trong ảnh dễ mến. Nhưng nếu được hỏi người ấy có trả lại tiền thừa khi người bán tính nhầm không, bạn sẽ dựa vào đâu để trả lời?_\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Ta vẫn thường đi từ cảm tình với một khuôn mặt đến phán đoán về lòng tốt của người mang khuôn mặt ấy. Trong tâm lý học, đây là một biểu hiện của hiệu ứng hào quang. Ấn tượng thuận lợi ở một phương diện lan sang những phẩm chất mà ta chưa có dịp quan sát.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "## Từ vẻ đẹp đến ấn tượng về tính cách\r\n"
+          ]
+        ],
+        [
+          24,
+          21,
+          [
+            "Trong truyện kể, người đọc đôi khi nhận ra nhân vật tốt bụng ngay từ lời tả gương mặt. Nhà văn có thể cho ta biết cả ngoại hình lẫn ý định của nhân vật. Ngoài đời, ta chỉ có một phần thông tin ấy.\r\n"
+          ]
+        ],
+        [
+          48,
+          15,
+          [
+            "Khi gặp người lạ, ta có lý do để chú ý đến nét mặt. Một cái cau mày có thể báo người đối diện chưa hiểu điều ta vừa nói. Nhưng từ một biểu cảm thoáng qua đến nhận xét người ấy ích kỷ hay hào phóng là một quãng suy luận dài hơn nhiều.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Năm 1972, Karen Dion, Ellen Berscheid và Elaine Walster công bố nghiên cứu thường được nhắc dưới tên _What Is Beautiful Is Good._ Người tham gia xem ảnh rồi đánh giá những người họ chưa gặp. Các tác giả quan tâm đến cả những nét tính cách được gán cho người trong ảnh lẫn cuộc sống mà người xem tưởng tượng họ sẽ có.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Điều đáng chú ý là ta có thể thu thập rất nhiều nhận định về một người mà chưa cần người ấy làm gì trước mặt người đánh giá. Những nhận định đó cho biết khá nhiều về kỳ vọng của người xem. Chúng chưa cho biết người trong ảnh có sống đúng với kỳ vọng ấy hay không.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "### Từ cảm giác của mình đến nhận xét về người khác\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Hãy so sánh 2 lời nhận xét sau một buổi hẹn. Người ấy khiến tôi thấy thoải mái. Người ấy biết quan tâm đến người khác. Câu đầu kể lại cảm giác của người nói. Câu sau mở rộng cảm giác đó thành một phẩm chất được cho là bền vững của người kia.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Khi đã có thiện cảm, ta còn dễ giải thích một sự chậm trễ là do kẹt xe. Với người mình không thích, cùng sự chậm trễ ấy lại thành dấu hiệu thiếu tôn trọng. Muốn kiểm tra ấn tượng ban đầu, phải để ý cả cách mình giải thích những chuyện xảy ra về sau.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "## Khi ngoại hình chen vào một quyết định\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Trong một phiên tòa mô phỏng, nhà nghiên cứu có thể giữ nguyên hồ sơ vụ việc và thay tấm ảnh đi kèm. Nếu các nhóm đọc cùng một lời khai mà đánh giá độ đáng tin khác nhau, ta có lý do để xem lại vai trò của bức ảnh.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Tuy vậy, đánh giá độ đáng tin, quyết định có tội và đề nghị mức phạt là 3 việc khác nhau. Một khác biệt ở câu hỏi đầu chưa đủ để dự đoán kết quả ở 2 câu sau. Từ một tình huống mô phỏng đến phiên tòa thực tế còn có khoảng cách về chứng cứ, thủ tục và trách nhiệm của người xét xử.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "### Một bài tập cho người phỏng vấn\r\n"
+          ]
+        ],
+        [
+          84,
+          77,
+          [
+            "Trong tuyển dụng, câu hỏi người này có hợp với nhóm không dễ gom nhiều ấn tượng khác nhau vào một câu trả lời.\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Nếu công việc cần người biết xử lý khiếu nại, có thể đưa cùng một lá thư phàn nàn cho các ứng viên và mời họ viết lời đáp. Người chấm xem ứng viên có nhận ra vấn đề, hỏi đúng thông tin còn thiếu và hẹn thời hạn giải quyết cụ thể hay không.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Một ứng viên có thể khiến cả phòng vui vẻ trong buổi gặp nhưng lại bỏ sót câu hỏi quan trọng nhất trong thư. Bài làm cho người phỏng vấn một lý do cụ thể để xem xét lại thiện cảm ban đầu.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "### Cơ hội luyện tập trong lớp học\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Trong lớp học, một em bé thường được gọi lên giúp cô giáo sẽ có nhiều cơ hội tập giao tiếp trước lớp. Cuối học kỳ, em có thể thực sự tự tin hơn. Nếu chỉ nhìn lúc ấy, ta khó biết bao nhiêu phần khác biệt đã có từ đầu và bao nhiêu phần do cơ hội luyện tập.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Đó là một tình huống để suy nghĩ về cách kỳ vọng có thể tạo ra cơ hội. Muốn biết ngoại hình có ảnh hưởng đến việc chọn học sinh hay không, cần quan sát cách giáo viên phân công ngay từ những buổi đầu.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "## Nghiên cứu về sức hấp dẫn và phẩm chất đạo đức\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Trong nghiên cứu đăng trực tuyến năm 2021 trên _Journal of Nonverbal Behavior,_ Christoph Klebl và cộng sự hỏi liệu vẻ ngoài hấp dẫn có ảnh hưởng ngang nhau đến mọi nhận xét tích cực hay không.\r\n"
+          ]
+        ],
+        [
+          178,
+          61,
+          [
+            "Một người có thể được khen là thông minh, vui tính hoặc hào phóng. Cả 3 đều là lời khen, nhưng khi cần biết có thể tin cậy người ấy không, ta thường quan tâm đến cách họ đối xử với người khác. Nhóm nghiên cứu tách những đánh giá liên quan đến đạo đức khỏi những nhận xét tích cực khác.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Ở nghiên cứu đầu tiên, người xem có xu hướng gán những phẩm chất đạo đức tốt cho các khuôn mặt được đánh giá là hấp dẫn nhiều hơn cho các khuôn mặt kém hấp dẫn. Chênh lệch này lớn hơn chênh lệch khi người xem đánh giá những nét tích cực ngoài phạm vi đạo đức.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Muốn hiểu kết quả ấy, hãy hình dung 2 cột trên một phiếu đánh giá. Một cột ghi nhận định về lòng tốt, cột kia ghi nhận định về những ưu điểm khác. Nhóm tác giả so sánh mức chênh giữa các khuôn mặt ở từng cột. Họ không đếm số lần người trong ảnh đã giúp đỡ người khác.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "### Tìm bằng chứng cho từng lời nhận xét\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Kết quả này đặt ra một nghịch lý nhỏ. Ta rất muốn biết người lạ có đáng tin hay không vì đoán sai có thể phải trả giá. Nhưng chính lúc chưa biết gì về họ, ta lại dễ dựa vào thứ có sẵn trước mắt nhất.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Lần tới khi viết nhận xét về một người, thử gạch dưới những tính từ như tận tâm, trung thực hay biết chia sẻ. Sau mỗi từ, ghi lại một việc họ đã làm khiến bạn chọn từ ấy. Chỗ nào chưa có ví dụ, hãy để ngỏ.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "## Thử bỏ tấm ảnh ra khỏi hồ sơ\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "Nếu bỏ tấm ảnh ra khỏi hồ sơ mà bạn không còn nhớ vì sao mình cho rằng ứng viên ấy tử tế, có lẽ điều bạn nhớ rõ nhất vẫn là cảm giác dễ chịu của mình lúc nhìn ảnh.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "– [4 phán xét đạo đức bạn gặp mỗi ngày](https://nhavan.vn/bai-viet/dao-duc-phan-xet)\r\n"
+          ]
+        ],
+        [
+          260,
+          51,
+          [
+            "– [Sáu cấp độ phát triển đạo đức theo Kohlberg](https://nhavan.vn/bai-viet/dao-duc-hanh-vi)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T20:48:48.018558+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G23 – Biên tập bài 41 đến 44 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T20:48:48.018558+07:00"
+}

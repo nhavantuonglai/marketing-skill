@@ -1,0 +1,1375 @@
+{
+  "session_id": "20261231-212630",
+  "started": "2026-12-31T21:26:30.420755+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "cuu-tro-bao-lu.md": {
+      "before": "e6260aea266af1d3f3dfc6cdf7b08df8acd230bd1fa97614e5452facf970f28b",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: cuu tro sau lu, khoi phuc sinh ke.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Cứu trợ sau lũ cần gửi gì để tránh lãng phí?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · cứu trợ sau lũ cần gì = Chưa gửi được truy vấn · 20261231-212642.csv · Cứu trợ sau lũ cần gửi gì để tránh lãng phí?",
+        "Bổ sung tags: cuu tro sau lu, khoi phuc sinh ke."
+      ],
+      "sources": [
+        "https://baochinhphu.vn/tu-nam-phi-thu-tuong-chu-tri-cuoc-hop-truc-tuyen-ve-ung-pho-mua-lu-102251122212409072.htm",
+        "https://baochinhphu.vn/tu-ngay-25-11-mua-lon-o-trung-bo-co-xu-huong-giam-102251124080818472.htm",
+        "https://www.who.int/health-topics/floods",
+        "https://www.ready.gov/floods",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "55ce608e4a6b4f52398515ffc316a95616159d15809f6d45380dc578f42a16ff",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Cứu trợ sau lũ cần gửi gì để tránh lãng phí?\r\n",
+            "description: Từ đợt lũ Nam Trung Bộ tháng 11/2025, tìm hiểu cách hỏi nhu cầu tại chỗ, chọn đồ cứu trợ khi còn ngập, khi nước rút và lúc các gia đình khôi phục sinh kế.\r\n"
+          ]
+        ],
+        [
+          19,
+          0,
+          [
+            "  - cuu tro sau lu\r\n",
+            "  - khoi phuc sinh ke\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Trước khi mua hàng cứu trợ, hãy hỏi người đang nhận hàng tại địa phương xem còn bao nhiêu hộ thiếu nước uống, bếp đã dùng được chưa và xe có thể giao đến đâu. Câu trả lời sáng nay có thể khác hẳn tối qua._\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Khi còn bị cô lập, một gia đình có thể cần nước đóng chai và thức ăn dùng ngay. Đến lúc về nhà, họ lại thiếu ủng, găng tay và xẻng xúc bùn. Vài tuần sau, khoản tiền sửa chiếc máy đang dùng để kiếm sống có thể hữu ích hơn một chuyến xe chở thêm thực phẩm.\r\n"
+          ]
+        ],
+        [
+          27,
+          95,
+          [
+            "Cùng một đợt mưa, có nơi phải chờ tiếp tế qua vùng ngập, có nơi đã cần người khiêng đồ đạc ra khỏi nhà để dọn bùn. Những bản tin địa phương trong đợt lũ ở Nam Trung Bộ tháng 11/2025 cho thấy rõ sự chênh lệch ấy.\r\n"
+          ]
+        ],
+        [
+          125,
+          39,
+          [
+            "## Bài học từ đợt lũ Nam Trung Bộ tháng 11/2025\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "### Mẫu ghi nhận nhu cầu tại chỗ\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Người phụ trách có thể ghi từng dòng theo mẫu sau. Địa bàn và giờ xác nhận, số hộ chưa nhận, mặt hàng còn thiếu, số lượng đã hẹn giao, số lượng đã tới, người nhận và giờ cần gọi lại.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Ví dụ một điểm sơ tán cần 60 bộ vệ sinh cá nhân, đã nhận 20 bộ và một đoàn khác hẹn giao 25 bộ chiều nay. Còn 15 bộ chưa có nguồn. Trước khi mua, hãy kiểm tra đoàn đã hẹn có đi được không. Nếu xe phải quay lại, con số cần bổ sung sẽ là 40.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Khi chia sẻ công khai, chỉ cần nêu số lượng và đầu mối đã đồng ý nhận liên hệ. Danh sách người bệnh, số giấy tờ và địa chỉ tạm trú của từng gia đình nên để người có trách nhiệm tại chỗ quản lý.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "## Gửi gì khi người dân còn bị cô lập?\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Ưu tiên cứu người và thông đường cho lực lượng ứng cứu. Người mang hàng không tự lái xe qua đoạn ngập, băng qua dòng nước đang chảy hay đi vào vùng có cảnh báo sạt lở. Nếu đường chưa an toàn, bàn giao ở điểm tập kết được chỉ định.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "### Nước uống và thức ăn dùng ngay\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "– Nước uống đóng chai còn nguyên niêm phong. Hỏi cả nhu cầu chai nhỏ cho người phải di chuyển và bình lớn cho điểm có người chia nước.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "– Lương khô, bánh đóng gói và thực phẩm có thể dùng ngay, còn hạn, dễ mở. Hỏi trước về người không nhai được thức ăn cứng hoặc cần chế độ ăn riêng.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "– Dụng cụ ăn uống sạch, túi thu gom rác và vật đựng nước có nắp nếu nơi nhận đang thiếu.\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Mì gói và gạo cần nước sạch, bếp và nhiên liệu. Trước khi gửi, hãy hỏi gia đình có thể đun nước không. Nếu bếp ăn tập trung vẫn hoạt động, người phụ trách bếp có thể cho biết loại gạo, số suất và giờ cần hàng chính xác hơn từng đoàn tự tính.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "### Ánh sáng, giữ ấm và vệ sinh cá nhân\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "– Đèn pin, pin đúng loại, sạc dự phòng đã nạp điện, túi chống nước đựng giấy tờ.\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "– Quần áo khô phân theo cỡ, chăn mỏng và tấm lót theo số người tại nơi sơ tán.\r\n"
+          ]
+        ],
+        [
+          195,
+          1,
+          [
+            "– Xà phòng, bàn chải, kem đánh răng, băng vệ sinh, giấy vệ sinh, tã đúng cỡ cho trẻ em và người lớn.\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "Đóng riêng đồ vệ sinh và thực phẩm. Ghi rõ loại hàng, số lượng, cỡ và hạn dùng bên ngoài để người phân phát không phải mở từng túi dưới mưa.\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "### Ai cần được hỗ trợ riêng?\r\n"
+          ]
+        ],
+        [
+          201,
+          1,
+          [
+            "Hỏi xem có người cao tuổi sống một mình, người khuyết tật không đến điểm phát được, phụ nữ mang thai hay gia đình có trẻ nhỏ không. Nhờ người địa phương bố trí giao tận nơi khi đường an toàn. Có hàng ở trụ sở xã chưa có nghĩa mọi người đều nhận được.\r\n"
+          ]
+        ],
+        [
+          203,
+          1,
+          [
+            "Với người mất thuốc đang dùng, hãy kết nối họ với trạm y tế. Thuốc và vật tư y tế cần được tiếp nhận theo danh mục của cơ sở chuyên môn. Không gom thuốc dùng dở, chia thuốc kê đơn hoặc đưa thuốc không rõ nhãn vào túi hàng chung.\r\n"
+          ]
+        ],
+        [
+          205,
+          117,
+          [
+            "Với trẻ nhỏ, hỏi trực tiếp người chăm sóc và nhân viên y tế về cách hỗ trợ việc cho ăn an toàn trong điều kiện thiếu nước sạch. Tránh đưa cùng một loại thực phẩm cho tất cả các gia đình có trẻ.\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "## Khi nước rút và người dân trở về nhà\r\n"
+          ]
+        ],
+        [
+          327,
+          1,
+          [
+            "Trước khi huy động người dọn nhà, cần biết khu vực đã được phép trở về chưa. Nhà bị xô lệch, có dấu hiệu sập, dây điện đứt hoặc mùi khí đốt cần người có chuyên môn kiểm tra. Không tự bật điện hay thử thiết bị từng bị ngập.\r\n"
+          ]
+        ],
+        [
+          329,
+          1,
+          [
+            "### Dụng cụ dọn bùn\r\n"
+          ]
+        ],
+        [
+          331,
+          11,
+          [
+            "Xẻng, chổi cứng, cây gạt nước, xô, thùng có nắp và bao đựng rác là những thứ có thể dùng chung theo nhóm hộ. Ủng, găng tay bảo hộ và kính bảo vệ cần đúng cỡ người dùng. Hỏi nơi thu gom bùn và rác trước khi bắt đầu dọn.\r\n"
+          ]
+        ],
+        [
+          345,
+          1,
+          [
+            "### Nước sạch và vệ sinh nhà cửa\r\n"
+          ]
+        ],
+        [
+          347,
+          1,
+          [
+            "Nước đã rút vẫn có thể để lại chất bẩn và làm ô nhiễm nguồn nước sinh hoạt. Chỉ dùng nước được xác nhận an toàn để uống, chế biến thực phẩm và đánh răng. Hỏi cơ quan y tế địa phương trước khi dùng lại giếng từng ngập.\r\n"
+          ]
+        ],
+        [
+          349,
+          1,
+          [
+            "Việc xử lý nguồn nước và cấp hóa chất khử khuẩn cần được điều phối với đơn vị chuyên môn. Không gửi chai chiết không nhãn hoặc tự trộn các chất tẩy rửa. Khi cần dọn nơi ẩm mốc nặng, nên đề nghị hỗ trợ phù hợp thay vì đưa trẻ em vào phụ dọn.\r\n"
+          ]
+        ],
+        [
+          351,
+          1,
+          [
+            "### Khi bếp đã dùng được\r\n"
+          ]
+        ],
+        [
+          353,
+          27,
+          [
+            "Hỏi xem còn thiếu nồi, chảo, bát đũa hay nhiên liệu. Gạo, dầu ăn và thực phẩm đóng gói lúc này có thể hữu ích hơn đồ ăn liền. Chỉ chuyển thực phẩm tươi khi nơi nhận có thể bảo quản và nấu kịp. Thực phẩm đã tiếp xúc với nước lũ không nên đem phân phát.\r\n"
+          ]
+        ],
+        [
+          383,
+          1,
+          [
+            "Chăn, chiếu, màn, đồ dùng học tập và quần áo đi làm thường cần theo cỡ hoặc theo từng hộ. Với đồ cồng kềnh như nệm, hãy chờ người nhận xác nhận nhà đã có chỗ khô để đặt.\r\n"
+          ]
+        ],
+        [
+          385,
+          1,
+          [
+            "### Khi cần thợ hơn cần đồ\r\n"
+          ]
+        ],
+        [
+          387,
+          1,
+          [
+            "Một nhà hỏng cửa có thể cần bản lề và người lắp. Nhà bên cạnh đã có tấm lợp nhưng chưa có thợ kiểm tra phần mái. Ghi riêng nhu cầu vật liệu và nhu cầu nhân công giúp đội hỗ trợ chuẩn bị đúng người, đúng dụng cụ.\r\n"
+          ]
+        ],
+        [
+          389,
+          1,
+          [
+            "Việc lên mái, xử lý điện và sửa kết cấu cần giao cho người có chuyên môn. Người tình nguyện có thể giúp chuyển đồ, tìm chỗ ở tạm hoặc đưa người già đến nơi an toàn trong lúc sửa.\r\n"
+          ]
+        ],
+        [
+          391,
+          1,
+          [
+            "## Hỗ trợ sinh kế và trường học về lâu dài\r\n"
+          ]
+        ],
+        [
+          393,
+          1,
+          [
+            "Chợ có thể đã mở lại nhưng người bán mất chiếc xe đẩy, người thợ mất bộ đồ nghề, người làm ruộng lỡ vụ gieo trồng. Với mỗi gia đình, câu hỏi nên là thiếu việc gì cuối cùng để có thể đi làm lại.\r\n"
+          ]
+        ],
+        [
+          395,
+          1,
+          [
+            "### Giống cây, vật nuôi và dụng cụ\r\n"
+          ]
+        ],
+        [
+          397,
+          1,
+          [
+            "Trước khi đưa giống đến, cần hỏi lịch thời vụ, tình trạng đất, nguồn nước và điều kiện chuồng trại. Hộ chưa dọn xong chuồng có thể cần vật liệu sửa chuồng trước khi nhận con giống. Hỏi cán bộ nông nghiệp tại chỗ về lựa chọn phù hợp.\r\n"
+          ]
+        ],
+        [
+          399,
+          1,
+          [
+            "Với hộ làm nghề, hãy hỏi tên và quy cách dụng cụ. Tài trợ chi phí sửa một chiếc máy quen dùng tại cơ sở gần nhà có khi thiết thực hơn chuyển đến một máy khác thiếu phụ kiện.\r\n"
+          ]
+        ],
+        [
+          401,
+          1,
+          [
+            "### Trường học và trạm y tế\r\n"
+          ]
+        ],
+        [
+          403,
+          1,
+          [
+            "Một trường có thể đã nhận đủ sách nhưng còn thiếu bàn ghế, đồ dùng vệ sinh hoặc kinh phí đưa đón học sinh qua đoạn đường hư hại. Đề nghị nhà trường xác nhận lớp, bộ sách đang dùng và số học sinh còn thiếu trước khi mua.\r\n"
+          ]
+        ],
+        [
+          405,
+          63,
+          [
+            "Với trạm y tế, đồng bộ thiết bị với điều kiện sử dụng, vật tư thay thế và khả năng bảo trì quan trọng hơn số máy được bàn giao.\r\n"
+          ]
+        ],
+        [
+          471,
+          1,
+          [
+            "### Sau khi các đoàn rời đi\r\n"
+          ]
+        ],
+        [
+          473,
+          1,
+          [
+            "Một người vừa mất nhà có thể phải kể đi kể lại hoàn cảnh cho nhiều đoàn. Nếu đã có đầu mối xác nhận nhu cầu, tránh bắt họ thuật lại chuyện mất mát để được nhận thêm một phần quà. Hỏi ý kiến trước khi chụp hoặc đăng ảnh.\r\n"
+          ]
+        ],
+        [
+          475,
+          1,
+          [
+            "Giữ cuộc hẹn gọi lại có thể giúp phát hiện một việc bị bỏ quên. Chẳng hạn, một gia đình đã có tiền sửa nhà nhưng chưa làm lại được giấy tờ để nhận khoản hỗ trợ. Khi ấy, điều họ cần là người hướng dẫn thủ tục.\r\n"
+          ]
+        ],
+        [
+          477,
+          1,
+          [
+            "## Những món cần hỏi trước khi gửi\r\n"
+          ]
+        ],
+        [
+          479,
+          1,
+          [
+            "_Quần áo cũ._ Chỉ gửi khi nơi nhận có nhu cầu. Giặt sạch, phơi khô, kiểm tra khóa kéo, cúc áo rồi phân cỡ. Đừng biến điểm tập kết thành nơi phải bỏ công lựa từng món ẩm mốc.\r\n"
+          ]
+        ],
+        [
+          481,
+          1,
+          [
+            "_Thực phẩm khó bảo quản._ Bỏ qua hàng sắp hết hạn, đồ tự nấu phải đi đường dài khi không có điều kiện bảo quản và bao bì đã hở. Hạn dùng cần đủ cho cả thời gian vận chuyển, chia hàng và sử dụng.\r\n"
+          ]
+        ],
+        [
+          483,
+          1,
+          [
+            "_Đồ điện và hàng cồng kềnh._ Một chiếc tủ lạnh chiếm chỗ của nhiều kiện hàng nhỏ. Chỉ gửi khi máy hoạt động an toàn, đúng nhu cầu và có nơi lắp đặt. Đồ cần sửa trước khi dùng có thể đẩy chi phí sang người nhận.\r\n"
+          ]
+        ],
+        [
+          485,
+          1,
+          [
+            "_Nhiên liệu và hóa chất._ Không tự xếp bình gas, xăng dầu hoặc hóa chất vào xe chở thực phẩm. Nếu nơi nhận đề nghị hỗ trợ, hãy để đầu mối có năng lực vận chuyển bố trí riêng.\r\n"
+          ]
+        ],
+        [
+          487,
+          1,
+          [
+            "## Cách phối hợp để hàng đến đúng nơi\r\n"
+          ]
+        ],
+        [
+          489,
+          1,
+          [
+            "Gọi cho đầu mối đang điều phối tại xã, phường, Hội Chữ thập đỏ hoặc tổ chức đang có mặt ở địa bàn. Xác minh lời kêu gọi trên kênh chính thức, nhất là khi thông tin được chuyển tiếp qua nhiều nhóm.\r\n"
+          ]
+        ],
+        [
+          491,
+          1,
+          [
+            "### Chọn tiền hay hiện vật?\r\n"
+          ]
+        ],
+        [
+          493,
+          1,
+          [
+            "Khi chợ đã mở và người dân mua được hàng, hỗ trợ tiền qua kênh đã xác minh cho phép mỗi nhà chọn thứ mình cần. Nếu chợ chưa hoạt động hoặc đường bị chia cắt, tiền chưa thể thay nước uống và bữa ăn đang thiếu.\r\n"
+          ]
+        ],
+        [
+          495,
+          1,
+          [
+            "Khi gửi hàng, thống nhất trước số kiện, loại xe, giờ đến và người bốc dỡ. Báo ngay nếu chuyến xe trễ hoặc số lượng thay đổi để nơi nhận còn điều xe khác.\r\n"
+          ]
+        ],
+        [
+          497,
+          1,
+          [
+            "### Gọi lại sau khi bàn giao\r\n"
+          ]
+        ],
+        [
+          499,
+          1,
+          [
+            "Chẳng hạn, đoàn giao 40 bộ vệ sinh ở bến lúc 15 giờ. Đến tối, đầu mối xác nhận mới có 30 bộ đến tay người nhận. Cần theo dõi 10 bộ còn ở bến, tránh ghi cả 40 bộ đã phát xong.\r\n"
+          ]
+        ],
+        [
+          501,
+          1,
+          [
+            "Sau 1 đến 2 tuần, hỏi lại cùng đầu mối xem nhu cầu nào vẫn chưa được đáp ứng. Đây là một mốc hẹn liên lạc, không phải hạn mà mọi địa phương đều đã phục hồi.\r\n"
+          ]
+        ],
+        [
+          503,
+          1,
+          [
+            "## Một cuộc gọi trước khi xe lăn bánh\r\n"
+          ]
+        ],
+        [
+          505,
+          1,
+          [
+            "Câu hỏi cuối cùng trước khi xe đi là nếu hàng tới vào giờ này ngày mai, bà con còn dùng được ngay không? Khi người nhận báo đã đủ, đổi điểm đến theo điều phối hoặc giữ kinh phí cho đợt sau cũng là một cách giúp.\r\n"
+          ]
+        ],
+        [
+          507,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          509,
+          1,
+          [
+            "– [Biến đổi khí hậu khiến bão mạnh hơn nhưng ít đi](https://nhavan.vn/bai-viet/khi-hau-thien-tai)\r\n"
+          ]
+        ],
+        [
+          511,
+          143,
+          [
+            "– [Tham vọng đạo đức là gì?](https://nhavan.vn/bai-viet/tham-vong-dao-duc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:31:32.050158+07:00"
+    },
+    "danh-tinh-ky-thuat.md": {
+      "before": "dbfe6319b53e0accf2ce820e385f231e6c132659ef7c73d79e7ceb75ee574cff",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: dinh danh phi tap trung, van bang so.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Danh tính kỹ thuật số trong kỷ nguyên Web3",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · danh tính kỹ thuật số web3 = Chưa gửi được truy vấn · 20261231-212642.csv · Danh tính kỹ thuật số trong kỷ nguyên Web3",
+        "  W L39: kiểm tra thuật ngữ có thông dụng: DID",
+        "  W L97: kiểm tra thuật ngữ có thông dụng: NFT",
+        "Bổ sung tags: dinh danh phi tap trung, van bang so."
+      ],
+      "sources": [
+        "https://www.w3.org/TR/did-core/",
+        "https://www.w3.org/TR/vc-data-model-2.0/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "0757b259b6bc62f47d973aca17ee8c35a0d8db6c5586e392b1bb034109d7475b",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Một văn bằng số được cấp, xuất trình và kiểm tra thế nào? Phân biệt mã định danh, thông tin do tổ chức xác nhận và quyền riêng tư của người dùng Web3.\r\n"
+          ]
+        ],
+        [
+          18,
+          0,
+          [
+            "  - dinh danh phi tap trung\r\n",
+            "  - van bang so\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Một ứng viên gửi văn bằng số cho nhà tuyển dụng. Làm sao biết trường nào cấp bằng, văn bằng còn giá trị hay không và người gửi có đúng là người được cấp? Quét được một mã trên màn hình mới chỉ là bước đầu._\r\n"
+          ]
+        ],
+        [
+          23,
+          15,
+          [
+            "Trong các thảo luận về Web3, danh tính kỹ thuật số thường gắn với ý tưởng người dùng có thể mang thông tin của mình từ dịch vụ này sang dịch vụ khác. Ví dụ văn bằng cho thấy cần phân biệt mã dùng để nhận diện một chủ thể với những điều một tổ chức xác nhận về chủ thể ấy.\r\n"
+          ]
+        ],
+        [
+          41,
+          1,
+          [
+            "## Mã định danh khác với văn bằng ở đâu?\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "Ở một cổng tuyển dụng thông thường, bạn lập tài khoản, điền tên trường và tải lên ảnh chụp bằng. Việc đăng nhập thành công xác nhận bạn có thể dùng tài khoản ấy. Nó chưa xác nhận nội dung bạn vừa khai.\r\n"
+          ]
+        ],
+        [
+          45,
+          21,
+          [
+            "Mô hình chứng thư có thể kiểm chứng của W3C tách các vai trò thường bị gộp trong một ứng dụng. Trường cấp thông tin về kết quả học tập. Người giữ chứng thư có thể xuất trình thông tin. Bên kiểm tra quyết định có chấp nhận nó cho mục đích tuyển dụng hay không.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "### Mã định danh phi tập trung\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Một mã định danh phi tập trung, thường viết tắt là DID, có thể chỉ một cá nhân, một tổ chức hoặc một đối tượng khác. Phương thức gắn với mã quy định cách tìm tài liệu mô tả các phương tiện xác minh và dịch vụ liên quan.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Tổ chức kiểm soát một mã không nhất thiết là chủ thể mà mã ấy chỉ tới. Một ví dụ là thiết bị do một cơ quan quản lý. Vì thế, chỉ thấy một mã chưa đủ để kết luận người cầm điện thoại có tên pháp lý nào.\r\n"
+          ]
+        ],
+        [
+          75,
+          45,
+          [
+            "Tiêu chuẩn của W3C không bắt buộc mọi phương thức định danh đều phải dùng chuỗi khối. Cũng không có yêu cầu phải đưa bản chụp văn bằng, địa chỉ nhà hay ngày sinh lên một sổ công khai.\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "### Điều nhà trường xác nhận\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "Trong ví dụ này, trường xác nhận một người đã hoàn thành một chương trình vào thời điểm nhất định. Tên chương trình, ngày cấp và chủ thể được cấp là nội dung của lời xác nhận. Mã của trường chỉ giúp bên nhận tìm đúng nơi cần kiểm tra.\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "## Từ nơi cấp đến nơi kiểm tra\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Giả sử sinh viên nhận văn bằng vào một ứng dụng lưu giấy tờ. Khi nộp hồ sơ, người ấy chọn thông tin cần xuất trình theo yêu cầu của bên tuyển dụng. Ứng dụng của bên nhận phải hiểu định dạng và cơ chế kiểm chứng mà trường sử dụng.\r\n"
+          ]
+        ],
+        [
+          131,
+          21,
+          [
+            "Một chứng thư có thể được lưu và trao đổi mà không cần mỗi lần đều gửi ảnh chụp qua thư điện tử. Nhưng nếu dịch vụ thứ hai không hỗ trợ cách trình bày của dịch vụ thứ nhất, người dùng vẫn gặp một bức tường giữa 2 hệ thống.\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "### Xác minh được nguồn chưa đủ để tin nội dung\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Một cơ sở đào tạo có thể cấp chứng thư hoàn toàn nhất quán với hồ sơ của chính họ mà vẫn không được công nhận cho một nghề cần giấy phép. Nhà tuyển dụng còn phải đối chiếu danh sách cơ sở đủ thẩm quyền và phạm vi văn bằng.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Giấy tờ về người khác cũng có thể được giữ hợp pháp. Cha mẹ giữ chứng nhận của con là một ví dụ. Tùy giao dịch, bên nhận phải xem ai là người được nêu tên, ai đang xuất trình và họ có quyền đại diện hay không.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "### Nơi nào cần biết ngày sinh?\r\n"
+          ]
+        ],
+        [
+          163,
+          37,
+          [
+            "Một nơi chỉ cần biết khách đã đủ tuổi có thể không cần biết ngày sinh đầy đủ. Nếu loại chứng thư và phần mềm hỗ trợ việc trình bày có chọn lọc, người dùng có thể chỉ xuất trình thuộc tính cần thiết. Không phải mọi ví điện tử đều có sẵn khả năng đó.\r\n"
+          ]
+        ],
+        [
+          203,
+          1,
+          [
+            "Trong dịch vụ tài chính, một giấy tờ có thể giúp giảm việc nhập lại thông tin. Việc chấp nhận giấy tờ nào và cần đối chiếu thêm điều gì vẫn tùy quy định mà tổ chức cung cấp dịch vụ phải tuân theo.\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "## Khi mất thiết bị hoặc đổi thông tin\r\n"
+          ]
+        ],
+        [
+          207,
+          19,
+          [
+            "Hãy thử hỏi điều xảy ra nếu người dùng đổi điện thoại ngay trước hạn nộp hồ sơ. Họ có thể lấy lại giấy tờ không, cần đến trường xin cấp lại hay có phương án xuất trình khác? Cách hỗ trợ người mất thiết bị là một phần của dịch vụ, không thể suy ra từ cái tên Web3.\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "### Khi chứng thư không còn phản ánh đúng thực tế\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Một trường ghi nhầm họ của sinh viên phải có nơi tiếp nhận yêu cầu sửa, cách cấp bản thay thế và cách cho bên nhận biết trạng thái của bản trước. Bản ghi cũ còn tồn tại không có nghĩa nó còn được chấp nhận.\r\n"
+          ]
+        ],
+        [
+          233,
+          21,
+          [
+            "Việc kiểm tra trạng thái cũng đặt ra câu hỏi về riêng tư. Nếu mỗi lần ứng viên nộp hồ sơ, trường đều biết chính xác công ty nào vừa hỏi, một dịch vụ xác minh có thể vô tình để lộ quá trình tìm việc của họ.\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Trước khi chọn một nền tảng, có thể đề nghị thử đủ một vòng với dữ liệu mẫu. Nhận giấy tờ, chuyển sang ứng dụng khác, xuất trình, yêu cầu sửa và kiểm tra bản đã thay thế. Mỗi chỗ phải quay lại nhờ nhà cung cấp ban đầu là một giới hạn cụ thể của khả năng tự quản.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "## Ai quyết định chấp nhận văn bằng?\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "Trường chịu trách nhiệm về điều mình xác nhận. Người giữ cần biết mình đang chia sẻ thông tin nào. Nhà tuyển dụng chịu trách nhiệm về tiêu chuẩn chấp nhận. Một hệ thống danh tính hữu ích làm rõ cả 3 trách nhiệm ấy ngay khi có chuyện cần sửa.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "– [Lộ thông tin cá nhân, cần làm gì trước?](https://nhavan.vn/bai-viet/du-lieu-ca-nhan)\r\n"
+          ]
+        ],
+        [
+          267,
+          11,
+          [
+            "– [NFT có phải bong bóng đầu cơ không?](https://nhavan.vn/bai-viet/bong-bong-nft)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:31:32.050158+07:00"
+    },
+    "di-san-trung-hoa.md": {
+      "before": "6008304f0d4df4bdb7ae794325dc115e2d665bf013e86e548e48eb2c5e7492f1",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung. Nhật Bản và dấu vết Trường An ở Nara Năm 710, triều đình Nhật Bản đặt kinh đô ở Heijōkyō, thuộc Nara ngày nay Bổ sung tags: di san dong a, nho hoc.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Di sản Trung Hoa đã đổi thay ra sao ở Đông Á?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · di sản văn hóa trung hoa ở đông á = Chưa gửi được truy vấn · 20261231-212642.csv · Di sản Trung Hoa đã đổi thay ra sao ở Đông Á?",
+        "  W L75: Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng",
+        "Bổ sung tags: di san dong a, nho hoc."
+      ],
+      "sources": [
+        "https://www.japan-guide.com/e/e4111.html",
+        "https://en.wikipedia.org/wiki/Heij%C5%8D-ky%C5%8D",
+        "https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi",
+        "https://plato.stanford.edu/entries/korean-confucianism/",
+        "https://en.wikipedia.org/wiki/Forbidden_City",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "11b7cbd086dd673749b8968fe2bfd5329a92244d6ade5a8c315b63746dc18d16",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Di sản Trung Hoa đã đổi thay ra sao ở Đông Á?\r\n",
+            "description: Từ kinh đô Nara đến Văn Miếu ở Hà Nội và các học viện Nho giáo ở Hàn Quốc, tìm hiểu cách mỗi nơi tiếp nhận rồi thay đổi những di sản có nguồn gốc Trung Hoa.\r\n"
+          ]
+        ],
+        [
+          24,
+          0,
+          [
+            "  - di san dong a\r\n",
+            "  - nho hoc\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "_Muốn hình dung kinh đô Trường An thời Đường, có người tìm đến Nara. Nhưng khi đi giữa những dấu tích của kinh thành Nhật Bản, đâu là phần gợi nhớ Trường An, đâu là điều chỉ có thể hiểu từ lịch sử của chính Nara?_\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Có một lối nói ví Nhật Bản với nhà Đường, Việt Nam với nhà Tống và Triều Tiên với nhà Minh. Cách ví ấy gợi trí tò mò, nhưng dễ khiến ta tưởng 3 xã hội đã dừng lại vào lúc tiếp nhận một khuôn mẫu. Thử đi từ một bản đồ thành phố, một tấm bia và một nơi giảng học để xem mỗi nơi đã làm gì với những điều học được.\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "## Nhật Bản và dấu vết Trường An ở Nara\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Năm 710, triều đình Nhật Bản đặt kinh đô ở Heijōkyō, thuộc Nara ngày nay. Trên sơ đồ kinh thành, người xem dễ nhận ra một trục đường lớn đi từ phía nam lên khu cung điện phía bắc. Những đường ngang dọc chia mặt bằng thành ô.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "Cách tổ chức ấy gợi đến Trường An thời Đường. Đặt cung điện ở đầu một trục lớn làm cho đường đi của người vào chầu cũng trở thành cách biểu thị trật tự chính trị.\r\n"
+          ]
+        ],
+        [
+          37,
+          29,
+          [
+            "Mặt bằng Heijōkyō có phần mở rộng về phía đông. Các cơ sở Phật giáo, nơi ở và đường sá hình thành trong quan hệ với địa hình cùng những nhu cầu của triều đình Nhật Bản. So sánh có ích nhất khi ta tìm cả chỗ không khớp trên 2 tấm bản đồ.\r\n"
+          ]
+        ],
+        [
+          69,
+          11,
+          [
+            "Tại khu di tích cung điện Heijō, một số kiến trúc mà du khách nhìn thấy hôm nay là công trình phục dựng dựa trên khảo cổ và nghiên cứu. Dấu móng còn trong đất, cấu kiện được tìm thấy và tòa nhà mới dựng lại có giá trị chứng cứ khác nhau.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Vì thế, hình ảnh một cổng thành ở Nara có thể giúp ta hình dung tỷ lệ của kiến trúc cổ. Muốn dùng nó để nói về Trường An, còn cần đối chiếu với những gì khai quật được tại chính kinh đô nhà Đường.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "## Việt Nam qua những tấm bia ở Văn Miếu\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Văn Miếu ở Thăng Long được lập năm 1070 dưới triều Lý. Quốc Tử Giám có từ năm 1076. Những mốc ấy thuộc thời Bắc Tống ở Trung Quốc. Sự trùng thời giúp đặt 2 nơi lên cùng một niên biểu, chưa đủ để gọi nền giáo dục Đại Việt là bản sao của nhà Tống.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "### Ai được khắc tên trên đá?\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Trong sân bia ở Văn Miếu, điều người đọc tìm thấy là tên người thi đỗ, quê quán và khoa thi. Những thông tin ấy đưa ta từ một lý tưởng học tập có nguồn gốc lâu đời ở Trung Hoa đến câu chuyện những làng xã nào của Đại Việt đã có người đi thi và làm quan.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Chủ trương dựng bia tiến sĩ được khởi xướng năm 1484 dưới triều Lê Thánh Tông. Những tấm bia ghi các khoa thi từ năm 1442 đến năm 1779. Như vậy, một phần tư liệu nổi tiếng nhất ở nơi thường được đem so với nhà Tống lại gắn với những thế kỷ sau khi nhà Tống đã kết thúc.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "### Một kho sách chung, nhiều lịch sử sử dụng\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Một người học kinh điển bằng chữ Hán ở Thăng Long còn phải biết cách đem điều đã học vào những câu hỏi về việc trị nước tại Đại Việt. Văn bia, bài thi và các quy định tuyển quan cho thấy triều đình từng thời đặt kỳ vọng gì vào người học.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Chữ Nôm cũng cho thấy một chiều khác của việc tiếp nhận. Người viết dùng và cải biến vật liệu của hệ chữ Hán để ghi tiếng Việt. Muốn hiểu một tác phẩm Nôm, biết lịch sử chữ Hán mới chỉ là điểm khởi đầu.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "## Triều Tiên thời Joseon đọc lại Chu Hy\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Triều Joseon được lập năm 1392. Quan hệ với nhà Minh là một phần quan trọng trong đời sống ngoại giao và lễ nghi. Nhưng một trong những tác giả có ảnh hưởng lớn đến học giới Joseon là Chu Hy, người sống vào thời Nam Tống.\r\n"
+          ]
+        ],
+        [
+          105,
+          67,
+          [
+            "Nếu chỉ ghép Joseon với nhà Minh, ta bỏ mất dòng truyền thừa đi xa hơn về trước. Còn nếu chỉ nhìn vào tên sách, ta lại bỏ mất những cuộc tranh luận mới nảy sinh trên bán đảo Triều Tiên.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "### Từ kinh điển đến tranh luận về cảm xúc\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Vào thế kỷ XVI, Yi Hwang và Ki Dae-seung trao đổi thư từ về quan hệ giữa những mầm thiện được Mạnh Tử nói đến và các cảm xúc thường ngày. Trong cơn giận, chẳng hạn, phần nào liên quan đến nhận biết một điều bất công, phần nào khiến người ta phản ứng quá mức?\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Cuộc tranh luận thường được gọi là Tứ đoan và Thất tình. Người tham gia cùng biết một kho thuật ngữ về lý và khí, nhưng có thể bất đồng sâu sắc về cách dùng chúng để giải thích đời sống đạo đức.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "### Một nơi vừa học vừa tưởng niệm\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Các học viện Nho giáo gọi là _seowon_ có không gian giảng học và thờ những học giả được cộng đồng tôn kính. Việc chọn ai để thờ và đọc những thư từ nào đã đưa lịch sử học thuật địa phương vào một thiết chế có nhiều điểm chung với nơi khác.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "## Những lớp thời gian ở Bắc Kinh\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Muốn so sánh việc bảo tồn, cũng cần nhìn kỹ những gì còn lại ở Trung Quốc. Tử Cấm Thành tại Bắc Kinh bắt đầu được xây dựng dưới triều Minh vào đầu thế kỷ XV, tiếp tục là nơi đặt triều đình dưới nhà Thanh và trải qua nhiều lần sửa chữa.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "Một điện có thể giữ tên và vị trí trên trục chính qua nhiều đời nhưng phần gỗ đã thay sau hỏa hoạn. Nói tòa điện có từ triều nào vì thế tùy ta đang hỏi về nền móng, chức năng, tên gọi hay cấu kiện còn đứng trước mắt.\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "### Đứt gãy và phục dựng\r\n"
+          ]
+        ],
+        [
+          193,
+          51,
+          [
+            "Chiến tranh, thay đổi triều đại, cải tạo đô thị và các chiến dịch phá bỏ di sản trong Cách mạng Văn hóa đều để lại những mất mát. Mức độ mất mát phải được xác định theo từng địa điểm và từng loại tư liệu. Một lễ thức ngừng thực hành có thể vẫn còn trong sách. Một tòa nhà còn nguyên lại có thể đã đổi hẳn công dụng.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Điều ấy cũng đúng với những nơi ngoài Trung Quốc. Một công trình được phục dựng đẹp mắt chưa chắc giữ nhiều vật liệu cổ hơn một nền móng lộ thiên. Một lớp học dùng kinh điển cũ để tranh luận vấn đề mới có thể tiếp nối một truyền thống bằng chính việc không lặp lại kết luận của người xưa.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "## Có thể xếp hạng việc giữ gìn di sản không?\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Nếu muốn biết cách bố trí phố phường, hãy đem bản đồ Nara đối chiếu với Trường An. Muốn tìm hiểu khoa cử Đại Việt, hãy đọc bia tiến sĩ. Muốn biết Nho học phát triển ra sao ở Joseon, hãy đọc cả những lá thư bất đồng. Mỗi loại chứng cứ soi rõ một câu hỏi khác nhau, và không loại nào đủ để trao danh hiệu chính thống cho cả một quốc gia.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "– [Triết học Nhật Bản có từ bao giờ?](https://nhavan.vn/bai-viet/triet-hoc-nhat-ban)\r\n"
+          ]
+        ],
+        [
+          257,
+          27,
+          [
+            "– [Có một nền triết học phương Đông không?](https://nhavan.vn/bai-viet/triet-hoc-phuong-dong)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:31:32.050158+07:00"
+    },
+    "dieu-chinh-phap-luat.md": {
+      "before": "09d121f51b6b2d48eb7d468c0f6891b0ef317d8930e75b7f78e0c8d25d1d6026",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: hieu luc phap luat.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Pháp luật điều chỉnh con người hay ngược lại?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · pháp luật điều chỉnh hành vi con người = Chưa gửi được truy vấn · 20261231-212642.csv · Pháp luật điều chỉnh con người hay ngược lại?",
+        "  W L66: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "Bổ sung tags: hieu luc phap luat."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/legal-positivism/",
+        "https://plato.stanford.edu/entries/lawphil-nature/",
+        "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "54bc54f87236350332e27fee6f67a542561eebf161c6888f25c57aaa45410895",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Qua chuyện phân biệt chủng tộc trong trường học và quy tắc đi đường, tìm hiểu cách con người sửa luật và cách luật thay đổi hành vi, kỳ vọng trong xã hội.\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - hieu luc phap luat\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Khi một vạch sang đường được kẻ trước cổng trường, người đi bộ bắt đầu dồn về đó. Nhưng có thể chính những lối mòn học sinh đi suốt nhiều năm đã khiến người ta chọn chỗ ấy để kẻ vạch. Rốt cuộc bên nào dẫn đường cho bên nào?_\r\n"
+          ]
+        ],
+        [
+          21,
+          57,
+          [
+            "Con người đặt ra và sửa đổi pháp luật. Khi một quy tắc đã có hiệu lực, nó lại ảnh hưởng đến cách từng người dự tính việc mình làm và điều họ chờ đợi ở người khác. Hai chiều tác động này diễn ra qua những cơ chế khác nhau, đôi khi cách nhau nhiều năm.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "## Từ nhu cầu chung đến một quy tắc có hiệu lực\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Một trường học mở thêm cổng phụ. Cha mẹ đưa con đến lớp phát hiện từ cổng mới ra bến xe chỉ vài chục bước nhưng muốn sang đường ở vạch cũ lại phải đi vòng rất xa. Mỗi sáng có thêm nhiều người băng qua ngay khúc quanh.\r\n"
+          ]
+        ],
+        [
+          85,
+          15,
+          [
+            "Dấu chân trên lề cho biết có một nhu cầu. Nó chưa cho biết nơi ấy có đủ tầm nhìn để sang đường hay cơ quan nào có quyền thay đổi cách tổ chức giao thông.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "### Từ điều đang xảy ra đến điều nên làm\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Phụ huynh có thể muốn kẻ vạch ngay cổng. Người lái xe buýt lo xe dừng sẽ che người đi bộ. Người dùng xe lăn lại cần một lối xuống vỉa hè vừa độ dốc. Một phương án muốn được chấp nhận phải đưa những nhu cầu khác nhau ấy vào cùng bản vẽ.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Khi nói con người làm ra luật, chữ con người dễ che đi một khác biệt lớn. Có người được quyền ký quyết định, có người được mời góp ý, có người đi qua đoạn đường mỗi ngày nhưng không hề biết đang có cuộc họp.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "### Quyền lực và sự ưng thuận\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Thomas Hobbes chú ý đến nhu cầu có quyền lực chung để chấm dứt tình trạng mỗi người tự quyết bằng sức mình. John Locke lại cho ta lý do để hỏi quyền lực ấy bị giới hạn ở đâu và người chịu sự cai trị có thể phản ứng thế nào khi quyền của mình bị xâm phạm.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Đặt 2 câu hỏi cạnh nhau, ta thấy vì sao một quy tắc chung vừa cần cơ quan có thể thực thi vừa cần cách để người dân chất vấn quyết định của cơ quan ấy.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "## Pháp luật thay đổi hành vi bằng cách nào?\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Người lái xe có thể giảm tốc vì sợ bị phạt. Nhưng ngay cả khi không có người kiểm tra, họ vẫn có lý do giảm tốc nếu biết đến giờ tan học trẻ sẽ tập trung ở chỗ sang đường. Quy tắc chung tạo ra một kỳ vọng về hành vi của người khác.\r\n"
+          ]
+        ],
+        [
+          119,
+          1,
+          [
+            "### Không chỉ có cấm đoán\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "Có những quy định giúp ta làm việc mà chỉ một lời hứa miệng khó thực hiện được. Thủ tục lập di chúc cho phép người lập ghi nhận ý nguyện để người khác còn căn cứ thực hiện sau khi họ mất. Thủ tục thành lập một pháp nhân cho phép một nhóm hoạt động dưới tên chung.\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "Trong những trường hợp ấy, hỏi người vi phạm sẽ bị phạt bao nhiêu chưa chạm tới chức năng quan trọng của quy tắc. Ta cần hỏi một hành vi phải đáp ứng điều kiện gì mới có hiệu lực pháp lý mà người thực hiện mong muốn.\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "### Khi thói quen thay đổi chậm hơn văn bản\r\n"
+          ]
+        ],
+        [
+          127,
+          115,
+          [
+            "Một quy định mới có thể có ngày bắt đầu áp dụng rất rõ. Người đi làm hằng ngày theo lối cũ có thể cần thêm thời gian để nhận ra biển báo đã chuyển. Người khó nhìn thấy biển lại gặp một trở ngại khác. Cùng một hành vi đi sai lối có thể cần nhiều cách khắc phục.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "## Khi người chịu tác động đòi sửa luật\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Lịch sử phân biệt chủng tộc ở Mỹ cho thấy pháp luật cũng có thể góp phần duy trì bất công. Trong thời kỳ thường gọi là Jim Crow, nhiều quy định buộc người da đen và người da trắng phải sử dụng những cơ sở riêng biệt.\r\n"
+          ]
+        ],
+        [
+          249,
+          27,
+          [
+            "Năm 1954, trong vụ Brown kiện Hội đồng Giáo dục, Tòa án Tối cao Mỹ kết luận việc phân tách học sinh theo chủng tộc trong trường công vi phạm nguyên tắc bảo vệ bình đẳng của Tu chính án thứ mười bốn. Phán quyết này là kết quả của những vụ kiện mà các gia đình và luật sư đã theo đuổi qua nhiều năm.\r\n"
+          ]
+        ],
+        [
+          279,
+          1,
+          [
+            "### Điều gì thay đổi sau phán quyết?\r\n"
+          ]
+        ],
+        [
+          281,
+          1,
+          [
+            "Một gia đình trước kia bị từ chối vì quy định phân tách giờ có căn cứ pháp lý để phản đối. Nhưng phán quyết không tự sắp xếp tuyến xe đưa đón, phân công giáo viên hay bảo vệ học sinh trước sự chống đối tại địa phương.\r\n"
+          ]
+        ],
+        [
+          283,
+          1,
+          [
+            "Nếu chỉ đếm số ngày từ lúc tuyên án, ta không biết khi nào một đứa trẻ thực sự bước vào trường. Nếu chỉ nhìn những trường vẫn còn phân tách, ta lại bỏ qua công cụ pháp lý mới mà những gia đình ấy có thể sử dụng.\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "## Luật đi trước hay theo sau đời sống?\r\n"
+          ]
+        ],
+        [
+          287,
+          1,
+          [
+            "Một quy tắc bắt buộc công trình mới phải có lối tiếp cận cho người khuyết tật có thể đi trước thói quen của người thiết kế. Sau nhiều năm, phần lối đi ấy có thể trở thành điều kiến trúc sư tính đến ngay từ bản vẽ đầu tiên.\r\n"
+          ]
+        ],
+        [
+          289,
+          1,
+          [
+            "Ở chiều ngược lại, một dịch vụ mới có thể đã có hàng triệu người dùng trước khi trách nhiệm của các bên được làm rõ. Chẳng hạn, khi một nền tảng giữ dữ liệu thay cho khách hàng, ai có nghĩa vụ báo cho họ nếu thông tin bị lộ?\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "### Chi phí của việc sửa quá sớm hoặc quá muộn\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "Viết quy định quá sát một thiết bị đang thịnh hành có thể khiến văn bản lạc hậu ngay khi thiết bị đổi khác. Chờ đến khi mọi hậu quả đều rõ lại có thể để những người gặp thiệt hại đầu tiên không biết tìm ai giải quyết.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "Một cách xem xét là tách mục tiêu lâu dài khỏi cách thực hiện cần cập nhật. Bảo đảm người dân có thể tiếp cận dịch vụ là mục tiêu. Vị trí đường dốc, cách trình bày biểu mẫu và kênh nhận phản ánh là những điều cần thử với người sử dụng.\r\n"
+          ]
+        ],
+        [
+          297,
+          1,
+          [
+            "## Hiệu lực, hiệu quả và tính chính đáng\r\n"
+          ]
+        ],
+        [
+          299,
+          75,
+          [
+            "Trong lý thuyết pháp luật, Hans Kelsen đặt câu hỏi một quy phạm có hiệu lực dựa trên quy phạm nào cho phép ban hành nó. Nếu nhà trường tự đặt biển trên đường công cộng, việc nhiều phụ huynh tán thành không tự giải quyết được câu hỏi về thẩm quyền.\r\n"
+          ]
+        ],
+        [
+          377,
+          1,
+          [
+            "Hiệu quả lại cần bằng chứng khác. Sau khi đổi chỗ sang đường, người lái xe có nhìn thấy trẻ sớm hơn không? Số tình huống suýt va chạm có giảm không? Muốn biết, cần quan sát vào đúng giờ cao điểm và đối chiếu với tình hình trước đó.\r\n"
+          ]
+        ],
+        [
+          379,
+          1,
+          [
+            "Tính chính đáng đặt thêm câu hỏi về cách phân bổ lợi ích và bất tiện. Nếu đa số tiết kiệm vài phút nhưng người dùng xe lăn không thể qua đường nữa, một kết quả trung bình tốt hơn vẫn để lại lý do để sửa phương án.\r\n"
+          ]
+        ],
+        [
+          381,
+          1,
+          [
+            "Một quy định được ban hành đúng thẩm quyền có thể kém hiệu quả. Một quy định được thực hiện rất nghiêm vẫn có thể bất công. Phân biệt 3 câu hỏi giúp người phản đối biết nên yêu cầu xem lại thủ tục, thay cách thực hiện hay sửa chính nội dung.\r\n"
+          ]
+        ],
+        [
+          383,
+          1,
+          [
+            "## Trở lại cổng trường\r\n"
+          ]
+        ],
+        [
+          385,
+          1,
+          [
+            "Sau một học kỳ, nếu học sinh vẫn băng qua đường ở khúc quanh, đừng chỉ đếm số lần vi phạm. Hãy đi cùng các em từ cổng trường đến bến xe. Có thể hàng rào mới dựng đã chắn mất lối đến vạch sang đường. Chính việc quan sát người dân sống với một quy tắc thế nào lại mở đầu cho lần sửa quy tắc tiếp theo.\r\n"
+          ]
+        ],
+        [
+          387,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          389,
+          1,
+          [
+            "– [Pháp luật liệu có đo lường hết được những rủi ro của AI?](https://nhavan.vn/bai-viet/do-luong-phap-luat)\r\n"
+          ]
+        ],
+        [
+          391,
+          63,
+          [
+            "– [Tự do ngôn luận thời cổ đại có thật sự tồn tại?](https://nhavan.vn/bai-viet/tu-do-ngon-luan)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:31:32.050158+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G24 – Biên tập bài 9 đến 12 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T21:31:32.050158+07:00"
+}

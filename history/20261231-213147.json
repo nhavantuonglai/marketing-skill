@@ -1,0 +1,1133 @@
+{
+  "session_id": "20261231-213147",
+  "started": "2026-12-31T21:31:47.834683+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "giam-rac-thai-nhua.md": {
+      "before": "9bd5ec52e6a1e6b02053ea67591688528b8d55cdf17484e04da6c1993a609840",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: phan loai rac tai nguon, tui nilon.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Giảm rác thải nhựa từ đâu cho hiệu quả?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · giảm rác thải nhựa = Chưa gửi được truy vấn · 20261231-213210.csv · Giảm rác thải nhựa từ đâu cho hiệu quả?",
+        "Bổ sung tags: phan loai rac tai nguon, tui nilon."
+      ],
+      "sources": [
+        "https://www.sciencehistory.org/education/classroom-activities/role-playing-games/case-of-plastics/history-and-future-of-plastics/",
+        "https://www.nature.com/articles/s41598-018-22939-w",
+        "https://doi.org/10.1073/pnas.1619818114",
+        "https://ourworldindata.org/plastic-pollution",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "5896103704991686c2ebd2a1da49a1c61b3a4c4dd2e6342fa680ec1590994b5d",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Giảm rác thải nhựa từ đâu cho hiệu quả?\r\n",
+            "description: Từ cô tiểu thương ở chợ đến người thu gom chai nhựa và bãi rác Khánh Sơn, mình kể chuyện giảm túi nilon, dùng lại đồ cũ và phân loại rác ngay tại nhà.\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - phan loai rac tai nguon\r\n",
+            "  - tui nilon\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trong một lần đi chợ làm khảo sát về việc giảm túi nilon, mình hỏi cô tiểu thương vì sao không đổi sang loại túi khác. Cô tính cho mình nghe giá túi bán theo ký và giá túi bán từng chục. Câu chuyện môi trường ở quầy hàng bắt đầu từ đó._\r\n"
+          ]
+        ],
+        [
+          23,
+          17,
+          [
+            "Giảm được một chiếc túi không cần dùng là bớt đi một món phải thu gom. Nhưng nếu lần nào đi chợ mình cũng nhận một chiếc túi mới bằng vật liệu khác, chưa chắc mình đã giảm được chừng ấy gánh nặng cho môi trường.\r\n"
+          ]
+        ],
+        [
+          43,
+          25,
+          [
+            "## Từ vật liệu thay ngà voi đến rác ngoài biển\r\n"
+          ]
+        ],
+        [
+          71,
+          3,
+          [
+            "Một nghiên cứu đăng trên _Scientific Reports_ năm 2018 kết hợp thu mẫu trên biển với quan sát từ máy bay. Lưới đánh cá chiếm ít nhất 46% khối lượng nhựa ước tính ở vùng tích tụ mà nhóm khảo sát. Đó là tỷ lệ theo khối lượng ở một vùng biển, không phải tỷ lệ túi nilon hay ngư cụ trong tất cả rác trên thế giới.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "### Rác đi đâu khi đã ra khỏi nhà?\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Túi rác được chở khỏi ngõ là mình thấy nhà sạch. Với người thu gom, lúc ấy công việc mới bắt đầu. Có thứ bán lại được, có thứ lẫn đầy thức ăn, có thứ quá nhẹ và cồng kềnh nên công nhặt không bõ giá bán.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Chôn lấp cần đất và hệ thống kiểm soát nước rỉ rác. Đốt rác trong cơ sở có xử lý khí thải khác với chuyện gom rác ra góc đường đốt. Còn tái chế cần nơi nhận đúng loại vật liệu đã phân ra. Thành thử, chỉ nói đã thu gom được bao nhiêu vẫn chưa cho mình biết rác đi đâu.\r\n"
+          ]
+        ],
+        [
+          83,
+          13,
+          [
+            "## Chiếc túi ở chợ và chai nhựa trong xe rác\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Vừa trả lời, cô vừa bán hàng, và cũng không quên thực hành điều cô vừa nói cho mình xem – quàng thêm một cái túi nilon vào bịch đựng đồ của chú khách mới tới. Mình nhìn vào chỗ cô vừa rút túi, ở trong ấy cơ man là túi với đủ màu sắc và kích cỡ. Với cô, mình nhìn thấy rõ ràng túi nilon là một người bạn đồng hành đắc lực, giúp ích rất nhiều trong việc bán hàng thuận lợi.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Còn khi nhắc đến túi phân hủy sinh học, cô lắc đầu bảo xài thế sang lắm. Túi nilon thường bán theo ký là mấy chục nghìn, còn túi nilon sinh học bán chục cái là mấy nghìn. Giá đó cộng vào giá bán hàng, đội lên cũng kha khá, tiểu thương ở chợ cạnh tranh nhau từng chút một, tăng giá kiểu vậy thì ai mua cho mà bảo với chả vệ môi trường?\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Thì mình trả lời rằng, họ – những doanh nghiệp, cửa hàng… – khi thực hành bảo vệ môi trường bằng cách giảm đồ nhựa dùng một lần, hạn chế túi nilon, chuyển sang ống hút inox hay thủy tinh… thì có thể họ quan tâm đến môi trường đấy, nhưng điều họ quan tâm hơn đó là nếu không làm – thì có thể bị tẩy chay.\r\n"
+          ]
+        ],
+        [
+          115,
+          7,
+          [
+            "Cho nên, điều mình muốn hỏi thêm là sau khi bỏ một món nhựa dùng một lần, người bán và người mua sẽ dùng gì thay vào đó. Nếu câu trả lời là một món khác cũng dùng đúng một lần rồi vứt, mình vẫn còn việc để tính.\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "Một phần rác thoát khỏi hệ thống thu gom có thể theo sông ra biển. Khi đã trôi đi, nơi tìm thấy nó có khi cách rất xa nơi người ta dùng nó lần cuối.\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Đảo Henderson ở Nam Thái Bình Dương là một ví dụ. Nghiên cứu công bố năm 2017 của Jennifer Lavers và Alexander Bond ghi nhận lượng lớn rác do con người tạo ra trên bờ một hòn đảo rất xa khu dân cư. Người ở nơi này có thể phải dọn thứ mà người ở một nơi khác đã vứt đi.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Chuỗi hành động ấy, chú bảo là một cách để cải thiện thu nhập, khi lương lao công là một điều vô cùng khó để sống ổn. Chính điều ấy, khiến quá trình triển khai dự án mà mình tham gia lại gặp vướng mắc ở khâu thu gom, phân loại rác; khi mà việc đó như là cắt miếng cơm manh áo của người khác, mà cụ thể hơn là những người lao công.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Một chai nhựa còn bán được và một túi mỏng dính thức ăn không đi cùng một con đường. Dù đều là nhựa, công thu gom, làm sạch và giá người mua phế liệu chịu trả cho chúng khác hẳn nhau.\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Khi nói đến tỷ lệ nhựa trong rác sinh hoạt, mình phải hỏi đó là rác lấy mẫu ở đâu, trước hay sau khi những thứ bán được đã được nhặt ra. Chỉ riêng công việc của chú lao công cũng đã làm thành phần của xe rác đổi khác.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "Hồi mình đi khảo sát, chuyện bãi rác Khánh Sơn quá tải đã được nhắc đi nhắc lại. Đứng trước bãi rác rồi mới thấy một chiếc túi nhỏ đến đâu và số túi mình bỏ đi mỗi ngày, cộng lại, lớn đến chừng nào.\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "## Mình có thể bắt đầu từ đâu?\r\n"
+          ]
+        ],
+        [
+          151,
+          7,
+          [
+            "Nếu đi chợ đã mang giỏ, mình có thể nói trước với cô bán hàng là khỏi lấy túi cho món này. Nếu trong nhà còn túi sạch, cứ đem dùng lại. Còn việc đổi từ nhựa sang giấy phải tính cả nguyên liệu, công sản xuất, số lần dùng và nơi tiếp nhận sau cùng.\r\n"
+          ]
+        ],
+        [
+          161,
+          4,
+          []
+        ],
+        [
+          167,
+          1,
+          [
+            "Tiếp nữa là phân loại rác tại nguồn. Trước khi mua thêm mấy cái thùng, mình nghĩ nên hỏi người đang thu gom ở khu mình xem họ nhận riêng những gì, vào hôm nào. Chai đựng nước còn lẫn thức ăn thừa sẽ khiến người nhặt phải làm thêm việc.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Còn với cửa hàng, có thể bắt đầu từ câu hỏi khách có cần lấy túi không, thay vì vừa bỏ hàng lên cân đã xé sẵn một chiếc. Khi có chỗ trả vỏ, có lịch nhận riêng và có người mua lại vật liệu, việc dùng lại mới đỡ phụ thuộc vào sự kiên nhẫn của từng người.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Mình vẫn nhớ phép tính của cô tiểu thương. Muốn cô đổi cách gói hàng, ngoài chuyện cái túi sẽ nằm bao lâu ở bãi rác, phải trả lời được cả chuyện ai sẽ trả khoản chênh lệch cho từng chục túi sáng mai.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "– [Vi nhựa có thực sự hủy hoại sức khỏe của chúng ta?](https://nhavan.vn/bai-viet/vi-nhua-anh-huong)\r\n"
+          ]
+        ],
+        [
+          177,
+          5,
+          [
+            "– [Tuổi trẻ này đẹp nhất là những ngày nào?](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2018)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:35:53.376846+07:00"
+    },
+    "hoc-cach-that-bai.md": {
+      "before": "931917e9c8c8d811ae7ce0460f8424bf0b0f6c1e248a10c63d87e2f4972a1de7",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: ryan holiday, hoc tu that bai.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao xã hội cần học cách thất bại?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · học từ thất bại = Chưa gửi được truy vấn · 20261231-213210.csv · Vì sao xã hội cần học cách thất bại?",
+        "  W L33: kiểm tra thuật ngữ có thông dụng: NASA",
+        "Bổ sung tags: ryan holiday, hoc tu that bai."
+      ],
+      "sources": [
+        "https://bigthink.com/mini-philosophy/to-become-wiser-society-must-relearn-how-to-fail/",
+        "https://plato.stanford.edu/entries/stoicism/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "6831d7b10d8d3876e8bbd7f2aef818bdf60199a49c50bf33379d377d1e36ff38",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao xã hội cần học cách thất bại?\r\n",
+            "description: Qua cuộc trò chuyện với Ryan Holiday, tìm hiểu vì sao ta khuyên người trẻ học từ thất bại nhưng lại khó chấp nhận một người có trách nhiệm công khai nhận sai.\r\n"
+          ]
+        ],
+        [
+          11,
+          0,
+          [
+            "  - ryan holiday\r\n",
+            "  - hoc tu that bai\r\n"
+          ]
+        ],
+        [
+          15,
+          1,
+          [
+            "_Ta thường khuyên người trẻ đừng sợ sai. Nhưng khi một người đã được bầu vào chức vụ công khai đổi ý, câu đầu tiên ta nói về họ có khi lại là người này chẳng có lập trường._\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "Trong cuộc trò chuyện với Mini Philosophy về cuốn _Wisdom Takes Work,_ Ryan Holiday đặt cạnh nhau 2 cách ta nhìn thất bại. Ở một cá nhân, ta sẵn sàng coi việc nhận sai là dấu hiệu trưởng thành. Ở một tổ chức, cách ta thưởng phạt đôi khi lại khiến người nhận ra sai lầm có lý do để giấu nó.\r\n"
+          ]
+        ],
+        [
+          19,
+          57,
+          [
+            "Hãy nghĩ đến một người phụ trách dự án đã hứa hoàn thành trước mùa mưa. Sau lần thử đầu tiên, họ nhận ra vật liệu không chịu được điều kiện ngoài trời. Báo thật bây giờ đồng nghĩa với việc tự mình giải thích vì sao lời hứa trước đây không còn giữ được.\r\n"
+          ]
+        ],
+        [
+          79,
+          29,
+          [
+            "Nếu người báo sớm bị quy hết trách nhiệm, còn người để tới sát ngày mới báo lại có thể viện cớ thời tiết, tổ chức đang vô tình dạy nhân viên cách trì hoãn tin xấu. Một buổi nói chuyện về lòng can đảm khó sửa được cách thưởng phạt ấy.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Điều Holiday quan tâm là khả năng biến kinh nghiệm thành phán đoán tốt hơn. Chỉ riêng việc trải qua một thất bại chưa cho ta biết người trong cuộc sẽ giỏi hơn ở lần sau.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "## Rủi ro của một lần phóng thử\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Holiday lấy NASA và SpaceX làm ví dụ. Theo ông, khi một tên lửa nổ trên bệ phóng, người điều hành một chương trình công có thể lập tức phải trả lời các câu hỏi chính trị. Với doanh nghiệp, ông nhấn mạnh sức ép tài chính.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Cách so sánh ấy làm nổi bật 2 loại trách nhiệm, nhưng ranh giới giữa chúng không trùng hẳn với ranh giới công và tư. Một công ty nhận hợp đồng công vẫn phải giải trình về an toàn và tiền của người nộp thuế. Một cơ quan nhà nước cũng phải tính chi phí mỗi lần thử.\r\n"
+          ]
+        ],
+        [
+          119,
+          1,
+          [
+            "### Lần thử nhằm trả lời câu hỏi nào?\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "Một mẫu thử không người lái có thể được chế tạo để tìm xem bộ phận nào hỏng trước khi tải tăng. Nếu thiết bị ghi được thời điểm và vị trí hỏng, nhóm thiết kế đã thu được dữ liệu dù không còn dùng được mẫu ấy nữa.\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "Trái lại, nếu bộ phận từng hỏng ở lần trước lại hỏng theo cùng một cách vì không ai xử lý báo cáo, gọi đó là tinh thần dám thất bại sẽ che khuất một thiếu sót trong công việc.\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "### Ai chịu hậu quả?\r\n"
+          ]
+        ],
+        [
+          127,
+          89,
+          [
+            "Người quyết định thử, người trả tiền và người có thể bị thương không nhất thiết là một. Quyền chấp nhận rủi ro bằng tài sản của mình không đương nhiên bao gồm quyền đặt người khác vào nguy hiểm.\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "Trước một lần thử, có thể nói rõ điều cần tìm hiểu, giới hạn tổn thất chấp nhận được và ai có quyền dừng. Sau đó mới đến câu hỏi kết quả nào đủ sức khiến nhóm thay đổi thiết kế.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "## Khi nào đổi ý là điều đáng tin?\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "Một chính quyền thử thay giờ vào học để giảm ùn tắc. Hết tháng đầu, cổng trường thông thoáng hơn nhưng nhiều học sinh phải chờ ngoài cổng từ rất sớm vì cha mẹ không đổi được ca làm. Người đề xuất có nên rút lại quyết định không?\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Nếu chỉ nhìn tốc độ xe, chương trình đang thành công. Nếu tính cả thời gian chờ và an toàn của trẻ, người phụ trách phải xem lại tiêu chí ban đầu. Dữ kiện mới làm thay đổi chính câu hỏi cần trả lời.\r\n"
+          ]
+        ],
+        [
+          227,
+          1,
+          [
+            "### Phân biệt sửa sai với né tránh\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Người đổi ý có thể trình bày điều mình từng dự đoán, điều vừa quan sát và phần nào trong quyết định cần sửa. Chẳng hạn, nhà trường vẫn muốn giảm ùn tắc nhưng thử mở điểm đón sớm có giám sát thay vì tiếp tục lùi giờ học.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Trong trường hợp này, người dân có thể kiểm tra xem giải pháp mới có giảm thời gian chờ hay không. Một lời nhận lỗi đứng riêng không cho họ cách kiểm tra tương tự.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "### Những người đã báo trước\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Khi tổng kết một quyết định sai, hãy tìm lại những cảnh báo từng bị gạt đi. Có phải nhóm thiếu thông tin hay thông tin đã nằm trên bàn mà người trình bày không được nghe hết câu? Với trường hợp sau, thu thập thêm báo cáo chưa chắc giải quyết được gì.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "## Người khắc kỷ học gì từ thất bại?\r\n"
+          ]
+        ],
+        [
+          239,
+          83,
+          [
+            "Holiday nhắc đến những người ở các lĩnh vực khác nhau từng bày tỏ sự quan tâm tới triết học khắc kỷ, từ Bill Clinton đến Tom Brady. Danh tiếng của họ có thể khiến người ta tò mò về những cuốn sách họ đọc. Nó không cho biết một lời khuyên triết học đã đóng góp bao nhiêu vào thành tích của họ.\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "### Phần việc còn trong tay\r\n"
+          ]
+        ],
+        [
+          327,
+          1,
+          [
+            "Một vận động viên không thể đổi tỷ số của trận đấu hôm qua. Nhưng khi xem lại băng hình, người ấy có thể dừng ở khoảnh khắc mình chuyền bóng và hỏi lúc đó đã nhìn thấy những đồng đội nào. Câu hỏi này hữu ích cả khi đường chuyền tình cờ thành bàn lẫn khi nó bị chặn.\r\n"
+          ]
+        ],
+        [
+          329,
+          1,
+          [
+            "Đánh giá quyết định bằng thông tin có vào lúc quyết định giúp tránh 2 ngộ nhận. Một kết quả đẹp có thể che một lần liều lĩnh. Một kết quả tệ có thể xảy đến dù người trong cuộc đã cân nhắc kỹ.\r\n"
+          ]
+        ],
+        [
+          331,
+          1,
+          [
+            "### Chấp nhận kết quả và sửa hậu quả\r\n"
+          ]
+        ],
+        [
+          333,
+          1,
+          [
+            "Với người làm công việc ảnh hưởng đến người khác, bài tập nhìn lại còn một phần nữa. Ai đang gánh hậu quả và mình có thể làm gì ngay cho họ? Gia đình phải đưa con đến trường sớm cần một chỗ chờ an toàn trước khi cần nghe bản tổng kết cuối học kỳ.\r\n"
+          ]
+        ],
+        [
+          335,
+          1,
+          [
+            "Khả năng chịu đựng lời phê bình có ích nhất vào lúc nó giúp người có quyền ở lại cuộc đối thoại đủ lâu để sửa điều mình đã làm.\r\n"
+          ]
+        ],
+        [
+          337,
+          1,
+          [
+            "## Lần sau sẽ làm khác điều gì?\r\n"
+          ]
+        ],
+        [
+          339,
+          1,
+          [
+            "Lần tới khi nghe một người nhận sai, ta có thể hỏi họ đã bỏ cách làm nào, ai được giao sửa và bao giờ người chịu ảnh hưởng có thể thấy kết quả. Ba câu hỏi ấy cũng đáng dành cho chính mình sau một lần thất bại.\r\n"
+          ]
+        ],
+        [
+          341,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          343,
+          1,
+          [
+            "– [Thất bại thông minh là chìa khóa thành công](https://nhavan.vn/bai-viet/that-bai-thong-minh)\r\n"
+          ]
+        ],
+        [
+          345,
+          69,
+          [
+            "– [Thất bại là phần tất yếu của cuộc sống trọn vẹn](https://nhavan.vn/bai-viet/ton-vinh-that-bai)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:35:53.376846+07:00"
+    },
+    "im-lang-dung-nguoi.md": {
+      "before": "02bc6471a0a1b55e1bd52882bba9738a45566f029e50336f7e9a9bc1d3e4f3ed",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: khoang lang, lang nghe trong tinh yeu.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Im lặng trong tình yêu có phải là xa xỉ?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · im lặng trong tình yêu = Chưa gửi được truy vấn · 20261231-213210.csv · Im lặng trong tình yêu có phải là xa xỉ?",
+        "Bổ sung tags: khoang lang, lang nghe trong tinh yeu."
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "7acbccfc3a0cb71a15bc74cfb58a1476284b34c182f7372114049cd22f7c7ae6",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Có khi ngồi yên cạnh nhau là đủ. Có khi sự im lặng lại khiến ta lo sợ. Tôi đi tìm khoảng lặng mà ở đó cả hai vẫn thấy mình được lắng nghe và được yêu thương.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - khoang lang\r\n",
+            "  - lang nghe trong tinh yeu\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Tôi từng thấy mình mắc nợ người khác cả những lúc không nói gì. Mỗi khoảng ngừng đều phải có một lời giải thích. Rồi tôi bắt đầu tự hỏi, được ngồi yên bên người mình yêu có thật là một điều xa xỉ?_\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Có một khoảng im lặng mà người ngồi cạnh vẫn biết ta đang ở đây. Cũng có một khoảng im lặng khiến ta dò lại từng chữ trong tin nhắn cuối, tự hỏi mình vừa làm điều gì sai. Tôi đã mất khá lâu để phân biệt 2 điều ấy.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "## Nỗi lo phải lấp đầy khoảng trống\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Hầu hết mọi người, có vẻ như, đều sợ hãi sự yên lặng. Không chỉ là sự yên lặng trong không khí xung quanh họ, mà còn là sự yên lặng giữa họ với người khác. Các mối quan hệ ngày nay giống như những nghi thức liên lạc không ngừng nghỉ: Kiểm tra tin nhắn, gửi voice note, chia sẻ video như những mảnh vụn nhỏ của tình cảm.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Toàn bộ mối liên kết giữa hai người có thể trỗi dậy hoặc sụp đổ chỉ dựa trên tần suất thời gian phản hồi, như thể sự hiện diện có thể được đo lường bằng những dấu tick xanh và biểu tượng cảm xúc hình trái tim.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Điều làm tôi sợ có khi chẳng phải căn phòng yên ắng. Đó là cảm giác mình có trách nhiệm phải làm cho căn phòng ấy vui lên, nếu không người kia sẽ nghĩ tôi không còn muốn ở đây nữa.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "### Có phải lúc nào ta cũng cần một lời khuyên?\r\n"
+          ]
+        ],
+        [
+          34,
+          17,
+          [
+            "Sự thật là, hầu hết mọi người không cần được sửa chữa. Họ cần được thấu hiểu. Họ không cần được định hình lại, được dạy lại, hay được đặt tên lại. Họ cần được trấn an rằng con người họ đã là đủ tốt. Rằng họ không cần phải thể hiện nỗi đau của mình để được ôm ấp qua những nỗi đau ấy. Rằng họ có thể được nhìn thấy mà không cần phải luôn luôn lên tiếng.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Có bao giờ bạn cảm thấy kiệt sức vì phải luôn trò chuyện, luôn vui vẻ, luôn có mặt một cách rõ ràng trong mọi cuộc trò chuyện? Có bao giờ bạn mong muốn chỉ được ngồi yên, không nói gì, và vẫn cảm thấy được yêu thương? Đó chính là điều mà nhiều người trong chúng ta đang tìm kiếm nhưng không dám thừa nhận.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Tôi vẫn nghĩ về điều đó bây giờ, đặc biệt là khi tôi gặp một người bắt đầu trở nên quan trọng. Khi điều gì đó lung linh vào những rìa của khả năng và tôi thấy mình hy vọng, một cách thận trọng, rằng nó có thể phát triển. Trước những câu hỏi về sự tương thích, sự nghiệp hay những điểm chung, có một câu hỏi yên lặng nổi lên: Chúng ta giỏi như thế nào trong việc đối diện với sự im lặng?\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "### Sợ người kia hiểu lầm\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Liệu sự tĩnh lặng của tôi có khiến cô ấy lo lắng không? Liệu sự im lặng của tôi có bị nhầm lẫn với sự xa cách không? Liệu cô ấy có cần tôi lấp đầy mọi khoảng trống bằng lời giải thích, hay cô ấy sẽ hiểu được hình dạng của thế giới nội tâm tôi? Có một phiên bản của tôi quan sát cẩn thận, lắng nghe bên dưới những cuộc trò chuyện để xem một người xử lý không gian như thế nào.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Đây không phải là yêu cầu quá cao hay không thực tế. Đây chỉ đơn giản là mong muốn tìm được một người hiểu rằng đôi khi, im lặng không phải là dấu hiệu của vấn đề, mà là dấu hiệu của sự thoải mái sâu sắc.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Đôi khi tôi có thể cảm thấy nó bắt đầu, áp lực dâng lên trong lồng ngực tôi, sự choáng ngợp tích tụ trong cổ họng như sương mù. Tôi sẽ với lấy những từ ngữ. _Này, ừm… bạn có phiền không nếu…_ Nhưng tôi luôn hy vọng rằng người đúng đắn sẽ không khiến tôi phải nói hết câu. Rằng cô ấy sẽ đã nhìn thấy điều đó trong hình dáng vai tôi, trong cách tôi co mình lại, nhẹ nhàng và không có tiếng động.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "## Khi tôi muốn có người ngồi cạnh\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "### Một chiếc chăn trong ngày lạnh\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Và trong căn phòng đó, tôi sẽ cảm thấy được nhìn thấy rõ ràng nhất không phải khi cô ấy yêu cầu tôi nói chuyện, mà khi cô ấy mang cho tôi một ly nước mà không cần nhắc. Khi cô ấy với lấy tay tôi mà không bình luận. Khi cô ấy ngồi bên cạnh tôi vào cuối một ngày dài không phải để kéo những câu chuyện ra khỏi tôi, mà để chia sẻ hơi thở, hơi ấm và sự yên lặng.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Đây không phải là những hành động lớn lao hay ấn tượng, nhưng đó chính là những hành động nói lên tất cả. Đó là cách mà tình yêu thể hiện bản thân trong những chi tiết nhỏ nhất, trong những cử chỉ không lời, trong sự hiểu biết sâu sắc về nhu cầu của nhau mà không cần phải nói ra.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "### Những lúc tôi phải trả nợ bằng lời\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Và càng thể hiện sự hiện diện đó, tôi càng trở nên trống rỗng. Như thể việc nói chuyện trở thành một khoản thuế. Như thể những khoảng im lặng của tôi là những khoản nợ tôi phải trả. Đây là loại tình yêu kiệt sức và làm tổn thương. Đó là loại tình yêu đòi hỏi bạn phải luôn chứng minh, luôn giải thích, luôn có mặt một cách rõ ràng.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Loại tình yêu đó khiến bạn trống rỗng. Nó yêu cầu bạn bóp méo thời tiết nội tâm của mình thành thứ gì đó dễ cầm nắm hơn. Và đó là khi tôi học được, nếu ai đó sợ hãi sự im lặng của bạn, họ có thể sẽ không bao giờ có thể gặp gỡ sự trọn vẹn của bạn. Bởi vì sự trọn vẹn của bạn bao gồm cả sự tĩnh lặng của bạn.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "### Quyền được nói và được ngừng lại\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Và đây là điều khác mà tôi đã học được. Với người đúng đắn, sự im lặng đúng người sẽ không xoáy thành khoảng cách. Bạn sẽ không bắt đầu xây dựng những tranh luận trong đầu trong suốt khoảng lặng. Bạn sẽ không bắt đầu tự hỏi liệu mình đã nói quá ít hay quá nhiều. Sẽ có một loại niềm tin chạy bên dưới sự tĩnh lặng.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "## Nhịp riêng của 2 người\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Trong một thế giới nơi mọi thứ đều có thể được chia sẻ, được ghi lại, được công khai, tình yêu thực sự lại là thứ riêng tư và yên lặng nhất. Nó không cần phải được thông báo cho cả thế giới biết để có giá trị. Nó không cần phải hoành tráng hay ấn tượng để có ý nghĩa. Tình yêu thực sự là nhịp điệu – đôi khi nhanh, đôi khi chậm, đôi khi ồn ào, đôi khi im lặng – nhưng luôn nhất quán và có thể dự đoán được.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Đó không phải là màn trình diễn một lần để gây ấn tượng, mà là sự cam kết hàng ngày để ở bên nhau, qua tất cả những thăng trầm của cuộc sống.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "### Khi không phải liên tục chứng minh tình cảm\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "### Gặp lại sau một ngày dài\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Khi tôi tưởng tượng mối quan hệ lâu dài, nó được xây dựng không dựa trên những lời tuyên bố, mà trên những khoảnh khắc. Đánh răng cùng nhau trước cùng một tấm gương. Gấp quần áo bên cạnh nhau mà không nói một lời. Với tay ra giữa một câu nói chỉ để đặt tay lên đầu gối. Không phải để ngắt lời, mà để kết nối.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Và khi chúng tôi xa nhau, tôi muốn sự dễ dàng tương tự. Sự hiểu biết đó. Sự đảm bảo nhẹ nhàng và vững chắc rằng tình yêu không đòi hỏi phải chứng minh. Nó chỉ cần không gian để thở. Những khoảnh khắc này không ngoạn mục, không phải là những cái gì đó bạn có thể chụp ảnh đăng lên mạng xã hội với chú thích đầy cảm xúc.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "## Khi nào cần nói một lời?\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "### Một lời hẹn quay lại\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Có một câu rất ngắn mà tôi nghĩ đôi khi mình cần phải nói trước khi im lặng. Tôi đang mệt, cho tôi nghỉ một lát, tối nay mình nói tiếp nhé.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Lúc ấy, người còn lại biết khoảng lặng có một lối ra. Họ không phải ngồi đoán xem câu chuyện đã kết thúc chưa, có được hỏi tiếp không hay phải xin lỗi về một điều mình chưa hiểu.\r\n"
+          ]
+        ],
+        [
+          200,
+          9,
+          [
+            "Và đến tối, người đã xin nghỉ cần là người quay lại. Nếu bao giờ cũng để người kia nhắc, lời hẹn ấy rồi sẽ chẳng còn làm họ yên lòng.\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Cũng có khi người im lặng là người đang nghe tôi. Tôi nói một câu ngập ngừng rồi dừng lại. Họ không vội điền vào chỗ trống bằng điều họ nghĩ tôi sắp nói. Nhờ thế, tôi có thời gian nhận ra câu tiếp theo của mình khác hẳn câu tôi đã định nói lúc đầu.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Tôi quý cái im lặng ấy. Nhưng nếu sau khi đã nói rõ mình bị tổn thương, điều duy nhất tôi nhận được suốt mấy ngày vẫn là sự im lặng, tôi không muốn gọi đó là thấu hiểu.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Một người có quyền cần thời gian. Người kia cũng có quyền hỏi mình sẽ phải chờ đến bao giờ.\r\n"
+          ]
+        ],
+        [
+          218,
+          43,
+          [
+            "## Những buổi chiều không có gì đặc biệt\r\n"
+          ]
+        ],
+        [
+          276,
+          4,
+          []
+        ],
+        [
+          284,
+          1,
+          [
+            "Trong xã hội ngày nay, chúng ta được dạy rằng chúng ta phải luôn làm gì đó. Luôn năng suất. Luôn hoạt động. Luôn di chuyển tiến lên. Và sự kỳ vọng này cũng xâm nhập vào các mối quan hệ của chúng ta. Chúng ta cảm thấy như mình phải luôn làm gì đó để duy trì mối quan hệ – lên kế hoạch cho những cuộc hẹn, tổ chức những hoạt động, có những cuộc trò chuyện sâu sắc.\r\n"
+          ]
+        ],
+        [
+          287,
+          8,
+          []
+        ],
+        [
+          304,
+          5,
+          [
+            "Tôi đã học được điều này qua những trải nghiệm đau đớn. Đã có những thời điểm tôi mất đi bản thân hoàn toàn trong một mối quan hệ. Tôi dành quá nhiều thời gian cố gắng làm người khác hạnh phúc đến nỗi tôi quên mất điều gì làm tôi hạnh phúc. Tôi dành quá nhiều năng lượng để hiểu người khác đến nỗi tôi ngừng hiểu bản thân.\r\n"
+          ]
+        ],
+        [
+          313,
+          6,
+          []
+        ],
+        [
+          326,
+          1,
+          [
+            "Vì vậy, khi tôi tưởng tượng về tương lai, về mối quan hệ mà tôi muốn có, tôi không tưởng tượng về những cuộc hẹn hò lãng mạn hay những chuyến đi xa kỳ thú. Tôi tưởng tượng về một ngày thứ Bảy bình thường. Chúng tôi thức dậy muộn, không vội vàng đi đâu cả. Cô ấy pha cà phê trong khi tôi mở cửa sổ để đón ánh nắng mặt trời.\r\n"
+          ]
+        ],
+        [
+          328,
+          11,
+          [
+            "Chúng tôi ngồi trên sàn nhà, lưng tựa vào ghế sofa, mỗi người đọc sách của mình. Thỉnh thoảng, chân chúng tôi chạm nhau.\r\n"
+          ]
+        ],
+        [
+          345,
+          6,
+          []
+        ],
+        [
+          366,
+          0,
+          [
+            "_Đọc thêm._\r\n",
+            "\r\n",
+            "– [Nỗi im lặng và gánh nặng thầm kín của đàn ông](https://nhavan.vn/bai-viet/chua-hieu-dan-ong)\r\n",
+            "\r\n",
+            "– [Vì sao đàn ông thường hiểu sai về phụ nữ?](https://nhavan.vn/bai-viet/chua-hieu-phu-nu)\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:35:53.376846+07:00"
+    },
+    "kim-ham-khoa-hoc.md": {
+      "before": "4debd6dda3a0ed53618d5c1cf61888794d98fa27ddaf6f522a29269008b4634a",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: tam hoc, lich su khoa hoc.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Tâm học Vương Dương Minh có cản khoa học?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · tâm học vương dương minh = Chưa gửi được truy vấn · 20261231-213210.csv · Tâm học Vương Dương Minh có cản khoa học?",
+        "Bổ sung tags: tam hoc, lich su khoa hoc."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/wang-yangming/",
+        "https://plato.stanford.edu/entries/zhu-xi/",
+        "https://plato.stanford.edu/entries/chinese-phil-science/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "3ee3cf0ad1faa1c19751a33b57c444658326dced38e084aa8e16224a556a2fce",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Tâm học Vương Dương Minh có cản khoa học?\r\n",
+            "description: Từ chuyện Vương Dương Minh ngồi nhìn trúc đến câu hỏi của Joseph Needham, xét lại cách lý giải lịch sử khoa học Đông Á chỉ bằng ảnh hưởng của một học phái.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - tam hoc\r\n",
+            "  - lich su khoa hoc\r\n"
+          ]
+        ],
+        [
+          20,
+          11,
+          [
+            "_Vương Dương Minh từng kể chuyện ông và một người bạn cố tìm cho ra cái lý của những cây trúc trước đình. Sau mấy ngày, cả 2 lần lượt đổ bệnh. Từ câu chuyện ấy có thể kết luận điều gì về cách ông nhìn việc tìm hiểu tự nhiên?_\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Ở kỳ trước, bài viết về cách vật trí tri của Chu Hy đặt câu hỏi người học tìm hiểu sự vật để làm gì. Với Vương Dương Minh, tranh luận đi vào quan hệ giữa biết điều thiện và thực hành điều thiện. Cần đi thêm nhiều bước mới nối được bất đồng ấy với lịch sử khoa học Đông Á.\r\n"
+          ]
+        ],
+        [
+          36,
+          11,
+          [
+            "Chu Hy và Vương Dương Minh cùng đọc _Đại học,_ cùng quan tâm đến việc sửa mình, nhưng không hiểu giống nhau về chỗ người học phải bắt đầu. Vương Dương Minh sống từ năm 1472 đến năm 1529, dưới triều Minh. Khi nhớ lại việc học thời trẻ, ông kể một lần thử làm theo cách mình hiểu lời dạy của các bậc tiền bối.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Người bạn họ Tiền của ông cố tìm cho ra cái lý của trúc. Đến ngày thứ ba, người bạn mệt lả rồi đổ bệnh. Vương Dương Minh tự mình thử lại. Theo lời ông kể, đến ngày thứ bảy ông cũng ốm.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Chuyện thường được gọi là cách trúc. Điều đáng lưu ý là cả 2 không đặt một câu hỏi cụ thể về loài cây, chẳng hạn cây lớn nhanh đến đâu khi thay đổi lượng nước. Họ muốn tìm cái lý của trúc như một bước trên đường học làm thánh hiền.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Nếu coi đây là một thí nghiệm thực vật học thất bại, ta đã đổi mục đích của người kể. Nếu coi nó là bằng chứng Chu Hy chỉ khuyên học trò nhìn chằm chằm vào sự vật, ta lại lấy cách hiểu thời trẻ của người phản biện thay cho toàn bộ lời dạy của người bị phản biện.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "## Từ chuyện nhìn trúc đến câu hỏi về khoa học\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Vương Dương Minh nhấn mạnh tri hành hợp nhất. Theo cách ông bàn về đạo đức, một người có thể thuộc lòng bổn phận làm con nhưng chưa thể nhận mình thật sự biết hiếu nếu không hề chăm sóc cha mẹ. Chữ biết ở đây mang theo đòi hỏi thực hành.\r\n"
+          ]
+        ],
+        [
+          60,
+          53,
+          [
+            "Từ đó, có thể hỏi liệu việc đặt tu dưỡng ở trung tâm có làm người học dành ít thời gian hơn cho những khảo sát không trực tiếp liên quan đến đạo đức. Đó là một giả thuyết lịch sử, cần được kiểm tra bằng chương trình học, sách được lưu hành và công việc của người học sau khi rời trường.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "### Câu hỏi của Joseph Needham\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Trong bộ _Science and Civilisation in China,_ Joseph Needham khảo sát nhiều thành tựu kỹ thuật và tri thức về tự nhiên của Trung Quốc. Một vấn đề gắn với công trình của ông là vì sao khoa học toán học và thực nghiệm phát triển theo một quỹ đạo đặc biệt ở châu Âu thời cận đại.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Từ một giai thoại về trúc đến câu hỏi ấy còn thiếu cả lịch sử của những người làm lịch, thầy thuốc, thợ thủ công và người chế tạo dụng cụ. Muốn biết họ dùng Tâm học ra sao, trước hết phải tìm xem họ có đọc, giảng hay tranh luận với học phái này không.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Đặt câu hỏi như vậy giúp phân biệt ảnh hưởng của một quan niệm về đạo đức với ảnh hưởng của một thiết chế tuyển chọn người làm quan. Ngay cả khi cùng đọc một sách, người chuẩn bị đi thi và người cần tính diện tích ruộng có thể chú ý đến những phần rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "## Nhà nho ở Việt Nam học gì để đi thi?\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Khi bàn về khoa cử Việt Nam, điều dễ kiểm tra hơn một nhận xét chung về tinh thần dân tộc là người dự thi phải chuẩn bị những dạng bài nào và khi đỗ họ được giao việc gì. Nếu con đường làm quan coi trọng khả năng đọc kinh điển và soạn văn bản, người học có lý do thực tế để dành nhiều năm cho những môn ấy.\r\n"
+          ]
+        ],
+        [
+          128,
+          37,
+          [
+            "Nhưng từ ưu tiên của trường thi không thể suy ra mọi người đỗ đạt đều xa lạ với toán học. Lương Thế Vinh, vị trạng nguyên thời Lê thường được nhắc cùng _Đại thành toán pháp,_ là một trường hợp khiến ta phải xem xét kỹ hơn quan hệ giữa những việc được học và những việc thực tế cần làm.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "### Ai lưu lại tri thức của người làm nghề?\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Người đo ruộng, người tính thuế và người dựng nhà đều gặp những bài toán về kích thước và số lượng. Không phải mọi cách giải đều được viết thành sách. Một phần nghề được truyền bằng việc làm mẫu rồi để người học thử dưới mắt thầy.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Nếu chỉ đọc văn tập của người đỗ cao, ta có thể thấy rất ít về tri thức trong xưởng thợ. Nếu chỉ kể tên vài nhà nho giỏi toán, ta cũng chưa biết có bao nhiêu người được học cùng họ và cách tính của họ được dùng ở đâu.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "### Chuyện thi văn và thi võ\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Trong _Sơn cư tạp thuật,_ câu chuyện về Trịnh Cảnh Thụy gợi lại sự chênh lệch về danh giá giữa đường văn và đường võ. Một giai thoại có thể cho thấy người kể và người nghe nhận ra sự chênh lệch ấy. Muốn biết nó phổ biến đến đâu, cần đối chiếu quy định tuyển dụng và con đường thăng tiến ở từng thời.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Tương tự, một nước có bờ biển dài chưa chắc dành phần lớn nguồn lực cho các chuyến đi biển xa. Họ đóng tàu để chở hàng ven bờ, phòng thủ cửa biển hay đi qua đại dương? Mỗi mục đích đòi hỏi một cách tổ chức nhân lực, vật liệu và kinh phí khác nhau.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "## Một học thuyết giải thích được bao nhiêu?\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Có thể phê bình một cách học khiến người ta xa rời việc khảo sát sự vật. Nhưng để nhận định nó đã kìm hãm khoa học, cần chỉ rõ qua con đường nào, tại đâu và trong thời gian nào.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Khi so sánh các khu vực, còn phải xét điều kiện giao thương, nhu cầu hàng hải, nguồn lực cho người làm lịch, việc in sách và những nơi có thể duy trì quan sát qua nhiều thế hệ. Địa lý tạo ra cơ hội và trở ngại, nhưng không tự quyết định người ta sẽ đầu tư vào công việc nào.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Chuyện nhìn trúc cho ta biết một người từng bế tắc ra sao khi tìm đường tu dưỡng. Lịch sử khoa học còn cần câu chuyện của người đo thân trúc, chọn giống, làm giấy và truyền lại cách làm cho người đến sau.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "– [Di sản Trung Hoa đã đổi thay ra sao ở Đông Á?](https://nhavan.vn/bai-viet/di-san-trung-hoa)\r\n"
+          ]
+        ],
+        [
+          192,
+          13,
+          [
+            "– [3 câu hỏi triết học đã giúp khoa học tiến bộ](https://nhavan.vn/bai-viet/tien-bo-triet-hoc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2026-12-31T21:35:53.376846+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G24 – Biên tập bài 13 đến 16 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2026-12-31T21:35:53.376846+07:00"
+}
