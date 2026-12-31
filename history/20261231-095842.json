@@ -1,0 +1,139 @@
+{
+  "session_id": "20261231-095842",
+  "started": "2026-12-31T09:57:15.029940+07:00",
+  "version": "1.3.12",
+  "actor": "d38646fde1328c37529debd43f49ce31e3ca8021bd83c2f8b91f657bd2503ea0",
+  "articles": {
+    "tuyen-tap-van-2018.md": {
+      "summary": "QA Chờ xác nhận chữ đầu câu và cách dùng từ, giữ nguyên toàn bài.",
+      "blind": {
+        "sha256": "06dfb0db3d034c05b90a34c24896d07786965416be93cadb111f28ed6fab5ecf",
+        "finding": "Validator 0, 12 cảnh báo. Dòng 35–65 có 11 đoạn mở chữ thường, riêng câu Còn những lúc khác ở dòng 59 viết hoa. Nhịp kể ngôi mình nhất quán, 2 mốc 2 và 6 tháng 12 cách 4 ngày. VTV là tên thông dụng. Hỏi C3 trước khi chuẩn hóa chữ đầu câu và xác minh gốc nhỏ ở dòng 63 có phải góc nhỏ. Ngày YAML tháng 4 sớm hơn cả 2 ghi chép, không tự đổi. 8 đích đọc thêm khớp năm. Không thể xác minh ký ức riêng bằng nguồn công khai."
+      },
+      "state": "blocked",
+      "next": "Chủ biên xác nhận giữ chữ thường hay chuẩn hóa 11 đoạn và giữ gốc nhỏ hay đổi thành góc nhỏ. Sau đó review --only và decide kèm resolution.",
+      "decision": {
+        "state": "blocked",
+        "validator": 0,
+        "conflict": true,
+        "mode": "refresh-existing",
+        "comparison": "SHA khớp phiên 20261230-070020. Diff chỉ thêm 2 thẻ dòng 19–20, khớp Hà Nội và trưởng thành sau đại học. Không có xác nhận C3 trong quyết định thêm thẻ.",
+        "critique": "Giữ nhận định về 11 đoạn chữ thường và câu viết hoa xen kẽ dòng 59. Tính nhất quán gợi ý dụng ý nhưng không xác nhận ngoại lệ. Gốc nhỏ ở dòng 63 có thể là hình ảnh riêng nên cần hỏi. Giữ nguyên ngày gốc theo quy tắc refresh, không suy ngày đăng từ ngày ghi chép.",
+        "decision": "Chờ xác nhận chữ đầu câu và cách dùng từ, giữ nguyên toàn bài.",
+        "evidence": "12 cảnh báo gồm VTV thông dụng và chữ thường ở dòng 35, 39, 43, 45, 47, 51, 55, 57, 59, 63, 65. Hai mốc cách 4 ngày; 8 đích đúng tuyển tập theo năm.",
+        "next": "Chủ biên xác nhận giữ chữ thường hay chuẩn hóa 11 đoạn và giữ gốc nhỏ hay đổi thành góc nhỏ. Sau đó review --only và decide kèm resolution."
+      },
+      "edit": "20261230-070020",
+      "previous": "20261230-070020",
+      "historical_after": "06dfb0db3d034c05b90a34c24896d07786965416be93cadb111f28ed6fab5ecf",
+      "before": "06dfb0db3d034c05b90a34c24896d07786965416be93cadb111f28ed6fab5ecf",
+      "after": "06dfb0db3d034c05b90a34c24896d07786965416be93cadb111f28ed6fab5ecf"
+    },
+    "lua-chon-cai-chet.md": {
+      "summary": "QA Sửa nguồn và diễn biến 3 lời kể, giữ giới hạn bằng chứng và lời an ủi.",
+      "blind": {
+        "sha256": "cb176e2bd329c39028d04d853bc8feb6739dedb5e08054a5d955a3bc0ae08c5e",
+        "finding": "Validator 0, không cảnh báo. Dòng 44–48, 68–72, 82–92 thiếu nguồn và sai chủ thể. Julie McFadden, trích sách năm 2024 tại https://bigthink.com/thinking/the-3-ways-people-choose-to-die/ kể việc Rachel sống thêm 17 ngày, Walter mất vào bữa trưa ngày thứ tư chứ không sau 4 đêm. Người mang thai là con gái Mitzy. Bà cố mất sau khi được báo tin, hai cuộc gọi cách nhau 15 phút. Dẫn người kể, sửa quan hệ và thời gian, bỏ suy diễn ký ức. Năm 2024 sau ngày đăng 2020, cần nói rõ đây là phần bổ sung. Dòng 56 và 94 khớp https://www.nhs.uk/conditions/end-of-life-care/changes-in-the-last-hours-and-days/ về buồn ngủ, khó nuốt, nhịp thở và hỗ trợ y tế. Giữ lập luận giới hạn ở dòng 24, 60–66 và lời an ủi dòng 98. Lời kể không chứng minh chủ ý. Hai liên kết đúng nhan đề cục bộ."
+      },
+      "state": "qa-passed",
+      "next": "Giữ bản theo SHA nghiệm thu.",
+      "decision": {
+        "state": "qa-passed",
+        "validator": 0,
+        "manual": true,
+        "conflict": false,
+        "mode": "refresh-existing",
+        "final_sha256": "c8724fb6dfcdf64ecd12e20567d5bee72462c46b6332f74f81b36c9c2bde4817",
+        "comparison": "SHA khớp phiên 20261231-055912. Bản lưu dòng 92–106, 162–174 và 206–232 suy từ chuyện kể sang cơ chế sinh học, tự mâu thuẫn về người mang thai ở 206 và 212. Bản biên tập đã bỏ các suy diễn và liên kết sai ngữ cảnh nhưng còn nhầm thế hệ và thời lượng. NHS chỉ hỗ trợ phần triệu chứng. Giữ cách đặt câu hỏi, kết an ủi, 2 tag và tiêu đề, không suy lượng tìm kiếm từ truy vấn thiếu hàng.",
+        "critique": "Đối chiếu cả 3 mục của McFadden. Giữ 17 ngày và New Jersey, trả lời kể về đúng người chứng kiến. Sửa 4 ngày đêm thành trưa ngày thứ tư, bỏ suy đoán ký ức. Phân biệt con gái Mitzy với Mitzy, cơn gò với chuyển dạ, thời điểm báo tin với lúc mất. Không theo kết luận chủ ý của tác giả vì trình tự quan sát không chứng minh nhân quả. Ghi năm sách ngay trong lời dẫn của bản cập nhật, giữ ngày đăng gốc. Các lời khuyên tôn trọng mong muốn người bệnh và dẫn đến nhân viên y tế khi có triệu chứng.",
+        "decision": "Sửa nguồn và diễn biến 3 lời kể, giữ giới hạn bằng chứng và lời an ủi.",
+        "evidence": "Dòng 46–48, 70–72, 82–92: https://bigthink.com/thinking/the-3-ways-people-choose-to-die/ trích Julie McFadden 2024, diễn giải ngắn. Dòng 56, 94: https://www.nhs.uk/conditions/end-of-life-care/changes-in-the-last-hours-and-days/ mục buồn ngủ, nuốt, nhịp thở, kích động. Không cảnh báo. YAML, ảnh, 2 đích đọc thêm, UTF-8, xuống dòng, EOF, HTML Markdown cục bộ đã kiểm. Chưa dựng Astro hoặc kiểm ảnh từ xa.",
+        "next": "Giữ bản theo SHA nghiệm thu."
+      },
+      "edit": "20261231-055912",
+      "previous": "20261231-055912",
+      "historical_after": "cb176e2bd329c39028d04d853bc8feb6739dedb5e08054a5d955a3bc0ae08c5e",
+      "before": "cb176e2bd329c39028d04d853bc8feb6739dedb5e08054a5d955a3bc0ae08c5e",
+      "after": "c8724fb6dfcdf64ecd12e20567d5bee72462c46b6332f74f81b36c9c2bde4817",
+      "delta": [
+        [
+          46,
+          1,
+          [
+            "Trong cuốn _Nothing to Fear: Demystifying Death to Live More Fully_ xuất bản năm 2024, điều dưỡng Julie McFadden kể về 3 gia đình mà bà biết qua công việc chăm sóc cuối đời và qua mạng xã hội. Một trong những người bà từng chăm sóc là Rachel, lúc ấy vừa qua tuổi 100.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Theo McFadden, suốt 17 ngày cuối đời của Rachel, các con gái vẫn kể cho mẹ nghe ai đang trên đường về, kể cả người cháu gái ở New Jersey. Rachel không đáp lại. Chẳng ai biết bà nghe được đến đâu, nhưng các con vẫn có chuyện để nói với mẹ mỗi lần ngồi bên giường.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Theo hướng dẫn của Dịch vụ Y tế Quốc gia Anh, trong những giờ hoặc ngày cuối đời, người bệnh có thể ngủ nhiều hơn, khó nuốt và thở không đều. Có lúc giữa 2 nhịp thở là một khoảng ngừng dài. Dù được báo trước về các thay đổi này, gia đình vẫn khó biết chính xác lúc nào người thân sẽ mất.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "McFadden kể rằng vợ và 4 người con của Walter đã kéo ghế từ phòng ăn vào phòng ngủ để thay nhau ngồi bên ông. Đến trưa ngày thứ tư, một người hàng xóm mang thức ăn sang. Cả nhà cùng ra ăn.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Giữa bữa, có người nhắc rằng bố hẳn sẽ thích món mì phô mai này lắm. Lúc ấy cả nhà mới nhận ra không còn ai ngồi với ông. Một người con gái vào phòng xem thì Walter đã mất.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "### Mitzy đi đón cháu ngoại\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Mitzy kể với McFadden rằng khi cô đang ngồi bên giường mẹ, cô nhận được điện thoại báo con gái mình ở một bang khác đã có cơn gò. Mitzy muốn có mặt lúc cháu ngoại chào đời nhưng lại sợ mẹ mất khi mình đi vắng. Mẹ giục cô đi và hứa sẽ đợi đến khi đứa bé ra đời.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Hóa ra con gái Mitzy chưa chuyển dạ. Sáng hôm sau, Mitzy trở về bên mẹ. Bà không còn đáp lời. Mitzy kể cho mẹ nghe chuyến đi rồi nói rằng mẹ có thể yên lòng ra đi, dù em bé chưa chào đời.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "### Cuộc gọi báo tin\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Một tuần sau, Mitzy lại lên đường. Khi cháu trai chào đời, cô gọi về, nhờ người nhà đưa điện thoại đến bên tai mẹ để cô báo tin. 15 phút sau, cô nhận được cuộc gọi báo mẹ đã mất. Khoảng thời gian giữa 2 cuộc gọi không cho ta biết bà có chủ ý chờ hay không. Người mất trước một ngày hẹn cũng không vì thế mà đã cố gắng ít hơn.\r\n"
+          ]
+        ]
+      ]
+    }
+  },
+  "kind": "qa",
+  "rounds": 2,
+  "qa_first": "20261231-095715",
+  "approval": null,
+  "closed": "2026-12-31T09:58:42.162946+07:00",
+  "task": "QA hai vòng 20261231-095715",
+  "next": "Xem kết luận từng tệp trong history.txt"
+}

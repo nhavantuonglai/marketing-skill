@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `c41efb70eb5f` · 2026-12-31T02:42:03+00:00 · 127 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `d03e7ec1f601` · 2026-12-31T02:58:42+00:00 · 128 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: Khép kín QA hai vòng trong cùng phiên, ưu tiên bản trong /van, chỉ ghi khi đã giải quyết toàn bài và chỉ QA lại theo yêu cầu chủ biên. Dùng chuẩn mới nhất khi biên tập, nhận diện khác biệt tên README và xuống dòng khi kiểm tra trên Windows. → Dùng session queue trong phiên QA sạch. Đối chiếu phiên biên tập đang mở bằng session align trước khi sửa tiếp.
+Lần ghi cuối: QA hai vòng 20261231 – 095715 → Xem kết luận từng tệp trong history.txt
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -11,6 +11,8 @@ Lần ghi cuối: Khép kín QA hai vòng trong cùng phiên, ưu tiên bản tr
 Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp cũ chỉ để đối chiếu, không thay thế trạng thái bản hiện hành.
 
 ## Đang làm, chờ duyệt và bị chặn
+
+– `van-20261231-095842` · Chờ duyệt · QA hai vòng 20261231 – 095715 → Xem kết luận từng tệp trong history.txt
 
 – `van-20261231-061727` · Đang làm · G22 – Biên tập bài 8 đến 14 theo hàng đợi 20261231 → Hoàn tất biên tập và tự kiểm
 
