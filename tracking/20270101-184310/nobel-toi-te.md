@@ -1,0 +1,411 @@
+---
+pubDatetime: 2025-08-26T10:10:00Z
+title: Những giải Nobel gây tranh cãi trong lịch sử
+description: Từ Johannes Fibiger đến Rosalind Franklin và Lise Meitner, tìm hiểu vì sao kết quả nghiên cứu, cách ghi công và tiêu chí trao giải Nobel gây tranh cãi.
+image: https://nhavan.org/anh/van/nobel-toi-te-01.jpg
+tags:
+  - lich su
+  - hoa binh
+  - nobel
+  - nobel hoa binh
+  - nobel tham hoa
+  - nobel y sinh
+  - nobel van hoc
+  - nobel vat ly
+  - johannes fibiger
+  - bob dylan
+  - james watson
+  - francis crick
+  - maurice wilkins
+  - enrico fermi
+  - antónio egas moniz
+  - nobel toi te
+  - rosalind franklin
+  - lise meitner
+  - nguyen dan nguyen
+author: nguyen dan nguyen
+---
+
+_Một kết quả từng được trao giải có thể bị bác bỏ. Một phát hiện vẫn đứng vững lại có thể khiến người ta tranh luận về những cái tên bị bỏ sót. Muốn hiểu các tranh cãi quanh giải Nobel, trước hết cần phân biệt 2 câu hỏi ấy._
+
+Giải Nobel là một trong những giải thưởng danh giá nhất thế giới. Những người đoạt giải thường là huyền thoại trong lĩnh vực của họ. Tuy nhiên, các giải thưởng được trao bởi con người, và sự phán xét của con người không phải lúc nào cũng hoàn hảo. Một số lựa chọn của các Ủy ban Nobel qua nhiều năm đã gây tranh cãi lớn, thậm chí được coi là những sai lầm hiển nhiên.
+
+Dưới đây là một số giải Nobel tồi tệ nhất mọi thời đại, không theo thứ tự cụ thể.
+
+Trong toàn bộ cấu trúc của nền học thuật và khoa học nhân loại hiện đại, Giải Nobel luôn vững vàng ngự trị ở vị trí độc tôn và được công nhận rộng rãi là một trong những giải thưởng danh giá nhất thế giới. Kể từ khi được thành lập theo di chúc của nhà hóa học và kỹ nghệ gia người Thụy Điển Alfred Nobel (1833 – 1896), vầng hào quang bao quanh bục vinh quang tại Stockholm đã trở thành mục tiêu vươn tới cao nhất của mọi trí thức.
+
+## Một giải thưởng có thể sai theo những nghĩa nào?
+
+Những người đoạt giải thường là huyền thoại trong lĩnh vực của họ, những cá nhân kiệt xuất đã cống hiến cả cuộc đời để đẩy lùi bóng tối của sự vô minh và mở rộng đường biên giới của tri thức nhân loại.
+
+Tuy nhiên, đằng sau tấm huy chương vàng lấp lánh và những bản diễn văn ca ngợi đầy trang trọng, chúng ta buộc phải đối diện với một sự thật mang tính bản thể luận sâu sắc: Tuy mang tầm vóc vĩ đại, nhưng các giải thưởng này suy cho cùng vẫn được trao bởi con người, và sự phán xét của con người thì không phải lúc nào cũng hoàn hảo.
+
+Bất chấp các quy trình đề cử khắt khe, những vòng bỏ phiếu kín phức tạp và sự tham vấn của các bộ óc lỗi lạc nhất đương thời, ủy ban xét duyệt vẫn không thể hoàn toàn miễn nhiễm trước những giới hạn của thời đại, sự thiếu hụt dữ liệu thực chứng, hay thậm chí là những định kiến chủ quan sâu sắc.
+
+Lịch sử khoa học đã ghi nhận rằng một số lựa chọn của các Ủy ban Nobel qua nhiều năm đã gây tranh cãi lớn, thậm chí bị giới chuyên môn hậu thế đánh giá lại và được coi là những sai lầm hiển nhiên không thể chối cãi. Những phán quyết vội vã, sự thiên vị giới tính hay việc tôn vinh những phương pháp y khoa phi nhân tính đã để lại những vết đen khó phai mờ trên tấm bình phong của sự hoàn hảo học thuật.
+
+Thông qua việc phân tích và mổ xẻ một số giải Nobel tồi tệ nhất mọi thời đại, được liệt kê không theo thứ tự cụ thể dưới đây, chúng ta sẽ có được một cái nhìn đa chiều và biện chứng hơn về lịch sử phát triển đầy thăng trầm của nền khoa học thế giới.
+
+## Johannes Fibiger và điều nghiên cứu sau này bác bỏ
+
+Trong lĩnh vực y sinh học, nơi ranh giới giữa một phát kiến mang tính cứu mạng và một sai lầm gây hậu quả khôn lường vô cùng mong manh, sự cẩn trọng và thời gian kiểm chứng dài hạn luôn là những tiêu chuẩn đạo đức tối thượng. Thế nhưng, hệ thống Giải Nobel trong những thập niên đầu tiên của thế kỷ XX lại vận hành dưới một áp lực hoàn toàn trái ngược.
+
+Theo các hồ sơ lịch sử, giải Nobel trước đây thường được trao khá nhanh sau khi một khám phá, thành tựu hoặc sự kiện diễn ra. Động lực thúc đẩy sự vội vã này không hoàn toàn xuất phát từ sự thiếu trách nhiệm của ủy ban, mà bắt nguồn từ chính những diễn giải pháp lý đối với di nguyện của người sáng lập.
+
+Các chỉ dẫn do Alfred Nobel để lại dường như yêu cầu sự nhanh chóng này, với mong muốn tôn vinh những cống hiến vừa mới mang lại lợi ích thực tiễn cho nhân loại trong năm trước đó. Tuy nhiên, trong khoa học thực nghiệm, thời gian chính là vị giám khảo khắc nghiệt và công bằng nhất.
+
+Việc thiếu đi độ lùi thời gian cần thiết để các nhóm nghiên cứu độc lập tiến hành lặp lại thí nghiệm và phản biện chéo điều này đôi khi dẫn đến một hệ lụy vô cùng tai hại: Việc trao giải cho những khám phá sau này bị bác bỏ hoàn toàn bởi ánh sáng của những bằng chứng mới.
+
+Khi một kết luận y khoa sai lệch được khoác lên mình chiếc áo choàng quyền lực của Giải Nobel, nó không chỉ định hướng sai lệch các nguồn tài trợ nghiên cứu mà còn làm đình trệ tiến trình tìm kiếm chân lý. Trường hợp rõ ràng nhất và cũng là minh chứng đau lòng nhất cho lỗ hổng hệ thống này có lẽ là giải Nobel Y Sinh năm 1926.
+
+### Áp lực vinh danh kịp thời và sự đánh đổi bằng tính chính xác khoa học
+
+Bối cảnh y học thế giới vào đầu thế kỷ XX bị bao trùm bởi nỗi ám ảnh khổng lồ mang tên ung thư, một căn bệnh nan y đầy bí ẩn đang tàn phá sinh mạng con người mà không có bất kỳ một lời giải thích bệnh học nào thỏa đáng. Giữa bối cảnh tuyệt vọng đó, sự xuất hiện của bác sĩ và nhà nghiên cứu bệnh học người Đan Mạch Johannes Fibiger (1867 – 1928) được ví như một vị cứu tinh.
+
+Giải Nobel Y Sinh năm 1926 ghi nhận Johannes Fibiger vì công trình mà lời tuyên dương gọi là _Spiroptera carcinoma._ Tuy nhiên, ông nhận giải vào năm 1927. Cách giải thích nguyên nhân gây bệnh trong công trình ấy về sau bị bác bỏ.
+
+Khi tóm tắt lại toàn bộ di sản học thuật của ông, nghiên cứu của Tiến sĩ Fibiger dường như chỉ ra một mối liên hệ nguyên nhân – kết quả mang tính đột phá: Rằng một loại ký sinh trùng giun tròn sống trong dạ dày chuột có thể là tác nhân trực tiếp gây ung thư ở chuột. Khám phá này đã ngay lập tức gây chấn động giới y khoa toàn cầu, bởi nó cung cấp một mô hình sinh học đầu tiên có vẻ khả thi để giải thích cơ chế khởi phát của các khối u ác tính, mở ra hy vọng về việc phòng ngừa ung thư thông qua việc kiểm soát ký sinh trùng.
+
+Tuy nhiên, niềm hân hoan của giới học thuật đã nhanh chóng sụp đổ khi các quy chuẩn của phương pháp khoa học hiện đại được áp dụng nghiêm ngặt vào các thập kỷ sau đó. Khi các nhà khoa học độc lập cố gắng tái lập lại các thí nghiệm của Fibiger nhằm tìm hiểu sâu hơn về cơ chế sinh bệnh, họ đã phát hiện ra những lỗ hổng chết người trong quy trình kiểm soát biến số của ông.
+
+Các thí nghiệm sau đó chứng minh một cách không thể chối cãi rằng _các khối u_ mà ông tuyên bố đã quan sát được trong hệ tiêu hóa của chuột thực chất hoàn toàn không phải là sự tăng sinh tế bào ác tính.
+
+Sự thật khoa học cay đắng được phơi bày: Đó chỉ là những tổn thương mô học nghiêm trọng do thiếu vitamin A trong chế độ ăn uống nghèo nàn mà Fibiger đã áp dụng cho các vật nuôi thí nghiệm của mình. Quá trình dị sản biểu mô do thiếu hụt dinh dưỡng trầm trọng đã tạo ra những hình thái tổn thương mô phỏng lại hình dáng của các khối u, đánh lừa hoàn toàn con mắt quan sát qua kính hiển vi của nhà nghiên cứu.
+
+Hệ quả của sự nhầm lẫn tai hại này là việc toàn bộ học thuyết của Fibiger bị tước bỏ giá trị nền tảng. Khoa học hiện đại đã kết luận dứt khoát rằng những con giun tròn mà ông nghiên cứu hoàn toàn không gây ung thư như những gì ông đã báo cáo và được Viện Karolinska vinh danh. Mặc dù để đảm bảo tính khách quan học thuật, chúng ta cần phải ghi nhận rằng trong lịch sử y học sau này, một số ký sinh trùng khác đã thực sự được chứng minh là có thể đóng vai trò như những tác nhân gây ung thư ở người và động vật.
+
+Thế nhưng, sự trùng hợp ngẫu nhiên về mặt ý tưởng này không thể được sử dụng làm lý do để biện minh cho sự sai lệch về mặt dữ liệu thực chứng trong trường hợp cụ thể của Fibiger.
+
+Quyết định trao giải vội vã của Ủy ban Nobel không chỉ biến họ thành nạn nhân của một ảo ảnh thống kê, mà còn phản ánh sự non nớt của hệ thống thẩm định y khoa thời bấy giờ trước sức ép phải nhanh chóng tìm ra những biểu tượng chiến thắng trong cuộc chiến chống lại bệnh tật của nhân loại.
+
+### Bản chất của sai lầm thực nghiệm và bi kịch của việc bỏ lỡ chân lý
+
+Có hai quyết định liên tiếp dễ bị lẫn. Năm 1925 không có người nhận Nobel Y Sinh. Theo hồ sơ của Quỹ Nobel, tiền giải thưởng năm ấy được chuyển vào quỹ đặc biệt của lĩnh vực này.
+
+Năm 1926, giải được bảo lưu đến năm sau theo quy chế. Do đó, việc Fibiger nhận giải năm 1927 không có nghĩa ông nhận giải của năm 1925 hoặc giải mang niên hiệu 1927.
+
+image: https://nhavan.org/anh/van/nobel-toi-te-04.jpg
+
+Một tên tuổi thường được đặt cạnh Fibiger trong lịch sử nghiên cứu ung thư là nhà bệnh học Nhật Bản Katsusaburō Yamagiwa. Khi nhắc đến công trình của ông, cần ghi nhận cả người cùng đứng tên là Kōichi Ichikawa.
+
+Danh sách người nhận Nobel cho biết quyết định cuối cùng của hội đồng. Riêng danh sách ấy không cho biết từng ứng viên được thảo luận ra sao hay vì sao một người không được chọn.
+
+Vì vậy, có hai câu hỏi cần tách riêng. Những kết luận khoa học nào đứng vững trước các nghiên cứu về sau? Và những tài liệu nào cho phép ta giải thích cách hội đồng cân nhắc các ứng viên?
+
+Có thể đặt vấn đề thiên lệch trong việc ghi nhận các nhà khoa học ngoài châu Âu. Muốn đi từ câu hỏi ấy đến một kết luận về động cơ của hội đồng trong trường hợp cụ thể, cần đối chiếu thêm hồ sơ đánh giá và những tư liệu cùng thời.
+
+Ở đây, sự khác biệt đáng chú ý nằm ở số phận của hai cách giải thích khoa học. Kết luận của Fibiger về vai trò của ký sinh trùng không được các nghiên cứu sau đó xác nhận.
+
+Trong khi đó, công trình của Yamagiwa và Ichikawa trở thành một mốc trong lịch sử nghiên cứu các tác nhân hóa học gây ung thư. Đây là đóng góp chung của hai tác giả.
+
+Nhìn lại hai công trình, ta có thể tiếc rằng đóng góp của Yamagiwa và Ichikawa đã không được vinh danh. Tuy vậy, không có cách đơn giản nào để quy số người được cứu nhờ các chính sách phòng bệnh sau này cho riêng một phát hiện ban đầu.
+
+image: https://nhavan.org/anh/van/nobel-toi-te-01.jpg
+
+Điều khiến lựa chọn năm 1926 đáng bàn là khoảng cách giữa mức độ tin cậy mà một giải thưởng lớn gợi ra và sức thuyết phục của bằng chứng khi được xem xét lại.
+
+### Thái độ bảo thủ của các viện hàn lâm và hệ lụy đối với tính toàn vẹn của khoa học
+
+Khi sự thật về những sai lầm thực nghiệm của Johannes Fibiger được phơi bày một cách toàn diện dưới ánh sáng của khoa học hiện đại, dư luận học thuật và công chúng đã kỳ vọng vào một động thái sửa sai mang tính biểu tượng từ phía cơ quan quyền lực nhất của giới khoa học. Một hệ thống tự tôn vinh mình là đỉnh cao của sự khách quan và tính chính xác lý ra phải có dũng khí để đối diện với những khiếm khuyết trong quá khứ, thông qua việc thu hồi danh hiệu hoặc ít nhất là đưa ra một tuyên bố đính chính chính thức.
+
+Trên trang giới thiệu Fibiger, tổ chức Nobel hiện ghi rõ rằng cách ông giải thích vai trò của ấu trùng giun đã không đứng vững. Người đọc có thể tìm thấy nhận xét này ngay dưới phần ghi lý do trao giải ban đầu.
+
+Hai phần của hồ sơ trả lời hai câu hỏi khác nhau. Vì sao hội đồng khi ấy trao giải cho Fibiger? Những gì người ta biết về sau đã thay đổi cách đánh giá kết luận ấy ra sao?
+
+Giữ lại lời tuyên dương cũ giúp ta biết chính xác điều gì từng được công nhận. Nhưng nếu chỉ trích dẫn lời tuyên dương ấy, ta sẽ bỏ sót thông tin quan trọng nhất đối với người đang tìm hiểu nguyên nhân gây bệnh.
+
+Câu hỏi đáng đặt ra cho một tổ chức trao giải là khi bằng chứng thay đổi, họ nên giải thích sự thay đổi ấy ở đâu và rõ đến mức nào để người đọc không hiểu lầm?
+
+Thái độ từ chối giải kiến tạo lịch sử này của Quỹ Nobel mang lại những hệ lụy sâu xa đối với tính toàn vẹn của hệ sinh thái nghiên cứu toàn cầu. Khoa học, về bản chất cốt lõi, là một quá trình liên tục phủ định cái cũ để tiệm cận với cái mới; nó đòi hỏi sự minh bạch tuyệt đối và khả năng tự sửa chữa lỗi lầm – self – correction.
+
+Với Fibiger, có thể ghi nhận việc tổ chức Nobel đã giải thích lại kết quả mà vẫn cho rằng độc giả cần biết thêm vì sao bằng chứng ban đầu từng có sức thuyết phục đến thế.
+
+Trường hợp của giải Nobel Y Sinh năm 1926 sẽ mãi mãi đóng vai trò như một đài tưởng niệm nhắc nhở nhân loại về những điểm mù của trí tuệ con người, đồng thời cảnh báo chúng ta về sự nguy hiểm của việc tôn thờ mù quáng vào các cấu trúc giải thưởng hào nhoáng mà bỏ quên đi tinh thần hoài nghi khoa học thuần túy.
+
+## Rosalind Franklin và câu hỏi về công lao
+
+Bên cạnh việc trao nhầm vinh quang cho những công trình mang tính chất ngụy khoa học, uy tín của Giải Nobel còn phải gánh chịu những tổn thất nghiêm trọng hơn rất nhiều từ những sai lầm mang tính chất loại trừ. Trong không gian học thuật, đôi khi, điều gây tranh cãi nhất và để lại vết thương sâu sắc nhất về một giải thưởng không nằm ở việc người được nhận không xứng đáng, mà là việc những người thực sự xứng đáng lại phũ phàng không được trao.
+
+Lịch sử khoa học luôn được dệt nên bởi nỗ lực của các tập thể, nhưng ánh đèn sân khấu tại Thụy Điển lại thường chỉ soi chiếu vào một vài cá nhân đơn lẻ, đẩy những người cộng sự quan trọng khác vào bóng tối của sự lãng quên.
+
+Trường hợp Nobel Y Sinh năm 1962 đặt ra hai câu hỏi khác nhau. Giải thưởng ghi nhận ai và các bài báo khoa học trước đó đã ghi nhận đóng góp của từng nhóm nghiên cứu như thế nào?
+
+Giải thưởng năm đó được xướng tên _cho việc khám phá cấu trúc phân tử của axit nucleic và ý nghĩa của nó đối với việc chuyển giao thông tin trong vật chất sống._ Nói một cách đơn giản và phổ quát hơn đối với đại chúng, đó là giải thưởng vinh danh cho một trong những thành tựu vĩ đại nhất của thế kỷ XX: Việc giải mã cấu trúc của phân tử di truyền axit deoxyribonucleic – DNA.
+
+### Cấu trúc vĩ đại của DNA và những khoảng tối đằng sau ánh hào quang
+
+Khám phá ra mô hình chuỗi xoắn kép của DNA là một cột mốc chia đôi lịch sử sinh học, mở ra kỷ nguyên của di truyền học phân tử và mang lại cho loài người chiếc chìa khóa để can thiệp vào bản chất của sự sống. Tầm vóc vĩ đại của phát kiến này đồng nghĩa với việc những cá nhân đứng sau nó sẽ mãi mãi được lưu danh vào ngôi đền của các vị thần khoa học.
+
+Nobel Y Sinh năm 1962 được trao chung cho Francis Crick, James Watson và Maurice Wilkins. Đó là danh sách những người nhận giải, không phải danh sách đầy đủ những người đã góp phần xác định cấu trúc ADN.
+
+Quyết định này đã tạo ra một bức tranh không hoàn chỉnh, vinh danh một nhóm nhỏ mà không bao gồm những người khác cũng đã âm thầm đóng góp những viên gạch nền móng mang tính quyết định cho toàn bộ công trình. Sự vắng mặt của các cộng sự không đơn thuần là một thiếu sót do vô tình, mà nó phản ánh một cuộc chiến giành giật quyền lực ngầm nhằm định đoạt quyền sở hữu trí tuệ trong bối cảnh các phòng thí nghiệm cạnh tranh khốc liệt.
+
+Tại Đại học King ở London, Rosalind Franklin và nghiên cứu sinh Raymond Gosling đã thu được bức ảnh nhiễu xạ tia X của ADN thường gọi là _Ảnh 51._ Theo tư liệu của trường, Maurice Wilkins đã cho James Watson xem bức ảnh này.
+
+Trên số báo _Nature_ ngày 25 tháng 4 năm 1953, bài đề xuất mô hình của Watson và Crick được đăng cùng các bài của nhóm Wilkins và của Franklin cùng Gosling. Đọc các bài cạnh nhau giúp thấy mối liên hệ giữa mô hình và dữ liệu thực nghiệm.
+
+Ở cuối bài, Watson và Crick có nhắc đến các kết quả và ý tưởng chưa công bố của Wilkins, Franklin và cộng sự. Điều còn đáng bàn là lời ghi nhận ngắn ấy cho người đọc biết đến đâu về vai trò cụ thể của từng người.
+
+Sự xúc phạm lên đến đỉnh điểm khi nhiều năm sau đó, James Watson còn miêu tả bà một cách vô cùng tiêu cực, coi thường và đầy tính áp đặt định kiến trong cuốn sách hồi ký nổi tiếng của ông mang tên _Chuỗi xoắn kép_ (James Watson, 1968) – _The Double Helix._
+
+Khi đọc hồi ký của Watson, cần phân biệt ấn tượng của người kể về một đồng nghiệp với đánh giá chuyên môn đối với công trình của người ấy. Bài báo do Franklin và Gosling đứng tên cho phép người đọc đối chiếu trực tiếp hai cách nhìn.
+
+### Công lao của Rosalind Franklin trong lịch sử nghiên cứu ADN
+
+Franklin qua đời năm 1958, bốn năm trước khi giải được trao. Chỉ từ danh sách người nhận giải năm 1962, ta không thể kết luận hội đồng sẽ lựa chọn ai nếu bà còn sống.
+
+Để tìm hiểu vai trò của giới tính trong cách giới khoa học ghi nhận công lao, có thể bắt đầu từ những việc có thể kiểm tra được. Ai được tiếp cận dữ liệu, ai được đứng tên bài báo và đóng góp của mỗi người được kể lại ra sao trong những năm sau đó?
+
+Muốn hiểu ảnh hưởng của Franklin đối với những người từng làm việc cùng bà, có thể nhìn sang một hướng nghiên cứu khác ngoài ADN. Đó là những công trình về cấu trúc của virus.
+
+Tại Birkbeck, Aaron Klug cộng tác với Rosalind Franklin trong nghiên cứu virus khảm thuốc lá. Trong phần tự thuật đăng trên trang Nobel, Klug kể rằng sau khi Franklin qua đời năm 1958, ông cùng John Finch và Kenneth Holmes tiếp tục công việc này.
+
+Nobel Hóa học năm 1982 ghi nhận Klug vì đã phát triển phương pháp hiển vi điện tử tinh thể học và làm sáng tỏ cấu trúc của các phức hợp axit nucleic với protein có ý nghĩa sinh học. Những công trình chung với Franklin là một phần trong hành trình nghiên cứu ấy. Lời tuyên dương không cho biết hội đồng sẽ quyết định thế nào nếu bà còn sống.
+
+Bi kịch của Rosalind Franklin không phải là một ngoại lệ hiếm hoi, mà nó là bề nổi của một tảng băng chìm mang tên hiệu ứng Matilda – một thuật ngữ dùng để chỉ sự thiên vị có tính hệ thống, nơi mà những thành tựu khoa học xuất sắc của các nhà nghiên cứu nữ thường bị phớt lờ, hạ thấp hoặc bị gán cho các nam đồng nghiệp làm việc cùng họ.
+
+Muốn tìm bằng chứng về thành kiến giới, cần xem cả cách phân chia công việc, quyền tiếp cận dữ liệu và cách nhắc đến đồng nghiệp trong các công bố. Danh sách người nhận giải chỉ cho ta thấy phần cuối của quá trình ấy.
+
+### Những quy định hành chính kìm hãm sự công nhận tập thể trong nghiên cứu hiện đại
+
+Sự vắng mặt của Rosalind Franklin và nhiều nhà khoa học xuất chúng khác trong biên niên sử Nobel không chỉ xuất phát từ các định kiến xã hội, mà còn được hợp pháp hóa một cách lạnh lùng bởi chính những bộ luật hành chính nội bộ của tổ chức này. Yếu tố cản trở lớn nhất nằm ở việc quy định của Quỹ Nobel chỉ cho phép tối đa ba người chia sẻ một giải Nobel duy nhất trong cùng một hạng mục.
+
+Sự giới hạn con số ba người này có thể phù hợp với bối cảnh khoa học của cuối thế kỷ XIX, khi các phát minh thường được thực hiện bởi những cá nhân đơn độc hoặc các nhóm rất nhỏ làm việc trong các phòng thí nghiệm thô sơ.
+
+Tuy nhiên, quy tắc cứng nhắc này bị giới chuyên môn trên toàn cầu chỉ trích và cho là một điều luật vô cùng lỗi thời khi đặt trong bối cảnh và quy mô của các chương trình nghiên cứu khoa học hiện đại. Khoa học ngày nay là sự giao thoa của các siêu dự án quốc tế, nơi việc khám phá ra một hạt hạ nguyên tử hay lập bản đồ gen người đòi hỏi sự cộng tác của hàng trăm, thậm chí hàng ngàn nhà khoa học.
+
+Việc ép buộc chia nhỏ công trạng của một mạng lưới khổng lồ để trao cho ba cá nhân đứng đầu không chỉ tạo ra sự bất công sâu sắc đối với các nhà nghiên cứu thực địa, mà còn bóp méo hoàn toàn bản chất tập thể và sự liên kết của tiến trình sản xuất tri thức hiện đại.
+
+Từ năm 1974, quy chế không cho phép trao giải sau khi một người đã mất, trừ trường hợp người ấy qua đời sau khi giải được công bố. Trước đó từng có ngoại lệ. Không thể lấy quy định năm 1974 làm lời giải thích duy nhất cho một quyết định năm 1962.
+
+Giả sử giải có thể chia cho nhiều người hơn, ta vẫn chưa biết hội đồng sẽ cân nhắc những đóng góp nào. Điều có thể làm hôm nay là ghi rõ nguồn của dữ liệu mỗi khi kể lại câu chuyện phát hiện.
+
+Lẽ ra, những phát kiến làm thay đổi quỹ đạo phát triển của nhân loại phải được vinh danh bất kể người tạo ra nó còn hít thở hay không, bởi chân lý khoa học mang tính vĩnh cửu và vượt qua giới hạn của sinh tử.
+
+Sự kết hợp giữa giới hạn số lượng và quy định về sinh tử đã tạo ra một chiếc áo khoác chật hẹp, bóp nghẹt khả năng phản ánh đúng đắn sự thật lịch sử của Giải Nobel. Khi cấu trúc của một giải thưởng không chịu tiến hóa để thích ứng với sự thay đổi của phương thức nghiên cứu khoa học, nó sẽ tự biến mình thành một hệ thống bảo vệ quyền lợi của một thiểu số tinh hoa thay vì là biểu tượng vinh danh sự tiến bộ của toàn nhân loại.
+
+Để Giải Nobel tiếp tục giữ được ngọn lửa thiêng liêng mà Alfred Nobel đã thắp lên, các tổ chức viện hàn lâm buộc phải có những cuộc cải tổ mạnh mẽ, dỡ bỏ các rào cản hành chính để tôn vinh khoa học như một mạng lưới trí tuệ tập thể, nơi mỗi một cá nhân – dù là nam hay nữ, dù còn sống hay đã hòa mình vào cát bụi – đều nhận được sự ghi nhận công bằng cho từng giọt mồ hôi họ đã đổ xuống vì chân lý.
+
+image: https://nhavan.org/anh/van/nobel-toi-te-05.jpg
+
+## Enrico Fermi và cách hiểu kết quả thí nghiệm
+
+Trong quá trình phát triển không ngừng của các ngành khoa học tự nhiên, đôi khi, vấn đề cốt lõi dẫn đến một phát hiện khoa học bị đánh giá là sai lầm không nằm ở chỗ toàn bộ quy trình thực nghiệm của nó là hoàn toàn sai, mà nguyên nhân sâu xa là do những bằng chứng thu thập được hoàn toàn không đủ để hỗ trợ một cách logic cho kết luận cuối cùng được đưa ra.
+
+Lịch sử vật lý học hiện đại đã ghi nhận một minh chứng vô cùng kinh điển cho hiện tượng ngộ nhận dữ liệu này, và đó chính là trường hợp của giải Nobel Vật Lý năm 1938 được trao cho nhà vật lý học thiên tài người Ý Enrico Fermi (1901 – 1954).
+
+Bục vinh quang tại Stockholm năm đó đã xướng tên ông một cách vô cùng trang trọng _vì những minh chứng về sự tồn tại của các nguyên tố phóng xạ mới được tạo ra bởi sự bức xạ neutron, và cho việc khám phá các phản ứng hạt nhân liên quan do neutron chậm gây ra._ Vào thời điểm bấy giờ, công trình của Fermi được xem là một bước tiến vĩ đại nhằm mở rộng ranh giới của bảng tuần hoàn hóa học, đưa nhân loại tiến vào kỷ nguyên của các nguyên tố siêu nặng.
+
+Tuy nhiên, sự vinh danh này lại vô tình che khuất đi một sự thật vật lý khổng lồ đang diễn ra ngay dưới mũi các nhà nghiên cứu.
+
+Sự kiện Ủy ban Nobel trao giải cho Fermi dựa trên một kết luận diễn giải sai lệch không chỉ phản ánh những giới hạn về mặt nhận thức của thời đại, mà còn đặt ra những câu hỏi triết học sâu sắc về bản chất của quá trình thẩm định khoa học, nơi mà các khuôn mẫu tư duy định sẵn có thể dễ dàng đánh lừa cả những bộ óc vĩ đại nhất.
+
+### Thí nghiệm bắn phá nguyên tử và ảo ảnh về các nguyên tố siêu uranium
+
+Vào những năm đầu của thập niên 1930, khi cấu trúc của hạt nhân nguyên tử mới bắt đầu được nhân loại hé mở thông qua các mô hình lý thuyết, vật lý học hạt nhân đã trở thành một mặt trận nghiên cứu đầy sôi động và cạnh tranh khốc liệt nhất trên toàn cầu. Trong bối cảnh đó, Enrico Fermi đã thiết kế và thực hiện thành công một thí nghiệm mang tính bước ngoặt vào năm 1934, một nỗ lực thực nghiệm dường như đã chứng minh được một cách vô cùng thuyết phục rằng các nguyên tố hóa học siêu nặng chưa từng được biết đến trong tự nhiên hoàn toàn có thể được tạo ra nhân tạo bằng cách bắn phá các nguyên tử uranium bằng chùm hạt neutron.
+
+Dựa trên nguyên lý hấp thụ hạt, Fermi và nhóm nghiên cứu của ông tin rằng khi hạt nhân uranium – nguyên tố nặng nhất được biết đến lúc bấy giờ với số nguyên tử 92 – nuốt một hạt neutron, nó sẽ trở nên không ổn định và trải qua quá trình phân rã beta, từ đó tăng số lượng proton và biến đổi thành một nguyên tố hoàn toàn mới mang số nguyên tử lớn hơn.
+
+Các chỉ số bức xạ thu được từ máy dò sau các cuộc bắn phá đã cung cấp một tập hợp các tín hiệu hoàn toàn khác biệt so với tính chất của uranium ban đầu, khiến toàn bộ nhóm nghiên cứu rơi vào một trạng thái hưng phấn tột độ vì tin rằng họ đã thực sự chạm tay vào một vùng đất mới của bảng tuần hoàn các nguyên tố hóa học.
+
+Dựa trên niềm tin vững chắc vào các kết quả đo lường và những diễn giải lý thuyết dường như không có kẽ hở của mình, Fermi đã đi đến quyết định định danh cho những đứa con tinh thần học thuật này. Các nguyên tố mới đầy tự hào này đã được nhóm nghiên cứu đặt tên lần lượt là _ausonium_ và _hesperium,_ tương ứng với các vị trí mới mang số nguyên tử lần lượt là 93 và 94 trên bảng hệ thống tuần hoàn.
+
+Sự kiện công bố sự tồn tại của hai nguyên tố siêu uranium này đã gây ra một cơn địa chấn thực sự trong cộng đồng khoa học quốc tế.
+
+Các nhà hóa học và vật lý học hàng đầu châu Âu thời bấy giờ, do bị chi phối bởi các mô hình hạt nhân truyền thống luôn cho rằng việc bắn phá nguyên tử chỉ có thể làm thay đổi khối lượng hạt nhân đi một vài đơn vị nhỏ, đã dễ dàng chấp nhận và tán dương các kết luận của Fermi mà không mảy may nghi ngờ về một khả năng biến đổi vật lý vĩ mô hơn.
+
+image: https://nhavan.org/anh/van/nobel-toi-te-02.jpg
+
+Tên gọi được đề xuất cho các nguyên tố mới phản ánh cách nhóm Fermi giải thích kết quả khi ấy. Lời tuyên dương Nobel Vật lý năm 1938 còn ghi nhận một phát hiện khác của Fermi về các phản ứng hạt nhân do neutron chậm gây ra.
+
+Ở đây có hai câu hỏi khác nhau. Sau khi chiếu neutron, mẫu vật có biểu hiện phóng xạ mới hay không? Nếu có, những chất nào đã tạo ra tín hiệu ấy? Trả lời được câu đầu vẫn chưa đủ để kết luận rằng nhóm nghiên cứu đã tìm ra nguyên tố nặng hơn urani.
+
+Sự phức tạp của các phản ứng hóa phóng xạ đã tạo ra một bức màn sương mù dữ liệu, nơi các sản phẩm phân rã đan xen vào nhau khiến cho các kỹ thuật phân tích hóa học phân tách thời bấy giờ không đủ sức để nhận diện chính xác từng đồng vị.
+
+Chính sự thiếu hụt về mặt công nghệ đo lường kết hợp với sự bảo thủ trong tư duy vật lý hạt nhân đã giam cầm trí tuệ của Fermi trong một kết luận sai lầm, biến một trong những thí nghiệm quan trọng nhất của thế kỷ XX thành một câu chuyện ngụ ngôn sâu sắc về sự nguy hiểm của việc đồng nhất các tín hiệu đo lường với các suy luận lý thuyết chủ quan.
+
+### Quá trình phân hạch hạt nhân và sự thật bị che khuất
+
+Sự thật về thí nghiệm bắn phá uranium của Fermi mang một tầm vóc vĩ đại và khủng khiếp hơn rất nhiều so với những gì ông và Ủy ban Nobel có thể mường tượng ra vào năm 1938. Dưới ánh sáng của các phương pháp phân tích hóa phóng xạ hiện đại được hoàn thiện vài năm sau đó, lịch sử vật lý đã chứng minh một thực tế hoàn toàn trái ngược: Ông không hề phát hiện ra bất kỳ một nguyên tố mới nào mang tính chất siêu uranium trong các mẫu vật năm 1934 đó.
+
+Thay vì bổ sung thêm các proton để tạo ra các nguyên tố lớn hơn như dự đoán lý thuyết, động năng và sự tương tác của hạt neutron chậm đã phá vỡ hoàn toàn cấu trúc liên kết của hạt nhân.
+
+Nhìn lại từ khi đã biết đến phân hạch, ta có thể xét thêm khả năng một số sản phẩm quan sát được là những hạt nhân nhẹ hơn urani. Tuy nhiên, việc một hiện tượng xảy ra trong thí nghiệm và việc người làm thí nghiệm nhận ra nó là hai mốc khác nhau.
+
+Điều mang tính bi kịch học thuật sâu sắc nhất ở đây là việc bản thân Enrico Fermi, người trực tiếp kiến tạo ra phản ứng vĩ đại này, lại hoàn toàn không hề hay biết gì về sự tồn tại của quá trình phân hạch đang diễn ra ngay trong phòng thí nghiệm của mình.
+
+Bức màn bí mật về bản chất của _các nguyên tố_ mà ông luôn tự hào nghĩ rằng mình đã phát hiện ra cuối cùng cũng bị vén lên, để lộ ra một sự thật giải ảo phũ phàng: Chúng thực chất chỉ là một hỗn hợp của đồng vị barium mang tính phóng xạ cao và các nguyên tố nhẹ hơn đã được biết đến từ lâu trong bảng tuần hoàn.
+
+Do không có bất kỳ một khái niệm nào về khả năng một hạt nhân nguyên tử có thể bị xẻ đôi, Fermi đã hoàn toàn phớt lờ việc tìm kiếm các nguyên tố nhẹ trong sản phẩm phản ứng, dẫn đến việc ông phân tích sai hoàn toàn các kết tủa hóa học.
+
+Về mặt lịch sử khoa học, các nguyên tố siêu uranium thực sự có số nguyên tử 93 và 94, vốn dĩ sau này được định danh chính thức là neptunium và plutonium, chỉ được khám phá một cách chính xác vào thời kỳ sau này bởi các nhà khoa học làm việc tại Hoa Kỳ bằng các máy gia tốc hạt vô cùng hiện đại. Sự nhầm lẫn của Fermi đã chỉ ra một sự thật rằng, trong nghiên cứu vi mô, khi các công cụ nhận thức của con người chưa được trang bị đầy đủ các khái niệm vật lý mới, chúng ta hoàn toàn có khả năng nhìn chằm chằm vào một hiện tượng vĩ đại nhưng lại diễn giải nó thành một sự kiện tầm thường khác phù hợp với hiểu biết hạn hẹp của mình.
+
+Năm 1934, nhà hóa học Ida Noddack đã nêu khả năng một hạt nhân nặng có thể vỡ thành nhiều mảnh lớn. Đề xuất ấy đặt ra một hướng giải thích khác cho những kết quả của nhóm Fermi.
+
+Nêu khả năng hạt nhân bị chia tách là một bước. Để thuyết phục giới nghiên cứu, còn cần xác định được sản phẩm của phản ứng và giải thích vì sao chúng hình thành.
+
+Cuối năm 1938, tại Berlin, Otto Hahn và Fritz Strassmann tìm thấy bari trong các sản phẩm thu được khi chiếu neutron vào urani. Lise Meitner và Otto Robert Frisch giải thích kết quả ấy bằng sự phân chia hạt nhân. Phân biệt hai bước này giúp ta thấy rõ đóng góp của cả bốn người.
+
+### Sự đóng góp vĩ đại sau giải thưởng và tính phức tạp của tiến trình khoa học
+
+Điều cần xem xét lại là cách nhận diện một số sản phẩm của thí nghiệm. Việc giải thích sai bản chất của chúng không làm mất giá trị của mọi dữ liệu thực nghiệm mà nhóm Fermi đã thu được, đặc biệt là những quan sát về neutron chậm.
+
+Khi chuyển đến sinh sống và làm việc tại Hợp chủng quốc Hoa Kỳ để chạy trốn khỏi chủ nghĩa phát xít, Fermi đã tiếp tục vươn lên trở thành một trong những nhà vật lý thực nghiệm xuất chúng nhất thế kỷ XX.
+
+Bằng bộ óc thiên tài và kỹ năng thực hành vô song, ông đã trực tiếp đứng ra thiết kế và giám sát sự vận hành của lò phản ứng hạt nhân nhân tạo đầu tiên trên thế giới, đồng thời kiến tạo thành công phản ứng dây chuyền hạt nhân tự duy trì đầu tiên tại khu vực thuộc khuôn viên Đại học Chicago. Những thành tựu kỹ thuật vô tiền khoáng hậu này được thực hiện trong khuôn khổ của Dự án Manhattan tuyệt mật, đóng vai trò bản lề quyết định trong việc hiện thực hóa khả năng làm chủ năng lượng nguyên tử của loài người, mở ra một kỷ nguyên mới với cả những tiềm năng năng lượng vô tận lẫn những hiểm họa hủy diệt mang tính toàn cầu.
+
+Bên cạnh những công trình mang tính ứng dụng thực tiễn khổng lồ trong vật lý hạt nhân, tầm vóc trí tuệ của Enrico Fermi còn vượt xa giới hạn của các phòng thí nghiệm phóng xạ để vươn tới những vấn đề triết học và vũ trụ học sâu sắc. Ông cũng chính là người đã đưa ra nghịch lý nổi tiếng trong giới thiên văn học mang tên ông – Nghịch lý Fermi, một câu hỏi sắc bén về sự vắng mặt của các bằng chứng về sự sống ngoài Trái Đất bất chấp những tính toán xác suất khổng lồ về số lượng các nền văn minh có thể tồn tại trong vũ trụ bao la.
+
+Sự đa tài và khả năng tư duy bao quát này đã củng cố vững chắc vị thế của ông như một trong những bộ óc thông tuệ nhất trong lịch sử khoa học.
+
+Khi lần theo lịch sử phát hiện phân hạch, cần phân biệt hai giải thưởng cùng năm. Otto Hahn nhận Nobel Hóa học năm 1944 vì phát hiện sự phân hạch của các hạt nhân nặng. Nobel Vật lý năm ấy thuộc về Isidor Isaac Rabi.
+
+Trường hợp của Enrico Fermi là một lời nhắc nhở sinh động về tính chất phức tạp, phi tuyến tính và đầy rẫy những nghịch lý của tiến trình khám phá khoa học. Khoa học không bao giờ là một con đường thẳng tắp dẫn từ sự thiếu hiểu biết đến chân lý tuyệt đối, mà nó là một hành trình quanh co, nơi các nhà nghiên cứu phải liên tục dò dẫm trong bóng tối, đưa ra các giả thuyết, mắc phải vô số những sai lầm ngớ ngẩn, để rồi từ chính những đống đổ nát của các lý thuyết cũ, một sự thật vĩ đại hơn mới có cơ hội được bộc lộ.
+
+Việc Fermi nhầm lẫn hiện tượng phân hạch với việc tạo ra nguyên tố siêu uranium không phải là sự kém cỏi, mà là một ví dụ điển hình cho thấy trí tuệ con người luôn phải nỗ lực gò ép những hiện tượng thiên nhiên kỳ vĩ vào trong những khuôn khổ khái niệm chật hẹp mà chúng ta đang sở hữu. Tuy Ủy ban Nobel đã có một quyết định phán xét vội vã dẫn đến một giải thưởng bị mang tiếng tồi tệ, nhưng lịch sử khoa học vẫn luôn công bằng: Nó đánh giá một vĩ nhân không phải qua những sai số nhất thời trong báo cáo thực nghiệm, mà qua khả năng của họ trong việc không ngừng tự vượt qua chính mình để mở ra những kỷ nguyên nhận thức hoàn toàn mới mẻ cho toàn nhân loại.
+
+## Egas Moniz và cái giá của một phương pháp điều trị
+
+Mục tiêu tối thượng của nền y học, kể từ lời thề Hippocrates thiêng liêng từ thời Cổ đại, luôn luôn là chữa lành nỗi đau thể xác, xoa dịu tinh thần và tuyệt đối không bao giờ được phép gây ra những tổn hại cho người bệnh. Tuy nhiên, khi đối mặt với những căn bệnh tâm thần bí ẩn và dai dẳng vốn luôn vượt ngoài tầm hiểu biết của khoa học thần kinh sơ khai, ranh giới giữa việc điều trị tận gốc và việc trấn áp bạo lực đối với các triệu chứng đôi khi lại bị xóa nhòa một cách đáng sợ.
+
+Lịch sử y khoa thế giới từng chứng kiến một giai đoạn đen tối tột cùng, nơi những sự can thiệp ngoại khoa xâm lấn tàn bạo nhất lại được xã hội tung hô như những phép màu y học hiện đại, và đỉnh cao của sự sai lầm mang tính cấu trúc này chính là việc Ủy ban Nobel vinh danh một phương pháp phẫu thuật đã hủy hoại hoàn toàn nhân tính của hàng vạn con người.
+
+Nobel Y Sinh năm 1949 được chia đều cho hai công trình độc lập. Walter Rudolf Hess được vinh danh vì nghiên cứu vai trò điều phối hoạt động nội tạng của não trung gian. Phần giải dành cho bác sĩ người Bồ Đào Nha António Egas Moniz (1874 – 1955) mới là đối tượng của cuộc tranh luận dưới đây.
+
+Để thấu hiểu nguyên nhân của thảm họa này, chúng ta cần phải giải phẫu lại quá trình ra đời, bành trướng và những hệ lụy phi nhân tính mà phương pháp phẫu thuật não này đã mang lại.
+
+### Khởi nguyên của phương pháp cắt thùy não và sự lạm dụng y khoa
+
+Tiến sĩ António Egas Moniz là một cá nhân sở hữu một trí tuệ sắc bén và một nền tảng học vấn vô cùng uyên bác, ông vốn là một người Bồ Đào Nha tài hoa, người đã tạo ra những dấu ấn nhất định trước khi chuyển hẳn sang lĩnh vực y học nghiên cứu thần kinh sau khi rời bỏ một sự nghiệp đầy biến động trên chính trường.
+
+Với tham vọng mang lại một giải pháp đột phá cho các cơ sở điều trị tâm thần đang rơi vào tình trạng quá tải trầm trọng, Moniz đã đưa ra một giả thuyết vô cùng bạo lực đối với cấu trúc của não bộ con người.
+
+Lời tuyên dương năm 1949 ghi nhận điều mà hội đồng khi ấy đánh giá là giá trị điều trị của phương pháp _leucotomy_ đối với một số tình trạng loạn thần. Cần đọc nhận định đó trong bối cảnh y học lúc bấy giờ, thay vì coi nó là khuyến nghị điều trị hiện nay.
+
+Trong tài liệu về lịch sử tâm thần học, người đọc còn gặp thuật ngữ _lobotomy._ Khi so sánh kết quả được báo cáo, cần xem tác giả đang nói về hình thức can thiệp nào. Những thay đổi nghiêm trọng về nhân cách là một trong các hậu quả được chính trang Nobel nhắc tới khi nhìn lại phương pháp này.
+
+Dưới sự lăng xê mạnh mẽ của giới truyền thông và sự khao khát tìm kiếm một liệu pháp chữa bệnh nhanh chóng từ phía các gia đình có người thân mắc bệnh tâm thần, phương pháp phẫu thuật cắt thùy não này đã từng bước trở nên phổ biến đến mức đáng sợ trên phạm vi toàn cầu. Nó không còn bị giới hạn trong các trường hợp bệnh nhân tâm thần phân liệt bạo lực hay trầm cảm kháng trị cực đoan, mà bắt đầu được chỉ định bừa bãi như một công cụ vạn năng để giải quyết mọi rắc rối về hành vi xã hội.
+
+Các hồ sơ lưu trữ y tế cho thấy những con số lạnh lùng nhưng đầy tính ám ảnh: Đã có khoảng 40.000 người Mỹ đã phải miễn cưỡng hoặc bị ép buộc trải qua ca phẫu thuật tàn phá này, cùng với đó là ít nhất 17.000 người ở Anh cũng chung số phận tương tự. Sự bành trướng của phương pháp này phản ánh một giai đoạn khủng hoảng của ngành tâm thần học, nơi các liệu pháp sốc điện và giam giữ bằng áo khoác thẳng đã trở nên lỗi thời, khiến cho các bác sĩ sẵn sàng đánh đổi sự toàn vẹn của một cơ quan phức tạp nhất vũ trụ là não người để đổi lấy một sự yên bình giả tạo trong các khu bệnh xá.
+
+Bi kịch đạo đức của phương pháp này càng trở nên tồi tệ và không thể tha thứ hơn khi nó được áp dụng một cách vô nhân đạo đối với những đối tượng dễ bị tổn thương nhất trong xã hội. Rất nhiều trường hợp phẫu thuật đã được các bác sĩ thản nhiên thực hiện trên cơ thể của những đứa trẻ em vị thành niên hoặc những cá nhân hoàn toàn không có khả năng nhận thức để có thể tự đưa ra các quyết định y tế cho chính bản thân mình.
+
+Những cái tên như Rosemary Kennedy (1918 – 2005), em gái của cố Tổng thống Mỹ John F. Kennedy, hay Howard Dully – 1948, người bị cắt thùy não khi mới 12 tuổi chỉ vì người mẹ kế không ưa tính cách hiếu động của cậu, đã trở thành những ví dụ điển hình cho sự lạm dụng quyền lực y khoa.
+
+Việc sử dụng dao mổ như một công cụ kỷ luật xã hội nhằm định hình lại hành vi của những cá nhân bị cho là lệch chuẩn đã vi phạm trắng trợn quyền con người, biến các bệnh viện tâm thần thành những lò mổ tâm hồn, nơi quyền tự quyết và tính cá thể bị đập nát dưới danh nghĩa của sự tiến bộ y học.
+
+### Hậu quả tàn khốc đối với nhân tính của người bệnh
+
+Những lời biện minh ban đầu cho việc áp dụng phương pháp cắt thùy não thường dựa trên những cải thiện về mặt hành vi bề nổi của bệnh nhân. Trên thực tế, đối với một số bệnh nhân có các hành vi cực đoan, dù phẫu thuật này dường như đã giảm được phần nào các triệu chứng lo âu, trầm cảm sâu sắc và các biểu hiện loạn thần bạo lực, nhưng cái giá phải trả cho sự bình yên đó là quá đắt đỏ và không thể vãn hồi: Việc can thiệp thô bạo bằng cách cắt đứt các dây thần kinh vào thùy trước của não đã khiến nhiều bệnh nhân vĩnh viễn mất đi cá tính và bản ngã của chính mình.
+
+Thùy trán, vốn được khoa học thần kinh xác định là trung tâm điều phối của các chức năng nhận thức bậc cao, sự thấu cảm, khả năng lập kế hoạch và các cảm xúc tinh tế tạo nên định nghĩa về một con người, đã bị phá hủy cấu trúc một cách không thể phục hồi. Khi những kết nối thần kinh tinh vi này bị cắt đứt bằng những dụng cụ như que chọc nước đá, người bệnh không còn khả năng trải nghiệm sự phức tạp của đời sống nội tâm, biến họ từ những con người bằng xương bằng thịt trở thành những cái bóng vô hồn vật vờ tồn tại qua ngày.
+
+Các báo cáo lâm sàng và những lời kể của thân nhân sau phẫu thuật đã phác họa nên một bức chân dung vô cùng bi thảm về những nạn nhân của phương pháp này. Những người từng không may phải trải qua cuộc phẫu thuật này thường được các bác sĩ và gia đình mô tả là luôn trong trạng thái _đờ đẫn, thờ ơ, thiếu năng động, không sáng tạo, thụ động, không có mục tiêu hoặc động lực._ Sự mất mát về mặt nhân tính này đặt ra một câu hỏi triết học vô cùng gay gắt đối với định nghĩa của sự chữa lành trong y học.
+
+Liệu việc biến một con người đang phải chịu đựng những đau khổ về mặt tâm lý thành một thực thể ngoan ngoãn, dễ quản lý nhưng hoàn toàn trống rỗng về mặt linh hồn có thực sự được coi là một phương pháp trị liệu thành công?
+
+Ca phẫu thuật tàn nhẫn này đã trực tiếp làm cho Rosemary Kennedy, một cô gái trẻ với những rối loạn cảm xúc tuổi dậy thì, vĩnh viễn mất khả năng sống độc lập suốt đời, biến cô trở thành một đứa trẻ trong thân xác người lớn, không thể tự chăm sóc bản thân và phải sống nốt phần đời còn lại trong một cơ sở chăm sóc biệt lập.
+
+Bi kịch của phẫu thuật cắt thùy não không chỉ nằm ở kỹ thuật ngoại khoa, mà nó là minh chứng cho một sai lầm chết người trong tư duy y học: Xu hướng quy giản hóa các vấn đề tinh thần phức tạp của con người thành những cấu trúc cơ học đơn thuần của não bộ. Việc tin rằng có thể loại bỏ nỗi buồn, sự lo âu hay những sang chấn tâm lý chỉ bằng cách cắt đứt một vài sợi dây thần kinh là một biểu hiện của sự kiêu ngạo khoa học tột độ, thiếu vắng hoàn toàn sự đồng cảm nhân văn.
+
+Hậu quả tàn khốc mà nó để lại không chỉ là sự tổn thương thể xác của hàng vạn cá nhân, mà còn là một vết sẹo tâm lý khổng lồ đối với toàn bộ hệ thống y tế phương Tây, buộc các bác sĩ hiện đại phải luôn đặt các quy tắc y đức và quyền nhân thân lên hàng đầu trước khi tiến hành bất kỳ một thử nghiệm xâm lấn nào lên hệ thần kinh trung ương.
+
+### Sự phán xét của lịch sử và sự lấp liếm của hệ thống giải thưởng
+
+Khi ánh sáng của nền tảng y học thực chứng và sự ra đời của ngành hóa dược học thần kinh bắt đầu phát triển mạnh mẽ, kỷ nguyên tàn bạo của phẫu thuật cắt thùy não cũng dần đi đến hồi kết. Các phương pháp điều trị thay thế mang tính nhân đạo và hiệu quả hơn rất nhiều, thường ở dạng dược phẩm như sự xuất hiện của loại thuốc chống loạn thần đầu tiên Chlorpromazine, đã xuất hiện và nhanh chóng thay đổi cục diện vào đầu những năm của thập niên 1950.
+
+Đứng trước những báo cáo ngày càng tăng về hậu quả tàn phá nhận thức của phương pháp ngoại khoa này, Liên Xô đã trở thành quốc gia tiên phong khi quyết định ban hành lệnh cấm thực hiện phẫu thuật này trên toàn lãnh thổ ngay trong cùng thập kỷ đó do những lo ngại vô cùng sâu sắc về các vi phạm đạo đức y tế.
+
+Làn sóng tẩy chay các can thiệp thô bạo vào não bộ tiếp tục lan rộng trên toàn cầu, và đến những năm 1970, hầu hết các quốc gia có nền y tế tiên tiến đã chính thức cấm hoàn toàn phương pháp này, dù cho có một sự thật đáng buồn là nó vẫn tiếp tục được thực hiện lác đác ở Pháp kéo dài cho đến tận thập niên 1980.
+
+Dù thực tế là đã có rất nhiều các lo ngại sâu sắc và sự phản đối kịch liệt từ giới khoa học và các nhà đạo đức học về phương pháp này ngay từ khi nó mới ra đời, nhưng giờ đây, dưới lăng kính của văn minh hiện đại, nó đã chính thức bị lịch sử y khoa phán xét và được coi là một di tích man rợ của quá khứ, một sai lầm không được phép lặp lại.
+
+image: https://nhavan.org/anh/van/nobel-toi-te-03.jpg
+
+Sự sụp đổ hoàn toàn về mặt chuyên môn và đạo đức của phương pháp cắt thùy não đã biến quyết định trao giải Nobel năm 1949 cho Egas Moniz trở thành một chủ đề bị chế giễu và lên án mạnh mẽ nhất trong cộng đồng học thuật. Để thể hiện sự phẫn nộ của giới chuyên môn đối với vết nhơ này, nhà nghiên cứu lỗi lạc và cũng là một Nobel Laureate trong lĩnh vực Sinh lý học hoặc Y học là Tiến sĩ Torsten Wiesel (1924) đã không ngần ngại gọi quyết định vinh danh giải thưởng dành cho bác sĩ Moniz là một _sai lầm đáng kinh ngạc trong phán xét._ Sự phán xét sai lầm này không đơn thuần chỉ là việc chọn sai người, mà nó còn vô hình trung sử dụng uy tín khổng lồ của Ủy ban Nobel để bảo chứng và cổ xúy cho một phong trào y khoa tàn bạo, góp phần trực tiếp vào việc đẩy hàng vạn bệnh nhân vô tội lên bàn mổ và phá hủy cuộc đời họ.
+
+Trách nhiệm của các viện hàn lâm trong việc định hướng các tiêu chuẩn y tế toàn cầu chưa bao giờ bị đặt trước một thách thức và sự chất vấn nặng nề đến như vậy.
+
+Theo phần giải đáp của tổ chức Nobel, một giải đã trao không thể bị thu hồi. Quy định này áp dụng chung, không phải một quyết định riêng nhằm bảo vệ Moniz. Việc tên ông vẫn có trong hồ sơ năm 1949 không đồng nghĩa với sự xác nhận giá trị y khoa của phương pháp ấy hiện nay.
+
+Trên trang Nobel có một bài viết của bác sĩ Bengt Jansson công bố ngày 29 tháng 10 năm 1998. Tác giả nhìn lại các lựa chọn điều trị có vào thời Moniz. Khi đọc lập luận của Jansson, ta cũng cần đặt câu hỏi về cái giá mà người bệnh phải trả khi nhân cách và khả năng sống độc lập của họ thay đổi sau can thiệp.
+
+Việc cố chấp từ chối tẩy bỏ một danh hiệu gắn liền với tội ác y khoa không chỉ cho thấy sự thiếu sót nghiêm trọng trong cơ chế tự kiểm điểm của tổ chức, mà còn gửi đi một thông điệp vô cảm đối với nỗi đau của hàng vạn nạn nhân và gia đình họ. Lịch sử đã phán xét phương pháp cắt thùy não, nhưng bản án cuối cùng dành cho tính liêm chính của hệ thống giải thưởng Nobel trong trường hợp này vẫn sẽ luôn là một câu hỏi nhức nhối còn bỏ ngỏ.
+
+## Bob Dylan và ranh giới của văn học
+
+Nếu như sự tranh cãi trong các giải thưởng thuộc lĩnh vực khoa học tự nhiên như Vật lý hay Y Sinh học thường xuất phát từ những sai số trong diễn giải dữ liệu thực nghiệm hoặc những vi phạm về đạo đức y khoa, thì đối với hạng mục Văn Học, tính chủ quan trong thẩm định nghệ thuật mới là nguồn cơn của những cơn bão dư luận lớn nhất.
+
+Suốt hơn một thế kỷ tồn tại, Giải Nobel Văn Học luôn tự định vị mình là người gác đền của những giá trị văn chương hàn lâm tối cao, vinh danh những nhà tiểu thuyết vĩ đại, những nhà thơ lỗi lạc và những nhà soạn kịch có khả năng đào sâu vào bản thể con người thông qua ngôn từ viết. Tuy nhiên, định nghĩa về văn chương chưa bao giờ là một khái niệm tĩnh tại.
+
+Sự kiện Viện Hàn lâm Thụy Điển quyết định xướng tên huyền thoại âm nhạc Bob Dylan (1941) cho giải Nobel Văn Học năm 2016 đã tạo ra một cơn chấn động thực sự, xé toạc mọi quy chuẩn truyền thống và tạo ra một cuộc phân cực sâu sắc chưa từng có trong lịch sử giới phê bình toàn cầu. Bằng việc đặt những lời bài hát đại chúng lên cùng một bệ phóng với những áng thi ca bất hủ, Ủy ban Nobel đã không chỉ đơn thuần trao một giải thưởng, mà họ đã thực hiện một cuộc tái định nghĩa đầy táo bạo về biên giới của nghệ thuật ngôn từ, đồng thời khơi mào cho một cuộc tranh luận bất tận về bản chất của văn chương trong kỷ nguyên hiện đại.
+
+### Quyết định lịch sử và sự tái định nghĩa các biểu hiện thi ca
+
+Viện Hàn lâm Thụy Điển trao Nobel Văn học năm 2016 cho Bob Dylan vì ông đã tạo ra những cách biểu đạt thi ca mới trong truyền thống ca khúc Mỹ. Cách diễn đạt ấy đặt trọng tâm vào khả năng sáng tạo bằng ngôn từ của người viết ca khúc.
+
+Mặc dù lịch sử giải thưởng đã chứng kiến việc nhiều nhà thơ xuất chúng đã từng đoạt giải trước đây, nhưng việc đem lời bài hát của Dylan ra so sánh lại là một vấn đề hoàn toàn khác; chúng thường được giới phê bình văn học truyền thống coi là nằm ở một đẳng cấp khác biệt so với những áng thơ ca hàn lâm mang tính kinh viện của các vĩ nhân như Rabindranath Tagore (1861 – 1941), Pablo Neruda (1904 – 1973) hoặc T. S. Eliot (1888 – 1965).
+
+Quyết định xé rào này táo bạo đến mức tờ báo uy tín hàng đầu _The New York Times_ ngay lập tức đã gọi quyết định này là _một sự lựa chọn táo bạo,_ đánh dấu một sự kiện vô tiền khoáng hậu vì trong suốt lịch sử hàng trăm năm của giải thưởng, trước đây chưa từng có bất kỳ một nhạc sĩ nào giành được giải thưởng dành riêng cho văn chương này.
+
+Tuy nhiên, nếu lùi lại một bước để nhìn nhận thông qua lăng kính của lịch sử văn hóa nhân loại, quyết định của Ủy ban Nobel thực chất lại là một sự quay trở về với cội nguồn nguyên thủy nhất của văn học: Thi ca truyền miệng. Những bản trường ca vĩ đại nhất của nền văn minh Hy Lạp cổ đại như Iliad hay Odyssey của Homer vốn dĩ không được viết ra để đọc thầm trên các trang giấy tĩnh lặng, mà chúng được sáng tác để được cất lên thành lời hát, hòa quyện cùng âm thanh của các nhạc cụ truyền thống.
+
+Lời bài hát của Bob Dylan, với cấu trúc phức tạp, sự chơi chữ điêu luyện, những ẩn dụ sâu sắc về các vấn đề chính trị, xã hội, chống chiến tranh và những trăn trở hiện sinh của con người trong thế kỷ XX, đã thực hiện thành công sứ mệnh truyền tải thông điệp thời đại không kém bất kỳ một cuốn tiểu thuyết kinh điển nào.
+
+Bằng việc vinh danh Dylan, Ủy ban Nobel đã dũng cảm tháo bỏ chiếc gông cùm của chủ nghĩa văn bản – textualism – đã thống trị giới hàn lâm suốt nhiều thế kỷ, khẳng định rằng sức mạnh của ngôn từ không bị giới hạn bởi phương tiện truyền tải, và rằng một giọng hát khàn đục đi kèm với tiếng đàn guitar hoàn toàn có thể mang theo sức nặng của một chân lý văn chương.
+
+Dù gây ra vô vàn tranh cãi, nhưng những người ủng hộ quyết định này đã đưa ra những luận điểm bảo vệ vô cùng sắc bén và thuyết phục. Trong bài phát biểu nhận giải chính thức của Dylan – dù ông vắng mặt và bài diễn văn này do đại sứ Mỹ tại Thụy Điển trực tiếp đọc thay vì đích thân Dylan tham dự, ông đã thể hiện một sự tri ân vô cùng sâu sắc khi đề cập một cách cặn kẽ đến những tác phẩm văn học kinh điển vĩ đại có ảnh hưởng lớn lao đến tư duy và quá trình sáng tác của ông.
+
+Việc một nhạc sĩ khẳng định cội nguồn văn chương trong các tác phẩm âm nhạc của mình đã chứng minh cho sự giao thoa không thể tách rời giữa các loại hình nghệ thuật.
+
+Hơn thế nữa, rất nhiều nhà văn tên tuổi trên thế giới, bao gồm cả tiểu thuyết gia nổi tiếng Salman Rushdie – 1947, đã công khai lên tiếng bảo vệ mạnh mẽ cho việc chọn Dylan, lập luận rằng ranh giới giữa một bài hát xuất sắc và một bài thơ hay thực chất chỉ là một ranh giới nhân tạo do con người tự huyễn hoặc mà thôi.
+
+### Những làn sóng phản biện và sự đứt gãy trong truyền thống văn chương
+
+Với những người phản đối, việc chọn một nhạc sĩ đặt ra câu hỏi về vị trí của tiểu thuyết trong đời sống văn chương. Họ có thể muốn thấy một nhà văn như Philip Roth được vinh danh. Tuy nhiên, sở thích của độc giả không cho biết những ai đã được cân nhắc trong vòng bỏ phiếu cuối cùng.
+
+Đối với những người dành hàng chục năm trời miệt mài gọt giũa từng câu chữ trên trang giấy trắng, việc giải thưởng cao quý nhất của lĩnh vực họ theo đuổi lại được trao cho một nghệ sĩ thu âm – người vốn dĩ đã sở hữu vô số các giải thưởng âm nhạc như Grammy hay Oscar – được xem là một sự bất công sâu sắc, một sự coi thường đối với sự hy sinh thầm lặng của nghề văn.
+
+Sự bất mãn này không chỉ dừng lại ở những lời phàn nàn tế nhị, mà nó còn bùng nổ thành những lời chỉ trích công khai mang đầy tính mỉa mai và giận dữ. Nhà văn đương đại nổi tiếng người Scotland là Irvine Welsh (1958) đã không ngần ngại thể hiện thái độ phê phán một cách cực kỳ mạnh mẽ đối với giải thưởng này, ông thẳng thừng cho rằng: _Tôi là một fan của Dylan, nhưng đây là một giải thưởng hoài niệm được vớt ra từ những ký ức mục nát của các hippie già nua._ Lời bình luận sắc lẹm của Welsh đã đánh trúng vào một điểm yếu tâm lý của hội đồng xét duyệt: Liệu quyết định tôn vinh Dylan có thực sự xuất phát từ một sự đánh giá khách quan về giá trị văn chương thuần túy, hay nó chỉ là hệ quả của một hội chứng hoài cổ từ những vị giám khảo lớn tuổi thuộc thế hệ bùng nổ dân số – baby boomers, những người đang cố gắng dùng quyền lực viện hàn lâm để hợp pháp hóa và tôn vinh những thần tượng văn hóa đại chúng thời thanh xuân của chính mình?
+
+Sự đứt gãy trong truyền thống văn chương này tạo ra một tiền lệ nguy hiểm, khiến cho khái niệm về một nhà văn thực thụ trở nên mơ hồ và dễ bị xâm thực bởi sức ép của văn hóa thương mại.
+
+Trước Dylan, một tác giả Mỹ được trao Nobel Văn học là Toni Morrison năm 1993. Lời tuyên dương khi ấy nhấn mạnh sức tưởng tượng và chất thơ trong tiểu thuyết của bà. Cả hai quyết định đều gợi câu hỏi về chất thơ, dù một người viết tiểu thuyết và người kia viết ca khúc.
+
+Có thể đọc một đoạn tiểu thuyết mà không biết giọng nói của tác giả. Với một ca khúc đã quen tai, liệu người đọc có thể tách lời ca khỏi giọng hát và cách ngắt nhịp mình từng nghe?
+
+Sự kiện này đã buộc cộng đồng học thuật phải đối mặt với một câu hỏi đầy nhức nhối: Phải chăng trong một thế giới mà văn hóa đọc đang dần nhường chỗ cho văn hóa nghe nhìn, giải thưởng Nobel cũng đang tuyệt vọng cố gắng bám víu vào những biểu tượng văn hóa đại chúng để duy trì sự chú ý của công chúng toàn cầu, thay vì kiên định làm bệ phóng cho những tác phẩm văn chương kén độc giả nhưng mang đậm tính triết lý?
+
+### Sự mâu thuẫn nội tại và định hướng của giải thưởng trong tương lai
+
+Quy trình trao Nobel Văn học phân biệt người có quyền đề cử với người quyết định trao giải. Ủy ban Nobel Văn học xem xét các đề cử và trình kiến nghị. Viện Hàn lâm Thụy Điển bỏ phiếu chọn người nhận giải. Hồ sơ đề cử được giữ kín trong 50 năm, nên chưa thể dựa vào hồ sơ công khai để dựng lại cuộc bỏ phiếu năm 2016.
+
+Để tìm hiểu quan niệm của Dylan về văn chương, có thể đối chiếu hai văn bản. Đại sứ Mỹ tại Thụy Điển Azita Raji đọc lời phát biểu của ông tại tiệc Nobel ngày 10 tháng 12 năm 2016. Bài diễn từ Nobel của Dylan đề ngày 5 tháng 6 năm 2017. Trong diễn từ, ông kể về những cuốn sách đã để lại dấu ấn trong cách mình viết.
+
+Cuộc tranh luận xoay quanh Bob Dylan không chỉ là câu chuyện của năm 2016, mà nó sẽ còn tiếp tục định hình lại toàn bộ triết lý thẩm định nghệ thuật của giải Nobel trong những thập kỷ sắp tới. Sự kiện này đã chính thức đập vỡ chiếc bình pha lê của sự thuần khiết thể loại. Nếu lời bài hát có thể được coi là thi ca, thì liệu trong tương lai, một kịch bản phim xuất sắc, một cuốn truyện tranh đồ họa – graphic novel – mang tính tư tưởng cao, hay thậm chí là nội dung của một bài diễn thuyết chính trị lay động lòng người có đủ tư cách để tranh giải Nobel Văn Học hay không?
+
+Quyết định mở rộng đường biên giới này vừa mang lại sức sống tươi mới, giúp giải thưởng tiếp cận được với những dòng chảy nghệ thuật đương đại, nhưng đồng thời nó cũng mang theo nguy cơ làm suy loãng đi những giá trị cốt lõi đã làm nên thương hiệu của Nobel. Khi mọi hình thức ngôn từ đều có khả năng trở thành văn học, thì khái niệm văn học sẽ mất đi tính đặc thù và sức nặng của riêng nó.
+
+Tóm lại, việc vinh danh Bob Dylan, dù bị nhiều người coi là một trong những quyết định tồi tệ hay là một bước đi thiên tài, chắc chắn vẫn sẽ mãi mãi là một cột mốc lịch sử không thể xóa nhòa của Giải Nobel. Nó phản ánh một cách chân thực nhất sự lúng túng, mâu thuẫn nhưng cũng đầy dũng cảm của các định chế học thuật trong việc cố gắng bắt nhịp với sự thay đổi chóng mặt của nền văn minh nhân loại.
+
+Thay vì lên án hay mù quáng bảo vệ, chúng ta cần nhìn nhận sự kiện này như một bài học về tính đa nguyên của nghệ thuật: Không một hội đồng nào, dù uy tín đến đâu, có thể độc quyền định nghĩa về cái đẹp; và ngôn từ, dù được in trên giấy hay cất lên qua một chiếc micro, vẫn luôn mang trong mình quyền năng tối thượng để lay động và thay đổi tâm hồn con người.
+
+## Cần xem lại điều gì sau khi giải đã trao?
+
+Lịch sử phát triển của nền khoa học, y học và văn chương nhân loại chưa bao giờ là một cuốn sách chỉ ghi chép toàn những chiến thắng vẻ vang, mà nó luôn được đan xen bởi vô vàn những sai lầm, định kiến và những góc khuất đầy trăn trở. Từ ảo ảnh về các nguyên tố siêu uranium của Enrico Fermi do sự thiếu hụt của các công cụ đo lường và định kiến lý thuyết, cho đến hậu quả phi nhân tính kinh hoàng của phương pháp phẫu thuật cắt thùy não do António Egas Moniz khởi xướng; từ việc tước đoạt đi vinh quang xứng đáng của những nhà khoa học nữ xuất chúng như Rosalind Franklin do những rào cản về phân biệt giới tính và thủ tục hành chính lỗi thời, cho đến cuộc tranh luận bất tận về ranh giới văn học khi vinh danh Bob Dylan; tất cả những sự kiện này đều đóng vai trò như những lăng kính sắc nét nhất phơi bày sự bất toàn của một trong những giải thưởng danh giá nhất hành tinh.
+
+Và như lịch sử đã chứng minh, sự tranh cãi không chỉ dừng lại ở các lĩnh vực chuyên môn hẹp; trên thực tế, có rất nhiều người đoạt giải Nobel Hòa bình đã và đang gây ra những tranh cãi dữ dội về mặt đạo đức và chính trị đến mức hoàn toàn có thể viết riêng một bài báo dài kỳ về chủ đề nhức nhối này.
+
+Bất chấp những sai lầm hiển nhiên và sự bảo thủ khó hiểu của Quỹ Nobel trong việc từ chối thu hồi các giải thưởng tồi tệ, chúng ta không thể phủ nhận hoàn toàn giá trị lịch sử và động lực to lớn mà hệ thống giải thưởng này đã mang lại cho tiến trình phát triển của nhân loại. Tuy nhiên, việc mổ xẻ những thất bại học thuật này là một bài học cảnh tỉnh vô cùng sâu sắc: Nó nhắc nhở chúng ta rằng khoa học không bao giờ được phép miễn nhiễm với sự hoài nghi, y học phải luôn đặt sinh mạng và nhân tính con người lên trên mọi tham vọng đổi mới, và nghệ thuật không thể bị giam cầm trong những định nghĩa cứng nhắc của bất kỳ một hội đồng tinh hoa nào.
+
+Để các giải thưởng hàn lâm tiếp tục duy trì được sự tôn nghiêm và tính chính danh trong kỷ nguyên hiện đại, chúng cần phải trải qua quá trình tự lột xác mạnh mẽ: Dỡ bỏ các quy định lỗi thời, đảm bảo sự công bằng tuyệt đối về giới tính và sắc tộc, đồng thời luôn duy trì một sự khiêm tốn học thuật trước những bí ẩn bao la của vũ trụ.
+
+Đọc lại quyết định trao giải cho Fibiger, ta cần hỏi kết luận nào đã không đứng vững. Đọc về Franklin và Meitner, ta cần lần lại công việc của từng người. Còn với Dylan, bất đồng nằm ngay ở chỗ ta đưa những gì vào phạm vi văn học.
+
+Đọc tiếp:
+
+– [Vì sao Nobel Hòa bình gây tranh cãi?](https://nhavan.vn/bai-viet/tham-hoa-nobel).
+
+– [Sự thật và bằng chứng trong khoa học](https://nhavan.vn/bai-viet/su-that-khoa-hoc).
+
+image: https://nhavan.org/anh/bia/0001-0944.jpg

@@ -8,7 +8,7 @@ Semrush tắt. Dùng brief, tệp được giao, nguồn kiểm chứng công kh
 
 – `skil/seo/skills/nhavan-editorial-voice/SKILL.md`
 
-– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.19.md` (mẫu Astro ở mục 5)
+– `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.28.md` (mẫu Astro ở mục 5)
 
 – `skil/seo/skills/astro-content-guard/SKILL.md`
 
@@ -43,6 +43,14 @@ C3: Chỉ giữ chữ thường có chủ đích trong thơ hoặc sáng tác kh
 
 ## Bảo toàn nội dung khi biên tập bài có sẵn
 
-Mỗi lần biên tập chỉ được giảm tối đa 20% thân bài so với bản sao nguyên byte đầu phiên. Chỉ khi nội dung gốc lan man, lặp lại hoặc sai thông tin khoa học mới được giảm trên 20% đến tối đa 30%. Ghi rõ từng đoạn, lý do và căn cứ trong hồ sơ bài. Không dùng ngoại lệ chung cho cả nhóm. Không chia nhỏ phiên để cắt tiếp, không thay toàn bài bằng bản tóm tắt, không thêm chữ để bù số. Đối chiếu cả bản đầu đợt, giữ mạch lập luận, giọng tác giả, dẫn chứng, trích dẫn, nguồn và chi tiết riêng. Đạt số chữ chưa đủ nếu mất ý. Mức 20% là giới hạn, không phải chỉ tiêu. Ưu tiên sửa tại chỗ, không bù đoạn bị xóa bằng ví dụ mới. Khi chủ biên yêu cầu hoàn nguyên thân bài, giữ nguyên byte phần đầu tệp và lấy đúng bản gần nhất trước khi cắt. Lưu riêng đối chiếu, nguồn và đính chính để áp dụng khi biên tập lại.
+Mốc giảm 20% thân bài so với bản sao nguyên byte đầu phiên là ngưỡng phải giải trình, không phải chỉ tiêu. Trên 20% cần ngoại lệ riêng từng bài. Trên 30% vẫn được chấp nhận nếu có căn cứ chính đáng và chỉ rõ giá trị được bảo toàn. Ghi rõ từng đoạn, lý do và căn cứ trong hồ sơ bài. Không dùng ngoại lệ chung cho cả nhóm. Không chia nhỏ phiên để cắt tiếp, không thay toàn bài bằng bản tóm tắt, không thêm chữ để bù số. Đối chiếu cả bản đầu đợt, giữ mạch lập luận, giọng tác giả, dẫn chứng, trích dẫn, nguồn và chi tiết riêng. Đạt số chữ chưa đủ nếu mất ý. Mức 20% là giới hạn, không phải chỉ tiêu. Ưu tiên sửa tại chỗ, không bù đoạn bị xóa bằng ví dụ mới. Khi chủ biên yêu cầu hoàn nguyên thân bài, giữ nguyên byte phần đầu tệp và lấy đúng bản gần nhất trước khi cắt. Lưu riêng đối chiếu, nguồn và đính chính để áp dụng khi biên tập lại.
 
 Trước khi ghi, chạy `sessions.check_cut` theo quy chuẩn hiện hành. Phiếu từng bài ghi số chữ gốc, số chữ sau sửa, phần giữ lại và `cut_exception` nếu có.
+
+Áp dụng mục Quy tắc hiển thị và biên tập theo cụm của bản hiện hành và mốc công trình trong registry khi biên tập hoặc kiểm tra.
+
+Kiểm điều kiện tách đề mục của bản hiện hành: Không có con độc cấp, dẫn tối thiểu 150 chữ, mốc linh hoạt 450 – 600 chữ cho H2 đến H4, gộp ý thay vì tạo nhãn in nghiêng, chú người và tác phẩm một lần. Giữ yêu cầu cao hơn với pillar học thuật.
+
+Phiếu `cut_exception` ghi `category` là `lan man`, `lặp lại`, `sai thông tin khoa học` hoặc `khác có căn cứ`, kèm `location` và `reason`. Sai thông tin khoa học cần `source`. Trên 30% hoặc dùng nhóm khác phải có thêm `evidence` nêu căn cứ cụ thể và `preserved` chỉ rõ ý giữ ở vị trí nào. Không có căn cứ thì giữ ít nhất 80%. So bản đầu phiên và bản đầu đợt, dùng `baseline_session` để kiểm mốc gốc. Không coi thiếu nguồn là bằng chứng sai.
+
+Áp dụng mục Bảo toàn ý và tự kiểm trước khi giao QA trong quy chuẩn hiện hành. Ghi cả chú thích rời, đối chiếu luận điểm, số liệu, nội dung chấp nhận và phạm vi hồi tố.

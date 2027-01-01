@@ -1,0 +1,3249 @@
+{
+  "session_id": "20270101-185231",
+  "started": "2027-01-01T18:52:31.286984+07:00",
+  "version": "1.3.25",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "tu-dieu-de.md": {
+      "before": "4c4b0520b28d8bd1fd285026a90bfd617c67530ab8819141e8744c8bedf5c6ca",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tứ diệu đế là gì? Khổ, tập, diệt và đạo",
+      "body_review": {
+        "before": 9756,
+        "after": 9826,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/tu-dieu-de.md"
+      ],
+      "after": "e07132870c60d1a34310bf2fd6a4c509a56cc717baa5b97e65efc0af21b1ab6f",
+      "delta": [
+        [
+          33,
+          0,
+          [
+            "Chẳng hạn, biết mình đang khổ vì xa một người thân yêu là một chuyện. Nhìn ra điều mình vẫn đòi hỏi ở một cuộc sum họp đã không còn có thể diễn ra lại là chuyện khác.\r\n",
+            "\r\n",
+            "## Khổ đế và Tập đế khác nhau ở đâu?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Khi kể rằng mình bị đau, người bệnh chưa hề nhận lỗi về cơn đau. Cũng vậy, tìm hiểu nguồn gốc của khổ không phải là tìm một người để quy lỗi.\r\n",
+            "\r\n",
+            "### Bản chất đa chiều của Khổ đế và sự bất toàn của các hiện tượng hữu vi\r\n"
+          ]
+        ],
+        [
+          42,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "bat-chanh-dao.md": {
+      "before": "d50a7b3d9775d68f10ae0c1f1fd3c3baa4e6530dc667983eea23563c31aed001",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Bát chánh đạo gồm những gì?",
+      "body_review": {
+        "before": 12834,
+        "after": 12906,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/bat-chanh-dao.md"
+      ],
+      "after": "961d9f4d3d32b36542be011667f91d54fe5cc1f660f9fa9e162f3a993fa36368",
+      "delta": [
+        [
+          37,
+          0,
+          [
+            "Nếu đã định kể lại một câu chuyện có thật, ta có thể dừng ở hai câu hỏi. Mình đã hiểu đủ chuyện của họ chưa? Và mình mong điều gì sẽ xảy ra giữa họ sau khi nghe câu chuyện này?\r\n",
+            "\r\n",
+            "## Tuệ – Thấy và suy xét\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          41,
+          1,
+          [
+            "Hai người cùng biết một tin, người muốn nhờ bạn giúp, người lại muốn bạn đứng hẳn về phía mình. Chỗ khác nhau đã có trước khi họ mở lời.\r\n",
+            "\r\n",
+            "### Chánh kiến\r\n"
+          ]
+        ],
+        [
+          48,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "tam-phap-an.md": {
+      "before": "2795111e081de7dab32a7a360389dd7485000aa3a836e896e4be007215e0d8d0",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tam pháp ấn và 3 đặc tính của các pháp",
+      "body_review": {
+        "before": 12018,
+        "after": 12112,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/tam-phap-an.md"
+      ],
+      "after": "b35a55985da50085ea025a857de010f6d1fe3547fb8e9b4a8c5f629716d49319",
+      "delta": [
+        [
+          29,
+          0,
+          [
+            "Trong sinh hoạt hằng ngày, có khi ta nhận ra một sự đổi thay rất sớm mà mãi về sau mới thấy nỗi khổ do mình vẫn trông đợi mọi sự như cũ. Còn từ đó đến câu hỏi cái gì thật sự thuộc quyền sai khiến của mình, ta lại phải nhìn thêm một lần nữa.\r\n",
+            "\r\n",
+            "## Vô thường – Những gì có điều kiện đều biến đổi\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Đôi khi chiếc lá vẫn xanh đến tận ngày rụng xuống. Mắt ta chỉ nhận ra sự thay đổi ở một vài thời điểm, trong khi những điều kiện nuôi chiếc lá đã thay đổi từ lâu.\r\n",
+            "\r\n",
+            "### Phân tích từ nguyên học và quy luật sinh diệt liên tục\r\n"
+          ]
+        ],
+        [
+          38,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "ngu-uan.md": {
+      "before": "d5c9702ec6d4c9702d9d8e8fb7f7f64554690064e0a407352cb87cb47efb3d6b",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ngũ uẩn là gì? Sắc, thọ, tưởng, hành và thức",
+      "body_review": {
+        "before": 8184,
+        "after": 8365,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/ngu-uan.md"
+      ],
+      "after": "c680e14fbe779d356397f5837b84535e420938f5e8638a713c1c429a19d55f10",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "Cũng lời phê bình ấy, nếu phát ra từ một người xa lạ, ta có thể bỏ qua rất nhanh. Người nói chưa đổi một chữ, nhưng chỉ cần nhận ra đó là giọng của người mình quý, ta đã nghe khác. Điều gì trong kinh nghiệm vừa rồi thuộc về âm thanh, điều gì gắn với việc nhận ra người nói?\r\n"
+          ]
+        ],
+        [
+          34,
+          0,
+          [
+            "\r\n",
+            "Ngũ uẩn bao gồm năm thành phần cơ bản cấu thành nên cái gọi là _con người:_ Sắc uẩn – rupa, thọ uẩn – vedana, tưởng uẩn – samjna, hành uẩn – samskara, và thức uẩn – vijnana. Sắc uẩn đại diện cho khía cạnh vật chất của con người, bao gồm thân thể và tất cả các hiện tượng vật lý có thể cảm nhận được qua năm giác quan.\r\n"
+          ]
+        ],
+        [
+          189,
+          0,
+          [
+            "Thử nhớ lại một lần nghe bản ghi giọng nói của mình. Từ chiếc loa phát ra một giọng mà bạn nhận là của mình, dù nghe hơi lạ tai. Bạn có thể thích, thấy ngượng hoặc muốn tắt máy. Muốn kể lại cho đủ khoảnh khắc ngắn ấy, ta đã phải nhắc đến cả thân thể, cảm giác, sự nhận biết và ý muốn.\r\n",
+            "\r\n",
+            "### Ngũ uẩn như hệ thống thân – tâm\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          192,
+          2,
+          []
+        ],
+        [
+          231,
+          1,
+          [
+            "Lúc thấy ngượng vì giọng mình, ta có thể muốn xóa ngay bản ghi. Cũng có thể ta phát đi phát lại để tìm một câu mong người khác khen. Nhìn kỹ xem mình đang cố giữ điều gì và gạt điều gì đi là một cách đem việc quan sát vào đời sống.\r\n"
+          ]
+        ],
+        [
+          234,
+          0,
+          [
+            "\r\n",
+            "Tam độc, bao gồm tham – lobha, sân – dosa, và si – moha, được Phật giáo xác định là ba gốc rễ của mọi bất thiện và khổ đau trong cuộc sống. Tham là lòng tham muốn, khao khát sở hữu những gì mình thích và giữ chặt những gì mình đã có. Đây không chỉ là tham muốn về của cải vật chất mà còn bao gồm cả sự tham lam về quyền lực, danh vọng, hay ngay cả những trải nghiệm tinh thần.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "thap-nhi-nhan-duyen.md": {
+      "before": "caa9c9bce4e95d209e4b536aa7ce41baea4161e98f20588ebdf9469b2fffad07",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thập nhị nhân duyên và nguyên lý duyên khởi",
+      "body_review": {
+        "before": 7577,
+        "after": 7597,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/thap-nhi-nhan-duyen.md"
+      ],
+      "after": "0d9f6d7fa31284fcb785f8131dcf521bd45a373aacb4fedef1b29846c342f3b9",
+      "delta": [
+        [
+          85,
+          1,
+          [
+            "Hãy thử lần theo các điều kiện làm cho một kinh nghiệm vừa quen thuộc vừa có thể thay đổi.\r\n"
+          ]
+        ],
+        [
+          88,
+          0,
+          [
+            "\r\n",
+            "Thập nhị nhân duyên, hay còn gọi là mười hai nhân duyên, được xem là một mô hình cấu trúc mang tính chất cốt lõi nhất dùng để minh họa một cách vô cùng sinh động cho nguyên lý duyên khởi vĩ đại trong triết học Phật giáo, nó đảm nhận nhiệm vụ mô tả chi tiết toàn bộ quá trình hình thành, phát triển và duy trì trạng thái khổ đau đọa đày của chúng sinh trong cái vòng xoáy luân hồi sinh tử vô tận.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "tam-doc.md": {
+      "before": "2534ea61bd5e9133377cd217f96c630c2368166656c83afd9d70472bcb864341",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tam độc là gì? Nhận diện tham, sân và si",
+      "body_review": {
+        "before": 8644,
+        "after": 8736,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/tam-doc.md"
+      ],
+      "after": "7f9d20a8e166447b56de5a27bd57a11a6e1f9eb1efb98ce8dd382d6b8bc6ea3f",
+      "delta": [
+        [
+          31,
+          0,
+          [
+            "Chờ một lời xin lỗi, ta có thể muốn người kia hiểu mình đã đau ra sao. Có lúc ta còn muốn họ phải nói đúng những chữ mình đã nghĩ sẵn. Chỗ nào trong hai điều ấy dễ khiến ta tiếp tục khổ ngay cả khi họ đã xin lỗi?\r\n",
+            "\r\n",
+            "## Tham – Khi muốn có trở thành muốn giữ\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Có thể nhận ra sự khác biệt ngay khi món đồ vừa mua bị trầy một vết nhỏ. Vết trầy ấy làm món đồ khó dùng hơn, hay làm ta khó chịu vì nó không còn nguyên như lúc mới mua?\r\n",
+            "\r\n",
+            "### Phân tích từ nguyên học và bản chất cấu trúc của tâm Tham\r\n"
+          ]
+        ],
+        [
+          44,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "ngu-gioi.md": {
+      "before": "80c944dfd3e9a67ddd836620d7dd422885ddb2007f95cab6aa9c2a19c3689e23",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ngũ giới của người Phật tử tại gia",
+      "body_review": {
+        "before": 11814,
+        "after": 11901,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/ngu-gioi.md"
+      ],
+      "after": "d268d446c063414891723eeb0a548d6c3dae42ff375d6686be14875c509e21ed",
+      "delta": [
+        [
+          33,
+          0,
+          [
+            "Người đi ngang một khu vườn có thể yên tâm để chiếc xe ngoài cổng nếu biết người chung quanh sẽ giữ gìn đồ của khách như đồ trong nhà. Sự yên tâm ấy đến từ đâu?\r\n",
+            "\r\n",
+            "## Tôn trọng sự sống và tài sản\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "Người giữ giới có thể tự hỏi mình đã làm gì để một sinh vật bớt bị đe dọa, hay để người khác yên lòng giao cho mình một món đồ. Câu trả lời nằm trong những lần có thể làm hại hoặc lấy đi mà mình đã dừng lại.\r\n",
+            "\r\n",
+            "### Bản chất triết học của Ngũ giới và sự tương quan với các hệ thống giáo lý cốt lõi\r\n"
+          ]
+        ],
+        [
+          42,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "thap-thien.md": {
+      "before": "ce9533d5e02ea012ec0c4c05baca109f080c35f7f7bd675bd570574e15064ebd",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thập thiện qua thân, lời nói và ý nghĩ",
+      "body_review": {
+        "before": 22885,
+        "after": 22958,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/thap-thien.md"
+      ],
+      "after": "9aabdb42dda16a43e5785c8adcb9317865fbeb6665f305755171a8c5e9cadde8",
+      "delta": [
+        [
+          36,
+          0,
+          [
+            "Nếu nhớ được câu mình đã nói nhưng chưa hiểu vì sao câu ấy gây chuyện, ta có thể xét thêm lúc mình chọn người nghe và lúc mình quyết định kể lại. Ý muốn gì đã dẫn đến hai lựa chọn đó?\r\n",
+            "\r\n",
+            "## Thập thiện khác ngũ giới ở đâu?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Cùng là giữ gìn lời nói, ta có thể xét điều mình kể có thật hay không, rồi xét thêm cách nói, thời điểm và ý định của người kể.\r\n",
+            "\r\n",
+            "### Sự mở rộng từ Ngũ giới và tính toàn diện của mười nghiệp lành\r\n"
+          ]
+        ],
+        [
+          45,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "tu-vo-luong-tam.md": {
+      "before": "ae9beeade7f6b7acba3b43594bd60dc0306908a23b46023d4ed50498f3817243",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tứ vô lượng tâm là gì? Từ, bi, hỷ và xả",
+      "body_review": {
+        "before": 14157,
+        "after": 14303,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/tu-vo-luong-tam.md"
+      ],
+      "after": "0b5708f87d0330b89928e658e1cf008bd83f176ca6442691f74cd8618a8c6695",
+      "delta": [
+        [
+          34,
+          0,
+          [
+            "Trong một lần thăm bạn, có khi ta phải học cả bốn điều. Nhất là khi bạn được nhận vào nơi làm việc mình cũng từng mong đến, lại sắp phải rời xa những người mà bạn đang chăm sóc.\r\n",
+            "\r\n",
+            "## Từ – Mong người được an vui\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Chẳng hạn, ta muốn bạn nhận việc vì biết bạn chờ dịp này đã lâu. Nhưng nếu bạn muốn ở lại, ta có còn mong bạn tìm được niềm vui trong lựa chọn khác với điều ta đã tính hộ không?\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "### Bản chất ngôn ngữ học và sự đối lập với trạng thái sân hận\r\n",
+            "\r\n",
+            "Từ là tâm đầu tiên trong Tứ vô lượng tâm. Thuật ngữ tương ứng trong tiếng Pāli là _mettā,_ tiếng Phạn là _maitrī,_ chữ Hán viết là 慈. Trong tiếng Anh, ta thường gặp cách dịch _loving kindness._ Khi tiến hành phân tách ngữ nghĩa, từ _Từ_ mang một nội hàm vô cùng chủ động, có nghĩa là sự ban cho, sự trao tặng vô điều kiện, trong khi chữ _tâm_ là để chỉ về hệ thống tâm thức, tâm ý của con người.\r\n"
+          ]
+        ],
+        [
+          43,
+          2,
+          []
+        ],
+        [
+          98,
+          1,
+          [
+            "Trước một người đang đau, có khi ta sốt ruột muốn họ hết buồn để chính mình cũng dễ chịu hơn. Chịu ngồi lại nghe họ nói hết điều còn day dứt đã là một cách phân biệt hai nỗi mong ấy. Điều gì người ấy đang thật sự cần?\r\n"
+          ]
+        ],
+        [
+          101,
+          0,
+          [
+            "\r\n",
+            "Bi tâm, được nhận diện thông qua thuật ngữ tiếng Phạn là Karuṇā – trong tiếng Trung được dịch là 悲, và tiếng Anh thường sử dụng từ Compassion, vinh dự đóng vai trò là trạng thái tâm lý thứ hai, vô cùng quan trọng trong cấu trúc của Tứ vô lượng tâm. Về mặt giải nghĩa ngôn từ, chữ _Bi_ mang một hàm ý sâu sắc về sự cảm thông, lòng xót thương tột độ trước những nghịch cảnh, trong khi _tâm_ là để chỉ định về không gian của tâm thức.\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Vui khi người mình thương thành công có lẽ dễ hơn vui khi người vừa được chọn lại là người từng thi cùng mình. Khi ấy, ta vui được đến đâu?\r\n"
+          ]
+        ],
+        [
+          167,
+          0,
+          [
+            "\r\n",
+            "Hỷ tâm, được biết đến qua thuật ngữ tiếng Phạn là Muditā – trong tiếng Trung được chuyển ngữ là 喜, và tiếng Anh thường sử dụng cụm từ Sympathetic Joy, tự hào vươn lên chiếm giữ vị trí là trạng thái tâm lý thứ ba, vô cùng tinh tế trong hệ thống Tứ vô lượng tâm. Về mặt giải nghĩa chi tiết, chữ _Hỷ_ mang một ý nghĩa vô cùng tươi sáng, chỉ về sự vui mừng, trạng thái hân hoan, hoan hỷ lan tỏa, trong khi _tâm_ là danh từ chỉ về không gian của tâm thức.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "nghiep-bao-van-hanh.md": {
+      "before": "640985eaa15522f22e3bd04ae6cda99cbacb320790d1ed245a8fb1f0c08cb40d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nghiệp báo có phải là sự trừng phạt?",
+      "body_review": {
+        "before": 8267,
+        "after": 8313,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/nghiep-bao-van-hanh.md"
+      ],
+      "after": "c0c8b4f35fe6524193e0ca12dab05b3ba0a3c1801d93d2dbb44b4566b3389ae7",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "Có thể bắt đầu ở việc gần hơn. Ngay khi nghe tin, ta định kể lại chuyện ấy để kêu gọi người giúp hay để người khác cũng hả hê với mình? Chưa kịp nói ra, ta đã có dịp nhìn lại ý định của mình.\r\n"
+          ]
+        ],
+        [
+          34,
+          0,
+          [
+            "\r\n",
+            "Cần phân biệt việc đã làm với kết quả của việc ấy. Một lời hứa có thể xuất phát từ ý định giúp đỡ chân thành, nhưng muốn biết nó đem lại điều gì, còn phải xem người hứa đã làm gì tiếp theo và hoàn cảnh của người nhận ra sao.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "tu-chanh-can.md": {
+      "before": "feb737c3621f0dd2f1808b7439e0af6e52125fdba6863c3bb9c5c9d9d0fb6570",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tứ chánh cần và 4 cách thực hành tinh tấn",
+      "body_review": {
+        "before": 9737,
+        "after": 9838,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/tu-chanh-can.md"
+      ],
+      "after": "8e84729da1143170080897ac7b2b5c692d6ffa59cf3274197cb20b9cb0d1310c",
+      "delta": [
+        [
+          32,
+          0,
+          [
+            "Trong một cuộc cãi vã, lúc còn bình tĩnh ta có thể tránh khơi lại chuyện cũ. Đến khi đã buông lời cay nghiệt, việc trước mắt lại là ngừng nói thêm, rồi tìm xem còn điều gì có thể làm để hai bên chịu nghe nhau. Đổi thời điểm, cách cố gắng cũng đổi theo.\r\n",
+            "\r\n",
+            "## Điều thiện và bất thiện đã sinh hay chưa?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Có những hôm điều khó nhất là bắt đầu. Hôm khác, ta đã ngồi xuống nghe được một lát, đến lúc câu chuyện chạm vào điều mình không thích mới thấy khó tiếp tục. Hai lúc ấy cần hai cách chăm nom sự chú ý.\r\n",
+            "\r\n",
+            "### Ý nghĩa từ nguyên học và bản chất của sự nỗ lực chân chánh\r\n"
+          ]
+        ],
+        [
+          43,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "tu-niem-xu.md": {
+      "before": "367f34fe30100c112f64652db4c032e929e858a542d0f129f04e41872b0b8b0a",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tứ niệm xứ là gì? Quán thân, thọ, tâm và pháp",
+      "body_review": {
+        "before": 12473,
+        "after": 12583,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/tu-niem-xu.md"
+      ],
+      "after": "f668a5e6f1fa16edb492698de7071b0f2ade759aeb2273e7a309c9c7bf88cbb0",
+      "delta": [
+        [
+          35,
+          0,
+          [
+            "Khi người kia đã nói xong, thử để ý hai vai mình còn nhô lên hay đã thả xuống, hơi thở đang gấp hay chậm. Có thể bắt đầu quan sát ngay ở chỗ mình đang ngồi, trước khi nghĩ xem nên đáp lời ra sao.\r\n",
+            "\r\n",
+            "## Quán thân – Biết tư thế và hơi thở\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "Nếu phải đổi tư thế vì chân đã mỏi, ta có thể biết cả lúc mình định nhúc nhích, lúc đặt lại bàn chân và lúc sức nặng của thân chuyển sang bên kia.\r\n",
+            "\r\n",
+            "### Bản chất của việc Quán thân và sự giải cấu trúc cơ thể vật lý\r\n"
+          ]
+        ],
+        [
+          44,
+          2,
+          []
+        ],
+        [
+          103,
+          1,
+          [
+            "Cùng ngồi trên một chiếc ghế, lúc đầu ta thấy dễ chịu, một lát sau thấy khó chịu. Chữ _thọ_ ở đây giúp ta gọi tên điều gì vừa đổi?\r\n"
+          ]
+        ],
+        [
+          106,
+          0,
+          [
+            "\r\n",
+            "Tiếp nối hành trình khám phá nội tâm, Quán thọ được xác định là nền tảng niệm xứ thứ hai trong hệ thống Tứ niệm xứ, nó yêu cầu hành giả chuyển hướng, tập trung toàn bộ năng lượng của sự quan sát và sự tỉnh giác sắc bén hướng trực tiếp đối với các cảm thọ – tiếng Phạn gọi là vedanā – đây chính là những phản ứng tâm lý, sinh lý mang tính chất tức thời, chớp nhoáng của hệ thống tâm thức xảy ra ngay lập tức đối với mọi sự tiếp xúc, va chạm giữa các căn – sáu giác quan: Mắt, tai, mũi, lưỡi, thân, ý – và các trần – sáu đối tượng tương ứng của giác quan ngoài môi trường.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "ngu-can.md": {
+      "before": "727caa627a1d123aec76adfd0b0085508dd6e047df11c44204f328e5a4ae3f49",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ngũ căn và ngũ lực khác nhau thế nào?",
+      "body_review": {
+        "before": 12635,
+        "after": 12724,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/ngu-can.md"
+      ],
+      "after": "67e3742fcff704a9dbb987cd516963beb65cf3b85f75f0ef09402ce3c494ced2",
+      "delta": [
+        [
+          34,
+          0,
+          [
+            "Có người thử ngồi yên theo lời chỉ dẫn vì tin người hướng dẫn. Sau nhiều lần tự nhận ra tâm mình vừa đi lạc rồi trở về, niềm tin ban đầu ấy có thêm một chỗ dựa khác. Lúc này họ tin vào điều gì?\r\n",
+            "\r\n",
+            "## Tín – Điều khiến ta bắt đầu\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Nếu buổi ngồi hôm nay không được yên như hôm qua, người ấy còn muốn thử lại vào sáng mai không? Có khi chính ở một buổi khó ngồi như vậy, ta mới thấy điều gì giữ mình ở lại với việc học.\r\n",
+            "\r\n",
+            "### Bản chất của Tín căn trong giai đoạn sơ khởi của hành trình tu tập\r\n"
+          ]
+        ],
+        [
+          45,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "that-giac-chi.md": {
+      "before": "576a8c7a801f88de26d3f70f714077d2b46f79411f2bfe33e3b22726dce8915f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thất giác chi và 7 yếu tố giác ngộ",
+      "body_review": {
+        "before": 10023,
+        "after": 10070,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/that-giac-chi.md"
+      ],
+      "after": "e9143f3a9bc7549e28889099688c4cb536dc016c24d97866d5085f5e7790bf5d",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "Chẳng hạn, cùng là ngồi im, một người đang tỉnh táo nghe rõ từng tiếng ngoài sân, người khác sắp ngủ gật. Muốn biết lúc này nên khơi dậy sự hăng hái hay cần lắng dịu hơn, trước hết phải nhận ra ngồi im theo cách nào.\r\n"
+          ]
+        ],
+        [
+          38,
+          0,
+          [
+            "\r\n",
+            "Bảy yếu tố giác ngộ này hoàn toàn không hoạt động một cách riêng lẻ, độc lập hay bị cô lập khỏi nhau, mà chúng liên tục tương tác, đan quyện và bổ trợ cho nhau theo một trình tự logic và một cơ chế tâm lý học vô cùng sâu sắc, tinh vi. Tiến trình này được khởi động từ một nền tảng vững chắc của sự tỉnh thức tuyệt đối, nơi hành giả bắt đầu rèn luyện khả năng quan sát không phán xét đối với mọi sự vật hiện tượng đang diễn ra xung quanh và ngay bên trong chính nội tâm của mình.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "nen-tang-phat-giao.md": {
+      "before": "308916e244dd28c122d9327b66c1e9d5155ff0d942930b762aced1bd9e995c90",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nghiệp, luân hồi và Niết bàn trong Phật giáo",
+      "body_review": {
+        "before": 11825,
+        "after": 11938,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-031357/nen-tang-phat-giao.md"
+      ],
+      "after": "3abe24269bafa816364658bb22f7f55d4d10fd006432af4aa4f53defa27c4849",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "Có thể đặt cả ba câu hỏi bên cạnh một thói quen rất nhỏ. Vì sao ta lại định nói một lời nặng nề, điều gì khiến ta cứ lặp lại và liệu có thể dừng được không?\r\n",
+            "\r\n",
+            "## Nghiệp và vai trò của tác ý\r\n",
+            "\r\n",
+            "Nghe một câu khó chịu, có khi ta định đáp trả cho người kia đau như mình vừa đau. Cũng có khi ta định hỏi lại vì chưa nghe rõ. Ngay trước lúc cất tiếng, hai ý định đã khác nhau. Nói đến tác ý là để ý đến hướng mà ta định đưa lời nói và việc làm của mình đi theo.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "Người đang giận vẫn có thể đổi ý, hạ giọng hoặc để hôm sau mới nói. Quyết định ấy có thể ảnh hưởng đến lần gặp sau, nhưng người kia đáp lại thế nào còn tùy vào họ và vào chuyện đã xảy ra giữa hai bên.\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Cũng cần nhìn đến những điều người ấy không chọn, từ nơi sinh ra đến việc người khác đối xử với mình. Hiểu tác ý giúp ta xét phần việc mình có thể làm, chứ không cho phép quy mọi bất hạnh một người gặp phải về ý muốn của họ.\r\n",
+            "\r\n",
+            "### Bản chất từ nguyên học và sự phân loại các hình thái của Nghiệp\r\n"
+          ]
+        ],
+        [
+          40,
+          2,
+          []
+        ],
+        [
+          89,
+          1,
+          [
+            "Nếu kinh nghiệm đang đổi khác từng lúc, cái gì tiếp nối từ đời này sang đời khác?\r\n"
+          ]
+        ],
+        [
+          92,
+          0,
+          [
+            "\r\n",
+            "Luân hồi, một khái niệm đồ sộ thường gây ra nhiều sự sợ hãi cũng như những tranh cãi thần học, trong hệ thống ngôn ngữ tiếng Phạn được gọi là Saṃsāra – संसार, được chuyển ngữ sang Hán tự là 輪迴, và trong văn học phương Tây thường được tương đương hóa bằng những cụm từ như Cycle of Rebirth – vòng quay tái sinh – hay Transmigration – sự di chuyển linh hồn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "chanh-niem-cong-viec.md": {
+      "before": "1d3d5213e6e38aee3ffe94688e7d049a332c7df66b175a77427574c75a29a90a",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Chánh niệm trong công việc khi quá tải",
+      "body_review": {
+        "before": 7668,
+        "after": 7697,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-032122/chanh-niem-cong-viec.md"
+      ],
+      "after": "dd978b913041f3202c6c582d43305cc4f3657a34988ee70f3aa5c429cc99a98f",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Có lẽ trước khi mở máy trở lại, tôi cần phân biệt một việc chưa làm xong với một việc đã làm xong mà mình còn chưa yên tâm.\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Để có thể ứng dụng chánh niệm một cách thực chất và hiệu quả, giới nghiên cứu trước tiên cần phải tiến hành một cuộc giải phẫu học thuật về bản chất của những áp lực và thử thách đang bủa vây người lao động. Khủng hoảng tâm lý trong công việc hiện nay không phải là kết quả của sự yếu kém cá nhân hay sự thiếu hụt kỹ năng đơn thuần, mà nó là sản phẩm phái sinh tất yếu từ các thiết chế vĩ mô và mô hình tăng trưởng vô hạn của các tập đoàn đương đại.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "chanh-niem-tron-ven.md": {
+      "before": "cec5e6a21daa93203343548083c9a9111d2c01cefa3166b85a9ac81fb12a29b5",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Sống chánh niệm bằng cách làm từng việc một",
+      "body_review": {
+        "before": 7086,
+        "after": 7200,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-032122/chanh-niem-tron-ven.md"
+      ],
+      "after": "5f7924c05f385e544c35e9077004ef2a0e2f247eb59106d112f026d2cbb012db",
+      "delta": [
+        [
+          28,
+          0,
+          [
+            "Giả sử lúc ấy tôi dừng tay để nghe con kể nốt câu chuyện. Chiếc bát có thể chờ. Còn nếu con đã đi chơi mà tôi cứ đứng nghĩ xem lẽ ra mình nên trả lời thế nào, có lẽ đến lúc ấy mới cần quay về với chiếc bát. Vậy chú ý trọn vẹn là ở lại với một việc bao lâu, hay biết lúc nào nên đặt nó xuống?\r\n",
+            "\r\n",
+            "## Khi sự chú ý bị chia nhỏ\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "Chỉ cần nhìn lại một lúc rửa bát cũng thấy sự khác nhau giữa bị kéo sang việc khác và tự mình quyết định dừng lại. Bàn tay có thể cùng ngừng ở một chỗ, nhưng điều khiến ta ngừng thì khác.\r\n",
+            "\r\n",
+            "### Nhìn kỹ một việc quen thuộc\r\n"
+          ]
+        ],
+        [
+          41,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "lam-tuong-chanh-niem.md": {
+      "before": "b33f6707182e6bd324d33e15d3841c70d32b02afd93379fa24603c43d56612f6",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 3 lầm tưởng về chánh niệm",
+      "body_review": {
+        "before": 5885,
+        "after": 5973,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-032122/lam-tuong-chanh-niem.md"
+      ],
+      "after": "c984cb5ee8339d2db4331129684003d4fc2ad854db1b7638b7c6eac0a83829d6",
+      "delta": [
+        [
+          36,
+          1,
+          [
+            "Chẳng hạn, nếu tôi chợt nghĩ người bạn ngồi đối diện không muốn nghe mình nói nữa, tôi có thể nhận ra ý nghĩ ấy mà chưa cần xin phép ra về. Người bạn có thể đang mệt, đang chờ tôi nói xong hoặc chỉ vừa nhận ra một người quen ở bàn bên. Tôi vẫn có thể hỏi xem bạn có muốn nghỉ một lát không. Giữa lúc nảy ra một ý nghĩ và lúc hành động theo nó có chỗ cho một câu hỏi như thế.\r\n"
+          ]
+        ],
+        [
+          39,
+          0,
+          [
+            "\r\n",
+            "Khi bắt đầu bước chân vào con đường rèn luyện tâm trí, những người mới tập thường được giới thiệu một loạt các kỹ thuật quán tưởng nhằm tái cấu trúc lại cách họ nhìn nhận và xử lý các dòng thông tin nội tâm. Nếu bạn đã từng trải qua một buổi chánh niệm có hướng dẫn, có lẽ bạn đã nghe thấy điều gì đó như thế này: _Hãy tưởng tượng những suy nghĩ của bạn như những chiếc xe, và bạn đang quan sát chúng đi qua._ Hình ảnh ẩn dụ về một con đường cao tốc tấp nập, nơi người thực hành đóng vai trò là một người đứng bên lề đường an toàn, đơn thuần chỉ nhìn ngắm các phương tiện giao thông lướt qua mà không hề có ý định lao ra chặn đường hay nhảy lên bất kỳ một chiếc xe nào, là một trong những công cụ sư phạm phổ biến nhất trong giới huấn luyện viên tâm lý.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "khoang-lang-cung-thien.md": {
+      "before": "9b2a9ee78eab3af7f884e98c64473caa7c3c4dd8c9d24253edf75a5dd1784062",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tạo khoảng lặng trong ngày từ một ấm trà",
+      "body_review": {
+        "before": 6403,
+        "after": 6478,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-032122/khoang-lang-cung-thien.md"
+      ],
+      "after": "28383ce3bc8dfab365b7367a794ce04419086122b097070114b5b147c61cfe73",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Cũng có khi tay đã đặt lên quai ấm mà đầu óc còn mải tính xem uống xong chén trà thì kịp làm thêm việc gì. Nếu lúc ấy ai nhắc phải chậm lại, có lẽ tôi sẽ nhìn đồng hồ xem mình còn được chậm bao lâu. Hóa ra muốn có một khoảng lặng, tôi lại vừa tìm thêm cho mình một việc phải làm cho xong. Ngay cả chén trà cũng phải đợi.\r\n"
+          ]
+        ],
+        [
+          29,
+          0,
+          [
+            "\r\n",
+            "Trong nhận thức của đại đa số con người sống trong xã hội công nghiệp, khoảng lặng thường bị hiểu lầm một cách nông cạn là những khoảng thời gian chết, là sự lãng phí tài nguyên thời gian hoặc là biểu hiện của sự lười biếng, trì hoãn. Các hệ thống đo lường hiệu suất tư bản chủ nghĩa thường chỉ đánh giá cao những kết quả hữu hình được tạo ra trong một đơn vị thời gian liên tục, qua đó gạt bỏ hoàn toàn vai trò của sự ngơi nghỉ trong chuỗi sản xuất giá trị thặng dư.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "loi-khuyen-thien-tot.md": {
+      "before": "9e14159c74376acc71ce4d6e3c2ef9c5f844ea02ba5512d71e7cb01ab3a6bf68",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thiền sư Trung Hoa, Nhật Bản và Việt Nam",
+      "body_review": {
+        "before": 8056,
+        "after": 8115,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-032122/loi-khuyen-thien-tot.md"
+      ],
+      "after": "1940e3e4d5553d72390ee3ba005472896be1ef39d511685567c5474360b9b1bf",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Khi gặp một lời khuyên được gán cho một thiền sư, ta có thể hỏi nó được ghi lại lần đầu ở đâu. Rồi hãy thử hỏi thêm người kể đã đặt vị thầy trước ai, trong cảnh nào và người học vừa làm gì khiến thầy phải lên tiếng. Đổi người nghe, lời khuyên có còn hợp không?\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Để có thể thấu hiểu được bản chất của Thiền tông hiện đại, chúng ta bắt buộc phải quay ngược dòng thời gian để khảo sát những giai đoạn sơ khai nhất, nơi các nền tảng triết lý và phương pháp luận của tông phái này bắt đầu được gieo mầm và bám rễ. Lịch sử hình thành của Thiền tông không phải là một đường thẳng phát triển tuyến tính, mà là một quá trình tiếp biến văn hóa vô cùng phức tạp, đánh dấu sự giao thoa vĩ đại giữa các hệ thống tư tưởng trừu tượng của Ấn Độ giáo và Phật giáo nguyên thủy với tính thực dụng, uyển chuyển của Đạo giáo Trung Hoa.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "muc-dich-thien-tap.md": {
+      "before": "947dcdb6742ef3481338075cea2f382c9a8aaeb61491e021f81a5be1fc9b14a2",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thiền để làm gì khi tâm vẫn còn xao động?",
+      "body_review": {
+        "before": 5248,
+        "after": 5287,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-032122/muc-dich-thien-tap.md"
+      ],
+      "after": "5ebc15f91f651875c5a9b6a03e874c020b28f8dce168387c3ce28f8ef6518216",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Chẳng hạn, lúc đang theo dõi hơi thở mà chợt nhớ đến bữa cơm tối, tôi nên tính mình đã thất bại vì nghĩ sang chuyện ăn hay vừa làm được một việc là nhận ra mình đang nghĩ?\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Để có thể giải đáp trọn vẹn và thấu đáo cho câu hỏi về mục đích tối hậu của việc hành thiền, chúng ta không thể sử dụng những ngôn từ cảm tính hay những diễn ngôn mang tính chất thần bí, mà bắt buộc phải xây dựng một hệ thống khái niệm định nghĩa thật sự nghiêm ngặt và rõ ràng. Tâm trí của con người, xét dưới góc độ của khoa học thần kinh nhận thức, là một mạng lưới giao tiếp điện hóa vô cùng phức tạp, nơi hàng tỷ nơ – ron liên tục phát nổ và trao đổi thông tin để kiến tạo nên những dòng chảy suy nghĩ không ngừng nghỉ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "di-chua-danh-loi.md": {
+      "before": "f22828775c1ef8672d65f4963c43d638a13e9f382a5f7d0b517fecc825468922",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Đi chùa cầu gì khi lòng còn lo danh lợi?",
+      "body_review": {
+        "before": 8536,
+        "after": 8596,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-032616/di-chua-danh-loi.md"
+      ],
+      "after": "b721603648233db26e3221ed610b9ae7de16ef3afe54cf532060f27a755dd4a1",
+      "delta": [
+        [
+          30,
+          1,
+          [
+            "Một người mẹ có thể cầu mong con sớm tìm được việc. Trên đường về, bà ghé hỏi người quen xem còn chỗ nào đang cần người làm. Có lẽ muốn hiểu lời cầu xin ấy, ta phải nghe cả câu bà đã khấn lẫn câu bà vừa hỏi ngoài cổng chùa. Hai câu ấy có thể rất gần nhau.\r\n"
+          ]
+        ],
+        [
+          33,
+          0,
+          [
+            "\r\n",
+            "Để có thể thấu hiểu một cách trọn vẹn và đa chiều về những sai lệch trong thực hành tín ngưỡng đương đại, bước đi đầu tiên và mang tính chất nền tảng nhất là chúng ta phải tiến hành giải phẫu quá trình hình thành và tiến hóa trong chức năng xã hội của tôn giáo qua các nấc thang lịch sử của nhân loại.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "di-chua-thap-nhang.md": {
+      "before": "8bef8e155985418b7d24b444150f7652ede6b7f14b59667cb7abfe272b78fa63",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi thắp nhang, chúng ta nên nghĩ gì?",
+      "body_review": {
+        "before": 4725,
+        "after": 4866,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-032616/di-chua-thap-nhang.md"
+      ],
+      "after": "b343e1d7bfd636448496d8604023104058844d64d412afbc0cb516a67e7e7288",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Một đứa trẻ đứng cạnh người lớn lúc thắp hương có thể nghe nhắc tên một người trong nhà mà nó chưa từng gặp. Đến khi lễ xong, nó hỏi người ấy là ai. Có khi từ một câu hỏi như thế mà cả nhà ngồi lại nhắc chuyện ngày xưa.\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Sự tồn tại của con người luôn bị giới hạn bởi những khuôn khổ của không gian và thời gian vật lý, nhưng khát vọng tâm linh lại luôn tìm cách vượt thoát khỏi những giới hạn ấy để vươn tới cái vô hạn. Trong nỗ lực vượt gộp ranh giới giữa cái hữu hình và cái vô hình, giữa thế giới của những thực thể đang sống và cõi giới của những linh hồn đã khuất, nén nhang xuất hiện như một công cụ giao tiếp mang tính biểu tượng cao độ.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Có người vừa bước vào đã cay mắt, có người muốn đứng lâu thêm một chút mà cứ phải tránh những đầu hương đỏ trên tay khách đi ngang. Mình nghĩ đến lúc cả nhà cùng về giỗ, người về sớm lo bày mâm cơm, người đến muộn vừa kịp đứng vào lễ. Nếu chỉ thắp một nén chung cho cả nhà, lúc cúi xuống mình có vì thế mà nhớ đến ít người hơn không? Mỗi người có lẽ đều có một chuyện riêng để thưa với ông bà.\r\n"
+          ]
+        ],
+        [
+          149,
+          0,
+          [
+            "\r\n",
+            "Sự xâm lăng của chủ nghĩa tư bản không chỉ làm thay đổi diện mạo vật lý của nén nhang, mà nó còn tái cấu trúc hoàn toàn hệ giá trị tư tưởng nằm sâu bên trong hành vi dâng hương. Chưa kể đến sự xuống cấp của chất lượng sản phẩm, điều đáng báo động hơn là những nguyện ước thuần khiết hướng tới sự bình an của con người nay đã trở nên bị vật chất hóa một cách thô thiển, dẫn đến việc hình thức hóa cực đoan hành vi thắp nén nhang.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "cau-nguyen-vi-ky.md": {
+      "before": "f3a713af2c81af69db2f17cbcec44b9ddc12bca699a9ea77318bfb31d3dd7f3b",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Cầu nguyện cho mình có phải là vị kỷ?",
+      "body_review": {
+        "before": 8699,
+        "after": 8736,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-032616/cau-nguyen-vi-ky.md"
+      ],
+      "after": "3fae7e13e6a0c9cd59c0d9a2c05853ecd3fd2829ff3549d854434b371d710d2d",
+      "delta": [
+        [
+          26,
+          0,
+          [
+            "Cũng có thể hỏi người đang cầu nguyện một điều. Nếu biết người ở phía bên kia đang cầu xin đúng điều ngược lại, họ có muốn đổi một chữ nào trong lời nguyện của mình không?\r\n",
+            "\r\n",
+            "## Nếu cả 2 phía đều cầu thắng\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          29,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "muc-dich-cau-nguyen.md": {
+      "before": "7d4ca4b462cc884db06a452eebec02fab294dec971f19242b473f684074d21ec",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Cầu nguyện để làm gì ngoài việc cầu xin?",
+      "body_review": {
+        "before": 5339,
+        "after": 5379,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-032616/muc-dich-cau-nguyen.md"
+      ],
+      "after": "c1663deaa451f387807d696647ff18869fc31451fbdfdd8bb6e72d6a6fdd4ee6",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Cùng trở về bên giường bệnh sau khi cầu nguyện, người này có thể vẫn chờ một tin tốt, người kia đã nghĩ đến việc thay ai đó trực đêm. Ta nhận ra sự khác nhau ấy bằng cách nào?\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Để có thể nắm bắt được trọn vẹn giá trị của việc cầu nguyện, chúng ta cần phải nhìn nhận nó thông qua lăng kính của sự tiến hóa về mặt nhận thức. Tổ tiên của loài người, khi phải đối mặt với những sức mạnh tàn khốc và không thể lý giải của thiên nhiên như giông bão, dịch bệnh hay sự khan hiếm thức ăn, đã trải qua một trạng thái bất lực tột cùng.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "an-chay-an-lanh.md": {
+      "before": "350c85331d68fcb45aa8b398d7b8053a0fe39795fc65aa2fac964bc987bccd3f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ăn chay hay ăn mặn nhìn từ việc sát sinh",
+      "body_review": {
+        "before": 8086,
+        "after": 8238,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054442/an-chay-an-lanh.md"
+      ],
+      "after": "9e32fe2ce628f50cfc2e248f29a32a15b777939c5e17979f8c7a7e80682bfea2",
+      "delta": [
+        [
+          29,
+          0,
+          [
+            "Hãy thử đặt câu hỏi ấy ở một mâm cơm cụ thể. Người nấu có thể đổi món cá thành đậu phụ. Còn người đang ăn nhờ ở một nơi xa nhà có khi chỉ lựa được vài món đã dọn sẵn. Hai người có thể cùng muốn tránh gây đau đớn cho con vật mà không đứng trước cùng một lựa chọn. Muốn bàn cho công bằng, ta cần hiểu cả khả năng cảm nhận lẫn hoàn cảnh của người ăn.\r\n",
+            "\r\n",
+            "## Sự sống và khả năng cảm nhận đau\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Một chiếc lá cụp lại khi bị chạm và một con vật rút chân khỏi chỗ nóng đều cho ta thấy phản ứng trước tác động bên ngoài. Điều ta muốn biết thêm là trong mỗi trường hợp có một cảm giác khó chịu đi kèm hay không. Muốn trả lời, ta phải xem người nghiên cứu có thể quan sát được những gì ngoài cử động vừa xảy ra.\r\n",
+            "\r\n",
+            "### Khả năng cảm nhận ở động vật\r\n"
+          ]
+        ],
+        [
+          42,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "an-nhien-con-mua.md": {
+      "before": "c2c439bab153693653a834db6378bb2109146b8000b444945d04f872c5f840de",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao tiếng mưa khiến ta thấy an nhiên?",
+      "body_review": {
+        "before": 8102,
+        "after": 8166,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054442/an-nhien-con-mua.md"
+      ],
+      "after": "ed9e98716499909840faeadcfaf4dfca9407683d9d70f9c3bc812bec5d359dfa",
+      "delta": [
+        [
+          29,
+          0,
+          [
+            "Từ trong nhà nhìn ra, mình vẫn thấy có người co vai chạy qua đường. Chỉ cách nhau một mái hiên, tiếng mưa với mình bây giờ đã là thứ âm thanh có thể ngồi nghe mãi, còn người ngoài kia có lẽ chỉ mong nó dứt. Có phải mưa vừa đổi giọng hay chỉ vì mình đã tìm được chỗ ngồi khô ráo?\r\n",
+            "\r\n",
+            "## Tiếng mưa che lấp những âm thanh nào?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          32,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "bai-hoc-ban-da.md": {
+      "before": "29a6d66675a37d7b0d9f99d044452ec50772725f65ff41a9bbbc6bdd331fb735",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Bài học về giá trị bản thân từ một viên đá",
+      "body_review": {
+        "before": 9779,
+        "after": 9883,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054442/bai-hoc-ban-da.md"
+      ],
+      "after": "f0e335b50fcbdbd695228f98ec938fe17f8cd042182662b2a5cd99f062716a05",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Thử hình dung cả ba người cùng đứng trước viên đá một lúc. Người nào muốn đem về dùng ngay, người nào cần biết nó từ đâu đến, người nào lại đang nghĩ đến một người khác có thể muốn mua? Chỉ nghe ba cái giá, ta khó biết họ vừa trả lời ba câu hỏi khác nhau.\r\n",
+            "\r\n",
+            "## 3 nơi hỏi giá, 3 cách nhìn\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Giả sử viên đá nặng đến mức phải thuê người chở về, ngay người thích nó nhất cũng còn phải tính xem đặt nó ở đâu. Có khi điều khiến một người ngần ngại lại là điều người khác sẵn lòng trả thêm tiền để có.\r\n",
+            "\r\n",
+            "### Người mua ở chợ\r\n"
+          ]
+        ],
+        [
+          40,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "ban-chat-thien-tong.md": {
+      "before": "7ecdf05bb65aca58b3be089442d0d40cdc4f72274762f60e87380b157add555a",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thiền tông có phải là Phật giáo không?",
+      "body_review": {
+        "before": 8122,
+        "after": 8295,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054442/ban-chat-thien-tong.md"
+      ],
+      "after": "d76a1cbdaa724fe76430d7c1d3e311ca4211b093c86400a8eed491916cac4030",
+      "delta": [
+        [
+          32,
+          0,
+          [
+            "Một người có thể học ngồi thiền qua một bài chỉ dẫn mà chưa từng bước vào thiền viện. Lần theo lịch sử của bài chỉ dẫn ấy, ta lại gặp người dịch kinh, những cộng đồng cùng sinh hoạt và những câu chuyện truyền từ thầy sang trò. Từ lúc nào người trong những câu chuyện đó bắt đầu nhận mình thuộc về một dòng thiền riêng?\r\n",
+            "\r\n",
+            "## Thiền tông hình thành ở Trung Hoa thế nào?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "Cần phân biệt lúc người ta bắt đầu dịch các kinh dạy thiền với lúc một cộng đồng kể lại phả hệ riêng của mình. Một bản kinh có thể được nhiều dòng tu cùng đọc từ trước khi những tên gọi quen thuộc ngày nay xuất hiện.\r\n",
+            "\r\n",
+            "### Phật giáo đến Trung Hoa\r\n"
+          ]
+        ],
+        [
+          43,
+          2,
+          []
+        ],
+        [
+          132,
+          1,
+          [
+            "Cùng một chữ có thể xuất hiện trong nhiều bản kinh, nhưng đến khi thầy trò đối đáp, điều người thầy muốn học trò nhìn lại có khi chỉ là một câu vừa nói. Thử đọc lời đáp cùng với câu hỏi ngay trước nó để thấy một khái niệm được đem ra dùng như thế nào.\r\n"
+          ]
+        ],
+        [
+          135,
+          0,
+          [
+            "\r\n",
+            "Một trong những khái niệm nền tảng, mang tính cách mạng và định hình toàn bộ cấu trúc của hệ thống triết học Phật giáo chính là học thuyết vô ngã – được biết đến qua thuật ngữ _anattā_ trong tiếng Pāli và _anātman_ trong tiếng Phạn, một quan điểm phủ nhận hoàn toàn sự tồn tại của một bản ngã thường hằng và độc lập.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "cach-song-hanh-phuc.md": {
+      "before": "e133f770fe48143aeaa04616507ee965a90d955b5647df3a62d5b643160217c3",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 4 triết gia bàn về cách sống hạnh phúc",
+      "body_review": {
+        "before": 12689,
+        "after": 12761,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054442/cach-song-hanh-phuc.md"
+      ],
+      "after": "a254158725d8b515fac4c04a08951faeb09dabca84b524b9b87da0082f783dbd",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Đến sáng hôm ấy, có khi bạn chẳng muốn làm điều gì trong số những việc mình đã háo hức ghi vào lịch. Nếu cứ thế ngồi ngoài hiên nhìn nắng qua hàng rào, liệu đến tối bạn có tiếc một ngày đã trôi qua vô ích? Điều đáng nghĩ là vì sao một ngày được toàn quyền sử dụng lại khiến ta bận tâm đến chuyện phải dùng nó cho đáng.\r\n"
+          ]
+        ],
+        [
+          29,
+          0,
+          [
+            "\r\n",
+            "Zhuangzi, hay trong văn hóa Việt Nam thường được biết đến với tên gọi Trang Tử, không chỉ là tên của một triết gia lỗi lạc đại diện cho trường phái Đạo giáo, mà đồng thời còn là nhan đề của một cuốn sách nền tảng chứa đựng toàn bộ triết lý Đạo giáo mang tính cách mạng. Cuốn sách mang tính định hình này được viết vào thời kỳ Chiến Quốc đầy biến động và bạo lực ở Trung Quốc, kéo dài từ năm 476 đến năm 221 TCN.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "cam-nhan-hanh-phuc.md": {
+      "before": "e40f48c160a3ebfdf9cbce90597161b9977a0c31283d16f351876c6bb2330616",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao ta khó nhận ra mình đang hạnh phúc?",
+      "body_review": {
+        "before": 6436,
+        "after": 6652,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054442/cam-nhan-hanh-phuc.md"
+      ],
+      "after": "b8e42a145e8af87fbb9b9042894cb1fa86310ac8f1720fa85728cc54858ae338",
+      "delta": [
+        [
+          27,
+          0,
+          [
+            "Cùng nhìn thấy một nhóm người ngồi ăn bên hè phố, có người nhớ ngay quán quen của mình, có người lại để ý đến người bán vẫn đứng bên bếp trong lúc khách chuyện trò. Chỉ cần đổi người mà mình dõi theo, ta đã có hai câu chuyện khác nhau. Vậy khi bảo cảnh ấy thật vui, mình đang nói đến niềm vui của ai?\r\n",
+            "\r\n",
+            "## Những niềm vui trong đoạn phim của Nas Daily\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Một khuôn hình giữ lại được nụ cười. Còn chuyện gì xảy ra ngay trước đó và người trong hình sẽ kể về ngày hôm ấy thế nào thì có lẽ phải hỏi chính họ. Điều ấy cũng đúng với những buổi vui chẳng có ai cầm máy quay. Đến khi kể lại, mỗi người trong cuộc lại chọn một lát khác của buổi hôm ấy.\r\n",
+            "\r\n",
+            "### Niềm vui trong một cảnh đời thường\r\n"
+          ]
+        ],
+        [
+          34,
+          2,
+          []
+        ],
+        [
+          91,
+          0,
+          [
+            "Nếu tối nay có ai hỏi hôm nay mình vui nhất lúc nào, thử kể lại đúng một việc đã xảy ra. Lúc kể, mình nhắc đến việc đã làm xong hay người đã cùng mình làm việc ấy?\r\n",
+            "\r\n",
+            "### Tự hỏi điều gì làm mình vui\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          94,
+          2,
+          []
+        ],
+        [
+          147,
+          1,
+          [
+            "Có những điều chỉ đến khi vắng đi một hôm ta mới để ý. Quán đầu ngõ đóng cửa, người vẫn ngồi bên cửa sổ không có nhà, tự nhiên quãng đường về mà ngày nào mình cũng đi bỗng dài thêm một chút.\r\n"
+          ]
+        ],
+        [
+          150,
+          0,
+          [
+            "\r\n",
+            "Trong môi trường lao động trí óc căng thẳng cao độ, nơi mà hiệu suất công việc liên tục bị đặt lên bàn cân đánh giá thông qua những hệ thống chỉ số KPI lạnh lùng và khắt khe, việc duy trì một tinh thần tích cực là một nhiệm vụ đòi hỏi sự nỗ lực phi thường.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "chong-lai-cai-chet.md": {
+      "before": "0f6865f11d31d04b41959a3b4d8f9d68e9e7cd948fcc0e5cbbb2176ca3ab140f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao có người không muốn sống mãi?",
+      "body_review": {
+        "before": 10352,
+        "after": 10537,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054442/chong-lai-cai-chet.md"
+      ],
+      "after": "85be88c9b2546cf9d47127f7bb6d48b6a10e9f4ee08b115bd8e485a8b3a89faf",
+      "delta": [
+        [
+          87,
+          0,
+          [
+            "Hãy thử hỏi riêng từng chuyện. Nếu có thể sống thêm một năm khỏe mạnh, người ấy có muốn không? Nếu được sống rất lâu nhưng bạn bè và người thân đều lần lượt qua đời thì sao? Cả hai câu trả lời có thể khác hẳn điều ta vừa nghe khi hỏi về sự bất tử.\r\n",
+            "\r\n",
+            "Khi đọc một cuộc khảo sát, ta cần biết người tham gia đã được mời hình dung tuổi già như thế nào. Một lời từ chối trước viễn cảnh sống mãi chưa nói được họ muốn một đời người dài bao nhiêu.\r\n",
+            "\r\n",
+            "### Nghe người trẻ nói về cái chết\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          92,
+          2,
+          []
+        ],
+        [
+          131,
+          1,
+          [
+            "Có người chấp nhận mình rồi sẽ chết mà vẫn sẵn lòng trải qua một đợt điều trị kéo dài để có thêm thời gian ở bên con. Cũng có người muốn con người sống được lâu hơn nhưng không muốn những ngày cuối đời của mình chỉ còn là những lần can thiệp y khoa. Trước khi xếp họ vào hai phía đối lập, cần hỏi họ đang nói về giới hạn của đời người hay về một lựa chọn trong hoàn cảnh cụ thể.\r\n"
+          ]
+        ],
+        [
+          134,
+          0,
+          [
+            "\r\n",
+            "Để có thể nắm bắt được sức mạnh của lập luận bênh vực đời sống hữu hạn, chúng ta phải quay ngược thời gian để tìm hiểu về những quan điểm nền tảng của các bậc thầy tư tưởng vĩ đại nhất, những người đã đặt những viên gạch đầu tiên cho nhận thức của nhân loại về sự sống và cái chết. Mặc dù khái niệm _lập luận bênh vực đời sống hữu hạn_ mang đậm màu sắc hàn lâm, nhưng do tính chất sâu sắc và sức ảnh hưởng rộng lớn của nó, nó cũng thường xuyên được gọi bằng những cái tên trân trọng hơn như _quan điểm triết học_ hoặc _quan điểm thông thái._ Sự tôn vinh này hoàn toàn không phải là một sự cường điệu, bởi lẽ lịch sử đã chứng minh rằng tất cả những nhà triết học lỗi lạc nhất, những người thầy giáo dục tinh thần quan trọng nhất của loài người trong mọi nền văn hóa đều đã kiên định truyền dạy một thông điệp cốt lõi: Chúng ta hoàn toàn không nên mang trong mình nỗi sợ hãi đối với cái chết.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "chu-nghia-anh-hung.md": {
+      "before": "f0a0f3b57fb7d71120e7a24b6fdf179514cf4cec487b387a557ffaaa986545c1",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Điều gì khiến một người trở thành anh hùng?",
+      "body_review": {
+        "before": 7945,
+        "after": 8051,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054442/chu-nghia-anh-hung.md"
+      ],
+      "after": "9ba12bbc60ae949df58af02fec5738cad37e41a2c9d7bf704e4402d03682b109",
+      "delta": [
+        [
+          26,
+          0,
+          [
+            "Hãy thử kể lại trận đánh từ lúc người lính về đến cổng thành. Ai ra đón, ai ở lại chờ một người không trở về, ai sẽ kể chuyện này cho trẻ nhỏ nghe? Danh tiếng của người cầm gươm còn tùy thuộc vào những người không có mặt ở chiến trường ấy. Ai sẽ giữ lại tên anh trong lời kể?\r\n",
+            "\r\n",
+            "## Danh dự và lòng can đảm trong thế giới cổ đại\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Cùng một cuộc rút lui, có người chỉ kể rằng chiến binh đã quay lưng. Người khác nhớ anh quay lại đỡ một người bị thương. Lời kể nào sẽ được nhắc lại trong ngày cộng đồng tưởng niệm những người đã mất?\r\n",
+            "\r\n",
+            "### Danh tiếng và ký ức cộng đồng\r\n"
+          ]
+        ],
+        [
+          37,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "chu-nghia-hien-sinh.md": {
+      "before": "cbf61e8cd372bfcb4e0c0bf35d44291b10ee3d9d00ef9e00ec5643616df0e7e5",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Chủ nghĩa hiện sinh trong nhạc Trịnh Công Sơn",
+      "body_review": {
+        "before": 6498,
+        "after": 6590,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054442/chu-nghia-hien-sinh.md"
+      ],
+      "after": "123dd29fd6197f5e89a57b5e852d8fbf39572d03c83329c9853180061a387c5f",
+      "delta": [
+        [
+          30,
+          0,
+          [
+            "Đọc một lời ca như một câu hỏi về cách sống khác với đi tìm tên một triết gia đã ảnh hưởng đến người viết. Có những điều ta nghe được ngay từ cách nhân vật trong bài hát ngỏ lời với người sắp đi xa.\r\n",
+            "\r\n",
+            "## Hiện sinh và bối cảnh sáng tác\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "Cũng có những chữ người nghe hôm nay đã quen dùng theo một nghĩa khác. Trở lại với hoàn cảnh bài hát ra đời giúp ta nhận ra nỗi lo nào gắn với một thời và điều gì còn khiến mình băn khoăn sau nhiều năm.\r\n",
+            "\r\n",
+            "### Những câu hỏi của triết học hiện sinh\r\n"
+          ]
+        ],
+        [
+          43,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "chua-lanh-nguoi-khac.md": {
+      "before": "5ce50b3b471dc7727609a84b243345f6ab8b3ae1ae4851918564bb6f6f5c1773",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Giúp người khác có giúp ta chữa lành?",
+      "body_review": {
+        "before": 7905,
+        "after": 8106,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054442/chua-lanh-nguoi-khac.md"
+      ],
+      "after": "4c95f551d4e32ffae682992aec17216a0ffb11e7dea618d7957a900c1656a97a",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Một lời như _mình cũng từng như vậy_ có thể làm người bạn nhẹ nhõm vì không cần giải thích thêm. Cũng câu ấy, nếu nói ngay khi bạn còn đang tìm chữ để kể, có thể làm họ dừng lại. Trước khi chia sẻ chuyện mình, có lẽ nên chờ xem bạn muốn kể đến đâu.\r\n",
+            "\r\n",
+            "## Vì sao có những chuyện khó nói thành lời?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Chẳng hạn, người kể vừa dừng lại ở một chi tiết mà ta cho là nhỏ. Có thể chính ở đó họ đang cần thời gian để nhớ lại, hoặc để quyết định điều gì mình còn muốn giữ riêng.\r\n",
+            "\r\n",
+            "### Khi vết thương khó gọi tên\r\n"
+          ]
+        ],
+        [
+          36,
+          2,
+          []
+        ],
+        [
+          197,
+          0,
+          [
+            "Bạn vừa nói công ty sẽ cho nghỉ vào cuối tháng. Ta có thể nghĩ ngay đến tiền thuê nhà, trong khi điều khiến bạn buồn nhất lại là từ mai không còn được ăn trưa với nhóm bạn làm cùng đã mười năm. Nếu kể ngay chuyện mình xoay xở tiền nong thế nào, ta có thể bỏ lỡ cả một cuộc chia tay.\r\n",
+            "\r\n",
+            "Đôi khi chỉ cần hỏi điều gì làm bạn lo nhất khi nghĩ đến sáng mai. Câu trả lời có thể đưa câu chuyện sang một hướng mà kinh nghiệm tìm việc của mình không giúp được bao nhiêu.\r\n",
+            "\r\n",
+            "### Đồng cảm với trải nghiệm của bạn\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          204,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "chua-troi-thuc-tai.md": {
+      "before": "20e9abb1bc80a2995c91e6f679c79ff85795b7150ae59502740822a6db95ca61",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Đạo đức có cần đến mệnh lệnh của Chúa?",
+      "body_review": {
+        "before": 7121,
+        "after": 7142,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054955/chua-troi-thuc-tai.md"
+      ],
+      "after": "d261df471e2ff84d5decbb1fe7dc7dc5f88e828792b7bc7638afb95e0ddcd8e9",
+      "delta": [
+        [
+          34,
+          1,
+          [
+            "Với người Hy Lạp xưa, câu hỏi còn rắc rối ở chỗ các vị thần có thể bất đồng với nhau.\r\n"
+          ]
+        ],
+        [
+          37,
+          0,
+          [
+            "\r\n",
+            "Trong bối cảnh văn minh sơ khai, nơi tri thức khoa học chưa thể giải thích các hiện tượng tự nhiên và xã hội, ý chí của thần linh trở thành thước đo duy nhất cho mọi hành vi của con người. Ở Hy Lạp của Plato (428? – 348? TCN), người ta thường tin rằng đúng và sai, tốt và xấu chỉ đơn giản là những gì được tuyên bố bởi các vị thần.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "co-don-hien-dai.md": {
+      "before": "f4df0127bdf8bc4ff2269970ba5f854b74495fef6e3b7090650ed3792581c3ef",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Cô đơn thời hiện đại giữa nhiều kết nối",
+      "body_review": {
+        "before": 11314,
+        "after": 11373,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054955/co-don-hien-dai.md"
+      ],
+      "after": "82a5f78fe68f8738798fe5a554647b217621599afcbaefe10444a1bf1ee74310",
+      "delta": [
+        [
+          30,
+          1,
+          [
+            "Có người mình chỉ nhắn một câu để biết đã về đến nhà chưa. Có người phải hẹn cả tuần mới tìm được một buổi ngồi kể chuyện. Cũng trên một màn hình, có những lúc mình thấy gần ai đó hơn nhiều, có lúc lại chẳng biết nên gọi cho ai. Mình đang chờ nghe tiếng của ai?\r\n"
+          ]
+        ],
+        [
+          33,
+          0,
+          [
+            "\r\n",
+            "Sự trỗi dậy của kỷ nguyên kỹ thuật số đã định hình lại hoàn toàn phương thức mà con người xây dựng, duy trì và đánh giá các mối quan hệ xã hội. Trước đây, sự kết nối giữa các cá nhân luôn đòi hỏi một quá trình đầu tư đáng kể về mặt thời gian, sự hiện diện vật lý và những nỗ lực thấu cảm sâu sắc thông qua các tương tác trực diện.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "co-gang-mu-quang.md": {
+      "before": "36d1ee39375a2a97a7aea514252433caa25510571f2b47684885307f0a707400",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi nào cố gắng trở thành mù quáng?",
+      "body_review": {
+        "before": 8845,
+        "after": 8901,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054955/co-gang-mu-quang.md"
+      ],
+      "after": "4887f83bab7f51cc50c5fb4da2e2ed3886a19812f498a633e0e13521056640a0",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Nếu muốn biết mình đã viết rõ hơn chưa, anh có thể đưa một trang cũ và một trang mới cho cùng một người đọc. Hãy nhờ họ kể lại điều họ vừa hiểu, rồi xem ở chỗ nào họ phải dừng để hỏi thêm. Đồng hồ bấm giờ không cho anh biết được điều ấy.\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Trước khi đi sâu vào việc giải mã các cấu trúc của sự nỗ lực, hãy đồng ý với nhau một điều rằng, sự khó khăn khi phải thực hiện một điều gì đó là tất yếu. Quá trình chuyển hóa từ một ý tưởng trừu tượng thành một thực thể vật chất, hay việc rèn luyện một kỹ năng từ mức độ sơ cấp lên mức độ tinh thông, luôn đòi hỏi sự cọ xát khắc nghiệt với các giới hạn của bản thân và môi trường khách quan.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "cong-dong-truong-tho.md": {
+      "before": "42218ee3ea7286ba179c456e8857c8686672f756a25d48e2dd259b07219de048",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 5 cộng đồng trường thọ sống thế nào?",
+      "body_review": {
+        "before": 9861,
+        "after": 10009,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054955/cong-dong-truong-tho.md"
+      ],
+      "after": "e6aac41e614d3089cbf034c75af935b7e26abfafe832115733a3924d9ce57088",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Ngay trong một làng, đường dốc có thể là quãng đi bộ hằng ngày của người này và là điều khiến người khác ngại ra khỏi nhà. Khi đọc về một thói quen chung, ta cần biết những ai đã được hỏi và những ai vắng mặt.\r\n",
+            "\r\n",
+            "## Cư dân các vùng xanh sống ở đâu?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Giả sử nhiều người trẻ chuyển đi làm xa, tỷ lệ người cao tuổi trong làng sẽ tăng dù tuổi thọ của từng người không hề đổi. Để biết có bao nhiêu người thực sự sống đến trăm tuổi, ta cần theo dấu cả một thế hệ sinh ra ở đó, kể cả những người đã rời làng, đồng thời kiểm tra xem tên và ngày sinh trong các giấy tờ có cùng chỉ một người hay không.\r\n",
+            "\r\n",
+            "Đó là một công việc khác hẳn với đến thăm vài gia đình sống lâu để tìm hiểu họ dùng bữa ra sao.\r\n",
+            "\r\n",
+            "### Vùng xanh là gì?\r\n"
+          ]
+        ],
+        [
+          32,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "cuoc-song-sau-cai-chet.md": {
+      "before": "1addb739729907ffb6bcef9b6ce9c8300bab8dfbfbcc240f3c91492eab2675bc",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Có cuộc sống sau khi chết không?",
+      "body_review": {
+        "before": 8307,
+        "after": 8348,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054955/cuoc-song-sau-cai-chet.md"
+      ],
+      "after": "bb38779f4e2dcd4630a48dfa0ee75185cdf43b5bf844031a64034ef594cbd851",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Người thân có thể tìm lại một giọng nói trong bản ghi cũ mà vẫn biết rõ người nói đã qua đời. Điều gì sẽ khác đi nếu lần này giọng nói ấy trả lời được một câu vừa mới hỏi?\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Khi đối diện với câu hỏi về cuộc sống sau cái chết, lăng kính tiếp cận đầu tiên và cũng mang tính chất thách thức mạnh mẽ nhất đối với các hệ thống niềm tin truyền thống chính là chủ nghĩa hoài nghi thực chứng và sự phân tích dựa trên nền tảng của khoa học vật lý.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "dinh-nghia-hanh-phuc.md": {
+      "before": "f57eea9c15c9184e0a34aea7c1c7661c51bc0664b1ba035e396e23f7b263795d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ta đang dùng định nghĩa hạnh phúc của ai?",
+      "body_review": {
+        "before": 10261,
+        "after": 10320,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054955/dinh-nghia-hanh-phuc.md"
+      ],
+      "after": "0a3bb78699d1ce3be9f8d47d7175934d21961766deedef512c093b0cdb0cb149",
+      "delta": [
+        [
+          29,
+          1,
+          [
+            "Giả sử phải giữ kín tin vui ấy một tháng, không được kể cho gia đình hay đăng lên mạng. Trong những việc sắp làm ở chỗ mới, việc nào vẫn khiến bạn mong cho chóng đến ngày đi làm? Có khi câu trả lời nằm ở một phần công việc mà chẳng ai nghĩ đến để chúc mừng.\r\n"
+          ]
+        ],
+        [
+          32,
+          0,
+          [
+            "\r\n",
+            "Việc xác lập một định nghĩa chính xác và phù hợp về hạnh phúc mang một tầm quan trọng vô cùng to lớn đối với sự tồn tại của nhân loại, chủ yếu bởi vì ngay từ trong bản chất ngôn ngữ và ý niệm, từ _hạnh phúc_ bản thân nó đã là một khái niệm vô cùng mơ hồ, trừu tượng và cực kỳ khó nắm bắt bằng các tiêu chuẩn đo lường định lượng thông thường.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "doi-pho-ham-muon.md": {
+      "before": "fba272b96008989f998342c74c98f3dc443b3efd45100c3517329030fa57f3bb",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Freud và Đức Phật nhìn ham muốn ra sao?",
+      "body_review": {
+        "before": 5776,
+        "after": 5894,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054955/doi-pho-ham-muon.md"
+      ],
+      "after": "cab10f13a090f112a94a8a3242289cee87bed86d33d804f4b00bd1f8ae56f942",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Hãy thử đặt hai buổi tối cạnh nhau. Một buổi, bạn học những hợp âm đầu tiên để chơi một bài mình thích. Buổi kia, bạn chơi đi chơi lại đúng chỗ chuyển giữa hai hợp âm mà vẫn vấp. Nếu đến đây bạn cất đàn, có thể bạn đã hết thích bài ấy. Cũng có thể bạn vẫn rất muốn chơi được cả bài, chỉ chưa tìm ra cách tập qua chỗ khó.\r\n",
+            "\r\n",
+            "Nhìn từ ngoài, cả hai câu chuyện đều kết thúc bằng cây đàn nằm im trong góc phòng. Muốn biết lần tới nên chọn một việc khác hay tìm người chỉ cách tập, ta phải hỏi kỹ hơn về lúc mình bắt đầu chán.\r\n",
+            "\r\n",
+            "## Câu hỏi của Violette\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "dong-thien-truc-lam.md": {
+      "before": "e2c4935b2f9b693afe532fed8449e288e1c493b4ce99a1f140e29c93a2e3c2c4",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thiền phái Trúc Lâm từ Yên Tử đến đời sống",
+      "body_review": {
+        "before": 8483,
+        "after": 8558,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054955/dong-thien-truc-lam.md"
+      ],
+      "after": "315f3afb77ed17d502e100f987fd10cb9cb15757dd90f0be3cf85c096a2c65a6",
+      "delta": [
+        [
+          30,
+          1,
+          [
+            "Nếu chỉ lần theo dấu chân lên núi, người đọc dễ bỏ qua quãng đường trở xuống. Ở dưới chân núi còn có triều đình, những lời thỉnh cầu và những công việc một vị vua khó lòng giao lại ngay cho người khác. Đặt hai chuyến đi cách nhau nhiều năm cạnh nhau, ta sẽ thấy câu hỏi tu ở đâu luôn đi cùng câu hỏi người đang lên núi còn gánh việc gì.\r\n"
+          ]
+        ],
+        [
+          33,
+          0,
+          [
+            "\r\n",
+            "Để có thể thấu hiểu trọn vẹn và đánh giá khách quan về giá trị của Thiền Trúc Lâm, chúng ta không thể chỉ tiếp cận nó thuần túy dưới lăng kính của giáo lý tôn giáo, mà bắt buộc phải đặt nó vào trong dòng chảy cuộn trào của bối cảnh chính trị, xã hội thời kỳ đầu nhà Trần. Trong tiến trình phát triển phức tạp của lịch sử tư tưởng, Thiền học thời kỳ này nổi lên như một nhánh học thuật đặc thù mà ở đấy, những dấu ấn về sự biến thiên của lịch sử, của những mưu đồ chính trị và những xung đột nhân sinh hiển hiện vô cùng rõ nét.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "dung-quan-ao-cu.md": {
+      "before": "f8ac67dd1aaf54c8b446e8088b2ac9fb3922e2cfc55c91e641b771e7d8635110",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tái sử dụng quần áo cũ sao cho hữu ích?",
+      "body_review": {
+        "before": 7502,
+        "after": 7568,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054955/dung-quan-ao-cu.md"
+      ],
+      "after": "fbc3819ba5f961c762d91b9f9f650a048f0386395b63fa3ea599a5bb90710dc7",
+      "delta": [
+        [
+          32,
+          1,
+          [
+            "Nếu định đem tặng, hãy thử cài lại hàng cúc, kéo thử khóa và nhìn kỹ đường may dưới cánh tay. Điều đáng hỏi là người nhận có thể mặc nó ngay hay sẽ phải tìm cách sửa một món đồ mà chính mình còn chưa biết sửa ở đâu. Có khi khâu lại chiếc cúc là việc nên làm trước cả lúc hỏi cho ai.\r\n"
+          ]
+        ],
+        [
+          35,
+          0,
+          [
+            "\r\n",
+            "Ngành công nghiệp thời trang hiện đại, đặc biệt là phân khúc thời trang nhanh, được vận hành dựa trên một mô hình kinh tế tuyến tính truyền thống: Khai thác tài nguyên, sản xuất hàng loạt, tiêu dùng nhanh chóng và cuối cùng là thải bỏ ra môi trường. Sự vận hành trơn tru của cỗ máy khổng lồ này được duy trì bằng việc liên tục tạo ra những xu hướng thẩm mỹ nhân tạo mới mẻ, kích thích khao khát sở hữu của người tiêu dùng và làm lu mờ đi những chi phí ngoại ứng sinh thái vô cùng lớn đang bị đẩy về phía các quốc gia đang phát triển.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "giang-sinh-tre-ngoan.md": {
+      "before": "9f5c332a720c35c6326cf4a72169200af92f1ffd818f042c55917223eda9d452",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ông già Noel nhận ra trẻ ngoan bằng cách nào?",
+      "body_review": {
+        "before": 9412,
+        "after": 9435,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-054955/giang-sinh-tre-ngoan.md"
+      ],
+      "after": "3bca5fb6c50dc9c909037d49e641a9fe6a0f87fab28cacdafc31d739e6771bf6",
+      "delta": [
+        [
+          30,
+          1,
+          [
+            "Nếu đứa trẻ quên hẳn chuyện quà cáp khi thấy em khóc, ta có đánh giá việc nhường đồ chơi khác đi không?\r\n"
+          ]
+        ],
+        [
+          33,
+          0,
+          [
+            "\r\n",
+            "Triết gia Immanuel Kant (1724 – 1804) đã đặt nền móng vững chắc cho đạo đức học nghĩa vụ, nơi giá trị đạo đức của một hành động không được đánh giá qua hậu quả hay lợi ích mà nó mang lại, mà phụ thuộc hoàn toàn vào động cơ nội tại của chủ thể khi thực hiện hành động đó. Trong tác phẩm nền tảng của mình là _Cơ sở của Siêu hình học Đạo đức_ (Immanuel Kant, 1785) – _Grundlegung zur Metaphysik der Sitten,_ ông lập luận rằng một ý chí tốt là thứ duy nhất trên thế giới có giá trị tự thân, vô điều kiện và không bị chi phối bởi bất kỳ yếu tố ngoại cảnh nào.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "giao-phai-pho-bien.md": {
+      "before": "6edb481cbc75cef2d3626103719358931e75ce6caecec605cce4121d9d429f75",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tôn giáo khác giáo phái ở điểm nào?",
+      "body_review": {
+        "before": 13311,
+        "after": 13338,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055514/giao-phai-pho-bien.md"
+      ],
+      "after": "d141c1deb587e81f2f5cb67ef843cfcbc86b176996c5f4f5f5399384faf7fb66",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Thử đổi tên nhóm ấy thành tên một tôn giáo đã quen thuộc từ nhỏ. Điều gì trong lời người hàng xóm vẫn còn khiến bạn lo?\r\n"
+          ]
+        ],
+        [
+          26,
+          0,
+          [
+            "\r\n",
+            "Trong nghiên cứu xã hội học tôn giáo, khái niệm giáo phái chưa bao giờ là một thuật ngữ trung lập mang tính mô tả khách quan. Trái lại, nó được sinh ra và vận hành như một công cụ phân loại mang đậm tính quy chuẩn, phản ánh quyền lực của đa số trong việc quyết định hệ thống niềm tin nào được phép tồn tại một cách danh chính ngôn thuận, và hệ thống nào phải bị đẩy vào bóng tối của sự phi pháp.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "hanh-phuc-dau-kho.md": {
+      "before": "bca4a031b82001bbf46187b6ef8c52bb1c25517938ab41aa20bc1b7c1475059c",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Có thể hạnh phúc khi người khác đau khổ?",
+      "body_review": {
+        "before": 8803,
+        "after": 8854,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055514/hanh-phuc-dau-kho.md"
+      ],
+      "after": "962dd360feb0e44b2c64fbda0b82cad9efd3a5f8457f4ac7fb51664cb1caf6e3",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Người bạn có thể đang cần một chuyến xe, một bữa ăn hay một người chịu ngồi cùng trong phòng chờ. Nỗi áy náy giúp ta nhớ đến họ. Nhưng nếu cứ mải xét xem mình có quyền vui hay không, ta có còn nghe được họ đang nhờ việc gì?\r\n"
+          ]
+        ],
+        [
+          26,
+          0,
+          [
+            "\r\n",
+            "Trong bất kỳ một hệ thống tư tưởng đạo đức học nào có tính đến bối cảnh xã hội thực tế, sự đối lập giữa hạnh phúc cá nhân và sự khốn cùng của tập thể luôn tạo ra một vùng xám đầy rẫy những mâu thuẫn và sự giằng xé. Đối với những nhà tư tưởng mang trong mình sự nhạy cảm lớn lao trước thời cuộc, việc tận hưởng một buổi sáng yên bình, một bữa ăn ngon hay một khoảnh khắc thăng hoa trong tình yêu thường đi kèm với một bóng ma của sự tội lỗi.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "hieu-ve-kho-dau.md": {
+      "before": "144f8e2393145497d3cc83f7b92c67ec98d0c45f8f1b340cefed4d56d8acaf27",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Hiểu chữ khổ trong Phật giáo thế nào?",
+      "body_review": {
+        "before": 11166,
+        "after": 11184,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055514/hieu-ve-kho-dau.md"
+      ],
+      "after": "3d582341460465edf5cdfa7dd49f0582d91d14b3a621b1b14a6453f87f035e33",
+      "delta": [
+        [
+          27,
+          1,
+          [
+            "Có phải ngay lúc đang vui, ta cũng đã muốn niềm vui ấy kéo dài theo ý mình?\r\n"
+          ]
+        ],
+        [
+          30,
+          0,
+          [
+            "\r\n",
+            "Để thấu hiểu trọn vẹn bản chất của Khổ, bước đi đầu tiên và mang tính quyết định là phải định vị chính xác khái niệm này bên trong hệ thống Tứ diệu đế, nền tảng giáo lý sơ khởi và quan trọng nhất mà Thích Ca Mâu Ni đã thuyết giảng tại vườn Lộc Uyển ngay sau khi ngài đạt được trạng thái giác ngộ viên mãn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "hieu-ve-tham-lam.md": {
+      "before": "26e7c13fb5ad212994cfa9694c7a2317ad12dc3addca91413887eb9fba881c73",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi nào mong muốn trở thành lòng tham?",
+      "body_review": {
+        "before": 6996,
+        "after": 7106,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055514/hieu-ve-tham-lam.md"
+      ],
+      "after": "e586862d50076ec6b87876108fd23dba737f3278d79b3ff24a06119bcdeb24c6",
+      "delta": [
+        [
+          29,
+          0,
+          [
+            "Giả sử có người dọn giúp tôi cả buổi chiều, pha sẵn một ấm trà rồi khép cửa lại cho tôi đọc. Sau vài trang, tôi bắt đầu tính xem mỗi tháng phải đọc bao nhiêu cuốn mới xong cái giá sách này. Lúc chưa có thì giờ, tôi mong được ngồi xuống với một cuốn sách. Sao đến lúc được ngồi yên, tôi lại chỉ muốn đọc cho chóng hết để chuyển sang cuốn khác?\r\n",
+            "\r\n",
+            "## Vì sao vừa có được lại thấy thiếu?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "Có thể tôi vẫn thích đọc. Chỉ là bên cạnh sự tò mò về câu chuyện đã xuất hiện một mong muốn khác, muốn thấy mình là người đã đọc hết từng ấy sách.\r\n",
+            "\r\n",
+            "### Lòng tham hình thành thế nào?\r\n"
+          ]
+        ],
+        [
+          40,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "hoc-ve-buong-xa.md": {
+      "before": "4e683e8b7301c2aa1e7535453b265d2c631628c436efd73f3a668b9833d73e37",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vô ngã giúp ta buông xả thế nào?",
+      "body_review": {
+        "before": 12191,
+        "after": 12256,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055514/hoc-ve-buong-xa.md"
+      ],
+      "after": "ec8d8ba18483b97f567f9589cf4324af57af2cecdab3565848ef8d47ce1a9d1e",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Một người đã nghỉ dạy nhiều năm vẫn có thể dừng lại rất lâu trước một cuốn sách bài tập mới, nghĩ xem sẽ giảng bài này cho học trò thế nào. Có cần bỏ luôn niềm vui ấy mới gọi là đã buông được công việc trước kia không? Hay điều có thể buông là ý nghĩ mình lúc nào cũng phải đứng lớp?\r\n"
+          ]
+        ],
+        [
+          25,
+          0,
+          [
+            "\r\n",
+            "Để có thể thấu triệt được cốt lõi của triết lý vô ngã, trước tiên chúng ta buộc phải giải phẫu và đối diện với một sự thật hiển nhiên nhưng thường xuyên bị ý thức con người phủ nhận: Đó là tính chất vô thường – anicca – của toàn bộ thế giới vật chất và tinh thần. Sự tồn tại không phải là một khối bê tông tĩnh lặng, mà là một quá trình liên tục của sự sinh ra, phát triển, suy tàn và tái tạo.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "hy-vong-nghich-canh.md": {
+      "before": "d53499acb7618b153d5d51e90a598cde35e22eb109889ce906432e987ae00b02",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nghịch cảnh có định nghĩa con người bạn?",
+      "body_review": {
+        "before": 8231,
+        "after": 8300,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055514/hy-vong-nghich-canh.md"
+      ],
+      "after": "a1618d39d329bd432e20d11750260a4be0dfe8806fcb9988c0cbf8240bc52064",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Một người kể lại chuyện cũ có thể biết đích xác hôm nào mình gặp được người đã giúp, việc nào làm thử rồi hỏng và đến lúc nào mới ngủ yên trở lại. Với người vừa gặp nạn sáng nay, tất cả những đoạn sau còn để trống. Khi nghe cùng một lời động viên, hai người đang đứng ở hai chỗ rất xa nhau trong câu chuyện.\r\n",
+            "\r\n",
+            "## Nhìn lại mình khi gặp khó khăn\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          30,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "im-lang-tu-tuong.md": {
+      "before": "9fba2e4b76ec9beb376b488b3e39af98118bdc30224476d566b9db7131ef6b92",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi im lặng là cách từ chối bị thao túng",
+      "body_review": {
+        "before": 7176,
+        "after": 7295,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055514/im-lang-tu-tuong.md"
+      ],
+      "after": "04000d8810ed96fb8f309d584827a8a5b66ec339b06450541ffa6f0c73ab88d7",
+      "delta": [
+        [
+          26,
+          0,
+          [
+            "Ta vẫn còn một cách trả lời khác. Hãy hỏi người vừa lên tiếng rằng mình đã làm việc gì khiến họ thấy bị đối xử ích kỷ. Có thể họ sẽ kể lại một việc mà ta sẵn lòng nhận lỗi. Nhưng để đi đến được việc ấy, trước hết ta phải bước ra ngoài hai chữ mà câu hỏi ban đầu dành sẵn cho mình. Lúc ấy ta mới bắt đầu bàn được với nhau.\r\n",
+            "\r\n",
+            "## Ngôn ngữ giới hạn suy nghĩ đến đâu?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Khi bất chợt nhận ra một khuôn mặt quen mà không nhớ nổi tên, ta đang biết điều gì về người ấy? Có khi phải đến tối, cái tên mới trở lại, rất lâu sau khi ta đã chào nhau ngoài phố.\r\n",
+            "\r\n",
+            "### Ngôn ngữ có quyết định tư duy không?\r\n"
+          ]
+        ],
+        [
+          37,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "khuon-mat-chan-thanh.md": {
+      "before": "210f5a9dca067dbeda091deadd6323bb42a427a09a10f1e59c85eea4fcad96ca",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ta nhận ra sự chân thành từ khuôn mặt?",
+      "body_review": {
+        "before": 5761,
+        "after": 5886,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055514/khuon-mat-chan-thanh.md"
+      ],
+      "after": "f2564c49502fe0cead479f4cc3965e123de60806852371d3c802faa2bb8273ed",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Hãy thử nhớ lại lần đầu gặp một người mà bây giờ bạn rất thân. Bạn có còn nhớ mình đã nghĩ gì về nét mặt họ hôm ấy không? Cái nhíu mày từng khiến bạn tưởng người ấy khó chịu có thể là dấu hiệu mà sau này bạn nhận ra mỗi khi họ cố nghe cho rõ một câu nói nhỏ.\r\n",
+            "\r\n",
+            "Qua nhiều lần gặp, ta học được cách đọc một gương mặt riêng. Ta biết nụ cười nào báo hiệu một câu nói đùa, lúc nào người ấy sắp khóc dù vẫn đang cười. Khi bảo nhìn mặt đã thấy đáng tin, liệu ta đang nhìn thấy những đường nét trước mắt hay nhớ đến những lần người ấy đã giữ lời?\r\n",
+            "\r\n",
+            "## Vì sao một khuôn mặt trở nên thân thuộc?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          30,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "kiem-tra-dao-duc.md": {
+      "before": "d6a582d2da054fbea51aa76900cbe347da40e1942c453cacbe609f5927597bad",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Trả xe đẩy có phải phép thử đạo đức?",
+      "body_review": {
+        "before": 7996,
+        "after": 8013,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055514/kiem-tra-dao-duc.md"
+      ],
+      "after": "f74ea6e8edaa381a73763bdee734351c42d433d2ff5ff7689b0a84f7f8760914",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Nếu có người đứng nhìn từ xa, điều gì trong quyết định của tôi sẽ khác đi?\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Câu hỏi triết học nằm ở vị trí trung tâm của bài kiểm tra xe đẩy hàng chính là việc truy vấn xem liệu một cá nhân có thực sự sở hữu một loại la bàn đạo đức nội tâm hay không. Vấn đề này đã làm đau đầu các nhà tư tưởng trong suốt hàng thiên niên kỷ, bởi nó chạm đến bản chất sâu xa nhất của sự tồn tại con người.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "kiet-tac-the-ky-xxi.md": {
+      "before": "bcc9aa94ae63550113d450613b1a59e8c43c47743253d421c62f83117b7724d5",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 5 cuốn sách triết học thế kỷ XXI nên đọc",
+      "body_review": {
+        "before": 13183,
+        "after": 13220,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055912/kiet-tac-the-ky-xxi.md"
+      ],
+      "after": "9ecfcf130dabea7aa7567edcbd60fc75b37cd8ce34a78d96c0527a1442de2532",
+      "delta": [
+        [
+          29,
+          1,
+          [
+            "Thử để nguyên cái giá phải trả và chỉ đổi khoảng cách giữa ta với đứa trẻ. Ở khoảng cách nào ta bắt đầu thấy việc cứu em là chuyện có thể tùy lòng tốt của mình?\r\n"
+          ]
+        ],
+        [
+          32,
+          0,
+          [
+            "\r\n",
+            "Peter Singer là một triết gia lỗi lạc người Úc, đồng thời cũng là một khách mời phỏng vấn vô cùng quen thuộc của nền tảng tư tưởng Big Think, ông nổi tiếng trên toàn thế giới với sự ủng hộ mạnh mẽ và kiên định đối với chủ nghĩa vị lợi cũng như sự tập trung chuyên sâu vào lĩnh vực đạo đức ứng dụng.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "kinh-te-phat-giao.md": {
+      "before": "6ec338226847e4c82caea76cabaee002e85e5ae2b5af417d27b845bbc934e983",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Lao động trong kinh tế học Phật giáo",
+      "body_review": {
+        "before": 10223,
+        "after": 10273,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055912/kinh-te-phat-giao.md"
+      ],
+      "after": "5468919ea086dfd1e5d744500b4f0a664337f25cbc951b43d9ab6c5137f065e7",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Muốn biết người thợ được lợi gì từ chiếc máy mới, ta có thể hỏi sau một ngày làm việc anh còn đủ sức làm gì, sau một năm anh học thêm được nghề gì và nếu đổi xưởng anh có thể tự mình làm trọn một món đồ nào.\r\n"
+          ]
+        ],
+        [
+          25,
+          0,
+          [
+            "\r\n",
+            "Đối với người quản lý chỉ nhìn vào chi phí, giảm số giờ lao động có thể là một thành công. Đối với người thợ, cần hỏi thêm thời gian tiết kiệm được thuộc về ai và phần việc còn lại có cho họ sử dụng tay nghề hay không.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "ky-uc-chan-thuc.md": {
+      "before": "f927453f2faf8ba65f71824bbfb80cbafeb2731b09b88654efcda8fe44b115ab",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao ký ức sai vẫn có vẻ chân thực?",
+      "body_review": {
+        "before": 6863,
+        "after": 6977,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055912/ky-uc-chan-thuc.md"
+      ],
+      "after": "e4a00adbcfc424079ca492909feab6e8161ac08335ca781ad1e4c6a44ef1b529",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Hãy thử che tấm ảnh ấy đi và kể lại những gì xảy ra ngay sau lúc bấm máy. Ai cầm khăn, dưới chân là đá hay cát, có ai gọi mình quay lại không? Nhớ thêm được một chi tiết ngoài khung ảnh có thể khiến ta tự tin hơn. Nhưng nếu người chụp đã kể chuyện ấy nhiều lần thì sao? Ai là người đầu tiên nhắc đến chiếc áo?\r\n",
+            "\r\n",
+            "## Trí nhớ phân biệt nguồn thông tin ra sao?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Có khi ta còn nhớ cả góc nhìn từ phía người chụp. Trong khi đó, nếu quả thật đang nhìn qua mắt mình lúc còn nhỏ, ta khó có thể thấy toàn bộ khuôn mặt mình đang cười về phía ống kính.\r\n",
+            "\r\n",
+            "### Từ hình ảnh đến ký ức\r\n"
+          ]
+        ],
+        [
+          38,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "ky-uc-qua-khu.md": {
+      "before": "b427bb9ff2147afa4267abf6a54bcc034a8198dc96fe28df45d5d08f83e829ee",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Buông bỏ quá khứ có cần phải quên?",
+      "body_review": {
+        "before": 7894,
+        "after": 7959,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055912/ky-uc-qua-khu.md"
+      ],
+      "after": "7361f59456f67a10cb020e76ac2a645463b0d0795b8ecd0b26eda858802ac38d",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Thử đặt cạnh nhau hai buổi tối cùng viết về một lời từ biệt. Một buổi chỉ dừng lại khi ta đã chép cho đúng điều người kia từng nói. Buổi khác, ta viết thêm điều mình muốn làm vào sáng mai. Cùng trở về một kỷ niệm, vì sao có hôm khép sổ lại ta vẫn thấy mình đang đứng nguyên ở chỗ cũ?\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Khát vọng muốn xóa sạch những ký ức đau buồn ra khỏi tâm trí là một phản xạ tự nhiên của con người nhằm bảo vệ bản thân khỏi những tổn thương tâm lý tiếp diễn. Khi đối mặt với sự mất mát hoặc sự phản bội, trực giác thường mách bảo chúng ta rằng việc cắt đứt hoàn toàn mọi liên hệ với nguồn gốc của nỗi đau là phương thức trị liệu hiệu quả nhất.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "lich-su-tru-ta.md": {
+      "before": "3c1f466b36cd06bf96f3b478846d46173db3fec208788b0310618aa596eeb71e",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Lịch sử trừ tà từ Tân Ước đến ngày nay",
+      "body_review": {
+        "before": 8848,
+        "after": 8911,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055912/lich-su-tru-ta.md"
+      ],
+      "after": "3ea73554f6709b4b7d6e4a1c632a780a2d9262fd8fbe33f7d86d29f1ebfad2ce",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Trong một câu chuyện, người được chữa lành có thể lên tiếng, đám đông có thể sợ hãi, còn người thuật chuyện dành lời cuối cho một nhân chứng. Lần theo từng tiếng nói ấy giúp ta hiểu sự kiện được kể có ý nghĩa gì trong đời sống của cộng đồng. Ai nhớ đến sự việc ấy và kể lại cho ai?\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Để thấu hiểu được sức sống mãnh liệt và sự tồn tại dai dẳng của nghi thức trừ tà trong xã hội hiện đại, chúng ta bắt buộc phải quay ngược dòng thời gian để khảo sát những nền tảng thần học đầu tiên của nó. Khác biệt hoàn toàn với một số giáo lý hoặc thực hành của nhà thờ vốn được hình thành và bổ sung muộn màng trong quá trình phát triển của các thiết chế tôn giáo, thực hành trừ tà sở hữu một cơ sở thần học vô cùng vững chắc và xuất hiện dày đặc ngay trong các văn bản thiêng liêng cốt lõi của Kinh Thánh.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "lua-chon-cai-chet.md": {
+      "before": "0e6910bfb671404c3848dd315cd91a54c6ec8b661aceddf6afcc1820731e6283",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Người sắp mất có chọn được lúc ra đi?",
+      "body_review": {
+        "before": 5796,
+        "after": 5986,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055912/lua-chon-cai-chet.md"
+      ],
+      "after": "341b46a7bb834c3559f60b2e3a2e444df8258a9d83dd2d83817c8c943a6d9c75",
+      "delta": [
+        [
+          22,
+          0,
+          [
+            "Người ở lại thường nhớ rất rõ lần cuối mình nắm tay người thân, lúc bác sĩ ghé qua hay tiếng điện thoại báo một người nữa sắp về tới. Những mốc ấy giúp gia đình kể lại một ngày rất khó kể. Nhưng từ việc hai điều xảy ra sát nhau đến việc biết người nằm trên giường đã định chờ ai, còn một khoảng mà lời kể khó lấp đầy.\r\n",
+            "\r\n",
+            "Với người vừa bước ra ngoài lấy nước, câu hỏi ấy có thể trở thành nỗi day dứt suốt nhiều năm. Ta có thể lắng nghe điều họ tiếc nuối mà không cần đoán hộ người đã mất vì sao họ ra đi đúng lúc ấy.\r\n",
+            "\r\n",
+            "## Ta có thể biết gì về phút cuối?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ],
+        [
+          42,
+          1,
+          [
+            "Trong lúc chờ, cũng có người cần được nhắc rằng họ có thể nghỉ một lát và nhờ người bên cạnh thay mình ngồi lại.\r\n"
+          ]
+        ],
+        [
+          45,
+          0,
+          [
+            "\r\n",
+            "Trong những cách lý giải về nhu cầu quây quần, lý thuyết gắn bó gợi ra một điều gần gũi. Khi sợ hãi, đau đớn hay đứng trước một thay đổi quá lớn, ta thường tìm đến một người mà trước đây ta từng cảm thấy yên ổn khi ở cạnh. Có khi người ấy không biết phải làm gì. Sự quen thuộc của tiếng bước chân, giọng nói, cách họ kéo chiếc ghế đến gần đã có ý nghĩa riêng.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Có thể cả hai gia đình đều đã thay nhau chăm sóc suốt nhiều tháng. Việc ai có mặt trong vài phút cuối không kể hết được những đêm người ấy đã thức, những lần đã nắm tay hay những điều hai người kịp nói với nhau.\r\n"
+          ]
+        ],
+        [
+          117,
+          0,
+          [
+            "\r\n",
+            "Theo hướng dẫn của Dịch vụ Y tế Quốc gia Anh, trong những giờ hoặc ngày cuối đời, người bệnh có thể ngủ nhiều hơn, khó nuốt và thở không đều. Có lúc giữa 2 nhịp thở là một khoảng ngừng dài. Dù được báo trước về các thay đổi này, gia đình vẫn khó biết chính xác lúc nào người thân sẽ mất.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "mua-rung-tam-hon.md": {
+      "before": "950778bac5aff893d80373cf36beff4546e98a48d9c31aa6789b1bb3bba4aa72",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nghe mưa rừng và giữ an toàn khi trời đổ mưa",
+      "body_review": {
+        "before": 4589,
+        "after": 4651,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055912/mua-rung-tam-hon.md"
+      ],
+      "after": "f3247fa25033f995f07d3ac486016e63763375e03217c010010264907fe723d4",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Vẫn có một cách nghe mưa trong rừng mà chẳng phải bước ra giữa cơn dông. Đợi lúc mưa đã tạnh và trời yên, từ chỗ ở nhìn sang tán cây, ta có thể còn thấy những giọt nước rất lớn rơi xuống từng quãng. Cơn mưa ở khoảng sân trống đã kết thúc, còn dưới tán lá thì hình như chưa.\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Một phần nước mưa sẽ trở lại không khí, một phần ngấm xuống đất, một phần chảy về suối. Trước khi chia ra ngần ấy ngả, giọt nước còn đi qua một quãng đường rất khác nhau tùy nơi nó rơi xuống. Từ dưới mái hiên nhìn ra, ta có thể theo dõi một đoạn đường ấy trên những tán cây ngay trước mắt.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "nghi-thuc-ton-giao.md": {
+      "before": "0f00eb95cdbec6032bc49215944606525dedfc6f054716b82bd32a9bd0f9227f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ý nghĩa của nghi thức Phật giáo hằng ngày",
+      "body_review": {
+        "before": 7849,
+        "after": 8004,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055912/nghi-thuc-ton-giao.md"
+      ],
+      "after": "3edcb0b7829f238c48b1968d55a88a6e29aa6e3b4ccc0581e5a0932273366148",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Nếu có một đứa trẻ đứng bên cạnh hỏi vì sao phải thay nước trước, ta có thể trả lời rằng ở nhà xưa nay vẫn làm thế. Nhưng nếu hôm ấy chính tay em bưng chén nước đầy, đi thật chậm để khỏi sánh ra ngoài rồi đặt lên chỗ vừa lau sạch, có lẽ em đã hiểu thêm đôi điều mà câu trả lời của người lớn chưa nói tới.\r\n",
+            "\r\n",
+            "## Nghi thức ở nhà và ở chùa\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Đến một ngôi chùa lạ, người đã quen việc lễ ở nhà cũng có thể dừng lại nhìn xem mọi người để giày dép ở đâu, bước theo lối nào và lúc nào nên giữ yên lặng.\r\n",
+            "\r\n",
+            "### Khuôn phép trong sinh hoạt\r\n"
+          ]
+        ],
+        [
+          33,
+          2,
+          []
+        ],
+        [
+          98,
+          1,
+          [
+            "Trong những cử chỉ bên ngoài ấy, lòng tôn kính được bày tỏ như thế nào?\r\n"
+          ]
+        ],
+        [
+          101,
+          0,
+          [
+            "\r\n",
+            "Trong truyền thống tư tưởng cốt tủy của Phật giáo, khái niệm Tam bảo bao gồm Phật, Pháp và Tăng, luôn được tất cả tín đồ xem là ba ngôi báu cao quý nhất trên thế gian, là chỗ dựa tinh thần vững chắc và an toàn nhất cho mọi chúng sinh đang lặn hụp trên con đường tìm kiếm sự giải thoát khỏi vòng luân hồi.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Nếu vừa cúi đầu trước bàn Phật rồi quay ra lớn tiếng với người vô tình đứng chắn lối, có lẽ ta đã có ngay một việc để nhìn lại.\r\n"
+          ]
+        ],
+        [
+          169,
+          0,
+          [
+            "\r\n",
+            "Khi một người chủ động vượt qua những rào cản của lối sống trần tục để tìm đến và tham gia vào các nghi lễ tôn giáo với một thái độ nghiêm túc, khiêm nhường và lòng thành kính tuyệt đối, họ sẽ tự mở ra cho mình một cơ hội tuyệt vời để bước vào quá trình tỉnh thức tâm linh và chiêm nghiệm sâu sắc về bản thân mình.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "nguoi-tre-truong-thanh.md": {
+      "before": "908984ed125c49766f66ff418a8dc07326a7fb9506263a51858ee3796bf107d6",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Học gì, làm gì sau khi tốt nghiệp cấp ba?",
+      "body_review": {
+        "before": 8883,
+        "after": 8931,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055912/nguoi-tre-truong-thanh.md"
+      ],
+      "after": "ad8f4ea2e1c20196e69fac3fdc5b1c4c4b135848792962eb3562cac4077f5c75",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Có những quyết định còn có thể thử trước khi chọn. Chẳng hạn, người muốn học nghề bếp có thể xin theo một ca làm việc để biết cả phần chuẩn bị trước lúc mở cửa và việc dọn dẹp khi người khách cuối cùng đã ra về.\r\n",
+            "\r\n",
+            "## Tự quyết và trách nhiệm của người trẻ\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          29,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "nguon-goc-ton-giao.md": {
+      "before": "8e3ffb81be88d65ece03b0ea3fe125c8508ac0da0c53114534b68891ba33ccc0",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tư tưởng vô chính phủ trong 4 tôn giáo",
+      "body_review": {
+        "before": 10478,
+        "after": 10545,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-055912/nguon-goc-ton-giao.md"
+      ],
+      "after": "55dc7fe2ec0674447c0662cd24f1277765c444fc665237a2b3aa04ea4ba6e9db",
+      "delta": [
+        [
+          29,
+          1,
+          [
+            "Có thể bắt đầu bằng một việc rất cụ thể. Một người từ chối cầm vũ khí vì tin mình phải yêu cả kẻ thù. Trong mắt người ra lệnh, đó là hành vi bất tuân. Với chính người ấy, đó lại là cách giữ trọn một lời dạy. Muốn hiểu lựa chọn này, ta cần biết họ coi mệnh lệnh nào có quyền ràng buộc mình.\r\n"
+          ]
+        ],
+        [
+          32,
+          0,
+          [
+            "\r\n",
+            "Mặc dù lịch sử trung cổ của châu Âu thường gắn liền hình ảnh của Cơ Đốc giáo với quyền lực tuyệt đối của các quân vương và các chiến dịch Thập tự chinh đẫm máu, nhưng việc quay trở lại với những văn bản nguyên thủy lại cho thấy một bức tranh hoàn toàn đối lập. Thật đáng ngạc nhiên đối với giới nghiên cứu lịch sử chính trị, cả các nhà tư tưởng Cơ Đốc giáo thời kỳ đầu và các văn bản gốc của Kinh Thánh đều chứa đựng những quan điểm có xu hướng ủng hộ mạnh mẽ cho tư tưởng vô chính phủ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "nhan-tinh-danh-mat.md": {
+      "before": "f3f7c2d0a5a784cae46ffe5f6fe55bfaf3f6aceefbdfb9ea70e661b7bd478c88",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Kierkegaard và 2 cách đánh mất chính mình",
+      "body_review": {
+        "before": 7063,
+        "after": 7120,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060321/nhan-tinh-danh-mat.md"
+      ],
+      "after": "c3d490e25b153181756c61661e69d8a4028cf2db7faeea016e6b0fe4d59c59a2",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Người thừa kế một cửa hiệu có thể không đủ tiền đóng cửa để đi học xa. Nhưng việc ấy khác với nhận định rằng mình chỉ có thể bán hàng suốt đời. Giữa hai câu nói còn có những khả năng nào, và vì sao có những lúc người trong cuộc khó lòng thấy được chúng?\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Theo triết học của Kierkegaard, cái hữu hạn đại diện cho những giới hạn vật lý, sinh học và những quy tắc xã hội đã được định hình một cách cứng nhắc, những thứ cấu thành nên vỏ bọc bề ngoài của con người. Ở phía hữu hạn của cây cầu nằm những điều kiện cố định của tất cả những gì chúng ta là ở thời điểm hiện tại.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "niem-tin-an-thit-nguoi.md": {
+      "before": "e67775845bd2aeaf3ee5960ff9a11d6684c4dbba458bf2e5cd117375633e3d00",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao con người ghê sợ tục ăn thịt người?",
+      "body_review": {
+        "before": 8009,
+        "after": 8058,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060321/niem-tin-an-thit-nguoi.md"
+      ],
+      "after": "cb51f5c91e4e0be8817e4fd3d7c71295bd011555d16ee2b4ab4540246f4cec6d",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Hãy thử thay đổi từng điều một trong số những điều kiện trong tình huống giả định. Nếu không biết người đã mất mong muốn gì, ta dựa vào đâu để quyết định? Nếu đã biết rất rõ, phần nào trong sự phản đối của ta vẫn còn nguyên?\r\n"
+          ]
+        ],
+        [
+          29,
+          0,
+          [
+            "\r\n",
+            "Khi cố gắng thiết lập một khung pháp lý và đạo đức để đánh giá hành vi ăn thịt xác người, các học giả thường có xu hướng tìm đến các hệ thống triết học thế tục, nơi mà các quy chuẩn được xây dựng hoàn toàn dựa trên lý trí và logic thay vì các giáo điều thần thánh. Trong không gian tranh luận này, bất kỳ một câu hỏi nào liên quan đến tính đúng sai về mặt đạo đức của một hiện tượng cụ thể đều sẽ trở thành chiến trường khốc liệt giữa các trường phái tư tưởng lớn của triết học phương Tây.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "phan-bien-hoai-nghi.md": {
+      "before": "8a340f5efe48bfec83d82add745fa1194b0445a128b49437ef6985e723337627",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi nào hoài nghi trở thành ngụy biện?",
+      "body_review": {
+        "before": 8940,
+        "after": 8996,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060321/phan-bien-hoai-nghi.md"
+      ],
+      "after": "e99cb3e85de6e05255f477a7fbea07ea85cbceb8b6685e3d14383c85ffb215dc",
+      "delta": [
+        [
+          27,
+          1,
+          [
+            "Bây giờ giả sử tôi nói ngay từ đầu rằng bất cứ tài liệu nào bạn đưa ra cũng có thể là giả. Muốn tiếp tục cuộc trao đổi, có lẽ bạn sẽ phải hỏi ngược lại xem tôi sẵn lòng thừa nhận điều gì làm bằng chứng và vì sao tôi chọn tiêu chuẩn ấy.\r\n"
+          ]
+        ],
+        [
+          30,
+          0,
+          [
+            "\r\n",
+            "Lịch sử phát triển của khoa học thực chứng là một cuộc đấu tranh không ngừng nghỉ giữa khát vọng vươn tới chân lý tuyệt đối và sự chấp nhận những giới hạn nội tại của nhận thức con người. Trong thế giới hiện đại, các nhà nghiên cứu đã dành ra hàng thập kỷ để tích lũy được một khối lượng bằng chứng khổng lồ, đủ sức nặng để chứng minh rằng thói quen hút thuốc lá là nguyên nhân trực tiếp gây ra căn bệnh ung thư, rằng sự biến đổi khí hậu toàn cầu đang diễn ra là do các hoạt động của con người, và rằng các chương trình tiêm chủng vaccine là an toàn và mang lại hiệu quả bảo vệ sinh mạng.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "phu-dinh-nhu-cau.md": {
+      "before": "8b12afc961e84e5dc81e32219129ae0b6efd444f4d1fb6b516f22e9e9e99afef",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tháp nhu cầu Maslow có thứ tự cố định không?",
+      "body_review": {
+        "before": 7410,
+        "after": 7470,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060321/phu-dinh-nhu-cau.md"
+      ],
+      "after": "b96f75158e049c05aa63aaca71abe8f58b891f9f72b3466e86a1dbc7bc71f699",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Nếu chỉ nhìn vào mức lương bị bỏ qua, người ngoài có thể thấy quyết định ấy rất khó hiểu. Nhưng người vừa từ chối có thể còn phải tính xem sau mỗi ngày làm việc mình có dám kể cho con nghe mình kiếm sống bằng cách nào. Hai mối lo ấy có khi xuất hiện cùng một lúc.\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Dưới góc nhìn của đời sống xã hội thông thường, khái niệm về sự chân thật thường bị giản lược và gán ghép trực tiếp với những hành vi mang tính phản kháng, cụ thể là việc từ chối tuân phục các khuôn mẫu và quy định đã được thiết lập sẵn bởi đám đông. Nhiều người trong xã hội tin rằng, để sống một cuộc đời có ý nghĩa sâu sắc và thực sự thuộc về sự kiểm soát của chính mình, cá nhân buộc phải thực hiện những cuộc chia ly quyết liệt với các chuẩn mực cộng đồng, dấn thân vào những con đường phi truyền thống và đầy rẫy sự bất trắc.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "phuong-tien-cong-cong.md": {
+      "before": "bd2c6ec79459eccbb3dec287a41a3b894e8f5c318a5f495a092052e81ecaa890",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Đi phương tiện công cộng sao cho thuận tiện?",
+      "body_review": {
+        "before": 8731,
+        "after": 8798,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060321/phuong-tien-cong-cong.md"
+      ],
+      "after": "2b6f69879a81fb2140fbea8999fed45a536aa578e7be0fbb46f715186a1768f9",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Thử tính giờ từ lúc khóa cửa nhà đến lúc ngồi vào bàn làm việc. Ghi riêng thời gian đi bộ đến trạm, chờ xe, ngồi trên xe và sang đường. Đến chiều, làm lại phép tính theo chiều ngược lại. Chỉ một chỗ sang đường cách xa trạm trả khách cũng có thể khiến tuyến thuận tiện buổi sáng trở nên bất tiện lúc tan làm.\r\n"
+          ]
+        ],
+        [
+          29,
+          0,
+          [
+            "\r\n",
+            "Sự phức tạp của cấu trúc không gian đô thị và sự đa dạng trong nhu cầu di chuyển của con người đòi hỏi một hệ thống phân loại các phương thức vận tải sinh thái một cách khoa học và mang tính thực tiễn cao. Một mạng lưới giao thông bền vững không bao giờ dựa dẫm vào một giải pháp duy nhất, mà là sự tích hợp hài hòa của nhiều loại hình phương tiện khác nhau, mỗi loại hình được thiết kế để tối ưu hóa hiệu suất năng lượng và thời gian cho một cự ly không gian nhất định.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "sai-lam-an-chay.md": {
+      "before": "d23ffb279f7741925183fc467038cb06d8952172c76e78140ec69d3c8e3cfdc5",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ăn chay có đủ chất không? Những ngộ nhận",
+      "body_review": {
+        "before": 4998,
+        "after": 5059,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060321/sai-lam-an-chay.md"
+      ],
+      "after": "329e30b0b52df1d087aec2d23dea601cc5e697747fee9fae83e1f117a821402f",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Chẳng hạn, một bát đậu nấu mềm, ít rau xào và cơm có thể cung cấp cả đạm lẫn chất xơ. Còn với vitamin B12, người ăn thuần thực vật cần để ý nguồn thực phẩm được bổ sung vitamin này hoặc chế phẩm bổ sung phù hợp. Chỉ nhìn màu xanh trên đĩa khó biết bữa ăn còn thiếu gì.\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Khi phân tích các hệ thống niềm tin liên quan đến chế độ ăn uống, khối rào cản lớn nhất và kiên cố nhất thường xoay quanh vấn đề an toàn dinh dưỡng và năng lực duy trì thể trạng sinh lý. Sự thống trị của mô hình dinh dưỡng phương Tây trong thế kỷ XX đã vô tình thiết lập một hệ tiêu chuẩn kép, trong đó các sản phẩm có nguồn gốc động vật được mặc định đặt ở vị trí tối thượng của tháp dinh dưỡng, trong khi thực vật bị đẩy xuống vai trò phụ trợ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "tha-thu-ke-thu.md": {
+      "before": "bc8814e9fc2853851c53d4b4f161ae4ec62123731aad1e0a173f892bfe97feed",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Có nên tha thứ cho người làm mình tổn thương?",
+      "body_review": {
+        "before": 8013,
+        "after": 8092,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060321/tha-thu-ke-thu.md"
+      ],
+      "after": "9e6901ae05ae47f833309690dea6349c27ffc9192c4d9a5cf35dd138208c0cbd",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Nếu hai người vẫn phải cùng chăm sóc cha mẹ, có lẽ họ sẽ cần thỏa thuận ai đưa mẹ đi khám và ai ở lại buổi tối, ngay cả khi chưa ai sẵn lòng nhắc đến chuyện cũ. Cách họ thay phiên nhau trong tuần tới không cho ta biết họ đã tha thứ cho nhau đến đâu. Nó chỉ cho thấy họ đã tìm ra một việc vẫn có thể làm chung trong lúc còn bất đồng.\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Để có thể tìm ra một phương thức ứng xử phù hợp và mang tính trí tuệ trước những người đã gây ra sự đau khổ cho mình, nhiệm vụ mang tính phương pháp luận đầu tiên là phải tiến hành mổ xẻ nguyên nhân gốc rễ và bản chất của những sự va chạm trong xã hội đương đại. Không một cuộc xung đột nào đột nhiên xuất hiện từ hư không; chúng luôn là kết quả tất yếu của quá trình tương tác giữa những cá thể mang trong mình những hệ quy chiếu hoàn toàn khác biệt về mặt nhận thức, văn hóa và lợi ích sinh tồn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "thach-thuc-noi-tai.md": {
+      "before": "5ebb6164b38ea8dadb64f096d5df349d51f2648a507bb82f2f8005a07df9c2c7",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Điều gì khiến ta tự cản trở công việc?",
+      "body_review": {
+        "before": 13117,
+        "after": 13172,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060321/thach-thuc-noi-tai.md"
+      ],
+      "after": "907c73b47cd95320983cb1203754ce3920b4b2dcc010df23caf18f9655858f72",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Chỉ nhìn ngày sửa cuối cùng trên tập tin, ta khó phân biệt người chưa biết mở đầu với người đã viết đi viết lại mười lần mà lần nào cũng xóa. Một lời nhắc ngồi vào bàn có thể đến rất đúng lúc với người này và chẳng giúp được gì cho người kia.\r\n"
+          ]
+        ],
+        [
+          29,
+          0,
+          [
+            "\r\n",
+            "Quá trình tự nhận thức của con người hiếm khi đạt được sự toàn diện và chính xác tuyệt đối nếu chỉ dựa vào lăng kính chủ quan của chính cá nhân đó. Trong cấu trúc của sự giao tiếp xã hội đa chiều, sự góp ý và phản biện từ những người xung quanh đóng vai trò như một cơ chế hiệu chỉnh mang tính sống còn, giúp chủ thể bù đắp những điểm mù nhận thức và thiết lập một góc nhìn khách quan, đa diện hơn về năng lực cũng như phẩm chất của bản thân.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "than-kinh-tam-tri.md": {
+      "before": "149f6172f4918c471884bc41d9968ab1d0b6edd95db5c80fa888e8624941da94",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Não bộ khi thiền và cầu nguyện",
+      "body_review": {
+        "before": 5403,
+        "after": 5473,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060321/than-kinh-tam-tri.md"
+      ],
+      "after": "065d99778e6e259a980738ec6d1ccf9c910dc33ee92846075960127064e2d881",
+      "delta": [
+        [
+          32,
+          0,
+          [
+            "Chẳng hạn, một thay đổi ghi được trong vài phút có thể liên quan đến cách người tham gia thở, nghe lời hướng dẫn hay giữ yên thân mình. Muốn biết phần nào gắn với việc cầu nguyện, ta phải cân nhắc cả việc người ấy làm trong những phút được chọn để so sánh. Nếu đổi hoạt động so sánh, liệu ta còn nhận ra cùng một khác biệt?\r\n",
+            "\r\n",
+            "## Thần kinh học và câu hỏi về sức khỏe\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          37,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "thay-tro-hien-dai.md": {
+      "before": "061caeae95891d1b689560a4b4a795090a97738f5262b6d74bb685e7691cbe3d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tôn sư trọng đạo khi học trò được quyền hỏi",
+      "body_review": {
+        "before": 9721,
+        "after": 9790,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060641/thay-tro-hien-dai.md"
+      ],
+      "after": "2e7f6dcc74f37951aeae6d77ef1e95c7c90e6cdb669f3c7e601ea49a112392ef",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Có một cách để cả lớp cùng kiểm tra mà không ai phải vội nhận phần đúng. Người thầy mời học trò viết cách làm của em ở nửa bảng còn lại. Đến dòng đầu tiên hai kết quả bắt đầu khác nhau, cả thầy lẫn trò dừng lại. Điều gì trong cách thầy đón nhận câu hỏi khiến lần sau một học trò khác cũng dám giơ tay?\r\n"
+          ]
+        ],
+        [
+          29,
+          0,
+          [
+            "\r\n",
+            "Để có thể đưa ra những đánh giá khách quan về sự đứt gãy hay những biến đổi của tình thầy trò trong bối cảnh hiện tại, nhiệm vụ đầu tiên và mang tính phương pháp luận là phải quay ngược trở lại để tái thiết lập và thấu hiểu một cách trọn vẹn bức tranh của mô hình tương tác giáo dục trong quá khứ. Trong các giai đoạn lịch sử trước khi mạng lưới internet và các thiết bị viễn thông di động trở thành những công cụ thống trị đời sống giao tiếp, mối quan hệ giữa giáo viên và học sinh được duy trì dựa trên một nền tảng vật lý vô cùng chặt chẽ và mang tính trực diện cao độ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "thien-khi-lam-viec.md": {
+      "before": "a700bdf6220bdb41580d1b750c3d572a997f467f1aea76140e0e2bdfe58db445",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thiền khi làm việc bắt đầu từ một việc",
+      "body_review": {
+        "before": 6941,
+        "after": 7019,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060641/thien-khi-lam-viec.md"
+      ],
+      "after": "7f511e37e05a563ea300d9f1f65d8cecc5f37e62757f33b16d7d6dad9b3cf6bf",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Thử viết nốt câu ấy bằng cách để trống đúng chỗ cần điền số. Có khi mấy câu tiếp theo đã có sẵn trong đầu, và đến lúc viết xong cả đoạn bạn mới biết cần tra thêm một số khác để so sánh. Hai lần rời trang viết có thể gộp lại thành một. Nhưng vì sao ngay lúc gặp chỗ trống đầu tiên, ta thường muốn bỏ dở câu để đi tìm cho ra đáp án?\r\n",
+            "\r\n",
+            "## Vì sao ta khó làm từng việc một?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          30,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "thien-tap-van-phong.md": {
+      "before": "c1db81d448b58dddd4ee76618ceaa5f46aeb77c9d6755d78295b4edb9618e04c",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thiền văn phòng giữa một ngày bận rộn",
+      "body_review": {
+        "before": 10938,
+        "after": 11007,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060641/thien-tap-van-phong.md"
+      ],
+      "after": "81b8dd2ce2a50e7bf97ae9064f4f0383630b2c54e7c07373eca547d879715959",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Có hôm điều khiến ta khó ngồi yên lại là một việc chưa kịp giao cho đồng nghiệp. Ghi ra tên người cần gặp và lúc có thể gọi họ sẽ giúp ta khỏi phải lặp đi lặp lại lời nhắc trong đầu. Khoảng ngắn còn lại trước cuộc họp lúc ấy mới thật sự là khoảng mình có thể dành để nghỉ trước khi chuyển sang chuyện khác.\r\n"
+          ]
+        ],
+        [
+          29,
+          0,
+          [
+            "\r\n",
+            "Môi trường văn phòng hiện đại, đặc biệt là những không gian làm việc được thiết kế theo mô hình không gian mở, thường được tung hô như một biểu tượng của sự minh bạch, tính dân chủ và khả năng thúc đẩy sự tương tác không giới hạn giữa các thành viên trong tổ chức. Tuy nhiên, đằng sau lớp vỏ bọc kiến trúc mang tính giải phóng đó lại là một cơn ác mộng về mặt nhận thức đối với hệ thần kinh của người lao động.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "thuc-hanh-an-chay.md": {
+      "before": "927a6e41208da0a06767c743b427042b6c9cf93d80e8906219abee8fb3b82179",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ăn chay có giúp giảm tác động môi trường?",
+      "body_review": {
+        "before": 9002,
+        "after": 9063,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060641/thuc-hanh-an-chay.md"
+      ],
+      "after": "a60c8b03af723e156bbff24d5fd87a4d35fcedd3c5a8636f656a01cb7908987b",
+      "delta": [
+        [
+          29,
+          1,
+          [
+            "Thử bắt đầu từ lần đi chợ gần nhất. Bao nhiêu thứ trong giỏ đã được nấu hết, bao nhiêu thứ còn nằm trong ngăn mát và thứ gì thường phải bỏ đi vào cuối tuần? Có khi chỉ cần đổi lượng mua của một món quen thuộc là ta đã bớt được một phần thức ăn thừa sau mỗi bữa.\r\n"
+          ]
+        ],
+        [
+          32,
+          0,
+          [
+            "\r\n",
+            "Trong bối cảnh hệ sinh thái toàn cầu đang phải đối mặt với những thách thức suy thoái nghiêm trọng do các hoạt động khai thác quá mức của con người, triết lý sống xanh đã nổi lên như một hệ tư tưởng định hướng hành vi nhằm giảm thiểu tối đa các tác động tiêu cực đến môi trường tự nhiên. Sự liên hệ giữa việc thực hành ăn chay và triết lý sống xanh không phải là một sự gán ghép khiên cưỡng mang tính trào lưu, mà là một sự gắn kết hữu cơ được xây dựng trên những nền tảng vững chắc của khoa học môi trường và đạo đức sinh thái.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "thuc-hanh-thien-tap.md": {
+      "before": "3f5394eeb4a16fb58947d5ff97821f2dbee6c0ef93852f9c26be72baaec622e7",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Làm sao để ngồi thiền đều đặn mỗi ngày?",
+      "body_review": {
+        "before": 8385,
+        "after": 8442,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060641/thuc-hanh-thien-tap.md"
+      ],
+      "after": "78eb6da60672ec8c468d32f4a49395af07236ea918b204291dd98d356b88bf4f",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Nếu buổi sáng chỉ có vài phút trước khi cả nhà thức dậy, hãy thử chọn một chỗ đã có sẵn ghế ngồi và một giờ dễ nhớ. Ngày mai, thay vì tự hỏi có đủ nửa giờ hay không, bạn có thể bắt đầu ngay khi ngồi xuống và biết mình cần đứng lên lúc nào.\r\n",
+            "\r\n",
+            "## Chuẩn bị cơ thể và tâm trí\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          29,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "thuc-tai-linh-thieng.md": {
+      "before": "8e8b9bb3266280177770279f56f7e4891270f00a75c3f87633187dcb7a54775f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi khoa học gợi cảm giác thiêng liêng",
+      "body_review": {
+        "before": 11936,
+        "after": 11996,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060641/thuc-tai-linh-thieng.md"
+      ],
+      "after": "7635b1551a35a61982ccbfc6c27aaa337437f9e9a601556f530448601a85c3aa",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "Một người có thể chỉ cho ta ngôi sao vừa nhìn thấy và kể rằng trong khoảnh khắc ấy họ cảm thấy mình thuộc về một cái gì rộng lớn hơn. Ta có thể cùng nhìn qua kính để nhận ra đúng ngôi sao ấy. Còn muốn hiểu cảm giác vừa được kể lại, ta sẽ phải làm gì khác?\r\n"
+          ]
+        ],
+        [
+          24,
+          0,
+          [
+            "\r\n",
+            "Việc khám phá chiều kích tâm linh của khoa học không phải là một hiện tượng mới bùng nổ trong thời gian gần đây, mà thực chất đã được gieo mầm từ những suy nghiệm triết học của các bộ óc vĩ đại nhất trong lịch sử khoa học hiện đại. Để hiểu rõ cốt lõi của khái niệm này, chúng ta cần phải thoát khỏi định kiến cho rằng các nhà khoa học chỉ là những cỗ máy xử lý dữ liệu vô hồn, chỉ quan tâm đến các giá trị định lượng có thể đo lường được.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "to-mo-xuat-chung.md": {
+      "before": "0f223ea3fb67ceeac477a5612ad612714063f8d6bf8eda03b21453fdef7f0a4a",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Trí tò mò giúp ta học từ thất bại thế nào?",
+      "body_review": {
+        "before": 9990,
+        "after": 10043,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060641/to-mo-xuat-chung.md"
+      ],
+      "after": "ce0fc6ba0d88c0168be41f10efb5bbcc30c801b86003c6ee6c222db40bf0bf07",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Có em muốn biết vì sao mình đoán sai. Có em đoán đúng nhưng không giải thích được vì sao. Nếu hôm sau cả hai cùng nhớ đáp án, làm sao thầy biết các em còn nhớ cả cách tìm ra nó hay chỉ nhớ giây phút được báo mình đúng hoặc sai?\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Để có thể giải mã một cách tường minh những biến thiên phức tạp diễn ra bên trong tâm trí con người khi đối diện với những ẩn số của tri thức, giới nghiên cứu khoa học thần kinh đã buộc phải vượt ra khỏi những phương pháp quan sát hành vi truyền thống để tiến sâu vào việc lập bản đồ hoạt động của vỏ não.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    },
+    "trac-an-vua-du.md": {
+      "before": "5334c7514a83acc94317ee5fd72ddf89a92e624cb26d958f660c32166aafa4fe",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Giáo dục khai phóng trước áp lực việc làm",
+      "body_review": {
+        "before": 7540,
+        "after": 7606,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060641/trac-an-vua-du.md"
+      ],
+      "after": "4bdae3abef84592c280a2e026c1c91cb9f17830e80f5f2825314923aa7532659",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Một sinh viên học dịch chẳng hạn, có thể muốn biết nhà tuyển dụng đang dùng phần mềm nào. Người dạy lại muốn em nhận ra một câu dịch nghe rất xuôi mà sai hẳn ý người nói. Nếu giờ học chỉ đủ cho một trong hai việc, ai nên chọn và dựa trên hình dung nào về công việc của em sau khi ra trường?\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Sự chuyển dịch mô hình vận hành của giáo dục đại học từ một không gian kiến tạo tri thức công cộng sang một cỗ máy sản xuất lực lượng lao động phục vụ doanh nghiệp không phải là một quá trình diễn ra ngẫu nhiên hay tự phát. Đây là kết quả của một chiến dịch định hình tư tưởng có chủ đích, được hậu thuẫn bởi những cỗ máy truyền thông khổng lồ và nguồn lực tài chính vô tận từ giới tinh hoa kinh tế.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:52:37.577818+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "Trả đề mục về đúng mạch nội dung và viết thêm phần dẫn riêng theo chủ đề.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T18:52:37.577818+07:00"
+}

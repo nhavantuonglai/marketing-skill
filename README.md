@@ -262,6 +262,42 @@ python marketing.py check
 
 ## Lịch sử phiên bản
 
+### v1.3.28 – 01/01/2027 – khoa-pham-vi-qa-hai-vong
+
+Khóa phạm vi theo tệp, bản hiện hành và chuỗi lịch sử sau vòng độc lập. Vòng hai hiển thị ID cần phản biện và kiểm đủ quyết định từng ID khi chốt đạt.
+
+### v1.3.27 – 01/01/2027 – bao-toan-y-va-tu-kiem
+
+Cho phép ngoại lệ trên 30% có căn cứ và vị trí giữ ý. Kiểm chú thích số, lập luận, số liệu, câu chữ, phạm vi hồi tố và giao tổng kiểm cho QA.
+
+### v1.3.26 – 01/01/2027 – nhat-ky-va-tong-kiem-qa
+
+Ghi rõ quyết định biên tập, phạm vi tư liệu cá nhân và bước tổng kiểm độc lập trong QA.
+
+### v1.3.25 – 01/01/2027 – audit-day-du-tep-cu
+
+Giữ toàn bộ lỗi E kể cả sau 30 thông báo. Phân biệt công thức căn bậc hai, tên riêng và chữ thường có chủ đích trong nguyên tác; đánh dấu để đọc lại trích thơ.
+
+### v1.3.24 – 01/01/2027 – ghi-chu-ngay-thang-23
+
+V1.3.23. Phân biệt ghi chú người với tác phẩm, kiểm lặp nhan đề kể cả khi thay thông tin; đồng bộ hướng dẫn nhavan-seo trên máy.
+
+### v1.3.23 – 01/01/2027 – heading-linh-hoat-ghi-chu
+
+V1.3.23. Gộp ý vào mạch văn, không dùng dòng nghiêng thay đề mục. Mốc 450 – 600 linh hoạt. Chú tác giả và tác phẩm lần đầu trong ngoặc.
+
+### v1.3.22 – 01/01/2027 – heading-lead-150-450
+
+V1.3.22. Kiểm cây đề mục H1 đến H6, dẫn trước mục con và dung lượng khi tách. Áp dụng cho biên tập và QA.
+
+### v1.3.21 – 01/01/2027 – bullet-heading-so-tay
+
+V1.3.21. Sổ tay dùng gạch dài và một dòng trống giữa các ý. Kiểm tra đề mục con đứng một mình theo từng cấp.
+
+### v1.3.20 – 01/01/2027 – hien-thi-so-tay-moc-du-an
+
+Áp dụng v1.3.20 về chữ hiển thị, thư mục, điều hướng, thẻ, đối chiếu trước cắt và cấu trúc sổ tay. Cập nhật registry với mốc 2015, 2020, 2023.
+
 ### v1.3.19 – 01/01/2027 – apa-dong-tac-gia
 
 Nhận diện mục APA có nhiều tác giả và nhóm nghiên cứu trên 180 ký tự trước năm. Đã kiểm phạm vi thư mục, DOI, URL ngoài, năm sai và đề mục tiếp theo.

@@ -6,7 +6,7 @@ Ngày 2026-12-29 • `locked/verified` theo từng trường đã duyệt A1–E
 |---|---|---|
 | A1 | Khóa tên đầy đủ/ngắn, phương châm, người sáng lập, định danh, năm, tiền thân, mô hình, sứ mệnh, lĩnh vực, độc giả, font như bên dưới | [ĐÃ XÁC MINH: Người dùng _A1: Duyệt toàn bộ._] |
 | B7 | Cho dùng nội bộ, giới thiệu công khai và Person đối với trường phù hợp đã xác minh. B3/B4 ưu tiên tuyệt đối. Không chuyển mọi dữ kiện thành thuộc tính schema, không gán mặc định cho mọi bài. | [ĐÃ XÁC MINH: Người dùng _B7: C_] |
-| E1 cập nhật | Bản vận hành mới nhất đã duyệt `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.19.md`. Bản trước chỉ lưu trữ. | [ĐÃ XÁC MINH: Chủ biên áp dụng mục III cho Markdown và yêu cầu ghi nhớ dùng chung trong repo.] |
+| E1 cập nhật | Bản vận hành mới nhất đã duyệt `skil/seo/skills/nhavan-editorial-voice/references/seo-article-rules-v1.3.28.md`. Bản trước chỉ lưu trữ. | [ĐÃ XÁC MINH: Chủ biên áp dụng mục III cho Markdown và yêu cầu ghi nhớ dùng chung trong repo.] |
 
 | Trường | Giá trị và phạm vi | Bằng chứng |
 |---|---|---|
@@ -82,3 +82,15 @@ Ngày 2026-12-29 • `locked/verified` theo từng trường đã duyệt A1–E
 | https://www.linkedin.com/in/nguyenchanhdanh | Trang yêu cầu đăng nhập | [CẦN XÁC MINH] |
 | https://www.facebook.com/nhavan.org | Nội dung không khả dụng | [CẦN XÁC MINH] |
 | https://x.com/nhavantuonglai | Thiếu thông tin hiển thị để đối chiếu | [CẦN XÁC MINH] |
+
+## Mốc triển khai các công trình
+
+Chủ biên xác nhận ngày 1 tháng 1 năm 2027. Dùng các mốc này khi biên tập giới thiệu website và tác giả trong lần cập nhật được giao. Đây là năm khởi đầu và năm ấn định cho bài thuộc bộ, không phải năm hoàn tất mọi lần cập nhật. Ngày và tháng trên từng bài không xác nhận ngày ra mắt công trình.
+
+| Năm | Công trình | Chủ thể và phạm vi |
+| --- | --- | --- |
+| 2015 | Sổ tay sức khỏe tâm thần | Nguyễn Đan Nguyên. Tài liệu tra cứu cho người bệnh và gia đình, trình bày nhận diện, cấp cứu, thăm khám, điều trị và chăm sóc. Hệ mã trong bài là ICD–10. Không suy ra tư cách hành nghề y từ vai trò biên soạn. |
+| 2020 | Lịch sử và văn minh Do Thái: Từ nguồn gốc sơ khai đến hiện đại | nhavantuonglai và cộng sự, với sự hỗ trợ của Trung tâm phát triển văn hóa đọc Nhà văn Việt Nam. Đọc văn bản tôn giáo, sử liệu và lời chứng trong bối cảnh lịch sử của từng cộng đồng. |
+| 2023 | Di sản sống và sự biến đổi văn hóa trong đời sống đương đại | Nguyễn Đan Nguyên và cộng sự. Hai tuyến về ký ức cộng đồng thiểu số, bảo tồn văn hóa bản địa và sự trao truyền di sản trong đời sống gia đình, cộng đồng đương đại. |
+
+Phạm vi đợt này lần lượt là 40, 34 và 18 bài. Ba bài `thanh-nhan-pham-tran.md`, `nguoi-di-xe-dap.md`, `van-hoa-di-san.md` là tư liệu liên quan độc lập. Giữ năm đăng và xuất xứ riêng, không tính vào thành tích dự án. Khi viết hồ sơ, giữ đúng tên tác giả từng tuyến, không chuyển vai trò hỗ trợ thành đồng tác giả.

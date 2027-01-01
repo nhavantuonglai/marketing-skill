@@ -1,0 +1,846 @@
+{
+  "session_id": "20270101-175007",
+  "started": "2027-01-01T17:50:07.411257+07:00",
+  "version": "1.3.25",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "tranh-luan-triet-hoc.md": {
+      "before": "87f701c81ed89d755c52974670e0184702d45d4231fdce7234c710a374e0f186",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | 3 tranh luận giữa triết học và thần kinh học",
+      "body_review": {
+        "before": 13729,
+        "after": 13670,
+        "exception": null
+      },
+      "reason": "Sửa năm sách của Masud Husain theo ấn bản Canongate, phân biệt giảm động lực với kết luận triết học và hiệu quả điều trị.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261228-070519/tranh-luan-triet-hoc.md",
+        "https://www.masudhusain.org/books-1",
+        "https://hekint.org/2025/06/02/book-review-our-brains-our-selves/"
+      ],
+      "after": "26a915dd0d0289fb1c43dafcd37246c447a2f9697c024f4789f7da2d7d432d24",
+      "delta": [
+        [
+          71,
+          1,
+          [
+            "Nếu một người vẫn biết mình có thể làm gì nhưng không còn tự bắt tay vào việc, điều gì đã thay đổi ở họ? Trong _Não bộ của chúng ta, bản thân chúng ta_ (Masud Husain, 2025) – _Our Brains, Our Selves,_ nhà thần kinh học Masud Husain kể lại những lần ông phải dựa vào cả lời bệnh nhân lẫn quan sát của người thân để hiểu một thay đổi như vậy.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Một ca bệnh trong sách liên quan đến tình trạng suy giảm động lực sau đột quỵ. Tổn thương do nhồi máu nằm ở phần bụng của cầu nhạt, thuộc hệ thống hạch nền. Điều gây khó khăn cho sinh hoạt hằng ngày là người bệnh ít tự khởi xướng hành động. Từ bên ngoài, sự thay đổi ấy rất dễ bị hiểu lầm là lười biếng hoặc không còn quan tâm đến người thân.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Hãy hình dung một người có thể pha trà khi được nhờ. Họ nhớ chỗ để trà, biết đun nước và rót ra chén. Thế nhưng suốt buổi sáng, nếu không ai gợi ý, họ cứ ngồi yên. Bài kiểm tra yêu cầu pha một ấm trà có thể cho kết quả rất khác với điều gia đình quan sát được ở nhà, bởi chính lời yêu cầu đã cung cấp tín hiệu bắt đầu.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "Trong ví dụ ấy, biết cách làm, có khả năng thực hiện và tự mình bắt đầu là 3 điều có thể tách rời. Khi tìm hiểu vai trò của dopamine trong động lực, nhà nghiên cứu còn phải hỏi việc gì thay đổi sau can thiệp, mức thay đổi kéo dài bao lâu và người bệnh có chủ động hơn trong những hoàn cảnh khác hay không. Một đáp ứng với thuốc ở một cá nhân chưa cho phép dự đoán kết quả cho mọi người bị đột quỵ.\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Đến đây, câu hỏi về ý chí trở nên cụ thể hơn. Ta có nên đánh giá một người không chịu giúp đỡ giống như một người đang gặp khó khăn trong việc tự khởi sự, dù cả 2 vẫn ngồi yên trước mắt ta? Bằng chứng lâm sàng có thể khiến ta xét lại cách quy trách nhiệm. Riêng bằng chứng ấy chưa phân xử được tranh luận giữa chủ nghĩa tất định và quan niệm cho rằng con người có tự do lựa chọn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "dien-tu-van-hoc-1998.md": {
+      "before": "10e248ad211a7e9caf963ce682d5078ebf7a5017d961d5b5b2ecbff50e6fb0ab",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Diễn từ Nobel Văn học 1998 của José Saramago",
+      "body_review": {
+        "before": 11311,
+        "after": 11312,
+        "exception": null
+      },
+      "reason": "Năm in tại Caminho theo thư mục Nobel, phân biệt năm xuất bản với năm nhận giải.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261227-210630/dien-tu-van-hoc-1998.md",
+        "https://www.nobelprize.org/prizes/literature/1998/saramago/bibliography/"
+      ],
+      "after": "6c436d4c5937b08eaff36685fb217c383744aaa8669f565d136d9f6d3676ff91",
+      "delta": [
+        [
+          253,
+          1,
+          [
+            "Sau đó, người học việc, như thể cố gắng trừ tà những quái vật được sinh ra bởi sự mù lòa của lý trí, bắt tay viết câu chuyện đơn giản nhất trong mọi câu chuyện: Một người đi tìm một người khác chỉ vì đã hiểu rằng đời sống không có gì quan trọng hơn việc xin một con người. Cuốn sách mang tên _Todos os Nomes_ (José Saramago, 1997). Không được viết ra, tất cả tên của chúng ta đều ở đó. Tên của người sống và tên của người chết.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "dien-tu-van-hoc-2001.md": {
+      "before": "1ff5b7400eb0c29ffb506c862af1740e9963456eec8df011610913414fb62407",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Diễn từ Nobel Văn học 2001 của V. S. Naipaul",
+      "body_review": {
+        "before": 9463,
+        "after": 9464,
+        "exception": null
+      },
+      "reason": "Chuyển năm sinh và mất của nhà phê bình ra khỏi tên sách của Proust.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261227-210630/dien-tu-van-hoc-2001.md"
+      ],
+      "after": "32c7b4fe432c2dae13e26cb7689e638d32632fe0109aef7e4623a2ad1851952d",
+      "delta": [
+        [
+          97,
+          1,
+          [
+            "Marcel Proust (1871 – 1922) đã viết với sự thấu suốt sâu sắc về sự khác biệt giữa nhà văn với tư cách là nhà văn và nhà văn với tư cách là một con người xã hội. Ông trình bày những suy nghĩ ấy trong một số tiểu luận của mình trong tác phẩm _Chống Sainte–Beuve_ (Marcel Proust, 1954) – _Against Sainte–Beuve,_ một cuốn sách được tái dựng từ các bản thảo thời kỳ đầu của ông.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Nhà phê bình Pháp thế kỷ XIX Sainte–Beuve (1804 – 1869) tin rằng để hiểu một nhà văn, cần phải biết càng nhiều càng tốt về con người bên ngoài của ông ta, về những chi tiết đời sống của ông ta. Đó là một phương pháp đầy quyến rũ, sử dụng con người để soi sáng tác phẩm. Nó có vẻ không thể bác bỏ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "chap-nhan-rui-ro.md": {
+      "before": "4bd39422887ab05f2067f8560b974e6ef4cccafbb5c341419a2df31a19424dae",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Nietzsche nói gì về chấp nhận rủi ro?",
+      "body_review": {
+        "before": 6532,
+        "after": 6535,
+        "exception": null
+      },
+      "reason": "Sửa nhan đề dịch nhầm, ghi rõ năm viết tác phẩm.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261231-192813/chap-nhan-rui-ro.md",
+        "https://plato.stanford.edu/entries/nietzsche/",
+        "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm"
+      ],
+      "after": "c5e3689410b02888f9c71170c1bf3fa3aeb0dfd155dbbcd73a9ea72ddc7df953",
+      "delta": [
+        [
+          145,
+          1,
+          [
+            "Sự nguy hiểm thực sự nằm ở quá trình đối diện với cái bóng của chính mình, bóc trần những sự giả dối mà ta vẫn dùng để tự an ủi bản thân hằng ngày. Để trở thành người cai trị và chủ sở hữu tâm hồn mình, cá nhân phải trải qua quá trình thanh tẩy đau đớn, đập vỡ những thần tượng cũ kỹ – quá trình mà Nietzsche miêu tả trong _Hoàng hôn của những thần tượng_ (Friedrich Nietzsche) – _Götzen–Dämmerung,_ viết năm 1888.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "chua-troi-tra-loi.md": {
+      "before": "a77652998bda0e86ae4155c5aa0161c287f6986fc81106f0925d4453c1d1eee0",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Kierkegaard và Nietzsche nghĩ gì về đức tin?",
+      "body_review": {
+        "before": 7316,
+        "after": 7319,
+        "exception": null
+      },
+      "reason": "Sửa nhan đề dịch nhầm, ghi rõ năm viết tác phẩm.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261231-194940/chua-troi-tra-loi.md",
+        "https://plato.stanford.edu/entries/nietzsche/",
+        "https://www.gutenberg.org/files/52263/52263-h/52263-h.htm"
+      ],
+      "after": "45c39c1935e98dad16ce19c4308f075a14e8da7a823126d0871403f21361c8e6",
+      "delta": [
+        [
+          106,
+          1,
+          [
+            "Tác phẩm đồ sộ của ông, tiêu biểu như _Bên kia thiện và ác_ (Friedrich Nietzsche, 1886) – _Jenseits von Gut und Böse_ – và _Hoàng hôn của những thần tượng_ (Friedrich Nietzsche) – _Götzen–Dämmerung,_ viết năm 1888 – đã mở ra vô vàn [cuộc tranh luận](https://nhavan.vn/bai-viet/van-de-tranh-cai) sâu sắc, đảo lộn mọi giá trị cũ và tiếp tục ảnh hưởng sâu rộng đến các lĩnh vực triết học, văn học và nghệ thuật cho đến tận ngày nay.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "chan-troi-ca-nhan.md": {
+      "before": "609b81f53149696089b836e063124236952e1ab2a46efeedd6a0fb42d4890007",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Chân trời cá nhân giới hạn ta thế nào?",
+      "body_review": {
+        "before": 16485,
+        "after": 16482,
+        "exception": null
+      },
+      "reason": "Gắn bài luận với Thomas Nagel và phân biệt mô tả từ bên ngoài với trải nghiệm.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261228-074141/chan-troi-ca-nhan.md"
+      ],
+      "after": "4b28609d4fe3a2de1510d9fc3ff911f5bdeab6382a73bef4332433e2a4d5fb14",
+      "delta": [
+        [
+          102,
+          1,
+          [
+            "Trong bài _Cảm giác như là một con dơi thì như thế nào?_ (Thomas Nagel, 1974) – _What Is It Like to Be a Bat?_ – Nagel mời ta thử hình dung cách một con dơi cảm nhận thế giới. Ta có thể tìm hiểu cấu tạo tai nó, cách nó phát âm và dùng tiếng vọng để định vị con mồi. Ta còn có thể tưởng tượng mình bay trong bóng tối và nghe được những âm thanh ấy. Nhưng điều vừa hình dung vẫn là cảm giác của một con người thử sống như dơi. Điều Nagel muốn hỏi là con dơi trải nghiệm thế giới ra sao từ chính vị trí của nó. Khoảng cách giữa 2 câu hỏi ấy là chỗ một bản mô tả từ ngôi thứ ba gặp khó khăn khi phải diễn đạt trải nghiệm từ ngôi thứ nhất.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "nguy-bien-y-thuc.md": {
+      "before": "0c83d172295414ae6dd522ad8eb77375e42b3b00f2b85470be5c2ca298fce41b",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Nhà hát Descartes và người xem trong đầu",
+      "body_review": {
+        "before": 22947,
+        "after": 22962,
+        "exception": null
+      },
+      "reason": "Chỉnh tên tiểu luận về ý thức của William James và tập in sau khi tác giả mất.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261228-074141/nguy-bien-y-thuc.md"
+      ],
+      "after": "8475a6792ee045fb6b8b3cd53d6d050b06dd5acea0cea29b20b026c5e37268e1",
+      "delta": [
+        [
+          338,
+          1,
+          [
+            "Trong tiểu luận _Ý thức có tồn tại không?_ (William James, 1904) – _Does Consciousness Exist?_ – James đặt vấn đề liệu ta có cần giả định một thực thể riêng mang tên ý thức để giải thích việc nhận biết hay không. Bài này về sau được đưa vào _Các tiểu luận về chủ nghĩa kinh nghiệm triệt để_ (William James, 1912) – _Essays in Radical Empiricism,_ xuất bản sau khi ông qua đời. Cách James dùng kinh nghiệm thuần túy làm điểm xuất phát thường được bàn đến trong lịch sử _chủ nghĩa nhất nguyên trung lập_ – Neutral Monism.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "van-hoc-lich-su.md": {
+      "before": "90767ea15e2f1c7ab8e4963e2636b395bb5395f69e82cbfa39316bf1929329d9",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Sử liệu và hư cấu trong văn học lịch sử",
+      "body_review": {
+        "before": 13490,
+        "after": 13499,
+        "exception": null
+      },
+      "reason": "Phân biệt thời điểm đăng kịch bản với năm sáng tác; giữ lời trích.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261227-154229/van-hoc-lich-su.md"
+      ],
+      "after": "89fc807e00c6a6fdd4e8bcf34a8a9b6a6c67403d25f509d4ac3070758a6722f5",
+      "delta": [
+        [
+          211,
+          1,
+          [
+            "Phân tích kiệt tác _Bình Ngô đại cáo_ (Nguyễn Trãi, 1428) hoặc _Hịch tướng sĩ_ (Trần Quốc Tuấn, 1284), chúng ta thấy lịch sử không chỉ là bối cảnh mà là xương sống của lập luận.\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "Thể loại kịch nói, một loại hình nghệ thuật sân khấu vừa du nhập từ phương Tây nhưng mang tính trực quan và sức lan tỏa mạnh mẽ, đã trở thành một mặt trận bùng nổ của đề tài lịch sử. Các vở kịch lịch sử nổi tiếng của Vũ Đình Long, và đặc biệt là Nguyễn Huy Tưởng với kiệt tác _Vũ Như Tô_ (Nguyễn Huy Tưởng), đăng trên tạp chí _Tri tân_ năm 1943, đã thể hiện một nhãn quan lịch sử sâu sắc, phức hợp.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "tu-dien-van-chuong.md": {
+      "before": "31cfbe7671e6e701f1b8549376dc79263cb48ace801e652c10e12f13c5cc8888",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Từ điển thuật ngữ văn học và tự sự học",
+      "body_review": {
+        "before": 14948,
+        "after": 14971,
+        "exception": null
+      },
+      "reason": "Tách năm viết, năm trình bày và năm của bản viết lại khỏi thông tin tác phẩm.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261227-152544/tu-dien-van-chuong.md"
+      ],
+      "after": "e3769d25e4b93a6638072f4b892a239faf28cff1cac330354208ba4528053892",
+      "delta": [
+        [
+          145,
+          1,
+          [
+            "– Tiểu thuyết: Là thể loại tự sự hư cấu cỡ lớn có khả năng dung chứa một bức tranh xã hội rộng lớn, nhiều tuyến cốt truyện đan cài và hệ thống nhân vật đa chiều được khám phá trong sự vận động lịch sử – tâm lý phức tạp. Theo nhà lý luận Mikhail Bakhtin (1895 – 1975) trong công trình _Sử thi và tiểu thuyết_ (Mikhail Bakhtin) – _Эпос и роман,_ trình bày năm 1941, tiểu thuyết là thể loại duy nhất đang tiếp tục hình thành và chưa hoàn kết, luôn tiếp xúc trực tiếp với thời hiện tại đương diễn như cách Vũ Trọng Phụng kiến tạo _Số đỏ_ (Vũ Trọng Phụng, 1936) hay Bảo Ninh (1952) viết _Nỗi buồn chiến tranh_ (Bảo Ninh, 1990).\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "– Bi kịch: Là thể loại kịch văn học đặt nhân vật chính có phẩm chất cao đẹp, ý chí mãnh liệt vào một xung đột không thể dung hòa với các thế lực tất yếu của lịch sử, định mệnh hoặc xã hội, dẫn đến sự thất bại bi tráng hoặc cái chết của nhân vật, qua đó khơi dậy sự thanh lọc tâm hồn nơi khán giả. Từ bi kịch cổ điển Hy Lạp _Oedipus làm vua_ – 429 TCN – của Sophocles (497? – 406 TCN) đến _Vũ Như Tô_ (Nguyễn Huy Tưởng), vở kịch được Nguyễn Huy Tưởng (1912 – 1960) khởi thảo năm 1941, cái chết trong bi kịch không mang nghĩa bi quan tuyệt vọng mà khẳng định sự bất định của lý tưởng nhân văn.\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "– Kịch bản văn học: Là phương diện văn bản ngôn từ của nghệ thuật sân khấu và điện ảnh, trong đó nhà viết kịch hoàn toàn vắng mặt lời trần thuật trực tiếp mà phải khắc họa tính cách nhân vật và thúc đẩy cốt truyện thông qua hệ thống ngôn ngữ đối thoại, độc thoại và các chỉ dẫn hành động sân khấu. Những bi kịch kinh điển như _Hamlet_ của William Shakespeare (1564 – 1616), viết khoảng năm 1601, hay _Vũ Như Tô_ của Nguyễn Huy Tưởng và kịch của Lưu Quang Vũ (1948 – 1988) đều được xây dựng trên những xung đột kịch căng thẳng tột độ.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "– Đa thanh: Là khái niệm trung tâm trong lý luận của Mikhail Bakhtin khi nghiên cứu tiểu thuyết của Fyodor Dostoevsky (1821 – 1881) trong công trình _Những vấn đề thi pháp Dostoevsky_ (Mikhail Bakhtin, 1963) – _Проблемы поэтики Достоевского,_ bản viết lại từ công trình năm 1929, chỉ cấu trúc tự sự trong đó tiếng nói của các nhân vật có quyền bình đẳng và độc lập tương đối với tiếng nói của tác giả.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "– Xung đột nghệ thuật: Là sự va chạm, đối lập gay gắt giữa các lực lượng xã hội, các quan niệm đạo đức hoặc các khuynh hướng tâm lý trái ngược nhau trong nội tâm nhân vật, đóng vai trò là động lực trực tiếp thúc đẩy sự vận động của cốt truyện từ điểm khởi đầu đến đỉnh điểm và mở nút. Từ xung đột giữa khát vọng tự do cá nhân với lễ giáo phong kiến trong _Vợ chồng A Phủ_ (Tô Hoài), viết năm 1952, đến xung đột nội tâm đầy bi kịch giữa phần người và phần thú trong _Chí Phèo_ của Nam Cao, nếu xung đột nghệ thuật được giải quyết một cách quá dễ dãi và gượng ép thì tác phẩm sẽ rơi vào căn bệnh công thức, minh họa.\r\n"
+          ]
+        ],
+        [
+          317,
+          1,
+          [
+            "Tiêu biểu trong tiểu thuyết _Anh em nhà Karamazov_ (Fyodor Dostoevsky, 1880) – _Братья Карамазовы_ hay nhân vật giáo Thứ trong tiểu thuyết _Sống mòn_ (Nam Cao), hoàn thành năm 1944, thách thức khi viết nhân vật tư tưởng là phải thổi được máu thịt cảm xúc vào nhân vật để họ không biến thành cái loa thuyết lý khô cứng.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "nguyen-thi.md": {
+      "before": "794364a4933acedc38fade30749d8f76cbf5b582d33ea9cda3176173b2ddb557",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Nguyễn Thi và bút danh Nguyễn Ngọc Tấn",
+      "body_review": {
+        "before": 8766,
+        "after": 8765,
+        "exception": null
+      },
+      "reason": "Tên trên bộ toàn tập gồm 2 bút danh của cùng tác giả.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261227-163651/nguyen-thi.md"
+      ],
+      "after": "43874effe13b108b6b816eede3f12eb16503cb8a6c04b4c01218ae0a56e067b0",
+      "delta": [
+        [
+          342,
+          1,
+          [
+            "Bộ _Nguyễn Ngọc Tấn – Nguyễn Thi toàn tập_ (Nguyễn Thi, 1996) gồm 4 quyển, 2.700 trang. Nhan đề bộ sách giữ cả 2 bút danh, một chỉ dẫn hữu ích cho người tìm tác phẩm ở những giai đoạn khác nhau.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "huong-dan-tan-van.md": {
+      "before": "d76b988546618e86fe2a1d586bcdd880f2ff673e8da716a93021b76ad75755ac",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Tản văn là gì và cách viết tản văn hay",
+      "body_review": {
+        "before": 8636,
+        "after": 8637,
+        "exception": null
+      },
+      "reason": "Gắn tên Băng Sơn với tập tản văn.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261227-152544/huong-dan-tan-van.md"
+      ],
+      "after": "1f4d7355635c5e90b8fc8a784d24beb3f96dc5f6767b2addb7584f59d420c4bf",
+      "delta": [
+        [
+          115,
+          1,
+          [
+            "Khi người viết đưa được tri thức bản địa xác thực vào trang văn như cách Sơn Nam (1926 – 2008) viết về văn minh miệt vườn hay Băng Sơn (1932 – 2010) viết về thú ăn chơi thanh lịch của người Hà Nội trong tập _Thú ăn chơi người Hà Nội_ (Băng Sơn, 1993), bài tản văn không chỉ còn là một tác phẩm văn chương thuần túy mà đã nâng tầm thành một chứng tích văn hóa học quý giá.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "tu-bo-tu-tuong.md": {
+      "before": "7e9c037438cc8a353372055d519d0af2f332c9866c54f175b9614e0a8c986b37",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | 5 nhà tư tưởng từng xét lại niềm tin của mình",
+      "body_review": {
+        "before": 12764,
+        "after": 12767,
+        "exception": null
+      },
+      "reason": "Tách thời gian biên soạn bản thảo khỏi năm xuất bản.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261228-074141/tu-bo-tu-tuong.md"
+      ],
+      "after": "19aec263e4a4c13e5c5775f8f2c4e885e084dd8d7133d9e368f6b8f62b07fe71",
+      "delta": [
+        [
+          226,
+          1,
+          [
+            "Trong _Hệ tư tưởng Đức_ (Karl Marx và Friedrich Engels) – _Die deutsche Ideologie,_ viết trong những năm 1845 – 1846, 2 tác giả cho rằng họ phải thực hiện một nhiệm vụ thanh trừng là _làm rõ tài khoản với lương tâm triết học cũ của mình,_ quyết tâm bỏ lại phía sau thói quen suy nghĩ suy đoán tư biện để tiến tới một nền khoa học lịch sử vững chắc.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "tien-bo-an-toan.md": {
+      "before": "4a1a8bdcb2f3a49bf8a76f0e3644620c8d66f4e8f36affd3803b248cf769fd78",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Tiến bộ khoa học có làm thế giới an toàn hơn?",
+      "body_review": {
+        "before": 11382,
+        "after": 11387,
+        "exception": null
+      },
+      "reason": "Ghi rõ niên đại bản thảo của Descartes.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261228-074843/tien-bo-an-toan.md"
+      ],
+      "after": "36ffd3c5589cc894681649430fcaff67e154ad8fee3b857054e8cf1ce503e77c",
+      "delta": [
+        [
+          138,
+          1,
+          [
+            "Một ví dụ tiêu biểu cho tác động của sự hoảng sợ này là trường hợp của triết gia và nhà toán học lừng danh người Pháp Rene Descartes (1596 – 1650). Trong khoảng thời gian đầu thế kỷ XVII, Descartes đã dành nhiều tâm huyết để viết một luận thuyết vật lý học đồ sộ mang tên _Thế giới_ (René Descartes) – _Le Monde,_ soạn đến năm 1633, trong đó ông cố gắng đưa ra những lời giải thích toàn diện về sự hình thành của vũ trụ dựa trên các nguyên lý cơ học và quan điểm nhật tâm.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "thanh-to-bui-sao.md": {
+      "before": "231a01b7ee46123e237f9465bfa5a80f002d084f1ff3f5e7719c876cb3336950",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Vì sao chúng ta được tạo nên từ bụi sao?",
+      "body_review": {
+        "before": 8498,
+        "after": 8498,
+        "exception": null
+      },
+      "reason": "Phân biệt cuốn sách của Hoimar von Ditfurth và câu của Sagan.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261228-074843/thanh-to-bui-sao.md"
+      ],
+      "after": "02b9b380339aa118dc1826c30ceec9a7a160d31a8f95d263412c52fa2001cc6f",
+      "delta": [
+        [
+          234,
+          1,
+          [
+            "Chỉ vài năm trước Sagan, nhà văn người Đức Hoimar von Ditfurth đã lặp lại cụm từ này trong cuốn sách _Những đứa con của vũ trụ_ (Hoimar von Ditfurth, 1970). Việc đặt tiêu đề cuốn sách một cách trực diện như vậy đã thực hiện một cuộc tái định danh tập thể cho toàn bộ nhân loại, từ bỏ vị thế tự phụ là kẻ chinh phục thiên nhiên để trở về làm những đứa trẻ đang được bao bọc trong vòng tay của bầu trời.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "kiet-tac-trung-quoc.md": {
+      "before": "5f3bc19d33080b6973d57f841c58f5f4fed9da9fe7b70a8f6bf56937b37cc3cc",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | 5 tác phẩm triết học Trung Hoa",
+      "body_review": {
+        "before": 10338,
+        "after": 10341,
+        "exception": null
+      },
+      "reason": "Tên nguyên tác và thông tin ấn bản.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261228-062010/kiet-tac-trung-quoc.md"
+      ],
+      "after": "ee0bdc02f917bc89737c3ee8cebe64a1e0c50cac73990dfa6df92d183f1cf720",
+      "delta": [
+        [
+          316,
+          1,
+          [
+            "So sánh với các hệ tư tưởng quân sự phương Tây, sự ưu việt của Tôn Tử nằm ở tính phòng ngừa và nghệ thuật phi đối xứng. Trong khi lý luận quân sự của triết gia người Phổ Carl von Clausewitz (1780 – 1831) trong tác phẩm nổi tiếng _Bàn về chiến tranh_ (Carl von Clausewitz, 1832) – _Vom Kriege_ – định nghĩa chiến tranh là sự tiếp nối của chính trị bằng các phương tiện khác và tập trung vào việc tiêu diệt hoàn toàn lực lượng vũ trang của đối phương bằng các trận đánh quyết định, Tôn Tử lại xem mọi sự đụng độ đẫm máu đều là thất bại của trí tuệ chiến lược.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "dieu-chinh-phap-luat.md": {
+      "before": "65f13814b8a295107504824ffa8834b20556f9b8507cce2fb608cf9c59a8531b",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Pháp luật điều chỉnh con người hay ngược lại?",
+      "body_review": {
+        "before": 13075,
+        "after": 13076,
+        "exception": null
+      },
+      "reason": "Đưa tác giả và niên đại lên nhan đề ngắn, giữ nhan đề đầy đủ.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261231-212630/dieu-chinh-phap-luat.md"
+      ],
+      "after": "59aa999235c049c4a73345a906c5a1e46e01fd97a9f7170d73241b273aa7b587",
+      "delta": [
+        [
+          112,
+          1,
+          [
+            "Nếu không có pháp luật, mỗi người có quyền làm bất cứ điều gì họ muốn, nhưng chính vì thế không ai có thể được đảm bảo an toàn hay quyền lợi gì cả – đó chính là trạng thái _chiến tranh của tất cả chống lại tất cả_ mà Hobbes miêu tả trong tác phẩm _Leviathan_ (Thomas Hobbes, 1651) – _Leviathan or The Matter, Forme and Power of a Common–Wealth Ecclesiasticall and Civil._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "thoi-gian-troi-nhanh.md": {
+      "before": "654560d77d35eabea48cfcc518b48767e17a6f7b2bfa9418d49894cab08b0393",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Vì sao thời gian trôi nhanh hơn khi già đi?",
+      "body_review": {
+        "before": 11453,
+        "after": 11455,
+        "exception": null
+      },
+      "reason": "Phân biệt nhan đề gốc, tên dịch và thông tin sáng tác của Adrian Bejan.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261228-065752/thoi-gian-troi-nhanh.md"
+      ],
+      "after": "d6e783aa97f85c7732b30e2d02da03dc7f7d2b8287a5303b1dfa682f9274bdfe",
+      "delta": [
+        [
+          48,
+          1,
+          [
+            "Thông qua bài nghiên cứu gây tiếng vang mang tên _Tại sao những ngày trôi nhanh hơn khi ta già đi_ (Adrian Bejan, 2019) – _Why the Days Seem Shorter as We Get Older,_ ông đã mạnh dạn đề xuất một khung lý thuyết gắn kết chặt chẽ sự cảm nhận thời gian với các định luật vật lý về động lực học chất lưu và tốc độ truyền tải tín hiệu trong các mạng lưới phân nhánh.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "du-doan-y-thuc.md": {
+      "before": "616106a9b5ebf24bed440496ee250b5c909d4f7ef71a934b95a68dd672dffaae",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Ý thức có phải đích đến của tiến hóa?",
+      "body_review": {
+        "before": 11651,
+        "after": 11653,
+        "exception": null
+      },
+      "reason": "Phân biệt nhan đề gốc, tên dịch và thông tin sáng tác của Lionel Britton.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261228-071529/du-doan-y-thuc.md"
+      ],
+      "after": "d22839228eb6e323c8b7e88017d6faec4badd16b8b6c403257f9eb54ca299f62",
+      "delta": [
+        [
+          265,
+          1,
+          [
+            "Sự cụ thể hóa rõ nét nhất của viễn cảnh này có thể được tìm thấy trong vở kịch mang tên _Bộ não_ (Lionel Britton, 1930) – _Brain_ – của tác giả Lionel Britton (1887 – 1971), người đã mạnh dạn tưởng tượng ra một tương lai nơi nhân loại sẽ dốc toàn lực để xây dựng một bộ não cơ khí khổng lồ được đặt tại sa mạc Sahara, rồi theo thời gian, bộ não đó sẽ phình to không ngừng, mạng lưới của nó sẽ bao trùm toàn bộ bề mặt Trái Đất và đảm nhiệm việc thực hiện _mọi suy nghĩ của thế giới._ Hình ảnh về một cỗ máy tư duy nuốt chửng lục địa không chỉ là một ẩn dụ về sức mạnh của trí tuệ tập thể, mà còn phản ánh nỗi khao khát thoát khỏi sự phân mảnh, xung đột và giới hạn của các tâm trí cá nhân nhỏ bé để vươn tới một sự thống nhất tuyệt đối trong nhận thức.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "phan-bien-hoai-nghi.md": {
+      "before": "3272b2435700a8bb55f727cec627e926e9ccb6f6600c75e2433436c7726bddc3",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Khi nào hoài nghi trở thành ngụy biện?",
+      "body_review": {
+        "before": 8935,
+        "after": 8937,
+        "exception": null
+      },
+      "reason": "Phân biệt nhan đề gốc, tên dịch và thông tin sáng tác của Francis Bacon.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261231-060321/phan-bien-hoai-nghi.md"
+      ],
+      "after": "2327c931c9ab715eb1ab0f21aa608c0bfd2ba269ae5486904d948e3e4f2f128c",
+      "delta": [
+        [
+          47,
+          1,
+          [
+            "Vào năm 1620, Francis Bacon đã cho xuất bản một tác phẩm mang tính thời đại có tựa đề _Tân công cụ_ (Francis Bacon, 1620) – _Novum Organum,_ trong đó ông vạch ra một phương pháp luận hoặc một hệ thống logic hoàn toàn mới nhằm phục vụ cho công cuộc nghiên cứu và thấu hiểu các hiện tượng của thế giới tự nhiên.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "thuc-tai-linh-thieng.md": {
+      "before": "d3ebad1289bfaeff02df5da5abbd0f3486b34efdcb0b59307b66e362943235eb",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Khi khoa học gợi cảm giác thiêng liêng",
+      "body_review": {
+        "before": 11932,
+        "after": 11934,
+        "exception": null
+      },
+      "reason": "Phân biệt nhan đề gốc, tên dịch và thông tin sáng tác của Julian Huxley.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261231-060641/thuc-tai-linh-thieng.md"
+      ],
+      "after": "962a7162d9522813118e2b56558bc97c546e3656bf4477ec1cd16d93f865f24c",
+      "delta": [
+        [
+          39,
+          1,
+          [
+            "Đối với ông, việc bác bỏ ý tưởng về các thế lực siêu nhiên không dẫn đến sự khủng hoảng hiện sinh hay sự sụp đổ của các giá trị đạo đức, mà ngược lại, nó mang lại cho ông một _sự giải thoát tinh thần_ vô cùng to lớn. Trong tác phẩm nổi tiếng _Tôn giáo không cần mặc khải_ (Julian Huxley, 1927) – _Religion Without Revelation,_ Huxley lập luận rằng việc thấu hiểu thực tại một cách khoa học, khách quan và duy lý chính là một nỗ lực mang tính tôn giáo cao cả nhất.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "co-doc-khong-co-don.md": {
+      "before": "ca3b7037a2267d5d488159b0a20cf7e8bcb5d22d9ca88b8b25a6f00a89b224e8",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Cô độc và cô đơn khác nhau thế nào?",
+      "body_review": {
+        "before": 9245,
+        "after": 9247,
+        "exception": null
+      },
+      "reason": "Phân biệt nhan đề gốc, tên dịch và thông tin sáng tác của Michael Harris.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261231-194940/co-doc-khong-co-don.md"
+      ],
+      "after": "f5b356d403573e9be7df54cf49fa0ac6b265b3f5a5bfbe7ad73ed314c92fd9c0",
+      "delta": [
+        [
+          174,
+          1,
+          [
+            "Sự bào mòn cấu trúc của những khoảng lặng sinh học này đã được cảnh báo một cách mạnh mẽ bởi các nhà quan sát văn hóa. [Tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) Michael Harris đã diễn tả một cách vô cùng xuất sắc và hay về hiện trạng đáng buồn này trong cuốn sách nổi tiếng mang tựa đề _Cô Độc: Trong Cuộc Săn Tìm Một Cuộc Sống Độc Nhất Trong Thế Giới Đông Đúc_ (Michael Harris, 2017) – _Solitude: In Pursuit of a Singular Life in a Crowded World_ – trong đó ông đã viết ra những dòng đầy tính suy nghiệm: _Cho đến gần đây, trong xã hội loài người vẫn còn tồn tại những khoảnh khắc quý giá trong ngày khi sự nhộn nhịp của cuộc sống buộc phải tạm dừng lại và nhịp sống bắt buộc phải chậm lại._ Trong quá khứ chưa xa, khi màn đêm buông xuống hoặc khi những chuyến hành trình trên tàu hỏa kéo dài hàng giờ đồng hồ, con người không có lựa chọn nào khác ngoài việc đối diện với bóng tối và sự tĩnh lặng.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "luan-hoi-co-that.md": {
+      "before": "7fe0d8416280cf1e7a3c1136bf5c86ef30e8c5f2b45962c4635b80147200e35c",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Di truyền học có chứng minh được luân hồi?",
+      "body_review": {
+        "before": 11202,
+        "after": 11204,
+        "exception": null
+      },
+      "reason": "Phân biệt nhan đề gốc, tên dịch và thông tin sáng tác của Siddhartha Mukherjee.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261231-201933/luan-hoi-co-that.md"
+      ],
+      "after": "045326e8bb98460c5a01e7edaa4ae4606ea31f8b5684bc496f6c84d242d947ea",
+      "delta": [
+        [
+          181,
+          1,
+          [
+            "Nhà nghiên cứu y sinh học Siddhartha Mukherjee đã thấu triệt tầm nhìn này khi ông tiên liệu về một tương lai y học trong tác phẩm _Gen: Lịch sử và tương lai của nhân loại_ (Siddhartha Mukherjee, 2016) – _The Gene._ Khái niệm cốt lõi mà ông đề cập chính là việc thiết lập _một dịch tễ học mới của cái tôi._ Trong mô hình dịch tễ học [truyền thống](https://nhavan.vn/bai-viet/chuyen-bay-dot-pha), các nhà khoa học theo dõi sự lây lan của virus hoặc vi khuẩn trong cộng đồng; nhưng trong dịch tễ học của cái tôi, trọng tâm nghiên cứu chuyển hướng sang việc theo dõi sự lưu truyền của những khuynh hướng tâm lý, những chấn thương tinh thần và những phản ứng sinh lý cực đoan được mã hóa dưới dạng các thẻ gắn biểu sinh xuyên suốt cây gia phả.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "nghi-thuc-hang-ngay.md": {
+      "before": "20498b6d83604f83c15b2f4779196502e5682088b1137946ebf82efda26baa30",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Khi nào thói quen trở thành nghi thức?",
+      "body_review": {
+        "before": 10183,
+        "after": 10185,
+        "exception": null
+      },
+      "reason": "Phân biệt nhan đề gốc, tên dịch và thông tin sáng tác của Bradd Shore.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261231-201933/nghi-thuc-hang-ngay.md"
+      ],
+      "after": "360d92ed61c6c936083b3db2788bf7a26fe193219e26748571a523bae1ca11be",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Những công trình nghiên cứu đồ sộ của ông, đặc biệt là những [tư tưởng](https://nhavan.vn/bai-viet/nghi-ngo-nhan-thuc) được đúc kết trong tác phẩm _Sức mạnh tiềm ẩn của nghi thức: Một hành trình của đời người_ (Bradd Shore, 2023) – _The hidden powers of ritual: A journey of a lifetime,_ đã bóc tách những lớp lang ý nghĩa sâu xa của những hành vi lặp đi lặp lại, chỉ ra rằng khả năng tự nghi thức hóa các hành vi sinh hoạt của chúng ta chính là một phần đáng kinh ngạc và vĩ đại nhất trong toàn bộ câu chuyện tiến hóa của loài người.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "niem-tin-bien-minh.md": {
+      "before": "3e16b1ea30e007020d6018e91a3981cea8439dd2d9779779ca622c44f2c1315d",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Biết trước tương lai, bạn có chọn lại?",
+      "body_review": {
+        "before": 10417,
+        "after": 10408,
+        "exception": null
+      },
+      "reason": "Phân biệt nhan đề gốc, tên dịch và thông tin sáng tác của Ted Chiang.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261231-203238/niem-tin-bien-minh.md"
+      ],
+      "after": "099c239ef2e8f3735642e1f3c95ef15d359065cdda5727a61bca518b2e076dd6",
+      "delta": [
+        [
+          124,
+          1,
+          [
+            "Phim _Arrival_ (Denis Villeneuve, 2016) được chuyển thể từ truyện _Story of Your Life_ (Ted Chiang, 1998). Cả 2 cùng theo chân nhà ngôn ngữ học Louise Banks khi cô học cách giao tiếp với những vị khách đến từ ngoài Trái Đất. Phần dưới đây có nhắc đến kết thúc phim.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Một trong những ví dụ kinh điển và sâu sắc nhất cho nỗ lực giải cấu trúc nhận thức này chính là bộ phim điện ảnh nổi tiếng _Arrival_ – _Cuộc đổ bộ bí ẩn_ – và truyện ngắn _Story of Your Life_ – _Câu chuyện của đời bạn_ – của nhà văn Ted Chiang (1967), tác phẩm văn học xuất chúng mà bộ phim nói trên đã lấy làm nền tảng chuyển thể.\r\n"
+          ]
+        ],
+        [
+          278,
+          1,
+          [
+            "Cuối cùng, sau những giằng xé khốc liệt về mặt nội tâm và sự sụp đổ của ảo tưởng tự do can thiệp, toàn bộ thông điệp triết học của bộ phim _Arrival_ cũng như câu chuyện gốc _Story of Your Life_ đã vang lên mạnh mẽ để lặp lại và tôn vinh một [ý tưởng triết học](https://nhavan.vn/bai-viet/y-tuong-triet-hoc) vô cùng nổi tiếng và vĩ đại của nhà tư tưởng Friedrich Nietzsche: Khái niệm _Amor fati_ – tiếng Latin có nghĩa là _Yêu số phận của mình._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "ket-cau-cheshire.md": {
+      "before": "56ea204df054d7cf6deef4280f2607482b845fac6452e44412fd3a4c3ddd0eb0",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Vì sao không gian giống mèo Cheshire?",
+      "body_review": {
+        "before": 10290,
+        "after": 10292,
+        "exception": null
+      },
+      "reason": "Phân biệt nhan đề gốc, tên dịch và thông tin sáng tác của Mark Waters.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20270101-055216/ket-cau-cheshire.md"
+      ],
+      "after": "2b7fdf5e37ab3e70935064fabbb62590965a49d270df18d0281e0a84d56c4022",
+      "delta": [
+        [
+          192,
+          1,
+          [
+            "Mãi cho đến khi nhà vật lý học thiên tài Albert Einstein (1879 – 1955) xuất hiện và chính thức công bố các công trình nghiên cứu mang tính bước ngoặt của mình vào năm 1905, thì nền tảng của vật lý học mới thực sự trải qua một khoảnh khắc bừng tỉnh vô cùng huy hoàng. Trong lịch sử khoa học, cuộc cách mạng tư duy này thường được các học giả ví von một cách đầy thú vị, rằng nền vật lý học thời bấy giờ đã có một khoảnh khắc bừng sáng nhận thức tương tự như nhân vật chính Lindsay Lohan trong bộ phim điện ảnh đình đám _Mean Girls_ (Mark Waters, 2004) – _Những cô gái lắm chiêu,_ nhưng chỉ có một sự khác biệt duy nhất ở chỗ: Thay vì nhận ra rằng _giới hạn không tồn tại_ trong việc giải một bài toán vi tích phân trên bục giảng, thì [khám phá](https://nhavan.vn/bai-viet/kham-pha-tat-yeu) vĩ đại nhất của Albert Einstein lại tập trung vào việc xem xét một khả năng vô cùng táo bạo có thể xảy ra rằng bản thân cái phương tiện truyền dẫn ether thần thánh đó hoàn toàn không hề tồn tại trong thực tại!\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    },
+    "toi-uu-seo.md": {
+      "before": "e858da65603a942c9980e43104fae16683d3c4763baeb9fcf1b6a74b65fd4c41",
+      "state": "qa-required",
+      "summary": "Đối chiếu ngữ cảnh | Cẩm nang SEO cho website trên Google",
+      "body_review": {
+        "before": 11152,
+        "after": 11075,
+        "exception": null
+      },
+      "reason": "Trả lời trực tiếp cách tìm nguyên nhân khi Google chưa hiển thị trang, nối phần khám phá URL với thu thập và lập chỉ mục; sửa suy diễn về tuổi tên miền.",
+      "checks": "Phân biệt nguồn và tên gọi. So sánh bản đầu lượt, liên kết, ảnh, đề mục và Markdown kết xuất, 0 E.",
+      "sources": [
+        "tracking/20261231-214208/toi-uu-seo.md",
+        "https://developers.google.com/search/docs/fundamentals/how-search-works",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      ],
+      "after": "6368b5ac7849150993b9422fca8cb5b4d005ba58f5f400239d75f4efcb3bdcfb",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "_Bạn vừa đăng một bài viết, mở đường dẫn vẫn đọc được nhưng tìm trên Google lại chưa thấy. Nên kiểm tra trang ở đâu trước khi sửa tiêu đề hay viết lại nội dung?_\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Hãy bắt đầu bằng địa chỉ chính xác của bài trong công cụ kiểm tra URL của Google Search Console. Nếu Google chưa biết đường dẫn, hãy xem có trang nào trên website liên kết đến bài ấy không. Nếu Google đã thu thập trang nhưng chưa lập chỉ mục, thêm liên kết chưa chắc giải quyết được vấn đề. Nếu trang đã nằm trong chỉ mục, điều cần xem tiếp là người đọc dùng câu hỏi nào để tìm đến nó.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Tối ưu hóa công cụ tìm kiếm, thường gọi là SEO, liên quan tới cả 3 tình huống. Trên một website về [hệ sinh thái](https://nhavan.vn/bai-viet/so-menh-khung-long) cổ đại và sự tiến hóa của [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa), bạn có thể nhận ra ngay bài viết mới nhờ ảnh bìa ở trang chủ. Muốn chương trình tự động cũng lần tới được bài, phần ảnh hoặc nhan đề cần dẫn đến một địa chỉ mà chương trình có thể truy cập.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Giả sử bạn viết bài về hệ sinh thái trong đó khủng long từng sinh sống. Người tìm nguyên nhân khủng long tuyệt chủng và người muốn biết chúng ăn gì đều có thể gõ tên cùng một loài. Muốn [thấu hiểu](https://nhavan.vn/bai-viet/chua-hieu-dan-ong) ý định của họ, hãy đọc cả cụm từ tìm kiếm rồi đối chiếu với câu trả lời thực sự có trên trang.\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Sau mỗi lần chỉnh bài, hãy thử [phản biện](https://nhavan.vn/bai-viet/phan-bien-hoai-nghi) chính phán đoán của mình. Nếu lượt nhấp giảm, có phải trang vừa mất khỏi chỉ mục, hay người đọc ít tìm chủ đề ấy hơn? Muốn phân biệt, cần xem cùng địa chỉ, cùng nhóm truy vấn và 2 khoảng thời gian có thể so sánh được.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "Một đường dẫn xuất hiện trong sơ đồ website chưa chắc đã được [công cụ tìm kiếm](https://nhavan.vn/bai-viet/toi-uu-aio) tải về. Một trang đã tải về cũng chưa chắc được lưu vào chỉ mục. Ngay cả khi trang đã có trong chỉ mục, Google vẫn cần chọn kết quả phù hợp với từng lần tìm kiếm. Bởi vậy, câu hỏi đầu tiên khi kiểm tra một trang bị bỏ sót là quá trình ấy đã đi tới đâu.\r\n"
+          ]
+        ],
+        [
+          37,
+          3,
+          [
+            "Hãy lấy trường hợp bạn đổi địa chỉ một bài viết nhưng trang chuyên mục vẫn dẫn đến địa chỉ cũ. Trình duyệt có thể tự chuyển sang bài mới nhanh đến mức bạn không nhận ra. Khi kiểm tra, hãy ghi lại địa chỉ ở liên kết ban đầu, địa chỉ hiện trên thanh trình duyệt sau khi tải xong và địa chỉ Google chọn làm phiên bản chính. Sự khác biệt giữa 3 địa chỉ ấy sẽ cho biết nên xem lại liên kết trong chuyên mục, quy tắc chuyển hướng hay cách website khai báo trang chính.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "Một cách để Google [khám phá](https://nhavan.vn/bai-viet/kham-pha-tat-yeu) một URL là lần theo liên kết trên trang đã biết. Sơ đồ website cũng giúp giới thiệu địa chỉ mới. Cả 2 cách đều giúp Google tìm đường đến trang, nhưng chưa bảo đảm trang sẽ được lập chỉ mục.\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "Sau khi biết địa chỉ, Googlebot có thể yêu cầu máy chủ trả về trang. Lúc này mới xét được những câu hỏi như máy chủ có phản hồi không, trang có yêu cầu đăng nhập không và nội dung trả về có đúng là bài viết mà người đọc nhìn thấy không.\r\n",
+            "\r\n",
+            "Nếu một số trang được thu thập thường xuyên hơn những trang khác, đừng vội quy sự [bất bình đẳng](https://nhavan.vn/bai-viet/binh-dang-tieu-chuan) ấy cho tuổi tên miền. Hãy đối chiếu ngày thu thập gần nhất, phản hồi của máy chủ và mức độ thay đổi của nội dung. Một trang ít được tải lại vì nhiều tháng không đổi khác với một trang liên tục trả lỗi khi được yêu cầu.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T17:50:11.090132+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "Đối chiếu tiếp ghi chú dịch, sách và dẫn chứng; sửa đoạn y khoa và mạch tra cứu Google.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T17:50:11.090132+07:00"
+}

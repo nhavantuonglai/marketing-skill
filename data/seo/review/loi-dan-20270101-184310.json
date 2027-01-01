@@ -1,0 +1,4275 @@
+{
+ "summary": "98 bài, 122 vị trí, 8787 chữ dẫn mới, ròng 8802 chữ. 0 E, phục hồi đủ delta. Lũy kế 209 vị trí trên 168 bài.",
+ "prior": "20270101-183040",
+ "articles": {
+  "bai-toan-learning-with-errors.md": {
+   "before": "b526237fe13b4beb4a65a0db990c821fe07fbe3cc7e0ddfa0cd3d1120701f3c3",
+   "after": "085d8fc2cf63b2da52b1a1edf1af4294924a3b6b425f54e71b21785f3d257c95",
+   "headings": [
+    [
+     87,
+     "## Nguồn gốc tên gọi Learning With Errors",
+     70
+    ]
+   ],
+   "net": 70
+  },
+  "bao-mat-sieu-du-lieu.md": {
+   "before": "9d058a783c2797424cae22ed5a51aeffb9063f4151fc22e8b71a1d42f09b7cc4",
+   "after": "aa13a5ce976d6481c1f5f7c181198596b31ac944c397ee7f8550950a04ae801a",
+   "headings": [
+    [
+     88,
+     "## Siêu dữ liệu khác nội dung tin nhắn ở đâu?",
+     64
+    ]
+   ],
+   "net": 64
+  },
+  "co-gioi-bi-mat.md": {
+   "before": "e9cdcc9fbd7e5a7467ca8963bb515d85d5469e160052d81a58ba0dd322eb1f89",
+   "after": "8571bb8b689f320befc64be7966cecd23e36d196fb05e74a616a4297e9ba6801",
+   "headings": [
+    [
+     89,
+     "## Vì sao người ta cần máy mã hóa?",
+     63
+    ]
+   ],
+   "net": 63
+  },
+  "cong-pha-enigma.md": {
+   "before": "130f6d32faa6aba52870b407789b93d3e540b97f26da037bbdb43fb20176a23f",
+   "after": "74abefd1c75883a2cbdd0ccca13af4aa8f59ae9929916db987264403511a8eab",
+   "headings": [
+    [
+     90,
+     "## Những nhà toán học Ba Lan và câu chuyện trước chiến tranh",
+     71
+    ]
+   ],
+   "net": 71
+  },
+  "giao-thuc-signal-protocol.md": {
+   "before": "38e54933eb0f0c69063f8a5d6a5de2b128c8fa633bd8914bc7426d061ec8e31d",
+   "after": "d5dc53acf671ec916c9a2809a67b2fcf8356106442beb560173f7aa1b172d070",
+   "headings": [
+    [
+     91,
+     "### Cấu trúc khóa mật mã đa tầng trong việc xác thực và thiết lập phiên giao tiếp",
+     14
+    ]
+   ],
+   "net": 14
+  },
+  "le-chiffre-indechiffrable.md": {
+   "before": "b6848f0b3c2a8ac7528c1141ddb7f7088d82f7e51798c232298b2257be09230d",
+   "after": "0bb5ee935bce8b3ae8e54db6d5d0852c31f17e03df5e367d5e301c23af1ca2ec",
+   "headings": [
+    [
+     92,
+     "## Vì sao mật mã Vigenère nổi tiếng ở châu Âu?",
+     70
+    ]
+   ],
+   "net": 70
+  },
+  "lich-su-mat-ma.md": {
+   "before": "6b0360fb24e7bb41277187be7fc906496ee2bfa4ba2ead67a5a9142a2e5a5dea",
+   "after": "fefabff479ec3133df24b4e109c28d43c22e8b30d53c9fd6a9ca9e3e954b3334",
+   "headings": [
+    [
+     93,
+     "## Từ chiến dịch Trojan Shield nhìn lại lịch sử mật mã",
+     61
+    ]
+   ],
+   "net": 61
+  },
+  "ma-khoa-cong-khai.md": {
+   "before": "10cfb0d9021734df437e01e43a9049de4bee2b053269a3c9d73cdfbb488ebc9f",
+   "after": "71a7d66e0e76a098940baa2695b8f5760ccdadbea3286402eb86e736426a48ef",
+   "headings": [
+    [
+     94,
+     "## Alice và Bob làm thế nào để trao đổi thư riêng?",
+     67
+    ]
+   ],
+   "net": 67
+  },
+  "mat-ma-duong-cong.md": {
+   "before": "711d26616f6e318a6029a7173992c3a32c73588b7693062b51030092f4b402fc",
+   "after": "a0927f81e413efa3f4e9df0a8621fc601e654bd8df97b91b232db604c3bb2318",
+   "headings": [
+    [
+     95,
+     "### ECDH và việc xác nhận chủ nhân của khóa",
+     84
+    ]
+   ],
+   "net": 84
+  },
+  "mat-ma-luong-tu.md": {
+   "before": "7db639b7aefe4155708d94a34e28cbc3af1c168a9dda1bcf3225de78b61f92da",
+   "after": "5f52fd11f5f6d022e510b61d4a85092578120b155c5d97413ca64f891bbac458",
+   "headings": [
+    [
+     96,
+     "## Mật mã lượng tử và mật mã hậu lượng tử khác nhau thế nào?",
+     58
+    ]
+   ],
+   "net": 58
+  },
+  "mat-ma-nu-hoang.md": {
+   "before": "e222ff9042cae9ec21a30d0aacc6ec10520cf26def36d4fabd7bfabbe9a5d865",
+   "after": "95c67bd87001ceef2bb26fbaff3020893e7907f22b4eac4aecfca42f95ee1b63",
+   "headings": [
+    [
+     97,
+     "## Vì sao thư của Mary Stuart trở thành chứng cứ?",
+     66
+    ]
+   ],
+   "net": 66
+  },
+  "nhan-tin-bao-mat.md": {
+   "before": "da513d177fe259adad45ad31426e24c6860e391627f80b7fdbc70ede65ce4d35",
+   "after": "15eb62efcc8d0eaa8b6ab8265ce9b18a2465106c57b8781383d70c41e4c868ab",
+   "headings": [
+    [
+     98,
+     "### iMessage xác minh người liên lạc như thế nào?",
+     24
+    ]
+   ],
+   "net": 24
+  },
+  "rao-can-ngon-ngu.md": {
+   "before": "cfef0eb93dbe4c3d8c61525ca7fe9262ce95ff09d5956394251ff0100eca1d92",
+   "after": "c1c76f50791347642dfda7d09a74b066d847f73f20b585dc179c2b0917ac4520",
+   "headings": [
+    [
+     99,
+     "## Tiếng Navajo và những bức điện thời chiến",
+     65
+    ]
+   ],
+   "net": 65
+  },
+  "rieng-tu-tot-dep.md": {
+   "before": "1a58cbad7a07bf63e996326184f452a30f65709c161cb1c297fda9c46354a85d",
+   "after": "1cc9d6bcedfe51134212c8ae1e846badc12fff45bb5bfa74334af55209ef8729",
+   "headings": [
+    [
+     100,
+     "## PGP giữ kín một lá thư điện tử như thế nào?",
+     77
+    ]
+   ],
+   "net": 77
+  },
+  "tan-cong-thiet-bi-dau-cuoi.md": {
+   "before": "54d66ac9cd9252b28607bfc4995765bbd3a29f2a40f1c15caf96c14603297ec7",
+   "after": "fba01bef8baa798872de1f3fc4dfa7e12ec799f6c93814b894f12dd54b5f5e21",
+   "headings": [
+    [
+     101,
+     "## Mã hóa đầu cuối bảo vệ tin nhắn đến đâu?",
+     33
+    ]
+   ],
+   "net": 33
+  },
+  "thuat-toan-double-ratchet.md": {
+   "before": "571ff01edec38da5df88dccc271efcef34c838c92982c8f13222b4d4966195fc",
+   "after": "124ec917ae10990c59f1ac59134298bfb2ded4ba4a145dde4f1e6e2e8590fcf8",
+   "headings": [
+    [
+     102,
+     "### Cơ chế vận hành và tính chất bảo mật của chuỗi hàm dẫn xuất khóa",
+     26
+    ]
+   ],
+   "net": 26
+  },
+  "thuat-toan-sesame.md": {
+   "before": "3078e1b48088e2397edb73036c69b671c426c005f5c59a2c72c3ef719980b13d",
+   "after": "9620454d1889ad85bb3f36d03a96ffa3af6edbef293d37ed46094690e44c507f",
+   "headings": [
+    [
+     103,
+     "## Vì sao một cuộc trò chuyện cần nhiều phiên mã hóa?",
+     78
+    ]
+   ],
+   "net": 78
+  },
+  "thuat-toan-shor.md": {
+   "before": "c860cd6de4dbe4f9bd6fa6a8a16df76893f99aa256f679adc166da9b4fe005e5",
+   "after": "cceb15c7621825ec36c56753e6ca09e9cf516d410324e222e8d25532db6ad398",
+   "headings": [
+    [
+     104,
+     "## Peter Shor và dấu mốc năm 1994",
+     16
+    ]
+   ],
+   "net": 16
+  },
+  "anh-sang-vu-tru.md": {
+   "before": "b19dcfd99f1f9575581d6640ecdfdf11f0c848f4a3015d109fd82a90f06e5695",
+   "after": "bf66138f7a5d97d487dc8e46624b8dce988bdef13afc37887ce44c296f258925",
+   "headings": [
+    [
+     105,
+     "## 2 nguồn sáng có lịch sử khác nhau",
+     22
+    ]
+   ],
+   "net": 22
+  },
+  "ao-giac-thoi-gian.md": {
+   "before": "337048ecf7ca4444c4236afa2473c4f8b7562df7ace619e8b80143720ac88ac8",
+   "after": "75494534402b62c4208b5e549d704718ff9b43d828af25a47c814c9d7d15c42e",
+   "headings": [
+    [
+     106,
+     "## Thời gian trên đồng hồ và trong cảm giác",
+     113
+    ]
+   ],
+   "net": 113
+  },
+  "buc-xa-hawking.md": {
+   "before": "cfc006a27db8473a931b62cc38f4cecffd7b8498f62015c16258c3f578d5c4f2",
+   "after": "28119e99392bd5a5218e1c4a57dff9d816a275ca9c3e6cffab962439c2b58371",
+   "headings": [
+    [
+     107,
+     "## Từ một dự đoán về lỗ đen",
+     19
+    ]
+   ],
+   "net": 19
+  },
+  "chon-loc-vu-tru.md": {
+   "before": "787e98ac11dc674d6c9a7b69d67473e247517cc9be8fcce07633a91d0bc1ee48",
+   "after": "b765f18bb9b6c2e642e24409123e76c28bcbac7e5721448f444dad73974f6226",
+   "headings": [
+    [
+     111,
+     "### Sụp đổ trọng lực và sự tiến hóa của các vì sao",
+     32
+    ],
+    [
+     110,
+     "### Trạng thái ban đầu cực đoan và sự phá vỡ đối xứng",
+     49
+    ],
+    [
+     109,
+     "### Cơ chế sinh tồn trên Trái Đất và khái niệm chọn lọc",
+     21
+    ],
+    [
+     108,
+     "## Thế nào là chọn lọc tự nhiên?",
+     106
+    ]
+   ],
+   "net": 208
+  },
+  "chu-ky-phi-hanh-gia.md": {
+   "before": "45dff0ce75809ff029f2947880e2ca3ad528e7fea488554cc6258e251344e2d1",
+   "after": "56c07a5c760c9bc482d709d617b9ae315a0d05ff13c3da84488de9da989f10e1",
+   "headings": [
+    [
+     112,
+     "## Rủi ro trước chuyến bay Apollo 11",
+     124
+    ]
+   ],
+   "net": 124
+  },
+  "dai-ngan-ha-tre-tho.md": {
+   "before": "032c3ed22072a5efba95b6c451ac75c4d6de313da707c059efdec46d7ec9102b",
+   "after": "47eae9a8d7e152d3d167ca6d25b3412adc71cd6006a79b5ed807f41af46ef9d0",
+   "headings": [
+    [
+     113,
+     "## Nhìn lại thời kỳ các thiên hà đang hình thành",
+     117
+    ]
+   ],
+   "net": 117
+  },
+  "duong-di-vien-dan.md": {
+   "before": "d1865df8db92f044019f3d3772ddda2b1fa106e10a06193e032fd6e6e9ac9672",
+   "after": "3470944a1a6692d4b3d33bf4ec08ee6651e69646fc78675d76d7398e68b1826d",
+   "headings": [
+    [
+     114,
+     "## Đường parabol trong bài học ném xiên",
+     112
+    ]
+   ],
+   "net": 112
+  },
+  "khoang-cach-big-bang.md": {
+   "before": "2624b2c34e36a67aff19d4442d9391f21e7689def4bb8af3a3ac60447937f15e",
+   "after": "ac8f89ddbcf4c290e93e850cd29b95ac0708d8325b4b01dc155ad8fa817ea820",
+   "headings": [
+    [
+     115,
+     "## Vì sao khó hình dung nơi Big Bang xảy ra?",
+     114
+    ]
+   ],
+   "net": 114
+  },
+  "khung-hoang-vat-ly.md": {
+   "before": "a11198f6801fecd5604fa8e650603fd4b855f105dfa28733802318dc6f34d3da",
+   "after": "b7ecdfa81174bc98319b3fa913df54335d270222c21e8ac130f4c424e60be37d",
+   "headings": [
+    [
+     116,
+     "## Có thể hiểu toàn thể chỉ từ các bộ phận?",
+     121
+    ]
+   ],
+   "net": 121
+  },
+  "nang-luong-lam-phat.md": {
+   "before": "22ff45c334f7f321cd541c2bc8ce461350427c984262129a986c5e76391535c4",
+   "after": "962779b62038348e264364fea799e3ea72372f4e66e192800f1102a06f4a7235",
+   "headings": [
+    [
+     119,
+     "### Sự khác biệt giữa lực bảo toàn và sự giãn nở của không thời gian",
+     69
+    ],
+    [
+     118,
+     "### Hành trình của photon và sự dịch chuyển đỏ trong không gian liên thiên hà",
+     124
+    ],
+    [
+     117,
+     "## Bảo toàn năng lượng trong một vũ trụ đang giãn nở",
+     71
+    ]
+   ],
+   "net": 264
+  },
+  "ngoi-sao-dau-tien.md": {
+   "before": "7ae043de5e9e7f75d0509aebf8aeceda129fbb9ce98e9190b3855a21eb523909",
+   "after": "2d798dcf860904999e9390f92539d653f16d157ec4cb8295ef4803f0dc524d51",
+   "headings": [
+    [
+     120,
+     "## Nhìn xa có đủ để tìm được sao đầu tiên?",
+     114
+    ]
+   ],
+   "net": 114
+  },
+  "pha-huy-mat-trang.md": {
+   "before": "ba1f5992b4d8c22c007d788dfcdf3827c43ccfe0201deda39e84ee1f42fd17b3",
+   "after": "4d4477d2a6e523753dae8de9329d435a4566102bbc467407a365dfb15f4da538",
+   "headings": [
+    [
+     121,
+     "## Mặt Trăng đã hình thành thế nào?",
+     116
+    ]
+   ],
+   "net": 116
+  },
+  "phan-trong-luc-kha-thi.md": {
+   "before": "582886dd0b738b693687f7b03c0278cebe388392e913e1ced864fab539a6c4c9",
+   "after": "463b6e574a6e6a6385be1553298bdf92c57140996114a8e0e085989d56f2fa55",
+   "headings": [
+    [
+     122,
+     "## Vì sao phi hành gia trên quỹ đạo thấy mất trọng lượng?",
+     117
+    ]
+   ],
+   "net": 117
+  },
+  "phuong-trinh-vu-tru.md": {
+   "before": "b3c5bf51d2767037094a9ee40d00e139f5d22f06367c7fb5c26bf0d5d6f6704d",
+   "after": "4fbcae64197053044943f049ddb1baa42e93c8d9aa7e5e586dd89bb1c6961862",
+   "headings": [
+    [
+     123,
+     "## Từ tốc độ giãn nở đến lịch sử vũ trụ",
+     122
+    ]
+   ],
+   "net": 122
+  },
+  "tam-guong-phan-chieu.md": {
+   "before": "94b3f1134479ca86218078fe01b65a351123a7d1a6dd5a5f56a26883cb3d92a4",
+   "after": "1ec2f58b100b5478510bb99d77be84004ca267e5a2da66355489939359950625",
+   "headings": [
+    [
+     124,
+     "## Nhìn lại Trái Đất qua những thế giới tưởng tượng",
+     115
+    ]
+   ],
+   "net": 115
+  },
+  "thanh-to-bui-sao.md": {
+   "before": "e243490ce14c2b4293825ad944ec9c1e181eb732882e4ea95430f22c9609d2dd",
+   "after": "6af2a6cc3e7690ca874e68588ad417fc334a4b93fe5ed11383ed67d8d4f330c1",
+   "headings": [
+    [
+     125,
+     "## Những nguyên tố trong cơ thể đến từ đâu?",
+     22
+    ]
+   ],
+   "net": 22
+  },
+  "thuyet-tuong-doi-rong.md": {
+   "before": "db5a3e6c1e19afda3d54287a6871a6f5e276003ad9d1570a4dc3ffdede05697e",
+   "after": "282c140d3cc64a3ef148833f59fc80cd2395db62d23ec44a7af0006b46f5ae41",
+   "headings": [
+    [
+     126,
+     "### Khó khăn trong việc lượng tử hóa trọng lực",
+     20
+    ]
+   ],
+   "net": 20
+  },
+  "thuyet-tuong-doi.md": {
+   "before": "81f290e7d48a23fcd370eee0d02f1f3c44c1aa3524fd77c13ad97321321dc2b1",
+   "after": "50864ce088eae34679bd401f7cf0da28ff522efac4d80025d5362bd18a0a3ef9",
+   "headings": [
+    [
+     127,
+     "## Chuyển động nhìn từ trong khoang tàu",
+     113
+    ]
+   ],
+   "net": 113
+  },
+  "ton-tai-chat-toi.md": {
+   "before": "520d6769b2f3a9c7cc461c5790de98af06d93fec56870779899113b1a78ac49b",
+   "after": "ad18599818badac7fe39a48a8bb253b154b86f0c49dc8fc4f7805c8180633405",
+   "headings": [
+    [
+     129,
+     "### Sự hằng định hay tiến hóa của năng lượng tối?",
+     101
+    ],
+    [
+     128,
+     "## Không gian trống có nghĩa là gì?",
+     114
+    ]
+   ],
+   "net": 222
+  },
+  "trong-luong-hap-dan.md": {
+   "before": "bd36285a04d78ad4ac47643cfb6abb53a460080c1bd78b90078dbfefae5fae09",
+   "after": "7f1bae7b5bea59fd2fa1b9b4b912470ed63d99ab042afd2aab7b8df2a0f22ef3",
+   "headings": [
+    [
+     130,
+     "## Đo khối lượng bằng cách đẩy và thả rơi",
+     110
+    ]
+   ],
+   "net": 110
+  },
+  "trong-luong-khoi-luong.md": {
+   "before": "f86f88c10ef835c4f34d135414927c987c09a92426365676d272e41664077170",
+   "after": "ec52ac712dcbd8133cc8dfb05fa3c809e1797356c3baea10a0af3cc9d5bd0a39",
+   "headings": [
+    [
+     131,
+     "## Vì sao ta quen nói cân nặng bằng kilôgam?",
+     114
+    ]
+   ],
+   "net": 114
+  },
+  "trung-tam-vu-tru.md": {
+   "before": "e8f05e92bdb7f66969a5da8ac2d5dd3de69edd8cf2add6fa70a1467f0ec75f95",
+   "after": "3938872cff91976c239176c07264fc0f6d7be8151c8b8b84d3831e55ce51604f",
+   "headings": [
+    [
+     132,
+     "## Nhìn ra mọi hướng từ Trái Đất",
+     122
+    ]
+   ],
+   "net": 122
+  },
+  "vien-vong-james-webb.md": {
+   "before": "b4f5bb2350f53f2c147ae47743b34d9d23fc608b8e7ee77897609800cde93362",
+   "after": "b5a173bd05137bcb37cff06fe1867b07ebe45f44e327334e4eae8a24faff5552",
+   "headings": [
+    [
+     133,
+     "## Ánh sáng hồng ngoại kể gì về các thiên hà xa?",
+     119
+    ]
+   ],
+   "net": 119
+  },
+  "vu-no-lon-chua.md": {
+   "before": "eabb8743547c80c5879e8fdd26537cbc1ecda9bb08528928c6638eb6949846c7",
+   "after": "80827109b835117109fd1f93ca8413d23ca6eb3426efbbfca43a1a0be2620978",
+   "headings": [
+    [
+     134,
+     "## Một lời giải thích khoa học cần điều gì?",
+     110
+    ]
+   ],
+   "net": 110
+  },
+  "vu-tru-day-cat.md": {
+   "before": "45cb0cdde5c5b2c94720d1bb7a749b9cc4079866d614dc2b7623b6057c6f0e37",
+   "after": "c242ed64f8da9825b041be000a31eaf026191f239e9d61981b7434634537874f",
+   "headings": [
+    [
+     135,
+     "## Cát hình thành từ những vật liệu nào?",
+     41
+    ]
+   ],
+   "net": 41
+  },
+  "vu-tru-mo-rong.md": {
+   "before": "05787f62b62d503b36cae20e0b51e34624064804a0e80a2fb45291e8f886e272",
+   "after": "50241d3d6f2b7b5b90855ab61674afd64a3e367819384a9c811453c511f9b4f7",
+   "headings": [
+    [
+     138,
+     "### Bức tranh quá khứ và việc tính toán khoảng cách thực sự",
+     37
+    ],
+    [
+     137,
+     "### Hằng số Hubble và tốc độ lùi xa của các thiên hà",
+     63
+    ],
+    [
+     136,
+     "### Bản chất của giới hạn tốc độ trong thuyết tương đối",
+     26
+    ]
+   ],
+   "net": 126
+  },
+  "du-lieu-ca-nhan.md": {
+   "before": "e646214fe6ee713012cfdc6a8fddb39ef7e5b3aa31c6e6c8b54c9c8cd4499dba",
+   "after": "2086c3974e158460868ae81e9fd12d5a2a211effdf476b060face199115be8df",
+   "headings": [
+    [
+     139,
+     "## Xác định dữ liệu nào đã bị lộ",
+     121
+    ]
+   ],
+   "net": 121
+  },
+  "duong-cong-kham-pha.md": {
+   "before": "068202cfd1b170b6661586b031cd90d80e8a264d0ec490e9ff606cedd7de446f",
+   "after": "7cf46ac48ecb97488ac516052835eba42010329655513b66e8a3eec2df6de6b5",
+   "headings": [
+    [
+     140,
+     "## Một khâu nhanh hơn có rút ngắn cả nghiên cứu?",
+     115
+    ]
+   ],
+   "net": 115
+  },
+  "gia-tri-lao-dong.md": {
+   "before": "6eef6e1336b26d4cb0c2ef1dbe1b3f449b288d2b159e40369c8464b62dac2b33",
+   "after": "412b72c399d68c87dffb6824eae4c9ef47f4bc2f2d9f2f8f04dcad4f8a893f4b",
+   "headings": [
+    [
+     141,
+     "## Con người trân trọng công việc họ làm hàng ngày đến mức nào?",
+     108
+    ]
+   ],
+   "net": 108
+  },
+  "phep-tinh-nhan-tao.md": {
+   "before": "a3ae640c10a3bd733c98da596abe59381b6075ff16f05c5c97138b07696fa943",
+   "after": "d7259351d82e5f255018356de275b0216e6a690a02c220ac4bed4c1aa6728501",
+   "headings": [
+    [
+     142,
+     "## Khi đầu ra giống nhau che khuất những con đường khác nhau",
+     123
+    ]
+   ],
+   "net": 123
+  },
+  "thao-tung-nhan-thuc.md": {
+   "before": "c796ba6d272b799843ab9e9b8fb61489178e0795ee76cd9fa11350bffa2ef1c9",
+   "after": "417116e531cafb235905eb707efdceffc1af84c0ef76b8de7f792c12070a34e5",
+   "headings": [
+    [
+     145,
+     "### Kiểm tra nguồn dữ liệu",
+     51
+    ],
+    [
+     144,
+     "### Cách con người hình thành nhận thức và tại sao con người có thể sai?",
+     54
+    ],
+    [
+     143,
+     "## Khi câu trả lời trôi chảy khiến ta quên kiểm tra",
+     113
+    ]
+   ],
+   "net": 218
+  },
+  "tiep-nhan-cai-moi.md": {
+   "before": "5868a1334105d4a2550088d1f179800aa6ad7bc4d4d2a33fb28a786463dd2dba",
+   "after": "12f4d04ae08c7698878b6f61973dd14f005acf3e649400f866ac733d0c4f498a",
+   "headings": [
+    [
+     146,
+     "## Điều gì thay đổi khi một công cụ mới xuất hiện?",
+     117
+    ]
+   ],
+   "net": 117
+  },
+  "lich-su-chu-cai.md": {
+   "before": "fb92baeaa688fc1ac52f1f2572c6b6e3536d0585f0151106305c3626f6ccfc2a",
+   "after": "fc1503a31bd1d896fa99287e2879c5d995030da13fc4e9fd4c925fd5c62a3570",
+   "headings": [
+    [
+     150,
+     "### Máy in Gutenberg và sự chuẩn hóa vĩnh viễn hình dáng chữ cái",
+     40
+    ],
+    [
+     149,
+     "### Vai trò quyết định của công cụ và chất liệu viết",
+     60
+    ],
+    [
+     148,
+     "### Chữ hoa và di sản từ nền văn minh La Mã cổ đại",
+     21
+    ],
+    [
+     147,
+     "## Một chữ cái có thể có mấy hình dạng?",
+     104
+    ]
+   ],
+   "net": 225
+  },
+  "ngon-ngu-thong-nhat.md": {
+   "before": "c32bfa0f0ee4e1952a5665992b59626e9be1925446a61662f57093d5bfd96909",
+   "after": "c9eb250c6458adc6593b18c7e7c7b05bb6a95e246a136388c2fdb947df2af72b",
+   "headings": [
+    [
+     151,
+     "## Một ngôn ngữ chung có thay thế tiếng mẹ đẻ?",
+     116
+    ]
+   ],
+   "net": 116
+  },
+  "ngu-phap.md": {
+   "before": "149211357d9fba7845f430d1b434de58a468e80929182c718f75545e395b95fe",
+   "after": "2ef7c50da2ff17d3ad804c093bb38cd0996e1f018e32890f7b3289b34ad2d26c",
+   "headings": [
+    [
+     153,
+     "### Định nghĩa tính từ",
+     18
+    ],
+    [
+     152,
+     "### Định nghĩa động từ",
+     36
+    ]
+   ],
+   "net": 54
+  },
+  "quy-luat-ngon-ngu.md": {
+   "before": "2931d388eccb4454695a0601e88db9c3dce3338b21d0c92d782b61158830f3b4",
+   "after": "be4eb3174cad41777f75ececb67dd83b6e651b0880dd6f9fcdcdb4ccb36e0e92",
+   "headings": [
+    [
+     154,
+     "## Đếm từ trong văn bản và đếm tín hiệu của động vật",
+     110
+    ]
+   ],
+   "net": 110
+  },
+  "than-thoai-ngon-ngu.md": {
+   "before": "c92a3aaacca8e2615ae5caf613725ea466661f97181e5e8de7b8667d776c4fa9",
+   "after": "f16482dcb90b55f5072451cf92c0198bb5eb0d474d905c30382ecd73a1abc7c8",
+   "headings": [
+    [
+     155,
+     "## Vì sao thần thoại kể về nguồn gốc lời nói?",
+     121
+    ]
+   ],
+   "net": 121
+  },
+  "thanh-ngu-sau-sac.md": {
+   "before": "e852c0385e370db1115aadf503628c37e12ccecbcd57ebd90104c62155aa818d",
+   "after": "be9ef4fd88ea50b069c3cc20ec75d09242fc8416d15c51aa8984f0f29fcaf9e7",
+   "headings": [
+    [
+     156,
+     "## Nghĩa của một cách nói nằm ở đâu?",
+     111
+    ]
+   ],
+   "net": 111
+  },
+  "van-tu-phuc-sinh.md": {
+   "before": "8033bdbe7bc92fb720b7c6e04acc2858ce0216d9eef65f47c23046cda2cc8548",
+   "after": "29ebf87b996501001460a6b0518780b5ba9fc4751bdb38ec8f73775c1cfafce8",
+   "headings": [
+    [
+     157,
+     "## Điều ta biết về các bảng gỗ Rapa Nui",
+     33
+    ]
+   ],
+   "net": 39
+  },
+  "7000-buoc-chan.md": {
+   "before": "9f2bac60f85becafb2b0ccb981f7534a5d4ccc9570961945ec1755a9f058cdb3",
+   "after": "2a82f6a6ddb43a58ec0b88c365de0f2fb5c342c5f841aafc5a9184128aea97f6",
+   "headings": [
+    [
+     158,
+     "## Vì sao ta cứ nhắm đến 10.000 bước?",
+     109
+    ]
+   ],
+   "net": 109
+  },
+  "ban-sao-so-hoa.md": {
+   "before": "cb35b70d2fe1c293e4674b3f5eeb6877ead278b201547bce9039ba9ca43c86be",
+   "after": "1d31b957ae7414df1fef78006783b75676edf9d8629a0a56826b548d609ddd86",
+   "headings": [
+    [
+     159,
+     "## Bản sao kỹ thuật số của người bệnh là gì?",
+     110
+    ]
+   ],
+   "net": 110
+  },
+  "bat-dau-moi-thu.md": {
+   "before": "78a4e5f065127272b09bb4cd8f01d7fed3452476032df404c64440dd44300dcf",
+   "after": "df795ae13e8d50778dba4a67d2aa6492e7402a98f0359d09e013fb31fb1de2c8",
+   "headings": [
+    [
+     160,
+     "## Việc đầu tiên có thể làm ngay là gì?",
+     112
+    ]
+   ],
+   "net": 112
+  },
+  "hieu-ro-chinh-minh.md": {
+   "before": "dc02681af65461d2476d026bbd4eb71bd962f233f1ca815b6fd4ceaf80559318",
+   "after": "eab3a90c17c6c347093b588523e9a67136912ace91565c0bf9d0a00ddb890f00",
+   "headings": [
+    [
+     161,
+     "## Khi lời người khác kể về ta nghe thật lạ",
+     114
+    ]
+   ],
+   "net": 114
+  },
+  "hoc-tap-tam-ly.md": {
+   "before": "ea481208b2e7fc14cadaf3bfadb1dfc44245b00f3cef683830c438ef8f673c19",
+   "after": "41104105c6855cd9e1f3e7b851403768ee3be40c7647599608a485762f2ee0ed",
+   "headings": [
+    [
+     162,
+     "## Biết tên sai lầm và nhận ra nó khi đang quyết định",
+     29
+    ]
+   ],
+   "net": 29
+  },
+  "kiem-soat-tram-cam.md": {
+   "before": "668f34c7e7adfa7cbb80be64f6206b62630a0af32a448130931cfed89d481747",
+   "after": "a23e79350664e58cee91ae89899628ae7d713a096dd9b9aedf396fb1758f0fa0",
+   "headings": [
+    [
+     163,
+     "### Nỗi buồn và một giai đoạn trầm cảm",
+     85
+    ]
+   ],
+   "net": 87
+  },
+  "nguyen-nhan-tram-cam.md": {
+   "before": "78266b52dbb3c569c61ba0acd7e7ebb23e4963412db328da79c075f181c5eb31",
+   "after": "3952eca0cd5aeb62789e4d73da0e8ab772ca36dae5fd90e202793c67574e93ba",
+   "headings": [
+    [
+     164,
+     "## Nguyên nhân khác yếu tố nguy cơ thế nào?",
+     76
+    ]
+   ],
+   "net": 76
+  },
+  "niem-vui-tham-lang.md": {
+   "before": "c7a7c0787311a372cb52e621cc25d8bfff37009c29950d34098a59721c5e9dd6",
+   "after": "21ffab9c46b9a51ed54a78e18d2edf71556a8f710d39f0dd9a4808e56cede971",
+   "headings": [
+    [
+     165,
+     "## Vì sao một lời từ chối lại khó đến thế?",
+     107
+    ]
+   ],
+   "net": 107
+  },
+  "su-that-co-the.md": {
+   "before": "459f8893d2f9530e6b2ab8618cacd2f446c823296fee160e596849effd730f75",
+   "after": "7b5844b03ab44b6e81ee2b68123385997c6425a77c139b66fe59fc4ddc7f936b",
+   "headings": [
+    [
+     166,
+     "## Ta biết gì về cơ thể đang sống trong đó?",
+     47
+    ]
+   ],
+   "net": 47
+  },
+  "thay-doi-niem-tin.md": {
+   "before": "f18a740b6983068f0f7167cd66fb22b470646abe2c46e5a94ca84654b5468d48",
+   "after": "c2c477771bc41d972a286716951ef19e79f19cae4fc80a46cad4a9b25514d8a0",
+   "headings": [
+    [
+     167,
+     "## Khi nào bằng chứng mới đủ để ta đổi ý?",
+     111
+    ]
+   ],
+   "net": 111
+  },
+  "thoi-gian-troi-nhanh.md": {
+   "before": "d6e783aa97f85c7732b30e2d02da03dc7f7d2b8287a5303b1dfa682f9274bdfe",
+   "after": "6cdde51fd8210fb2f3e68beda5fcaabbc08751cdf9679d0ccfaa69285e234a42",
+   "headings": [
+    [
+     168,
+     "## Một ngày dài và một năm ngắn",
+     104
+    ]
+   ],
+   "net": 104
+  },
+  "tro-thanh-chinh-minh.md": {
+   "before": "59cb4d2f85e12c358cc30a6587f0eed129bc6cf85b1db96f0933f96c12f8c930",
+   "after": "b920096e150d9403814fed0b48f1f4fa10955a0592f50cbaf3f3b7ef6d77346f",
+   "headings": [
+    [
+     171,
+     "### Không gian của sự mơ hồ và sự tái cấu trúc nhận thức",
+     41
+    ],
+    [
+     170,
+     "### Sự dư thừa lựa chọn và gánh nặng của tự do hiện đại",
+     19
+    ],
+    [
+     169,
+     "### Nhu cầu sinh học về sự gắn kết và sự tự đánh mất mình",
+     21
+    ]
+   ],
+   "net": 81
+  },
+  "cai-chet-thanh-nhan.md": {
+   "before": "f07ad63f927ca4c1a845251e38bb59f3da265e02eb387ca4808020909320c83b",
+   "after": "3cb434b324bd54fc1a78f7f5ff63f78ce313700dd51fa0fce86eadc97af7f498",
+   "headings": [
+    [
+     172,
+     "## Ai có quyền giải thích lời thầy?",
+     97
+    ]
+   ],
+   "net": 97
+  },
+  "chanh-niem-di-dao.md": {
+   "before": "646b0a6be8f2f3de7da3ebea596a47a8fb990c44043a67fb868969f9fbe352fd",
+   "after": "0e873253db74823d536d53b7de1468951ba7ee461f991baccee92c880f5f9814",
+   "headings": [
+    [
+     173,
+     "## Đi dạo khác gì với đi cho đủ bước?",
+     33
+    ]
+   ],
+   "net": 33
+  },
+  "hy-vong-tuyet-vong.md": {
+   "before": "3404a3b6cb1fcfe1f53d7551132f4c2cc2911b22b86301b085af209b3f62e533",
+   "after": "d49320bdb9897cd9f3bc444973fa7a6f2a636bd0c6181759e75ef433c1b94eb7",
+   "headings": [
+    [
+     174,
+     "## Khi không ai dám chắc điều tốt sẽ đến",
+     110
+    ]
+   ],
+   "net": 110
+  },
+  "niem-tin-khoa-hoc.md": {
+   "before": "7c20847d66c17de90e8b68db5fabbebc88c859233822113cd94fbde14acbf7a3",
+   "after": "57dab7d7402f0c28575c89f5846b4c652eefeea6e03df434c9d872a8cfdda527",
+   "headings": [
+    [
+     175,
+     "## Khi nào tôn giáo và khoa học xung đột?",
+     48
+    ]
+   ],
+   "net": 48
+  },
+  "tam-bao.md": {
+   "before": "b65f9e78e9c35286f65c81091ab1f05c0f107dbf83775ec751c548743b16ac2f",
+   "after": "846bd88915ccea50ab07edb2066d963283bbbe90c4ba8ca3139a7f8805ef95f9",
+   "headings": [
+    [
+     176,
+     "## Nương tựa trong lời quy y có nghĩa gì?",
+     40
+    ]
+   ],
+   "net": 40
+  },
+  "tam-hoc.md": {
+   "before": "0a5934ec0f4f1234768b077dfdda255431cd7f5e529da4ccbfbd4985578714e7",
+   "after": "b4c5d910af9b62af49777a8050d94c6a3840b44c7f7ecabd4fe72cc314171588",
+   "headings": [
+    [
+     177,
+     "## Tam học khác Tam bảo thế nào?",
+     57
+    ]
+   ],
+   "net": 57
+  },
+  "thien-chua-ton-tai.md": {
+   "before": "6f944b2f03d86cafc9e61eb025afe133f8dea7e520b1e0fb6ef4969f84540ce8",
+   "after": "fd8d7535f883fc5d246a5981702e0171752c55bd9c0ddef1bbc660676686363f",
+   "headings": [
+    [
+     178,
+     "## Ngẫu nhiên trong sinh học có nghĩa là gì?",
+     47
+    ]
+   ],
+   "net": 47
+  },
+  "dong-vat-con-non.md": {
+   "before": "a2d4bc05d3e1e369a59f453075bb3fcc3391355ed3f4d931a01b9b5d9a4bbd5e",
+   "after": "3810733b814240fcfb6f379cd6114d90db33cb20811823acdd0c7c9b53ca9371",
+   "headings": [
+    [
+     182,
+     "### Sự đa dạng của nhau thai và những hình thức nuôi dưỡng tàn khốc",
+     37
+    ],
+    [
+     181,
+     "### Matriphagy – Bữa ăn đầu tiên từ thịt mẹ",
+     41
+    ],
+    [
+     180,
+     "### Từ màng nhầy đến vỏ cứng – Bước tiến hóa của ab ovo",
+     46
+    ],
+    [
+     179,
+     "### Mô hình tăng trưởng quần thể giải thích được gì?",
+     51
+    ]
+   ],
+   "net": 175
+  },
+  "giao-duc-thieu-sot.md": {
+   "before": "1bea7bea76f1127bade4fc913bcf17e11d39f2fbf35d99552320b48c1685c4c2",
+   "after": "b7f0bc15965ea7d875b0bf36dae80691b61a53919df4039ec79e1c94ad70b563",
+   "headings": [
+    [
+     183,
+     "## Một giờ học bắt đầu từ câu hỏi của học sinh",
+     55
+    ]
+   ],
+   "net": 55
+  },
+  "kham-pha-tat-yeu.md": {
+   "before": "b619b892291553dba83525352dd52025e613d393dc243a7d1363e29b149341e8",
+   "after": "e2eea924162a57cfc089d1e0de128def3c949512d4d4232af98a335581b33431",
+   "headings": [
+    [
+     184,
+     "## Ta gọi phần nào của khám phá là may mắn?",
+     28
+    ]
+   ],
+   "net": 28
+  },
+  "nobel-toi-te.md": {
+   "before": "81d84ca6c7f2e879f1e24ccf719f47de17b4bba456154a67d5d4e1814fa4001c",
+   "after": "9038cb149ce9b1f2a920e114c9f0756e1933e34630d9b02a292cd0d8647a799e",
+   "headings": [
+    [
+     185,
+     "## Một giải thưởng có thể sai theo những nghĩa nào?",
+     21
+    ]
+   ],
+   "net": 21
+  },
+  "phuc-hung-lang-quen.md": {
+   "before": "e0f775e0c1abc53ab5480a5545af14fca92f1b5c47053ce91176d6bbfc1ee663",
+   "after": "413136fcee42c48eee712f583f532f5fdc4fbd8ab2fdc6c294100db088da0794",
+   "headings": [
+    [
+     186,
+     "## Nhìn Phục hưng từ phía bắc dãy Alps",
+     106
+    ]
+   ],
+   "net": 106
+  },
+  "su-that-khoa-hoc.md": {
+   "before": "32a8f358bcc95a6d6eaa31c69f4246841fe75676db78a19fd710c337c4924eee",
+   "after": "f16a3a2ab41a82d18374c78d0fc6408fd9acb0e73ea82f65ffbe75a712c19d4a",
+   "headings": [
+    [
+     187,
+     "## Dự đoán đúng và mô tả đúng có giống nhau?",
+     109
+    ]
+   ],
+   "net": 109
+  },
+  "thuc-vat-dau-kho.md": {
+   "before": "3f5812899b0f3dcd76c29ba2d524092920b382a8e231b1727a2692f65bb6519d",
+   "after": "685c49fc7686a6f709f5b885d8c602856c9fd5eaf540de0884f9cb23d98db887",
+   "headings": [
+    [
+     188,
+     "## Từ một chiếc lá cụp đến câu hỏi về cảm giác",
+     20
+    ]
+   ],
+   "net": 20
+  },
+  "tieu-ban.md": {
+   "before": "2efab8073695252413970867ce9fbfe84c2e128690748c4e735a21385627aec8",
+   "after": "65c3fcffea21741e459213bdb04a8d64ba67823fe323fa18705249245574f32a",
+   "headings": [
+    [
+     192,
+     "### Các loài thực vật phù hợp cho từng phương pháp làm tiêu bản hoa khô",
+     35
+    ],
+    [
+     191,
+     "### Dụng cụ tiêu chuẩn để làm tiêu bản hoa khô",
+     23
+    ],
+    [
+     190,
+     "### Trang trí nội thất bằng tiêu bản hoa khô",
+     21
+    ],
+    [
+     189,
+     "## Tiêu bản hoa khô khác hoa khô trang trí ra sao?",
+     45
+    ]
+   ],
+   "net": 124
+  },
+  "chua-troi-da-chet.md": {
+   "before": "01f30bd2e8b8dd40708cf55c8547ea7418506f2a18c76a74569c19cbc381c34b",
+   "after": "6879af877a1347cd79c94f07d72d63005dbb006f8e631a02b69ebe3b3c9e6e47",
+   "headings": [
+    [
+     193,
+     "## Người điên trong khu chợ của Nietzsche",
+     105
+    ]
+   ],
+   "net": 105
+  },
+  "giai-thich-y-thuc.md": {
+   "before": "37a8f2bcba3e81c487d57ef78cedb8054dc147e2a2b3f7d689145d863c631d9b",
+   "after": "203eb08118ada84d7160e7fd8f2b431ec6bf30b3768b44abf9f62ca7e0e24757",
+   "headings": [
+    [
+     194,
+     "### Electron trong một hình học phân dạng",
+     69
+    ]
+   ],
+   "net": 69
+  },
+  "khong-the-tra-loi.md": {
+   "before": "23f38963d54767a2d9c504c5810292edb34fa804a6359d785fea196473d334ac",
+   "after": "973d6c52a14f11b3dc668268b0991b57811caff794642af06ee6a363f92faae8",
+   "headings": [
+    [
+     195,
+     "## Một câu hỏi có thể làm thay đổi điều ta tưởng đã biết",
+     111
+    ]
+   ],
+   "net": 111
+  },
+  "kiet-tac-trung-quoc.md": {
+   "before": "f7dd7aab8bc57cccf374825aee35fc05d17119352967ac7223bd0e98f2927fd8",
+   "after": "48f436f8f3bc3376a70ed788fd55f279ad1e3f09ae6bb4b34747886838cefb2f",
+   "headings": [
+    [
+     196,
+     "## Đọc 5 tác phẩm từ một câu hỏi chung",
+     19
+    ]
+   ],
+   "net": 19
+  },
+  "thuyet-hien-tuong-phu.md": {
+   "before": "b46dcf1068e1950e8b091706ac66a47570d67c32551b0879cbaa3cb34f6abd83",
+   "after": "65170cbef89ea49462944d90d9f69bac29f0412d480737d7cef2f419ab1dc9f6",
+   "headings": [
+    [
+     197,
+     "## Phân biệt cảm giác với phản ứng của cơ thể",
+     29
+    ]
+   ],
+   "net": 29
+  },
+  "tranh-luan-triet-hoc.md": {
+   "before": "5835a1d33e76c2cb94234cae14a511d3d9085c7e51b4dd8dbd4b1679968a34a3",
+   "after": "25d21352e81c284216b3140032605cc26b3a7560f7d92ec6537b9223e2d0b6a0",
+   "headings": [
+    [
+     198,
+     "## Khoa học thần kinh có thể trả lời thay triết học không?",
+     108
+    ]
+   ],
+   "net": 108
+  },
+  "trich-dan-nhan-loai.md": {
+   "before": "e79dafc09cee83403c9bdf0c11360cb8f626a7e4088895c423f12337d9e46d8d",
+   "after": "44b1efed165f75aeee2c434939f5dde91d65efbcec20809e1038d97a45e62ef2",
+   "headings": [
+    [
+     199,
+     "## Phi lý nằm ở con người hay ở hoàn cảnh?",
+     103
+    ]
+   ],
+   "net": 103
+  },
+  "triet-hoc-toan-hoc.md": {
+   "before": "0c88e2ddd5b13cf8ed45157813bb44c8b1314283c755e64c334a4a3caa67aa6b",
+   "after": "2840fa41569a994b20232085e5107cf2c92aa0d8acec0273c670961e8e0c1cb0",
+   "headings": [
+    [
+     200,
+     "## Một cuộc tranh luận ở Cambridge năm 1939",
+     78
+    ]
+   ],
+   "net": 78
+  },
+  "triet-hoc-vo-nghia.md": {
+   "before": "f8d9a7b3eebe313da5f3c1a2a5fc0e2279590598cf95e0a2e1f08dd690fb3947",
+   "after": "dfe1383d1c57599cf7433f913d44edea2f5556b4d9ea09f7fbb02fa1c2969850",
+   "headings": [
+    [
+     201,
+     "## Một bất đồng còn lại sau khi đã biết đủ dữ kiện",
+     111
+    ]
+   ],
+   "net": 111
+  },
+  "triet-ly-pythagore.md": {
+   "before": "bb15411cceec861e3210408a243f7d4f944f09566606425d91bd43f3d11ef38f",
+   "after": "04bff3952ed684e4a1809922ac74259b78f7cbf2b18c43a2922799c3601b6aae",
+   "headings": [
+    [
+     202,
+     "## Từ một hệ thức hình học đến một cách nhìn tự nhiên",
+     26
+    ]
+   ],
+   "net": 26
+  },
+  "tu-bo-tu-tuong.md": {
+   "before": "fd4adb946f68cb068bed8c504b451caefb97adc84f2383cf0ff29f078c57f00f",
+   "after": "f054106abdc66695bf52f607c7d70ef0e742ba4483f7a0c8f13a1e595db3273f",
+   "headings": [
+    [
+     203,
+     "## Có bao nhiêu cách để một người đổi ý?",
+     113
+    ]
+   ],
+   "net": 113
+  },
+  "tuong-lai-dinh-san.md": {
+   "before": "049701b0ee6f4d00e75764a749dcec4c6b19f6680412d44e20a7576f230ef4ae",
+   "after": "727ab6167f64707ff50b81a36cfdf88fcd88de1b1885ef8a41a7ccd72c535e8f",
+   "headings": [
+    [
+     204,
+     "## Một dự định có làm thay đổi tương lai không?",
+     29
+    ]
+   ],
+   "net": 29
+  },
+  "y-thuc-thuc-tai.md": {
+   "before": "ae7fb8f2407307c71701e0d9b1648c46eea2554363e3bfea373f447f31670b18",
+   "after": "dba7cf537c47334e044f825c7fc8311b31804d17b0accd73176f2744710a1121",
+   "headings": [
+    [
+     205,
+     "## Ta đang hỏi về điều nhìn thấy hay về vật tồn tại?",
+     121
+    ]
+   ],
+   "net": 121
+  },
+  "y-tuong-triet-hoc.md": {
+   "before": "60b4d6e5b18287a8db89935865599ee6561ca7234186d031efcf1ac25dc238e1",
+   "after": "52ec11a03a9506d245dc7449184740c948f11d1b3b6d0932b0bffa22163294e6",
+   "headings": [
+    [
+     208,
+     "### Henry Oruka và sự công nhận đối với Triết học hiền nhân châu Phi",
+     29
+    ],
+    [
+     207,
+     "### Jerry Fodor và lý thuyết về ngôn ngữ Mentalese",
+     27
+    ],
+    [
+     206,
+     "## Vì sao nhìn lại từ thập niên 1970?",
+     65
+    ]
+   ],
+   "net": 121
+  }
+ },
+ "pending": [
+  {
+   "f": "tu-dieu-de.md",
+   "h": "## Khổ đế và Tập đế khác nhau ở đâu?",
+   "p": 0,
+   "k": 4,
+   "j": 6,
+   "n": 119,
+   "need": 31,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/tu-dieu-de-01.jpg",
+   "begin": "Bước vào hệ thống giáo lý Tứ diệu đế, hai chân lý đầu tiên là Khổ đế và Tậ"
+  },
+  {
+   "f": "tu-dieu-de.md",
+   "h": "### Bản chất đa chiều của Khổ đế và sự bất toàn của các hiện tượng hữu vi",
+   "p": 6,
+   "k": 7,
+   "j": 9,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Khổ đế và Tập đế khác nhau ở đâu?",
+   "begin": "Khổ đế, chân lý cao quý đầu tiên, được xem là tảng đá nền móng vững chắc n"
+  },
+  {
+   "f": "bat-chanh-dao.md",
+   "h": "## Tuệ – Thấy và suy xét",
+   "p": 0,
+   "k": 4,
+   "j": 6,
+   "n": 112,
+   "need": 38,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/bat-chanh-dao-01.jpg",
+   "begin": "Trong cấu trúc của Bát chánh đạo, nhóm Trí tuệ được đặt ở vị trí tiên phon"
+  },
+  {
+   "f": "bat-chanh-dao.md",
+   "h": "### Chánh kiến",
+   "p": 6,
+   "k": 7,
+   "j": 10,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Tuệ – Thấy và suy xét",
+   "begin": "Chánh kiến, được vinh danh là yếu tố đứng đầu và đóng vai trò như nền tảng"
+  },
+  {
+   "f": "tam-phap-an.md",
+   "h": "## Vô thường – Những gì có điều kiện đều biến đổi",
+   "p": 0,
+   "k": 3,
+   "j": 5,
+   "n": 99,
+   "need": 51,
+   "typ": "tochild",
+   "prev": "hạm vi từng câu: Các hành vô thường, các hành là khổ, các pháp vô ngã.",
+   "begin": "Một chiếc lá đổi màu không phải vì đến mùa thu nó mới bắt đầu biến đổi. Su"
+  },
+  {
+   "f": "tam-phap-an.md",
+   "h": "### Phân tích từ nguyên học và quy luật sinh diệt liên tục",
+   "p": 5,
+   "k": 6,
+   "j": 8,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Vô thường – Những gì có điều kiện đều biến đổi",
+   "begin": "Khái niệm vô thường, một trong ba dấu ấn cốt tủy của triết học Phật giáo, "
+  },
+  {
+   "f": "ngu-uan.md",
+   "h": "## Ngũ uẩn là gì?",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 96,
+   "need": 54,
+   "typ": "move",
+   "prev": " phương diện để xem xét, không phải 5 bước nhất thiết lần lượt xảy ra.",
+   "begin": "Ngũ uẩn bao gồm năm thành phần cơ bản cấu thành nên cái gọi là _con người:"
+  },
+  {
+   "f": "ngu-uan.md",
+   "h": "### Ngũ uẩn như hệ thống thân – tâm",
+   "p": 80,
+   "k": 82,
+   "j": 84,
+   "n": 87,
+   "need": 63,
+   "typ": "move",
+   "prev": " hơn về giáo pháp mà còn biết cách vận dụng linh hoạt trong thực hành.",
+   "begin": "Ngũ uẩn – pancaskandha – tạo thành hệ thống phân tích toàn diện về con ngư"
+  },
+  {
+   "f": "ngu-uan.md",
+   "h": "### Tam độc và con đường hóa giải",
+   "p": 101,
+   "k": 103,
+   "j": 104,
+   "n": 96,
+   "need": 54,
+   "typ": "move",
+   "prev": "nh lọc tâm thức và tạo dựng hạnh phúc cho bản thân cũng như cộng đồng.",
+   "begin": "Tam độc, bao gồm tham – lobha, sân – dosa, và si – moha, được Phật giáo xá"
+  },
+  {
+   "f": "thap-nhi-nhan-duyen.md",
+   "h": "### Từ Vô minh đến Lục nhập, quá trình hình thành cấu trúc sinh mệnh",
+   "p": 21,
+   "k": 24,
+   "j": 25,
+   "n": 139,
+   "need": 11,
+   "typ": "move",
+   "prev": " biết chính xác nên vung gươm trí tuệ cắt đứt vòng vây ở điểm yếu nào.",
+   "begin": "Thập nhị nhân duyên, hay còn gọi là mười hai nhân duyên, được xem là một m"
+  },
+  {
+   "f": "tam-doc.md",
+   "h": "## Tham – Khi muốn có trở thành muốn giữ",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 105,
+   "need": 45,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/tam-doc-01.jpg",
+   "begin": "Trụ cột đầu tiên trong hệ thống Tam độc chính là Tham, một trạng thái tâm "
+  },
+  {
+   "f": "tam-doc.md",
+   "h": "### Phân tích từ nguyên học và bản chất cấu trúc của tâm Tham",
+   "p": 7,
+   "k": 8,
+   "j": 11,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Tham – Khi muốn có trở thành muốn giữ",
+   "begin": "Khái niệm Tham, thuật ngữ tiếng Phạn gọi là Rāga hoặc Lobha, được giới học"
+  },
+  {
+   "f": "ngu-gioi.md",
+   "h": "## Tôn trọng sự sống và tài sản",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 116,
+   "need": 34,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/ngu-gioi-01.jpg",
+   "begin": "Hệ thống Ngũ giới không phải là một sản phẩm của sự suy diễn chủ quan mà l"
+  },
+  {
+   "f": "ngu-gioi.md",
+   "h": "### Bản chất triết học của Ngũ giới và sự tương quan với các hệ thống giáo lý cốt lõi",
+   "p": 5,
+   "k": 6,
+   "j": 9,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Tôn trọng sự sống và tài sản",
+   "begin": "Khởi nguồn từ những văn bản mang tính chất nguyên thủy và cổ xưa nhất của "
+  },
+  {
+   "f": "thap-thien.md",
+   "h": "## Thập thiện khác ngũ giới ở đâu?",
+   "p": 0,
+   "k": 3,
+   "j": 5,
+   "n": 113,
+   "need": 37,
+   "typ": "tochild",
+   "prev": "c về ý là không tham muốn của người, không nuôi ác ý và có chánh kiến.",
+   "begin": "Hệ thống Thập thiện không bao giờ tồn tại như một ốc đảo biệt lập hay một "
+  },
+  {
+   "f": "thap-thien.md",
+   "h": "### Sự mở rộng từ Ngũ giới và tính toàn diện của mười nghiệp lành",
+   "p": 5,
+   "k": 6,
+   "j": 8,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Thập thiện khác ngũ giới ở đâu?",
+   "begin": "Tiến hành một cuộc đối chiếu mang tính chất học thuật sâu sắc giữa hai hệ "
+  },
+  {
+   "f": "tu-vo-luong-tam.md",
+   "h": "## Từ – Mong người được an vui",
+   "p": 0,
+   "k": 5,
+   "j": 7,
+   "n": 111,
+   "need": 39,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/tu-vo-luong-tam-01.jpg",
+   "begin": "Đứng ở vị trí tiên phong, đóng vai trò như mảnh đất màu mỡ nhất để ươm mầm"
+  },
+  {
+   "f": "tu-vo-luong-tam.md",
+   "h": "### Bản chất ngôn ngữ học và sự đối lập với trạng thái sân hận",
+   "p": 7,
+   "k": 8,
+   "j": 10,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Từ – Mong người được an vui",
+   "begin": "Từ tâm, được sử dụng qua thuật ngữ tiếng Phạn là Mettā – tiếng Trung được "
+  },
+  {
+   "f": "tu-vo-luong-tam.md",
+   "h": "### Ý nghĩa từ nguyên và sự phân biệt với trạng thái thương hại tiêu cực",
+   "p": 34,
+   "k": 37,
+   "j": 38,
+   "n": 112,
+   "need": 38,
+   "typ": "move",
+   "prev": "g bao giờ cho phép mình chìm nghỉm trong sự tuyệt vọng của nỗi đau ấy.",
+   "begin": "Bi tâm, được nhận diện thông qua thuật ngữ tiếng Phạn là Karuṇā – trong ti"
+  },
+  {
+   "f": "tu-vo-luong-tam.md",
+   "h": "### Khái niệm Hỷ tâm và sự phá vỡ rào cản của tâm lý đố kỵ",
+   "p": 67,
+   "k": 70,
+   "j": 71,
+   "n": 125,
+   "need": 25,
+   "typ": "move",
+   "prev": " mọi niềm vui trong vũ trụ trở thành tài sản tinh thần của chính mình.",
+   "begin": "Hỷ tâm, được biết đến qua thuật ngữ tiếng Phạn là Muditā – trong tiếng Tru"
+  },
+  {
+   "f": "nghiep-bao-van-hanh.md",
+   "h": "## Tác ý có vai trò gì trong nghiệp?",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 106,
+   "need": 44,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/nghiep-bao-van-hanh-04.jpg",
+   "begin": "Cần phân biệt việc đã làm với kết quả của việc ấy. Một lời hứa có thể xuất"
+  },
+  {
+   "f": "tu-chanh-can.md",
+   "h": "## Điều thiện và bất thiện đã sinh hay chưa?",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 99,
+   "need": 51,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/tu-chanh-can-01.jpg",
+   "begin": "Tứ chánh cần không tồn tại như một hệ thống giáo lý biệt lập, bị cắt rời k"
+  },
+  {
+   "f": "tu-chanh-can.md",
+   "h": "### Ý nghĩa từ nguyên học và bản chất của sự nỗ lực chân chánh",
+   "p": 7,
+   "k": 8,
+   "j": 10,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Điều thiện và bất thiện đã sinh hay chưa?",
+   "begin": "Khái niệm Tứ chánh cần, khi được tiếp cận từ góc độ ngôn ngữ học lịch sử v"
+  },
+  {
+   "f": "tu-niem-xu.md",
+   "h": "## Quán thân – Biết tư thế và hơi thở",
+   "p": 0,
+   "k": 4,
+   "j": 6,
+   "n": 108,
+   "need": 42,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/tu-niem-xu-01.jpg",
+   "begin": "Mở đầu cho lộ trình vĩ đại của Tứ niệm xứ chính là việc thiết lập chánh ni"
+  },
+  {
+   "f": "tu-niem-xu.md",
+   "h": "### Bản chất của việc Quán thân và sự giải cấu trúc cơ thể vật lý",
+   "p": 6,
+   "k": 7,
+   "j": 9,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Quán thân – Biết tư thế và hơi thở",
+   "begin": "Quán thân được định vị là nền tảng niệm xứ đầu tiên trong hệ thống Tứ niệm"
+  },
+  {
+   "f": "tu-niem-xu.md",
+   "h": "### Phân tích từ nguyên học và phân loại các trạng thái cảm thọ",
+   "p": 35,
+   "k": 38,
+   "j": 39,
+   "n": 126,
+   "need": 24,
+   "typ": "move",
+   "prev": "ổ của lòng tham ái và sự sân hận ngay khi chúng vừa mới chớm nảy sinh.",
+   "begin": "Tiếp nối hành trình khám phá nội tâm, Quán thọ được xác định là nền tảng n"
+  },
+  {
+   "f": "ngu-can.md",
+   "h": "## Tín – Điều khiến ta bắt đầu",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 107,
+   "need": 43,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/ngu-can-01.jpg",
+   "begin": "Đứng ở vị trí khởi đầu và đóng vai trò như một cánh cửa mở ra toàn bộ lộ t"
+  },
+  {
+   "f": "ngu-can.md",
+   "h": "### Bản chất của Tín căn trong giai đoạn sơ khởi của hành trình tu tập",
+   "p": 7,
+   "k": 8,
+   "j": 10,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Tín – Điều khiến ta bắt đầu",
+   "begin": "Trong hệ thống ngôn ngữ và triết học Phật giáo, Tín hoàn toàn không phải l"
+  },
+  {
+   "f": "that-giac-chi.md",
+   "h": "## Niệm và trạch pháp – Nhận biết rồi xem xét",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 105,
+   "need": 45,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/that-giac-chi-01.jpg",
+   "begin": "Bảy yếu tố giác ngộ này hoàn toàn không hoạt động một cách riêng lẻ, độc l"
+  },
+  {
+   "f": "nen-tang-phat-giao.md",
+   "h": "## Nghiệp và vai trò của tác ý",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 119,
+   "need": 31,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/nghien-cuu-phat-giao-45.jpg",
+   "begin": "Trong hệ tư tưởng Phật giáo, Nghiệp không phải là một bản án tử hình do mộ"
+  },
+  {
+   "f": "nen-tang-phat-giao.md",
+   "h": "### Bản chất từ nguyên học và sự phân loại các hình thái của Nghiệp",
+   "p": 7,
+   "k": 8,
+   "j": 9,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Nghiệp và vai trò của tác ý",
+   "begin": "Để thấu hiểu khái niệm này một cách trọn vẹn, chúng ta cần bắt đầu từ việc"
+  },
+  {
+   "f": "nen-tang-phat-giao.md",
+   "h": "### Phân tích từ nguyên học và cấu trúc của sáu cõi giới tồn tại",
+   "p": 30,
+   "k": 33,
+   "j": 34,
+   "n": 143,
+   "need": 7,
+   "typ": "move",
+   "prev": "a một cách liên tục trong từng sát – na – khoảnh khắc – của nhận thức.",
+   "begin": "Luân hồi, một khái niệm đồ sộ thường gây ra nhiều sự sợ hãi cũng như những"
+  },
+  {
+   "f": "chanh-niem-cong-viec.md",
+   "h": "## Vì sao hết giờ làm mà vẫn chưa được nghỉ?",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 124,
+   "need": 26,
+   "typ": "move",
+   "prev": "ải quyết. Một buổi chiều mệt mỏi chưa đủ để kết luận mình đã kiệt sức.",
+   "begin": "Để có thể ứng dụng chánh niệm một cách thực chất và hiệu quả, giới nghiên "
+  },
+  {
+   "f": "chanh-niem-tron-ven.md",
+   "h": "## Khi sự chú ý bị chia nhỏ",
+   "p": 0,
+   "k": 3,
+   "j": 7,
+   "n": 84,
+   "need": 66,
+   "typ": "tochild",
+   "prev": "i nghe con kể chuyện ở lớp và ta gật đầu mà không biết con vừa hỏi gì.",
+   "begin": "Sự chuyển dịch từ văn hóa đơn nhiệm sang đa nhiệm được xem là một trong nh"
+  },
+  {
+   "f": "chanh-niem-tron-ven.md",
+   "h": "### Nhìn kỹ một việc quen thuộc",
+   "p": 7,
+   "k": 8,
+   "j": 10,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Khi sự chú ý bị chia nhỏ",
+   "begin": "Trong phương pháp luận thực hành chánh niệm, nguyên tắc cốt lõi đầu tiên đ"
+  },
+  {
+   "f": "lam-tuong-chanh-niem.md",
+   "h": "### Quan sát khác với tán thành",
+   "p": 7,
+   "k": 9,
+   "j": 10,
+   "n": 65,
+   "need": 85,
+   "typ": "move",
+   "prev": "ĩ vừa xuất hiện, nhưng căn cứ và việc cần làm tiếp theo rất khác nhau.",
+   "begin": "Khi bắt đầu bước chân vào con đường rèn luyện tâm trí, những người mới tập"
+  },
+  {
+   "f": "khoang-lang-cung-thien.md",
+   "h": "## Khi ngồi yên mà trong lòng vẫn vội",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 81,
+   "need": 69,
+   "typ": "move",
+   "prev": "hay đưa ra quyết định. Đến nơi, tôi nhìn xem ngoài trời còn mưa không.",
+   "begin": "Trong nhận thức của đại đa số con người sống trong xã hội công nghiệp, kho"
+  },
+  {
+   "f": "loi-khuyen-thien-tot.md",
+   "h": "## Bồ Đề Đạt Ma, Huệ Năng và Mã Tổ ở Trung Hoa",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 99,
+   "need": 51,
+   "typ": "move",
+   "prev": "ược truyền lại trong thiền môn với những gì sử liệu cho phép xác định.",
+   "begin": "Để có thể thấu hiểu được bản chất của Thiền tông hiện đại, chúng ta bắt bu"
+  },
+  {
+   "f": "muc-dich-thien-tap.md",
+   "h": "## Khi nhận ra mình đã nghĩ sang chuyện khác",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 116,
+   "need": 34,
+   "typ": "move",
+   "prev": " dễ lấy sự dễ chịu của một buổi ngồi làm thước đo cho mọi mục đích ấy.",
+   "begin": "Để có thể giải đáp trọn vẹn và thấu đáo cho câu hỏi về mục đích tối hậu củ"
+  },
+  {
+   "f": "di-chua-danh-loi.md",
+   "h": "## Vì sao ta tìm đến cửa chùa?",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 96,
+   "need": 54,
+   "typ": "move",
+   "prev": "ự yên ổn của mình đã lấy cảnh khốn khó của một nhà khác làm điều kiện.",
+   "begin": "Để có thể thấu hiểu một cách trọn vẹn và đa chiều về những sai lệch trong "
+  },
+  {
+   "f": "di-chua-thap-nhang.md",
+   "h": "## Tưởng nhớ người đi trước",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 103,
+   "need": 47,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/di-chua-thap-nhang-01.jpg",
+   "begin": "Sự tồn tại của con người luôn bị giới hạn bởi những khuôn khổ của không gi"
+  },
+  {
+   "f": "di-chua-thap-nhang.md",
+   "h": "### Số nén hương và lòng thành",
+   "p": 60,
+   "k": 63,
+   "j": 64,
+   "n": 68,
+   "need": 82,
+   "typ": "move",
+   "prev": "n đốt thêm. Ở nhà, cũng nên hỏi xem có ai thấy khó chịu vì khói không.",
+   "begin": "Sự xâm lăng của chủ nghĩa tư bản không chỉ làm thay đổi diện mạo vật lý củ"
+  },
+  {
+   "f": "cau-nguyen-vi-ky.md",
+   "h": "## Nếu cả 2 phía đều cầu thắng",
+   "p": 0,
+   "k": 4,
+   "j": 6,
+   "n": 116,
+   "need": 34,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/cau-nguyen-vi-ky-05.jpg",
+   "begin": "Một người lính cầu mong được trở về. Phía bên kia cũng có người cầu như vậ"
+  },
+  {
+   "f": "muc-dich-cau-nguyen.md",
+   "h": "## Vì sao ta cầu nguyện khi bất lực?",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 116,
+   "need": 34,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/muc-dich-cau-nguyen-04.jpg",
+   "begin": "Để có thể nắm bắt được trọn vẹn giá trị của việc cầu nguyện, chúng ta cần "
+  },
+  {
+   "f": "an-chay-an-lanh.md",
+   "h": "## Sự sống và khả năng cảm nhận đau",
+   "p": 0,
+   "k": 4,
+   "j": 8,
+   "n": 78,
+   "need": 72,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/an-chay-an-lanh-01.jpg",
+   "begin": "Để có thể đi đến một kết luận thấu đáo về tính chính danh đạo đức của các "
+  },
+  {
+   "f": "an-chay-an-lanh.md",
+   "h": "### Khả năng cảm nhận ở động vật",
+   "p": 8,
+   "k": 9,
+   "j": 11,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Sự sống và khả năng cảm nhận đau",
+   "begin": "Trong hệ thống khái niệm của triết lý phương Đông, sinh vật hữu tình được "
+  },
+  {
+   "f": "an-nhien-con-mua.md",
+   "h": "## Tiếng mưa che lấp những âm thanh nào?",
+   "p": 0,
+   "k": 3,
+   "j": 5,
+   "n": 89,
+   "need": 61,
+   "typ": "move",
+   "prev": "âm lượng của cơn mưa, ta sẽ bỏ sót một phần quan trọng của câu chuyện.",
+   "begin": "Từng giọt mưa chạm lên tán cây, nền gạch hay mái tôn tạo ra những tiếng kh"
+  },
+  {
+   "f": "bai-hoc-ban-da.md",
+   "h": "## 3 nơi hỏi giá, 3 cách nhìn",
+   "p": 0,
+   "k": 3,
+   "j": 7,
+   "n": 96,
+   "need": 54,
+   "typ": "tochild",
+   "prev": " cùng giữ cho câu chuyện còn có thể tiếp tục sau lần trả giá đầu tiên.",
+   "begin": "Trong bản kể đăng trên _Diễn đàn Doanh nghiệp_ ngày 2 tháng 4 năm 2018, ng"
+  },
+  {
+   "f": "bai-hoc-ban-da.md",
+   "h": "### Người mua ở chợ",
+   "p": 7,
+   "k": 8,
+   "j": 11,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## 3 nơi hỏi giá, 3 cách nhìn",
+   "begin": "Vào buổi sáng sớm ngày đầu tiên của cuộc hành trình thực chứng, khi tiểu h"
+  },
+  {
+   "f": "ban-chat-thien-tong.md",
+   "h": "## Thiền tông hình thành ở Trung Hoa thế nào?",
+   "p": 0,
+   "k": 4,
+   "j": 6,
+   "n": 88,
+   "need": 62,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/ban-chat-thien-tong-05.jpg",
+   "begin": "Để thấu hiểu bản chất của Thiền tông, chúng ta buộc phải đặt sự hình thành"
+  },
+  {
+   "f": "ban-chat-thien-tong.md",
+   "h": "### Phật giáo đến Trung Hoa",
+   "p": 6,
+   "k": 7,
+   "j": 10,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Thiền tông hình thành ở Trung Hoa thế nào?",
+   "begin": "Theo các tài liệu nghiên cứu chuyên sâu về lịch sử tôn giáo và ghi chép kh"
+  },
+  {
+   "f": "ban-chat-thien-tong.md",
+   "h": "### Vô ngã và bất nhị",
+   "p": 52,
+   "k": 54,
+   "j": 55,
+   "n": 97,
+   "need": 53,
+   "typ": "move",
+   "prev": "áo nhất của Phật giáo Đại thừa vào trong thực tiễn hành trì hằng ngày.",
+   "begin": "Một trong những khái niệm nền tảng, mang tính cách mạng và định hình toàn "
+  },
+  {
+   "f": "cach-song-hanh-phuc.md",
+   "h": "## Trang Tử và cách sống thuận tự nhiên",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 82,
+   "need": 68,
+   "typ": "move",
+   "prev": "iểu hạnh phúc sẽ khiến mình chọn khác đi thế nào khi thời gian có hạn.",
+   "begin": "Zhuangzi, hay trong văn hóa Việt Nam thường được biết đến với tên gọi Tran"
+  },
+  {
+   "f": "cam-nhan-hanh-phuc.md",
+   "h": "## Những niềm vui trong đoạn phim của Nas Daily",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 87,
+   "need": 63,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/cam-nhan-hanh-phuc-04.jpg",
+   "begin": "Sự phức tạp của cấu trúc tâm lý con người khiến cho việc định hình một khá"
+  },
+  {
+   "f": "cam-nhan-hanh-phuc.md",
+   "h": "### Niềm vui trong một cảnh đời thường",
+   "p": 5,
+   "k": 6,
+   "j": 8,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Những niềm vui trong đoạn phim của Nas Daily",
+   "begin": "Khi Nas Daily cùng với nhân vật đồng hành là Pewpew dạo bước qua những con"
+  },
+  {
+   "f": "cam-nhan-hanh-phuc.md",
+   "h": "### Tự hỏi điều gì làm mình vui",
+   "p": 34,
+   "k": 36,
+   "j": 38,
+   "n": 114,
+   "need": 36,
+   "typ": "move",
+   "prev": "hững sự thật chân thực nhất về khát vọng và nỗi đau của một sinh mệnh.",
+   "begin": "Trong môi trường làm việc văn phòng đầy tính khuôn mẫu và lặp đi lặp lại, "
+  },
+  {
+   "f": "cam-nhan-hanh-phuc.md",
+   "h": "### Để ý những điều nhỏ",
+   "p": 62,
+   "k": 64,
+   "j": 65,
+   "n": 107,
+   "need": 43,
+   "typ": "move",
+   "prev": "ợc trạng thái cân bằng hoàn hảo trước những cơn bão táp của sự nghiệp.",
+   "begin": "Trong môi trường lao động trí óc căng thẳng cao độ, nơi mà hiệu suất công "
+  },
+  {
+   "f": "chong-lai-cai-chet.md",
+   "h": "### Nghe người trẻ nói về cái chết",
+   "p": 31,
+   "k": 33,
+   "j": 36,
+   "n": 56,
+   "need": 94,
+   "typ": "move",
+   "prev": "gười thân, cái chết sớm hay những đau đớn có thể xảy ra trước lúc mất.",
+   "begin": "Trong bài viết chuyển soạn từ cuốn _The Case Against Death,_ Ingemar Patri"
+  },
+  {
+   "f": "chong-lai-cai-chet.md",
+   "h": "### Socrates và những cách nhìn về cái chết",
+   "p": 52,
+   "k": 55,
+   "j": 56,
+   "n": 70,
+   "need": 80,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/chong-lai-cai-chet-01.jpg",
+   "begin": "Để có thể nắm bắt được sức mạnh của lập luận bênh vực đời sống hữu hạn, ch"
+  },
+  {
+   "f": "chu-nghia-anh-hung.md",
+   "h": "## Danh dự và lòng can đảm trong thế giới cổ đại",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 93,
+   "need": 57,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/chu-nghia-anh-hung-04.jpg",
+   "begin": "Để có thể thấu hiểu được cội rễ của các quan niệm hiện đại về sự xuất chún"
+  },
+  {
+   "f": "chu-nghia-anh-hung.md",
+   "h": "### Danh tiếng và ký ức cộng đồng",
+   "p": 7,
+   "k": 8,
+   "j": 10,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Danh dự và lòng can đảm trong thế giới cổ đại",
+   "begin": "Tại không gian văn hóa và chính trị của xã hội Hy Lạp cổ đại, định nghĩa v"
+  },
+  {
+   "f": "chu-nghia-hien-sinh.md",
+   "h": "## Hiện sinh và bối cảnh sáng tác",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 108,
+   "need": 42,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/chu-nghia-hien-sinh-04.jpg",
+   "begin": "Để có thể nắm bắt được chiều sâu triết lý trong các sáng tác của Trịnh Côn"
+  },
+  {
+   "f": "chu-nghia-hien-sinh.md",
+   "h": "### Những câu hỏi của triết học hiện sinh",
+   "p": 7,
+   "k": 8,
+   "j": 11,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Hiện sinh và bối cảnh sáng tác",
+   "begin": "Chủ nghĩa hiện sinh, với tư cách là một trào lưu triết học có hệ thống, bắ"
+  },
+  {
+   "f": "chua-lanh-nguoi-khac.md",
+   "h": "## Vì sao có những chuyện khó nói thành lời?",
+   "p": 0,
+   "k": 3,
+   "j": 6,
+   "n": 96,
+   "need": 54,
+   "typ": "tochild",
+   "prev": "cách để những kỷ niệm của chính mình không lấn át điều họ đang cố nói.",
+   "begin": "Để thấu hiểu trọn vẹn cơ chế tự chữa lành thông qua việc tương tác với ngư"
+  },
+  {
+   "f": "chua-lanh-nguoi-khac.md",
+   "h": "### Khi vết thương khó gọi tên",
+   "p": 6,
+   "k": 7,
+   "j": 9,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Vì sao có những chuyện khó nói thành lời?",
+   "begin": "Tổn thương tâm lý, nhìn từ lăng kính của tâm lý học lâm sàng và phân tâm h"
+  },
+  {
+   "f": "chua-lanh-nguoi-khac.md",
+   "h": "### Đồng cảm với trải nghiệm của bạn",
+   "p": 87,
+   "k": 89,
+   "j": 93,
+   "n": 47,
+   "need": 103,
+   "typ": "move",
+   "prev": "chuyện đó có giúp bạn lúc này hay sẽ khiến họ phải quay sang an ủi ta.",
+   "begin": "Khi một người nhắc tới chuyện họ ngại trở về nhà, ta có thể hỏi họ lo nhất"
+  },
+  {
+   "f": "chua-troi-thuc-tai.md",
+   "h": "## Tín ngưỡng Hy Lạp cổ đại",
+   "p": 0,
+   "k": 5,
+   "j": 6,
+   "n": 144,
+   "need": 6,
+   "typ": "move",
+   "prev": "ý người hành động, còn học thuyết muốn giải thích căn cứ của nghĩa vụ.",
+   "begin": "Trong bối cảnh văn minh sơ khai, nơi tri thức khoa học chưa thể giải thích"
+  },
+  {
+   "f": "co-don-hien-dai.md",
+   "h": "## Những kết nối ta có trên mạng",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 97,
+   "need": 53,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/co-don-hien-dai-01.jpg",
+   "begin": "Sự trỗi dậy của kỷ nguyên kỹ thuật số đã định hình lại hoàn toàn phương th"
+  },
+  {
+   "f": "co-gang-mu-quang.md",
+   "h": "## Dấu hiệu nỗ lực đang đi sai hướng",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 96,
+   "need": 54,
+   "typ": "move",
+   "prev": " lại. Cùng một nỗ lực, ta có thể đánh giá rất khác tùy câu hỏi đặt ra.",
+   "begin": "Trước khi đi sâu vào việc giải mã các cấu trúc của sự nỗ lực, hãy đồng ý v"
+  },
+  {
+   "f": "cong-dong-truong-tho.md",
+   "h": "## Cư dân các vùng xanh sống ở đâu?",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 103,
+   "need": 47,
+   "typ": "tochild",
+   "prev": "g một món ăn hay một thói quen giúp mỗi người sống thêm bao nhiêu năm.",
+   "begin": "Số người sống đến 100 tuổi và tuổi thọ trung bình của cả cộng đồng là 2 ch"
+  },
+  {
+   "f": "cong-dong-truong-tho.md",
+   "h": "### Vùng xanh là gì?",
+   "p": 4,
+   "k": 5,
+   "j": 7,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Cư dân các vùng xanh sống ở đâu?",
+   "begin": "Trọng tâm của mọi cuộc thảo luận học thuật về sự trường thọ trong thế kỷ X"
+  },
+  {
+   "f": "cuoc-song-sau-cai-chet.md",
+   "h": "## Vì sao ta muốn biết có đời sau hay không?",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 109,
+   "need": 41,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/cuoc-song-sau-cai-chet-04.jpg",
+   "begin": "Khi đối diện với câu hỏi về cuộc sống sau cái chết, lăng kính tiếp cận đầu"
+  },
+  {
+   "f": "dinh-nghia-hanh-phuc.md",
+   "h": "## Những tiêu chuẩn ta tiếp nhận từ nhỏ",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 92,
+   "need": 58,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/dinh-nghia-hanh-phuc-04.jpg",
+   "begin": "Việc xác lập một định nghĩa chính xác và phù hợp về hạnh phúc mang một tầm"
+  },
+  {
+   "f": "doi-pho-ham-muon.md",
+   "h": "## Câu hỏi của Violette",
+   "p": 0,
+   "k": 3,
+   "j": 5,
+   "n": 43,
+   "need": 107,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/doi-pho-ham-muon-04.jpg",
+   "begin": "Tôi không biết những người Violette nhìn thấy có thật sự hài lòng như cô n"
+  },
+  {
+   "f": "dong-thien-truc-lam.md",
+   "h": "## Trần Thái Tông và câu hỏi về đường tu",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 80,
+   "need": 70,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/dong-thien-truc-lam-04.jpg",
+   "begin": "Để có thể thấu hiểu trọn vẹn và đánh giá khách quan về giá trị của Thiền T"
+  },
+  {
+   "f": "dung-quan-ao-cu.md",
+   "h": "## Điều gì xảy ra khi quần áo bị bỏ sớm?",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 94,
+   "need": 56,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/dung-quan-ao-cu-04.jpg",
+   "begin": "Ngành công nghiệp thời trang hiện đại, đặc biệt là phân khúc thời trang nh"
+  },
+  {
+   "f": "giang-sinh-tre-ngoan.md",
+   "h": "## Kant và nghĩa vụ",
+   "p": 0,
+   "k": 5,
+   "j": 6,
+   "n": 139,
+   "need": 11,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/giang-sinh-tre-ngoan-01.jpg",
+   "begin": "Triết gia Immanuel Kant (1724 – 1804) đã đặt nền móng vững chắc cho đạo đứ"
+  },
+  {
+   "f": "giao-phai-pho-bien.md",
+   "h": "## Khi một nhóm thiểu số được xã hội công nhận",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 126,
+   "need": 24,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/giao-phai-pho-bien-05.jpg",
+   "begin": "Trong nghiên cứu xã hội học tôn giáo, khái niệm giáo phái chưa bao giờ là "
+  },
+  {
+   "f": "hanh-phuc-dau-kho.md",
+   "h": "## Hạnh phúc của mình giữa nỗi đau của người khác",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 99,
+   "need": 51,
+   "typ": "move",
+   "prev": "a phải làm ngơ trước cảnh ngộ của người khác mới giữ được niềm vui ấy?",
+   "begin": "Trong bất kỳ một hệ thống tư tưởng đạo đức học nào có tính đến bối cảnh xã"
+  },
+  {
+   "f": "hieu-ve-kho-dau.md",
+   "h": "## Khổ trong Tứ diệu đế",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 146,
+   "need": 4,
+   "typ": "move",
+   "prev": " khác với tìm nguyên nhân của khổ và thực hành con đường chấm dứt khổ.",
+   "begin": "Để thấu hiểu trọn vẹn bản chất của Khổ, bước đi đầu tiên và mang tính quyế"
+  },
+  {
+   "f": "hieu-ve-tham-lam.md",
+   "h": "## Vì sao vừa có được lại thấy thiếu?",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 76,
+   "need": 74,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/hieu-ve-tham-lam-05.jpg",
+   "begin": "Để có thể thấu cảm và giải phẫu toàn diện tính chất hủy diệt của lòng tham"
+  },
+  {
+   "f": "hieu-ve-tham-lam.md",
+   "h": "### Lòng tham hình thành thế nào?",
+   "p": 7,
+   "k": 8,
+   "j": 10,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Vì sao vừa có được lại thấy thiếu?",
+   "begin": "Câu chuyện về vị thiền sư và bà lão cung cấp một bối cảnh tuyệt vời để ngh"
+  },
+  {
+   "f": "hoc-ve-buong-xa.md",
+   "h": "## Điều gì thay đổi trong một con người?",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 93,
+   "need": 57,
+   "typ": "move",
+   "prev": "uen đồng nhất cả con người mình với một cảm xúc hay một việc từng làm.",
+   "begin": "Để có thể thấu triệt được cốt lõi của triết lý vô ngã, trước tiên chúng ta"
+  },
+  {
+   "f": "hy-vong-nghich-canh.md",
+   "h": "## Nhìn lại mình khi gặp khó khăn",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 81,
+   "need": 69,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/hy-vong-nghich-canh-05.jpg",
+   "begin": "Việc tiếp cận và lý giải nghịch cảnh dưới lăng kính của triết lý Phật giáo"
+  },
+  {
+   "f": "im-lang-tu-tuong.md",
+   "h": "## Ngôn ngữ giới hạn suy nghĩ đến đâu?",
+   "p": 0,
+   "k": 3,
+   "j": 6,
+   "n": 82,
+   "need": 68,
+   "typ": "tochild",
+   "prev": "gừng ngắn ngủi ấy, điều thay đổi là ai được quyền đặt tên cho sự việc.",
+   "begin": "Trong nỗ lực thiết lập sự kiểm soát tuyệt đối đối với xã hội loài người, c"
+  },
+  {
+   "f": "im-lang-tu-tuong.md",
+   "h": "### Ngôn ngữ có quyết định tư duy không?",
+   "p": 6,
+   "k": 7,
+   "j": 9,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Ngôn ngữ giới hạn suy nghĩ đến đâu?",
+   "begin": "Khởi nguồn từ những cuộc tranh luận trong triết học ngôn ngữ đầu thế kỷ XX"
+  },
+  {
+   "f": "khuon-mat-chan-thanh.md",
+   "h": "## Vì sao một khuôn mặt trở nên thân thuộc?",
+   "p": 0,
+   "k": 2,
+   "j": 5,
+   "n": 35,
+   "need": 115,
+   "typ": "move",
+   "prev": "ặt. Từ bao giờ khuôn mặt tưởng như khó gần ấy lại trở nên thân thuộc?_",
+   "begin": "Ta thường nhớ ánh mắt và nụ cười khi kể về một người chân thành. Nhưng biế"
+  },
+  {
+   "f": "kiem-tra-dao-duc.md",
+   "h": "## Plato và động cơ làm điều đúng",
+   "p": 0,
+   "k": 5,
+   "j": 6,
+   "n": 142,
+   "need": 8,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/kiem-tra-dao-duc-04.jpg",
+   "begin": "Câu hỏi triết học nằm ở vị trí trung tâm của bài kiểm tra xe đẩy hàng chín"
+  },
+  {
+   "f": "kiet-tac-the-ky-xxi.md",
+   "h": "## Peter Singer và nghĩa vụ cứu người",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 114,
+   "need": 36,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/kiet-tac-the-ky-xxi-01.jpg",
+   "begin": "Peter Singer là một triết gia lỗi lạc người Úc, đồng thời cũng là một khác"
+  },
+  {
+   "f": "kinh-te-phat-giao.md",
+   "h": "## Lao động là chi phí hay cơ hội?",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 100,
+   "need": 50,
+   "typ": "move",
+   "prev": "đó ông đặt lại câu hỏi về điều ta muốn tiết kiệm khi tổ chức sản xuất.",
+   "begin": "Đối với người quản lý chỉ nhìn vào chi phí, giảm số giờ lao động có thể là"
+  },
+  {
+   "f": "ky-uc-chan-thuc.md",
+   "h": "## Trí nhớ phân biệt nguồn thông tin ra sao?",
+   "p": 0,
+   "k": 4,
+   "j": 8,
+   "n": 86,
+   "need": 64,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/ky-uc-chan-thuc-01.jpg",
+   "begin": "Để có thể thấu hiểu được nguyên lý hoạt động của trí nhớ và sự phân định r"
+  },
+  {
+   "f": "ky-uc-chan-thuc.md",
+   "h": "### Từ hình ảnh đến ký ức",
+   "p": 8,
+   "k": 9,
+   "j": 11,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Trí nhớ phân biệt nguồn thông tin ra sao?",
+   "begin": "Nhận thức về thế giới thực tại luôn luôn được khởi nguồn từ sự tương tác t"
+  },
+  {
+   "f": "ky-uc-qua-khu.md",
+   "h": "## Khi ký ức vừa giúp vừa cản trở ta",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 87,
+   "need": 63,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/ky-uc-qua-khu-04.jpg",
+   "begin": "Khát vọng muốn xóa sạch những ký ức đau buồn ra khỏi tâm trí là một phản x"
+  },
+  {
+   "f": "lich-su-tru-ta.md",
+   "h": "## Các trình thuật trừ quỷ trong Tân Ước",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 97,
+   "need": 53,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/lich-su-tru-ta-05.jpg",
+   "begin": "Để thấu hiểu được sức sống mãnh liệt và sự tồn tại dai dẳng của nghi thức "
+  },
+  {
+   "f": "lua-chon-cai-chet.md",
+   "h": "## Ta có thể biết gì về phút cuối?",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 37,
+   "need": 113,
+   "typ": "move",
+   "prev": " phòng. Những trùng hợp ấy thường ở lại rất lâu trong ký ức gia đình._",
+   "begin": "Người ở lại thường kể rằng cha đã chờ con về, hoặc mẹ đã đợi lúc các con đ"
+  },
+  {
+   "f": "lua-chon-cai-chet.md",
+   "h": "### Nhu cầu được ở bên một người quen",
+   "p": 9,
+   "k": 12,
+   "j": 13,
+   "n": 125,
+   "need": 25,
+   "typ": "move",
+   "prev": "thầy thuốc đã chăm sóc bệnh nhân nhiều tháng, cũng không trả lời được.",
+   "begin": "Trong những cách lý giải về nhu cầu quây quần, lý thuyết gắn bó gợi ra một"
+  },
+  {
+   "f": "lua-chon-cai-chet.md",
+   "h": "### Điều ta không thể biết thay người bệnh",
+   "p": 45,
+   "k": 48,
+   "j": 49,
+   "n": 108,
+   "need": 42,
+   "typ": "move",
+   "prev": "bên cạnh cho đến phút cuối. Chỉ một gia đình được thấy điều mình mong.",
+   "begin": "Theo hướng dẫn của Dịch vụ Y tế Quốc gia Anh, trong những giờ hoặc ngày cu"
+  },
+  {
+   "f": "mua-rung-tam-hon.md",
+   "h": "## Mưa dưới tán rừng khác gì mưa ngoài phố?",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 88,
+   "need": 62,
+   "typ": "move",
+   "prev": " khi dông sét. Không trú dưới cây đơn độc, không lội qua dòng nước lũ.",
+   "begin": "Một phần nước mưa sẽ trở lại không khí, một phần ngấm xuống đất, một phần "
+  },
+  {
+   "f": "nghi-thuc-ton-giao.md",
+   "h": "## Nghi thức ở nhà và ở chùa",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 83,
+   "need": 67,
+   "typ": "tochild",
+   "prev": "việc ấy còn bộc lộ ở cách họ trở lại với người bên cạnh sau thời khóa.",
+   "begin": "Nghi lễ trong không gian tôn giáo nói chung và Phật giáo nói riêng luôn ma"
+  },
+  {
+   "f": "nghi-thuc-ton-giao.md",
+   "h": "### Khuôn phép trong sinh hoạt",
+   "p": 4,
+   "k": 5,
+   "j": 8,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Nghi thức ở nhà và ở chùa",
+   "begin": "Khái niệm về nghi trong hệ thống thuật ngữ của Phật giáo trước hết được gi"
+  },
+  {
+   "f": "nghi-thuc-ton-giao.md",
+   "h": "### Lòng tôn kính",
+   "p": 37,
+   "k": 40,
+   "j": 41,
+   "n": 141,
+   "need": 9,
+   "typ": "move",
+   "prev": "ển của cấu trúc xã hội theo những giá trị đạo đức cao đẹp và bền vững.",
+   "begin": "Trong truyền thống tư tưởng cốt tủy của Phật giáo, khái niệm Tam bảo bao g"
+  },
+  {
+   "f": "nghi-thuc-ton-giao.md",
+   "h": "### Nhìn lại hành vi của mình",
+   "p": 71,
+   "k": 74,
+   "j": 75,
+   "n": 125,
+   "need": 25,
+   "typ": "move",
+   "prev": "c nhìn nhận đa chiều để tránh rơi vào cạm bẫy của chủ nghĩa hình thức.",
+   "begin": "Khi một người chủ động vượt qua những rào cản của lối sống trần tục để tìm"
+  },
+  {
+   "f": "nguoi-tre-truong-thanh.md",
+   "h": "## Tự quyết và trách nhiệm của người trẻ",
+   "p": 0,
+   "k": 3,
+   "j": 6,
+   "n": 102,
+   "need": 48,
+   "typ": "tochild",
+   "prev": "à bàn cùng một việc thay vì tranh luận xem con đường nào danh giá hơn.",
+   "begin": "Kết thúc cấp ba, có người đã đủ 18 tuổi, có người chưa. Tuổi tốt nghiệp kh"
+  },
+  {
+   "f": "nguon-goc-ton-giao.md",
+   "h": "## Kitô giáo và tinh thần bất bạo động",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 89,
+   "need": 61,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/nguon-goc-ton-giao-04.jpg",
+   "begin": "Mặc dù lịch sử trung cổ của châu Âu thường gắn liền hình ảnh của Cơ Đốc gi"
+  },
+  {
+   "f": "nhan-tinh-danh-mat.md",
+   "h": "## Khi chỉ thấy những giới hạn có sẵn",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 96,
+   "need": 54,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/nhan-tinh-danh-mat-04.jpg",
+   "begin": "Theo triết học của Kierkegaard, cái hữu hạn đại diện cho những giới hạn vậ"
+  },
+  {
+   "f": "niem-tin-an-thit-nguoi.md",
+   "h": "## Tổn hại, bổn phận và sự đồng thuận",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 106,
+   "need": 44,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/niem-tin-an-thit-nguoi-04.jpg",
+   "begin": "Khi cố gắng thiết lập một khung pháp lý và đạo đức để đánh giá hành vi ăn "
+  },
+  {
+   "f": "phan-bien-hoai-nghi.md",
+   "h": "## Ta có thể chắc chắn đến đâu?",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 95,
+   "need": 55,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/phan-bien-hoai-nghi-04.jpg",
+   "begin": "Lịch sử phát triển của khoa học thực chứng là một cuộc đấu tranh không ngừ"
+  },
+  {
+   "f": "phu-dinh-nhu-cau.md",
+   "h": "## Maslow và nhu cầu sống đúng với mình",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 91,
+   "need": 59,
+   "typ": "move",
+   "prev": " lại đi từ một hướng khác. Ta làm gì với hoàn cảnh mình không tự chọn?",
+   "begin": "Dưới góc nhìn của đời sống xã hội thông thường, khái niệm về sự chân thật "
+  },
+  {
+   "f": "phuong-tien-cong-cong.md",
+   "h": "## Nối tuyến xe buýt với đường đi bộ và xe đạp",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 86,
+   "need": 64,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/phuong-tien-cong-cong-04.jpg",
+   "begin": "Sự phức tạp của cấu trúc không gian đô thị và sự đa dạng trong nhu cầu di "
+  },
+  {
+   "f": "sai-lam-an-chay.md",
+   "h": "## Nguồn đạm, chất xơ và vitamin B12",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 89,
+   "need": 61,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/sai-lam-an-chay-05.jpg",
+   "begin": "Khi phân tích các hệ thống niềm tin liên quan đến chế độ ăn uống, khối rào"
+  },
+  {
+   "f": "tha-thu-ke-thu.md",
+   "h": "## Vì sao xung đột khó tránh?",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 73,
+   "need": 77,
+   "typ": "move",
+   "prev": "Còn để nối lại một mối quan hệ, thiện chí của một phía thường chưa đủ.",
+   "begin": "Để có thể tìm ra một phương thức ứng xử phù hợp và mang tính trí tuệ trước"
+  },
+  {
+   "f": "thach-thuc-noi-tai.md",
+   "h": "## Khi ta khó nhận ra chỗ mình cần sửa",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 98,
+   "need": 52,
+   "typ": "move",
+   "prev": "m? Cũng cần tính đến thời gian, sức khỏe và nguồn lực thật sự đang có.",
+   "begin": "Quá trình tự nhận thức của con người hiếm khi đạt được sự toàn diện và chí"
+  },
+  {
+   "f": "than-kinh-tam-tri.md",
+   "h": "## Thần kinh học và câu hỏi về sức khỏe",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 84,
+   "need": 66,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/than-kinh-tam-tri-04.jpg",
+   "begin": "Hãy theo dõi một người đang ngồi yên trong phòng chụp. Theo hiệu lệnh, ngư"
+  },
+  {
+   "f": "thay-tro-hien-dai.md",
+   "h": "## Nếp học và tình thầy trò trước đây",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 84,
+   "need": 66,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/thay-tro-hien-dai-05.jpg",
+   "begin": "Để có thể đưa ra những đánh giá khách quan về sự đứt gãy hay những biến đổ"
+  },
+  {
+   "f": "thien-khi-lam-viec.md",
+   "h": "## Vì sao ta khó làm từng việc một?",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 78,
+   "need": 72,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/thien-khi-lam-viec-04.jpg",
+   "begin": "Để thấu hiểu ý nghĩa sâu xa đằng sau hành động rót trà đầy chú tâm của vị "
+  },
+  {
+   "f": "thien-tap-van-phong.md",
+   "h": "## Thiền và khả năng tập trung",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 83,
+   "need": 67,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/thien-tap-van-phong-04.jpg",
+   "begin": "Môi trường văn phòng hiện đại, đặc biệt là những không gian làm việc được "
+  },
+  {
+   "f": "thuc-hanh-an-chay.md",
+   "h": "## Từ lựa chọn món ăn đến môi trường sống",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 91,
+   "need": 59,
+   "typ": "move",
+   "prev": ". Câu hỏi về tác động môi trường khác với lý do tôn giáo của người ăn.",
+   "begin": "Trong bối cảnh hệ sinh thái toàn cầu đang phải đối mặt với những thách thứ"
+  },
+  {
+   "f": "thuc-hanh-thien-tap.md",
+   "h": "## Chuẩn bị cơ thể và tâm trí",
+   "p": 0,
+   "k": 3,
+   "j": 6,
+   "n": 93,
+   "need": 57,
+   "typ": "tochild",
+   "prev": "xa, nhận ra rồi trở về. Không cần đợi hết suy nghĩ mới tính là đã tập.",
+   "begin": "Quá trình tu tập và hoàn thiện bản thân không bao giờ có thể được xây dựng"
+  },
+  {
+   "f": "thuc-tai-linh-thieng.md",
+   "h": "## Tâm linh trong cách nhìn khoa học",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 91,
+   "need": 59,
+   "typ": "move",
+   "prev": "tả một trải nghiệm hay đang khẳng định điều gì về bản chất của vũ trụ.",
+   "begin": "Việc khám phá chiều kích tâm linh của khoa học không phải là một hiện tượn"
+  },
+  {
+   "f": "to-mo-xuat-chung.md",
+   "h": "## Trí tò mò và quá trình ghi nhớ",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 98,
+   "need": 52,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/to-mo-xuat-chung-04.jpg",
+   "begin": "Để có thể giải mã một cách tường minh những biến thiên phức tạp diễn ra bê"
+  },
+  {
+   "f": "trac-an-vua-du.md",
+   "h": "## Khi thị trường chi phối chương trình học",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 88,
+   "need": 62,
+   "typ": "move",
+   "prev": "một quyết định hay làm việc với người bất đồng bằng những bài tập nào.",
+   "begin": "Sự chuyển dịch mô hình vận hành của giáo dục đại học từ một không gian kiế"
+  },
+  {
+   "f": "tre-can-ton-giao.md",
+   "h": "## Trẻ học cách phân biệt đúng sai",
+   "p": 0,
+   "k": 3,
+   "j": 5,
+   "n": 86,
+   "need": 64,
+   "typ": "move",
+   "prev": "a không tự nó nói lên em thiếu lòng tốt hay không kính trọng gia đình.",
+   "begin": "Bất kỳ một hệ thống tôn giáo lớn nào trên thế giới, dù là Phật giáo, Thiên"
+  },
+  {
+   "f": "trich-dan-nhap-mon.md",
+   "h": "## Kinh Chuyển pháp luân và câu hỏi về khổ",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 105,
+   "need": 45,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/trich-dan-nhap-mon-01.jpg",
+   "begin": "Nền tảng của toàn bộ hệ thống triết học Phật giáo nằm trọn vẹn trong bài t"
+  },
+  {
+   "f": "trich-dan-phat-giao.md",
+   "h": "## Vô thường trong những thay đổi đời thường",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 140,
+   "need": 10,
+   "typ": "move",
+   "prev": "h, ta còn có thể nhận ra ngay cả những cảm xúc rất mạnh cũng biến đổi.",
+   "begin": "Khi tiếp cận với hệ thống triết học Phật giáo, giới nghiên cứu phương Tây "
+  },
+  {
+   "f": "triet-hoc-da-chet.md",
+   "h": "## Khi triết học đi sâu vào chuyên môn",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 82,
+   "need": 68,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/triet-hoc-da-chet-05.jpg",
+   "begin": "Sự suy giảm tầm ảnh hưởng của triết học trong mắt công chúng không phải là"
+  },
+  {
+   "f": "triet-hoc-da-chet.md",
+   "h": "### Triết học phân tích",
+   "p": 7,
+   "k": 8,
+   "j": 10,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Khi triết học đi sâu vào chuyên môn",
+   "begin": "Khi xem xét bối cảnh lịch sử của triết học học thuật phương Tây hiện đại, "
+  },
+  {
+   "f": "triet-hoc-noi-dau.md",
+   "h": "## Mất mát và nhận thức về cái chết",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 95,
+   "need": 55,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/triet-hoc-noi-dau-04.jpg",
+   "begin": "Việc đối diện với sự hữu hạn của kiếp nhân sinh không diễn ra theo cùng mộ"
+  },
+  {
+   "f": "tro-nen-dao-duc.md",
+   "h": "## Đạo đức dưới góc nhìn hợp tác",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 99,
+   "need": 51,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/tro-nen-dao-duc-01.jpg",
+   "begin": "Thay vì tiếp tục quẩn quanh trong những cuộc tranh luận siêu hình về ý chí"
+  },
+  {
+   "f": "truong-phai-triet-hoc.md",
+   "h": "## Chủ nghĩa hư vô",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 93,
+   "need": 57,
+   "typ": "move",
+   "prev": "so sánh không có nghĩa là mỗi truyền thống chỉ đưa ra một câu trả lời.",
+   "begin": "Được mệnh danh một cách đầy trào phúng là trường phái triết học hàng đầu t"
+  },
+  {
+   "f": "truong-phai-triet-hoc.md",
+   "h": "### Chủ nghĩa Marx",
+   "p": 64,
+   "k": 66,
+   "j": 68,
+   "n": 44,
+   "need": 106,
+   "typ": "move",
+   "prev": "t lập luận chặt chẽ để quyết định cách giải thích nào thuyết phục hơn?",
+   "begin": "Chủ nghĩa Marx là một trường phái tư tưởng vĩ đại và có sức ảnh hưởng sâu "
+  },
+  {
+   "f": "tu-duy-an-lanh.md",
+   "h": "## Khi nhãn xanh thay cho câu hỏi về nhu cầu",
+   "p": 0,
+   "k": 4,
+   "j": 7,
+   "n": 72,
+   "need": 78,
+   "typ": "tochild",
+   "prev": "image: https://nhavan.org/anh/van/tu-duy-an-lanh-05.jpg",
+   "begin": "Sống xanh hoàn toàn không phải là một bài toán có tính chất đánh đố hay qu"
+  },
+  {
+   "f": "tu-duy-an-lanh.md",
+   "h": "### Khi sống xanh thành trào lưu",
+   "p": 7,
+   "k": 8,
+   "j": 10,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Khi nhãn xanh thay cho câu hỏi về nhu cầu",
+   "begin": "Sự hời hợt trong trào lưu bảo vệ môi trường hiện nay đang bộc lộ những lỗ "
+  },
+  {
+   "f": "vai-tro-chua-viet.md",
+   "h": "## Chùa trong lịch sử làng xã",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 80,
+   "need": 70,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/vai-tro-chua-viet-05.jpg",
+   "begin": "Sự hiện diện bền bỉ và sức sống mãnh liệt của ngôi chùa trong tâm thức ngư"
+  },
+  {
+   "f": "vung-xam-khoa-hoc.md",
+   "h": "## Tiêu chí phân biệt thay đổi thế nào?",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 92,
+   "need": 58,
+   "typ": "move",
+   "prev": "ách kiểm tra hay tìm cách khiến tuyên bố của mình không thể bị bác bỏ?",
+   "begin": "Để có thể thấu hiểu một cách sâu sắc về bản chất của ngụy khoa học, chúng "
+  },
+  {
+   "f": "y-chi-vuot-ngheo.md",
+   "h": "## Điều gì khiến người trẻ rời quê?",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 84,
+   "need": 66,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/y-chi-vuot-ngheo-04.jpg",
+   "begin": "Sự chênh lệch về trình độ phát triển giữa các vùng miền là một trong những"
+  },
+  {
+   "f": "bai-hoc-dao-giao.md",
+   "h": "## Đọc Lão Tử và Trang Tử từ chuyện thường ngày",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 105,
+   "need": 45,
+   "typ": "move",
+   "prev": "ệp. Đây chỉ là một lối đọc trong truyền thống Đạo giáo rộng hơn nhiều.",
+   "begin": "Đạo giáo bao gồm nhiều truyền thống tư tưởng và thực hành hình thành ở Tru"
+  },
+  {
+   "f": "buc-tuong-qua-khu.md",
+   "h": "## Hiện tượng âm thanh vọng lại và chiều kích giao cảm không gian lịch sử",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 44,
+   "need": 106,
+   "typ": "move",
+   "prev": "ch cũng nghe thấy tiếng ấy, họ có chọn nơi đó để vẽ vì nó vang không?_",
+   "begin": "Trong bức tranh toàn cảnh của lịch sử văn hóa và triết học nhân loại, nhữn"
+  },
+  {
+   "f": "chap-nhan-rui-ro.md",
+   "h": "## Sự thống trị của công nghệ và tinh thần mạo hiểm trong triết học Friedrich Nietzsche",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 73,
+   "need": 77,
+   "typ": "move",
+   "prev": "h us about joyful living in a tech saturated world của Nate Anderson._",
+   "begin": "Trong kỷ nguyên của sự bùng nổ kỹ thuật số, nhân loại đang đứng trước một "
+  },
+  {
+   "f": "choi-dua-ton-giao.md",
+   "h": "## Sự chuyển dịch mô hình nhận thức đối với hiện tượng tôn giáo",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 47,
+   "need": 103,
+   "typ": "move",
+   "prev": "có thể nhìn sự nghiêm trang của nghi lễ từ kinh nghiệm quen thuộc ấy?_",
+   "begin": "Khi đặt trò chơi bên cạnh nghi lễ tôn giáo, ta có thể so sánh cách người t"
+  },
+  {
+   "f": "chu-nghia-tam-linh.md",
+   "h": "## Sự giao thoa giữa chất kích thích ảo giác và thế giới tâm linh",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 76,
+   "need": 74,
+   "typ": "move",
+   "prev": "h thích ảo giác, chủ nghĩa tâm linh và nghiên cứu tâm linh siêu nhiên.",
+   "begin": "Trong suốt chiều dài lịch sử của nền văn minh nhân loại, khát vọng thấu hi"
+  },
+  {
+   "f": "chua-troi-hoan-hao.md",
+   "h": "## Nếu có thể ngăn một việc ác",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 42,
+   "need": 108,
+   "typ": "move",
+   "prev": "can thiệp không? James Sterba đặt một câu hỏi tương tự về Thiên Chúa._",
+   "begin": "Giả sử một người cố ý khóa cửa để người khác không ra được. Một người thứ "
+  },
+  {
+   "f": "chua-troi-kinh-thanh.md",
+   "h": "## Cuộc đối thoại lịch sử giữa thần học, khoa học và bản chất của văn bản thánh",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 43,
+   "need": 107,
+   "typ": "move",
+   "prev": "vai trò của ngôn ngữ, tài năng và hoàn cảnh sống của từng người viết._",
+   "begin": "Xuyên suốt tiến trình phát triển của nền văn minh [nhân loại](https://nhav"
+  },
+  {
+   "f": "chua-troi-tra-loi.md",
+   "h": "## Kierkegaard và Nietzsche đặt câu hỏi gì về đức tin?",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 43,
+   "need": 107,
+   "typ": "move",
+   "prev": " ta hôm nay, chứ không phải một cuộc tranh luận từng diễn ra giữa họ._",
+   "begin": "Trong tiến trình lịch sử [triết học phương Tây](https://nhavan.vn/bai-viet"
+  },
+  {
+   "f": "co-doc-khong-co-don.md",
+   "h": "## Sự phân định ranh giới giữa cô độc và cô đơn trong tâm lý học hiện sinh",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 35,
+   "need": 115,
+   "typ": "move",
+   "prev": "ta lại muốn nghe tiếng chìa khóa xoay ngoài cửa. Điều gì đã đổi khác?_",
+   "begin": "Trong suốt chiều dài lịch sử của các nghiên cứu triết học, tâm lý học và x"
+  },
+  {
+   "f": "cong-san-trung-quoc.md",
+   "h": "## Từ dự đoán của Marx đến cách mạng ở Trung Quốc",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 46,
+   "need": 104,
+   "typ": "move",
+   "prev": "iếng nói trong làng lại giữ vai trò chính trong câu chuyện cách mạng._",
+   "begin": "Trong suốt chiều dài lịch sử của các học thuyết chính trị, sự di cư và bám"
+  },
+  {
+   "f": "danh-cap-giang-sinh.md",
+   "h": "## Khởi nguồn và những luận điểm học thuật xoay quanh lịch sử hình thành lễ Giáng Sinh",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 33,
+   "need": 117,
+   "typ": "move",
+   "prev": "ậy do đâu nhiều cộng đồng Kitô hữu cùng mừng lễ vào ngày 25 tháng 12?_",
+   "begin": "Giáng Sinh, hay còn gọi là Lễ Giáng Sinh, từ lâu đã vượt ra khỏi khuôn khổ"
+  },
+  {
+   "f": "dau-hieu-vo-than.md",
+   "h": "## Lời khuyên trong một bài giảng và lập trường vô thần",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 103,
+   "need": 47,
+   "typ": "move",
+   "prev": "h ba dấu hiệu chính của tình trạng này, có thể xuất hiện ở bất kỳ ai._",
+   "begin": "Có một khác biệt ngay trong cách dùng từ. Một mục sư có thể gọi một tín hữ"
+  },
+  {
+   "f": "giai-ma-nghich-ly.md",
+   "h": "## Cuộc gặp gỡ lịch sử giữa khoa học và tôn giáo trong việc giải mã cội nguồn sự sống",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 44,
+   "need": 106,
+   "typ": "move",
+   "prev": " ông. Ông là một trong khoảng 50 nhà khoa học cùng dự buổi tiếp kiến._",
+   "begin": "Trong suốt chiều dài lịch sử của nền văn minh nhân loại, [mối quan hệ](htt"
+  },
+  {
+   "f": "hoc-tap-hieu-qua.md",
+   "h": "## Bản chất của việc học và nghịch lý của giáo dục chính quy",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 40,
+   "need": 110,
+   "typ": "move",
+   "prev": "một lời giải và tự tìm được lời giải là chỗ đáng để xem lại cách học._",
+   "begin": "Từ những khoảnh khắc đầu tiên khi cất tiếng khóc chào đời, [con người](htt"
+  },
+  {
+   "f": "hoi-hoa-thien-mon.md",
+   "h": "## Giải phẫu một biểu tượng triết học – Bức tranh sáu quả hồng và sự kiến tạo huyền thoại trong nghệ thuật Thiền tông",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 41,
+   "need": 109,
+   "typ": "move",
+   "prev": "hất. Cả hàng quả dường như vừa xê dịch, dù chẳng nét mực nào đổi chỗ._",
+   "begin": "Trong suốt tiến trình phát triển của [lịch sử](https://nhavan.vn/bai-viet/"
+  },
+  {
+   "f": "lap-luan-chua-troi.md",
+   "h": "## Lời mở đầu về vấn đề tôn giáo và thực thể tối cao",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 41,
+   "need": 109,
+   "typ": "move",
+   "prev": " người có thể tranh luận rất lâu mà chưa hề trả lời câu hỏi của nhau._",
+   "begin": "Trong toàn bộ lịch sử [tư tưởng](https://nhavan.vn/bai-viet/nghi-ngo-nhan-"
+  },
+  {
+   "f": "lich-su-dia-nguc.md",
+   "h": "## Sự kiến tạo thần học và quá trình giao thoa văn hóa Địa Trung Hải trong việc hình thành khái niệm địa ngục",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 110,
+   "need": 40,
+   "typ": "move",
+   "prev": "h một [trò chơi điện tử](https://nhavan.vn/bai-viet/su-that-tro-choi).",
+   "begin": "Trong suốt nhiều thế kỷ, bức tranh về thế giới bên kia của văn minh phương"
+  },
+  {
+   "f": "mua-xuan-den-muon.md",
+   "h": "## Lễ hội Imbolc và ý nghĩa của sự chuyển giao mùa màng trong lịch sử văn hóa nhân loại",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 48,
+   "need": 102,
+   "typ": "move",
+   "prev": "và thích nghi với các chu kỳ vận động bất biến của thế giới tự nhiên._",
+   "begin": "Lịch sử tiến hóa của nhân loại luôn gắn liền với nỗ lực không ngừng nghỉ n"
+  },
+  {
+   "f": "nghi-thuc-hang-ngay.md",
+   "h": "## Sự chuyển hóa từ thói quen vô thức đến nghi thức mang tính biểu tượng",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 79,
+   "need": 71,
+   "typ": "move",
+   "prev": "hân học tâm lý học đã dành cả sự nghiệp để nghiên cứu hiện tượng này._",
+   "begin": "Trong bối cảnh của một thế giới hiện đại đầy rẫy những biến động khôn lườn"
+  },
+  {
+   "f": "nguy-trang-ton-giao.md",
+   "h": "## Sự đứt gãy niềm tin và sự trỗi dậy của các hệ thống triết lý thay thế",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 92,
+   "need": 58,
+   "typ": "move",
+   "prev": "tìm thấy cả 3 trong chủ nghĩa Khắc kỷ. Sự tương đồng ấy đi xa đến đâu?",
+   "begin": "Trong suốt chiều dài thăm thẳm của lịch sử nhân loại, bức tranh về sự tồn "
+  },
+  {
+   "f": "niem-tin-bien-minh.md",
+   "h": "## Nghịch lý của sự thấu thị và gánh nặng hiện sinh của con người trong dòng chảy thời gian",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 48,
+   "need": 102,
+   "typ": "move",
+   "prev": "vào ngày mai? Điều gì sẽ xảy ra nếu bạn biết trước ngày mình sẽ chết?_",
+   "begin": "Trong suốt chiều dài lịch sử tiến hóa của [tư tưởng](https://nhavan.vn/bai"
+  },
+  {
+   "f": "noi-so-quyet-dinh.md",
+   "h": "## Bản chất tâm lý học của sự ra quyết định và rào cản của nỗi sợ hối tiếc",
+   "p": 0,
+   "k": 3,
+   "j": 5,
+   "n": 115,
+   "need": 35,
+   "typ": "move",
+   "prev": "em xét một trò chơi đơn giản để hiểu rõ hơn về tâm lý của sự hối tiếc.",
+   "begin": "Trong suốt chiều dài lịch sử của các ngành khoa học xã hội và kinh tế học "
+  },
+  {
+   "f": "noi-so-tri-tue.md",
+   "h": "## Tôn giáo công nghệ và khát vọng siêu việt của con người trong kỷ nguyên số",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 48,
+   "need": 102,
+   "typ": "move",
+   "prev": "ần kỹ thuật số, quy tắc đạo đức và những lời đe dọa về sự trừng phạt._",
+   "begin": "Trong suốt tiến trình lịch sử của nền văn minh nhân loại, tôn giáo và khoa"
+  },
+  {
+   "f": "so-hai-duc-tin.md",
+   "h": "## Tự nhận có đạo và thực hành tôn giáo ở Mỹ",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 39,
+   "need": 111,
+   "typ": "move",
+   "prev": "gia Kitô giáo, nhưng cũng không phải là hỗn loạn Dionysian thống trị._",
+   "begin": "Cần phân biệt 2 chuyện thường được gộp lại khi nói về tôn giáo ở Mỹ. Một l"
+  },
+  {
+   "f": "suy-nghi-cua-chua.md",
+   "h": "## Nghịch lý của niềm tin vào sự bảo vệ siêu nhiên trong việc ra quyết định",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 43,
+   "need": 107,
+   "typ": "move",
+   "prev": " sẵn lòng thử hơn trước, ta đã biết gì về quyết định ngày mai của họ?_",
+   "begin": "Trong [suốt chiều dài lịch sử](https://nhavan.vn/bai-viet/thanh-to-bui-sao"
+  },
+  {
+   "f": "tam-linh-truc-tuyen.md",
+   "h": "### Hình đại diện của người hướng dẫn",
+   "p": 95,
+   "k": 97,
+   "j": 99,
+   "n": 35,
+   "need": 115,
+   "typ": "move",
+   "prev": "ổ chức ra sao. Chúng không phải kết quả thử nghiệm về hiệu quả tu tập.",
+   "begin": "Giả sử một thiền viện muốn làm hình đại diện biết đọc lời hướng dẫn của mộ"
+  },
+  {
+   "f": "tam-ly-ngoai-cam.md",
+   "h": "## Vì sao nhiều người cùng nghĩ đến số 37?",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 37,
+   "need": 113,
+   "typ": "move",
+   "prev": "ng hạn, 15 thì được nhưng 11 thì không. Bạn nghĩ tới số nào đầu tiên?_",
+   "begin": "Theo lời French, ở nhiều buổi nói chuyện của ông, khoảng một phần ba khán "
+  },
+  {
+   "f": "tham-vong-dao-duc.md",
+   "h": "## Mở đầu",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 37,
+   "need": 113,
+   "typ": "move",
+   "prev": "sẽ được hưởng lợi từ việc định nghĩa lại thành công một cách tập thể._",
+   "begin": "Vào năm 1785, một sinh viên 25 tuổi tại Đại học Cambridge tên là Thomas Cl"
+  },
+  {
+   "f": "thien-kien-sac-dep.md",
+   "h": "## Từ thiện cảm đến phán đoán về một con người",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 97,
+   "need": 53,
+   "typ": "move",
+   "prev": "iết rằng người đẹp là người tốt, trong khi kẻ xấu xa thì đáng ghê tởm.",
+   "begin": "Ta vẫn thường đi từ cảm tình với một khuôn mặt đến phán đoán về lòng tốt c"
+  },
+  {
+   "f": "thuc-tai-khach-quan.md",
+   "h": "## Những hệ quy chiếu đạo đức và nghịch lý nền tảng về thực tại khách quan",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 27,
+   "need": 123,
+   "typ": "move",
+   "prev": "[nghịch lý](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) Euthyphro.",
+   "begin": "Hãy thử hình dung một viễn cảnh vô cùng đời thường nhưng lại chứa đựng một"
+  },
+  {
+   "f": "thuong-yeu-dong-vat.md",
+   "h": "## Mối tương quan vi tế giữa hệ tư tưởng tôn giáo và sở thích lựa chọn thú cưng",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 147,
+   "need": 3,
+   "typ": "move",
+   "prev": "tiếng rừ rừ lông xù cọ vào chân bạn là một nữ thần mặt trời toàn năng.",
+   "begin": "[Mối quan hệ](https://nhavan.vn/bai-viet/tinh-ban-tri-tue) gắn bó giữa con"
+  },
+  {
+   "f": "trich-dan-dau-kho.md",
+   "h": "## Ai đã viết những lời bàn về khổ đau?",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 28,
+   "need": 122,
+   "typ": "move",
+   "prev": "hó khăn bên ngoài; chúng không được nghĩ ra khi mọi thứ đang tốt đẹp._",
+   "begin": "Trong tuyển chọn của Derek Beres trên Big Think, 10 đoạn trích dưới đây đế"
+  },
+  {
+   "f": "triet-gia-dao-duc.md",
+   "h": "## Sự hội thoại xuyên không gian giữa các hệ thống triết học đạo đức vĩ đại",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 18,
+   "need": 132,
+   "typ": "move",
+   "prev": " vĩ đại – nhưng liệu chúng có hoạt động tốt hơn khi kết hợp với nhau?_",
+   "begin": "Trong suốt chiều dài lịch sử của các cuộc tìm kiếm chân lý nhân sinh, các "
+  },
+  {
+   "f": "triet-hoc-phuong-dong.md",
+   "h": "## Định kiến châu Âu trung tâm và thách thức trong việc định nghĩa triết học",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 42,
+   "need": 108,
+   "typ": "move",
+   "prev": "n Độ, Trung Quốc, Hồi giáo hay các dân tộc bản địa khác là triết học._",
+   "begin": "Lịch sử [tư tưởng](https://nhavan.vn/bai-viet/nghi-ngo-nhan-thuc) nhân loạ"
+  },
+  {
+   "f": "triet-hoc-tien-bo.md",
+   "h": "## Sự tồn tại và thước đo tiến bộ của triết học",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 41,
+   "need": 109,
+   "typ": "move",
+   "prev": " ta có thể nói rằng nó tiến bộ đến đâu? Ở mức độ nào nó đã cải thiện?_",
+   "begin": "Triết học, kể từ khi bình minh của nền văn minh nhân loại thức giấc, luôn "
+  },
+  {
+   "f": "tro-chuyen-cuoi-doi.md",
+   "h": "## Sự lảng tránh cái chết và ý nghĩa của việc đối diện với sự hữu hạn",
+   "p": 0,
+   "k": 2,
+   "j": 5,
+   "n": 36,
+   "need": 114,
+   "typ": "move",
+   "prev": "ề việc khi nào, như thế nào, hoặc trong điều kiện nào họ có thể chết._",
+   "begin": "Cái chết, cùng với nghĩa vụ đóng thuế cho nhà nước, luôn được xem là một t"
+  },
+  {
+   "f": "tu-bo-triet-hoc.md",
+   "h": "## Khái quát về sự khước từ danh xưng triết gia và triết lý dấn thân của Hannah Arendt",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 34,
+   "need": 116,
+   "typ": "move",
+   "prev": "gọi suy nghĩ chủ động chuẩn bị cho chúng ta sống trong thế giới thực._",
+   "begin": "Vào năm 1964, nhà báo người Đức Günter Gaus (1929 – 2004) đã mở đầu một cu"
+  },
+  {
+   "f": "tuong-lai-ton-giao.md",
+   "h": "## Khởi nguyên của khoảng trống dữ liệu giới tính và bối cảnh nghiên cứu tôn giáo",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 40,
+   "need": 110,
+   "typ": "move",
+   "prev": "c số bốn trong danh sách của họ: _Dữ liệu có thể phân biệt giới tính._",
+   "begin": "Vào thời điểm đầu năm 2019, hai nhà hoạt động từ thiện nổi tiếng toàn cầu "
+  },
+  {
+   "f": "van-de-tranh-cai.md",
+   "h": "## Bối cảnh phân cực và yêu cầu cấp thiết về nguyên tắc thảo luận",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 54,
+   "need": 96,
+   "typ": "move",
+   "prev": " chế của việc làm đó là gì? Có một kịch bản hay bộ quy tắc nào không?_",
+   "begin": "Trong kỷ nguyên của thông tin số và sự trỗi dậy của các nền tảng mạng xã h"
+  },
+  {
+   "f": "vo-than-dao-duc.md",
+   "h": "## Lịch sử của một định kiến và cuộc tranh luận về cội nguồn của nền tảng đạo đức",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 19,
+   "need": 131,
+   "typ": "move",
+   "prev": "về thành kiến đạo đức trực giác cực đoan đối với những người vô thần._",
+   "begin": "Trong suốt tiến trình lịch sử lâu dài của nền văn minh nhân loại, tôn giáo"
+  },
+  {
+   "f": "vo-than-dao-duc.md",
+   "h": "### Những phản biện về phương pháp đo lường hành vi",
+   "p": 72,
+   "k": 74,
+   "j": 75,
+   "n": 125,
+   "need": 25,
+   "typ": "move",
+   "prev": "hơn là chỉ dựa vào các thí nghiệm trong môi trường phòng lab nhân tạo.",
+   "begin": "Sự tranh luận học thuật luôn là ngọn lửa thúc đẩy sự tiến bộ của tri thức,"
+  },
+  {
+   "f": "vo-than-hanh-vi.md",
+   "h": "## Chủ nghĩa vô thần hành vi và sự dịch chuyển hệ hình nhận thức trong xã hội hiện đại",
+   "p": 0,
+   "k": 3,
+   "j": 4,
+   "n": 99,
+   "need": 51,
+   "typ": "move",
+   "prev": "hần có thể mang lại lợi ích – không nhất thiết theo thứ tự quan trọng.",
+   "begin": "Trong suốt tiến trình lịch sử phát triển của nhân loại, tôn giáo đã luôn đ"
+  },
+  {
+   "f": "xoa-diu-tram-cam.md",
+   "h": "## Cuộc khủng hoảng trầm cảm toàn cầu và vai trò của hệ thống tín ngưỡng",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 63,
+   "need": 87,
+   "typ": "move",
+   "prev": " giáo có thể là _thuốc chống trầm cảm tự nhiên_ đối với một số người._",
+   "begin": "Trong bối cảnh [xã hội](https://nhavan.vn/bai-viet/hoc-cach-that-bai) đươn"
+  },
+  {
+   "f": "bai-hoc-cuoi-nam-2018.md",
+   "h": "## Cảm giác đợi về nhà ngày Tết là như thế nào?",
+   "p": 0,
+   "k": 3,
+   "j": 6,
+   "n": 134,
+   "need": 16,
+   "typ": "move",
+   "prev": "Và bây giờ, mời các bạn nghe mình kể chuyện…",
+   "begin": "Hồi còn sinh viên, mình thật sự không cảm được cái không khí đón đợi ngày "
+  },
+  {
+   "f": "bong-bong-nft.md",
+   "h": "## Nhận thức lại về giá trị của tài sản không thể thay thế trong kỷ nguyên công nghệ số",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 29,
+   "need": 121,
+   "typ": "move",
+   "prev": "ạo ra các token độc nhất, không thể thay thế và có thể xác minh được._",
+   "begin": "Trong bối cảnh nền [kinh tế](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam) "
+  },
+  {
+   "f": "can-bang-cuoi-tuan.md",
+   "h": "## Nghỉ làm rồi, vì sao vẫn thấy mệt?",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 43,
+   "need": 107,
+   "typ": "move",
+   "prev": "ái tạo và phục hồi như thế nào thì các anh chị nhân sự lại không nói._",
+   "begin": "Trong nghiên cứu về phục hồi sau giờ làm, Sabine Sonnentag và Charlotte Fr"
+  },
+  {
+   "f": "danh-tinh-ky-thuat.md",
+   "h": "## Sự chuyển dịch mô hình danh tính trong kỷ nguyên mạng lưới phi tập trung",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 97,
+   "need": 53,
+   "typ": "move",
+   "prev": "hư decentralized identifiers – DID – hay verifiable credentials – VC._",
+   "begin": "Khi nền văn minh nhân loại chính thức bước vào một giai đoạn phát triển ho"
+  },
+  {
+   "f": "di-san-trung-hoa.md",
+   "h": "### Sơ lược về giai đoạn lịch sử thời Đường – Tùy",
+   "p": 4,
+   "k": 7,
+   "j": 8,
+   "n": 124,
+   "need": 26,
+   "typ": "move",
+   "prev": "y mà còn cung cấp góc nhìn quý giá về di sản văn hóa Đông Á nói chung.",
+   "begin": "Nhà Tùy được thành lập năm 581 bởi Tùy Văn Đế Dương Kiên, kết thúc giai đo"
+  },
+  {
+   "f": "di-san-trung-hoa.md",
+   "h": "### Sơ lược về giai đoạn lịch sử thời Minh",
+   "p": 64,
+   "k": 67,
+   "j": 68,
+   "n": 105,
+   "need": 45,
+   "typ": "move",
+   "prev": "ai trò đặc biệt của Hàn Quốc trong việc lưu giữ di sản văn hóa Đông Á.",
+   "begin": "Nhà Minh được sáng lập năm 1368 bởi Minh Thái Tổ Chu Nguyên Chương sau khi"
+  },
+  {
+   "f": "di-san-trung-hoa.md",
+   "h": "### Sơ lược về giai đoạn lịch sử Trung Hoa trung đại",
+   "p": 94,
+   "k": 96,
+   "j": 97,
+   "n": 91,
+   "need": 59,
+   "typ": "move",
+   "prev": "góc nhìn sâu sắc về tác động của biến động lịch sử đến di sản văn hóa.",
+   "begin": "Trung Hoa trung đại bao gồm các triều đại từ Tùy, Đường, Tống, Nguyên, Min"
+  },
+  {
+   "f": "dieu-chinh-phap-luat.md",
+   "h": "## Tình thế tư tưởng",
+   "p": 0,
+   "k": 2,
+   "j": 5,
+   "n": 36,
+   "need": 114,
+   "typ": "tochild",
+   "prev": "p lý cốt lõi, đã được bàn luận xuyên suốt lịch sử tư tưởng nhân loại._",
+   "begin": "Câu hỏi về mối quan hệ giữa pháp luật và con người là một trong những vấn "
+  },
+  {
+   "f": "dieu-chinh-phap-luat.md",
+   "h": "### Pháp luật như một thực thể quen thuộc nhưng gây tranh cãi",
+   "p": 5,
+   "k": 6,
+   "j": 8,
+   "n": 0,
+   "need": 150,
+   "typ": "move",
+   "prev": "## Tình thế tư tưởng",
+   "begin": "Pháp luật hiện diện trong mọi khía cạnh của đời sống [con người](https://n"
+  },
+  {
+   "f": "giam-rac-thai-nhua.md",
+   "h": "## Nhựa từng là lựa chọn thân thiện với môi trường, tiện lợi với người dùng",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 128,
+   "need": 22,
+   "typ": "move",
+   "prev": "h đồ dùng nhựa, thì chúng ta cần làm gì để môi trường được cải thiện?_",
+   "begin": "Từ cuối thế kỷ XIX, hàng nghìn con voi bị giết để thu hoạch ngà voi để làm"
+  },
+  {
+   "f": "im-lang-dung-nguoi.md",
+   "h": "### Hình ảnh tình yêu trong những khoảnh khắc không lời",
+   "p": 32,
+   "k": 36,
+   "j": 40,
+   "n": 139,
+   "need": 11,
+   "typ": "move",
+   "prev": "ong im lặng, nó trở nên mạnh mẽ hơn bất kỳ lời nói nào có thể diễn tả.",
+   "begin": "Tôi tưởng tượng cô ấy bước lại, không hỏi han, không ngắt lời, chỉ đơn giả"
+  },
+  {
+   "f": "im-lang-dung-nguoi.md",
+   "h": "### Xây dựng mối quan hệ trên nền tảng của những khoảnh khắc thật",
+   "p": 64,
+   "k": 67,
+   "j": 68,
+   "n": 125,
+   "need": 25,
+   "typ": "move",
+   "prev": "g trầm của [cuộc sống](https://nhavan.vn/bai-viet/lua-chon-cuoc-song).",
+   "begin": "Tình yêu tôi muốn bây giờ không phải là màn trình diễn. Đó là nhịp điệu. L"
+  },
+  {
+   "f": "im-lang-dung-nguoi.md",
+   "h": "### Những khoảnh khắc đơn giản tạo nên tình yêu lâu dài",
+   "p": 119,
+   "k": 122,
+   "j": 123,
+   "n": 143,
+   "need": 7,
+   "typ": "move",
+   "prev": "g, tất cả những lần chờ đợi, tất cả những lần kiên nhẫn, đều đáng giá.",
+   "begin": "Khi tôi nghĩ về những mối quan hệ lâu dài nhất, những mối quan hệ mà mọi n"
+  },
+  {
+   "f": "kim-ham-khoa-hoc.md",
+   "h": "### Những thành tựu công nghệ Việt Nam từng đạt được trong lịch sử",
+   "p": 60,
+   "k": 63,
+   "j": 64,
+   "n": 149,
+   "need": 1,
+   "typ": "move",
+   "prev": "h con đường phát triển hàng hải khác biệt giữa Việt Nam và phương Tây.",
+   "begin": "Cần nhấn mạnh một cách rõ ràng rằng không phải thời đại nào nước ta cũng l"
+  },
+  {
+   "f": "nghe-thuat-mo-ho.md",
+   "h": "### Sự tuyệt vọng có hương riêng của nó",
+   "p": 6,
+   "k": 8,
+   "j": 9,
+   "n": 73,
+   "need": 77,
+   "typ": "move",
+   "prev": "bất kỳ [mối quan hệ](https://nhavan.vn/bai-viet/tinh-ban-tri-tue) nào.",
+   "begin": "Hãy nói thẳng: Nếu toàn bộ sự tồn tại của bạn xoay quanh hẹn hò, các mối q"
+  },
+  {
+   "f": "nghe-thuat-mo-ho.md",
+   "h": "### Chiều sâu được tạo ra trong những giờ bạn dành cho bản thân",
+   "p": 38,
+   "k": 40,
+   "j": 42,
+   "n": 69,
+   "need": 81,
+   "typ": "move",
+   "prev": "hể giả mạo, và vai trò của sự toàn vẹn bản thân trong các mối quan hệ.",
+   "begin": "Chiều sâu không phải điều ngẫu nhiên. Nó được vun đắp – được xây dựng tron"
+  },
+  {
+   "f": "nghe-thuat-mo-ho.md",
+   "h": "### Bí ẩn sống ở những phần không cần nhân chứng",
+   "p": 65,
+   "k": 67,
+   "j": 69,
+   "n": 79,
+   "need": 71,
+   "typ": "move",
+   "prev": "tự nhiên sinh ra loại sức hút mà không chiến lược nào có thể mô phỏng.",
+   "begin": "Sự huyền bí sống trong những phần cuộc sống của bạn không cần người chứng "
+  },
+  {
+   "f": "nghe-thuat-mo-ho.md",
+   "h": "### Khi đam mê trở thành phương kế sinh nhai",
+   "p": 121,
+   "k": 123,
+   "j": 125,
+   "n": 84,
+   "need": 66,
+   "typ": "move",
+   "prev": "n thống](https://nhavan.vn/bai-viet/chuyen-bay-dot-pha) không hứa hẹn.",
+   "begin": "Đây là điều mà ít người dự đoán trước: Sở thích có thể trở thành phương kế"
+  },
+  {
+   "f": "nghe-thuat-mo-ho.md",
+   "h": "### Nhật ký, đọc sách và học nhạc – Nuôi dưỡng thế giới nội tâm",
+   "p": 145,
+   "k": 148,
+   "j": 149,
+   "n": 120,
+   "need": 30,
+   "typ": "move",
+   "prev": " lặng tiếng ồn. Chọn thứ gì đó khiến bạn quên mất việc phải biểu diễn.",
+   "begin": "Giữ một cuốn nhật ký – và để điện thoại ở phòng khác – là một trong những "
+  },
+  {
+   "f": "tinh-yeu-trao-em.md",
+   "h": "## Bản chất phản chiếu của cái tôi và sự vĩnh cửu của tình yêu trong nghịch lý chia ly",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 35,
+   "need": 115,
+   "typ": "move",
+   "prev": "nghiệm ấy ngắn ngủi và đầy biến động, nó là thật, và nó thuộc về tôi._",
+   "begin": "Trong tiến trình nghiên cứu tâm lý học về các [mối quan hệ](https://nhavan"
+  },
+  {
+   "f": "bac-thang-nang-luong.md",
+   "h": "## Khái quát về chuỗi bước xuống bậc thang năng lượng trong vũ trụ học hiện đại",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 25,
+   "need": 125,
+   "typ": "move",
+   "prev": " khoảnh khắc đầu tiên, toàn bộ Vũ trụ mà chúng ta biết đã hình thành._",
+   "begin": "Từ một trạng thái vô cùng nóng bức, đặc kịt và đồng nhất đến mức hoàn hảo "
+  },
+  {
+   "f": "ban-the-song-song.md",
+   "h": "## Mở đầu",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 33,
+   "need": 117,
+   "typ": "move",
+   "prev": ". Nhưng trong một Đa Vũ Trụ bao la, nhiều điều hơn nữa có thể xảy ra._",
+   "begin": "Trong quá trình nhận thức về thực tại, [con người](https://nhavan.vn/bai-v"
+  },
+  {
+   "f": "ban-the-song-song.md",
+   "h": "### Sự chồng chập trạng thái và tính bất định của thế giới vi mô",
+   "p": 11,
+   "k": 14,
+   "j": 15,
+   "n": 112,
+   "need": 38,
+   "typ": "move",
+   "prev": "iet/hy-vong-nghich-canh) cốt lõi của vật lý vi mô: Đa Vũ Trụ lượng tử.",
+   "begin": "Khái niệm đầu tiên, chúng ta có Đa Vũ Trụ lượng tử. Ý tưởng vĩ đại này xuấ"
+  },
+  {
+   "f": "ban-the-song-song.md",
+   "h": "### Quá trình giãn nở theo cấp số mũ và sự hình thành Big Bang cục bộ",
+   "p": 33,
+   "k": 36,
+   "j": 37,
+   "n": 113,
+   "need": 37,
+   "typ": "move",
+   "prev": "ồn từ những nỗ lực giải thích nguyên nhân gây ra Vụ nổ Lớn – Big Bang.",
+   "begin": "Khái niệm thứ hai này đến từ lĩnh vực vũ trụ học lạm phát. Theo lý [thuyết"
+  },
+  {
+   "f": "ban-the-song-song.md",
+   "h": "### Tính bất biến của hằng số trong vũ trụ quan sát được và sự biến thiên trong Đa Vũ Trụ dây",
+   "p": 49,
+   "k": 53,
+   "j": 54,
+   "n": 111,
+   "need": 39,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/ban-the-song-song-11.jpg",
+   "begin": "Khi chúng ta đo đạc trong giới hạn của vũ trụ quan sát được của chúng ta, "
+  },
+  {
+   "f": "ban-the-song-song.md",
+   "h": "### Đa vũ trụ từ lạm phát và từ lý thuyết dây khác nhau thế nào?",
+   "p": 72,
+   "k": 74,
+   "j": 75,
+   "n": 71,
+   "need": 79,
+   "typ": "move",
+   "prev": "oán là vô cùng quan trọng khi đánh giá tính thực tế của Đa Vũ Trụ dây.",
+   "begin": "Một câu hỏi còn lại là ta có thể đi bao xa khi kết hợp thuyết tương đối rộ"
+  },
+  {
+   "f": "ban-the-song-song.md",
+   "h": "### Sự phức tạp thừa thãi của Lý thuyết dây",
+   "p": 92,
+   "k": 94,
+   "j": 95,
+   "n": 81,
+   "need": 69,
+   "typ": "move",
+   "prev": " chúng ta đang có trở thành một phép màu toán học gần như bất khả thi.",
+   "begin": "Để hiểu được mức độ khó khăn này, điều quan trọng là chúng ta phải nhận ra"
+  },
+  {
+   "f": "cau-hoi-su-song.md",
+   "h": "## Lời giải mã từ các vì sao và những giới hạn của nhận thức sinh học vũ trụ",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 40,
+   "need": 110,
+   "typ": "move",
+   "prev": "ho điều đó ở Trái Đất, nhưng vẫn còn nhiều câu đố lớn chưa được giải._",
+   "begin": "Ngay trong chính khu vực được xem là _sân sau_ của Vũ trụ của mình, nền kh"
+  },
+  {
+   "f": "cay-su-song-thien-ha.md",
+   "h": "## Mở đầu",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 26,
+   "need": 124,
+   "typ": "move",
+   "prev": "à một trong những câu hỏi cổ xưa và quan trọng nhất ám ảnh con người._",
+   "begin": "Nguồn gốc của sự sống trên Trái Đất có lẽ là một trong những câu hỏi cổ xư"
+  },
+  {
+   "f": "cuoc-song-vu-tru.md",
+   "h": "## Sự tìm kiếm sự sống ngoại hành tinh và vị thế độc tôn của nhân loại trong vũ trụ",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 35,
+   "need": 115,
+   "typ": "move",
+   "prev": "yên tâm về một điều rằng chúng ta là con người duy nhất trong vũ trụ._",
+   "begin": "Từ thuở bình minh của nền văn minh, khi những [con người](https://nhavan.v"
+  },
+  {
+   "f": "da-vu-tru-ton-tai.md",
+   "h": "## Nghịch lý định vị Vụ nổ lớn và bản chất của sự giãn nở không gian",
+   "p": 0,
+   "k": 2,
+   "j": 5,
+   "n": 40,
+   "need": 110,
+   "typ": "move",
+   "prev": "ây tranh cãi cao. Nhưng các nền tảng hỗ trợ nó chắc chắn rất ổn định._",
+   "begin": "Khái niệm đa vũ trụ – Multiverse – luôn là một trong những chủ đề mang tín"
+  },
+  {
+   "f": "da-vu-tru-ton-tai.md",
+   "h": "### Động lực học của đồi lạm phát và quá trình hầm lượng tử",
+   "p": 67,
+   "k": 70,
+   "j": 71,
+   "n": 142,
+   "need": 8,
+   "typ": "move",
+   "prev": "định của cơ học lượng tử chính là cái nôi sinh ra khái niệm Đa vũ trụ.",
+   "begin": "Để Lạm phát có thể hoạt động, trường năng lượng điều khiển nó phải có nhữn"
+  },
+  {
+   "f": "danh-sap-lo-den.md",
+   "h": "## Sóng hấp dẫn và giới hạn năng lượng cực đại trong cấu trúc vũ trụ học",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 30,
+   "need": 120,
+   "typ": "move",
+   "prev": "g lan rộng khi rời khỏi nguồn. Liệu chúng có thể tạo ra lỗ đen không?_",
+   "begin": "Khi thuyết tương đối rộng của nhà vật lý học vĩ đại Albert Einstein lần đầ"
+  },
+  {
+   "f": "dat-do-sao-hoa.md",
+   "h": "## Động lực học bề mặt và sự phân bố không đồng nhất của sắc đỏ",
+   "p": 0,
+   "k": 11,
+   "j": 12,
+   "n": 46,
+   "need": 104,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/dat-do-sao-hoa-09.jpg",
+   "begin": "Khi chúng ta chuyển hướng quan sát từ bầu khí quyển mù mịt bụi mờ để nhìn "
+  },
+  {
+   "f": "du-hanh-thoi-gian.md",
+   "h": "## Mở đầu",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 34,
+   "need": 116,
+   "typ": "move",
+   "prev": "Nhưng theo Einstein, đó là một khả năng vật lý thực sự được cho phép._",
+   "begin": "Khái niệm du hành thời gian, từ lâu, đã luôn là một mảnh đất màu mỡ cho tr"
+  },
+  {
+   "f": "du-hanh-thoi-gian.md",
+   "h": "### Khoảng không – thời và sự đánh đổi giữa không gian và thời gian",
+   "p": 12,
+   "k": 14,
+   "j": 15,
+   "n": 121,
+   "need": 29,
+   "typ": "move",
+   "prev": "t nguyên lý được minh họa sống động thông qua hiệu ứng giãn thời gian.",
+   "begin": "Theo hệ thống lý thuyết của Einstein, không gian và thời gian hoàn toàn kh"
+  },
+  {
+   "f": "du-hanh-thoi-gian.md",
+   "h": "### Sự không phẳng của không thời gian và Cầu Einstein – Rosen",
+   "p": 31,
+   "k": 34,
+   "j": 35,
+   "n": 113,
+   "need": 37,
+   "typ": "move",
+   "prev": "vật lý linh hoạt và kỳ diệu hơn rất nhiều so với thuyết tương đối hẹp.",
+   "begin": "Nguyên lý cơ bản ở đây là: Trong khi chuyển động của bất kỳ một thực thể t"
+  },
+  {
+   "f": "dua-rac-vao-mat-troi.md",
+   "h": "## Vì sao lại nghĩ đến việc đưa rác vào Mặt Trời?",
+   "p": 0,
+   "k": 2,
+   "j": 7,
+   "n": 41,
+   "need": 109,
+   "typ": "move",
+   "prev": "t lý đã chứng minh rằng đây là một chiến lược loại bỏ không hiệu quả._",
+   "begin": "Trong suốt hàng tỷ năm tồn tại trên hành tinh Trái Đất, những mối đe dọa l"
+  },
+  {
+   "f": "electron-su-song.md",
+   "h": "## Sự vi chỉnh của vũ trụ và câu đố về các hằng số cơ bản",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 33,
+   "need": 117,
+   "typ": "move",
+   "prev": "a chúng ta vẫn sẽ tương tự. Nhưng không phải khối lượng của electron._",
+   "begin": "Một trong những câu đố lớn nhất và mang tính triết học sâu sắc nhất mà [nh"
+  },
+  {
+   "f": "hanh-tinh-mo-coi.md",
+   "h": "## Sự tồn tại tĩnh lặng của các hành tinh mồ côi trong vũ trụ",
+   "p": 0,
+   "k": 4,
+   "j": 5,
+   "n": 138,
+   "need": 12,
+   "typ": "move",
+   "prev": "ng ta có thể chắc chắn là những hành tinh nào đã tồn tại đến ngày nay.",
+   "begin": "Trong suốt chiều dài lịch sử của nền thiên văn học nhân loại, nhận thức củ"
+  },
+  {
+   "f": "hanh-tinh-su-song.md",
+   "h": "## Kỷ nguyên khám phá ngoại hành tinh và định nghĩa lại giới hạn của sự sống trong vũ trụ",
+   "p": 0,
+   "k": 2,
+   "j": 5,
+   "n": 79,
+   "need": 71,
+   "typ": "move",
+   "prev": "i công nghệ hiện tại, nhưng có thể là mục tiêu nghiên cứu có giá trị._",
+   "begin": "Trong [suốt chiều dài lịch sử](https://nhavan.vn/bai-viet/thanh-to-bui-sao"
+  },
+  {
+   "f": "hap-dan-lo-den.md",
+   "h": "## Khúc dạo đầu của những thực thể quyền năng nhất vũ trụ",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 32,
+   "need": 118,
+   "typ": "move",
+   "prev": "hất. Điều gì xảy ra khi hai hiện tượng này gặp nhau trong không gian?_",
+   "begin": "Trong một vũ trụ bao la và đầy rẫy những bí ẩn chưa được giải đáp, vật lý "
+  },
+  {
+   "f": "hap-dan-lo-den.md",
+   "h": "### Sự uốn cong của không thời gian và chân trời sự kiện",
+   "p": 14,
+   "k": 16,
+   "j": 17,
+   "n": 99,
+   "need": 51,
+   "typ": "move",
+   "prev": " sâu thẳm làm thay đổi hoàn toàn các quy luật của hình học không gian.",
+   "begin": "Theo [thuyết tương đối tổng quát](https://nhavan.vn/bai-viet/trong-luong-h"
+  },
+  {
+   "f": "hap-dan-lo-den.md",
+   "h": "### Sóng hấp dẫn như những gợn sóng của không thời gian",
+   "p": 38,
+   "k": 40,
+   "j": 41,
+   "n": 118,
+   "need": 32,
+   "typ": "move",
+   "prev": " chúng có mang theo năng lượng thực sự hay chỉ là một ảo ảnh toán học.",
+   "begin": "Khác biệt hoàn toàn với tất cả các hiện tượng vật lý khác, sóng hấp dẫn kh"
+  },
+  {
+   "f": "hinh-dang-su-song.md",
+   "h": "## Mở đầu",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 135,
+   "need": 15,
+   "typ": "move",
+   "prev": "c tạp nhỏ hơn nhiều so với những gì được phép đối với vi khuẩn không?_",
+   "begin": "Trong suốt chiều dài lịch sử của nền văn minh nhân loại, từ những đêm dài "
+  },
+  {
+   "f": "hinh-dang-vu-no-lon.md",
+   "h": "## Sự tái hiện lịch sử vũ trụ qua lăng kính đồ họa",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 29,
+   "need": 121,
+   "typ": "move",
+   "prev": " Bang như một ống phát triển với điểm khởi động. Tại sao lại như vậy?_",
+   "begin": "Trong suốt lịch sử phát triển của nền văn minh, [con người](https://nhavan"
+  },
+  {
+   "f": "ket-cau-cheshire.md",
+   "h": "## Sự lan truyền sóng và cấu trúc của không gian",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 34,
+   "need": 116,
+   "typ": "move",
+   "prev": " lan truyền lại cho thấy rằng không gian không thể là một môi trường._",
+   "begin": "Trong lịch sử nghiên cứu khoa học tự nhiên, khái niệm về sự lan truyền của"
+  },
+  {
+   "f": "ket-cau-thoi-gian.md",
+   "h": "## Sự thống nhất và dị biệt của cấu trúc không – thời gian",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 33,
+   "need": 117,
+   "typ": "move",
+   "prev": "an. Nhưng thật bất ngờ, thời gian khác biệt rõ rệt so với không gian!_",
+   "begin": "Trong suốt hàng thiên niên kỷ của lịch sử [tư tưởng](https://nhavan.vn/bai"
+  },
+  {
+   "f": "ket-cuc-vat-ly-hat.md",
+   "h": "## Hành trình khám phá vật chất và tương lai của vật lý hạt",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 44,
+   "need": 106,
+   "typ": "move",
+   "prev": " mà các thí nghiệm có thể thăm dò. Nhưng đó sẽ không phải là hồi kết._",
+   "begin": "Khát vọng thấu hiểu bản chất tận cùng của hiện thực vật lý luôn là một tro"
+  },
+  {
+   "f": "khong-gian-sau-tham.md",
+   "h": "## Khám phá bản chất của bóng tối trong không gian sâu thẳm và hành trình giải mã nền quang học vũ trụ",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 42,
+   "need": 108,
+   "typ": "move",
+   "prev": "nh sáng còn lại đến từ những thiên hà quá mờ để nhận ra từng cái một?_",
+   "begin": "Trong [suốt chiều dài lịch sử](https://nhavan.vn/bai-viet/thanh-to-bui-sao"
+  },
+  {
+   "f": "khong-gian-sau-tham.md",
+   "h": "### Sự tiêu biến của nguồn sáng dị thường trước các phân tích toán học chính xác",
+   "p": 103,
+   "k": 106,
+   "j": 107,
+   "n": 133,
+   "need": 17,
+   "typ": "move",
+   "prev": "ý thuyết vật lý](https://nhavan.vn/bai-viet/vu-no-lon-chua) hiện hành.",
+   "begin": "Trong dải bước sóng khoảng 0,4 đến 0,9 micromét, nhóm công bố cường độ nền"
+  },
+  {
+   "f": "kiem-tra-nhan-loai.md",
+   "h": "### Lỗ hổng trong việc xử lý thông tin chuyên ngành vật lý và toán học cơ bản",
+   "p": 54,
+   "k": 57,
+   "j": 58,
+   "n": 136,
+   "need": 14,
+   "typ": "move",
+   "prev": " hệ thống logic đòi hỏi sự tinh tế mà văn bản mạng không thể cung cấp.",
+   "begin": "Phương pháp dễ dàng và trực quan nhất để có thể nhận thấy rõ ràng nơi mà c"
+  },
+  {
+   "f": "lao-hoa-dau-chan.md",
+   "h": "## Lời mở đầu – Sự ảo tưởng về thời gian tuyệt đối và chân lý của Thuyết Tương đối",
+   "p": 0,
+   "k": 12,
+   "j": 13,
+   "n": 39,
+   "need": 111,
+   "typ": "move",
+   "prev": "image: https://nhavan.org/anh/van/lao-hoa-dau-chan-10.jpg",
+   "begin": "Trong nhận thức trực quan hàng ngày, [con người](https://nhavan.vn/bai-vie"
+  },
+  {
+   "f": "lao-hoa-dau-chan.md",
+   "h": "### Sự bất biến của các quy luật vật lý và mức năng lượng lượng tử",
+   "p": 34,
+   "k": 37,
+   "j": 38,
+   "n": 93,
+   "need": 57,
+   "typ": "move",
+   "prev": " sự thay đổi của thời gian thông qua sự thay đổi màu sắc của ánh sáng.",
+   "begin": "Một trong những nền tảng vững chắc nhất mà [nền khoa học tự nhiên](https:/"
+  },
+  {
+   "f": "lao-hoa-dau-chan.md",
+   "h": "### Dịch chuyển Doppler tương đối học do chuyển động",
+   "p": 51,
+   "k": 53,
+   "j": 54,
+   "n": 88,
+   "need": 62,
+   "typ": "move",
+   "prev": "đó, đồng nghĩa với việc đo lường sự khác biệt của dòng chảy thời gian.",
+   "begin": "Trước tiên, chúng ta cần hiểu về sự dịch chuyển màu sắc do chuyển động cơ "
+  },
+  {
+   "f": "lao-hoa-dau-chan.md",
+   "h": "### Sự chính xác tuyệt đối của đồng hồ nguyên tử",
+   "p": 82,
+   "k": 84,
+   "j": 85,
+   "n": 93,
+   "need": 57,
+   "typ": "move",
+   "prev": " thời gian trong vũ trụ khắc nghiệt của các lỗ đen và hố sâu lượng tử.",
+   "begin": "Mặc dù trong đời sống sinh hoạt bình thường, chúng ta không thường xuyên c"
+  },
+  {
+   "f": "loai-nguoi-co-don.md",
+   "h": "## Mở đầu",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 40,
+   "need": 110,
+   "typ": "move",
+   "prev": "cách giữa các vì sao. Ta biết gì về khả năng xảy ra của từng việc ấy?_",
+   "begin": "Trong [suốt chiều dài lịch sử](https://nhavan.vn/bai-viet/thanh-to-bui-sao"
+  },
+  {
+   "f": "luat-hap-dan-co-ban.md",
+   "h": "## Cuộc hành trình từ cơ học cổ điển đến thuyết tương đối tổng quát",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 33,
+   "need": 117,
+   "typ": "move",
+   "prev": "ông ai biết tại sao. Đây là cách Einstein cuối cùng đã giải thích nó._",
+   "begin": "Trong toàn bộ tiến trình phát triển của nền khoa học nhân loại, việc thấu "
+  },
+  {
+   "f": "luong-tu-song-song.md",
+   "h": "## Sự rạch ròi giữa đột phá công nghệ và những ảo tưởng truyền thông trong tính toán lượng tử",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 33,
+   "need": 117,
+   "typ": "move",
+   "prev": "nh hơn bao giờ hết. Nhưng vũ trụ song song ư? Đó là điều vô lý ở đây._",
+   "begin": "Trong những năm gần đây, máy tính lượng tử luôn đứng ở vị trí tâm điểm của"
+  },
+  {
+   "f": "mat-troi-giam-luong.md",
+   "h": "## Khúc dạo đầu của vũ trụ và mối quan hệ năng lượng giữa Trái Đất cùng Mặt Trời",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 40,
+   "need": 110,
+   "typ": "move",
+   "prev": "iều này có làm Trái Đất lạnh đi, hay các yếu tố khác sẽ chiếm ưu thế?_",
+   "begin": "Một trong những quy tắc quan trọng nhất và mang tính nền tảng nhất trong t"
+  },
+  {
+   "f": "mat-xich-lo-den.md",
+   "h": "## Sự vĩ đại của lực hấp dẫn và khoảng trống nhận thức trong hệ thống phân loại lỗ đen",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 44,
+   "need": 106,
+   "typ": "move",
+   "prev": "a khó giải thích vì sao chúng còn ở đó. Có thứ gì đang giữ chúng lại?_",
+   "begin": "Trong bức tranh toàn cảnh của vũ trụ học và vật lý [thiên văn hiện đại](ht"
+  },
+  {
+   "f": "mua-dong-toi-nhanh.md",
+   "h": "## Sự nhận thức ánh sáng và bóng tối qua các mùa",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 13,
+   "need": 137,
+   "typ": "move",
+   "prev": "_Đúng là có ít ánh kéo dài ban ngày hơn vào mùa đông._",
+   "begin": "Trong trải nghiệm sinh tồn và nhịp điệu sinh học của [nhân loại](https://n"
+  },
+  {
+   "f": "mui-ten-thoi-gian.md",
+   "h": "## Khái quát về mũi tên thời gian và sự cảm nhận hiện sinh của con người",
+   "p": 0,
+   "k": 3,
+   "j": 5,
+   "n": 54,
+   "need": 96,
+   "typ": "move",
+   "prev": "Nhưng nó không thể giải thích những gì chúng ta cảm nhận được.",
+   "begin": "Trong suốt dòng chảy của triết học và [vật lý học](https://nhavan.vn/bai-v"
+  },
+  {
+   "f": "mui-ten-thoi-gian.md",
+   "h": "### Sự mâu thuẫn giữa phương trình vật lý và tính hướng của hiện thực",
+   "p": 15,
+   "k": 17,
+   "j": 18,
+   "n": 69,
+   "need": 81,
+   "typ": "move",
+   "prev": "ính đối xứng hoàn hảo trong các phương trình toán học chi phối vũ trụ.",
+   "begin": "Trong vật lý cơ bản, hầu hết mọi định luật đều mang tính đảo ngược. Các đị"
+  },
+  {
+   "f": "mui-ten-thoi-gian.md",
+   "h": "### Bản chất của Entropy – Xác suất thống kê và sự hỗn loạn",
+   "p": 32,
+   "k": 34,
+   "j": 36,
+   "n": 94,
+   "need": 56,
+   "typ": "move",
+   "prev": "ời gian của con người, đó là Định luật thứ hai của nhiệt động lực học.",
+   "begin": "Khái niệm cốt lõi định hình nên định luật này chính là Entropy, thường đượ"
+  },
+  {
+   "f": "mui-ten-thoi-gian.md",
+   "h": "### Từ trạng thái đặc biệt của Vụ Nổ Lớn đến sự can thiệp của nhận thức và lượng tử",
+   "p": 100,
+   "k": 102,
+   "j": 103,
+   "n": 72,
+   "need": 78,
+   "typ": "move",
+   "prev": "iệm vũ trụ học vĩ mô nhất cho đến những lý thuyết lượng tử vi mô nhất.",
+   "begin": "Bây giờ ta có thể tách 2 câu hỏi. Vì sao khi đã có một khối khí dồn về một"
+  },
+  {
+   "f": "nang-luong-vat-chat-toi.md",
+   "h": "## Vật chất tối và Năng lượng tối trong cấu trúc vũ trụ",
+   "p": 0,
+   "k": 2,
+   "j": 4,
+   "n": 35,
+   "need": 115,
+   "typ": "move",
+   "prev": "g tối. Liệu chúng có thực sự là hai khía cạnh của cùng một thứ không?_",
+   "begin": "Khi chúng ta ngước nhìn lên [bầu trời đêm](https://nhavan.vn/bai-viet/troi"
+  },
+  {
+   "f": "nguon-goc-sieu-tan-tinh.md",
+   "h": "## Sự tiến hóa của nhận thức vật lý thiên văn đối với siêu tân tinh",
+   "p": 0,
+   "k": 2,
+   "j": 3,
+   "n": 51,
+   "need": 99,
+   "typ": "move",
+   "prev": " năm có thể kể chuyện 2 lần phát nổ chỉ cách nhau một quãng rất ngắn?_",
+   "begin": "Trong bức tranh toàn cảnh của vật lý [thiên văn hiện đại](https://nhavan.v"
+  }
+ ],
+ "other": [
+  [
+   "lam-tuong-chanh-niem.md",
+   "### Thiết bị và những lời mời nhìn vào màn hình",
+   "head"
+  ],
+  [
+   "than-kinh-tam-tri.md",
+   "### Đối tượng nghiên cứu",
+   "body",
+   "Nếu chúng ta đi tìm theo định nghĩa "
+  ],
+  [
+   "toi-uu-seo.md",
+   "### Cơ chế thu thập dữ liệu và lập chỉ mục trong hệ sinh thái số",
+   "body",
+   "Quá trình [khám phá](https://nhavan."
+  ]
+ ]
+}

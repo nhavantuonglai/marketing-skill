@@ -1,0 +1,1811 @@
+{
+  "session_id": "20270101-192737",
+  "started": "2027-01-01T19:27:37.255328+07:00",
+  "version": "1.3.25",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "doc-hieu-tho.md": {
+      "before": "f911d895e687e87572a9e1eb1d00e175d834d4219203e4fc0a3450814efb3b56",
+      "state": "qa-required",
+      "summary": "Ghi chú | Đọc hiểu thơ qua 5 đề mẫu có gợi ý đáp án",
+      "body_review": {
+        "before": 10924,
+        "after": 10930,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Tây Tiến",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-152544/doc-hieu-tho.md"
+      ],
+      "after": "651f970a8c858504a1a1c8c550ab82ec30cd487ebf340903e2b7c25737e3037a",
+      "delta": [
+        [
+          86,
+          1,
+          [
+            "Nhan đề bài thơ _Tây Tiến_ (Quang Dũng, 1948) gợi lại tên đơn vị mà Quang Dũng (1921 – 1988) từng tham gia. Biết điều này, người đọc sẽ nghe rõ hơn sắc thái của tiếng gọi ở câu mở đầu. Nhà thơ đang gọi cả một đoàn quân từng gắn bó với mình, chứ không chỉ nhắc đến hướng hành quân.\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "nghi-luan-van-hoc.md": {
+      "before": "cd1dfbcd5bef6d8c6175f8915b58b9d382249f7def056681674f523c588ddcb8",
+      "state": "qa-required",
+      "summary": "Ghi chú | Nghị luận văn học là gì? Dàn ý và bài mẫu",
+      "body_review": {
+        "before": 7810,
+        "after": 7812,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Vợ nhặt, Chiếc thuyền ngoài xa",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-152544/nghi-luan-van-hoc.md",
+        "https://vi.wikipedia.org/wiki/Vợ_nhặt"
+      ],
+      "after": "927d5a021022a3f3e811ef3c98d506c908fa3df448dcd445fdd21ae0aeb0b9c4",
+      "delta": [
+        [
+          84,
+          1,
+          [
+            "Khi bạn viết nghị luận văn học so sánh 2 tác phẩm, chẳng hạn _Vợ nhặt_ (Kim Lân, 1962) và _Chiếc thuyền ngoài xa_ (Nguyễn Minh Châu, 1983), bạn học cách nhìn nhận một vấn đề từ nhiều góc độ, tìm ra bản chất thông qua sự so sánh.\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "tho-tru-tinh.md": {
+      "before": "59806c0f840459d2c67b4875febb4c2dad0ebe254bfd00ff1a5907c74ad3ea31",
+      "state": "qa-required",
+      "summary": "Ghi chú | Thơ trữ tình là gì? Đặc trưng và ví dụ",
+      "body_review": {
+        "before": 6626,
+        "after": 6629,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Tây Tiến",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-152544/tho-tru-tinh.md"
+      ],
+      "after": "7b83140d70f4d9255843f174915cd512ad33cc4cd2d459a8d3a51585f2ae67a5",
+      "delta": [
+        [
+          130,
+          1,
+          [
+            "Ở đầu _Tây Tiến_ (Quang Dũng, 1948) của Quang Dũng (1921 – 1988), lời gọi hướng tới một đoàn quân đã xa. Người nói đứng ở hiện tại mà nhìn về những chặng đường từng đi qua. Đặt tiếng gọi ấy trước những cảnh núi rừng, ta hiểu vì sao cảnh vật hiện lên qua nỗi nhớ.\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "than-phan-phu-nu.md": {
+      "before": "3845ceac8960280ad8aeaa71e8eecb9db74167272076f26b88f8c80ce1c11cf3",
+      "state": "qa-required",
+      "summary": "Ghi chú | Thân phận người phụ nữ trong văn học Việt Nam",
+      "body_review": {
+        "before": 13511,
+        "after": 13513,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Bỉ vỏ",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-163651/than-phan-phu-nu.md"
+      ],
+      "after": "cd0a16955f19ddecc7ba913f04674d1bc8e1ffe6bd14ebb3647389848b662753",
+      "delta": [
+        [
+          246,
+          1,
+          [
+            "Những tác phẩm như _Bỉ vỏ_ (Nguyên Hồng, 1938) của Nguyên Hồng (1918 – 1982) hay các phóng sự, tiểu thuyết của Vũ Trọng Phụng (1912 – 1939) đã gióng lên hồi chuông cảnh báo về sự lưu manh hóa của những cô gái quê mùa, chất phác.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "tu-dien-van-chuong.md": {
+      "before": "db1fa5c9d07ac6a5d2f954bdcf31f3f26caef08c31bcd113afe831a4cc47afaa",
+      "state": "qa-required",
+      "summary": "Ghi chú | Từ điển thuật ngữ văn học và tự sự học",
+      "body_review": {
+        "before": 15084,
+        "after": 15134,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Hoài Chân, Chân dung và đối thoại, Người lái đò Sông Đà, Cơm thầy cơm cô, Những ngày thơ ấu, Chiến tranh và hòa bình, Trăm năm cô đơn, Hai đứa trẻ, Ông già và biển cả, Hóa thân, Những người đi tới biển, Đường tới thành phố, Lão hà tiện, Ông Tây An Nam, Lá cỏ, Những bài thơ nhỏ bằng văn xuôi, Lời dâng, Tiểu luận, Những người khốn khổ, Lolita, Ulysses, Âm thanh và cuồng nộ, Rừng xà nu, Thi pháp văn học Nga cổ",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-152544/tu-dien-van-chuong.md",
+        "https://vnexpress.net/ai-tung-doc-hang-van-tac-pham-tho-moi-4289681-p4.html",
+        "https://tapchisonghuong.com.vn/tap-chi/c175/n3372/Dam-minh-trong-tho.html"
+      ],
+      "after": "f4f2f4f84f99fa52aca53d730e7725a9eff165adffc1ad4796a7b381538547c6",
+      "delta": [
+        [
+          79,
+          1,
+          [
+            "– Chân dung văn học: Là thể loại văn xuôi ngoại hư cấu chuyên khắc họa diện mạo tinh thần, cá tính sáng tạo, số phận và phong cách nghệ thuật của một văn nghệ sĩ hoặc một nhân vật lịch sử có thật thông qua các giai thoại xác thực, tư liệu đời sống và sự thẩm bình sắc sảo của người viết. Tập _Chân dung và đối thoại_ (Trần Đăng Khoa, 1998) của Trần Đăng Khoa (1958) hay các bài viết chân dung văn học của Tô Hoài (1920 – 2014) đã tạo nên những bức ký họa sống động về giới cầm bút Việt Nam.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "– Tùy bút: Là thể loại ký trữ tình có dung lượng và biên độ liên tưởng rộng hơn tản văn, trong đó nhà văn ghi chép lại những con người và sự việc có thật nhưng hoàn toàn tuân theo dòng cảm xúc chủ quan và nhịp điệu suy tưởng phóng khoáng của chủ thể sáng tạo. Trong tùy bút _Người lái đò Sông Đà_ (Nguyễn Tuân, 1960) của Nguyễn Tuân (1910 – 1987) hay _Thương nhớ mười hai_ (Vũ Bằng, 1972) của Vũ Bằng (1913 – 1984), tri thức lịch sử, địa lý và văn hóa được huy động tối đa để tôn vinh vẻ đẹp nhân cách và quê hương.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "– Phóng sự văn học: Là thể loại ký mang tính chiến đấu và thời sự gay gắt, sử dụng phương pháp điều tra thực địa để phơi bày bản chất của một vấn đề xã hội nhức nhối thông qua hệ thống số liệu, nhân chứng xác thực kết hợp với nghệ thuật dựng cảnh và khắc họa chân dung sắc sảo. Các tác phẩm như _Tôi kéo xe_ (Tam Lang, 1932) của Tam Lang (1900 – 1986) hay _Cơm thầy cơm cô_ (Vũ Trọng Phụng, 1936) của Vũ Trọng Phụng (1912 – 1939) đã khẳng định sức mạnh phản biện xã hội to lớn của phóng sự Việt Nam giai đoạn nửa đầu thế kỷ XX.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "– Tự truyện: Là thể loại văn học mà tác giả đồng thời là người kể chuyện và nhân vật chính, tự thuật lại toàn bộ cuộc đời và quá trình biến đổi nhân cách của chính mình theo một cấu trúc nghệ thuật nhất quán. Điểm khác biệt tinh tế là hồi ký hướng trọng tâm ra các sự kiện và nhân vật khách quan xoay quanh người viết, còn tự truyện như _Những ngày thơ ấu_ (Nguyên Hồng, 1938) của Nguyên Hồng (1918 – 1982) hay _Những lời bộc bạch_ (Jean–Jacques Rousseau, 1782 – 1789) – _Les Confessions_ – của Jean Jacques Rousseau (1712 – 1778) lại hướng mũi nhọn giải phẫu vào thế giới nội tâm của chính bản thân tác giả.\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "– Tiểu thuyết lịch sử: Là tiểu loại tiểu thuyết lấy các sự kiện, nhân vật và bối cảnh có thật trong quá khứ lịch sử làm chất liệu trung tâm, kết hợp giữa sự tôn trọng tính chân thực lịch sử với quyền hư cấu nghệ thuật nhằm lý giải vận mệnh dân tộc và thân phận con người. Từ _Tam quốc diễn nghĩa_ vào thế kỷ XIV của La Quán Trung (1330? – 1400?), _Chiến tranh và hòa bình_ (Lev Tolstoy, 1869) – _Война и мир_ – của Lev Tolstoy (1828 – 1910) đến _Hồ Quý Ly_ (Nguyễn Xuân Khánh, 2000) của Nguyễn Xuân Khánh (1933 – 2021), tiểu thuyết lịch sử luôn đứng trước cuộc tranh biện học thuật gay gắt về ranh giới cho phép giữa sự thật chính sử và độ lùi tưởng tượng của nhà văn.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Đạt tới đỉnh cao rực rỡ qua kiệt tác _Trăm năm cô đơn_ (Gabriel García Márquez, 1967) – _Cien años de soledad_ – của Gabriel García Márquez (1927 – 2014), hiện thực huyền ảo giúp nhà văn khai thác trọn vẹn kho tàng tín ngưỡng và tri thức bản địa để phản ánh những biến động lịch sử – chính trị dữ dội, nhưng nếu thiếu điểm tựa văn hóa bản địa, việc bắt chước bút pháp này sẽ trở nên khiên cưỡng.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "– Truyện ngắn: Là thể loại tự sự hư cấu cỡ nhỏ tập trung khắc họa một lát cắt đời sống, một tình huống nhân sinh điển hình với số lượng nhân vật ít và mật độ chi tiết nghệ thuật được cô đọng tối đa. Từ những kiệt tác hiện thực như _Chí Phèo_ của Nam Cao (1915? – 1951) đến truyện ngắn trữ tình _Hai đứa trẻ_ (Thạch Lam, 1938) của Thạch Lam (1910 – 1942), sức mạnh của truyện ngắn nằm ở nghệ thuật tạo dựng tình huống và sức gợi mở ngoài văn bản theo nguyên lý tảng băng trôi.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "– Truyện vừa: Là thể loại tự sự trung gian nằm giữa truyện ngắn và tiểu thuyết, thường có dung lượng từ 15.000 đến 40.000 chữ, cho phép mở rộng không gian bối cảnh và khảo sát quá trình biến đổi tâm lý nhân vật sâu hơn truyện ngắn mà vẫn giữ được sự tập trung của một trục cốt truyện trung tâm. Tác phẩm _Ông già và biển cả_ (Ernest Hemingway, 1952) – _The Old Man and the Sea_ – của Ernest Hemingway (1899 – 1961) hay _Hóa thân_ (Franz Kafka, 1915) – _Die Verwandlung_ – của Franz Kafka (1883 – 1924) đã chứng minh vị thế độc lập và sức nặng triết học của truyện vừa, bất chấp định kiến của thị trường xuất bản thương mại thường e ngại độ dài lỡ cỡ của thể loại này khi đóng thành sách in độc lập.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "– Trường ca: Là thể loại thơ có dung lượng lớn, kết hợp giữa cảm hứng trữ tình sâu lắng với trục tự sự mang âm hưởng sử thi nhằm tái hiện những biến cố lịch sử trọng đại hoặc những suy tư triết học lớn lao về vận mệnh dân tộc và con người. Phát triển mạnh mẽ trong [văn học Việt Nam hiện đại](https://nhavan.vn/bai-viet/van-hoc-hien-dai) qua các tác phẩm như _Những người đi tới biển_ (Thanh Thảo, 1977) của Thanh Thảo (1946) hay _Đường tới thành phố_ (Hữu Thỉnh, 1979) của Hữu Thỉnh (1942), trường ca cho phép nhà thơ mở rộng không gian liên tưởng đa tầng.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "– Hài kịch: Là thể loại kịch văn học sử dụng tiếng cười châm biếm, mỉa mai và các tình huống hiểu lầm, nghịch lý để phơi bày sự lố bịch, giả dối, lỗi thời của những thói hư tật xấu hoặc những thể chế xã hội suy đồi nhân danh cái đẹp và sự tiến bộ. Các vở hài kịch bất hủ như _Lão hà tiện_ (Molière, 1668) – _L'Avare_ – của Molière (1622 – 1673) hay màn kịch _Ông Tây An Nam_ (Nam Xương, 1931) của Nam Xương (1905 – 1958) đã chứng minh sức mạnh giải phóng nhận thức của tiếng cười.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "– Phê bình văn học là hoạt động phân tích, diễn giải và đánh giá tác phẩm hoặc hiện tượng văn học. Trong _Thi nhân Việt Nam_ (Hoài Thanh và Hoài Chân, 1942) của Hoài Thanh (1909 – 1982) và Hoài Chân (1914 – 2004), có thể đọc lời bình cùng với những bài thơ được chọn để xem nhận xét về phong cách một nhà thơ dựa vào đâu.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "– Thơ tự do: Là hình thức thơ hiện đại phá vỡ các quy tắc cố định của thơ cách luật truyền thống về số câu, số chữ trong dòng, niêm luật bằng trắc và cách gieo vần, để nhịp điệu câu thơ vận động hoàn toàn theo nhịp thở cảm xúc và dòng suy tưởng nội tại của nhà thơ. Khởi phát mạnh mẽ ở phương Tây với tập _Lá cỏ_ (Walt Whitman, 1855) – _Leaves of Grass_ – của Walt Whitman (1819 – 1892) và bùng nổ tại Việt Nam qua sáng tác của Nguyễn Đình Thi (1924 – 2003) hay Thanh Thảo, thơ tự do giải phóng tối đa biên độ biểu đạt của ngôn ngữ.\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "Từ kiệt tác _Những bài thơ nhỏ bằng văn xuôi_ (Charles Baudelaire, 1869) – _Petits Poèmes en prose_ – của Charles Baudelaire (1821 – 1867) đến _Lời dâng_ (Rabindranath Tagore, 1910) – _Gitanjali_ – của Rabindranath Tagore (1861 – 1941) và sáng tác của Chế Lan Viên (1920 – 1989), thơ văn xuôi đòi hỏi nội lực ngôn từ cực cao để người đọc nhận diện được chất thơ thuần khiết ngay trong lớp vỏ hình thức văn xuôi.\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "– Tiểu luận văn chương: Là thể loại văn xuôi nghị luận – nghệ thuật cỡ vừa, kết hợp giữa tư duy phân tích sắc sảo của lý trí với giọng điệu cá nhân tài hoa và giàu hình ảnh để bàn luận về một vấn đề văn học, mỹ học hoặc văn hóa xã hội. Khởi nguồn từ tập _Tiểu luận_ (Michel de Montaigne, 1580) – _Essais_ – của Michel de Montaigne (1533 – 1592) và phát triển rực rỡ tại Việt Nam qua _Thi nhân Việt Nam_ của Hoài Thanh và Hoài Chân, tiểu luận văn chương cho phép người viết đối thoại tự do và phóng khoáng với độc giả.\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "– Độc thoại nội tâm: Là thủ pháp nghệ thuật tái hiện trực tiếp những suy nghĩ, dằn vặt, chất vấn và tiếng nói thầm kín diễn ra bên trong tâm thức của nhân vật mà không được phát thành lời giao tiếp ra bên ngoài. Khác với dòng ý thức vốn mô phỏng cả những mảnh vụn vô thức hỗn độn phi logic, độc thoại nội tâm như đoạn nhân vật Jean Valjean tự thú trong _Những người khốn khổ_ (Victor Hugo, 1862) – _Les Misérables_ – của Victor Hugo (1802 – 1885) hay đoạn tâm trạng nhân vật Hộ trong _Đời thừa_ (Nam Cao, 1943) vẫn duy trì cấu trúc câu văn mạch lạc và tính lập luận tâm lý chặt chẽ.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Trong _Số đỏ_ của Vũ Trọng Phụng hay tiểu thuyết _Lolita_ (Vladimir Nabokov, 1955) của Vladimir Nabokov (1899 – 1977), khoảng cách mỉa mai giữa lời người kể và sự thật ngầm hiểu buộc độc giả phải chủ động đọc ngược lại văn bản để giải mã bản chất sự việc, tạo nên hiệu ứng thẩm mỹ đa tầng sâu sắc.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "– Dòng ý thức: Là kỹ thuật tự sự hiện đại mô phỏng trực tiếp sự vận động liên tục, phi tuyến tính, đứt đoạn và chồng lớp của các ấn tượng, ký ức, liên tưởng và cảm giác trong tầng sâu tâm lý nhân vật trước khi chúng được sắp xếp thành ngôn ngữ logic hoàn chỉnh. Được khởi xướng từ tâm lý học của William James (1842 – 1910) và đạt tới đỉnh cao trong tiểu thuyết _Ulysses_ (James Joyce, 1922) của James Joyce (1882 – 1941) hay _Âm thanh và cuồng nộ_ (William Faulkner, 1929) – _The Sound and the Fury_ – của William Faulkner (1897 – 1962), thủ pháp dòng ý thức đã phá vỡ cấu trúc thời gian biên niên truyền thống, dù nó cũng đặt ra rào cản tiếp nhận rất lớn đối với người đọc phổ thông.\r\n"
+          ]
+        ],
+        [
+          275,
+          1,
+          [
+            "Trong truyện ngắn _Rừng xà nu_ (Nguyễn Trung Thành, 1965) của Nguyễn Trung Thành (1932) hay sử thi _Odyssey_ vào thế kỷ VIII TCN của Homer, kỹ thuật hồi cố giúp tạo nên chiều sâu lịch sử đa tầng, dù nếu lạm dụng hồi cố quá dài sẽ làm nguội lạnh kịch tính ở mạch truyện chính.\r\n"
+          ]
+        ],
+        [
+          431,
+          1,
+          [
+            "– Thi pháp học: Là bộ môn khoa học nghiên cứu hệ thống các nguyên tắc, phương thức và phương tiện nghệ thuật mà qua đó nhà văn tổ chức chất liệu ngôn từ để kiến tạo nên thế giới hình tượng mang quan niệm thẩm mỹ đặc thù về con người và vũ trụ. Khởi nguồn từ công trình _Thi pháp học_ – Περὶ ποιητικῆς, thế kỷ IV TCN – của Aristotle (384 – 322 TCN) và phát triển thành thi pháp học lịch sử của Aleksandr Veselovsky (1838 – 1906) cùng công trình _Thi pháp văn học Nga cổ_ (Dmitry Likhachev, 1967) – _Поэтика древнерусской литературы_ – của Dmitry Likhachev (1906 – 1999), thi pháp học tại Việt Nam đã được Trần Đình Sử năm 1940 hệ thống hóa sâu sắc, giúp giải mã cấu trúc nội tại của [văn học trung đại](https://nhavan.vn/bai-viet/van-hoc-trung-dai) và hiện đại.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "van-hoc-khang-chien.md": {
+      "before": "891d7177c5dfadb8143ca45dbf49ab9a6752605c722d76969da299fe9002cfb7",
+      "state": "qa-required",
+      "summary": "Ghi chú | Văn học kháng chiến và hình tượng người lính",
+      "body_review": {
+        "before": 16003,
+        "after": 16006,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Tây Tiến",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-152544/van-hoc-khang-chien.md"
+      ],
+      "after": "1f9f7154cef12b30222accc578f06c0543cf3899489bf1109e8221a342ded018",
+      "delta": [
+        [
+          376,
+          1,
+          [
+            "Không phải đợi đến sau năm 1975 thơ viết về chiến tranh mới có tiếng nói cá nhân. Nỗi nhớ Hà Nội trong _Tây Tiến_ (Quang Dũng, 1948) của Quang Dũng (1921 – 1988) và tình yêu trong _Bài thơ về hạnh phúc_ của Dương Hương Ly là hai ví dụ. Trong văn xuôi hậu chiến, điều thay đổi dễ nhận ra là thời lượng câu chuyện dành cho những gì người lính trải qua sau ngày trở về.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "van-hoc-van-hoa.md": {
+      "before": "dd64477319d20ad0252376c1b5eaf9d953a17574732f8f2e57f078e36b7f02d9",
+      "state": "qa-required",
+      "summary": "Ghi chú | Bản sắc văn hóa dân tộc trong văn học Việt Nam",
+      "body_review": {
+        "before": 12597,
+        "after": 12597,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Hoài Chân",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-154229/van-hoc-van-hoa.md",
+        "https://vnexpress.net/ai-tung-doc-hang-van-tac-pham-tho-moi-4289681-p4.html",
+        "https://tapchisonghuong.com.vn/tap-chi/c175/n3372/Dam-minh-trong-tho.html"
+      ],
+      "after": "1d003ae21d05751f69fa6514fdfe97711dd48942a9448d6e11b1e96debc6e7d4",
+      "delta": [
+        [
+          445,
+          1,
+          [
+            "Trong bài _Một thời đại trong thi ca_ mở đầu phần khảo luận về Thơ mới của _Thi nhân Việt Nam_ (Hoài Thanh và Hoài Chân, 1942), Hoài Thanh (1909 – 1982) dùng sự đối chiếu giữa chữ _tôi_ và chữ _ta_ để giải thích một chuyển biến trong ý thức cá nhân. Cuốn sách do Hoài Thanh và Hoài Chân (1914 – 2004) biên soạn, xuất bản năm 1942. Cần phân biệt người viết bài khảo luận với hai người cùng đứng tên cuốn sách.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "vi-nghe-thuat.md": {
+      "before": "a29565e087df4f7fdbeb448b8feec7e140b03c40061ca2d5e5349bb5c793622d",
+      "state": "qa-required",
+      "summary": "Ghi chú | Nghệ thuật vị nghệ thuật là gì?",
+      "body_review": {
+        "before": 10169,
+        "after": 10177,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Hoài Chân, Nguyễn Thị Hoàng, Thoạt kỳ thủy, Thi nhân Việt Nam",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-163651/vi-nghe-thuat.md",
+        "https://vnexpress.net/ai-tung-doc-hang-van-tac-pham-tho-moi-4289681-p4.html",
+        "https://tapchisonghuong.com.vn/tap-chi/c175/n3372/Dam-minh-trong-tho.html",
+        "https://vi.wikipedia.org/wiki/Nguyễn_Bình_Phương"
+      ],
+      "after": "9ab5afd472a64f84d3cbcf789f9200bd31e41a49ea8c6c263d4de3e452a5f442",
+      "delta": [
+        [
+          242,
+          1,
+          [
+            "_Thi nhân Việt Nam_ (Hoài Thanh và Hoài Chân, 1942) do Hoài Thanh cùng em trai là Hoài Chân (1914 – 2004) biên soạn. Khi đọc cuốn sách, có thể đặt một bài thơ được tuyển cạnh lời bình để xem người phê bình chú ý đến chữ nào, nhịp nào và từ đó nhận ra nét riêng của nhà thơ ra sao.\r\n"
+          ]
+        ],
+        [
+          326,
+          1,
+          [
+            "Bên cạnh nhóm Sáng Tạo, văn xuôi đô thị miền Nam còn chứng kiến sự xuất hiện của những cây bút mang đậm tính chất thể nghiệm như Dương Nghiễm Mậu (1936 – 2016), Nguyễn Thị Hoàng (1939). Tác phẩm của họ chối bỏ các đại tự sự về dân tộc hay giai cấp, tập trung vào những bi kịch cá nhân, sự tha hóa, bạo lực và tính dục.\r\n"
+          ]
+        ],
+        [
+          374,
+          1,
+          [
+            "Nguyễn Bình Phương (1965) là một trong những đại diện tiêu biểu cho xu hướng này. Các tiểu thuyết của ông như _Thoạt kỳ thủy_ (Nguyễn Bình Phương, 2004?), _Mình và họ_ (Nguyễn Bình Phương, 2014) thường pha trộn giữa yếu tố kỳ ảo, mộng mị và hiện thực tàn nhẫn, phá vỡ mọi ranh giới của không gian và thời gian tuyến tính.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "vi-nhan-sinh.md": {
+      "before": "479f5746524515c7e9d070d434c2e9c9ee62c40fbd519ceeeef261e47bcf298e",
+      "state": "qa-required",
+      "summary": "Ghi chú | Nghệ thuật vị nhân sinh là gì?",
+      "body_review": {
+        "before": 11859,
+        "after": 11858,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Bảo Ninh",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-163651/vi-nhan-sinh.md"
+      ],
+      "after": "b06fa052a631e6aad54452dfd44282b925527652ee861553cc2c7bef16d9f2db",
+      "delta": [
+        [
+          247,
+          1,
+          [
+            "Đội ngũ nhà văn tiên phong của thời kỳ đổi mới như Nguyễn Minh Châu (1930 – 1989) hay Bảo Ninh (1952) đã mạnh dạn gióng lên hồi chuông kêu gọi văn học phải trở lại với thiên chức muôn đời của nó là khám phá con người, con người viết hoa với tất cả sự phức tạp, đa đoan của nó.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "xu-huong-van-hoc.md": {
+      "before": "733780a5a79538520c93f4c70fd87e1c8fda532910e7cf4e3a3bd0df52aa5288",
+      "state": "qa-required",
+      "summary": "Ghi chú | Văn học Việt Nam qua các thời kỳ lịch sử",
+      "body_review": {
+        "before": 10638,
+        "after": 10644,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Hoài Chân, Inrasara, Nguyễn Thị Hoàng, Túy Hồng, Thoạt kỳ thủy, Thi nhân Việt Nam, Tây Tiến, Tố Tâm, Rừng xà nu",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-152544/xu-huong-van-hoc.md",
+        "https://vnexpress.net/ai-tung-doc-hang-van-tac-pham-tho-moi-4289681-p4.html",
+        "https://tapchisonghuong.com.vn/tap-chi/c175/n3372/Dam-minh-trong-tho.html",
+        "https://vi.wikipedia.org/wiki/Túy_Hồng",
+        "https://vi.wikipedia.org/wiki/Nguyễn_Bình_Phương"
+      ],
+      "after": "5db8940687c5cd9761998ed360a65b8d6f59e87827e24dad7ffb1ad07fe3559e",
+      "delta": [
+        [
+          164,
+          1,
+          [
+            "Sự xuất hiện của tiểu thuyết _Tố Tâm_ (Hoàng Ngọc Phách, 1925) của Hoàng Ngọc Phách (1896 – 1973), ở miền Bắc, hàng loạt tiểu thuyết phong tục của Hồ Biểu Chánh (1885 – 1958), ở miền Nam và đặc biệt là hồn thơ _khối tình con_ đầy ngông nghênh của Tản Đà (1889 – 1939) đóng vai trò là chiếc gạch nối lịch sử vĩ đại chuyển giao từ mỹ học trung đại sang mỹ học hiện đại.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Hoài Thanh (1909 – 1982) và em trai là Hoài Chân (1914 – 2004) biên soạn _Thi nhân Việt Nam_ (Hoài Thanh và Hoài Chân, 1942) khi [phong trào Thơ mới](https://nhavan.vn/bai-viet/tho-moi) vẫn đang diễn ra. Trong văn xuôi, nhóm Nhất Linh (1906 – 1963) đã điều hành báo _Phong Hóa_ từ số 14 năm 1932. Đến ngày 2 tháng 3 năm 1934, báo đăng tôn chỉ của Tự Lực văn đoàn trên số 87.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Từ thế hệ nhà văn trưởng thành trước năm 1945 thực hiện cuộc _nhận đường_ tư tưởng như Nguyễn Tuân, Xuân Diệu, Chế Lan Viên (1920 – 1989), Tô Hoài (1920 – 2014) với _Truyện Tây Bắc_ (Tô Hoài, 1953), Nam Cao với _Đôi mắt_ (Nam Cao, 1948) cho đến thế hệ nhà văn mặc áo lính trưởng thành trong khói lửa kháng chiến như Tố Hữu với tập thơ _Việt Bắc_ (Tố Hữu, 1954) và _Gió lộng_ (Tố Hữu, 1961), Nguyễn Đình Thi (1924 – 2003), Chính Hữu (1926 – 2007), Quang Dũng (1921 – 1988) với _Tây Tiến_ (Quang Dũng, 1948), Nguyễn Minh Châu (1930 – 1989) với tiểu thuyết _Dấu chân người lính_ (Nguyễn Minh Châu, 1972) và Nguyễn Thi (1928 – 1968), nhân vật trung tâm của văn học là những con người đại diện cho phẩm chất anh hùng tập thể của dân tộc.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Trong khi đó, tại các đô thị miền Nam từ năm 1954 đến năm 1975, do đặc thù bối cảnh xã hội tiếp xúc mạnh với các trào lưu triết học phương Tây đương đại như chủ nghĩa hiện sinh của Jean Paul Sartre (1905 – 1980) và Albert Camus (1913 – 1960) hay phân tâm học của Sigmund Freud (1856 – 1939), văn học đô thị miền Nam lại phát triển đa dạng với nhiều xu hướng: Từ dòng văn học yêu nước và phong tục bản địa Nam Bộ của Sơn Nam (1926 – 2008) với _Hương rừng Cà Mau_ (Sơn Nam, 1962), Vũ Bằng (1913 – 1984) với _Thương nhớ mười hai_ (Vũ Bằng, 1972), Võ Hồng (1921 – 2013) cho đến dòng văn học hiện sinh khắc khoải về sự phi lý của chiến tranh và thân phận con người của Thanh Tâm Tuyền (1936 – 2006), Bùi Giáng (1926 – 1998) và nhóm các cây bút nữ như Nguyễn Thị Hoàng (1939), Túy Hồng (1938? – 2020).\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Những hình tượng nghệ thuật bất hủ như người lính Tây Tiến hào hoa bi tráng trong thơ Quang Dũng, chị Út Tịch trong _Người mẹ cầm súng_ (Nguyễn Thi, 1965), cụ Mết và Tnú trong _Rừng xà nu_ (Nguyễn Trung Thành, 1965) của Nguyễn Trung Thành (1932) hay những cô gái thanh niên xung phong trong _Mảnh trăng cuối rừng_ (Nguyễn Minh Châu, 1970) đã kết tinh vẻ đẹp lý tưởng cao cả của con người Việt Nam.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Ở mảng văn xuôi tự sự và thơ đương đại, các thủ pháp hậu hiện đại như lắp ghép phân mảnh, giễu nhại, liên văn bản, dòng ý thức và hiện thực huyền ảo được vận dụng nhuần nhuyễn trong tiểu thuyết lịch sử – văn hóa của Nguyễn Xuân Khánh (1933 – 2021) với _Mẫu Thượng Ngàn_ (Nguyễn Xuân Khánh, 2006), Hồ Anh Thái (1960), Nguyễn Việt Hà (1962), Nguyễn Bình Phương (1965) với _Thoạt kỳ thủy_ (Nguyễn Bình Phương, 2004?) hay thơ cách tân của Mai Văn Phấn (1955) và Inrasara (1957).\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "tiep-nhan-van-hoc.md": {
+      "before": "da1047209e45752596b75f6598e8cab8ad44d78a46423f09caacf47b47ba4cb9",
+      "state": "qa-required",
+      "summary": "Ghi chú | Tiếp nhận văn học là gì và các mức độ",
+      "body_review": {
+        "before": 9488,
+        "after": 9474,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Hoài Chân, Vợ nhặt",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-152544/tiep-nhan-van-hoc.md",
+        "https://vnexpress.net/ai-tung-doc-hang-van-tac-pham-tho-moi-4289681-p4.html",
+        "https://tapchisonghuong.com.vn/tap-chi/c175/n3372/Dam-minh-trong-tho.html",
+        "https://vi.wikipedia.org/wiki/Vợ_nhặt"
+      ],
+      "after": "543043b519962feeb7977a22e8e855eb7efbb1884add9bc4fd97060c69eec023",
+      "delta": [
+        [
+          206,
+          1,
+          [
+            "Ở tầng cảm thụ, khi đọc _Vợ nhặt_ (Kim Lân, 1962), bạn có thể thấy thương Tràng và người vợ nhặt. Sang tầng lý giải, hãy thử đọc lại cảnh bà cụ Tứ bưng nồi cháo cám lên. Vì sao Kim Lân (1920 – 2007) để người mẹ gọi món ăn ấy là chè khoán? Từ cách bà cố làm cho các con vui trong bữa cơm đầu tiên có nàng dâu mới, người đọc nhận ra cả cái đói năm 1945 lẫn nỗi lo của người mẹ.\r\n"
+          ]
+        ],
+        [
+          290,
+          1,
+          [
+            "Các nhà nghiên cứu như Hoài Thanh (1909 – 1982), Hoài Chân (1914 – 2004), và sau này là nhiều học giả khác đã chỉ ra rằng _Truyện Kiều_ không chỉ là câu chuyện về tình yêu mà còn là bức tranh phê phán sâu sắc xã hội phong kiến.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "dien-tu-van-hoc-1995.md": {
+      "before": "6f60504c9c9a4758caea3cda9b46e48ad6f0ec0c4645e44789dee5c5d29c11ef",
+      "state": "qa-required",
+      "summary": "Ghi chú | Diễn từ Nobel Văn học 1995 của Seamus Heaney",
+      "body_review": {
+        "before": 11630,
+        "after": 11637,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Beowulf",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-210630/dien-tu-van-hoc-1995.md",
+        "https://en.wikipedia.org/wiki/Beowulf:_A_New_Verse_Translation"
+      ],
+      "after": "34e0d8910373c85889abde5787f57136ddfb191e8596e5273a0fef9b3a70075e",
+      "delta": [
+        [
+          71,
+          1,
+          [
+            "Hơn thế nữa, đóng góp vĩ đại của ông trong lĩnh vực dịch thuật, đặc biệt là bản dịch sử thi _Beowulf_ (Seamus Heaney dịch, 1999) có ấn bản bìa mềm năm 2000, đã chứng minh năng lực phi thường trong việc kết nối một quá khứ ngôn ngữ cổ xưa với hệ thống cảm thức của độc giả đương đại. Bằng cách thổi một luồng sinh khí mới vào thể thơ tự do và không ngừng làm mới các hình thức truyền thống như sonnet, ông đã hoàn thiện kỹ thuật _kết cấu ngôn ngữ_ – linguistic texture – một phương pháp biến từ ngữ thành những thực thể có trọng lượng, âm thanh và xúc giác.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "dien-tu-van-hoc-1999.md": {
+      "before": "68a23714e05841007df83d5013323db4ebc88999c5d709a3f24dfeb15dbb0db8",
+      "state": "qa-required",
+      "summary": "Ghi chú | Diễn từ Nobel Văn học 1999 của Günter Grass",
+      "body_review": {
+        "before": 11739,
+        "after": 11741,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Gösta Berling",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-210630/dien-tu-van-hoc-1999.md"
+      ],
+      "after": "9aed73605dabf90dfcbb80ee7c60fe32c18cba435c3f4910f8498e79e15b9736",
+      "delta": [
+        [
+          173,
+          1,
+          [
+            "Sự rèn luyện sớm như vậy về khả năng tập trung vẫn còn quen thuộc với tôi cho đến hôm nay; nhưng tôi chưa bao giờ đọc một cách say mê đến thế nữa. Những cuốn sách được đặt trong một chiếc tủ nhỏ sau những tấm rèm kính màu xanh. Mẹ tôi là thành viên của một câu lạc bộ sách. Các tiểu thuyết của Fyodor Dostoyevsky (1821 – 1881) và Lev Tolstoy, đứng ở đó, bên cạnh và xen giữa một vài cuốn của Knut Hamsun (1859 – 1952), Wilhelm Raabe (1831 – 1910) và Vicki Baum (1888 – 1960). _Gösta Berling_ (Selma Lagerlöf, 1891) của Selma Lagerlöf (1858 – 1940) cũng trong tầm tay.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "huong-dan-tan-van.md": {
+      "before": "20c8f4e28edb4285b616a237415ca434346261045abb42e11734241e09effa18",
+      "state": "qa-required",
+      "summary": "Ghi chú | Tản văn là gì và cách viết tản văn hay",
+      "body_review": {
+        "before": 8717,
+        "after": 8717,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Peter Elbow",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-152544/huong-dan-tan-van.md",
+        "https://www.umass.edu/english/news/memoriam-peter-elbow",
+        "https://www.funerals.coop/obituaries/peter-elbow"
+      ],
+      "after": "b50a8ae24725ff82c7790e4c33a6c6e6fa44631f30037a4391a15a2893b353d5",
+      "delta": [
+        [
+          199,
+          1,
+          [
+            "Để hóa giải triệt để căn bệnh cầu toàn độc hại ở giai đoạn đầu này, nhà nghiên cứu sư phạm viết lách Peter Elbow (1935 – 2025) trong công trình _Viết không cần thầy_ (Peter Elbow, 1973) – _Writing Without Teachers_ – và nhà văn Dorothea Brande (1893 – 1948) trong cuốn _Trở thành nhà văn_ (Dorothea Brande, 1934) – _Becoming a Writer_ – đã đề xuất kỹ thuật _Freewriting – Viết tự do không kiểm duyệt_ như một phương thuốc giải phóng vô thức sáng tạo hiệu quả nhất.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "ngon-ngu-nghe-thuat.md": {
+      "before": "54bd54e6d3fc17d813608520572b874ea03139b0cc82013f25ce0ae4d9c0b905",
+      "state": "qa-required",
+      "summary": "Ghi chú | Phong cách ngôn ngữ nghệ thuật và ví dụ",
+      "body_review": {
+        "before": 6280,
+        "after": 6294,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Vợ nhặt",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261227-152544/ngon-ngu-nghe-thuat.md",
+        "https://vi.wikipedia.org/wiki/Vợ_nhặt"
+      ],
+      "after": "8a6b5c906f8fde5b7ec2e17dcb410f756c8cace2c4dc4cabdd2f2b337b0052d4",
+      "delta": [
+        [
+          114,
+          1,
+          [
+            "Hãy đọc nhan đề truyện ngắn _Vợ nhặt_ (Kim Lân, 1962). Chỉ với hai tiếng, Kim Lân (1920 – 2007) đã khiến người đọc phải dừng lại ở chữ _nhặt._ Hình ảnh _nhặt vợ_ không chỉ có nghĩa đen là đưa người về nhà mà còn chứa đựng nghĩa bóng về sự bần cùng, khốn khó đến mức con người mất đi cả phẩm giá trong xã hội nửa đói nửa no thời bấy giờ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "giao-thuc-hkdf.md": {
+      "before": "bb40f7859121444f56fdfb216f7309e0ce346f2ecf4bec5ad18a11c74969e87b",
+      "state": "qa-required",
+      "summary": "Ghi chú | HKDF là gì và dẫn xuất khóa như thế nào?",
+      "body_review": {
+        "before": 17167,
+        "after": 17165,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Mihir Bellare, Ran Canetti",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-191109/giao-thuc-hkdf.md"
+      ],
+      "after": "b8a504de97e8f3644b782b203a3dcb5f58e5eaef4793158e5b48a7761f313267",
+      "delta": [
+        [
+          64,
+          1,
+          [
+            "Mã xác thực thông điệp dựa trên hàm băm, một công trình nghiên cứu mật mã học vô cùng nền tảng và mang tính chất định hình tiêu chuẩn an ninh toàn cầu, đã được chính thức giới thiệu và định nghĩa một cách vô cùng chặt chẽ bởi bộ ba nhà khoa học máy tính kiệt xuất bao gồm Mihir Bellare (1962?), Ran Canetti (1962?) cùng với Hugo Krawczyk vào thời điểm năm một ngàn chín trăm chín mươi sáu.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "giao-thuc-pqxdh.md": {
+      "before": "fa571b59b0a09708e6578171329262ab5a717bd4ed3511b29a7a3066d8a62687",
+      "state": "qa-required",
+      "summary": "Ghi chú | PQXDH khác X3DH ở điểm nào?",
+      "body_review": {
+        "before": 11743,
+        "after": 11742,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Lov Grover",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-191109/giao-thuc-pqxdh.md"
+      ],
+      "after": "4350743ca1e684c293946dca5ba0126336a6764d363b5418cd9f2adba3a5ba37",
+      "delta": [
+        [
+          113,
+          1,
+          [
+            "Khi đánh giá dưới lăng kính của điện toán lượng tử, thuật toán tìm kiếm do nhà khoa học Lov Grover (1961) công bố có khả năng đẩy nhanh quá trình tìm kiếm vét cạn trên một không gian khóa đối xứng, làm giảm đi một nửa mức độ bảo mật lý thuyết của bất kỳ thuật toán mã hóa khối nào hiện đang được sử dụng.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "thuat-toan-aead.md": {
+      "before": "fb3c1ee1116d665bf94b9f8ef0097fc9694fa253644deb570cc644bb7a0bb636",
+      "state": "qa-required",
+      "summary": "Ghi chú | AEAD là gì và dữ liệu nào được xác thực?",
+      "body_review": {
+        "before": 17858,
+        "after": 17857,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Serge Vaudenay, Phillip Rogaway, Mihir Bellare",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-191109/thuat-toan-aead.md"
+      ],
+      "after": "d842309affc19b996193bdc4fd866ad37e48ab9745602ef33d66129dd7b6f161",
+      "delta": [
+        [
+          85,
+          1,
+          [
+            "Cuộc tấn công tinh vi này được nhà toán học Serge Vaudenay (1968) chính thức khám phá và công bố vào năm hai ngàn lẻ hai, và sau đó đã được các nhóm tin tặc chứng minh là có khả năng áp dụng phá hoại thực tế trên hàng loạt các giao thức trụ cột của internet, bao gồm cả tiêu chuẩn Bảo mật tầng giao vận phiên bản một chấm không và các nền tảng máy chủ ứng dụng web phổ biến.\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Các nhà mật mã học Phillip Rogaway (1963?) và Mihir Bellare (1962?) đã dày công nghiên cứu và đưa ra những chứng minh toán học thuyết phục rằng hai thuộc tính bảo mật này hoạt động hoàn toàn độc lập với nhau và bổ trợ cho nhau một cách hoàn hảo: Giới kỹ sư hoàn toàn có thể xây dựng một sơ đồ thuật toán đạt chuẩn tính bí mật nhưng lại thất bại thảm hại trong việc bảo vệ tính toàn vẹn, và ngược lại.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "khoang-cach-big-bang.md": {
+      "before": "ac8f89ddbcf4c290e93e850cd29b95ac0708d8325b4b01dc155ad8fa817ea820",
+      "state": "qa-required",
+      "summary": "Ghi chú | Big Bang xảy ra ở đâu trong vũ trụ?",
+      "body_review": {
+        "before": 10951,
+        "after": 10950,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Robert Wilson",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-072713/khoang-cach-big-bang.md",
+        "https://www.nobelprize.org/prizes/physics/1978/wilson/facts/"
+      ],
+      "after": "aa0ee985f813cce45cebd42623d3d1918503e4d7f689116cea34e5288bdd1b80",
+      "delta": [
+        [
+          153,
+          1,
+          [
+            "Bước ngoặt vĩ đại trong lịch sử vũ trụ học đã diễn ra vào năm 1964, khi Arno Penzias (1933 – 2024) và Robert Wilson (1936) tình cờ phát hiện ra sự tồn tại thực tế của nền bức xạ này thông qua các ăng – ten vô tuyến siêu nhạy, và kể từ cột mốc lịch sử đó, khám phá này đã chính thức trở thành một trong những bằng chứng thực nghiệm trực tiếp và mạnh mẽ nhất củng cố cho sự đúng đắn của lý thuyết Vụ nổ lớn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "nhiet-do-vu-tru.md": {
+      "before": "e8321d8bdf5749f1e132f7ab9a3c89967fc14e13ccd20fc7c2d2c621de9ec1b8",
+      "state": "qa-required",
+      "summary": "Ghi chú | Vì sao nhiệt độ vũ trụ giảm dần?",
+      "body_review": {
+        "before": 11121,
+        "after": 11122,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Robert Wilson",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-073225/nhiet-do-vu-tru.md",
+        "https://www.nobelprize.org/prizes/physics/1978/wilson/facts/"
+      ],
+      "after": "e4e84a9837571d72e7ae61e619b9f831fbd214301ea6813fdb7bd1cfeea90405",
+      "delta": [
+        [
+          169,
+          1,
+          [
+            "Mục tiêu tối thượng của họ là tìm kiếm dấu hiệu thực chứng của ánh sáng còn sót lại này – thứ mà ngày nay toàn thế giới biết đến với tên gọi bức xạ phông vi sóng vũ trụ, nhưng ở thời điểm đó, nó được nhóm nghiên cứu gọi bằng một cái tên đầy chất thơ và lãng mạn là _quả cầu lửa nguyên thủy._ Tuy nhiên, một sự trớ trêu của lịch sử khoa học đã xảy ra: Ngay trước khi nhóm của Princeton kịp hoàn thiện và vận hành thiết bị của mình, một phát hiện hoàn toàn ngẫu nhiên của hai nhà nghiên cứu Arno Penzias (1933 – 2024) và Robert Wilson (1936) làm việc tại phòng thí nghiệm Bell đã thay đổi tất cả.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "tam-guong-phan-chieu.md": {
+      "before": "1ec2f58b100b5478510bb99d77be84004ca267e5a2da66355489939359950625",
+      "state": "qa-required",
+      "summary": "Ghi chú | Người ngoài hành tinh trong văn học",
+      "body_review": {
+        "before": 8048,
+        "after": 8047,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Bill Clinton",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-062609/tam-guong-phan-chieu.md"
+      ],
+      "after": "c2a97c681106540e2d9f390f3c3212930c69c2c5877c67bef63a57e5659fc34e",
+      "delta": [
+        [
+          118,
+          1,
+          [
+            "Một trong những sự kiện mang tính bước ngoặt cho thấy mức độ quan tâm ở cấp độ cao nhất đối với vấn đề này diễn ra vào năm 1996, khi Tổng thống Hoa Kỳ Bill Clinton (1946) đã đích thân đứng ra có một bài phát biểu mang tầm vóc lịch sử về khả năng giới khoa học vừa phát hiện ra mầm mống của sự sống nguyên thủy trên bề mặt sao Hỏa.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "thuyet-tuong-doi-rong.md": {
+      "before": "282c140d3cc64a3ef148833f59fc80cd2395db62d23ec44a7af0006b46f5ae41",
+      "state": "qa-required",
+      "summary": "Ghi chú | Thuyết tương đối rộng là gì?",
+      "body_review": {
+        "before": 16872,
+        "after": 16873,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Robert Wilson",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-072713/thuyet-tuong-doi-rong.md",
+        "https://www.nobelprize.org/prizes/physics/1978/wilson/facts/"
+      ],
+      "after": "02ff66b106081edb99903db7f2e6b560486ac690fcc73b0a0eb31ffc4eacf5e2",
+      "delta": [
+        [
+          466,
+          1,
+          [
+            "Lemaître thậm chí còn đề xuất ý tưởng về _nguyên tử nguyên thủy_ – tiền thân của lý thuyết Big Bang. Những mô hình này sau đó được phát triển bởi George Gamow, Ralph Alpher và những người khác, dẫn đến dự đoán về bức xạ nền vi sóng vũ trụ – CMB – dư âm của Big Bang. Sự phát hiện CMB vào năm 1965 bởi Arno Penzias (1933 – 2024) và Robert Wilson (1936) đã cung cấp bằng chứng quyết định cho mô hình Big Bang.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "can-phong-trung-hoa.md": {
+      "before": "6da19836f8f6c969a6760cc0bfebf761ceff550ee09f8ea4c57ea476cfef2100",
+      "state": "qa-required",
+      "summary": "Ghi chú | Căn phòng Trung Hoa và khả năng hiểu của AI",
+      "body_review": {
+        "before": 8227,
+        "after": 8223,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Ned Block, Stevan Harnad, Lawrence Barsalou, Neil Cohn, Anil Seth, Tomas Mikolov, Emily Bender, Antonio Damasio, Tomáš Mikolov",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-063915/can-phong-trung-hoa.md",
+        "https://www.fchampalimaud.org/news/champalimaud-foundation-mourns-death-antonio-damasio-trustee-and-friend"
+      ],
+      "after": "643a5a370c7c5ab092805534a20d46faccb5b9e229f4b15b4ba96363c9f54dac",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Bài viết đặt lập luận của Searle và _bài toán neo ký hiệu_ – symbol grounding problem – do Stevan Harnad (1945) nêu năm 1990 cạnh hai thành phần cốt lõi của kiến trúc hiện đại là vector nhúng – embedding – và cơ chế tự chú ý – self–attention. Luận điểm trung tâm gồm 3 ý:\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Một bản truyện tranh về thí nghiệm này, do Daniel Dennett (1942 – 2024) đặt hàng và Neil Cohn (1980) vẽ, diễn đạt xung đột ấy rất cô đọng. Theo mô tả trong tài liệu gốc của bài viết, khung tranh ở giữa cho thấy chữ Hán đối với người trong phòng chỉ là những nét nguệch ngoạc. Khung cuối đảo ngược tình thế bằng câu hỏi: _Điều gì khiến cô nghĩ rằng tôi hiểu tiếng Anh?_ Câu hỏi chạm đúng vào vấn đề tâm trí của người khác. Chúng ta không quan sát trực tiếp được sự hiểu trong đầu bất kỳ ai; ta suy ra nó từ lời nói, hành động và sự tương đồng giữa họ với mình. Nếu hành vi là bằng chứng đủ cho con người, vì sao nó không đủ cho máy? Searle có thể đáp rằng với con người, ta còn biết họ sở hữu bộ não có những năng lực nhân quả sinh ra ý thức. Người theo thuyết chức năng – functionalism – lại cho rằng điều quyết định là tổ chức chức năng, không phải chất liệu carbon hay silicon. Câu hỏi trong tranh vì thế không giải quyết tranh luận, nhưng buộc mỗi bên phải nói rõ tiêu chuẩn của mình.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Một điểm dễ nhầm cần được đính chính: Quyển sổ của Searle không nhất thiết là một bảng tra cứu tĩnh, mỗi câu hỏi ứng với một câu trả lời soạn sẵn. Nó đại diện cho một chương trình bất kỳ, có thể có nhiều bước, có ghi nhớ trung gian và phức tạp tùy ý. Lập luận về bảng tra cứu khổng lồ gắn rõ hơn với Ned Block (1942), người năm 1981 tưởng tượng một máy chứa sẵn mọi cuộc đối thoại hợp lý để chứng minh rằng hành vi giống người chưa đủ bảo đảm trí tuệ. Phân biệt này rất quan trọng. Nếu cho rằng Searle chỉ công kích bảng tra cứu, ta sẽ dễ kết luận rằng mạng neuron đã vượt qua ông chỉ vì nó không tra bảng. Thực ra Searle chủ ý làm cho lập luận áp dụng được với mọi chương trình, dù đơn giản hay tinh vi. Điều mô hình hiện đại thay đổi là _trực giác_ của người quan sát: Khó hình dung một thứ biết suy luận, tự sửa lỗi và nắm ẩn dụ lại chỉ là việc lật trang sổ. Thay đổi trực giác là đáng kể, nhưng chưa phải bác bỏ tiền đề. Muốn bác bỏ, cần chỉ ra cơ chế nào khiến một quá trình tính toán có nội dung, chứ không chỉ cho thấy quá trình ấy phức tạp đến mức nào.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Phép tính này được phổ biến qua các nghiên cứu năm 2013 của Tomáš Mikolov (1982) và cộng sự về vector từ tĩnh, ra đời trước các mô hình ngôn ngữ lớn hiện nay. Nó gợi ý rằng một số quan hệ như giới tính hay vai trò có thể tương ứng gần đúng với các hướng trong không gian. Tuy vậy, đây không phải định luật. Cách đánh giá thông thường loại chính các từ đầu vào khỏi danh sách đáp án, và nhiều quan hệ khác không tuân theo phép cộng trừ gọn gàng như thế; Tal Linzen đã chỉ ra giới hạn này năm 2016. Ví dụ cũng cho thấy một hệ quả xã hội: Nếu văn bản huấn luyện thường gắn một nghề với một giới, hình học có thể ghi lại cả định kiến đó. Bản đồ quan hệ do vậy không phải bản sao trung lập của thế giới, mà là dấu vết thống kê của cách một tập hợp người viết đã nói về thế giới. Người làm nội dung, giáo viên và người học đều chịu tác động: Câu trả lời trôi chảy có thể mang theo giả định chưa được kiểm tra. Nếu dữ liệu khác đi, chẳng hạn chủ yếu gồm văn bản tiếng Việt thuộc nhiều vùng miền, bản đồ khái niệm cũng có thể khác đi.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Sự bất đồng này không chỉ mang tính lý thuyết. Năm 2023, Patrick Butlin, Robert Long và nhiều nhà nghiên cứu khác đã đề xuất đánh giá khả năng có ý thức của hệ thống nhân tạo dựa trên các dấu hiệu rút ra từ những lý thuyết khoa học về ý thức, chẳng hạn xử lý hồi quy, không gian làm việc toàn cục hay khả năng tự giám sát. Họ kết luận rằng các hệ thống được khảo sát khi đó chưa phải ứng viên mạnh, đồng thời không thấy rào cản kỹ thuật hiển nhiên đối với việc xây dựng hệ thống đáp ứng nhiều dấu hiệu hơn. Kết luận ấy đi kèm giả định làm việc rằng tính toán phù hợp có thể đủ cho ý thức, tức là đúng điều Searle bác bỏ. Những người nhấn mạnh nền tảng sinh học, như Anil Seth (1972) hay Antonio Damasio (1944 – 2026), chú ý đến vai trò của cơ thể sống, sự điều hòa nội môi và cảm xúc. Nếu quan điểm chức năng đúng, câu hỏi về máy có ý thức trở thành câu hỏi về kiến trúc cần đạt. Nếu quan điểm sinh học đúng, mở rộng quy mô tính toán sẽ không thay đổi bản chất vấn đề. Chưa có thí nghiệm nào được chấp nhận rộng rãi để phân xử dứt khoát, nên thái độ hợp lý là công bố rõ giả định, thay vì xem trực giác của riêng mình như dữ kiện.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Ở phía hoài nghi, Emily Bender (1973) và Alexander Koller lập luận trong bài báo năm 2020 rằng một hệ thống chỉ được huấn luyện trên hình thức ngôn ngữ không có con đường để học nghĩa, hiểu theo quan hệ giữa biểu đạt và ý định giao tiếp. Họ kể về một con bạch tuộc nghe lén đường dây liên lạc giữa hai người trên hai hòn đảo, học cách đáp lại rất khéo, nhưng bất lực khi một người bị gấu tấn công và cần lời chỉ dẫn gắn với đồ vật thật. Năm 2021, Bender cùng Timnit Gebru và đồng tác giả dùng hình ảnh _con vẹt ngẫu nhiên_ để cảnh báo về việc gán ý nghĩa và chủ đích cho văn bản do mô hình tạo ra, đồng thời nêu chi phí môi trường và định kiến trong dữ liệu. Ở phía ngược lại, Steven Piantadosi và Felix Hill năm 2022 cho rằng nghĩa có thể đến từ vai trò khái niệm – conceptual role, tức mạng quan hệ giữa các trạng thái bên trong, không nhất thiết bắt đầu từ tham chiếu. Ba lập trường bất đồng trước hết vì định nghĩa _nghĩa_ khác nhau. Nếu nghĩa là vai trò suy luận, mô hình có thể đã có một phần đáng kể. Nếu nghĩa đòi hỏi tham chiếu và ý định, cần thêm những điều kiện khác. Vì thế, tranh cãi không thể giải quyết chỉ bằng việc đưa thêm ví dụ trả lời đúng hay sai.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Con người không kiểm chứng trực tiếp bằng giác quan mọi khái niệm mình dùng. _Lạm phát,_ _cấu trúc tô–pô,_ _lý thuyết trò chơi_ hay _công lý_ được học phần lớn qua định nghĩa, ví dụ, lập luận và vị trí của chúng trong mạng khái niệm. Một người khiếm thị bẩm sinh vẫn có thể dùng từ chỉ màu một cách tinh tế trong nhiều ngữ cảnh, dù trải nghiệm của họ khác người sáng mắt. Điều này cho thấy ngôn ngữ là con đường mạnh mẽ để mở rộng tri thức, và yêu cầu _mọi từ phải được chạm, nhìn trực tiếp_ là quá mức. Lawrence Barsalou (1951) và nhiều nhà nghiên cứu nhận thức nhập thân – embodied cognition – vẫn cho rằng khái niệm, kể cả khái niệm trừu tượng, liên hệ với việc tái hiện các trạng thái cảm giác, hành động và nội cảm; các thuyết khác nhấn mạnh biểu trưng trừu tượng hơn. Khoa học nhận thức chưa thống nhất tỷ lệ đóng góp của từng nguồn. Tài liệu gốc nhận định mạng khái niệm của con người cuối cùng vẫn chạm đáy vào thân thể, ký ức tự sự và đời sống hữu hạn. Đó là một giả thuyết hợp lý để phân biệt con người với mô hình văn bản, nhưng chưa phải phép chứng minh rằng mọi hình thức hiểu đều cần đúng những điều kiện sinh học ấy.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "phep-tinh-nhan-tao.md": {
+      "before": "d7259351d82e5f255018356de275b0216e6a690a02c220ac4bed4c1aa6728501",
+      "state": "qa-required",
+      "summary": "Ghi chú | Não người và Transformer xử lý tin ra sao?",
+      "body_review": {
+        "before": 11414,
+        "after": 11412,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Andy Clark, Anil Seth, Antonio Damasio",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-063915/phep-tinh-nhan-tao.md",
+        "https://www.fchampalimaud.org/news/champalimaud-foundation-mourns-death-antonio-damasio-trustee-and-friend"
+      ],
+      "after": "b33888646a098db07feb1944d19154b6ff9946dc191020d699717051ffc5373e",
+      "delta": [
+        [
+          62,
+          1,
+          [
+            "Cơ thể khôn ngoan hơn một chiếc máy điều nhiệt ở chỗ nó không chỉ chờ sai lệch xảy ra. Peter Sterling và Joseph Eyer năm 1988 dùng khái niệm _allostasis_ – điều biến đón đầu – để mô tả việc đạt ổn định thông qua thay đổi: Hệ thống dự báo nhu cầu và điều chỉnh trước. Nhìn hay ngửi thấy thức ăn có thể làm insulin bắt đầu tiết ra trước khi glucose vào máu. Đứng dậy kéo theo điều chỉnh huyết áp gần như tức thời. Vận động viên tăng nhịp tim trước tiếng còi xuất phát. Dự báo đòi hỏi một dạng mô hình về điều sắp đến, được hình thành từ kinh nghiệm. Antonio Damasio (1944 – 2026) còn lập luận rằng tín hiệu từ cơ thể tham gia vào việc ra quyết định: Những _dấu ấn cơ thể_ gắn với hậu quả trong quá khứ giúp thu hẹp các phương án trước khi lý trí cân nhắc chi tiết. Giả thuyết này có ảnh hưởng lớn, dù bằng chứng thực nghiệm từ một số nhiệm vụ cờ bạc mô phỏng đã bị chất vấn về cách diễn giải. Điểm có thể rút ra một cách thận trọng là _interoception_ – cảm thụ nội tạng – không đứng ngoài tư duy. Mệt mỏi làm con người chọn khác đi. Lo âu làm chú ý thu hẹp. Cơn đau chiếm quyền ưu tiên. Những thay đổi ấy không phải nhiễu đơn thuần mà là cách tình trạng của thân thể đặt trọng số cho việc xử lý thông tin.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Dòng hoạt động ấy còn chạy theo nhiều chiều. Trong vỏ não, đường truyền từ vùng cảm giác lên vùng bậc cao thường đi kèm vô số đường phản hồi theo hướng ngược lại. Victor Lamme và Pieter Roelfsema năm 2000 phân biệt đợt quét truyền tiến nhanh trong khoảng hơn một phần mười giây đầu với quá trình xử lý hồi quy tiếp theo. Đợt đầu đủ cho một số phân loại nhanh. Quá trình sau hỗ trợ tách hình khỏi nền, giải quyết mơ hồ và được nhiều nhà nghiên cứu liên hệ với nhận biết có ý thức. Rajesh Rao và Dana Ballard năm 1999 đề xuất mô hình _predictive coding_ – mã hóa dự đoán: Vùng cao gửi dự đoán xuống, vùng thấp gửi phần sai lệch lên. Andy Clark (1957) sau đó phát triển cách nhìn xem não như một cỗ máy dự đoán.\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "Humberto Maturana (1928 – 2021) và Francisco Varela (1946 – 2001) dùng khái niệm _autopoiesis_ – tự kiến tạo – để mô tả hệ thống liên tục sản sinh các thành phần và ranh giới của chính mình. Một tế bào không chỉ xử lý tín hiệu. Nó tạo ra màng, sửa chữa protein, thay thế vật chất và nhờ đó tiếp tục là tế bào. Evan Thompson (1962) năm 2007 phát triển luận điểm về tính liên tục giữa sự sống và tâm trí: Những dạng tổ chức làm nên sự sống cũng là nền tảng của tâm trí. Theo cách nhìn này, điều neo phép tính sinh học vào giá trị là việc hệ thống có cái để mất, chính là sự tồn tại của nó. Một trạng thái là tốt hay xấu _đối với_ sinh vật, không chỉ trong mắt người quan sát. Anil Seth (1972) lập luận theo _biological naturalism_ – chủ nghĩa tự nhiên sinh học – rằng ý thức phụ thuộc vào bản chất sinh vật sống của chúng ta, và cho rằng ý thức nhân tạo thực sự khó xảy ra trên quỹ đạo hiện tại, nhưng khả dĩ hơn khi trí tuệ nhân tạo giống não hoặc giống sự sống hơn. Lập trường này không đồng nghĩa với việc khẳng định máy vĩnh viễn không thể có ý thức. Nó đặt điều kiện ở một chỗ khác với quy mô hay độ khéo léo ngôn ngữ. Sức mạnh của nó là giải thích được vì sao trí tuệ và trải nghiệm có thể tách rời. Điểm yếu là chưa chỉ ra một cách được đồng thuận đặc tính nào của sự sống là điều kiện cần, và vì sao một cơ chế không sống không thể thực hiện đặc tính ấy.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "chan-troi-ca-nhan.md": {
+      "before": "51ae5676a303ba0987617f22f922eb1cdc652bc440a4ec41d5227c903157ae51",
+      "state": "qa-required",
+      "summary": "Ghi chú | Chân trời cá nhân giới hạn ta thế nào?",
+      "body_review": {
+        "before": 16487,
+        "after": 16490,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Jürgen Habermas, Chiến tranh và hòa bình",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-074141/chan-troi-ca-nhan.md",
+        "https://www.britannica.com/biography/Jurgen-Habermas"
+      ],
+      "after": "e157996ae5fa20d5a681de8ca4393145946e777bce7212b14de792d5646229eb",
+      "delta": [
+        [
+          360,
+          1,
+          [
+            "Một học giả Việt Nam đọc _Chiến tranh và hòa bình_ (Lev Tolstoy, 1869) – _Voyna i mir_ – của Lev Tolstoy (1828 – 1910) không đọc cùng một văn bản với học giả người Nga thế kỷ XIX – không phải vì bản dịch thiếu trung thực, mà vì người đọc là một chân trời lịch sử khác, và sự hiểu biết nảy sinh trong cuộc gặp gỡ giữa hai chân trời đó sẽ cho ra những ý nghĩa không trùng khớp hoàn toàn nhưng không kém xác thực. Nhận thức này không dẫn đến chủ nghĩa tương đối tuyệt đối – không phải mọi cách đọc đều ngang bằng nhau. Nhưng nó đặt ra đòi hỏi về sự khiêm tốn: Mọi sự hiểu biết đều là sự hiểu biết từ một vị trí lịch sử cụ thể.\r\n"
+          ]
+        ],
+        [
+          362,
+          1,
+          [
+            "Jürgen Habermas (1929 – 2026) đã phê phán Gadamer tại chính điểm này: Triết học thông diễn học, theo Habermas, quá trân trọng truyền thống và thiếu công cụ phê phán để nhận ra khi nào những _định kiến_ trong truyền thống thực ra là những hình thức quyền lực và thống trị được hợp thức hóa. Paul Ricoeur (1913 – 2005) đề xuất con đường hòa giải qua khái niệm _xa cách có hiệu quả_ – distanciation productive: Không xóa bỏ khoảng cách giữa chủ thể và đối tượng như xu hướng của Gadamer, cũng không duy trì sự phê phán hoàn toàn từ bên ngoài như Habermas đòi hỏi, mà sử dụng khoảng cách đó như một công cụ phê phán có nội lực – nhìn truyền thống từ bên trong nhưng không bị hòa tan vào nó.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "kiet-tac-nhat-ban.md": {
+      "before": "8a9b7b5c9b4f870e1b98683820d56ed9d8de5e52e5d52790361de39916e5c155",
+      "state": "qa-required",
+      "summary": "Ghi chú | 6 văn bản gợi mở triết học Nhật Bản",
+      "body_review": {
+        "before": 8734,
+        "after": 8736,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Lá ẩn trong bóng cây",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-062010/kiet-tac-nhat-ban.md"
+      ],
+      "after": "7ab55c96a46c2bc23fd894a7b7a9071058a8381217d47ded5c4c33a67eab6684",
+      "delta": [
+        [
+          175,
+          1,
+          [
+            "Xuyên suốt thời kỳ hòa bình kéo dài dưới thời đại Tokugawa, 1603 – 1868, tầng lớp võ sĩ mất đi vai trò chiến đấu thực tế và dần chuyển đổi thành tầng lớp quan liêu hành chính. Chính trong bối cảnh nhàn rỗi này, nhu cầu tìm kiếm một ý nghĩa tồn tại mới đã thúc đẩy sự ra đời của nhiều văn bản triết lý quan trọng, tiêu biểu như tác phẩm _Sách năm khoanh_ (Miyamoto Musashi, 1645) – _Gorin no Sho_ – của kiếm khách huyền thoại Miyamoto Musashi (1584 – 1645) và cuốn cẩm nang _Lá ẩn trong bóng cây_ (Yamamoto Tsunetomo, 1716) – _Hagakure_ – của Yamamoto Tsunetomo (1659 – 1719).\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "nguy-bien-y-thuc.md": {
+      "before": "faf5c4b7f488113d72c963f7038e1f5d50b9270b2cba8d6a417b4733e030398d",
+      "state": "qa-required",
+      "summary": "Ghi chú | Nhà hát Descartes và người xem trong đầu",
+      "body_review": {
+        "before": 22963,
+        "after": 22967,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Antonio Damasio, Eleanor Rosch, Jeff Greenberg, Sheldon Solomon, Tom Pyszczynski",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-074141/nguy-bien-y-thuc.md",
+        "https://www.fchampalimaud.org/news/champalimaud-foundation-mourns-death-antonio-damasio-trustee-and-friend"
+      ],
+      "after": "e05a62c8a6fc2b0a6d62732bec2e4d0ad98ccfe54d00a0da21cd9cfbd31ab94f",
+      "delta": [
+        [
+          202,
+          1,
+          [
+            "Lợi thế thứ ba – được _lý thuyết quản lý nỗi kinh hoàng_ – Terror Management Theory – của Jeff Greenberg (1954?), Sheldon Solomon (1954?) và Tom Pyszczynski (1954) khai thác từ thập niên 1980 – là quản lý nhận thức về sự chết.\r\n"
+          ]
+        ],
+        [
+          394,
+          1,
+          [
+            "Nhà thần kinh học Antonio Damasio (1944 – 2026) trong tác phẩm _Cảm giác của những gì xảy ra_ (Antonio Damasio, 1999) – _The Feeling of What Happens_ – và _Tự ngã đến với tâm trí_ (Antonio Damasio, 2010) – _Self Comes to Mind,_ phân biệt giữa _cốt lõi tự ngã_ – core self – và _tự ngã tự truyện_ – autobiographical self.\r\n"
+          ]
+        ],
+        [
+          404,
+          1,
+          [
+            "Nhà thần kinh học Francisco Varela (1946 – 2001), triết gia Evan Thompson (1962) và nhà tâm lý học Eleanor Rosch (1938), trong tác phẩm _Tâm trí hiện thân_ (Francisco Varela và cộng sự, 1991) – _The Embodied Mind,_ đã nỗ lực xây dựng một cầu nối có hệ thống và nghiêm túc giữa khoa học nhận thức phương Tây và triết học Phật giáo – vốn có nhiều điểm chung với Advaita Vedanta về bản ngã. Họ đề xuất mô hình _nhận thức hiện thân và nhúng_ – Embodied and Embedded Cognition: Tâm trí không nằm trong đầu như một bộ xử lý thông tin cô lập đứng tách biệt khỏi thế giới và quan sát nó từ xa.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "tam-de-munchhausen.md": {
+      "before": "a85feec68aba61161493139c619a126c29c87f21a12f1556850ff269fbf54ec2",
+      "state": "qa-required",
+      "summary": "Ghi chú | Tam đề Münchhausen và giới hạn của chứng minh",
+      "body_review": {
+        "before": 17750,
+        "after": 17750,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Erik Conway, Jeff Greenberg, Sheldon Solomon, Tom Pyszczynski",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-070519/tam-de-munchhausen.md"
+      ],
+      "after": "353cfb0b6834807c6115a856100e20de339827494c25978e6a12234fad0568a6",
+      "delta": [
+        [
+          213,
+          1,
+          [
+            "Để hiểu lý do sâu xa nhất vì sao não bộ cần tiên đề giáo điều, cần đặt câu hỏi không chỉ ở cấp độ nhận thức mà ở cấp độ hiện sinh: Điều gì xảy ra khi một con người không chỉ đối mặt với bất định tri thức mà với ý nghĩa của sự tồn tại của chính mình? _Lý thuyết quản lý khủng hoảng_ – Terror Management Theory, được phát triển từ những năm 1980 bởi Jeff Greenberg (1954?), Sheldon Solomon (1954?) và Tom Pyszczynski (1954), dựa trên công trình của nhà nhân học Ernest Becker (1924 – 1974) trong _Sự phủ nhận cái chết_ (Ernest Becker, 1973) – _The Denial of Death,_ đề xuất rằng nhận thức về cái chết và sự vô nghĩa là động lực ngầm đằng sau nhiều hệ thống niềm tin, thể chế văn hóa, và hành vi xã hội của loài người hơn là người ta thường nhận ra.\r\n"
+          ]
+        ],
+        [
+          413,
+          1,
+          [
+            "Nhà lịch sử khoa học Naomi Oreskes và Erik Conway (1965), đã ghi lại chi tiết trong _Thương nhân của sự nghi ngờ_ (Naomi Oreskes và Erik Conway, 2010) – _Merchants of Doubt_ – cách một số tổ chức tài trợ bởi ngành công nghiệp nhiên liệu hóa thạch đã cố tình sản xuất và khuếch đại bất định nhận thức trong không gian công cộng – không phải bằng bằng chứng khoa học có chất lượng mà bằng việc tạo ra ảo giác tranh luận ngang ngửa nơi không có.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "utopianism-moi.md": {
+      "before": "021d390d27c402b24f01f0a83fda8893ad4f203d74071218a191cb1e894f294f",
+      "state": "qa-required",
+      "summary": "Ghi chú | 3 nguyên tắc của chủ nghĩa không tưởng mới",
+      "body_review": {
+        "before": 6642,
+        "after": 6642,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Russell Jacoby, Dario Amodei",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261228-063915/utopianism-moi.md"
+      ],
+      "after": "c945419542a8e50930ca441619418149ef185cf2f714b1671bbcfa6dc5b4619f",
+      "delta": [
+        [
+          47,
+          1,
+          [
+            "Thế nhưng ngày nay, như nhà sử học Russell Jacoby (1945), nhận xét, _hầu hết giới quan sát đều đánh giá những người theo chủ nghĩa không tưởng hoặc những người có cảm tình với họ, ở mức nhẹ nhất là những kẻ mơ mộng liều lĩnh, và ở mức tệ nhất là những kẻ toàn trị khát máu._ Để lý giải sự đảo chiều này, nhiều người chỉ ra vai trò của chủ nghĩa không tưởng trong chuỗi thảm kịch tàn khốc của thế kỷ XX. 40 năm sau khi chấp bút viết _The Story of Utopias,_ chính Mumford cũng phải bàng hoàng trước sự ngây thơ của bản thân: _Khi ấy tôi vẫn đang sống trong tinh thần hy vọng của một thời đại trước đó,_ ông viết.\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "– Như Laukkonen cùng các cộng sự gần đây đã lưu ý: _Các nghiên cứu về căn chỉnh – alignment – hiện nay bị chi phối bởi những mối lo ngại về an toàn và ngăn chặn tác hại… Chúng tôi lập luận rằng để sự căn chỉnh thực chất xuất hiện, chúng ta cần phải tập trung đồng thời vào việc điều hướng các hệ thống tiến tới những điểm hút tích cực – positive attractors – gắn liền với sự hưng thịnh của con người_ – Laukkonen et al. 2026, trang 1, 27; và Dario Amodei (1983): _Việc có một tầm nhìn thực sự truyền cảm hứng về tương lai mang ý nghĩa sống còn, chứ không chỉ dừng lại ở một kế hoạch chữa cháy_ – Amodei, 2024.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "an-chay-an-lanh.md": {
+      "before": "9e32fe2ce628f50cfc2e248f29a32a15b777939c5e17979f8c7a7e80682bfea2",
+      "state": "qa-required",
+      "summary": "Ghi chú | Ăn chay hay ăn mặn nhìn từ việc sát sinh",
+      "body_review": {
+        "before": 8238,
+        "after": 8238,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Peter Singer",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-054442/an-chay-an-lanh.md"
+      ],
+      "after": "18c05350bb9bbbce037257e0501545630ae32205e9f0c836d619632e190515b5",
+      "delta": [
+        [
+          57,
+          1,
+          [
+            "Chính năng lực chịu đựng nỗi đau khổ một cách có ý thức này đã đặt sinh vật hữu tình vào một vị thế đạo đức đặc biệt. Các nhà tư tưởng luân lý học, tiêu biểu như triết gia hiện đại Peter Singer (1946), đã nhấn mạnh rằng khả năng chịu đựng đau khổ là tiêu chí duy nhất và hợp lý nhất để quyết định liệu một sinh thể có xứng đáng được hưởng sự quan tâm về mặt đạo đức hay không.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "cuoc-song-sau-cai-chet.md": {
+      "before": "bb38779f4e2dcd4630a48dfa0ee75185cdf43b5bf844031a64034ef594cbd851",
+      "state": "qa-required",
+      "summary": "Ghi chú | Có cuộc sống sau khi chết không?",
+      "body_review": {
+        "before": 8348,
+        "after": 8348,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Bill Nye, Michael Shermer, Rob Bell",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-054955/cuoc-song-sau-cai-chet.md"
+      ],
+      "after": "b83e78223f65f79c5b51d99b2e6f6fdb6b72c2f5ec13d80ede8349210480bc68",
+      "delta": [
+        [
+          68,
+          1,
+          [
+            "Đối với các nhà khoa học và các nhà truyền thông giáo dục như Bill Nye (1955), Michael Shermer (1954) và Rob Bell (1970), việc không biết chắc chắn điều gì sẽ xảy ra sau khi nhắm mắt xuôi tay, và việc dũng cảm đối diện với khả năng rằng có thể chỉ là một khoảng không vô tận không có gì cả, lại khiến chúng ta quay trở lại với hiện tại bằng một nguồn năng lượng sống động và một sự khẩn trương chưa từng có.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "hoa-hop-ton-giao.md": {
+      "before": "0464a4dea2378cac96793f7d3519da6a5afd1c21c014926a67c77eb6082be4cd",
+      "state": "qa-required",
+      "summary": "Ghi chú | Khoa học và tôn giáo có thể hòa hợp không?",
+      "body_review": {
+        "before": 8133,
+        "after": 8134,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Frans de Waal",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-055514/hoa-hop-ton-giao.md"
+      ],
+      "after": "66c65a8417da4a4ccb4a3da62977ebca6803b69b0787ceacc1d3250b3f857d30",
+      "delta": [
+        [
+          102,
+          1,
+          [
+            "Nhà đạo đức học và linh trưởng học lỗi lạc Frans de Waal (1948 – 2024) tin rằng tôn giáo chỉ đơn thuần khai thác đặc điểm bẩm sinh của chúng ta đối với sự đồng cảm, một năng lực thần kinh đã được định hình qua hàng chục triệu năm tiến hóa của các loài động vật có vú sinh sống theo bầy đàn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "kiet-tac-the-ky-xxi.md": {
+      "before": "9ecfcf130dabea7aa7567edcbd60fc75b37cd8ce34a78d96c0527a1442de2532",
+      "state": "qa-required",
+      "summary": "Ghi chú | 5 cuốn sách triết học thế kỷ XXI nên đọc",
+      "body_review": {
+        "before": 13220,
+        "after": 13220,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Jiang Qing",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-055912/kiet-tac-the-ky-xxi.md"
+      ],
+      "after": "e3099957b71e4d31a8ae730743492bdb40edbe75c9150b43ccfa6afed06d2f2b",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Trong 5 cuốn sách dưới đây, mỗi tác giả đề nghị người đọc thử lại một phán đoán quen thuộc. Singer hỏi ta mắc nợ người xa lạ điều gì. Sen và Nussbaum hỏi phải nhìn vào đâu để biết một xã hội có công bằng. Žižek đọc lại Hegel, còn Jiang Qing (1953) tìm cơ sở cho quyền lực chính trị trong truyền thống Nho gia.\r\n"
+          ]
+        ],
+        [
+          343,
+          1,
+          [
+            "Nổi bật nhất trong trào lưu này là sự xuất hiện của Jiang Qing, một học giả Khổng giáo người Trung Quốc vô cùng uyên bác, người hiện đang làm việc tại Học viện Dương Minh – Yangming Academy – một cơ sở học thuật do chính ông đích thân sáng lập nhằm mục đích phục hưng các giá trị văn hóa truyền thống.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "thuc-hanh-an-chay.md": {
+      "before": "a60c8b03af723e156bbff24d5fd87a4d35fcedd3c5a8636f656a01cb7908987b",
+      "state": "qa-required",
+      "summary": "Ghi chú | Ăn chay có giúp giảm tác động môi trường?",
+      "body_review": {
+        "before": 9063,
+        "after": 9063,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Peter Singer",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-060641/thuc-hanh-an-chay.md"
+      ],
+      "after": "0d23427556f5a34ae80d92745b0f28d10bf7092e2d66a88cc6f1fe943bc75e68",
+      "delta": [
+        [
+          249,
+          1,
+          [
+            "Việc thừa nhận năng lực tri giác và khả năng cảm nhận sự đau khổ của động vật đã buộc triết học đạo đức phải tiến hành mở rộng ranh giới của vòng tròn đồng cảm. Nhà triết học theo trường phái vị lợi Peter Singer (1946) đã kiến tạo nên một nền tảng lập luận sắc bén cho phong trào giải phóng động vật thông qua khái niệm chủ nghĩa phân biệt giống loài.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "to-mo-xuat-chung.md": {
+      "before": "ce0fc6ba0d88c0168be41f10efb5bbcc30c801b86003c6ee6c222db40bf0bf07",
+      "state": "qa-required",
+      "summary": "Ghi chú | Trí tò mò giúp ta học từ thất bại thế nào?",
+      "body_review": {
+        "before": 10043,
+        "after": 10043,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Colin Camerer, George Loewenstein, Amy Edmondson",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-060641/to-mo-xuat-chung.md"
+      ],
+      "after": "2c497b67aeec99608c29e61522f94078bba7d420529993081bac2f8d7dc36359",
+      "delta": [
+        [
+          42,
+          1,
+          [
+            "Năm 2009, nhà nghiên cứu Min Jeong Kang và nhà kinh tế học hành vi Colin Camerer (1959) cùng các cộng sự đã tiến hành một công trình nghiên cứu mang tính bước ngoặt nhằm định lượng hóa và bản đồ hóa sự tò mò của con người. Thay vì sử dụng những mô hình lý thuyết trừu tượng, nhóm nghiên cứu đã quyết định sử dụng một phương pháp tiếp cận cực kỳ thực tế và gần gũi: Những câu hỏi đố vui mang tính bách khoa toàn thư.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Để thấu hiểu sâu sắc hơn về nguyên nhân gốc rễ khiến cho một số thông tin có khả năng châm ngòi cho ngọn lửa tò mò mãnh liệt trong khi những thông tin khác lại rơi vào sự thờ ơ, chúng ta cần tham chiếu đến lý thuyết khoảng trống thông tin được đề xuất bởi nhà tâm lý học George Loewenstein (1955) vào những năm cuối của thế kỷ XX.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Để đảo ngược thực trạng suy thoái năng lực tư duy này, bước chuyển dịch mang tính cách mạng đầu tiên bắt buộc phải là việc kiến tạo nên các không gian an toàn tâm lý, một khái niệm học thuật nền tảng được định hình và phát triển bởi nhà nghiên cứu Amy Edmondson (1959?). Trong một không gian an toàn tâm lý lý tưởng, các cá nhân tham gia vào tiến trình học thuật được trao quyền tự do tuyệt đối để phơi bày sự thiếu hụt kiến thức của bản thân, được khuyến khích đặt ra những câu hỏi ngô nghê nhất và đặc biệt là được phép đưa ra những giả thuyết sai lệch mà không mảy may lo sợ sẽ phải gánh chịu những chế tài trừng phạt vô lý hay những ánh nhìn miệt thị từ người hướng dẫn và bạn học.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "trac-an-vua-du.md": {
+      "before": "4bdae3abef84592c280a2e026c1c91cb9f17830e80f5f2825314923aa7532659",
+      "state": "qa-required",
+      "summary": "Ghi chú | Giáo dục khai phóng trước áp lực việc làm",
+      "body_review": {
+        "before": 7606,
+        "after": 7601,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Bill Gates, Barack Obama, Benjamin Schmidt, Karl Voss",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-060641/trac-an-vua-du.md"
+      ],
+      "after": "a196355aeb54ea9bebda6e6adeb3ddbd47a7cde9cd29c22e79f8becbce252633",
+      "delta": [
+        [
+          54,
+          1,
+          [
+            "Đối với họ, cũng như đối với Bill Gates (1955), _giá trị_ của giáo dục đại học có thể đo lường và mang tính tiền tệ, đó là đào tạo để đạt được lợi nhuận tối đa từ đầu tư. Khi con người bị quy giản thành những cỗ máy tạo ra thặng dư kinh tế, và giáo dục chỉ được đánh giá thông qua mức lương khởi điểm sau khi tốt nghiệp, toàn bộ chiều kích tinh thần, đạo đức và triết học của sự nghiệp trồng người đã bị xóa sổ một cách tàn nhẫn.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Tình trạng bi đát này bắt nguồn từ việc giáo dục đại học đã tự để mình bị định nghĩa bởi những quan chức giáo dục, các nhà ý thức hệ, các chính trị gia muốn chúng ta tạo ra những công nhân _sẵn sàng làm việc từ ngày đầu tiên,_ theo lời của cựu Tổng thống Barack Obama (1961), người đã từng có Bộ Giáo dục tràn ngập những người từ Quỹ Gates.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Nhà sử học Benjamin Schmidt (1981?), trong một bài viết mang tính bước ngoặt trên tạp chí The Atlantic, đã thực hiện một phép so sánh vô cùng hình tượng để bóc trần sự ngụy biện của các bảng xếp hạng thu nhập.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Để làm nổi bật tính chất phi lý của việc loại bỏ hoàn toàn các ngành học nền tảng chỉ vì những con số thống kê chênh lệch không đáng kể, Benjamin Schmidt đã tiếp tục sử dụng một phép phản chứng đầy tính trào lộng. Ông lập luận: _Nếu có ai đó nói với tôi rằng không nên chuyển đến Charlotte vì không ai ở đó có thể kiếm sống, tôi sẽ không bao giờ tin họ._ – Benjamin Schmidt, 2018.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Thay vào đó, giới chủ doanh nghiệp đang tuyệt vọng tìm kiếm những phẩm chất thuộc về chiều sâu nhận thức và trí tuệ cảm xúc. Như chuyên gia giáo dục Karl Voss (1960?) giải thích trong báo cáo Hechinger Report, yêu cầu cốt lõi của kỷ nguyên kinh tế mới đã hoàn toàn thay đổi:\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Trung tâm của cuộc vận động công nghệ hóa giáo dục là một khái niệm mang đầy tính chất lừa phỉnh về mặt ngôn từ: Học tập cá nhân hóa. Thực chất, _học tập cá nhân hóa_ là tên mà Bill Gates đặt cho các chương trình máy tính hóa, khiến học sinh ngồi trước màn hình và làm theo các lệnh của thuật toán.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Bill Gates là một ví dụ điển hình cho sự ngụy thiện này: Ông ta phát triển các chương trình nặng về công nghệ, tiêu chuẩn hóa và kiểm tra định hướng cho con cái của người khác, trong khi gửi con mình đến trường tư đắt đỏ mà ông ta từng theo học, Lakeside. Tại những ngôi trường ưu tú dành riêng cho giới thượng lưu này, máy tính bảng hay các chương trình học thuật toán hoàn toàn bị đẩy xuống hàng thứ yếu.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Sự mâu thuẫn này không xuất phát từ sự vô tình, mà bắt nguồn từ việc chính những nhà sáng lập công nghệ hiểu rõ hơn ai hết về giới hạn của những công cụ do họ tạo ra. Khi nhớ lại những trải nghiệm hình thành nên tư duy vĩ đại của chính mình trong những năm tháng đi học, Bill Gates đã thừa nhận một cách vô cùng chân thực rằng:\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Sự phân định rạch ròi giữa hai mô hình giáo dục này gióng lên một hồi chuông cảnh báo về việc chúng ta đang định giá sự kết nối con người như thế nào trong kỷ nguyên số. Bill Gates biết điều gì là hiệu quả, và trên thực tế, ai cũng biết điều gì là hiệu quả: Những lớp học nhỏ nơi giáo viên có thể dành sự chú ý cá nhân cho từng học sinh.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "trich-dan-phat-giao.md": {
+      "before": "7a70ac6848987d52a93c836d64f65a5b76c98a5850b3bb07a8663f969ab67cbd",
+      "state": "qa-required",
+      "summary": "Ghi chú | Đọc trích dẫn Phật giáo khi gặp khó khăn",
+      "body_review": {
+        "before": 8316,
+        "after": 8319,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Stephen Batchelor, Mark Epstein, Pankaj Mishra, Robert Thurman",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-061007/trich-dan-phat-giao.md",
+        "https://en.wikipedia.org/wiki/Robert_Thurman"
+      ],
+      "after": "72ac3cf27fe1b47c9e7c73577504658497e45e056545d50594e81b2238727104",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Nhà trị liệu tâm lý Mark Epstein (1953) lưu ý đến một điều dễ bị bỏ qua khi chánh niệm chỉ được giới thiệu như cách làm việc hiệu quả hơn. Qua thực hành, ta còn có thể nhận ra ngay cả những cảm xúc rất mạnh cũng biến đổi.\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Tôi thấy cách tiếp cận thế tục của Stephen Batchelor (1953) gợi ra một câu hỏi thực tế. Khi đang khổ, tôi có thể làm gì với điều mình vừa đọc?\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "Những học giả như Mark Epstein, Stephen Batchelor, Philip Kapleau (1912 – 2004), Pankaj Mishra (1969) và Robert Thurman (1941 – 2026) đã cung cấp một bản đồ triết học vô cùng chi tiết, giúp chúng ta lột bỏ những ảo tưởng về một cái tôi độc lập, bất biến và có khả năng thao túng tự nhiên.\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "Sự đứt gãy trong mối quan hệ với hiện tại này chính là nguồn gốc sản sinh ra khái niệm về sự bám chấp và khao khát, một chủ đề được nhà văn Pankaj Mishra phân tích sâu sắc trong tác phẩm _Sự chấm dứt khổ đau: Đức Phật trong thế giới,_ – An end to suffering: The Buddha in the world. Ông đã vạch trần bản chất lừa dối của những dục vọng con người khi khẳng định rằng mỗi một trường hợp cụ thể của sự khao khát đều liên quan trực tiếp đến một cuộc trốn chạy hèn nhát khỏi thực tại hiện tại, nó là một mong muốn cháy bỏng nhằm trở thành một ai đó khác hoặc là mong muốn đạt được một điều gì đó hay khao khát được ở một nơi nào khác hoàn toàn nằm ngoài những gì mà khoảnh khắc hiện tại đang cung cấp cho chúng ta.\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "Bên cạnh việc nhận thức về mối dây liên kết với đồng loại, để đạt được sự bình yên đích thực, con người còn phải nhận diện được bản chất thật sự của những cảm giác dễ chịu mà thế giới vật chất mang lại. Nhà văn Robert Thurman trong tác phẩm _Cuộc cách mạng nội tâm: Cuộc sống, tự do, và mưu cầu hạnh phúc thực sự,_ – Inner revolution: Life, liberty, and the pursuit of real happiness – đã đưa ra một phân tích tâm lý học vô cùng sắc bén nhằm lột mặt nạ của những niềm vui sướng phù du:\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "giai-ma-nghich-ly.md": {
+      "before": "f1c796dd9df93f16e101afd20c02164200db08f07db579c55a0ef49b9baf7902",
+      "state": "qa-required",
+      "summary": "Ghi chú | Khoa học và tôn giáo hỏi gì về sự sống?",
+      "body_review": {
+        "before": 8522,
+        "after": 8519,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Steven Benner",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-195835/giai-ma-nghich-ly.md"
+      ],
+      "after": "3601e7a3ceba54e8dfae85f8abc7e7863e03448a5af865b57280d61551d34ecc",
+      "delta": [
+        [
+          40,
+          1,
+          [
+            "Giữa bối cảnh mang đậm tính ứng dụng thực tiễn và tinh thần nhân đạo ấy, sự hiện diện của nhà hóa học Steven Benner, một nhà khoa học danh tiếng và là người tiên phong trong lĩnh vực sinh học tổng hợp, lại mang đến một sắc thái học thuật hoàn toàn khác biệt. Là một trong những nhà khoa học tham dự, bài nói của ông – với tiêu đề _Khoa học Giải quyết các Câu hỏi Không dễ Giải quyết bằng Phương pháp Khoa học. Nguồn gốc của Sự sống_ – được đón nhận nồng nhiệt và tạo ra một số cuộc thảo luận sôi nổi.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Tuy nhiên, đối với những bộ óc dũng cảm như Steven Benner, nghịch lý này không phải là dấu chấm hết, mà là một mũi tên chỉ đường vô cùng sắc bén. Ngược lại, nếu chúng ta nói, khoan đã, axit ribonucleic đến trước, nhưng axit ribonucleic lại không ổn định trong nước, thì chúng ta quay lại xem xét kỹ hơn những gì chúng ta biết.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Dưới góc nhìn của Steven Benner, để dự đoán về tương lai của các dự án tìm kiếm sự sống, chúng ta bắt buộc phải dựa vào [dữ liệu thực nghiệm](https://nhavan.vn/bai-viet/tien-bo-triet-hoc) duy nhất mà chúng ta sở hữu. Nhưng nếu bạn muốn đưa ra một tuyên bố về khả năng tồn tại của sự sống ngoài Trái đất, bạn phải đưa ra một mô hình về tần suất sự sống có thể hình thành.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "hoc-tap-hieu-qua.md": {
+      "before": "830e5d2e9020215b770c60daf6c5356ab6ca796eaf33d22476af3a91dce9c83d",
+      "state": "qa-required",
+      "summary": "Ghi chú | Học thế nào để nhớ và dùng được kiến thức?",
+      "body_review": {
+        "before": 8486,
+        "after": 8484,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: David Geary, John Sweller",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-195835/hoc-tap-hieu-qua.md"
+      ],
+      "after": "af61e85381af573fa50760f6bba282a1e9e74b03bf9b976e80167342f462b66e",
+      "delta": [
+        [
+          45,
+          1,
+          [
+            "Để hiểu rõ nghịch lý của quá trình giáo dục chính quy, trước tiên chúng ta cần phải phân định rõ ràng các ranh giới giữa những loại hình tri thức mà con người tiếp nhận trong suốt cuộc đời. [Tâm lý học nhận thức](https://nhavan.vn/bai-viet/tu-duy-thoi-quen) hiện đại đã cung cấp một khung lý thuyết vững chắc để giải thích hiện tượng này, trong đó nổi bật nhất là những nghiên cứu chuyên sâu của nhà tâm lý học David Geary (1957).\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Trong bài viết mang tính nền tảng về giáo dục được công bố vào năm 2008, nhà tâm lý học nhận thức David Geary đã đi sâu vào việc [khám phá](https://nhavan.vn/bai-viet/kham-pha-tat-yeu) các cơ chế sinh học điều khiển quá trình tiếp nhận thông tin của con người. Khái niệm cốt lõi được ông đưa ra là các kỹ năng chính, hay còn gọi là tri thức nguyên thủy.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Bên cạnh sự xung đột nhận thức và sự cạn kiệt của năng lực kiểm soát ức chế, một rào cản tâm lý khổng lồ khác trong quá trình tiếp nhận tri thức thứ cấp chính là những giới hạn vật lý của hệ thống trí nhớ làm việc. Theo thuyết tải lượng nhận thức được khởi xướng bởi nhà tâm lý học John Sweller, trí nhớ làm việc là bộ phận của [hệ thần kinh](https://nhavan.vn/bai-viet/doc-hieu-tam-tri) đảm nhiệm việc lưu giữ tạm thời và xử lý thông tin ngay tại thời điểm hiện tại.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "luan-hoi-co-that.md": {
+      "before": "045326e8bb98460c5a01e7edaa4ae4606ea31f8b5684bc496f6c84d242d947ea",
+      "state": "qa-required",
+      "summary": "Ghi chú | Di truyền học có chứng minh được luân hồi?",
+      "body_review": {
+        "before": 11204,
+        "after": 11203,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Oded Rechavi",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-201933/luan-hoi-co-that.md"
+      ],
+      "after": "e930e6411e14962e517a9e4eee4ee613c172fdc39d4261ce2d73221e89aa0698",
+      "delta": [
+        [
+          47,
+          1,
+          [
+            "Những nghiên cứu tiên phong tại Đại học Tel Aviv, dưới sự dẫn dắt của Giáo sư Oded Rechavi, đã cung cấp một trong những bằng chứng thực nghiệm mạnh mẽ nhất cho khái niệm di truyền qua nhiều thế hệ này. Công trình nghiên cứu của nhóm khoa học gia Rachel Posner và các cộng sự được công bố trên tạp chí khoa học danh giá _Tế bào_ – Cell, 2019 – tập trung vào loài tuyến trùng thực vật – Caenorhabditis elegans, một sinh vật mô hình có số lượng gen gần tương đương với [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) nhưng lại sở hữu vòng đời ngắn và hệ thần kinh được giải phẫu chi tiết.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "nghi-thuc-hang-ngay.md": {
+      "before": "18eb901dd24e64d0ca0e4a04b317d637ee53498b531673d50c3b6c4243b3ac75",
+      "state": "qa-required",
+      "summary": "Ghi chú | Khi nào thói quen trở thành nghi thức?",
+      "body_review": {
+        "before": 10258,
+        "after": 10255,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Bradd Shore",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-201933/nghi-thuc-hang-ngay.md"
+      ],
+      "after": "42e2473fbe84c87bdf118228f736fc88d2a745913fcab5a484dca99c81c78142",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Đối diện với sự bất lực mang tính hiện sinh đó, con người không hề buông xuôi mà luôn tìm kiếm những cơ chế tự vệ và kiến tạo trật tự từ bên trong. Nổi bật lên trong số các cơ chế tâm lý và văn hóa đó, nghi thức, mặt khác, đã xuất hiện và mang đến cho chúng ta một công cụ vô cùng mạnh mẽ để giúp định hình, cũng như không ngừng tái định hình quỹ đạo cuộc sống của chính mình, theo như những lời khẳng định sâu sắc của Bradd Shore, một nhà nhân học [tâm lý học](https://nhavan.vn/bai-viet/cai-thien-tu-trong) lỗi lạc, người đã cống hiến và dành trọn vẹn cả sự nghiệp học thuật học của mình chỉ để đi sâu vào nghiên cứu hiện tượng văn hóa phức tạp này.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Theo sự định nghĩa và phân tích của nhà nhân học tâm lý học Bradd Shore, một hiện tượng được gọi là _nghi thức_ bắt đầu xuất hiện và manh nha hình thành khi một hành vi thông thường trong đời sống sinh hoạt được con người lặp đi lặp lại nhiều lần cho đến khi nó bắt đầu trải qua một quá trình đông cứng lại thành những mẫu hành động mang tính khuôn mẫu, dễ dàng nhận diện mà trong ngôn ngữ thường ngày chúng ta vẫn quen gọi là _thói quen._ Nhìn từ lăng kính của tâm lý học tiến hóa và khoa học thần kinh đương đại, thói quen tuyệt đối không phải là một sự dư thừa vô nghĩa của hành vi, mà ngược lại, chúng chính là những phương thức giải quyết [vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) cực kỳ hiệu quả nhằm hoàn thành các công việc lặp đi lặp lại bằng cách tạo ra các chuỗi hành động mang tính tự động hóa cao độ và hoàn toàn có thể lặp lại một cách chính xác.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Chỉ khi con người tự mình trải nghiệm và nhận thức được chức năng kết nối [xã hội](https://nhavan.vn/bai-viet/hoc-cach-that-bai) của những hành vi biểu tượng, nghi thức mới thực sự sống dậy và phát huy được sức mạnh vô biên của nó. Đối với Bradd Shore, sự giác ngộ về nghi thức không đến từ những lý thuyết sách vở học thuật khô khan, mà nghi thức đã bất ngờ bắt gặp và chinh phục ông vào nhiều năm sau đó, khi ông vừa mới tốt nghiệp đại học và nhận thấy bản thân mình đang đứng ở Tây Samoa, sống hòa mình trong một ngôi làng nhỏ bé nằm cô lập trên một hòn đảo xa xôi của khu vực Polynesia với vai trò đầy lý tưởng là một giáo viên tình nguyện thuộc tổ chức Peace Corps.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "thi-nghiem-tu-tuong.md": {
+      "before": "fd4cd7a8670be1c22ce9c4e3aed0d88eec979e994e2497736b57cee307a5852f",
+      "state": "qa-required",
+      "summary": "Ghi chú | Đồng thuận và giới hạn của thí nghiệm tư tưởng",
+      "body_review": {
+        "before": 12833,
+        "after": 12831,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Peter Singer",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-204327/thi-nghiem-tu-tuong.md"
+      ],
+      "after": "dbd43b52ecf29a596453c8093477c949ff9655328264d0c5cff35ad89a78edf6",
+      "delta": [
+        [
+          43,
+          1,
+          [
+            "Sự quan tâm đối với thí nghiệm tư tưởng này càng được khuếch đại khi Peter Singer, một nhà triết học đạo đức lỗi lạc tại Đại học Princeton, đã công khai khuyến khích giới học thuật đọc và suy ngẫm về bài viết của Fira Bensto. Cần phải nói rõ rằng, Peter Singer không hoàn toàn tán thành các kết luận của bài báo, và ông cũng nhấn mạnh rằng việc tạo không gian cho một ý tưởng được thảo luận không đồng nghĩa với việc ủng hộ hành vi được mô tả.\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "Cuộc tranh luận xoay quanh thí nghiệm tư tưởng về hành vi của nhân vật Alice không tự nhiên bùng nổ một cách mạnh mẽ trong không gian công cộng nếu thiếu đi sự xúc tác của những nhân vật có tầm ảnh hưởng khổng lồ trong giới học thuật. Sự can thiệp công khai của Peter Singer, một nhà triết học đạo đức lỗi lạc toàn cầu và cũng chính là đồng sáng lập viên của tạp chí đã xuất bản bài viết, đã biến một bài báo hàn lâm vô danh – vốn có thể đã bị lãng quên trong một góc nhỏ của thư viện – thành một tâm điểm của sự phẫn nộ và những cuộc tranh cãi triết học trên quy mô rộng lớn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "trich-dan-dau-kho.md": {
+      "before": "ec40c0d20e218032b5c9dc5363aaf538057889d08298e42a8c5ee4caf02a8b6a",
+      "state": "qa-required",
+      "summary": "Ghi chú | 10 trích dẫn về khổ đau trong Phật giáo",
+      "body_review": {
+        "before": 10773,
+        "after": 10773,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Stephen Batchelor, Mark Epstein, Pankaj Mishra",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-210412/trich-dan-dau-kho.md"
+      ],
+      "after": "a8ec71ada5308a1ded4c05d949a713dc6eed894aed526d2d085028c5cbabf01b",
+      "delta": [
+        [
+          60,
+          1,
+          [
+            "Stephen Batchelor (1953), một học giả nổi tiếng và là người tiên phong ủng hộ mạnh mẽ cho phong trào Phật giáo thế tục, đã đưa ra một góc nhìn mang tính đột phá khi tách rời niết bàn khỏi những kiến tạo mang tính thần bí và siêu việt.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Từ góc nhìn của [tâm lý học](https://nhavan.vn/bai-viet/cai-thien-tu-trong) hiện đại, việc phủ nhận hoặc chối bỏ những thành phần tâm lý đang chịu đựng tổn thương không mang lại sự bình an, mà thường dẫn đến những cơ chế phòng vệ độc hại và sự dồn nén có nguy cơ bùng nổ. Mark Epstein (1953), một nhà tâm lý trị liệu nổi tiếng với việc kết hợp chặt chẽ triết lý Phật giáo vào thực hành lâm sàng của mình, đã mang đến một kiến giải sâu sắc về vấn đề này.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Chuyển trọng tâm từ sự chấp nhận nội tâm sang những biểu hiện của nó trong thế giới vật lý, triết lý Phật giáo thể hiện một thái độ vô cùng dứt khoát đối với vai trò của hành động cá nhân trong việc kiến tạo thực tại. Pankaj Mishra (1969), một nhà tiểu thuyết gia và đồng thời là một nhà tiểu luận sắc sảo người Ấn Độ, đã dành nhiều năm ròng rã để nghiên cứu về sự liên quan mật thiết của Phật giáo đối với nền văn minh phương Tây trong bối cảnh [thời hiện đại](https://nhavan.vn/bai-viet/co-don-hien-dai).\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "y-nghia-vu-tru.md": {
+      "before": "fbce11f56060e38deab16c20ce5ec853f8a3f3a20b429c1d7d441d28ac0b3f5c",
+      "state": "qa-required",
+      "summary": "Ghi chú | Khi sinh viên hỏi về ý nghĩa cuộc sống",
+      "body_review": {
+        "before": 7853,
+        "after": 7853,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Robert Wilson",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-211334/y-nghia-vu-tru.md",
+        "https://www.nobelprize.org/prizes/physics/1978/wilson/facts/"
+      ],
+      "after": "c95cd1a4e076bb0d178221be55337ef3f71de778480e27c94de2bed74f30bf73",
+      "delta": [
+        [
+          132,
+          1,
+          [
+            "Nền tảng thực chứng mạnh mẽ nhất chứng minh cho nguồn gốc vũ trụ của nhân loại gắn liền chặt chẽ với một khám phá vật lý vĩ đại vào năm 1964, được thực hiện bởi hai nhà khoa học Arno Penzias (1933 – 2024) và Robert Wilson (1936). Thông qua các ăng – ten vô tuyến khổng lồ, họ đã tình cờ thu được một thứ ánh sáng nguyên thủy tàn dư, được giới học thuật định danh là bức xạ nền [vi sóng vũ trụ](https://nhavan.vn/bai-viet/vu-tru-bien-mat).\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "nghe-thuat-mo-ho.md": {
+      "before": "8ccce23883734639edda64de292d467f9c4ab083389e3b9c1d5d2b50ead93f4a",
+      "state": "qa-required",
+      "summary": "Ghi chú | Nghệ thuật của sự mơ hồ trong tình yêu",
+      "body_review": {
+        "before": 10484,
+        "after": 10486,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Kiêu hãnh và định kiến",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-213608/nghe-thuat-mo-ho.md"
+      ],
+      "after": "baa53c915f48318822cf3b4febc5d5752500e7a6e3fdf4eb6277390853af0ef2",
+      "delta": [
+        [
+          77,
+          1,
+          [
+            "Văn học từ lâu đã hiểu rõ nguyên lý này. Hãy xem xét Elizabeth Bennet trong _Kiêu hãnh và định kiến_ (Jane Austen, 1813) – _Pride and Prejudice_ – của Jane Austen (1775 – 1817) – một người phụ nữ luôn bận tâm với trí tuệ, thường xuyên [đọc sách](https://nhavan.vn/bai-viet/doc-lai-tuoi-tho), quan sát và hình thành nhận định độc lập. Cô chìm đắm trong thế giới của sự hóm hỉnh và tư duy phê phán.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "nha-hat-descartes.md": {
+      "before": "7a7c0825e4c2530f64f44df2e9023b54ebe34858d933491a907aa39a64301cab",
+      "state": "qa-required",
+      "summary": "Ghi chú | Nhà hát Descartes và người xem trong đầu",
+      "body_review": {
+        "before": 21346,
+        "after": 21349,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Irvin Yalom, Jeff Greenberg, Sheldon Solomon, Tom Pyszczynski",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20261231-213608/nha-hat-descartes.md"
+      ],
+      "after": "0b7e8cc7d68b69412156979050459258511d79233093b44135d800c16e938f44",
+      "delta": [
+        [
+          145,
+          1,
+          [
+            "Dựa trên nền tảng lý thuyết của Becker, các nhà tâm lý học xã hội Sheldon Solomon (1954?), Jeff Greenberg (1954?) và Tom Pyszczynski (1954) phát triển vào cuối thế kỷ XX một khung lý thuyết thực nghiệm được gọi là lý thuyết quản lý nỗi sợ hãi. Trong hàng trăm nghiên cứu thực nghiệm, họ cho thấy rằng khi người tham gia được nhắc nhở một cách kín đáo về cái chết của chính mình – một thủ thuật được gọi là _mortality salience_ – họ có xu hướng bám chặt hơn vào hệ giá trị văn hóa của mình, đánh giá khắt khe hơn với những người có [niềm tin](https://nhavan.vn/bai-viet/chan-ly-duy-nhat) khác biệt, và đặc biệt là gia tăng niềm tin vào sự tồn tại sau khi chết.\r\n"
+          ]
+        ],
+        [
+          467,
+          1,
+          [
+            "Trong trường hợp đó, điều quan trọng cần ghi nhận một cách rõ ràng và không né tránh là: Đây không còn đơn thuần là một câu hỏi triết học cần được suy ngẫm thêm bằng lý trí, mà có thể là dấu hiệu cho thấy cần đến sự hỗ trợ chuyên môn từ một nhà tâm lý học hoặc nhà trị liệu, những người được đào tạo để đồng hành cùng các giai đoạn [khủng hoảng hiện sinh](https://nhavan.vn/bai-viet/tranh-luan-triet-hoc) một cách an toàn và có cấu trúc, đặc biệt là các nhà trị liệu theo trường phái tâm lý học hiện sinh, kế thừa trực tiếp di sản của Viktor Frankl đã được trình bày ở phần bốn, hay những nhà trị liệu như Irvin Yalom (1931), người đã hệ thống hóa 4 mối bận tâm tối hậu của đời sống con người – cái chết, tự do, sự cô độc, và sự vô nghĩa – thành một khung trị liệu lâm sàng cụ thể, có thể giúp một người đi qua giai đoạn chuyển tiếp này một cách an toàn hơn, thay vì đối diện một mình.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "danh-sap-lo-den.md": {
+      "before": "db00eeb4f1e005e9694d371b6ec116ba5b1bd59964b371ee3faa71aa6e9bbf18",
+      "state": "qa-required",
+      "summary": "Ghi chú | Sóng hấp dẫn có thể tạo ra lỗ đen không?",
+      "body_review": {
+        "before": 12143,
+        "after": 12163,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Ernest Rutherford",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20270101-053502/danh-sap-lo-den.md",
+        "https://www.nobelprize.org/prizes/chemistry/1908/rutherford/facts/"
+      ],
+      "after": "aa5d610469c048a7205be1bc27a0f2bf1efaaa67a2a217bbe1f06404ef4d8660",
+      "delta": [
+        [
+          53,
+          1,
+          [
+            "Vấn đề cốt lõi liên quan đến bức xạ năng lượng từ một hệ thống quỹ đạo đã từng làm đau đầu các nhà khoa học lượng tử và nguyên tử học vào đầu thế kỷ XX. Để thấu hiểu được bản chất của hiện tượng phát xạ sóng hấp dẫn giữa các lỗ đen khổng lồ, chúng ta cần nhìn lại một sự kiện lịch sử trong [vật lý hạt](https://nhavan.vn/bai-viet/ket-cuc-vat-ly-hat) nhân: Thời điểm mà nhà vật lý lỗi lạc Ernest Rutherford (1871 – 1937) thực hiện các thí nghiệm chứng minh cấu trúc vi mô của vạn vật.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Rutherford nhận Nobel Hóa học năm 1908 cho nghiên cứu về sự phân rã của các nguyên tố và tính chất hóa học của các chất phóng xạ. Thí nghiệm tán xạ năm 1909 là một mốc khác. Từ kết quả ấy, năm 1911 ông đề xuất mô hình nguyên tử có hạt nhân. Mô hình này đặt ra một [nghịch lý](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) cho vật lý cổ điển. Nếu thực sự các hạt nhân nguyên tử đặc, có khối lượng lớn được bao quanh bởi các electron chuyển động không ngừng – và nếu đó chính xác là cấu trúc vật lý của nguyên tử – thì các định luật của điện từ học cổ điển sẽ lập tức đặt ra một vấn đề cực kỳ nghiêm trọng không thể giải quyết bằng các phương trình hiện có.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "ket-cuc-vat-ly-hat.md": {
+      "before": "d0a33361a1bb8ee231aff28108eec993c2d10b263b11c2bf55dfd50cfbf48506",
+      "state": "qa-required",
+      "summary": "Ghi chú | Vật lý hạt sẽ đi đâu sau máy gia tốc LHC?",
+      "body_review": {
+        "before": 11042,
+        "after": 11044,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Ernest Rutherford",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20270101-055216/ket-cuc-vat-ly-hat.md",
+        "https://www.nobelprize.org/prizes/chemistry/1908/rutherford/facts/"
+      ],
+      "after": "7b8b6e326a9f462e55512da528879b4ecacaa777f818098ab0f9b9555234750f",
+      "delta": [
+        [
+          62,
+          1,
+          [
+            "Khái niệm về nguyên tử như một khối vật chất đặc, đồng nhất và không thể phân chia đã thống trị [tư duy](https://nhavan.vn/bai-viet/con-duong-cua-tra) khoa học trong một khoảng thời gian vô cùng dài, cho đến khi nó bị thách thức và lật đổ hoàn toàn bởi một trong những thí nghiệm thanh lịch và mang tính bước ngoặt nhất trong lịch sử vật lý học. Thí nghiệm lá vàng nổi tiếng của nhà vật lý Ernest Rutherford (1871 – 1937) đã cung cấp những bằng chứng thực chứng không thể chối cãi, cho thấy nguyên tử phần lớn bản chất chỉ là những khoảng trống mênh mông, nhưng ẩn sâu bên trong đó lại có một nơi tập trung khối lượng khổng lồ tại một điểm có kích thước lớn hơn rất nhiều so với khối lượng của hạt alpha dùng để bắn phá: Đó chính là hạt nhân nguyên tử.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "khoi-dau-vu-tru.md": {
+      "before": "92826c25aa7ba1d954f3e23c8ac254988d83b6ebec484f51a9f8825330ae268a",
+      "state": "qa-required",
+      "summary": "Ghi chú | Big Bang có phải khởi đầu của vũ trụ?",
+      "body_review": {
+        "before": 11421,
+        "after": 11421,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Alan Guth",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20270101-055216/khoi-dau-vu-tru.md"
+      ],
+      "after": "510a79f60c58870ae7be3ec01d17cb10cc4c7dbadb560e0a690e26f9b4a78dd0",
+      "delta": [
+        [
+          126,
+          1,
+          [
+            "Sự bế tắc trầm trọng của giới học thuật trước ba vấn đề lớn gồm nghịch lý đường chân trời, độ phẳng của không gian và sự triệt tiêu của các tàn tích năng lượng cao đã tạo tiền đề cho một trong những bước nhảy vọt quan trọng nhất trong lịch sử vật lý thiên văn. Vào cuối những năm 1970 và đầu những năm 1980, một thế hệ các nhà vật lý lý thuyết tiên phong, tiêu biểu là Alan Guth (1947), Andrei Linde (1948) cùng nhiều cộng sự, đã xây dựng và phát triển ý tưởng đột phá mang tên [lạm phát vũ trụ](https://nhavan.vn/bai-viet/lam-phat-vu-tru).\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    },
+    "lien-lac-vu-tru.md": {
+      "before": "e4410b46f2536839d121245308a24debd1b201ef3ea5db8af82f1ad824a5883e",
+      "state": "qa-required",
+      "summary": "Ghi chú | Có thể liên lạc giữa các sao bằng neutrino?",
+      "body_review": {
+        "before": 15465,
+        "after": 15464,
+        "exception": null
+      },
+      "reason": "Đối chiếu năm, lần nhắc và nhan đề: Anthony Zee, John Learned",
+      "checks": "Đối chiếu ngữ cảnh, Markdown, cấu trúc, URL, ảnh, SHA và YAML.",
+      "sources": [
+        "tracking/20270101-060112/lien-lac-vu-tru.md"
+      ],
+      "after": "1d5f17dea061b6dc47d09527e288588d9f7326bf6ad01203d6024db993cf6097",
+      "delta": [
+        [
+          192,
+          1,
+          [
+            "Khi phân tích tính khả thi thực tế của việc sử dụng các hạt cơ bản này cho mục đích truyền tải thông tin, sự ủng hộ mạnh mẽ từ cộng đồng chuyên gia đóng vai trò vô cùng quan trọng trong việc định hình nhận thức chung. Nhà [vật lý học](https://nhavan.vn/bai-viet/hinh-dang-su-song) Anthony Zee (1945), người trực tiếp công tác tại Viện Vật lý Lý thuyết Kavli đặt ở khu vực Santa Barbara thuộc tiểu bang California, đã thẳng thắn bày tỏ quan điểm khoa học thông qua những đánh giá chuyên môn sâu sắc.\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "Đối mặt với nghịch lý gay gắt này, giới khoa học đã không ngừng suy nghĩ về những giải pháp sáng tạo nhằm tận dụng sức mạnh có sẵn của vũ trụ. Một phương pháp chiến lược đầy triển vọng nhằm gia tăng mức công suất của tín hiệu photon lên gấp rất nhiều lần, theo như nhận định chung của nhà khoa học Anthony Zee và nhà vật lý thực nghiệm John Learned (1940?), vẫn có thể được hiện thực hóa thông qua việc dựa hoàn toàn vào hoạt động của các hạt neutrino.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:27:43.564440+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "Đối chiếu lần nhắc tên người và tác phẩm, phân biệt năm sinh với năm sự kiện và ấn bản.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T19:27:43.564440+07:00"
+}

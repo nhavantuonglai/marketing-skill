@@ -1,0 +1,3812 @@
+{
+  "session_id": "20270101-184310",
+  "started": "2027-01-01T18:43:10.059673+07:00",
+  "version": "1.3.25",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "bai-toan-learning-with-errors.md": {
+      "before": "b526237fe13b4beb4a65a0db990c821fe07fbe3cc7e0ddfa0cd3d1120701f3c3",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Learning With Errors trong mật mã hậu lượng tử",
+      "body_review": {
+        "before": 8236,
+        "after": 8306,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/bai-toan-learning-with-errors.md"
+      ],
+      "after": "085d8fc2cf63b2da52b1a1edf1af4294924a3b6b425f54e71b21785f3d257c95",
+      "delta": [
+        [
+          38,
+          0,
+          [
+            "Điều này dễ gây nhầm khi ta tra cứu bằng chữ viết tắt. Một mục từ trong giáo trình có thể dẫn về bài báo đầu tiên giới thiệu khái niệm. Còn một hồ sơ mua sắm phần mềm lại cần dẫn tới đúng văn bản tiêu chuẩn và phiên bản mà nhà cung cấp nói mình tuân thủ. Hai tài liệu ấy phục vụ hai người đọc khác nhau.\r\n",
+            "\r\n",
+            "## Nguồn gốc tên gọi Learning With Errors\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          41,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "bao-mat-sieu-du-lieu.md": {
+      "before": "9d058a783c2797424cae22ed5a51aeffb9063f4151fc22e8b71a1d42f09b7cc4",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Siêu dữ liệu tin nhắn tiết lộ điều gì?",
+      "body_review": {
+        "before": 7114,
+        "after": 7178,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/bao-mat-sieu-du-lieu.md"
+      ],
+      "after": "aa13a5ce976d6481c1f5f7c181198596b31ac944c397ee7f8550950a04ae801a",
+      "delta": [
+        [
+          35,
+          0,
+          [
+            "Trong một gia đình, chẳng hạn, có người cứ đến tối chủ nhật lại gọi cho mẹ. Một tháng nọ các cuộc gọi bỗng dồn vào những buổi sáng ngày thường. Người xem nhật ký có thể nhận ra nếp sinh hoạt đã đổi. Muốn biết mẹ đang ốm hay người con vừa đổi ca làm việc thì vẫn phải hỏi người trong cuộc.\r\n",
+            "\r\n",
+            "## Siêu dữ liệu khác nội dung tin nhắn ở đâu?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          40,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "co-gioi-bi-mat.md": {
+      "before": "e9cdcc9fbd7e5a7467ca8963bb515d85d5469e160052d81a58ba0dd322eb1f89",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Máy Enigma ra đời như thế nào?",
+      "body_review": {
+        "before": 16828,
+        "after": 16891,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/co-gioi-bi-mat.md"
+      ],
+      "after": "8571bb8b689f320befc64be7966cecd23e36d196fb05e74a616a4297e9ba6801",
+      "delta": [
+        [
+          31,
+          0,
+          [
+            "Hãy thử đứng ở đầu bên kia đường dây. Một bức điện báo giá đã tới cảng từ sáng sớm, nhưng người có quyền đọc nó lại phải đợi đến trưa mới biết mình nên mua hay bán. Trong sổ giao nhận, bức điện đã đến đúng giờ. Đối với người phải quyết định trước khi tàu rời bến, nó vẫn đến muộn.\r\n",
+            "\r\n",
+            "## Vì sao người ta cần máy mã hóa?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          34,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "cong-pha-enigma.md": {
+      "before": "130f6d32faa6aba52870b407789b93d3e540b97f26da037bbdb43fb20176a23f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ai đã góp phần giải mã Enigma?",
+      "body_review": {
+        "before": 22128,
+        "after": 22199,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/cong-pha-enigma.md"
+      ],
+      "after": "74abefd1c75883a2cbdd0ccca13af4aa8f59ae9929916db987264403511a8eab",
+      "delta": [
+        [
+          31,
+          0,
+          [
+            "Trên bản đồ, từ Warszawa đến vùng quê nước Anh là một quãng đường có thể đo được. Trong hồi ức của những người tham gia, giữa hai nơi ấy còn có những cuộc gặp ngắn ngủi, những chuyến đi qua biên giới và cả những năm tháng họ chưa thể kể công khai về việc mình từng làm. Nên bắt đầu câu chuyện ở đâu để không bỏ quên họ?\r\n",
+            "\r\n",
+            "## Những nhà toán học Ba Lan và câu chuyện trước chiến tranh\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          34,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "giao-thuc-signal-protocol.md": {
+      "before": "38e54933eb0f0c69063f8a5d6a5de2b128c8fa633bd8914bc7426d061ec8e31d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Signal Protocol mã hóa đầu cuối ra sao?",
+      "body_review": {
+        "before": 15966,
+        "after": 15980,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/giao-thuc-signal-protocol.md"
+      ],
+      "after": "d5dc53acf671ec916c9a2809a67b2fcf8356106442beb560173f7aa1b172d070",
+      "delta": [
+        [
+          58,
+          1,
+          [
+            "Vì sao những chiếc khóa ấy lại có thời gian sử dụng khác nhau?\r\n"
+          ]
+        ],
+        [
+          61,
+          0,
+          [
+            "\r\n",
+            "Trong [mật mã bất đối xứng](https://nhavan.vn/bai-viet/ma-khoa-cong-khai), thiết bị có thể công bố một khóa và giữ kín khóa riêng tương ứng. Ở bước mở phiên, người gửi cần phân biệt khóa dùng để nhận diện thiết bị với những khóa đã được chuẩn bị cho các cuộc trò chuyện mới.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "le-chiffre-indechiffrable.md": {
+      "before": "b6848f0b3c2a8ac7528c1141ddb7f7088d82f7e51798c232298b2257be09230d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao mật mã Vigenère từng được tin dùng?",
+      "body_review": {
+        "before": 22334,
+        "after": 22404,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/le-chiffre-indechiffrable.md"
+      ],
+      "after": "0bb5ee935bce8b3ae8e54db6d5d0852c31f17e03df5e367d5e301c23af1ca2ec",
+      "delta": [
+        [
+          31,
+          0,
+          [
+            "Một cách đọc lịch sử tên gọi là đặt cạnh nhau trang nhan đề của một cuốn sách cũ và mục lục của một cuốn giáo trình viết sau đó nhiều thế kỷ. Trên trang đầu ta gặp tên người đứng ra công bố cuốn sách. Trong mục lục, tên riêng có thể đã thành một thuật ngữ mà người học thuộc lòng trước khi biết người ấy là ai.\r\n",
+            "\r\n",
+            "## Vì sao mật mã Vigenère nổi tiếng ở châu Âu?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          34,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "lich-su-mat-ma.md": {
+      "before": "6b0360fb24e7bb41277187be7fc906496ee2bfa4ba2ead67a5a9142a2e5a5dea",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Lịch sử mật mã học từ Sparta đến Internet",
+      "body_review": {
+        "before": 12827,
+        "after": 12888,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/lich-su-mat-ma.md"
+      ],
+      "after": "fefabff479ec3133df24b4e109c28d43c22e8b30d53c9fd6a9ca9e3e954b3334",
+      "delta": [
+        [
+          40,
+          1,
+          [
+            "Hãy hình dung một gia đình nhận được bức điện báo người thân đã cập bến an toàn. Họ có thể chẳng bận tâm ai khác biết tin ấy. Điều họ muốn biết ngay là bức điện có đúng do người nhà gửi không. Cũng những người ấy, khi viết một lá thư riêng, lại mong người đưa thư đừng đọc.\r\n"
+          ]
+        ],
+        [
+          43,
+          0,
+          [
+            "\r\n",
+            "Mật mã học nghiên cứu cách bảo vệ thông tin, từ giữ kín nội dung đến kiểm tra một thông điệp có bị sửa hay không. Còn mã hóa là thao tác biến bản rõ thành bản mã bằng một thuật toán và khóa. Khoảng cách giữa lời hứa bảo mật và cách một hệ thống thực sự vận hành hiện rõ trong câu chuyện sau đây.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "ma-khoa-cong-khai.md": {
+      "before": "10cfb0d9021734df437e01e43a9049de4bee2b053269a3c9d73cdfbb488ebc9f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Mật mã khóa công khai qua chuyện Alice và Bob",
+      "body_review": {
+        "before": 24372,
+        "after": 24439,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/ma-khoa-cong-khai.md"
+      ],
+      "after": "71a7d66e0e76a098940baa2695b8f5760ccdadbea3286402eb86e736426a48ef",
+      "delta": [
+        [
+          28,
+          0,
+          [
+            "Bây giờ Alice gửi cho Bob một tấm thiệp mời và muốn Bob đưa nó cho nhiều người cùng xem. Lần này chiếc hộp có lẽ không cần thiết. Điều Bob cần là một cách để người được mời có thể tự kiểm tra xem tấm thiệp có thực sự do Alice gửi, ngày hẹn và địa điểm có còn đúng như lúc cô viết hay không.\r\n",
+            "\r\n",
+            "## Alice và Bob làm thế nào để trao đổi thư riêng?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          31,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "mat-ma-duong-cong.md": {
+      "before": "711d26616f6e318a6029a7173992c3a32c73588b7693062b51030092f4b402fc",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Mật mã đường cong elliptic là gì?",
+      "body_review": {
+        "before": 6786,
+        "after": 6870,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/mat-ma-duong-cong.md"
+      ],
+      "after": "a0927f81e413efa3f4e9df0a8621fc601e654bd8df97b91b232db604c3bb2318",
+      "delta": [
+        [
+          125,
+          0,
+          [
+            "Trên màn hình, điều bạn thấy thường là tên một người trong danh bạ, có khi kèm theo bức ảnh đã quen từ lâu. Tên và ảnh giúp bạn chọn đúng cuộc trò chuyện. Đó là một việc khác với việc phần mềm kiểm tra thông tin nhận dạng của thiết bị đang tham gia cuộc trò chuyện ấy. Khi người bạn vừa đổi điện thoại, sự khác biệt này trở nên dễ thấy hơn. Tên vẫn vậy, còn thiết bị thì đã khác.\r\n",
+            "\r\n",
+            "### ECDH và việc xác nhận chủ nhân của khóa\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          128,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "mat-ma-luong-tu.md": {
+      "before": "7db639b7aefe4155708d94a34e28cbc3af1c168a9dda1bcf3225de78b61f92da",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Mật mã lượng tử và cách chia sẻ khóa",
+      "body_review": {
+        "before": 15389,
+        "after": 15447,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/mat-ma-luong-tu.md"
+      ],
+      "after": "5f52fd11f5f6d022e510b61d4a85092578120b155c5d97413ca64f891bbac458",
+      "delta": [
+        [
+          28,
+          0,
+          [
+            "Hãy thử đặt hai câu hỏi khi đọc tin về một sản phẩm mới. Để dùng nó, hai bên có cần lắp thiết bị quang học chuyên dụng không? Hay người dùng chỉ cần cập nhật phần mềm cho những máy tính họ đang có? Cách trả lời giúp ta hiểu chữ lượng tử trong từng trường hợp.\r\n",
+            "\r\n",
+            "## Mật mã lượng tử và mật mã hậu lượng tử khác nhau thế nào?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          31,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "mat-ma-nu-hoang.md": {
+      "before": "e222ff9042cae9ec21a30d0aacc6ec10520cf26def36d4fabd7bfabbe9a5d865",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thư mật của Nữ hoàng Mary xứ Scotland",
+      "body_review": {
+        "before": 18227,
+        "after": 18293,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/mat-ma-nu-hoang.md"
+      ],
+      "after": "95c67bd87001ceef2bb26fbaff3020893e7907f22b4eac4aecfca42f95ee1b63",
+      "delta": [
+        [
+          29,
+          0,
+          [
+            "Chẳng hạn, khi một lá thư nhắc đến một kế hoạch, ta muốn biết ai là người nêu kế hoạch ấy trước, phần nào trong thư là lời thuật lại và phần nào là câu trả lời. Nếu đọc riêng một đoạn được trích ở phiên tòa, người đọc có thể không còn thấy câu hỏi mà đoạn thư ấy vốn được viết để đáp lại.\r\n",
+            "\r\n",
+            "## Vì sao thư của Mary Stuart trở thành chứng cứ?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          32,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "nhan-tin-bao-mat.md": {
+      "before": "da513d177fe259adad45ad31426e24c6860e391627f80b7fdbc70ede65ce4d35",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Bảo mật Signal, WhatsApp, Telegram và iMessage",
+      "body_review": {
+        "before": 5488,
+        "after": 5512,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/nhan-tin-bao-mat.md"
+      ],
+      "after": "15eb62efcc8d0eaa8b6ab8265ce9b18a2465106c57b8781383d70c41e4c868ab",
+      "delta": [
+        [
+          243,
+          1,
+          [
+            "Một việc là nhận ra tên người quen trên màn hình, việc khác là biết thiết bị nào của họ sẽ nhận bản tin.\r\n"
+          ]
+        ],
+        [
+          246,
+          0,
+          [
+            "\r\n",
+            "Khi một người dùng iMessage trên cả iPhone và máy Mac, một tin gửi cho người ấy có thể đến cả hai máy. Mỗi thiết bị có thông tin khóa riêng.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "rao-can-ngon-ngu.md": {
+      "before": "cfef0eb93dbe4c3d8c61525ca7fe9262ce95ff09d5956394251ff0100eca1d92",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Từ chữ tượng hình Ai Cập đến Linear B",
+      "body_review": {
+        "before": 21410,
+        "after": 21475,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/rao-can-ngon-ngu.md"
+      ],
+      "after": "c1c76f50791347642dfda7d09a74b066d847f73f20b585dc179c2b0917ac4520",
+      "delta": [
+        [
+          32,
+          1,
+          [
+            "Một người lớn lên trong gia đình nói tiếng Navajo có thể nghe và đáp lời ông bà mà chưa từng học cách ghi âm tiếng nói ấy trên giấy. Ngược lại, người làm việc trong bảo tàng có thể chép lại từng dấu trên một bảng đất sét mà chưa đọc nổi một câu. Biết tiếng và biết chữ khác nhau như thế nào?\r\n"
+          ]
+        ],
+        [
+          35,
+          0,
+          [
+            "\r\n",
+            "Trong khi những nhà giải mã người Anh hóa giải được mật mã Enigma của người Đức và làm thay đổi diễn tiến của cuộc chiến tranh ở châu Âu, thì các nhà giải mã Mỹ cũng đã có sự ảnh hưởng quan trọng không kém đối với các sự kiện trên vũ đài Thái Bình dương bằng việc phá vỡ mật mã máy của người Nhật với tên gọi là _Purple_ – Màu tím.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "rieng-tu-tot-dep.md": {
+      "before": "1a58cbad7a07bf63e996326184f452a30f65709c161cb1c297fda9c46354a85d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | PGP là gì và vì sao từng gây tranh cãi?",
+      "body_review": {
+        "before": 12688,
+        "after": 12765,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/rieng-tu-tot-dep.md"
+      ],
+      "after": "1cc9d6bcedfe51134212c8ae1e846badc12fff45bb5bfa74334af55209ef8729",
+      "delta": [
+        [
+          30,
+          0,
+          [
+            "Bạn có thể hình dung công việc của người gửi bắt đầu trước lúc bấm nút gửi thư. Họ cần biết thư dành cho ai, có muốn người nhận kiểm tra được tên người viết hay không và phần nào của bức thư sẽ được giữ kín. Đến đầu bên kia, người nhận cũng có hai câu hỏi riêng. Mình có đọc được thư không? Điều gì cho biết thư đến từ đúng người mình đang đợi?\r\n",
+            "\r\n",
+            "## PGP giữ kín một lá thư điện tử như thế nào?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          33,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "tan-cong-thiet-bi-dau-cuoi.md": {
+      "before": "54d66ac9cd9252b28607bfc4995765bbd3a29f2a40f1c15caf96c14603297ec7",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Bảo mật thiết bị đầu cuối khi nhắn tin",
+      "body_review": {
+        "before": 10346,
+        "after": 10379,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/tan-cong-thiet-bi-dau-cuoi.md"
+      ],
+      "after": "fba01bef8baa798872de1f3fc4dfa7e12ec799f6c93814b894f12dd54b5f5e21",
+      "delta": [
+        [
+          39,
+          0,
+          [
+            "Bởi vậy, khi muốn biết ai có thể đọc một tin nhắn, hãy theo nó từ lúc người gửi gõ chữ cho tới lúc người nhận đọc xong và cất điện thoại đi.\r\n",
+            "\r\n",
+            "## Mã hóa đầu cuối bảo vệ tin nhắn đến đâu?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          42,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thuat-toan-double-ratchet.md": {
+      "before": "571ff01edec38da5df88dccc271efcef34c838c92982c8f13222b4d4966195fc",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Double Ratchet đổi khóa từng tin nhắn ra sao?",
+      "body_review": {
+        "before": 13315,
+        "after": 13341,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/thuat-toan-double-ratchet.md"
+      ],
+      "after": "124ec917ae10990c59f1ac59134298bfb2ded4ba4a145dde4f1e6e2e8590fcf8",
+      "delta": [
+        [
+          61,
+          1,
+          [
+            "Câu trả lời cần phân biệt phần việc diễn ra ngay khi cô bấm gửi với phần việc phải chờ đến lúc có thư trả lời.\r\n"
+          ]
+        ],
+        [
+          64,
+          0,
+          [
+            "\r\n",
+            "Tổ chức phát triển phần mềm nhắn tin bảo mật định nghĩa [hàm dẫn xuất khóa](https://nhavan.vn/bai-viet/giao-thuc-hkdf) là một hàm mật mã học chuyên biệt, có khả năng nhận vào một khóa hàm bí mật và ngẫu nhiên cùng với một số lượng dữ liệu đầu vào nhất định, sau đó lập tức trả về một khối dữ liệu đầu ra mà mắt thường hay các thuật toán phân tích cơ bản không thể nào phân biệt được với dữ liệu hoàn toàn ngẫu nhiên, với điều kiện tiên quyết là chiếc khóa ban đầu hoàn toàn không bị lộ lọt ra bên ngoài.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thuat-toan-sesame.md": {
+      "before": "3078e1b48088e2397edb73036c69b671c426c005f5c59a2c72c3ef719980b13d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Sesame quản lý phiên nhắn tin đa thiết bị",
+      "body_review": {
+        "before": 18875,
+        "after": 18953,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/thuat-toan-sesame.md"
+      ],
+      "after": "9620454d1889ad85bb3f36d03a96ffa3af6edbef293d37ed46094690e44c507f",
+      "delta": [
+        [
+          39,
+          0,
+          [
+            "Hãy thử nhớ lại lần gần nhất bạn thay điện thoại. Một người bạn vẫn có thể bấm vào đúng cái tên cũ để hỏi thăm. Còn bạn có thể đọc tin mới trên máy vừa mua, trong khi những câu chuyện từ năm ngoái vẫn nằm trên máy cũ. Việc gửi được một tin đến nơi và việc đem theo toàn bộ lịch sử trò chuyện sang thiết bị khác hóa ra là hai việc riêng biệt.\r\n",
+            "\r\n",
+            "## Vì sao một cuộc trò chuyện cần nhiều phiên mã hóa?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          42,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thuat-toan-shor.md": {
+      "before": "c860cd6de4dbe4f9bd6fa6a8a16df76893f99aa256f679adc166da9b4fe005e5",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thuật toán Shor và lịch sử máy tính lượng tử",
+      "body_review": {
+        "before": 11038,
+        "after": 11054,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-191109/thuat-toan-shor.md"
+      ],
+      "after": "cceb15c7621825ec36c56753e6ca09e9cf516d410324e222e8d25532db6ad398",
+      "delta": [
+        [
+          37,
+          1,
+          [
+            "Vậy trên dòng thời gian ấy, con số 1994 ghi lại chính xác sự kiện nào?\r\n"
+          ]
+        ],
+        [
+          40,
+          0,
+          [
+            "\r\n",
+            "Khi nhắc đến những thành tựu vĩ đại nhất trong lịch sử phát triển của khoa học máy tính lý thuyết, thuật toán Shor luôn chiếm một vị trí độc tôn và mang tầm ảnh hưởng thực tiễn sâu rộng đến mức chưa từng có.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "anh-sang-vu-tru.md": {
+      "before": "b19dcfd99f1f9575581d6640ecdfdf11f0c848f4a3015d109fd82a90f06e5695",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ánh sáng sao hay bức xạ nền nhiều hơn?",
+      "body_review": {
+        "before": 11107,
+        "after": 11129,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-073225/anh-sang-vu-tru.md"
+      ],
+      "after": "bf66138f7a5d97d487dc8e46624b8dce988bdef13afc37887ce44c296f258925",
+      "delta": [
+        [
+          29,
+          0,
+          [
+            "Nếu thay việc đếm hạt bằng việc cộng năng lượng chúng mang theo, ta còn đang so sánh cùng một điều không?\r\n",
+            "\r\n",
+            "## 2 nguồn sáng có lịch sử khác nhau\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          32,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "ao-giac-thoi-gian.md": {
+      "before": "337048ecf7ca4444c4236afa2473c4f8b7562df7ace619e8b80143720ac88ac8",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thời gian có tồn tại hay chỉ là ảo giác?",
+      "body_review": {
+        "before": 5655,
+        "after": 5768,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065752/ao-giac-thoi-gian.md"
+      ],
+      "after": "75494534402b62c4208b5e549d704718ff9b43d828af25a47c814c9d7d15c42e",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Hãy hình dung hai người cùng dự một buổi hòa nhạc. Một người say mê đến mức ngạc nhiên khi đèn bật sáng, người kia thỉnh thoảng lại nhìn giờ vì còn phải đón chuyến xe cuối. Cả hai có thể đồng ý với nhau về giờ mở màn và giờ tan buổi diễn. Điều họ kể khác nhau là đêm nhạc dài đến thế nào.\r\n",
+            "\r\n",
+            "Bây giờ hãy để hai người ấy mang theo hai chiếc đồng hồ đã chỉnh khớp nhau và hẹn gặp lại sau chuyến đi. Nếu lúc trở về hai mặt số chỉ khác nhau, ta cần hỏi những gì trước khi giải thích sự chênh lệch ấy?\r\n",
+            "\r\n",
+            "## Thời gian trên đồng hồ và trong cảm giác\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "buc-xa-hawking.md": {
+      "before": "cfc006a27db8473a931b62cc38f4cecffd7b8498f62015c16258c3f578d5c4f2",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Bức xạ Hawking chỉ có ở lỗ đen?",
+      "body_review": {
+        "before": 8998,
+        "after": 9017,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-075432/buc-xa-hawking.md"
+      ],
+      "after": "28119e99392bd5a5218e1c4a57dff9d816a275ca9c3e6cffab962439c2b58371",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Vậy điều gì có thể khiến khối lượng của một lỗ đen cô lập giảm dần theo thời gian?\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Năm 1974, nhà vật lý lý thuyết vĩ đại Stephen Hawking đã làm chấn động toàn bộ giới học thuật toàn cầu khi chính thức chứng minh bằng toán học rằng các cấu trúc lỗ đen trên thực tế có phát ra bức xạ và cuối cùng sẽ dần dần tan biến hoàn toàn khỏi vũ trụ. Trong suốt nhiều thập kỷ, khám phá mang tính nền tảng này luôn được giới hạn một cách nghiêm ngặt trong phạm vi của những thiên thể có lực hấp dẫn cực đoan nhất, nơi tồn tại một đường biên giới không thể quay đầu được gọi là chân trời sự kiện.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "chon-loc-vu-tru.md": {
+      "before": "787e98ac11dc674d6c9a7b69d67473e247517cc9be8fcce07633a91d0bc1ee48",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vũ trụ có trải qua chọn lọc tự nhiên?",
+      "body_review": {
+        "before": 7574,
+        "after": 7782,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-072713/chon-loc-vu-tru.md"
+      ],
+      "after": "b765f18bb9b6c2e642e24409123e76c28bcbac7e5721448f444dad73974f6226",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Hãy nghĩ đến một bãi sỏi sau mùa lũ. Những viên dễ vỡ đã vỡ, những viên cứng hơn còn nằm lại. Nếu chỉ nhìn bãi sỏi ở hai thời điểm, ta có thể nói tỷ lệ sỏi cứng đã tăng lên. Nhưng những viên còn nguyên có sinh ra một lứa sỏi con thừa hưởng độ cứng của chúng không?\r\n",
+            "\r\n",
+            "Câu hỏi nghe hơi lạ ấy lại rất cần khi ta mượn một khái niệm của sinh học để nói về các vì sao. Trong phép so sánh này, đâu là phần có thể quan sát và đâu là điều ta đang giả định thêm?\r\n",
+            "\r\n",
+            "## Thế nào là chọn lọc tự nhiên?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ],
+        [
+          39,
+          1,
+          [
+            "Hãy bắt đầu từ một quần thể sinh vật và xem điều gì có thể thay đổi sau nhiều thế hệ.\r\n"
+          ]
+        ],
+        [
+          42,
+          0,
+          [
+            "\r\n",
+            "Trên hành tinh Trái Đất của chúng ta, thực tế sinh học chỉ ra rằng tất cả các sinh vật sống đều bắt buộc phải tuân theo các quy tắc sinh tồn và luật lệ sinh thái nhất định, chịu ảnh hưởng sâu sắc của hiện tượng tiến hóa, trong đó bao gồm – và thông thường là chủ yếu nhất – diễn ra thông qua quá trình chọn lọc tự nhiên.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Nếu nhìn lên bầu trời lúc ấy, ta sẽ chưa thấy những chòm sao quen thuộc. Vậy dựa vào dấu vết nào còn đến được với chúng ta hôm nay, người ta có thể kể lại một thời kỳ trước cả khi những ngôi sao đầu tiên xuất hiện?\r\n"
+          ]
+        ],
+        [
+          70,
+          0,
+          [
+            "\r\n",
+            "Vũ trụ có một lịch sử tiến hóa vô cùng đáng kinh ngạc và thực tế là nó đã phải trải qua vô số thay đổi kịch liệt theo thời gian, quá trình này diễn ra hoàn toàn – theo như toàn bộ những gì mà khoa học vật lý hiện tại có thể hiểu – do các quá trình vật lý phát sinh đơn thuần từ các quy luật tự nhiên bất biến.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Thế nhưng dưới tác dụng của hấp dẫn, một đám khí có thể nóng lên khi co lại. Nhiệt từ đâu tới và bằng cách nào đám khí tiếp tục co được?\r\n"
+          ]
+        ],
+        [
+          164,
+          0,
+          [
+            "\r\n",
+            "Khi vũ trụ tiếp tục hành trình giãn nở và nhiệt độ của nó bắt đầu nguội dần, nhiều thay đổi lớn lao hơn nữa về mặt cấu trúc sẽ bắt đầu xảy ra. Khi mức năng lượng của các photon giảm xuống đến một mức đủ thấp để mất đi khả năng ion hóa, các hạt proton – và các loại hạt nhân nguyên tử nhẹ khác – cuối cùng cũng có thể kết hợp với các electron trôi nổi để chính thức hình thành nên các nguyên tử trung hòa – đây được xem là trạng thái vật chất ổn định hơn và có mức năng lượng nội tại thấp hơn rất nhiều so với trạng thái plasma bị ion hóa hoàn toàn vốn gồm các proton tự do – và các hạt nhân nguyên tử khác – hỗn loạn cùng với electron tự do.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "chu-ky-phi-hanh-gia.md": {
+      "before": "45dff0ce75809ff029f2947880e2ca3ad528e7fea488554cc6258e251344e2d1",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Phi hành gia Apollo 11 ký phong bì để làm gì?",
+      "body_review": {
+        "before": 8811,
+        "after": 8935,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-073638/chu-ky-phi-hanh-gia.md"
+      ],
+      "after": "56c07a5c760c9bc482d709d617b9ae315a0d05ff13c3da84488de9da989f10e1",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Một chữ ký của phi hành gia có giá trị bao nhiêu trước ngày phóng? Người sưu tầm có thể đưa ra một con số, nhưng không ai biết chắc sau chuyến bay sẽ có người mua với giá ấy hay không. Đó là chỗ khác nhau giữa những phong bì thường được gọi là bảo hiểm của phi hành đoàn và một hợp đồng bảo hiểm có ghi rõ số tiền chi trả.\r\n",
+            "\r\n",
+            "Với gia đình ở lại, điều đáng kể còn nằm ở thời điểm ký. Sau khi tàu rời bệ phóng, có những việc cả ba người có thể làm từ khoảng cách rất xa. Ngồi lại cùng nhau ký tên lên một phong bì để gửi về nhà thì không.\r\n",
+            "\r\n",
+            "## Rủi ro trước chuyến bay Apollo 11\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "dai-ngan-ha-tre-tho.md": {
+      "before": "032c3ed22072a5efba95b6c451ac75c4d6de313da707c059efdec46d7ec9102b",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Firefly Sparkle giống Ngân Hà thuở nhỏ ở đâu?",
+      "body_review": {
+        "before": 10064,
+        "after": 10181,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-073225/dai-ngan-ha-tre-tho.md"
+      ],
+      "after": "47eae9a8d7e152d3d167ca6d25b3412adc71cd6006a79b5ed807f41af46ef9d0",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Trên ảnh chụp, những đốm sáng ấy trông gần nhau đến mức người xem có thể tưởng mình đang nhìn vào một nhóm sao trong vùng trời lân cận. Thực ra giữa chúng ta và thiên hà ở xa còn có một khối lượng vật chất khổng lồ làm lệch đường đi của ánh sáng. Nhờ thế, hình ảnh đến được kính thiên văn vừa lớn hơn vừa bị kéo méo.\r\n",
+            "\r\n",
+            "Muốn biết các cụm sao vốn nằm cách nhau bao xa, người quan sát phải tính đến cả vật chất ở phía trước. Để kể chuyện một thiên hà thuở nhỏ, hóa ra trước tiên phải tìm hiểu một cụm thiên hà gần ta hơn nhiều.\r\n",
+            "\r\n",
+            "## Nhìn lại thời kỳ các thiên hà đang hình thành\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          30,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "duong-di-vien-dan.md": {
+      "before": "d1865df8db92f044019f3d3772ddda2b1fa106e10a06193e032fd6e6e9ac9672",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi nào quỹ đạo viên đạn là một parabol?",
+      "body_review": {
+        "before": 10218,
+        "after": 10330,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065752/duong-di-vien-dan.md"
+      ],
+      "after": "3470944a1a6692d4b3d33bf4ec08ee6651e69646fc78675d76d7398e68b1826d",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Hãy thử ném một quả bóng rồi vẽ hai dấu lên bức tường phía sau, một dấu ngang tầm tay lúc bóng rời tay và một dấu ngang nơi bóng chạm đất. Nếu đứng trên bậc thềm để ném, hai dấu ấy không còn ở cùng độ cao. Ngay cả khi bỏ qua không khí, thời gian bóng đi lên và thời gian bóng đi xuống cũng đã khác nhau.\r\n",
+            "\r\n",
+            "Trước khi trách công thức cho kết quả sai, ta có thể hỏi một câu giản dị hơn. Trong hình vẽ mà mình đang dùng, đâu là vị trí thả bóng và mặt đất nằm ở đâu so với vị trí ấy?\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Trong tiến trình phát triển của lịch sử khoa học, đặc biệt là trong lĩnh vực vật lý học cổ điển, việc sử dụng các mô hình lý tưởng hóa để giải thích các hiện tượng tự nhiên phức tạp là một phương pháp luận mang tính nền tảng và vô cùng phổ biến. Khi một năm học mới bắt đầu trên khắp thế giới, một thế hệ bao gồm nhóm học sinh trung học và những sinh viên đại học mới sẽ lần đầu tiên được tiếp cận và học vật lý, bắt đầu một cách nền tảng nhất với phân ngành cơ học và sự chuyển động của các vật thể.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "khoang-cach-big-bang.md": {
+      "before": "2624b2c34e36a67aff19d4442d9391f21e7689def4bb8af3a3ac60447937f15e",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Big Bang xảy ra ở đâu trong vũ trụ?",
+      "body_review": {
+        "before": 10837,
+        "after": 10951,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-072713/khoang-cach-big-bang.md"
+      ],
+      "after": "ac8f89ddbcf4c290e93e850cd29b95ac0708d8325b4b01dc155ad8fa817ea820",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Ta quen nhìn một đám pháo hoa nở rộng rồi lần theo các vệt sáng về chỗ quả pháo vừa nổ. Cách hình dung ấy có một điều kiện ít khi phải nói ra. Trước lúc có pháo hoa, khoảng trời chung quanh đã ở đó. Ta còn có thể chọn một mái nhà hay một ngọn cây làm mốc để chỉ vị trí tiếng nổ.\r\n",
+            "\r\n",
+            "Khi lần ngược lịch sử giãn nở của vũ trụ, chính khoảng cách giữa những nơi ta định dùng làm mốc cũng thay đổi. Vậy nếu không thể khoanh tròn một điểm trên bản đồ bầu trời, ta dựa vào đâu để nói về một quá khứ chung?\r\n",
+            "\r\n",
+            "## Vì sao khó hình dung nơi Big Bang xảy ra?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "khung-hoang-vat-ly.md": {
+      "before": "a11198f6801fecd5604fa8e650603fd4b855f105dfa28733802318dc6f34d3da",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vướng víu lượng tử và giới hạn của vật lý",
+      "body_review": {
+        "before": 8556,
+        "after": 8677,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065752/khung-hoang-vat-ly.md"
+      ],
+      "after": "b7ecdfa81174bc98319b3fa913df54335d270222c21e8ac130f4c424e60be37d",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Thử phát cho hai người hai bản ghi kết quả, mỗi người giữ một bản. Nhìn riêng, mỗi bản có thể cho thấy hai loại kết quả xuất hiện với tỷ lệ gần như nhau. Đặt hai bản cạnh nhau, ta mới hỏi được trong cùng một lượt đo, khi bên này ghi kết quả thứ nhất thì bên kia thường ghi gì.\r\n",
+            "\r\n",
+            "Sự trùng hợp tự nó chưa có gì lạ. Hai người cùng mở những phong bì đã được đánh số từ trước cũng có thể nhận được kết quả giống nhau. Điều làm câu chuyện trở nên thú vị là mỗi bên còn được chọn cách đo, và ta có thể đổi cách chọn ấy qua nhiều lượt.\r\n",
+            "\r\n",
+            "## Có thể hiểu toàn thể chỉ từ các bộ phận?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "nang-luong-lam-phat.md": {
+      "before": "22ff45c334f7f321cd541c2bc8ce461350427c984262129a986c5e76391535c4",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Lạm phát vũ trụ và bảo toàn năng lượng",
+      "body_review": {
+        "before": 4311,
+        "after": 4575,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-075711/nang-luong-lam-phat.md"
+      ],
+      "after": "962779b62038348e264364fea799e3ea72372f4e66e192800f1102a06f4a7235",
+      "delta": [
+        [
+          27,
+          1,
+          [
+            "Nếu thay vùng đang giãn nở bằng một chiếc hộp đặt trên bàn, ta có thể kiểm tra xem có nhiệt truyền qua thành hộp hay có vật gì đi vào, đi ra hay không. Với một vùng được vạch ra bằng cách chọn những thiên hà cùng tham gia vào dòng giãn nở, ta không có thành hộp như thế. Vậy phép cộng năng lượng sẽ bao gồm những gì?\r\n"
+          ]
+        ],
+        [
+          30,
+          0,
+          [
+            "\r\n",
+            "Trong cấu trúc nhận thức của vật lý học cổ điển và hệ thống giáo dục đại chúng, có một số nguyên lý được coi là chân lý bất di bất dịch, đóng vai trò như những trụ cột chống đỡ toàn bộ thế giới quan cơ học. Chúng ta luôn tin tưởng rằng trong một vũ trụ không ngừng vận động và thay đổi, vẫn có những giá trị không bao giờ biến suy.\r\n"
+          ]
+        ],
+        [
+          111,
+          0,
+          [
+            "Hãy hình dung nguồn phát gửi đi một dãy đỉnh sóng đều đặn. Ở nơi thu, người quan sát đếm xem trong một giây của đồng hồ bên cạnh mình có bao nhiêu đỉnh sóng đi qua. Nếu con số ấy nhỏ hơn tần số mà người phát ghi lại, ánh sáng thu được đã dịch về phía đỏ. Hai người có thể nhất trí về kết quả đó trước cả khi nhất trí về nguyên nhân.\r\n",
+            "\r\n",
+            "Muốn đi xa hơn, hãy thử thay đổi cách bố trí thí nghiệm. Trong trường hợp nào ta có thể giữ khoảng cách giữa nguồn và máy thu cố định? Trong trường hợp nào chính khoảng cách ấy lại thay đổi trong lúc ánh sáng đang đi?\r\n",
+            "\r\n",
+            "### Hành trình của photon và sự dịch chuyển đỏ trong không gian liên thiên hà\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          118,
+          2,
+          []
+        ],
+        [
+          193,
+          1,
+          [
+            "Một phép so sánh quen thuộc là thả một quả bóng rồi tính phần thế năng đã chuyển thành động năng. Ta biết chọn mặt đất làm mốc và có thể lặp lại thí nghiệm vào ngày mai trong những điều kiện gần như cũ. Khi đối tượng cần xét là cả vũ trụ đang giãn nở, điều gì trong cách làm quen thuộc ấy vẫn còn dùng được?\r\n"
+          ]
+        ],
+        [
+          196,
+          0,
+          [
+            "\r\n",
+            "Tại sao lại không thể xác định được khái niệm năng lượng một cách chặt chẽ trong một vũ trụ không có sự đối xứng chuyển dịch thời gian, điển hình như trong một vũ trụ đang giãn nở? Để hiểu rõ điều này, hãy xem xét một phép so sánh tương tự với lĩnh vực điện từ học. Khi các vật mang điện tích vật lý bị đẩy di chuyển xa nhau, ví dụ, nguyên lý cơ bản là vì hoặc có một lực bảo toàn tĩnh điện – như lực đẩy Coulomb giữa hai điện tích cùng dấu – đang trực tiếp đẩy chúng ra xa nhau, hoặc có một lực cơ học bên ngoài được áp dụng lên chúng qua một khoảng cách nhất định, thực hiện công vật lý lên các hạt đó để buộc chúng di chuyển ngược lại lực hút.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "ngoi-sao-dau-tien.md": {
+      "before": "7ae043de5e9e7f75d0509aebf8aeceda129fbb9ce98e9190b3855a21eb523909",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Làm sao tìm những ngôi sao đầu tiên?",
+      "body_review": {
+        "before": 6740,
+        "after": 6854,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-073225/ngoi-sao-dau-tien.md"
+      ],
+      "after": "2d798dcf860904999e9390f92539d653f16d157ec4cb8295ef4803f0dc524d51",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Một thiên hà vừa hình thành sao có thể đã trải qua nhiều đợt sinh thành và tàn lụi trước đó. Vật chất từ những ngôi sao đã chết hòa vào đám khí, rồi một phần đám khí lại tụ thành sao. Vì thế, một ngôi sao còn rất trẻ lúc phát ra ánh sáng mà ta thu được hôm nay vẫn có thể mang dấu vết của nhiều thế hệ đi trước.\r\n",
+            "\r\n",
+            "Người quan sát phải đọc hai câu chuyện trên cùng một dải sáng. Ánh sáng đã đi bao lâu mới tới đây? Và trước khi ánh sáng ấy rời ngôi sao, vật chất làm nên nó đã trải qua những gì?\r\n",
+            "\r\n",
+            "## Nhìn xa có đủ để tìm được sao đầu tiên?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          33,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "pha-huy-mat-trang.md": {
+      "before": "ba1f5992b4d8c22c007d788dfcdf3827c43ccfe0201deda39e84ee1f42fd17b3",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Trái Đất sẽ ra sao nếu mất Mặt Trăng?",
+      "body_review": {
+        "before": 10584,
+        "after": 10700,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-072713/pha-huy-mat-trang.md"
+      ],
+      "after": "4d4477d2a6e523753dae8de9329d435a4566102bbc467407a365dfb15f4da538",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Một người đi biển có lẽ sẽ để ý đến giờ nước lên. Người vẫn chờ đêm không trăng để quan sát những thiên thể mờ lại thấy bầu trời tối đi ngay lập tức. Cả hai đều có thể ghi nhận thay đổi trong một cuốn sổ tay. Còn nếu muốn biết mùa hè và mùa đông có khác trước không, ta phải chờ bao lâu?\r\n",
+            "\r\n",
+            "Thí nghiệm tưởng tượng này còn có một phiên bản khác. Giả sử ngay từ thuở ban đầu Trái Đất đã không có Mặt Trăng. Liệu khi ấy ta có thể lấy chính Trái Đất hôm nay, chỉ bớt đi một vệ tinh, làm điểm xuất phát hay không?\r\n",
+            "\r\n",
+            "## Mặt Trăng đã hình thành thế nào?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "phan-trong-luc-kha-thi.md": {
+      "before": "582886dd0b738b693687f7b03c0278cebe388392e913e1ced864fab539a6c4c9",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Phản trọng lực có khả thi không?",
+      "body_review": {
+        "before": 8076,
+        "after": 8193,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-075432/phan-trong-luc-kha-thi.md"
+      ],
+      "after": "463b6e574a6e6a6385be1553298bdf92c57140996114a8e0e085989d56f2fa55",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Trên phim, một chiếc bút vừa buông khỏi tay phi hành gia cứ lơ lửng trước mặt người ấy. Nếu chỉ nhìn chiếc bút, ta khó biết có lực nào đang kéo nó hay không. Hãy nhìn thêm bàn tay, người cầm bút và cả con tàu. Tất cả đều đang chuyển động quanh Trái Đất và cùng chịu tác dụng của hấp dẫn.\r\n",
+            "\r\n",
+            "Điều ta quan sát bằng mắt trong khoang là chuyển động của chiếc bút so với người vừa thả nó. Khi chuyển sang một thí nghiệm trong phòng đặt trên mặt đất, ta cần xác định lại vật nào được thả và lấy gì làm mốc để biết nó rơi theo hướng nào.\r\n",
+            "\r\n",
+            "## Vì sao phi hành gia trên quỹ đạo thấy mất trọng lượng?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "phuong-trinh-vu-tru.md": {
+      "before": "b3c5bf51d2767037094a9ee40d00e139f5d22f06367c7fb5c26bf0d5d6f6704d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Phương trình Friedmann mô tả vũ trụ ra sao?",
+      "body_review": {
+        "before": 14023,
+        "after": 14145,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-072713/phuong-trinh-vu-tru.md"
+      ],
+      "after": "4fbcae64197053044943f049ddb1baa42e93c8d9aa7e5e586dd89bb1c6961862",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Giả sử hai người đi xe đến cùng một nơi, vào cùng một lúc và với cùng tốc độ khi vừa tới đích. Nếu người thứ nhất đi chậm suốt nửa đường đầu còn người kia chỉ giảm tốc ở đoạn cuối, chưa chắc họ đã khởi hành cùng giờ. Biết quãng đường và tốc độ lúc đến nơi vẫn chưa đủ để tính thời gian đi.\r\n",
+            "\r\n",
+            "Ví dụ ấy giúp ta thấy một phần khó khăn khi muốn biết tuổi vũ trụ. Nhưng ở đây còn có một khác biệt. Khoảng cách giữa các thiên hà mà ta dùng để theo dõi sự giãn nở cũng thay đổi theo thời gian. Làm sao biết trước kia chúng cách nhau bao xa?\r\n",
+            "\r\n",
+            "## Từ tốc độ giãn nở đến lịch sử vũ trụ\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "tam-guong-phan-chieu.md": {
+      "before": "94b3f1134479ca86218078fe01b65a351123a7d1a6dd5a5f56a26883cb3d92a4",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Người ngoài hành tinh trong văn học",
+      "body_review": {
+        "before": 7933,
+        "after": 8048,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-062609/tam-guong-phan-chieu.md"
+      ],
+      "after": "1ec2f58b100b5478510bb99d77be84004ca267e5a2da66355489939359950625",
+      "delta": [
+        [
+          22,
+          0,
+          [
+            "Giả sử ở hành tinh kia, mỗi người chỉ được giữ một món đồ của người thân đã mất. Người mới đến có thể thấy luật lệ ấy quá khắt khe. Đến khi phải chọn giữa một bức ảnh, một lá thư và chiếc áo còn treo sau cửa, anh mới nhận ra cả ba thứ đều đang kể cho mình nghe những câu chuyện khác nhau về cùng một người.\r\n",
+            "\r\n",
+            "Trở lại căn nhà trên Trái Đất, có lẽ anh sẽ nhìn đống đồ cũ bằng con mắt khác. Nhà văn đã phải đưa nhân vật đi xa đến đâu để người đọc chịu dừng lại trước một chiếc áo vẫn thấy mỗi ngày?\r\n",
+            "\r\n",
+            "## Nhìn lại Trái Đất qua những thế giới tưởng tượng\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thanh-to-bui-sao.md": {
+      "before": "e243490ce14c2b4293825ad944ec9c1e181eb732882e4ea95430f22c9609d2dd",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao chúng ta được tạo nên từ bụi sao?",
+      "body_review": {
+        "before": 8501,
+        "after": 8523,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-074843/thanh-to-bui-sao.md"
+      ],
+      "after": "6af2a6cc3e7690ca874e68588ad417fc334a4b93fe5ed11383ed67d8d4f330c1",
+      "delta": [
+        [
+          26,
+          0,
+          [
+            "Có thể lần theo một vài nguyên tử trong cùng một cốc nước để thấy những lịch sử rất khác nhau ấy.\r\n",
+            "\r\n",
+            "## Những nguyên tố trong cơ thể đến từ đâu?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          33,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thuyet-tuong-doi-rong.md": {
+      "before": "db5a3e6c1e19afda3d54287a6871a6f5e276003ad9d1570a4dc3ffdede05697e",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thuyết tương đối rộng là gì?",
+      "body_review": {
+        "before": 16852,
+        "after": 16872,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-072713/thuyet-tuong-doi-rong.md"
+      ],
+      "after": "282c140d3cc64a3ef148833f59fc80cd2395db62d23ec44a7af0006b46f5ae41",
+      "delta": [
+        [
+          546,
+          1,
+          [
+            "Vướng mắc hiện ra rõ nhất khi ta cần đến cả hai cách mô tả trong cùng một bài toán.\r\n"
+          ]
+        ],
+        [
+          549,
+          0,
+          [
+            "\r\n",
+            "Việc lượng tử hóa thuyết tương đối rộng gặp phải nhiều thách thức kỹ thuật và khái niệm cơ bản, làm cho nó trở thành một vấn đề khó khăn hơn nhiều so với lượng tử hóa các lực cơ bản khác. Một khó khăn chính là tính không thể tái chuẩn hóa của thuyết tương đối rộng khi được xử lý như một lý thuyết trường lượng tử thông thường.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thuyet-tuong-doi.md": {
+      "before": "81f290e7d48a23fcd370eee0d02f1f3c44c1aa3524fd77c13ad97321321dc2b1",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nguyên lý tương đối của Galileo còn đúng?",
+      "body_review": {
+        "before": 8233,
+        "after": 8346,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-075432/thuyet-tuong-doi.md"
+      ],
+      "after": "50864ce088eae34679bd401f7cf0da28ff522efac4d80025d5362bd18a0a3ef9",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Bây giờ nhờ một người đứng trên bờ nhìn qua cửa kính đúng lúc giọt nước rời tay bạn. Trong thời gian giọt nước rơi xuống sàn, con tàu đã đi thêm một đoạn. Người trên bờ có thể thấy giọt nước vừa rơi vừa tiến về phía trước, còn bạn lại thấy nó rơi thẳng xuống chỗ đã đánh dấu dưới chân.\r\n",
+            "\r\n",
+            "Hai người có thể bất đồng về hình dạng đường đi mà vẫn chỉ đúng cùng một vết nước trên sàn tàu. Vậy khi mô tả một chuyển động, ta phải nói rõ mình đang đứng ở đâu, và những điều gì cả hai người đều có thể kiểm tra?\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Khi diễn ngôn khoa học đại chúng nhắc đến cụm từ _thuyết tương đối,_ hầu hết mọi người trong xã hội hiện đại đều lập tức liên tưởng và nghĩ ngay đến nhà vật lý học thiên tài Albert Einstein (1879 – 1955). Thật vậy, lịch sử vật lý học đã ghi nhận rằng hai hệ thống lý thuyết tương đối vĩ đại của Albert Einstein – bao gồm lý thuyết tương đối hẹp được công bố vào năm 1905 và lý thuyết tương đối rộng được hoàn thiện vào năm 1915 – đã thực sự mang đến một cách nhìn hoàn toàn mới mẻ, mang tính cách mạng về cấu trúc của toàn bộ Vũ trụ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "ton-tai-chat-toi.md": {
+      "before": "520d6769b2f3a9c7cc461c5790de98af06d93fec56870779899113b1a78ac49b",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Không gian có cần năng lượng tối?",
+      "body_review": {
+        "before": 6619,
+        "after": 6841,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-072713/ton-tai-chat-toi.md"
+      ],
+      "after": "ad18599818badac7fe39a48a8bb253b154b86f0c49dc8fc4f7805c8180633405",
+      "delta": [
+        [
+          26,
+          0,
+          [
+            "Lấy hết đồ đạc khỏi một căn phòng, ta vẫn có thể đo khoảng cách giữa hai bức tường. Hút bớt không khí, ta lại có một nghĩa khác của chữ trống. Nhưng ngay cả khi không còn một phân tử khí nào trong phòng, ánh sáng từ ngọn đèn bên ngoài vẫn có thể lọt qua cửa sổ.\r\n",
+            "\r\n",
+            "Đến khi nói về một vùng không gian trong mô hình vũ trụ, danh sách những thứ cần kể đến còn dài hơn. Ta đã bỏ qua vật chất nào, có tính đến bức xạ không, và phương trình đang dùng cho phép khoảng cách giữa hai điểm biến đổi ra sao theo thời gian?\r\n",
+            "\r\n",
+            "## Không gian trống có nghĩa là gì?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          29,
+          2,
+          []
+        ],
+        [
+          184,
+          1,
+          [
+            "Trong mô hình vũ trụ học chuẩn, năng lượng tối chiếm khoảng 68% tổng mật độ năng lượng của vũ trụ hiện nay. Con số ấy phụ thuộc vào mô hình dùng để diễn giải các phép đo. Muốn biết tỷ lệ này trong quá khứ và tương lai, cần xem từng thành phần trong vũ trụ thay đổi ra sao khi không gian giãn nở.\r\n",
+            "\r\n",
+            "Hãy xét một vùng có thể tích tăng gấp đôi cùng với sự giãn nở của vũ trụ. Nếu số hạt vật chất trong vùng không đổi, mật độ số hạt giảm còn một nửa. Với một hằng số vũ trụ, mật độ năng lượng tương ứng lại giữ nguyên. Hai cách biến đổi khác nhau ấy sẽ để lại dấu vết khác nhau trong lịch sử giãn nở.\r\n",
+            "\r\n",
+            "Điều các nhà quan sát tìm kiếm là liệu những phép đo ở nhiều khoảng cách có còn phù hợp với cùng một giá trị mật độ năng lượng tối hay không.\r\n",
+            "\r\n",
+            "### Sự hằng định hay tiến hóa của năng lượng tối?\r\n"
+          ]
+        ],
+        [
+          187,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "trong-luong-hap-dan.md": {
+      "before": "bd36285a04d78ad4ac47643cfb6abb53a460080c1bd78b90078dbfefae5fae09",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khối lượng quán tính và khối lượng hấp dẫn",
+      "body_review": {
+        "before": 8205,
+        "after": 8315,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065752/trong-luong-hap-dan.md"
+      ],
+      "after": "7f1bae7b5bea59fd2fa1b9b4b912470ed63d99ab042afd2aab7b8df2a0f22ef3",
+      "delta": [
+        [
+          27,
+          0,
+          [
+            "Bạn đặt một chiếc va li lên xe đẩy ở sân ga. Khi xe đã chạy đều, có khi chỉ cần đẩy rất nhẹ để bù lại ma sát. Nhưng để đưa xe từ chỗ đứng yên lên ngang tốc độ bước chân trong cùng một giây, chiếc va li càng đầy càng đòi hỏi bạn đẩy mạnh.\r\n",
+            "\r\n",
+            "Muốn biết chiếc va li có quá nặng để mang lên tàu hay không, bạn thường làm một việc khác hẳn. Bạn nhấc nó khỏi mặt đất. Vì sao cảm giác ở tay trong hai lần thử khác nhau ấy đều giúp bạn đoán được trong va li có bao nhiêu đồ?\r\n",
+            "\r\n",
+            "## Đo khối lượng bằng cách đẩy và thả rơi\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          30,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "trong-luong-khoi-luong.md": {
+      "before": "f86f88c10ef835c4f34d135414927c987c09a92426365676d272e41664077170",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Trọng lượng và khối lượng khác nhau thế nào?",
+      "body_review": {
+        "before": 7439,
+        "after": 7553,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065752/trong-luong-khoi-luong.md"
+      ],
+      "after": "ec52ac712dcbd8133cc8dfb05fa3c809e1797356c3baea10a0af3cc9d5bd0a39",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Giả sử bạn mang theo cả chiếc cân đĩa và một chiếc cân có lò xo. Ở nhà, đặt túi gạo lên một đĩa và đặt quả cân lên đĩa kia, bạn thấy đòn cân nằm ngang. Đem nguyên bộ ấy lên Mặt Trăng, cả hai bên cùng bị hút yếu hơn nên đòn cân vẫn thăng bằng. Còn chiếc lò xo treo túi gạo sẽ dãn ít hơn trước.\r\n",
+            "\r\n",
+            "Vậy con số đọc trên cân cho biết điều gì? Muốn trả lời, ta cần biết chiếc cân so sánh túi gạo với một vật mẫu có khối lượng đã biết hay suy ra khối lượng của nó từ độ lớn của một lực.\r\n",
+            "\r\n",
+            "## Vì sao ta quen nói cân nặng bằng kilôgam?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "trung-tam-vu-tru.md": {
+      "before": "e8f05e92bdb7f66969a5da8ac2d5dd3de69edd8cf2add6fa70a1467f0ec75f95",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Trái Đất có nằm ở trung tâm vũ trụ?",
+      "body_review": {
+        "before": 9328,
+        "after": 9450,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-072713/trung-tam-vu-tru.md"
+      ],
+      "after": "3938872cff91976c239176c07264fc0f6d7be8151c8b8b84d3831e55ce51604f",
+      "delta": [
+        [
+          42,
+          1,
+          [
+            "Hãy tưởng tượng hai người đứng trên hai con thuyền giữa biển trong một buổi có sương mù. Mỗi người vẽ lên bản đồ đường ranh xa nhất mà mình còn thấy được. Hai vòng tròn có thể chồng lên nhau một phần, và mỗi người đều có lý khi đặt thuyền của mình vào giữa vòng tròn vừa vẽ. Chẳng ai vì thế mà biết đâu là chính giữa biển.\r\n",
+            "\r\n",
+            "Trong vũ trụ, điều giới hạn tầm nhìn còn liên quan đến thời gian ánh sáng có thể đi từ nơi này đến nơi khác. Nếu đổi chỗ quan sát, những vùng nào sẽ nằm trong tầm nhìn của cả hai người và những vùng nào chỉ một người thấy được?\r\n"
+          ]
+        ],
+        [
+          45,
+          0,
+          [
+            "\r\n",
+            "Ngước nhìn lên bầu trời đêm đầy sao lấp lánh, từ những thuở bình minh của nền văn minh, con người đã luôn khao khát đi tìm câu trả lời cho vị trí của chính mình giữa chốn không gian bao la vô tận. Xuyên suốt chiều dài lịch sử, một trong những câu hỏi dai dẳng và cũng đầy kiêu hãnh nhất mà nhân loại từng đặt ra là: _Liệu Trái Đất, với tất cả sự sống diệu kỳ đang nảy nở trên đó, có phải là trung tâm của toàn bộ vũ trụ hay không?._ Câu hỏi này không chỉ đơn thuần là một phép đo về mặt tọa độ không gian, mà nó còn chạm đến tận cùng sâu thẳm của triết học và thần học, định hình nên cách chúng ta tự nhận thức về sự tồn tại và tầm quan trọng của giống loài mình.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "vien-vong-james-webb.md": {
+      "before": "b4f5bb2350f53f2c147ae47743b34d9d23fc608b8e7ee77897609800cde93362",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Kính James Webb nhìn thấy gì ở vũ trụ sơ khai?",
+      "body_review": {
+        "before": 9652,
+        "after": 9771,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-073225/vien-vong-james-webb.md"
+      ],
+      "after": "b5a173bd05137bcb37cff06fe1867b07ebe45f44e327334e4eae8a24faff5552",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Một bức ảnh do kính thiên văn gửi về có thể cho ta biết ánh sáng mạnh nhất ở vùng bước sóng nào. Nhưng một đốm đỏ trên ảnh chưa đủ để kết luận đó là một thiên hà rất xa. Bụi trên đường đi cũng có thể khiến ánh sáng đến kính trông đỏ hơn.\r\n",
+            "\r\n",
+            "Bởi vậy, sau khi tìm được một đốm sáng đáng chú ý, người quan sát còn muốn tách ánh sáng thành một dải để tìm những dấu vết quen thuộc của các nguyên tố. Nếu nhận ra cả một nhóm vạch đã cùng dịch đi, ta có thêm căn cứ để ước tính khoảng thời gian mình đang nhìn ngược về quá khứ.\r\n",
+            "\r\n",
+            "## Ánh sáng hồng ngoại kể gì về các thiên hà xa?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "vu-no-lon-chua.md": {
+      "before": "eabb8743547c80c5879e8fdd26537cbc1ecda9bb08528928c6638eb6949846c7",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khoa học có thể nói gì về Chúa và Big Bang?",
+      "body_review": {
+        "before": 9732,
+        "after": 9842,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065752/vu-no-lon-chua.md"
+      ],
+      "after": "80827109b835117109fd1f93ca8413d23ca6eb3426efbbfca43a1a0be2620978",
+      "delta": [
+        [
+          34,
+          1,
+          [
+            "Hãy lấy một câu hỏi hẹp hơn. Nếu vũ trụ từng nóng và đặc hơn rất nhiều, liệu ngày nay ta còn có thể thu được ánh sáng từ thời kỳ xa xưa ấy không? Với câu hỏi này, người ta có thể tính trước một số đặc điểm của bức xạ cần tìm rồi thiết kế thiết bị để đo. Kết quả đo có thể buộc người nêu giả thuyết sửa lại điều mình đã nghĩ.\r\n",
+            "\r\n",
+            "Còn khi một người hỏi vì sao có vũ trụ để chúng ta quan sát, họ có đang đòi hỏi cùng một loại câu trả lời hay đang muốn biết một điều khác?\r\n"
+          ]
+        ],
+        [
+          37,
+          0,
+          [
+            "\r\n",
+            "Trong suốt chiều dài lịch sử của nền văn minh nhân loại, khát vọng mãnh liệt nhất của trí tuệ con người luôn là việc giải mã và thấu hiểu tận cùng cội nguồn của vạn vật. Tại trung tâm của vũ trụ mà chúng ta đang sinh tồn, mục tiêu tối thượng và cốt lõi nhất của mọi nỗ lực khoa học là không ngừng làm sáng tỏ đến mức tối đa tất cả mọi hiện tượng mà hệ thống giác quan và các công cụ đo lường của chúng ta có khả năng tri giác, quan sát và định lượng được dưới một hình thức vật lý nào đó.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "vu-tru-day-cat.md": {
+      "before": "45cb0cdde5c5b2c94720d1bb7a749b9cc4079866d614dc2b7623b6057c6f0e37",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thế giới trong hạt cát dưới kính hiển vi",
+      "body_review": {
+        "before": 7266,
+        "after": 7307,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-073638/vu-tru-day-cat.md"
+      ],
+      "after": "c242ed64f8da9825b041be000a31eaf026191f239e9d61981b7434634537874f",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Hãy thử chia những hạt ấy thành hai nhóm theo kích thước rồi chia lại theo vật liệu. Một mảnh vỏ sò có thể nằm cạnh một hạt thạch anh ở lần đầu và cách rất xa nó ở lần sau.\r\n"
+          ]
+        ],
+        [
+          26,
+          0,
+          [
+            "\r\n",
+            "Trong nhận thức thông thường của nhân loại, cát thường được xem là một vật chất vô tri, vụn vặt và mang tính biểu tượng cho sự nhỏ bé hoặc số lượng vô hạn không thể đếm xuể. Khi chúng ta tản bộ dọc theo những bờ biển dài, bước chân qua những cồn cát nhấp nhô hay lặng nhìn những sa mạc mênh mông, thứ đập vào mắt chỉ là một thảm màu vàng nâu đồng nhất, một sự pha trộn mờ nhạt của vô số những hạt đá siêu nhỏ dường như không có bất kỳ đặc điểm nhận dạng nào.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "vu-tru-mo-rong.md": {
+      "before": "05787f62b62d503b36cae20e0b51e34624064804a0e80a2fb45291e8f886e272",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vũ trụ quan sát được rộng đến đâu?",
+      "body_review": {
+        "before": 5462,
+        "after": 5588,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065752/vu-tru-mo-rong.md"
+      ],
+      "after": "50241d3d6f2b7b5b90855ab61674afd64a3e367819384a9c811453c511f9b4f7",
+      "delta": [
+        [
+          40,
+          1,
+          [
+            "Khi nói một vật đi nhanh đến đâu, ta hãy hỏi thêm ai đang đo và người ấy dùng đồng hồ, thước đo đặt ở đâu.\r\n"
+          ]
+        ],
+        [
+          43,
+          0,
+          [
+            "\r\n",
+            "Nếu có một quy tắc vật lý mang tính chất phổ quát mà hầu hết mọi người đều có thể ghi nhớ về vũ trụ, thì đó chính là sự tồn tại của một giới hạn tốc độ tối thượng mà hoàn toàn không có bất cứ thứ gì có thể vượt qua: Đó là tốc độ ánh sáng truyền trong môi trường chân không. Các định luật vật lý đã quy định rất rõ ràng về các giới hạn của vật chất trước ngưỡng cửa này.\r\n"
+          ]
+        ],
+        [
+          80,
+          0,
+          [
+            "Ví dụ, ta chọn hai thiên hà cùng tham gia vào sự giãn nở và cách nhau rất xa. Muốn biết khoảng cách giữa chúng tăng bao nhiêu trong một giây, ta phải quy ước cách xác định khoảng cách ở hai thời điểm. Đó là một công việc khác với đo vận tốc của vật vừa bay ngang qua kính thiên văn.\r\n",
+            "\r\n",
+            "### Hằng số Hubble và tốc độ lùi xa của các thiên hà\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          83,
+          2,
+          []
+        ],
+        [
+          168,
+          0,
+          [
+            "Ánh sáng cho ta biết thiên hà trông như thế nào lúc nó phát ra ánh sáng ấy. Muốn nói thiên hà hiện cách ta bao xa, ta còn cần một mô hình về sự giãn nở.\r\n",
+            "\r\n",
+            "### Bức tranh quá khứ và việc tính toán khoảng cách thực sự\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          173,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "du-lieu-ca-nhan.md": {
+      "before": "e646214fe6ee713012cfdc6a8fddb39ef7e5b3aa31c6e6c8b54c9c8cd4499dba",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Lộ thông tin cá nhân, cần làm gì trước?",
+      "body_review": {
+        "before": 13785,
+        "after": 13906,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063915/du-lieu-ca-nhan.md"
+      ],
+      "after": "2086c3974e158460868ae81e9fd12d5a2a211effdf476b060face199115be8df",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Có những thông báo chỉ ghi rằng tài khoản của bạn có liên quan đến một vụ rò rỉ. Hãy giữ lại thông báo và tự mở ứng dụng của đơn vị cung cấp dịch vụ để đọc chi tiết. Một địa chỉ email nằm trong danh sách khách hàng và một hộp thư đã có người lạ đăng nhập là hai tình huống rất khác nhau.\r\n",
+            "\r\n",
+            "Trong lúc chờ phản hồi, bạn có thể ghi lại điều chính mình quan sát được, chẳng hạn thời điểm nhận cảnh báo, giao dịch nào bạn không thực hiện và tài khoản nào bạn vẫn truy cập được. Những thông tin ấy giúp người hỗ trợ biết việc gì cần xử lý trước.\r\n",
+            "\r\n",
+            "## Xác định dữ liệu nào đã bị lộ\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "duong-cong-kham-pha.md": {
+      "before": "068202cfd1b170b6661586b031cd90d80e8a264d0ec490e9ff606cedd7de446f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | AI thay đổi cách khám phá khoa học ra sao?",
+      "body_review": {
+        "before": 6676,
+        "after": 6791,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063915/duong-cong-kham-pha.md"
+      ],
+      "after": "7cf46ac48ecb97488ac516052835eba42010329655513b66e8a3eec2df6de6b5",
+      "delta": [
+        [
+          21,
+          0,
+          [
+            "Thử theo dõi một nhóm đang tìm các bản in khác nhau của một cuốn sách cũ. Phần mềm nhận dạng chữ giúp họ tìm được một câu văn trong hàng nghìn trang báo chỉ trong một buổi. Đến lúc mở ảnh chụp ra xem, họ mới thấy nhiều tờ báo cùng đăng lại một đoạn trích, có bản ghi sai ngày và có bản mất hẳn tên dịch giả.\r\n",
+            "\r\n",
+            "Nếu mục đích chỉ là tìm một nơi có câu văn, công việc đã gần xong. Nếu muốn biết câu ấy xuất hiện lần đầu ở đâu, danh sách dài vừa nhận được lại là điểm bắt đầu cho một công việc mất nhiều ngày.\r\n",
+            "\r\n",
+            "## Một khâu nhanh hơn có rút ngắn cả nghiên cứu?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          24,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "gia-tri-lao-dong.md": {
+      "before": "6eef6e1336b26d4cb0c2ef1dbe1b3f449b288d2b159e40369c8464b62dac2b33",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Giá trị của lao động trong kỷ nguyên AGI",
+      "body_review": {
+        "before": 5094,
+        "after": 5202,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063915/gia-tri-lao-dong.md"
+      ],
+      "after": "412b72c399d68c87dffb6824eae4c9ef47f4bc2f2d9f2f8f04dcad4f8a893f4b",
+      "delta": [
+        [
+          22,
+          0,
+          [
+            "Hãy thử tách một ngày làm việc thành những việc mà bạn muốn giữ và những việc bạn sẵn lòng để người khác làm thay. Một người thợ có thể rất muốn bỏ quãng đường đi xa mỗi sáng, bớt những giờ chờ vật liệu, nhưng vẫn muốn tự tay lắp cánh cửa cuối cùng để biết nó đóng có êm không.\r\n",
+            "\r\n",
+            "Nếu có một cỗ máy làm được cả ba việc, người thợ đã được giải phóng khỏi điều gì và phải từ bỏ điều gì? Câu trả lời có thể khác nhau ngay giữa hai người cùng nghề, cùng xưởng và nhận cùng một mức lương.\r\n",
+            "\r\n",
+            "## Con người trân trọng công việc họ làm hàng ngày đến mức nào?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "phep-tinh-nhan-tao.md": {
+      "before": "a3ae640c10a3bd733c98da596abe59381b6075ff16f05c5c97138b07696fa943",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Não người và Transformer xử lý tin ra sao?",
+      "body_review": {
+        "before": 11291,
+        "after": 11414,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063915/phep-tinh-nhan-tao.md"
+      ],
+      "after": "d7259351d82e5f255018356de275b0216e6a690a02c220ac4bed4c1aa6728501",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Thử đưa cho hai người một dãy số rồi yêu cầu tính tổng. Một người cộng từ trái sang phải, người kia ghép những số vừa đủ thành chục trước. Nếu chỉ giữ lại đáp số, ta đã bỏ mất phần có thể cho biết hai người làm khác nhau ở đâu. Thay thứ tự các số, ghi thời gian làm bài hoặc xem lại những lần nhầm có thể gợi thêm vài đầu mối.\r\n",
+            "\r\n",
+            "Với một câu còn thiếu chữ, việc so sánh khó hơn. Có khi nhiều chữ đều hợp nghĩa. Ta cần giải thích cả những lần người và máy cùng chọn một chữ lẫn những lần chỉ đổi vài tiếng đầu câu mà hai bên đã chọn khác nhau.\r\n"
+          ]
+        ],
+        [
+          26,
+          0,
+          [
+            "\r\n",
+            "Não người và mạng Transformer đang được đặt cạnh nhau thường xuyên hơn bao giờ hết. Một mô hình ngôn ngữ có thể tóm tắt văn bản, viết mã, giải toán, trò chuyện bằng giọng điệu ấm áp và nhận lỗi khi bị chỉ ra sai sót. Trước những biểu hiện ấy, nhiều người đi đến một suy luận tự nhiên: Nếu máy làm được điều con người làm, hẳn bên trong máy đang diễn ra điều tương tự như trong đầu con người. Thuật ngữ _mạng neuron,_ _chú ý,_ _học_ và _bộ nhớ_ khiến suy luận đó càng có vẻ hiển nhiên. Tuy nhiên, mỗi thuật ngữ trên đều là một sự vay mượn. _Chú ý_ trong Transformer là một phép tính trung bình có trọng số. _Học_ thường chỉ diễn ra trong một giai đoạn tách biệt. _Bộ nhớ_ có thể là một vùng lưu dữ liệu tạm trên phần cứng. Dùng chung tên gọi không bảo đảm dùng chung cơ chế. Ở chiều ngược lại, cơ chế khác nhau cũng không tự động phủ nhận năng lực. Máy bay không vỗ cánh nhưng vẫn bay. Câu hỏi đáng đặt ra vì thế không phải là _bên nào thông minh hơn,_ mà là _mỗi bên được tổ chức ra sao để làm được điều nó làm._\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thao-tung-nhan-thuc.md": {
+      "before": "c796ba6d272b799843ab9e9b8fb61489178e0795ee76cd9fa11350bffa2ef1c9",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi câu trả lời của AI bị thao túng",
+      "body_review": {
+        "before": 7040,
+        "after": 7258,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-070519/thao-tung-nhan-thuc.md"
+      ],
+      "after": "417116e531cafb235905eb707efdceffc1af84c0ef76b8de7f792c12070a34e5",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Giả sử một câu trả lời cho biết số người đọc sách đã tăng gấp đôi. Bạn tìm được bản tin mà câu trả lời dẫn lại. Ở đó, dòng tít nói đến người đọc, còn bảng thống kê bên dưới lại đếm số lượt mượn sách ở thư viện. Một người quay lại mượn cuốn thứ hai đã góp thêm một lượt mà không làm tăng số người.\r\n",
+            "\r\n",
+            "Chỉ cần thay một danh từ, cả ý nghĩa của con số đã khác. Muốn kiểm tra, bạn có thể bắt đầu từ tên cột trong bảng, dòng ghi đơn vị tính và chú thích về cách người lập bảng thu thập dữ liệu.\r\n",
+            "\r\n",
+            "## Khi câu trả lời trôi chảy khiến ta quên kiểm tra\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          29,
+          2,
+          []
+        ],
+        [
+          46,
+          1,
+          [
+            "Ta dễ nhận ra một lời quả quyết quá đà khi đã biết rõ đề tài. Khó hơn là lúc ta hỏi về một việc hoàn toàn mới. Khi ấy, ngay cả việc chọn câu hỏi tiếp theo cũng có thể phụ thuộc vào cách câu trả lời đầu tiên giới thiệu vấn đề.\r\n"
+          ]
+        ],
+        [
+          49,
+          0,
+          [
+            "\r\n",
+            "Nhận thức của con người không phải là quá trình thu nhận thông tin thụ động. Theo lý thuyết nhận thức của Jean Piaget (1896 – 1980), não bộ liên tục xây dựng và điều chỉnh các sơ đồ tư duy – schema – dựa trên kinh nghiệm mới. Điều này có nghĩa là mỗi người tiếp nhận cùng một thông tin nhưng xử lý nó qua lăng kính khác nhau tùy thuộc vào nền tảng văn hóa, giáo dục, cảm xúc và ký ức cá nhân.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "Nếu chỉ có ít thời gian, hãy chọn kiểm tra câu mà bạn định dựa vào để quyết định một việc. Ghi riêng câu ấy, giữ cả những chữ chỉ phạm vi như _trong nhóm được hỏi_ hay _kể từ năm ngoái,_ rồi tìm đoạn tương ứng trong tài liệu gốc.\r\n"
+          ]
+        ],
+        [
+          216,
+          0,
+          [
+            "\r\n",
+            "Trước khi một mô hình AI được huấn luyện, dữ liệu đầu vào phải trải qua quá trình thu thập, lọc và chuẩn hóa. Đây là phòng tuyến đầu tiên chống lại đầu độc dữ liệu, nhưng cũng là phòng tuyến đối mặt với thách thức quy mô lớn nhất. Các kho dữ liệu huấn luyện cho mô hình ngôn ngữ lớn thường chứa hàng nghìn tỷ token – tương đương với hàng triệu cuốn sách – thu thập từ hàng chục triệu nguồn khác nhau.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "tiep-nhan-cai-moi.md": {
+      "before": "5868a1334105d4a2550088d1f179800aa6ad7bc4d4d2a33fb28a786463dd2dba",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Từ máy in đến AI, ta đón nhận cái mới ra sao?",
+      "body_review": {
+        "before": 11574,
+        "after": 11691,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065407/tiep-nhan-cai-moi.md"
+      ],
+      "after": "12f4d04ae08c7698878b6f61973dd14f005acf3e649400f866ac733d0c4f498a",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Giả sử một người biên tập nhận được đoạn giới thiệu cho lần tái bản một cuốn sách. Bản thảo nhắc đúng tên nhân vật, kể đúng cốt truyện nhưng dẫn một câu rất hay mà chị không nhớ đã đọc ở đâu. Công việc tưởng chỉ còn là sửa vài chữ bỗng thành việc lật lại từng trang, tra cả bản dịch cũ và hỏi người đã soạn lời giới thiệu.\r\n",
+            "\r\n",
+            "Nếu tính từ lúc nhận đề bài đến lúc có đoạn văn đầu tiên, công cụ mới có thể đã tiết kiệm nhiều giờ. Nếu tính đến lúc người biên tập dám ký tên cho in, ta còn phải kể thêm những công việc nào?\r\n",
+            "\r\n",
+            "## Điều gì thay đổi khi một công cụ mới xuất hiện?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "lich-su-chu-cai.md": {
+      "before": "fb92baeaa688fc1ac52f1f2572c6b6e3536d0585f0151106305c3626f6ccfc2a",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao chữ hoa và chữ thường khác hình nhau?",
+      "body_review": {
+        "before": 6504,
+        "after": 6729,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065407/lich-su-chu-cai.md"
+      ],
+      "after": "fc1503a31bd1d896fa99287e2879c5d995030da13fc4e9fd4c925fd5c62a3570",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Còn một thí nghiệm nhỏ ngay trên trang sách này. Hãy nhìn chữ a đang in trước mắt rồi viết nó lên giấy như khi bạn ghi vội địa chỉ của một người quen. Tùy kiểu chữ mà bạn đang đọc, có thể một chữ có thêm nét cong ở phía trên trong khi chữ kia chỉ có một vòng kín và một nét sổ. Cả hai vẫn là chữ thường.\r\n",
+            "\r\n",
+            "Vậy chuyện gì đã xảy ra giữa lúc một người cầm bút viết cho riêng mình và lúc người khác phải chọn một khuôn chữ để in cho hàng nghìn người cùng đọc?\r\n",
+            "\r\n",
+            "## Một chữ cái có thể có mấy hình dạng?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ],
+        [
+          43,
+          1,
+          [
+            "Có thể bắt đầu bằng việc nhìn thật gần những nét chữ còn lại trên mặt đá của một tấm bia.\r\n"
+          ]
+        ],
+        [
+          46,
+          0,
+          [
+            "\r\n",
+            "Chữ hoa Latinh, hay còn gọi là majuscule, có nguồn gốc trực tiếp từ hệ thống chữ viết dùng để khắc trên các công trình kiến trúc và bia đá của La Mã cổ đại, được các nhà nghiên cứu cổ văn tự học gọi là Capitalis Monumentalis. Hình thức chữ khắc này đạt đến đỉnh cao của sự tinh tế trong giai đoạn từ thế kỷ I trước Công nguyên đến thế kỷ II, tiêu biểu nhất là những dòng chữ khắc trên Cột Trajan, Trajan's Column, tại Roma, được dựng vào năm 113.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Hãy thử viết cùng một chữ bằng đầu bút chì rồi bằng cạnh rộng của một mẩu phấn. Với phấn, chỉ một lần xoay cổ tay cũng làm bề ngang của nét thay đổi. Đặt hai chữ cạnh nhau, bạn có thể nhận ra dấu vết của dụng cụ dùng để viết ngay cả khi người viết đã đi khỏi.\r\n"
+          ]
+        ],
+        [
+          102,
+          0,
+          [
+            "\r\n",
+            "Trong khoa học lịch sử chữ viết, paleography, có một nguyên tắc cơ bản mà các học giả thường gọi là _sự quyết định luận của công cụ,_ tool determinism: Hình dạng của một ký tự không chỉ phản chiếu ý định của người viết, mà còn – và thường là chủ yếu – phản chiếu khả năng và giới hạn của công cụ được dùng để tạo ra nó.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Khi một con chữ được đúc để dùng lại trên nhiều trang, quyết định của người làm khuôn có thể đi xa hơn rất nhiều so với nét bút của một người chép sách trong phòng làm việc của mình.\r\n"
+          ]
+        ],
+        [
+          170,
+          0,
+          [
+            "\r\n",
+            "Trước khi máy in ra đời, mỗi bản thảo là một thực thể duy nhất, phản chiếu phong cách cá nhân của người chép sách và điều kiện cụ thể của thời điểm và địa điểm chép. Dù Carolingian Minuscule đã cung cấp một chuẩn mực rộng, vẫn còn rất nhiều sự biến thiên trong thực tế: Một từ giống nhau có thể được viết theo nhiều cách khác nhau bởi những người chép sách khác nhau, thậm chí trong cùng một tu viện.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "ngon-ngu-thong-nhat.md": {
+      "before": "c32bfa0f0ee4e1952a5665992b59626e9be1925446a61662f57093d5bfd96909",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Esperanto và ước mơ về một ngôn ngữ chung",
+      "body_review": {
+        "before": 11124,
+        "after": 11240,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063142/ngon-ngu-thong-nhat.md"
+      ],
+      "after": "c9eb250c6458adc6593b18c7e7c7b05bb6a95e246a136388c2fdb947df2af72b",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Giả sử bạn vừa học xong cách chào hỏi và viết được một lá thư ngắn bằng thứ tiếng mới. Bạn sẽ gửi thư cho ai? Nếu người nhận cũng đang học, cả hai có thể tra cùng một cuốn sách để hiểu từng chữ. Nhưng đến lúc một người kể chuyện vui ở quê mình, người kia sẽ phải hỏi thêm nhiều điều mà sách chưa nhắc tới.\r\n",
+            "\r\n",
+            "Qua những lá thư như thế, hai người có thể dần hiểu khi nào nên nói đùa, cách nào để từ chối cho khỏi mất lòng và cả những tiếng lóng chỉ họ mới dùng với nhau. Một cộng đồng nói tiếng mới bắt đầu từ đâu?\r\n"
+          ]
+        ],
+        [
+          26,
+          0,
+          [
+            "\r\n",
+            "Ý tưởng về một ngôn ngữ toàn cầu đã xuất hiện từ những buổi bình minh của nền văn minh nhân loại, gắn liền với khát vọng vượt qua rào cản giao tiếp và tiến tới sự thấu hiểu sâu sắc giữa các nền văn hóa. Từ những câu chuyện cổ xưa nhất như huyền thoại về tháp Babel trong kinh thánh, cho đến những thiên sử thi của người Sumer vào thế kỷ XXI trước Công nguyên với tác phẩm Enmerkar và Chúa tể của Aratta, nhân loại luôn bị ám ảnh bởi một thời kỳ nguyên thủy khi tất cả mọi người đều chung một tiếng nói.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "ngu-phap.md": {
+      "before": "149211357d9fba7845f430d1b434de58a468e80929182c718f75545e395b95fe",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ngữ pháp tiếng Việt và các từ loại cơ bản",
+      "body_review": {
+        "before": 8180,
+        "after": 8234,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261227-161733/ngu-phap.md"
+      ],
+      "after": "2ef7c50da2ff17d3ad804c093bb38cd0996e1f018e32890f7b3289b34ad2d26c",
+      "delta": [
+        [
+          134,
+          1,
+          [
+            "Chẳng hạn, trong câu _Em bé đang ngủ,_ tiếng nào cho biết điều đang diễn ra, tiếng nào cho biết ta nhìn sự việc ở thời điểm nào? Hãy thử bỏ từng tiếng rồi đọc lại.\r\n"
+          ]
+        ],
+        [
+          137,
+          0,
+          [
+            "\r\n",
+            "Động từ được định nghĩa là từ loại dùng để diễn tả hành động cụ thể mà chủ thể thực hiện _đi, chạy, nói, viết,_ trạng thái tồn tại của sự vật _tồn tại, ở, nằm, đứng,_ cảm xúc và tâm lý _yêu, ghét, vui, buồn,_ hoặc các quá trình thay đổi _lớn lên, già đi, chín, héo._ Khác với danh từ chỉ tên gọi của sự vật, động từ thể hiện tính động và biến đổi, tạo ra sự sống động cho ngôn ngữ.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Thử đặt cạnh nhau hai câu _Trời lạnh_ và _Trời rất lạnh_ để nghe sự khác biệt ấy.\r\n"
+          ]
+        ],
+        [
+          217,
+          0,
+          [
+            "\r\n",
+            "Tính từ được định nghĩa là từ loại dùng để miêu tả, biểu thị đặc điểm, tính chất, trạng thái của sự vật, hiện tượng, con người một cách tương đối bền vững.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "quy-luat-ngon-ngu.md": {
+      "before": "2931d388eccb4454695a0601e88db9c3dce3338b21d0c92d782b61158830f3b4",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Quy luật ngôn ngữ trong thế giới sinh vật",
+      "body_review": {
+        "before": 12106,
+        "after": 12216,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063142/quy-luat-ngon-ngu.md"
+      ],
+      "after": "be4eb3174cad41777f75ececb67dd83b6e651b0880dd6f9fcdcdb4ccb36e0e92",
+      "delta": [
+        [
+          22,
+          0,
+          [
+            "Muốn so sánh, trước tiên ta phải quyết định sẽ đếm cái gì. Trong một câu nói, chỗ người nói lấy hơi chưa chắc trùng với ranh giới giữa hai từ. Với một chuỗi âm thanh ghi được ngoài rừng, khoảng lặng giữa hai tiếng kêu cũng có thể ngắn dài khác nhau tùy lúc. Nếu cứ gặp một khoảng lặng là tính sang tín hiệu mới, kết quả sẽ thay đổi theo cách ta chọn khoảng lặng ấy.\r\n",
+            "\r\n",
+            "Rồi đến lượt chữ ngắn cũng cần được giải thích. Ta đang đếm số âm tiết, đo thời gian phát âm hay tính số lần một động tác được lặp lại?\r\n",
+            "\r\n",
+            "## Đếm từ trong văn bản và đếm tín hiệu của động vật\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "than-thoai-ngon-ngu.md": {
+      "before": "c92a3aaacca8e2615ae5caf613725ea466661f97181e5e8de7b8667d776c4fa9",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ngôn ngữ qua những câu chuyện thần thoại",
+      "body_review": {
+        "before": 6343,
+        "after": 6464,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063142/than-thoai-ngon-ngu.md"
+      ],
+      "after": "f16482dcb90b55f5072451cf92c0198bb5eb0d474d905c30382ecd73a1abc7c8",
+      "delta": [
+        [
+          22,
+          0,
+          [
+            "Một đứa trẻ chỉ vào con vật ngoài sân và hỏi nó tên gì. Nghe người lớn trả lời, em có thể hỏi tiếp vì sao ai cũng gọi nó như thế. Chỉ đến khi gặp một người khách nói tiếng khác, em mới phát hiện ra rằng người ấy biết rõ con vật mà lại gọi nó bằng một cái tên hoàn toàn xa lạ.\r\n",
+            "\r\n",
+            "Có hai điều đáng ngạc nhiên trong phát hiện nhỏ này. Người sống cùng nhau có thể thỏa thuận với nhau về một cái tên mà chẳng ai nhớ buổi thỏa thuận đầu tiên. Còn giữa những người chưa hiểu tiếng nhau, làm sao kể lại chuyện từ thuở họ vẫn còn chung tiếng nói?\r\n",
+            "\r\n",
+            "## Vì sao thần thoại kể về nguồn gốc lời nói?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thanh-ngu-sau-sac.md": {
+      "before": "e852c0385e370db1115aadf503628c37e12ccecbcd57ebd90104c62155aa818d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 6 cách nói khó hiểu nếu chỉ dịch từng chữ",
+      "body_review": {
+        "before": 8904,
+        "after": 9015,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-062010/thanh-ngu-sau-sac.md"
+      ],
+      "after": "be9ef4fd88ea50b069c3cc20ec75d09242fc8416d15c51aa8984f0f29fcaf9e7",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Hãy thử đặt câu nói ấy vào một cuộc hẹn. Bạn vừa gọi điện báo mình sẽ đến chậm mười phút. Người bên kia trả lời bằng chuyện con bò rồi thong thả hỏi bạn muốn uống gì. Ngay cả khi không biết thành ngữ, có lẽ bạn cũng đoán được người ấy chưa đến nỗi sốt ruột.\r\n",
+            "\r\n",
+            "Nếu phải dịch cuộc gọi cho một người đang chờ bên cạnh, bạn sẽ kể lại chuyện con bò hay chỉ nói rằng bạn mình bảo cứ từ từ? Quyết định giữ hình ảnh hay giữ tác dụng của lời nói còn tùy người nghe cần biết điều gì về cuộc trò chuyện.\r\n"
+          ]
+        ],
+        [
+          25,
+          0,
+          [
+            "\r\n",
+            "Việc tiếp cận và làm chủ một ngôn ngữ ngoại quốc hiếm khi là một hành trình bằng phẳng, mà thường chứa đựng vô vàn những cái bẫy nhận thức. Trong số đó, _sai lầm lớn nhất mà bạn có thể mắc phải khi học một ngôn ngữ mới là giả định rằng tất cả chỉ là việc thay thế từ._ Nhiều người học ngôn ngữ thường mang theo một niềm tin ngây thơ rằng, nếu họ chỉ cần học thuộc các từ vựng tiếng Ả Rập, tiếng Trung Quốc hay tiếng Swahili tương ứng cho từng danh từ cụ thể, thì quá trình giao tiếp sẽ diễn ra suôn sẻ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "van-tu-phuc-sinh.md": {
+      "before": "8033bdbe7bc92fb720b7c6e04acc2858ce0216d9eef65f47c23046cda2cc8548",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Chữ Rongorongo có từ bao giờ?",
+      "body_review": {
+        "before": 8296,
+        "after": 8335,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063142/van-tu-phuc-sinh.md"
+      ],
+      "after": "29ebf87b996501001460a6b0518780b5ba9fc4751bdb38ec8f73775c1cfafce8",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "Rapa Nui còn được gọi là đảo Phục Sinh. Ngoài những tượng đá lớn thường thấy trên ảnh chụp hòn đảo giữa Thái Bình Dương, còn có những hiện vật nhỏ hơn nhiều mà người nghiên cứu phải tìm đến các bộ sưu tập ở nhiều nơi mới xem được. Trên mặt gỗ là những hàng dấu khắc san sát nhau. Người ta có thể quan sát cách các dấu ấy lặp lại mà vẫn chưa biết chắc nên đọc chúng thành lời như thế nào.\r\n",
+            "\r\n",
+            "Có thể đặt riêng hai câu hỏi cho mỗi hiện vật. Phòng thí nghiệm đã đo tuổi của vật liệu nào và tài liệu nào cho biết lịch sử sử dụng tấm bảng?\r\n",
+            "\r\n",
+            "## Điều ta biết về các bảng gỗ Rapa Nui\r\n"
+          ]
+        ],
+        [
+          24,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "7000-buoc-chan.md": {
+      "before": "9f2bac60f85becafb2b0ccb981f7534a5d4ccc9570961945ec1755a9f058cdb3",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Đi bộ 7.000 bước mỗi ngày có đủ không?",
+      "body_review": {
+        "before": 5113,
+        "after": 5222,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-184301/7000-buoc-chan.md"
+      ],
+      "after": "2a82f6a6ddb43a58ec0b88c365de0f2fb5c342c5f841aafc5a9184128aea97f6",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Giả sử hai người cùng đi được từng ấy bước trong một ngày. Người thứ nhất vừa trở lại thói quen đi bộ sau mấy tháng ít ra khỏi nhà. Người thứ hai vốn đi bộ đến chỗ làm nhưng hôm nay phải ngồi trên xe đi công tác. Cùng một con số trên màn hình có thể báo cho người này biết mình đã đi nhiều hơn thường lệ, người kia thì ít hơn.\r\n",
+            "\r\n",
+            "Nếu muốn dùng bộ đếm bước để theo dõi thói quen, ta nên so ngày hôm nay với những ngày nào và nên hiểu thế nào về vòng tròn còn khuyết trên màn hình?\r\n",
+            "\r\n",
+            "## Vì sao ta cứ nhắm đến 10.000 bước?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "ban-sao-so-hoa.md": {
+      "before": "cb35b70d2fe1c293e4674b3f5eeb6877ead278b201547bce9039ba9ca43c86be",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Bản sao số hỗ trợ điều trị tiểu đường ra sao?",
+      "body_review": {
+        "before": 7527,
+        "after": 7637,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-073638/ban-sao-so-hoa.md"
+      ],
+      "after": "1d31b957ae7414df1fef78006783b75676edf9d8629a0a56826b548d609ddd86",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Giả sử mô hình đã được xem nhật ký ăn uống và kết quả đo suốt một tháng. Vẽ lại đúng những đường cong trong tháng ấy là một việc. Dự đoán trước điều sẽ xảy ra sau bữa sáng ngày mai, khi chưa có kết quả đo, lại là một việc khác. Nếu ngày mai người ấy đổi giờ ăn hoặc vừa trải qua một đêm mất ngủ, dự đoán có còn sát không?\r\n",
+            "\r\n",
+            "Điều người bệnh muốn biết có khi còn xa hơn một bước. Nếu dựa vào dự đoán để chọn một bữa sáng khác, sức khỏe của họ về lâu dài có được cải thiện không?\r\n",
+            "\r\n",
+            "## Bản sao kỹ thuật số của người bệnh là gì?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "bat-dau-moi-thu.md": {
+      "before": "78a4e5f065127272b09bb4cd8f01d7fed3452476032df404c64440dd44300dcf",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Muốn bắt đầu, đừng chỉ nói bạn sẽ làm",
+      "body_review": {
+        "before": 6631,
+        "after": 6743,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-184301/bat-dau-moi-thu.md"
+      ],
+      "after": "df795ae13e8d50778dba4a67d2aa6492e7402a98f0359d09e013fb31fb1de2c8",
+      "delta": [
+        [
+          22,
+          0,
+          [
+            "Giả sử vẫn còn năm phút trước khi phải tắt máy. Năm phút chẳng đủ để viết xong bài, nhưng có thể đủ để ghi lại đúng cảnh một người đang định viết lại mải đi tìm phần mềm. Trong cảnh ấy, người này mở bao nhiêu cửa sổ? Lúc nào thì nhìn đồng hồ? Và rồi sẽ nói gì khi có ai hỏi sáng nay viết đến đâu?\r\n",
+            "\r\n",
+            "Đến đây, cái buổi sáng tưởng như chẳng có gì để kể đã cho người viết một nhân vật, một việc muốn làm và một trở ngại. Có lẽ câu đầu tiên còn ở gần hơn cả nút mở một trang giấy mới.\r\n",
+            "\r\n",
+            "## Việc đầu tiên có thể làm ngay là gì?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "hieu-ro-chinh-minh.md": {
+      "before": "dc02681af65461d2476d026bbd4eb71bd962f233f1ca815b6fd4ceaf80559318",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Hiểu rõ bản thân rồi, sao vẫn khó thay đổi?",
+      "body_review": {
+        "before": 10516,
+        "after": 10630,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-070519/hieu-ro-chinh-minh.md"
+      ],
+      "after": "eab3a90c17c6c347093b588523e9a67136912ace91565c0bf9d0a00ddb890f00",
+      "delta": [
+        [
+          20,
+          0,
+          [
+            "Có thể cả hai lời kể đều đúng ở một phần mà người kia không nhìn thấy. Trong lúc nghe, người muốn giúp đã bỏ công nhớ từng chi tiết, cân nhắc xem cách nào ít gây phiền nhất. Còn người đang kể chỉ kịp nhận ra mình chưa nói đến điều khó nói nhất thì bạn đã bảo nên làm gì.\r\n",
+            "\r\n",
+            "Nếu hỏi lại ai trong hai người hiểu tôi hơn, có lẽ cuộc tranh luận sẽ kéo dài. Nếu hỏi lần gần nhất tôi ngắt lời là lúc nào và khi ấy anh đang định nói tiếp điều gì, ta sẽ có một câu chuyện cụ thể để nghe lại từ đầu.\r\n",
+            "\r\n",
+            "## Khi lời người khác kể về ta nghe thật lạ\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          23,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "hoc-tap-tam-ly.md": {
+      "before": "ea481208b2e7fc14cadaf3bfadb1dfc44245b00f3cef683830c438ef8f673c19",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Học tâm lý có giúp ta bớt phán đoán sai?",
+      "body_review": {
+        "before": 10839,
+        "after": 10868,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-184301/hoc-tap-tam-ly.md"
+      ],
+      "after": "41104105c6855cd9e1f3e7b851403768ee3be40c7647599608a485762f2ee0ed",
+      "delta": [
+        [
+          27,
+          1,
+          [
+            "Chẳng hạn, bạn có dành cho cả hai người cùng một câu hỏi khó và cùng một khoảng thời gian để giải thích câu trả lời của họ không?\r\n"
+          ]
+        ],
+        [
+          30,
+          0,
+          [
+            "\r\n",
+            "Trong suốt hơn một thế kỷ phát triển, ngành tâm lý học luôn mang trong mình một sứ mệnh khai sáng đầy tham vọng: Giải mã các cơ chế vận hành ẩn sâu bên trong tâm trí để giúp nhân loại thấu hiểu chính mình, từ đó đưa ra những quyết định hợp lý và đạo đức hơn trong đời sống xã hội.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "kiem-soat-tram-cam.md": {
+      "before": "668f34c7e7adfa7cbb80be64f6206b62630a0af32a448130931cfed89d481747",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Điều trị trầm cảm và cách tìm hỗ trợ",
+      "body_review": {
+        "before": 16437,
+        "after": 16524,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063915/kiem-soat-tram-cam.md"
+      ],
+      "after": "a23e79350664e58cee91ae89899628ae7d713a096dd9b9aedf396fb1758f0fa0",
+      "delta": [
+        [
+          119,
+          1,
+          [
+            "Khi người thân hỏi hôm nay đã thấy khá hơn chưa, có thể bạn chưa biết nên trả lời thế nào. Buổi sáng bạn vẫn thấy mệt nhưng đến chiều đã muốn ra ngoài một lát. Ghi lại cả hai điều sẽ giúp bạn kể rõ hơn với người đang hỗ trợ mình. Bạn cũng có thể nói điều gì còn khiến mình khó thu xếp việc nhà, công việc hoặc việc học.\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "Có người bắt đầu thấy đỡ hơn khi ngủ được một đêm trọn giấc. Với người khác, điều dễ nhận ra trước tiên là họ lại có thể ngồi ăn cùng gia đình hoặc đọc hết một trang sách. Những thay đổi nhỏ ấy đáng được kể lại khi đi khám, cùng với cả những khó khăn vẫn còn. Một ngày khá hơn hay tệ hơn, nếu đứng riêng, khó cho biết tình trạng của một người đã thay đổi ra sao trong nhiều tuần.\r\n",
+            "\r\n",
+            "### Nỗi buồn và một giai đoạn trầm cảm\r\n"
+          ]
+        ],
+        [
+          124,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "nguyen-nhan-tram-cam.md": {
+      "before": "78266b52dbb3c569c61ba0acd7e7ebb23e4963412db328da79c075f181c5eb31",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nguyên nhân và yếu tố nguy cơ của trầm cảm",
+      "body_review": {
+        "before": 4217,
+        "after": 4293,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063915/nguyen-nhan-tram-cam.md"
+      ],
+      "after": "3952eca0cd5aeb62789e4d73da0e8ab772ca36dae5fd90e202793c67574e93ba",
+      "delta": [
+        [
+          27,
+          0,
+          [
+            "Hãy thử phân biệt hai câu hỏi thường được đặt ra sau khi một người đi khám. Vì sao thời gian gần đây người ấy thấy khó ngủ và mất hứng thú với công việc? Trong những người có hoàn cảnh tương tự, ai có nhiều khả năng gặp các triệu chứng ấy hơn? Câu trả lời rút ra từ một nhóm người chưa đủ để giải thích trọn vẹn câu chuyện của một cá nhân.\r\n",
+            "\r\n",
+            "## Nguyên nhân khác yếu tố nguy cơ thế nào?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          32,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "niem-vui-tham-lang.md": {
+      "before": "c7a7c0787311a372cb52e621cc25d8bfff37009c29950d34098a59721c5e9dd6",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi thôi cố làm hài lòng tất cả mọi người",
+      "body_review": {
+        "before": 15179,
+        "after": 15286,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-074843/niem-vui-tham-lang.md"
+      ],
+      "after": "21ffab9c46b9a51ed54a78e18d2edf71556a8f710d39f0dd9a4808e56cede971",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "Thử dừng lại ở mấy giây giữa câu mời và câu trả lời. Trong mấy giây ấy, có thể ta đã tưởng tượng ra cả một buổi tối người kia ngồi buồn vì thiếu mình. Điều ta chưa kịp hình dung là người ấy cũng có thể vui vẻ rủ một người khác, hoặc hẹn mình vào hôm thuận tiện hơn.\r\n",
+            "\r\n",
+            "Nếu chưa biết có muốn đi hay không, ta vẫn có thể trả lời ngay một điều có thật. Ta cần xem lại lịch và sẽ báo vào chiều nay. Vì sao đôi lúc chỉ xin thêm chừng ấy thời gian cũng khiến ta ngại ngần?\r\n",
+            "\r\n",
+            "## Vì sao một lời từ chối lại khó đến thế?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          22,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "su-that-co-the.md": {
+      "before": "459f8893d2f9530e6b2ab8618cacd2f446c823296fee160e596849effd730f75",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Cơ thể con người qua góc nhìn của Bill Bryson",
+      "body_review": {
+        "before": 9596,
+        "after": 9643,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-184301/su-that-co-the.md"
+      ],
+      "after": "7b5844b03ab44b6e81ee2b68123385997c6425a77c139b66fe59fc4ddc7f936b",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Điều lạ ở bước chân ấy là mắt đã nhìn thấy sân ga đứng yên, bàn chân cũng đã chạm nền gạch chắc chắn. Vậy mà ta vẫn muốn đưa tay tìm một điểm tựa. Những cảm giác về cùng một chỗ đứng từ đâu mà đến?\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Trong toàn bộ lịch sử tiến hóa của sinh giới trên hành tinh này, cơ thể con người hiện diện như một trong những cấu trúc sinh học tinh vi, phức tạp và đáng kinh ngạc nhất. Được cấu thành từ hàng nghìn tỷ tế bào hoạt động đồng bộ với một độ chính xác đáng kinh ngạc, cơ thể chúng ta không chỉ là một cỗ máy cơ học sinh học thuần túy, mà còn là một hệ sinh thái khổng lồ chứa đựng những mạng lưới tương tác thần kinh, nội tiết và miễn dịch chằng chịt.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thay-doi-niem-tin.md": {
+      "before": "f18a740b6983068f0f7167cd66fb22b470646abe2c46e5a94ca84654b5468d48",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi nào nên thay đổi niềm tin của mình?",
+      "body_review": {
+        "before": 8940,
+        "after": 9051,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063458/thay-doi-niem-tin.md"
+      ],
+      "after": "c2c477771bc41d972a286716951ef19e79f19cae4fc80a46cad4a9b25514d8a0",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Thêm một mẩu thông tin có thể làm thay đổi cuộc tranh luận. Chẳng hạn, người khách đến trễ vì chuyến tàu nối tuyến do chính nhà ga bố trí cũng vừa về muộn. Có người nghe đến đây liền đồng ý nên chờ. Người khác vẫn muốn tàu đi đúng giờ vì ở ga tiếp theo còn mấy chục hành khách cần kịp chuyến cuối.\r\n",
+            "\r\n",
+            "Lần này hai người có thể nhất trí về mọi con số mà vẫn chọn khác nhau. Trước khi đi tìm thêm một bằng chứng, ta có thể hỏi điều gì trong cách nghĩ của mình sẽ thay đổi nếu bằng chứng ấy xuất hiện.\r\n",
+            "\r\n",
+            "## Khi nào bằng chứng mới đủ để ta đổi ý?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thoi-gian-troi-nhanh.md": {
+      "before": "d6e783aa97f85c7732b30e2d02da03dc7f7d2b8287a5303b1dfa682f9274bdfe",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao thời gian trôi nhanh hơn khi già đi?",
+      "body_review": {
+        "before": 11455,
+        "after": 11559,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065752/thoi-gian-troi-nhanh.md"
+      ],
+      "after": "6cdde51fd8210fb2f3e68beda5fcaabbc08751cdf9679d0ccfaa69285e234a42",
+      "delta": [
+        [
+          26,
+          0,
+          [
+            "Bây giờ thử nhớ lại một ngày đi xa lần đầu. Có thể hôm ấy bạn mải tìm đường, đi chợ, đổi xe, ngẩng lên đã thấy trời tối. Nhiều tháng sau, chỉ cần một người nhắc tên bến xe, bạn vẫn kể được từng chặng, cả chỗ đã xuống nhầm và quán nước đã ngồi đợi. Một ngày lúc đi qua tưởng rất ngắn, lúc kể lại bỗng dài ra.\r\n",
+            "\r\n",
+            "Nếu được hỏi ngày hôm ấy dài hay ngắn, bạn sẽ trả lời theo lúc mình nhìn đồng hồ ở bến xe hay theo số chuyện còn nhớ được khi đã về nhà?\r\n",
+            "\r\n",
+            "## Một ngày dài và một năm ngắn\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          29,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "tro-thanh-chinh-minh.md": {
+      "before": "59cb4d2f85e12c358cc30a6587f0eed129bc6cf85b1db96f0933f96c12f8c930",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Sống đúng với mình khi cái tôi thay đổi",
+      "body_review": {
+        "before": 6817,
+        "after": 6898,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-074141/tro-thanh-chinh-minh.md"
+      ],
+      "after": "b920096e150d9403814fed0b48f1f4fa10955a0592f50cbaf3f3b7ef6d77346f",
+      "delta": [
+        [
+          42,
+          1,
+          [
+            "Điều gì khiến một cái gật đầu của người khác đôi khi quan trọng hơn cả điều mình vừa định nói?\r\n"
+          ]
+        ],
+        [
+          45,
+          0,
+          [
+            "\r\n",
+            "Căn nguyên của việc chúng ta liên tục tự đúc khuôn mình theo hình mẫu của người khác không xuất phát từ sự yếu đuối hay sự giả tạo bẩm sinh, mà nó bắt nguồn từ một khao khát tình yêu vô cùng sâu thẳm trong lòng mỗi con người. Chúng ta luôn mang trong mình một mong muốn cháy bỏng là được người khác nhìn thấy, được yêu mến, và được chọn lựa giữa đám đông.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Nếu không còn ai chọn hộ, ta sẽ dựa vào đâu để biết mình muốn thử điều gì trước?\r\n"
+          ]
+        ],
+        [
+          97,
+          0,
+          [
+            "\r\n",
+            "Danh tính của một con người hoàn toàn không phải là một thứ đồ vật được ban phát hay được khám phá như một vật thể đã tồn tại sẵn ở một nơi nào đó chờ bạn tìm thấy – thực chất, nó là tổng hợp của những lựa chọn mà bạn thực hiện xuyên suốt chiều dài thời gian. Chúng ta đang sống trong một thế giới mở của những con đường vô hạn và những khả năng bất tận.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Có người chỉ biết mình có thích dạy học hay không sau vài buổi kèm một em nhỏ. Lúc đó, câu hỏi muốn trở thành ai tạm nhường chỗ cho việc tìm cách giảng lại một bài toán thật khó hiểu.\r\n"
+          ]
+        ],
+        [
+          147,
+          0,
+          [
+            "\r\n",
+            "Trong xã hội hiện đại, sự không chắc chắn về danh tính thường bị hiểu lầm và được trải nghiệm như một sự thất bại tồi tệ – nó bị coi là dấu hiệu cho thấy bạn vẫn chưa _tìm ra_ được bản thân mình trong khi tất cả những người khác xung quanh dường như đều đã làm được điều đó một cách dễ dàng. Sẽ là một lời nói dối nếu bảo rằng bạn đã có sẵn tất cả các câu trả lời ngay bây giờ, và cũng sẽ là một sự giả vờ nếu khẳng định rằng sự chông chênh đó không hề mang lại cảm giác đau đớn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "cai-chet-thanh-nhan.md": {
+      "before": "f07ad63f927ca4c1a845251e38bb59f3da265e02eb387ca4808020909320c83b",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Phật giáo và Kitô giáo sau thời người sáng lập",
+      "body_review": {
+        "before": 6476,
+        "after": 6573,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063458/cai-chet-thanh-nhan.md"
+      ],
+      "after": "3cb434b324bd54fc1a78f7f5ff63f78ce313700dd51fa0fce86eadc97af7f498",
+      "delta": [
+        [
+          26,
+          0,
+          [
+            "Một người nhớ rất rõ thầy đã dặn phải làm gì. Người khác lại nhớ hôm ấy thầy đang nói với ai và vì sao người ấy cần được dặn riêng như vậy. Họ có thể thuật lại đúng từng chữ mà vẫn bất đồng khi đem lời thầy áp dụng vào một hoàn cảnh mới.\r\n",
+            "\r\n",
+            "Vì thế, bên cạnh việc tìm xem một lời dạy được ghi lại ở đâu, còn cần hỏi ai gìn giữ bản ghi, ai được mời giải thích và cộng đồng làm gì khi có nhiều cách hiểu cùng tồn tại.\r\n",
+            "\r\n",
+            "## Ai có quyền giải thích lời thầy?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          33,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "chanh-niem-di-dao.md": {
+      "before": "646b0a6be8f2f3de7da3ebea596a47a8fb990c44043a67fb868969f9fbe352fd",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Đi bộ chánh niệm có cần đếm bước?",
+      "body_review": {
+        "before": 10230,
+        "after": 10263,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-184301/chanh-niem-di-dao.md"
+      ],
+      "after": "0e873253db74823d536d53b7de1468951ba7ee461f991baccee92c880f5f9814",
+      "delta": [
+        [
+          29,
+          1,
+          [
+            "Lần tới, thử đi ngược chiều quen thuộc. Có thể bạn sẽ gặp lại một cái cây vẫn đi qua mỗi sáng mà đến hôm nay mới nhận ra nó đã trổ hoa.\r\n"
+          ]
+        ],
+        [
+          32,
+          0,
+          [
+            "\r\n",
+            "Trong suốt chiều dài lịch sử tiến hóa của nhân loại, hành vi đi bộ bằng hai chân không chỉ là một đặc điểm nhận dạng sinh học phân biệt tổ tiên chúng ta với các loài linh trưởng khác, mà còn là một động lực cốt lõi định hình nên cấu trúc nhận thức, văn hóa và không gian địa lý của toàn thế giới. Từ những cuộc đại di cư vĩ đại rời khỏi lục địa châu Phi cho đến những hành trình khám phá những vùng đất vô danh, bước chân của con người đã in dấu lên mọi lục địa, mang theo khả năng tư duy, ngôn ngữ và sự hình thành các nền văn minh.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "hy-vong-tuyet-vong.md": {
+      "before": "3404a3b6cb1fcfe1f53d7551132f4c2cc2911b22b86301b085af209b3f62e533",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thomas Aquinas hiểu hy vọng là gì?",
+      "body_review": {
+        "before": 11192,
+        "after": 11302,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-074141/hy-vong-tuyet-vong.md"
+      ],
+      "after": "d49320bdb9897cd9f3bc444973fa7a6f2a636bd0c6181759e75ef433c1b94eb7",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Một người đã gửi bản thảo đến nhà xuất bản và đang đợi hồi âm. Ngày nào người ấy cũng mở hộp thư, mặc dù biết rằng từ giờ đến lúc có câu trả lời, mình chẳng sửa được gì trong bản đã gửi. Trong ngăn kéo vẫn còn một bản thảo khác đang viết dở.\r\n",
+            "\r\n",
+            "Nếu tiếp tục viết, phải chăng người ấy đã bớt hy vọng vào cuốn sách đầu tiên? Hay chính vì còn hình dung được một ngày có người đọc sách của mình mà người ấy trở lại bàn viết? Khó đo lòng hy vọng của một người chỉ bằng số lần họ ngóng tin.\r\n",
+            "\r\n",
+            "## Khi không ai dám chắc điều tốt sẽ đến\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "niem-tin-khoa-hoc.md": {
+      "before": "7c20847d66c17de90e8b68db5fabbebc88c859233822113cd94fbde14acbf7a3",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tôn giáo và khoa học có thể song hành?",
+      "body_review": {
+        "before": 11391,
+        "after": 11439,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-074843/niem-tin-khoa-hoc.md"
+      ],
+      "after": "57dab7d7402f0c28575c89f5846b4c652eefeea6e03df434c9d872a8cfdda527",
+      "delta": [
+        [
+          32,
+          1,
+          [
+            "Ngay trong một buổi ngắm sao, tôi có thể hỏi khoảng sáng ấy cách mình bao nhiêu năm ánh sáng, rồi tự hỏi vì sao nó khiến mình xúc động. Sẽ ra sao nếu tôi dùng câu trả lời cho việc này để giải thích luôn việc kia?\r\n"
+          ]
+        ],
+        [
+          35,
+          0,
+          [
+            "\r\n",
+            "Trong suốt tiến trình lịch sử vĩ đại của nhân loại, cuộc tranh luận về tính tương thích giữa tư duy khoa học duy lý và các hệ thống niềm tin tôn giáo luôn là một trong những chủ đề trọng tâm, thu hút sự quan tâm sâu sắc của giới học thuật, triết gia và các nhà thần học.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "tam-bao.md": {
+      "before": "b65f9e78e9c35286f65c81091ab1f05c0f107dbf83775ec751c548743b16ac2f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tam bảo là gì? Ý nghĩa của Phật, Pháp và Tăng",
+      "body_review": {
+        "before": 13884,
+        "after": 13924,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063915/tam-bao.md"
+      ],
+      "after": "846bd88915ccea50ab07edb2066d963283bbbe90c4ba8ca3139a7f8805ef95f9",
+      "delta": [
+        [
+          32,
+          1,
+          [
+            "Chẳng hạn, sau một lần nổi nóng, người đã quy y vẫn phải tự mình trở lại nói chuyện với người vừa bị tổn thương. Trong lúc ấy, nhớ đến Phật, Pháp và Tăng giúp họ làm được điều gì?\r\n"
+          ]
+        ],
+        [
+          35,
+          0,
+          [
+            "\r\n",
+            "Tam bảo được giới học giả và những người thực hành đạo Phật thống nhất xem là ba ngôi báu thiêng liêng và cao quý nhất trong toàn bộ hệ thống Phật giáo, đóng một vai trò trung tâm mang tính chất định chuẩn trong toàn bộ hệ thống tín ngưỡng cũng như phương pháp tu tập. Sự xuất hiện của khái niệm mang tính nền tảng này đã được hình thành từ rất sớm trong lịch sử phát triển của Phật giáo, cụ thể là ngay từ thời kỳ Đức Phật Thích Ca Mâu Ni còn đang tại thế và trực tiếp hoằng pháp độ sinh.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "tam-hoc.md": {
+      "before": "0a5934ec0f4f1234768b077dfdda255431cd7f5e529da4ccbfbd4985578714e7",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tam học là gì? Giới, Định và Tuệ",
+      "body_review": {
+        "before": 11271,
+        "after": 11328,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063915/tam-hoc.md"
+      ],
+      "after": "b4c5d910af9b62af49777a8050d94c6a3840b44c7f7ecabd4fe72cc314171588",
+      "delta": [
+        [
+          30,
+          1,
+          [
+            "Khi bị trách oan, ta có thể cố giữ cho mình đừng đáp lại bằng một lời gây tổn thương. Nhưng muốn nghe hết điều người kia nói, ta còn cần nhận ra lúc nào tâm trí đã bỏ câu chuyện trước mặt để lo nghĩ cách cãi lại. Việc học bắt đầu ngay ở chỗ ấy.\r\n"
+          ]
+        ],
+        [
+          33,
+          0,
+          [
+            "\r\n",
+            "Phật giáo, trải qua lịch sử hình thành và phát triển liên tục hơn hai thiên niên kỷ rưỡi, đã kiến tạo nên một hệ thống tư tưởng triết học và phương pháp luận thực hành vô cùng uyên áo, có sức ảnh hưởng sâu rộng đến nhiều nền văn minh trên toàn thế giới.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thien-chua-ton-tai.md": {
+      "before": "6f944b2f03d86cafc9e61eb025afe133f8dea7e520b1e0fb6ef4969f84540ce8",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Đức tin Kitô giáo và thuyết tiến hóa",
+      "body_review": {
+        "before": 11918,
+        "after": 11965,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-070519/thien-chua-ton-tai.md"
+      ],
+      "after": "fd8d7535f883fc5d246a5981702e0171752c55bd9c0ddef1bbc660676686363f",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Chữ _ngẫu nhiên_ trong câu hỏi ấy cần được nghe thật kỹ. Khi dùng nó để nói về một biến đổi có thể truyền lại cho đời sau, nhà sinh học đang nói điều gì về sinh vật và điều gì về hoàn cảnh sống của nó?\r\n"
+          ]
+        ],
+        [
+          26,
+          0,
+          [
+            "\r\n",
+            "Khi nhà sinh học nói đột biến xuất hiện ngẫu nhiên đối với nhu cầu thích nghi, điều đó có nghĩa là một biến đổi không nhất thiết xuất hiện vì sinh vật đang cần nó. Còn chọn lọc tự nhiên liên quan đến sự khác biệt về khả năng sống sót và sinh sản trong một môi trường nhất định.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "dong-vat-con-non.md": {
+      "before": "a2d4bc05d3e1e369a59f453075bb3fcc3391355ed3f4d931a01b9b5d9a4bbd5e",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao động vật chăm sóc con non?",
+      "body_review": {
+        "before": 7453,
+        "after": 7628,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063458/dong-vat-con-non.md"
+      ],
+      "after": "3810733b814240fcfb6f379cd6114d90db33cb20811823acdd0c7c9b53ca9371",
+      "delta": [
+        [
+          50,
+          1,
+          [
+            "Giả sử ở hai loài, số con non sống đến tuổi sinh sản trung bình ngang nhau. Chỉ nhìn vào con số ấy, ta chưa biết mỗi con mẹ đã đẻ bao nhiêu trứng, bao nhiêu trứng nở và con non dễ gặp nguy hiểm nhất vào lúc nào trong đời.\r\n"
+          ]
+        ],
+        [
+          53,
+          0,
+          [
+            "\r\n",
+            "Mô hình tăng trưởng logistic của Pierre François Verhulst mô tả một quần thể tăng chậm lại khi tiến gần sức chứa của môi trường. Đó là mô hình về số lượng cá thể. Muốn biết một con vật có ở lại bảo vệ ổ trứng hay không, ta còn cần biết những gì xảy ra trong và quanh cái ổ ấy.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Một quả trứng ở trong nước và một quả trứng nằm trên bãi cát gặp những trở ngại rất khác nhau. Phôi bên trong phải trao đổi khí với môi trường, nhưng làm thế nào để giữ đủ nước cho đến khi con non ra đời?\r\n"
+          ]
+        ],
+        [
+          95,
+          0,
+          [
+            "\r\n",
+            "Trong quá trình thiết kế phương thức sinh sản, tiến hóa đã cung cấp hai phương pháp chính mang tính nền tảng. Phương pháp thứ nhất là việc bạn có thể đẻ trứng có chứa lòng đỏ – từ quan điểm sinh học tiến hóa, lòng đỏ này tương đương với một bữa trưa đóng gói sẵn đầy đủ dưỡng chất, từ quả trứng đó, sau một khoảng thời gian nhất định, với ít hoặc nhiều sự trợ giúp ấp ủ từ cha mẹ, con của bạn sẽ nở ra.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Ở một số loài, ranh giới giữa cơ thể con mẹ và nguồn thức ăn dành cho con non trở nên đặc biệt khó vạch ra. Muốn hiểu hiện tượng ấy, hãy theo dõi bữa ăn đầu tiên của con non.\r\n"
+          ]
+        ],
+        [
+          141,
+          0,
+          [
+            "\r\n",
+            "Mặc dù sự hy sinh đầy bi tráng của những _bà mẹ chân đầu_ như loài bạch tuộc là rất ấn tượng, nhưng trong vương quốc động vật không xương sống, một số loài khác còn đi xa hơn thế rất nhiều trong việc định nghĩa lại ranh giới của sự tận hiến. Có lẽ hình thức tận hiến tột cùng và rùng rợn nhất của việc nuôi dưỡng con non được khoa học ghi nhận là hiện tượng _matriphagy_ – một thuật ngữ sinh học chỉ việc con non tự tay ăn thịt chính mẹ của chúng ngay sau khi chúng vừa mới nở ra khỏi trứng.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Nếu nhìn từ phía bào thai, có hai dòng vật chất cần theo dõi. Oxy và chất dinh dưỡng đến bằng đường nào, còn những sản phẩm cơ thể phải thải ra sẽ đi theo đường nào?\r\n"
+          ]
+        ],
+        [
+          203,
+          0,
+          [
+            "\r\n",
+            "Nếu phôi thai hoặc con non không bị tách biệt hoàn toàn khỏi cơ thể mẹ bởi một lớp vỏ trứng cứng hoặc màng trứng, thì trong hầu hết các trường hợp, cơ thể mẹ sẽ làm nhiệm vụ cung cấp và nuôi dưỡng nó trực tiếp thông qua một cấu trúc sinh học đặc biệt gọi là _nhau thai._ Mặc dù đây tất nhiên là một đặc điểm sinh sản đặc trưng và phổ biến nhất của đa số các loài thuộc lớp Thú, nhưng nhau thai hoàn toàn không phải là đặc quyền độc quyền của nhóm động vật này.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "giao-duc-thieu-sot.md": {
+      "before": "1bea7bea76f1127bade4fc913bcf17e11d39f2fbf35d99552320b48c1685c4c2",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Dạy khoa học ở trường đã bỏ lỡ điều gì?",
+      "body_review": {
+        "before": 9834,
+        "after": 9889,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-074843/giao-duc-thieu-sot.md"
+      ],
+      "after": "b7f0bc15965ea7d875b0bf36dae80691b61a53919df4039ec79e1c94ad70b563",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Trước khi bắt tay vào làm, mỗi nhóm có thể ghi riêng kết quả mà mình chờ đợi nếu cách giải thích thứ nhất đúng, rồi làm tương tự với cách thứ hai. Nếu hai dự đoán giống hệt nhau, lớp vừa tìm ra một lý do rất hay để thiết kế lại thí nghiệm.\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Trong bối cảnh thế giới đang trải qua những biến động sâu sắc chưa từng có tiền lệ dưới tác động vũ bão của các cuộc cách mạng công nghiệp và sự bùng nổ của kỷ nguyên kỹ thuật số, giáo dục khoa học luôn được coi là nền tảng cốt lõi để duy trì sức mạnh cạnh tranh và đảm bảo sự tiến bộ của toàn thể nhân loại.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "kham-pha-tat-yeu.md": {
+      "before": "b619b892291553dba83525352dd52025e613d393dc243a7d1363e29b149341e8",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khám phá khoa học có phải nhờ may mắn?",
+      "body_review": {
+        "before": 10789,
+        "after": 10817,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-072713/kham-pha-tat-yeu.md"
+      ],
+      "after": "e2eea924162a57cfc089d1e0de128def3c949512d4d4232af98a335581b33431",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Điều đáng hỏi là vì sao sau khi dọn xong, có người vẫn muốn quay lại tìm xem trong những mảnh vỡ vừa rồi có gì khác thường.\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Trong toàn bộ tiến trình phát triển vĩ đại của nền văn minh nhân loại, từ khoảnh khắc tổ tiên loài người lần đầu tiên tạo ra ngọn lửa cho đến kỷ nguyên thám hiểm vũ trụ đương đại, bản chất cốt lõi của các phát kiến khoa học vẫn luôn là một trong những chủ đề triết học gây tranh cãi sâu sắc nhất.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "nobel-toi-te.md": {
+      "before": "81d84ca6c7f2e879f1e24ccf719f47de17b4bba456154a67d5d4e1814fa4001c",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Những giải Nobel gây tranh cãi trong lịch sử",
+      "body_review": {
+        "before": 11573,
+        "after": 11594,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-062609/nobel-toi-te.md"
+      ],
+      "after": "9038cb149ce9b1f2a920e114c9f0756e1933e34630d9b02a292cd0d8647a799e",
+      "delta": [
+        [
+          35,
+          1,
+          [
+            "Mỗi trường hợp dưới đây đáng được xét theo những gì người trao giải có thể biết vào lúc quyết định.\r\n"
+          ]
+        ],
+        [
+          38,
+          0,
+          [
+            "\r\n",
+            "Trong toàn bộ cấu trúc của nền học thuật và khoa học nhân loại hiện đại, Giải Nobel luôn vững vàng ngự trị ở vị trí độc tôn và được công nhận rộng rãi là một trong những giải thưởng danh giá nhất thế giới. Kể từ khi được thành lập theo di chúc của nhà hóa học và kỹ nghệ gia người Thụy Điển Alfred Nobel (1833 – 1896), vầng hào quang bao quanh bục vinh quang tại Stockholm đã trở thành mục tiêu vươn tới cao nhất của mọi trí thức.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "phuc-hung-lang-quen.md": {
+      "before": "e0f775e0c1abc53ab5480a5545af14fca92f1b5c47053ce91176d6bbfc1ee663",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Phục hưng Bắc Âu và sức lan tỏa của bản in",
+      "body_review": {
+        "before": 10077,
+        "after": 10183,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065407/phuc-hung-lang-quen.md"
+      ],
+      "after": "413136fcee42c48eee712f583f532f5fdc4fbd8ab2fdc6c294100db088da0794",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Thử lần theo đường đi của một tờ giấy. Rời xưởng in, nó có thể được đóng vào sách, đem bán ở hội chợ rồi mở ra trên bàn của một người thợ ở thành phố khác. Người thợ ấy có thể chưa bao giờ được xem bức tranh nổi tiếng trong một nhà thờ ở xa, nhưng lại có thể ngắm thật lâu cách người làm bản khắc dùng vài đường đen để gợi một nếp áo.\r\n",
+            "\r\n",
+            "Nếu muốn biết một lối vẽ đã lan đi như thế nào, đôi khi ta cần tìm hiểu cả những người buôn giấy, đóng sách và chở hàng.\r\n",
+            "\r\n",
+            "## Nhìn Phục hưng từ phía bắc dãy Alps\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "su-that-khoa-hoc.md": {
+      "before": "32a8f358bcc95a6d6eaa31c69f4246841fe75676db78a19fd710c337c4924eee",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Sự thật và bằng chứng trong khoa học",
+      "body_review": {
+        "before": 10688,
+        "after": 10797,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063458/su-that-khoa-hoc.md"
+      ],
+      "after": "f16a3a2ab41a82d18374c78d0fc6408fd9acb0e73ea82f65ffbe75a712c19d4a",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Hãy đưa tấm bản đồ ấy cho hai người. Người thứ nhất muốn biết phải đổi tuyến mấy lần để tới bảo tàng. Người thứ hai đang đứng ngoài ga, muốn biết đi bộ đến bảo tàng có gần hơn đi tàu hay không. Cùng một nét vẽ từng giúp người thứ nhất quyết định rất nhanh có thể khiến người thứ hai đi bộ một quãng dài ngoài dự tính.\r\n",
+            "\r\n",
+            "Với một mô hình khoa học, ta cũng có thể hỏi những chi tiết nào đã được giữ lại để dự đoán đúng một kết quả và những chi tiết nào đã được chủ ý vẽ khác đi.\r\n"
+          ]
+        ],
+        [
+          29,
+          0,
+          [
+            "\r\n",
+            "Trong suốt chiều dài lịch sử tiến hóa của tư duy nhân loại, từ những cuộc tranh luận dưới mái hiên của các học viện Hy Lạp cổ đại cho đến các phòng thí nghiệm vật lý lượng tử hiện đại, có một câu hỏi luôn ám ảnh tâm trí của các triết gia, các nhà thần học và giới học giả hàn lâm: Sự thật là gì? Câu hỏi tưởng chừng như đơn giản và ngắn gọn này thực chất lại là một vấn đề học thuật vô cùng gai góc, mang trong mình những tầng lớp ý nghĩa phức tạp hơn rất nhiều so với những gì mà đại đa số con người muốn và sẵn sàng thừa nhận.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thuc-vat-dau-kho.md": {
+      "before": "3f5812899b0f3dcd76c29ba2d524092920b382a8e231b1727a2692f65bb6519d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thực vật có cảm thấy đau không?",
+      "body_review": {
+        "before": 8642,
+        "after": 8662,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-080126/thuc-vat-dau-kho.md"
+      ],
+      "after": "685c49fc7686a6f709f5b885d8c602856c9fd5eaf540de0884f9cb23d98db887",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Vậy một thí nghiệm cần cho thấy thêm điều gì để ta có thể nói đến cảm giác của cây?\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Trong hành trình khám phá những bí ẩn sâu thẳm của sự sống, con người luôn có xu hướng tự định vị mình ở trung tâm của vũ trụ nhận thức, coi những trải nghiệm tinh thần phức tạp là đặc quyền duy nhất của giống loài. Khi đối diện với những tổn thương về mặt thể xác hoặc tinh thần, một hiện tượng tâm lý phổ biến thường xảy ra: Bất kỳ ai đang chịu đựng đau đớn đều tin rằng cảm giác họ đang trải qua là hoàn toàn riêng biệt, không thể truyền đạt và không thể thấu hiểu.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "tieu-ban.md": {
+      "before": "2efab8073695252413970867ce9fbfe84c2e128690748c4e735a21385627aec8",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Cách ép hoa khô làm tiêu bản qua 4 bước",
+      "body_review": {
+        "before": 16353,
+        "after": 16477,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261227-161733/tieu-ban.md"
+      ],
+      "after": "65c3fcffea21741e459213bdb04a8d64ba67823fe323fa18705249245574f32a",
+      "delta": [
+        [
+          34,
+          0,
+          [
+            "Trước khi đặt hoa vào giấy, hãy thử ghi lại nơi cây mọc, ngày hái, màu cánh lúc còn tươi và chụp một tấm ảnh có cả lá lẫn thân. Vài dòng ngắn ấy có thể giúp bạn nhận ra mẫu vật nhiều tháng sau.\r\n",
+            "\r\n",
+            "## Tiêu bản hoa khô khác hoa khô trang trí ra sao?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          37,
+          2,
+          []
+        ],
+        [
+          168,
+          1,
+          [
+            "Cùng một cành hoa ép, cách chọn nền và chừa khoảng trống có thể thay đổi hẳn cảm giác khi nhìn.\r\n"
+          ]
+        ],
+        [
+          171,
+          0,
+          [
+            "\r\n",
+            "Tiêu bản hoa khô đang trở thành xu hướng trang trí nội thất được ưa chuộng nhờ vẻ đẹp tự nhiên, tinh tế và khả năng tồn tại lâu dài. Một trong những cách phổ biến nhất là đóng khung tiêu bản hoa khô để treo tường hoặc đặt trên bàn làm việc, kệ sách.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Hãy xếp sẵn những thứ cần dùng theo thứ tự công việc để lúc hoa vừa hái về, bạn có thể ép ngay.\r\n"
+          ]
+        ],
+        [
+          247,
+          0,
+          [
+            "\r\n",
+            "Để tạo ra tiêu bản hoa khô chất lượng cao, việc chuẩn bị đầy đủ dụng cụ là yếu tố then chốt.\r\n"
+          ]
+        ],
+        [
+          442,
+          1,
+          [
+            "Nếu chỉ cần thử cách ép, bạn có thể bắt đầu từ vài cánh hoa vừa rụng trong vườn nhà. Quan sát chỗ dày nhất của mỗi cánh trước khi chọn giấy và lực ép.\r\n"
+          ]
+        ],
+        [
+          445,
+          0,
+          [
+            "\r\n",
+            "Việc lựa chọn đúng loài thực vật và mẫu vật là yếu tố quan trọng quyết định chất lượng của tiêu bản hoa khô. Không phải tất cả các loài thực vật đều phù hợp cho mọi phương pháp làm tiêu bản, và hiểu rõ đặc điểm của từng loài sẽ giúp có được kết quả tốt nhất.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "chua-troi-da-chet.md": {
+      "before": "01f30bd2e8b8dd40708cf55c8547ea7418506f2a18c76a74569c19cbc381c34b",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Chúa đã chết nghĩa là gì với Nietzsche?",
+      "body_review": {
+        "before": 9287,
+        "after": 9392,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-070519/chua-troi-da-chet.md"
+      ],
+      "after": "6879af877a1347cd79c94f07d72d63005dbb006f8e631a02b69ebe3b3c9e6e47",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Thử đổi chỗ người nghe. Nếu người cầm đèn bước vào một nhà thờ và nói với những người đang cầu nguyện, ta có thể chờ đợi một cuộc tranh luận về đức tin. Ở khu chợ, người nghe đã đồng ý từ trước với điều ta tưởng nhân vật sắp nói. Vậy mà giữa họ với người báo tin vẫn có một khoảng cách rất lớn.\r\n",
+            "\r\n",
+            "Có lẽ điều cần nghe kỹ là cách nhân vật chuyển từ hỏi Chúa ở đâu sang hỏi về việc chính mình và những người đứng quanh đã làm. Tại sao đến lúc ấy tiếng cười mới tắt?\r\n",
+            "\r\n",
+            "## Người điên trong khu chợ của Nietzsche\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "giai-thich-y-thuc.md": {
+      "before": "37a8f2bcba3e81c487d57ef78cedb8054dc147e2a2b3f7d689145d863c631d9b",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Bằng chứng nào cho ý thức lượng tử?",
+      "body_review": {
+        "before": 7844,
+        "after": 7913,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063915/giai-thich-y-thuc.md"
+      ],
+      "after": "203eb08118ada84d7160e7fd8f2b431ec6bf30b3768b44abf9f62ca7e0e24757",
+      "delta": [
+        [
+          182,
+          0,
+          [
+            "Chẳng hạn, một thiết bị trong phòng thí nghiệm có thể giúp người ta quan sát chuyển động của electron trong một cấu trúc có hình dạng đặc biệt. Nếu một tế bào cũng có những nhánh trông tương tự, ta mới chỉ có lý do để đặt câu hỏi so sánh. Vật liệu, nhiệt độ và cách hệ tương tác với môi trường vẫn cần được xét riêng.\r\n",
+            "\r\n",
+            "### Electron trong một hình học phân dạng\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          185,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "khong-the-tra-loi.md": {
+      "before": "23f38963d54767a2d9c504c5810292edb34fa804a6359d785fea196473d334ac",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao có câu hỏi chưa thể trả lời?",
+      "body_review": {
+        "before": 14486,
+        "after": 14597,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-070519/khong-the-tra-loi.md"
+      ],
+      "after": "973d6c52a14f11b3dc668268b0991b57811caff794642af06ee6a363f92faae8",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Hai người cùng sửa một mái nhà. Người thứ nhất làm trọn một ngày, người thứ hai chỉ đến vào buổi chiều nhưng mang theo dụng cụ và biết cách sửa chỗ dột khó nhất. Khi chia tiền công, ta nên tính theo số giờ, theo phần việc đã làm hay theo thỏa thuận từ sáng?\r\n",
+            "\r\n",
+            "Hỏi kỹ hơn, ta có thể biết chính xác từng người đã làm bao lâu. Điều chưa biết là tại sao trong trường hợp này thời gian lại đáng kể hơn tay nghề, hoặc ngược lại. Có khi muốn trả lời câu hỏi ban đầu, ta phải quay lại giải thích chính chữ công bằng.\r\n",
+            "\r\n",
+            "## Một câu hỏi có thể làm thay đổi điều ta tưởng đã biết\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "kiet-tac-trung-quoc.md": {
+      "before": "f7dd7aab8bc57cccf374825aee35fc05d17119352967ac7223bd0e98f2927fd8",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 5 tác phẩm triết học Trung Hoa",
+      "body_review": {
+        "before": 10353,
+        "after": 10372,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-062010/kiet-tac-trung-quoc.md"
+      ],
+      "after": "48f436f8f3bc3376a70ed788fd55f279ad1e3f09ae6bb4b34747886838cefb2f",
+      "delta": [
+        [
+          32,
+          1,
+          [
+            "Thử theo dõi xem trong từng cuốn sách, ai là người phải nhận ra thời điểm cần thay đổi.\r\n"
+          ]
+        ],
+        [
+          35,
+          0,
+          [
+            "\r\n",
+            "Trung Quốc là cái nôi của nền văn minh liên tục lâu đời nhất thế giới, nơi đã sản sinh ra những luồng tư tưởng vĩ đại định hình không chỉ khu vực Đông Á mà còn lan tỏa sức ảnh hưởng trên phạm vi toàn cầu. Với hơn 4.000 năm lịch sử được ghi chép một cách có hệ thống, tư tưởng và triết học Trung Quốc mang lại nhiều sự hiểu biết phong phú, phản ánh quá trình đấu tranh sinh tồn, tổ chức xã hội và nỗ lực thấu hiểu các quy luật vận hành của vũ trụ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "thuyet-hien-tuong-phu.md": {
+      "before": "b46dcf1068e1950e8b091706ac66a47570d67c32551b0879cbaa3cb34f6abd83",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Thuyết hiện tượng phụ và vai trò của ý thức",
+      "body_review": {
+        "before": 10709,
+        "after": 10738,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063458/thuyet-hien-tuong-phu.md"
+      ],
+      "after": "65170cbef89ea49462944d90d9f69bac29f0412d480737d7cef2f419ab1dc9f6",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Thử kể lại sự việc từ phía người đứng bên cạnh. Họ thấy bàn tay bạn rụt về, còn cảm giác nóng rát thì họ biết bằng cách nào?\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Trong suốt chiều dài lịch sử tiến hóa của tư tưởng và triết học nhân loại, ý thức luôn được xem là vương miện rực rỡ nhất của sự tồn tại, là đặc ân thiêng liêng phân biệt con người với thế giới vật chất vô tri và phần còn lại của giới sinh vật. Chúng ta vẫn luôn tự hào và mặc định một niềm tin bất diệt rằng, chính những suy nghĩ, cảm xúc quý giá, những ước mơ lớn lao hay những nỗi sợ hãi tột cùng đang cuộn trào bên trong tâm trí chính là ngọn hải đăng dẫn lối, là động cơ cốt lõi thúc đẩy mọi hành vi và quyết định của chúng ta trong thế giới thực tại.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "tranh-luan-triet-hoc.md": {
+      "before": "5835a1d33e76c2cb94234cae14a511d3d9085c7e51b4dd8dbd4b1679968a34a3",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 3 tranh luận giữa triết học và thần kinh học",
+      "body_review": {
+        "before": 13672,
+        "after": 13780,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-070519/tranh-luan-triet-hoc.md"
+      ],
+      "after": "25d21352e81c284216b3140032605cc26b3a7560f7d92ec6537b9223e2d0b6a0",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Một người lỡ hẹn có thể kể rất chính xác con đường mình đã đi, lúc nào xe dừng và vì sao điện thoại hết pin. Người bạn ngồi đợi vẫn có thể hỏi vì sao anh không đi sớm hơn khi đã biết đường thường tắc. Muốn trả lời, có lẽ anh phải nhắc đến những lựa chọn đã cân nhắc trước khi ra khỏi nhà.\r\n",
+            "\r\n",
+            "Trong một cuộc tranh luận về tự do, ta cũng cần nhận ra khi nào người hỏi muốn biết điều gì đã xảy ra và khi nào họ đang hỏi liệu người trong cuộc có thể làm khác đi hay không.\r\n",
+            "\r\n",
+            "## Khoa học thần kinh có thể trả lời thay triết học không?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "trich-dan-nhan-loai.md": {
+      "before": "e79dafc09cee83403c9bdf0c11360cb8f626a7e4088895c423f12337d9e46d8d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Sự phi lý của con người qua các trích dẫn",
+      "body_review": {
+        "before": 7696,
+        "after": 7799,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-062609/trich-dan-nhan-loai.md"
+      ],
+      "after": "44b1efed165f75aeee2c434939f5dde91d65efbcec20809e1038d97a45e62ef2",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Chẳng hạn, ta có thể bỏ cả buổi tối tìm cách rút ngắn năm phút đi làm sáng hôm sau. Nếu chỉ đi một lần, kể lại chuyện ấy ai cũng thấy buồn cười. Nếu sáng nào cũng phải đưa con đến trường rồi mới đến chỗ làm, năm phút kia lại đáng để ngồi dò bản đồ.\r\n",
+            "\r\n",
+            "Một câu trích thường ngắn hơn hoàn cảnh đã làm nảy ra nó. Thử đặt lại bên cạnh câu nói một người nghe, một việc đang dở và một điều người nói muốn đạt được. Ta còn cười vì cùng một lý do nữa không?\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Trong bối cảnh xã hội hiện đại đầy rẫy những biến động khôn lường, sự phi lý của nhân loại ngày càng bộc lộ rõ nét qua lăng kính của truyền thông đại chúng và các nền tảng mạng xã hội. Một quan sát thực tế gần đây đã minh chứng cho điều này: Giống như rất nhiều cư dân sinh sống tại thành phố Los Angeles, tác giả bài viết đã dành một lượng thời gian không nhỏ trong tuần trước để theo dõi trang mạng xã hội Twitter của Sở Cứu hỏa Los Angeles.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "triet-hoc-toan-hoc.md": {
+      "before": "0c88e2ddd5b13cf8ed45157813bb44c8b1314283c755e64c334a4a3caa67aa6b",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Turing và Wittgenstein bàn về toán học",
+      "body_review": {
+        "before": 6487,
+        "after": 6565,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-074141/triet-hoc-toan-hoc.md"
+      ],
+      "after": "2840fa41569a994b20232085e5107cf2c92aa0d8acec0273c670961e8e0c1cb0",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Người kỹ sư có thể đề nghị xem lại bản tính tải trọng và kết quả thử vật liệu. Nhà toán học lại muốn biết từ những giả thiết nào người ta đã đi đến kết quả ghi trên bản vẽ. Nếu mỗi bước tính đều đã được kiểm tra, liệu người kỹ sư còn có lý do gì để lo về một mâu thuẫn ở phần rất xa của lý thuyết mà mình chưa từng dùng đến?\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Trong toàn bộ tiến trình lịch sử vĩ đại của tư tưởng phương Tây, sự giao thoa giữa các hệ thống logic toán học chặt chẽ và những suy tư triết học sâu thẳm luôn là một khu vực đầy rẫy sự hấp dẫn và cũng không kém phần thách thức đối với giới học thuật. Đặc biệt, khi hai lĩnh vực này được dẫn dắt và đại diện bởi hai bộ óc thiên tài kiệt xuất bậc nhất của thế kỷ XX, sự va chạm đó không chỉ tạo ra những tia lửa tri thức nhất thời, mà còn định hình lại toàn bộ cách nhân loại tư duy về lý trí, ngôn ngữ và nền tảng của khoa học hiện đại.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "triet-hoc-vo-nghia.md": {
+      "before": "f8d9a7b3eebe313da5f3c1a2a5fc0e2279590598cf95e0a2e1f08dd690fb3947",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Triết học có phải là một mớ vô nghĩa?",
+      "body_review": {
+        "before": 10008,
+        "after": 10119,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-074141/triet-hoc-vo-nghia.md"
+      ],
+      "after": "dfe1383d1c57599cf7433f913d44edea2f5556b4d9ea09f7fbb02fa1c2969850",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Một lớp học có một suất học bổng. Người phụ trách đã biết điểm của từng học sinh, thu nhập của từng gia đình và cả mức tiến bộ trong năm qua. Bảng số liệu càng đầy đủ, ta càng thấy rõ ba người đứng đầu ba cột lại là ba học sinh khác nhau.\r\n",
+            "\r\n",
+            "Nếu chọn người có điểm cao nhất, ta coi học bổng là một phần thưởng. Nếu chọn người có nguy cơ phải bỏ học, ta muốn nó mở ra cơ hội học tiếp. Trước khi bỏ phiếu, có lẽ điều đáng bàn là vì sao nhà trường lập ra suất học bổng ấy ngay từ đầu.\r\n",
+            "\r\n",
+            "## Một bất đồng còn lại sau khi đã biết đủ dữ kiện\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "triet-ly-pythagore.md": {
+      "before": "bb15411cceec861e3210408a243f7d4f944f09566606425d91bd43f3d11ef38f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Từ định lý Pythagore đến vũ trụ của Plato",
+      "body_review": {
+        "before": 9615,
+        "after": 9641,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-070519/triet-ly-pythagore.md"
+      ],
+      "after": "04bff3952ed684e4a1809922ac74259b78f7cbf2b18c43a2922799c3601b6aae",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Muốn theo dõi bước chuyển ấy, hãy phân biệt việc đo một hình với việc dùng hình đó để giải thích cấu tạo của một vật.\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Trong tiến trình phát triển của triết học và khoa học phương Tây, khát vọng tìm kiếm bản chất tối hậu của thực tại luôn là một trong những động lực trí tuệ vĩ đại nhất của nhân loại. Từ những bước đi chập chững đầu tiên tại các thành bang Hy Lạp cổ đại, con người đã không ngừng đặt câu hỏi về nguồn gốc của vạn vật: Thế giới vật chất phong phú, đa dạng và không ngừng biến chuyển này thực chất được cấu tạo từ điều gì?\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "tu-bo-tu-tuong.md": {
+      "before": "fd4adb946f68cb068bed8c504b451caefb97adc84f2383cf0ff29f078c57f00f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 5 nhà tư tưởng từng xét lại niềm tin của mình",
+      "body_review": {
+        "before": 12780,
+        "after": 12893,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-074141/tu-bo-tu-tuong.md"
+      ],
+      "after": "f054106abdc66695bf52f607c7d70ef0e742ba4483f7a0c8f13a1e595db3273f",
+      "delta": [
+        [
+          30,
+          0,
+          [
+            "Đọc hai cuốn sách của cùng một người, ta bắt gặp ở cuốn sau một câu bác bỏ điều cuốn trước từng ra sức bảo vệ. Rất dễ đặt hai câu cạnh nhau rồi gạch một đường giữa chúng. Khó hơn là tìm ra điều gì đã diễn ra trong quãng thời gian ở giữa. Tác giả đã gặp một bằng chứng mới, thay đổi cách dùng một chữ hay bắt đầu quan tâm đến một vấn đề khác?\r\n",
+            "\r\n",
+            "Còn có một điều người đọc dễ bỏ qua. Muốn công khai nhận mình từng lầm, có khi người viết vẫn đang giữ đúng một nguyên tắc đã theo mình từ thuở ban đầu.\r\n",
+            "\r\n",
+            "## Có bao nhiêu cách để một người đổi ý?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          33,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "tuong-lai-dinh-san.md": {
+      "before": "049701b0ee6f4d00e75764a749dcec4c6b19f6680412d44e20a7576f230ef4ae",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tương lai có thật sự được định sẵn?",
+      "body_review": {
+        "before": 8186,
+        "after": 8215,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065752/tuong-lai-dinh-san.md"
+      ],
+      "after": "727ab6167f64707ff50b81a36cfdf88fcd88de1b1885ef8a41a7ccd72c535e8f",
+      "delta": [
+        [
+          29,
+          1,
+          [
+            "Ta thường hỏi liệu việc ngày mai đã định sẵn chưa. Thử hỏi thêm quyết định đổi giờ khởi hành hôm nay nằm ở đâu trong câu chuyện ấy.\r\n"
+          ]
+        ],
+        [
+          32,
+          0,
+          [
+            "\r\n",
+            "Khởi đầu của một năm mới luôn mang theo những kỳ vọng sâu sắc về sự thay đổi và hoàn thiện bản thân, một hiện tượng tâm lý phổ quát đã ăn sâu vào cấu trúc văn hóa của nhân loại. Nhiều người trong chúng ta thường xuyên đặt ra những quyết tâm năm mới với hy vọng mãnh liệt về việc hình thành những thói quen tốt hơn, từ việc cải thiện sức khỏe cá nhân cho đến việc đóng góp vào sự phát triển bền vững của cộng đồng.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "y-thuc-thuc-tai.md": {
+      "before": "ae7fb8f2407307c71701e0d9b1648c46eea2554363e3bfea373f447f31670b18",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ý thức có tạo ra thực tại khách quan?",
+      "body_review": {
+        "before": 7181,
+        "after": 7302,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-065752/y-thuc-thuc-tai.md"
+      ],
+      "after": "dba7cf537c47334e044f825c7fc8311b31804d17b0accd73176f2744710a1121",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Giả sử hai người cùng xem chiếc áo, một người đứng ngay cửa sổ, người kia đứng dưới ngọn đèn vàng. Họ có thể đem áo ra sân, đổi chỗ cho nhau rồi so lại nhận xét. Nếu cuối cùng cả hai đồng ý về màu áo dưới nắng, họ đã tìm được cách giải quyết một bất đồng rất cụ thể.\r\n",
+            "\r\n",
+            "Bây giờ cả hai cùng rời khỏi phòng và khép cửa lại. Muốn kiểm tra xem chiếc áo còn trên ghế không, họ có thể quay vào nhìn. Nhưng người đặt câu hỏi ban đầu lại muốn biết điều gì xảy ra chính trong khoảng thời gian không ai nhìn. Phép thử vừa rồi trả lời được đến đâu?\r\n"
+          ]
+        ],
+        [
+          25,
+          0,
+          [
+            "\r\n",
+            "Tranh luận về bản chất của thực tại khách quan là một trong những chủ đề nền tảng và lâu đời nhất trong lịch sử triết học cũng như khoa học tự nhiên. Xuyên suốt nhiều thế kỷ, từ mô hình vũ trụ cơ học của Isaac Newton (1643 – 1727) cho đến những kiến trúc toán học vĩ đại trong thuyết tương đối của Albert Einstein (1879 – 1955), bức tranh về vũ trụ luôn được phác họa như một cỗ máy khổng lồ, vận hành một cách độc lập, lạnh lùng và hoàn toàn dửng dưng trước sự tồn tại của con người hay bất kỳ sinh vật có ý thức nào khác.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    },
+    "y-tuong-triet-hoc.md": {
+      "before": "60b4d6e5b18287a8db89935865599ee6561ca7234186d031efcf1ac25dc238e1",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Những ý tưởng triết học từ thập niên 1970",
+      "body_review": {
+        "before": 8968,
+        "after": 9089,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261228-063915/y-tuong-triet-hoc.md"
+      ],
+      "after": "52ec11a03a9506d245dc7449184740c948f11d1b3b6d0932b0bffa22163294e6",
+      "delta": [
+        [
+          29,
+          1,
+          [
+            "Đọc theo năm xuất bản, ta có thể bỏ lỡ một cuộc đối thoại diễn ra cách nhau hàng chục năm. Đọc theo câu hỏi, ta lại dễ quên mỗi người đang trả lời ai ở thời điểm họ cầm bút. Những mốc dưới đây giúp ta thử đi cả hai đường, từ một cuốn sách đến những người đã đọc và chất vấn nó.\r\n"
+          ]
+        ],
+        [
+          32,
+          0,
+          [
+            "\r\n",
+            "Trong bối cảnh thế giới vừa trải qua một giai đoạn dài đối mặt với những cuộc khủng hoảng y tế toàn cầu và những biến động địa chính trị phức tạp, việc tạm gác lại những lo âu trước mắt để suy ngẫm về những tư tưởng lớn lao đã định hình nên nhận thức của nhân loại trong năm thập kỷ qua mang một ý nghĩa vô cùng sâu sắc.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Hãy bắt đầu ở chỗ gần gũi nhất với người đang đọc một cuốn sách. Trước khi nói thành lời, ta đã suy nghĩ bằng thứ gì?\r\n"
+          ]
+        ],
+        [
+          110,
+          0,
+          [
+            "\r\n",
+            "Trong tác phẩm mang tính nền tảng _The Language of Thought_ được xuất bản vào năm 1975, nhà triết học Jerry Fodor đã mạnh dạn đề xuất sự tồn tại của một ngôn ngữ mới mang tính chất phổ quát chưa từng được biết đến trước đây: Ngôn ngữ Mentalese, hay còn được hiểu là ngôn ngữ của tư duy biểu tượng.\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "Trước khi hỏi triết học có thể làm gì cho một cộng đồng, có lẽ cần hỏi ai trong cộng đồng ấy được lắng nghe như một triết gia.\r\n"
+          ]
+        ],
+        [
+          220,
+          0,
+          [
+            "\r\n",
+            "Trong tác phẩm mang tính đột phá học thuật _Sage Philosophy: Indigenous Thinkers and Modern Debate on African Philosophy_ (Henry Odera Oruka, 1990), nhà triết học Henry Oruka đã mạnh mẽ thách thức những quan điểm về tính phổ quát độc tôn của nền triết học phương Tây, vốn dĩ luôn bị gắn liền một cách định kiến với nguồn gốc xuất xứ và các hệ tư tưởng của châu Âu.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T18:43:15.270542+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "Trả đề mục về đúng mạch nội dung và viết thêm phần dẫn riêng theo chủ đề.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T18:43:15.270542+07:00"
+}

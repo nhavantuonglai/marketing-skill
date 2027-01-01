@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `a31d18a73835` · 2027-01-01T03:22:31+00:00 · 244 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `25a7ff1642b0` · 2027-01-01T14:50:32+00:00 · 310 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: Rà 95 bài | Thư mục, đọc tiếp, văn hóa, sổ tay 40 | 20270101 → Hoàn tất biên tập và tự kiểm
+Lần ghi cuối: Khóa phạm vi theo tệp, bản hiện hành và chuỗi lịch sử sau vòng độc lập. Vòng hai hiển thị ID cần phản biện và kiểm đủ quyết định từng ID khi chốt đạt. → Giữ đóng hồi tố 580. QA trong phiên sạch khi được giao. G25 dừng trước bài 45, chưa mở lại lịch.
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -12,7 +12,41 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đang làm, chờ duyệt và bị chặn
 
-– `van-20270101-102224` · Đang làm · Rà 95 bài | Thư mục, đọc tiếp, văn hóa, sổ tay 40 | 20270101 → Hoàn tất biên tập và tự kiểm
+– `van-20270101-213343` · Chờ duyệt · V1.3.27. Xử lý 7 bài ưu tiên và 2 bài có lỗi đã định vị, chuyển tổng kiểm sang QA. → QA độc lập các tệp đã sửa
+
+– `van-20270101-210139` · Chờ duyệt · Thẩm định 824 vị trí sau hoàn nguyên và gỡ chú thích số không đích trong phạm vi 580 bài. → QA độc lập các tệp đã sửa
+
+– `van-20270101-192737` · Chờ duyệt · Đối chiếu lần nhắc tên người và tác phẩm, phân biệt năm sinh với năm sự kiện và ấn bản. → QA độc lập các tệp đã sửa
+
+– `van-20270101-190654` · Chờ duyệt · Trả đề mục về đúng mạch nội dung và viết thêm phần dẫn riêng theo chủ đề. → QA độc lập các tệp đã sửa
+
+– `van-20270101-190013` · Chờ duyệt · Trả đề mục về đúng mạch nội dung và viết thêm phần dẫn riêng theo chủ đề. → QA độc lập các tệp đã sửa
+
+– `van-20270101-185231` · Chờ duyệt · Trả đề mục về đúng mạch nội dung và viết thêm phần dẫn riêng theo chủ đề. → QA độc lập các tệp đã sửa
+
+– `van-20270101-184310` · Chờ duyệt · Trả đề mục về đúng mạch nội dung và viết thêm phần dẫn riêng theo chủ đề. → QA độc lập các tệp đã sửa
+
+– `van-20270101-183040` · Chờ duyệt · Đồng nhất ghi chú và dị bản, đối chiếu khác biệt 125 bài, phục hồi vị trí đề mục và viết lời dẫn mới. → QA độc lập các tệp đã sửa
+
+– `van-20270101-175007` · Chờ duyệt · Đối chiếu tiếp ghi chú dịch, sách và dẫn chứng; sửa đoạn y khoa và mạch tra cứu Google. → QA độc lập các tệp đã sửa
+
+– `van-20270101-174229` · Chờ duyệt · Bài cũ theo thứ tự 4, 1+2+3, 5. Ghi chú, bản final, mạch đề mục. Hoãn 6 và 7. → QA độc lập các tệp đã sửa
+
+– `van-20270101-164606` · Chờ duyệt · 9 tuyển tập 2018 – 2026 theo mẫu 2018. Chỉ sửa mở bài, mô tả, tiêu đề ngày tháng và thứ tự nguyên khối. → QA độc lập các tệp đã sửa
+
+– `van-20270101-162237` · Chờ duyệt · Rà riêng 39 bài cũ, ưu tiên nội dung theo chỉ đạo chủ biên, giữ lịch sử dung lượng để đối chiếu. → QA độc lập các tệp đã sửa
+
+– `van-20270101-155904` · Chờ duyệt · Rà trình bày, cấu trúc và niên đại tệp cũ theo 1.3.25. → QA độc lập các tệp đã sửa
+
+– `van-20270101-121935` · Chờ duyệt · V1.3.24. Đề mục linh hoạt và ghi chú lần đầu, rà 95 bài. → QA độc lập các tệp đã sửa
+
+– `van-20270101-111401` · Chờ duyệt · Heading 150 va 450, kiem 95 bai → QA độc lập các tệp đã sửa
+
+– `van-20270101-110536` · Chờ duyệt · So tay 40 | Bullet va heading con → QA độc lập các tệp đã sửa
+
+– `van-20270101-105541` · Chờ duyệt · V1.3.20 | So tay, gioi thieu va nam du an 2015, 2020, 2023 → QA độc lập các tệp đã sửa
+
+– `van-20270101-102224` · Chờ duyệt · Rà 95 bài | Thư mục, đọc tiếp, văn hóa, sổ tay 40 | 20270101 → QA độc lập các tệp đã sửa
 
 – `van-20270101-094641` · Chờ duyệt · G07 G09 G21 G22 G17 | 3 clusters | APA 7, tags, SEO | 95 → QA độc lập các tệp đã sửa
 
@@ -206,25 +240,25 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
-– `ba-cum-95-094641` · Đã xong · Chốt 20 bài văn hóa, 35 bài theo tuyến Do Thái và 40 bài sổ tay. Thẻ cụm, giới thiệu, 409 mục thư mục và 324 liên kết cuối bài, đổi 40 tiêu đề. Giữ 587.647 chữ nghiên cứu. Đã xác minh 95 delta và 1223 SHA, 0 E, 676 W. V1.3.19. 13 bài y khoa đợt trước đạt ngưỡng theo cách đếm mới. 22 bài y khoa khác đã giảm trên 20% từ các đợt trước, 15 trong số đó trên 30%. → Dùng moc-1223-20270101-094641.csv. Chờ chủ biên quyết định về 22 bài, chưa QA độc lập hoặc tiếp tục G25.45. Giữ lịch dừng.
+– `khoa-pham-vi-qa-hai-vong` · Đã xong · Khóa phạm vi theo tệp, bản hiện hành và chuỗi lịch sử sau vòng độc lập. Vòng hai hiển thị ID cần phản biện và kiểm đủ quyết định từng ID khi chốt đạt. → Giữ đóng hồi tố 580. QA trong phiên sạch khi được giao. G25 dừng trước bài 45, chưa mở lại lịch.
 
-– `apa-dong-tac-gia` · Đã xong · Nhận diện mục APA có nhiều tác giả và nhóm nghiên cứu trên 180 ký tự trước năm. Đã kiểm phạm vi thư mục, DOI, URL ngoài, năm sai và đề mục tiếp theo. → Giữ đủ tên đồng tác giả khi kiểm tra danh mục.
+– `dong-hoi-to-580-213343` · Đã xong · Đóng đợt hồi tố riêng do chênh lệch quy chuẩn đến v1.3.27. Đủ 580 tệp riêng biệt, khớp SHA mốc 20270101 – 213343, đã có bàn giao QA. Không còn việc hồi tố riêng chặn biên tập. Chưa xác nhận đạt QA. → Không mở lại 580 bài chỉ vì phiên ghi cũ. QA độc lập khi được giao, vòng phản biện dùng qa-20270101-213343.md và bảng hồi tố, gồm 59 bài phiên cũ và 473 vị trí gợi ý, trong đó 128 cần tra nguồn trước khi thêm. Giữ dừng G25.45 chờ chủ biên.
 
-– `ba-cum-noi-dung` · Đã xong · Văn hóa bản địa, Do Thái và sổ tay sức khỏe: Chỉ tính nội dung nghiên cứu, tách thư mục APA và giới thiệu, giữ cảnh báo chuyên môn. → Đối chiếu phần nghiên cứu và nguồn từng bài.
+– `uu-tien-9-20270101-213343` · Đã xong · V1.3.27. Đã sửa 7 bài ưu tiên và 2 bài có lỗi xác định, 234 dòng, 0 E, phục hồi đủ 9 delta. Cập nhật 19 điểm đọc. → Tổng kiểm trực tiếp trong QA khi được giao. Sau khi khóa vòng đầu và mở session review dùng qa-20270101-213343.md. Mốc moc-1223-20270101-213343.csv. Dừng G25.45.
 
-– `moc-1223-091340` · Đã xong · Mốc 20270101 – 091340: Xác minh SHA 1223 bài và sau.zip d250da468341be0058d414c50e8a9ca5651507752dd9ada52ca25cc82663d3ce. Rà 20 sửa 15 giữ 5, còn E tiêu đề 1996 và 67 W. G08 chốt 26, đổi 7 từ mốc trước, 0 E và 1521 W. 579 chờ QA, 1 bị chặn, 643 chưa mở. 13 bài G17 dùng mốc phiên ngắn khi chốt, so từ bản gốc 030003 giảm 30,31 đến 46,89% cả thư mục, chưa đạt trần, phần diễn giải trong 20%. Đã lưu 43 mục gốc riêng. → Dừng chờ chủ biên. Dùng moc-1223-20270101-091340.csv làm mốc SHA. Không dùng bản ngắn để bỏ qua giới hạn. Cần quyết định về thư mục G17 và tiêu đề 1996. Chưa QA độc lập, chưa tiếp tục G25.45.
+– `bao-toan-y-va-tu-kiem` · Đã xong · Cho phép ngoại lệ trên 30% có căn cứ và vị trí giữ ý. Kiểm chú thích số, lập luận, số liệu, câu chữ, phạm vi hồi tố và giao tổng kiểm cho QA. → Xử lý 7 bài ưu tiên và 2 bài có lỗi đã xác định. Tổng kiểm thuộc QA.
 
-– `apa-khong-nam` · Đã xong · Bổ sung kiểm tra ký hiệu APA khi một tác giả có nhiều nguồn cùng thiếu năm. Chỉ áp dụng trong danh mục tài liệu tham khảo. → Dùng quy tắc cho từng mục thư mục, giữ nguyên kiểm tra văn xuôi.
+– `dinh-dang-doi-chieu-580` · Đã xong · Chuẩn hóa mã phiên trong phiếu đối chiếu 580 bài. Tất cả chờ QA. → Sau session first và session review đọc cả hai phiếu QA mốc 20270101 – 210139. Giữ dừng G25.45.
 
-– `cong-thuc-apa-moc` · Đã xong · Dùng ký hiệu Unicode hoặc text thuần kèm dòng đọc và viết. Tài liệu tham khảo APA 7. Chốt mốc a4293cb000c2 theo bảng 1223 và lưu bản sao nguyên byte trước điều chỉnh. → Áp dụng quy chuẩn khi biên tập và QA. Đối chiếu mốc từng bài và kiểm tra cả phần diễn giải ngoài thư mục.
+– `doi-chieu-580-210139` · Đã xong · 580 tệp khớp SHA. Ghi điểm còn sót ở 2 bài, 66 bài có phiên ghi cuối trước v1.3.25 và khoảng trống quy trình. Chưa tổng kiểm. → Sau session first và session review đọc cả hai phiếu qa gắn mốc 20270101 – 210139. Giữ dừng G25.45.
 
-– `bien-tap-lai-156-20270101` · Đã xong · Đã chốt 156 bài ở 20270101 – 082100 và đối chiếu SHA, delta, ảnh, đầu tệp. Tổng 1.545.541 → 1.543.088 chữ. Hai ngoại lệ lặp khối. 11 điểm E ở 5 bài, 738 cảnh báo, 156 chờ QA. Có nguồn trực tiếp cho phạm vi cụ thể ở 25 bài. Toàn kho 554 bài đã chốt, 26 G08 đang mở, 643 chưa mở. Ngoài 156 bài có 85 bản lệch SHA phiên chốt, 65 chỉ đầu tệp và 20 khác thân, không bài nào giảm chữ. → Chờ chủ biên, lịch đang dừng. Đọc tien-do-1223-20270101-082100.csv trước khi tiếp tục. Không cộng lại 156 bài, không ghi đè 85 bản khác. Mốc hàng đợi G25.45. Chưa QA độc lập.
+– `tham-dinh-20270101-210139` · Đã xong · Đối chiếu 824 vị trí thuộc 156 bài. Rà chú thích số trong 580 bài, gỡ 23 số không đích trong 2 bài, giữ 5 dãy minh họa. Sửa 221 dòng trong 66 bài, 0 E, phục hồi đúng 66 delta. Chờ tổng kiểm độc lập. → Theo moc-1223-20270101-210139.csv. Tổng kiểm 580 bài thuộc QA khi được giao. Sau khi khóa vòng đầu và mở session review, dùng qa-20270101-210139.md. Dừng G25.45.
 
-– `phuc-hoi-g21-g25` · Đã xong · Đã thay thế kế hoạch bù nội dung bằng hoàn nguyên theo mốc 07:27 ngày 31/12/2026 UTC+7. Đối chiếu 1.223 tệp từ 8b2ad549 đến 44deef5b, 188 đổi thân, 156 đã hoàn nguyên phiên 20270101 – 073321 và giữ nguyên đầu tệp. Đã xác minh SHA, delta và nguồn Git. 32 tệp không còn giảm, lưu 3 bản đối chiếu riêng. Có chỉ dẫn cho 156 bài, 824 đoạn ưu tiên và 367 URL phân biệt nguồn trực tiếp với hồ sơ. → Lịch dừng theo yêu cầu. Không tiếp tục tự động. Khi chủ biên giao biên tập lại, dùng bản hoàn nguyên làm mốc, xem hoan-nguyen-20261231-0727-chi-dan.csv và JSON. Không dùng bản ngắn làm mốc, không bù chữ. Ưu tiên đính chính y khoa và số liệu. Không thay đổi kết luận QA cũ.
+– `nhat-ky-va-tong-kiem-qa` · Đã xong · Ghi rõ quyết định biên tập, phạm vi tư liệu cá nhân và bước tổng kiểm độc lập trong QA. → Đọc phiếu đối chiếu sau khi khóa vòng đầu.
 
-– `bao-toan-toan-van` · Đã xong · Giới hạn giảm 20% tổng thân bài. Chỉ được đến 30% với đoạn lan man, lặp lại hoặc sai khoa học có căn cứ. Hoàn nguyên giữ nguyên đầu tệp, lưu đính chính riêng. → Đối chiếu bản trước khi cắt và giữ nguồn kiểm chứng cho lần sửa sau.
+– `ghi-chu-20270101-192737` · Đã xong · 50 bài, 128 mục nhật ký bổ sung, 0 E, phục hồi đủ delta. Sáu phiên 456 bài riêng biệt, 622 delta, 51/125 bài có sửa: {'1.3.9': 7, '1.3.24': 35, '1.3.15': 9}. → Theo moc-1223-20270101-192737.csv. Giữ dừng G25.45 và hoãn 824 mục, W, tổng kiểm.
 
-– `doi-chieu-ban-dau-dot` · Đã xong · Kiểm tra thêm SHA và mức cắt so với bản đầu đợt khi khôi phục, ghi cả 2 mốc đo và đồng bộ tiêu đề quy chuẩn. → Khai báo baseline_session khi khôi phục từng bài.
+– `loi-dan-20270101-190654` · Đã xong · 39 bài, 65 vị trí, 5420 chữ dẫn mới, ròng 5418 chữ. 0 E, phục hồi đủ delta. Lũy kế 456 vị trí trên 344 bài. → Theo moc-1223-20270101-190654.csv. Giữ dừng G25.45 và hoãn 824 mục, W, tổng kiểm.
 
 ## Bàn giao theo việc đang mở
 

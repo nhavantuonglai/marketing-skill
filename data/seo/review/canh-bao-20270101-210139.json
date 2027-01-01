@@ -1,0 +1,463 @@
+{
+ "ban-sac-do-thai.md": [
+  "  W L249: H4 có 386 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L265: H4 có 394 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L34: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L66: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L116: kiểm tra thuật ngữ có thông dụng: USC",
+  "  W L138: kiểm tra thuật ngữ có thông dụng: DNA",
+  "  W L166: kiểm tra thuật ngữ có thông dụng: PDF",
+  "  W L174: kiểm tra thuật ngữ có thông dụng: DNA",
+  "  W L293: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L295: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L337: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L339: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L343: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L345: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L347: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L353: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L357: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L363: kiểm tra thuật ngữ có thông dụng: LGBTQ",
+  "  W L367: kiểm tra thuật ngữ có thông dụng: LGBTQ"
+ ],
+ "anh-sang-vu-tru.md": [
+  "  W L193: kiểm tra thuật ngữ có thông dụng: NASA",
+  "  W L217: kiểm tra thuật ngữ có thông dụng: NASA",
+  "  W L257: kiểm tra thuật ngữ có thông dụng: LAT",
+  "  W L263: kiểm tra thuật ngữ có thông dụng: CMB",
+  "  W L267: kiểm tra thuật ngữ có thông dụng: CMB",
+  "  W L293: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L313: kiểm tra thuật ngữ có thông dụng: ALMA",
+  "  W L313: kiểm tra thuật ngữ có thông dụng: JWST",
+  "  W L313: kiểm tra thuật ngữ có thông dụng: LAT"
+ ],
+ "ao-giac-thoi-gian.md": [
+  "  W L71: kiểm tra thuật ngữ có thông dụng: SI",
+  "  W L97: kiểm tra thuật ngữ có thông dụng: GPS",
+  "  W L99: kiểm tra thuật ngữ có thông dụng: GPS"
+ ],
+ "bao-ve-du-lieu.md": [
+  "  W L129: kiểm tra thuật ngữ có thông dụng: CV",
+  "  W L185: kiểm tra thuật ngữ có thông dụng: QR",
+  "  W L189: kiểm tra thuật ngữ có thông dụng: QR",
+  "  W L201: kiểm tra thuật ngữ có thông dụng: VPN",
+  "  W L203: kiểm tra thuật ngữ có thông dụng: VPN",
+  "  W L205: kiểm tra thuật ngữ có thông dụng: VPN",
+  "  W L291: kiểm tra thuật ngữ có thông dụng: FIDO"
+ ],
+ "ban-sao-so-hoa.md": [
+  "  W L28: H2 có 420 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L126: H3 có 322 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L256: H2 có 393 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L58: kiểm tra thuật ngữ có thông dụng: NASA"
+ ],
+ "bat-chanh-dao.md": [
+  "  W L341: H2 có 92 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L33: kiểm tra thuật ngữ có thông dụng: SN",
+  "  W L55: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L229: kiểm tra thuật ngữ có thông dụng: SN"
+ ],
+ "an-chay-an-lanh.md": [
+  "  W L263: H2 có 68 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục"
+ ],
+ "bai-hoc-ban-da.md": [
+  "  W L301: H2 có 82 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L83: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "ky-uc-do-thai.md": [
+  "  W L46: kiểm tra thuật ngữ có thông dụng: PTSD",
+  "  W L248: kiểm tra thuật ngữ có thông dụng: USC",
+  "  W L272: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L308: kiểm tra thuật ngữ có thông dụng: PTSD",
+  "  W L342: kiểm tra thuật ngữ có thông dụng: DNA"
+ ],
+ "cai-thien-tinh-yeu.md": [
+  "  W L231: H3 có 424 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L245: H2 có 265 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục"
+ ],
+ "chap-nhan-rui-ro.md": [
+  "  W L25: H2 có 434 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L227: H2 có 411 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L89: kiểm tra thuật ngữ có thông dụng: MIT"
+ ],
+ "chu-nghia-hu-vo.md": [
+  "  W L28: H2 có 340 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L258: H2 có 404 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L216: Viết thế kỷ bằng số La Mã"
+ ],
+ "chu-nghia-tam-linh.md": [
+  "  W L276: H2 có 352 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L94: kiểm tra thuật ngữ có thông dụng: XX",
+  "  W L144: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L188: kiểm tra thuật ngữ có thông dụng: LSD",
+  "  W L200: kiểm tra thuật ngữ có thông dụng: LSD",
+  "  W L230: kiểm tra thuật ngữ có thông dụng: LSD",
+  "  W L232: kiểm tra thuật ngữ có thông dụng: LSD",
+  "  W L252: kiểm tra thuật ngữ có thông dụng: MK",
+  "  W L254: kiểm tra thuật ngữ có thông dụng: LSD",
+  "  W L256: kiểm tra thuật ngữ có thông dụng: MK",
+  "  W L262: kiểm tra thuật ngữ có thông dụng: MK"
+ ],
+ "chua-troi-ton-tai.md": [
+  "  W L320: H2 có 15 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L324: H2 có 183 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L156: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L322: kiểm tra thuật ngữ có thông dụng: DOI"
+ ],
+ "chua-troi-tra-loi.md": [
+  "  W L248: H2 có 415 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục"
+ ],
+ "danh-cap-giang-sinh.md": [],
+ "dau-hieu-vo-than.md": [
+  "  W L87: kiểm tra thuật ngữ có thông dụng: NKJV",
+  "  W L105: kiểm tra thuật ngữ có thông dụng: NKJV",
+  "  W L107: kiểm tra thuật ngữ có thông dụng: NKJV",
+  "  W L109: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "giai-ma-nghich-ly.md": [
+  "  W L268: H2 có 388 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L106: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L128: kiểm tra thuật ngữ có thông dụng: ARN",
+  "  W L218: kiểm tra thuật ngữ có thông dụng: SETI"
+ ],
+ "hoc-tap-hieu-qua.md": [],
+ "hoi-giao-suy-tan.md": [
+  "  W L20: kiểm tra thuật ngữ có thông dụng: TCN"
+ ],
+ "hoi-hoa-thien-mon.md": [
+  "  W L245: kiểm tra thuật ngữ có thông dụng: DNA"
+ ],
+ "khac-ky-doc-hai.md": [
+  "  W L28: H2 có 441 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L252: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "lich-su-dia-nguc.md": [
+  "  W L105: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L117: kiểm tra thuật ngữ có thông dụng: XX",
+  "  W L163: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L217: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L241: kiểm tra thuật ngữ có thông dụng: IV",
+  "  W L241: kiểm tra thuật ngữ có thông dụng: TCN"
+ ],
+ "luan-hoi-co-that.md": [
+  "  W L33: kiểm tra thuật ngữ có thông dụng: ARN",
+  "  W L35: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L49: kiểm tra thuật ngữ có thông dụng: ARN",
+  "  W L95: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L311: kiểm tra thuật ngữ có thông dụng: ARN"
+ ],
+ "mua-xuan-den-muon.md": [
+  "  W L230: Kiểm tra chữ đầu câu và tên riêng"
+ ],
+ "nghi-qua-chon-cua.md": [
+  "  W L297: H2 có 422 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L197: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "so-hai-duc-tin.md": [
+  "  W L39: Viết thế kỷ bằng số La Mã",
+  "  W L103: Viết thế kỷ bằng số La Mã",
+  "  W L111: Viết thế kỷ bằng số La Mã"
+ ],
+ "suy-nghi-cua-chua.md": [
+  "  W L227: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L263: kiểm tra thuật ngữ có thông dụng: DNA",
+  "  W L337: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L341: kiểm tra thuật ngữ có thông dụng: CBT"
+ ],
+ "tam-linh-truc-tuyen.md": [
+  "  W L68: H3 có 398 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L84: H3 có 447 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L226: H3 có 436 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L38: kiểm tra thuật ngữ có thông dụng: AR",
+  "  W L38: kiểm tra thuật ngữ có thông dụng: VR",
+  "  W L90: kiểm tra thuật ngữ có thông dụng: VR",
+  "  W L94: kiểm tra thuật ngữ có thông dụng: VR",
+  "  W L148: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "tam-ly-ngoai-cam.md": [
+  "  W L272: H2 có 341 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L166: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L184: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L186: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L208: kiểm tra thuật ngữ có thông dụng: ESP",
+  "  W L222: kiểm tra thuật ngữ có thông dụng: ESP",
+  "  W L228: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "tham-vong-dao-duc.md": [
+  "  W L102: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L106: kiểm tra thuật ngữ có thông dụng: FTX"
+ ],
+ "than-kinh-ton-giao.md": [
+  "  W L90: H3 có 397 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L370: H2 có 435 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L56: kiểm tra thuật ngữ có thông dụng: SPECT",
+  "  W L58: kiểm tra thuật ngữ có thông dụng: SPECT",
+  "  W L70: kiểm tra thuật ngữ có thông dụng: DMN",
+  "  W L72: kiểm tra thuật ngữ có thông dụng: DMN",
+  "  W L74: kiểm tra thuật ngữ có thông dụng: DMN",
+  "  W L156: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L158: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L242: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L302: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L324: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L330: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L332: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "thi-nghiem-tu-tuong.md": [],
+ "thien-kien-sac-dep.md": [
+  "  W L22: kiểm tra thuật ngữ có thông dụng: TCN"
+ ],
+ "thuong-yeu-dong-vat.md": [
+  "  W L31: H2 có 357 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L211: H2 có 442 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L93: kiểm tra thuật ngữ có thông dụng: PETA"
+ ],
+ "tien-bo-triet-hoc.md": [
+  "  W L143: H3 có 184 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L51: Viết thế kỷ bằng số La Mã",
+  "  W L67: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L97: kiểm tra thuật ngữ có thông dụng: VI",
+  "  W L297: Viết thế kỷ bằng số La Mã"
+ ],
+ "triet-hoc-phuong-dong.md": [
+  "  W L56: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L60: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L140: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L186: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "tuong-lai-ton-giao.md": [
+  "  W L100: Kiểm tra chữ đầu câu và tên riêng",
+  "  W L112: kiểm tra thuật ngữ có thông dụng: XXI"
+ ],
+ "vo-than-hanh-vi.md": [
+  "  W L59: kiểm tra thuật ngữ có thông dụng: IQ"
+ ],
+ "xoa-diu-tram-cam.md": [
+  "  W L294: H2 có 291 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L34: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "cam-nang-seo.md": [
+  "  W L130: kiểm tra thuật ngữ có thông dụng: LSI",
+  "  W L156: kiểm tra thuật ngữ có thông dụng: CSV",
+  "  W L164: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L222: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L314: kiểm tra thuật ngữ có thông dụng: LSI",
+  "  W L362: kiểm tra thuật ngữ có thông dụng: UX",
+  "  W L366: kiểm tra thuật ngữ có thông dụng: UX",
+  "  W L398: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L416: kiểm tra thuật ngữ có thông dụng: CTA",
+  "  W L424: kiểm tra thuật ngữ có thông dụng: CTA",
+  "  W L428: kiểm tra thuật ngữ có thông dụng: CTA"
+ ],
+ "cuu-tro-bao-lu.md": [
+  "  W L645: H2 có 428 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L653: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "danh-tinh-ky-thuat.md": [
+  "  W L27: H2 có 446 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L23: kiểm tra thuật ngữ có thông dụng: DID",
+  "  W L23: kiểm tra thuật ngữ có thông dụng: VC",
+  "  W L249: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L255: kiểm tra thuật ngữ có thông dụng: IBM",
+  "  W L255: kiểm tra thuật ngữ có thông dụng: ION"
+ ],
+ "di-san-trung-hoa.md": [
+  "  W L49: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L49: kiểm tra thuật ngữ có thông dụng: IX",
+  "  W L49: kiểm tra thuật ngữ có thông dụng: VII",
+  "  W L59: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L59: kiểm tra thuật ngữ có thông dụng: VII",
+  "  W L67: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L69: kiểm tra thuật ngữ có thông dụng: IX",
+  "  W L101: kiểm tra thuật ngữ có thông dụng: XIII",
+  "  W L125: kiểm tra thuật ngữ có thông dụng: XI",
+  "  W L125: kiểm tra thuật ngữ có thông dụng: XV",
+  "  W L141: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L169: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L245: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "giam-rac-thai-nhua.md": [
+  "  W L29: H2 có 424 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L33: kiểm tra thuật ngữ có thông dụng: USD"
+ ],
+ "kim-ham-khoa-hoc.md": [
+  "  W L42: H3 có 413 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L30: kiểm tra thuật ngữ có thông dụng: XIX",
+  "  W L60: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L130: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L134: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L140: kiểm tra thuật ngữ có thông dụng: XIX",
+  "  W L142: kiểm tra thuật ngữ có thông dụng: XIX",
+  "  W L150: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L152: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L154: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L162: kiểm tra thuật ngữ có thông dụng: XIX",
+  "  W L168: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L168: kiểm tra thuật ngữ có thông dụng: XVII",
+  "  W L204: kiểm tra thuật ngữ có thông dụng: XIX"
+ ],
+ "nha-hat-descartes.md": [
+  "  W L281: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L397: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L403: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "thoi-gian-triet-hoc.md": [
+  "  W L75: H3 có 449 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L21: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L73: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L81: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "toi-uu-aio.md": [
+  "  W L62: kiểm tra thuật ngữ có thông dụng: RAG",
+  "  W L64: kiểm tra thuật ngữ có thông dụng: RAG",
+  "  W L68: kiểm tra thuật ngữ có thông dụng: RAG",
+  "  W L74: kiểm tra thuật ngữ có thông dụng: RAG",
+  "  W L78: kiểm tra thuật ngữ có thông dụng: RAG",
+  "  W L82: kiểm tra thuật ngữ có thông dụng: RAG",
+  "  W L88: kiểm tra thuật ngữ có thông dụng: RAG",
+  "  W L102: kiểm tra thuật ngữ có thông dụng: LSI",
+  "  W L202: kiểm tra thuật ngữ có thông dụng: LLMS",
+  "  W L248: kiểm tra thuật ngữ có thông dụng: LSI"
+ ],
+ "toi-uu-seo.md": [
+  "  W L25: kiểm tra thuật ngữ có thông dụng: URL",
+  "  W L41: kiểm tra thuật ngữ có thông dụng: URL",
+  "  W L169: kiểm tra thuật ngữ có thông dụng: HTML",
+  "  W L217: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "bat-dinh-luong-tu.md": [
+  "  W L232: H2 có 311 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L152: kiểm tra thuật ngữ có thông dụng: QCD"
+ ],
+ "cau-hoi-su-song.md": [
+  "  W L325: H2 có 354 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L73: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L75: kiểm tra thuật ngữ có thông dụng: ARN",
+  "  W L75: kiểm tra thuật ngữ có thông dụng: OSIRIS",
+  "  W L125: kiểm tra thuật ngữ có thông dụng: DNA",
+  "  W L125: kiểm tra thuật ngữ có thông dụng: RNA",
+  "  W L271: kiểm tra thuật ngữ có thông dụng: SETI"
+ ],
+ "cum-dan-sup-do.md": [
+  "  W L217: H2 có 364 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L65: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L137: kiểm tra thuật ngữ có thông dụng: MOND",
+  "  W L141: kiểm tra thuật ngữ có thông dụng: MOND",
+  "  W L173: kiểm tra thuật ngữ có thông dụng: CDM",
+  "  W L175: kiểm tra thuật ngữ có thông dụng: CDM",
+  "  W L177: kiểm tra thuật ngữ có thông dụng: MOND",
+  "  W L183: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L191: kiểm tra thuật ngữ có thông dụng: CDM",
+  "  W L193: kiểm tra thuật ngữ có thông dụng: CDM",
+  "  W L197: kiểm tra thuật ngữ có thông dụng: MOND",
+  "  W L199: kiểm tra thuật ngữ có thông dụng: MOND",
+  "  W L203: kiểm tra thuật ngữ có thông dụng: MOND",
+  "  W L207: kiểm tra thuật ngữ có thông dụng: MOND",
+  "  W L215: kiểm tra thuật ngữ có thông dụng: CDM",
+  "  W L223: kiểm tra thuật ngữ có thông dụng: CDM",
+  "  W L223: kiểm tra thuật ngữ có thông dụng: MOND"
+ ],
+ "da-vu-tru-ton-tai.md": [
+  "  W L49: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L75: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L103: Kiểm tra chữ đầu câu và tên riêng",
+  "  W L155: kiểm tra thuật ngữ có thông dụng: CMB"
+ ],
+ "du-hanh-thoi-gian.md": [
+  "  W L78: H3 có 283 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L96: H3 có 383 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L268: H2 có 323 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L196: kiểm tra thuật ngữ có thông dụng: TRAPPIST",
+  "  W L230: kiểm tra thuật ngữ có thông dụng: TRAPPIST"
+ ],
+ "electron-su-song.md": [
+  "  W L89: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L109: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L113: kiểm tra thuật ngữ có thông dụng: DNA",
+  "  W L267: kiểm tra thuật ngữ có thông dụng: DNA",
+  "  W L267: kiểm tra thuật ngữ có thông dụng: RNA",
+  "  W L289: kiểm tra thuật ngữ có thông dụng: DNA",
+  "  W L303: kiểm tra thuật ngữ có thông dụng: ATP"
+ ],
+ "hanh-tinh-su-song.md": [
+  "  W L242: H2 có 399 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L162: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L192: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L200: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "ket-cau-thoi-gian.md": [
+  "  W L35: kiểm tra thuật ngữ có thông dụng: TCN",
+  "  W L233: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "khoi-dau-vu-tru.md": [
+  "  W L80: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L106: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L112: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L156: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L180: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L182: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L190: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L196: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L198: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L234: kiểm tra thuật ngữ có thông dụng: BICEP",
+  "  W L240: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L292: kiểm tra thuật ngữ có thông dụng: DOE",
+  "  W L292: kiểm tra thuật ngữ có thông dụng: NASA",
+  "  W L292: kiểm tra thuật ngữ có thông dụng: NSF",
+  "  W L296: kiểm tra thuật ngữ có thông dụng: ACTPOL",
+  "  W L296: kiểm tra thuật ngữ có thông dụng: BICEP",
+  "  W L296: kiểm tra thuật ngữ có thông dụng: POLARBEAR",
+  "  W L304: kiểm tra thuật ngữ có thông dụng: BICEP",
+  "  W L318: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "khong-gian-sau-tham.md": [
+  "  W L291: H2 có 297 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L149: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L241: kiểm tra thuật ngữ có thông dụng: LORRI",
+  "  W L243: kiểm tra thuật ngữ có thông dụng: LORRI"
+ ],
+ "lien-lac-vu-tru.md": [
+  "  W L58: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L66: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L86: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L128: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L226: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L228: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L256: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L276: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L288: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L292: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L300: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "loai-nguoi-co-don.md": [
+  "  W L291: H2 có 364 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L175: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L203: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L227: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "luong-tu-song-song.md": [
+  "  W L93: kiểm tra thuật ngữ có thông dụng: AND",
+  "  W L93: kiểm tra thuật ngữ có thông dụng: IF",
+  "  W L93: kiểm tra thuật ngữ có thông dụng: NOT",
+  "  W L93: kiểm tra thuật ngữ có thông dụng: OR",
+  "  W L121: kiểm tra thuật ngữ có thông dụng: IBM"
+ ],
+ "mon-qua-neutron.md": [
+  "  W L62: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L120: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L124: kiểm tra thuật ngữ có thông dụng: II",
+  "  W L148: kiểm tra thuật ngữ có thông dụng: NGC",
+  "  W L152: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+  "  W L180: kiểm tra thuật ngữ có thông dụng: LIGO",
+  "  W L192: kiểm tra thuật ngữ có thông dụng: LIGO",
+  "  W L200: kiểm tra thuật ngữ có thông dụng: LIGO",
+  "  W L206: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+ ],
+ "mua-dong-toi-nhanh.md": [],
+ "mui-ten-thoi-gian.md": [
+  "  W L64: H3 có 449 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L238: H3 có 437 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+  "  W L66: kiểm tra thuật ngữ có thông dụng: CP",
+  "  W L96: Viết thế kỷ bằng số La Mã"
+ ]
+}

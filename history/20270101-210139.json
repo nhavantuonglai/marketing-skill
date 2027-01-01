@@ -1,0 +1,3014 @@
+{
+  "session_id": "20270101-210139",
+  "started": "2027-01-01T21:01:39.694801+07:00",
+  "version": "1.3.26",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "ban-sac-do-thai.md": {
+      "before": "10a82f7da8e0eb55b4c9609afb2c86637d10b37c28a7fba0529f8f65dd66d1eb",
+      "state": "qa-required",
+      "summary": "Thẩm định | Bản sắc Do Thái trong thế kỷ XXI",
+      "body_review": {
+        "before": 11592,
+        "after": 11593,
+        "exception": null
+      },
+      "reason": "Đối chiếu mẫu số Pew, lát cắt tuổi và tư cách thành viên. Hồ sơ xác nhận nguồn gốc không đồng nghĩa xét nghiệm ADN. Đối chiếu mẫu số Pew, lát cắt tuổi và tư cách thành viên. Hồ sơ xác nhận nguồn gốc không đồng nghĩa xét nghiệm ADN. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 17",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/ban-sac-do-thai.md",
+        "https://www.pewresearch.org/religion/2021/05/11/jewish-identity-and-belief/",
+        "https://www.pewresearch.org/religion/2021/05/11/marriage-families-and-children/"
+      ],
+      "after": "64bcdeaabfa4e868228093a864897a29982b9f62daec48990e2e5ae879eb69be",
+      "delta": [
+        [
+          170,
+          1,
+          [
+            "Một xét nghiệm nguồn gốc tổ tiên so sánh các đoạn ADN của người xét nghiệm với những nhóm tham chiếu do nơi cung cấp dịch vụ lựa chọn. Một kết quả bất ngờ có thể khiến người ấy muốn tìm lại gia phả hoặc hỏi chuyện họ hàng. Còn việc một cộng đồng tôn giáo công nhận thành viên theo tiêu chí nào lại cần được tìm hiểu ở chính cộng đồng đó.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "anh-sang-vu-tru.md": {
+      "before": "bf66138f7a5d97d487dc8e46624b8dce988bdef13afc37887ce44c296f258925",
+      "state": "qa-required",
+      "summary": "Thẩm định | Ánh sáng sao hay bức xạ nền nhiều hơn?",
+      "body_review": {
+        "before": 11129,
+        "after": 11052,
+        "exception": null
+      },
+      "reason": "Tách số photon, năng lượng mỗi photon và tổng năng lượng. Không lấy tỷ phần quang học làm tỷ lệ với nền vi sóng. Tách số photon, năng lượng mỗi photon và tổng năng lượng. Không lấy tỷ phần quang học làm tỷ lệ với nền vi sóng. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 23, 24, 25, 26",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/anh-sang-vu-tru.md",
+        "https://doi.org/10.3847/0004-637X/827/2/108",
+        "https://www.nasa.gov/universe/nasas-fermi-traces-the-history-of-starlight-across-the-cosmos/",
+        "https://www.nobelprize.org/prizes/physics/2006/summary/"
+      ],
+      "after": "17c4f80c3aa56a09660b994753275ece1f94ddfebf1793c3102340a8e2e0f449",
+      "delta": [
+        [
+          287,
+          1,
+          [
+            "Một photon ánh sáng nhìn thấy thường mang nhiều năng lượng hơn một photon của nền vi sóng. Nhưng sao phát sáng ở nhiều bước sóng, và bụi hấp thụ một phần ánh sáng ấy rồi phát lại ở vùng hồng ngoại. Chọn một photon nhìn thấy làm đại diện cho tất cả sẽ khiến ta đánh giá quá cao năng lượng trung bình của chúng.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "Để so tổng năng lượng, phải cộng đóng góp của cả dải bước sóng. Trong công trình năm 2016, Simon Driver và cộng sự ước tính từ số đếm thiên hà rằng phần quang học đóng góp khoảng 48% và phần hồng ngoại khoảng 52% vào tổng hai phần ấy. Mẫu số ở đây không bao gồm nền vi sóng. Việc trừ ánh sáng do bụi trong Hệ Mặt Trời tán xạ cũng ảnh hưởng đến kết quả khi đo trực tiếp nền trời.\r\n"
+          ]
+        ],
+        [
+          299,
+          1,
+          [
+            "Vậy ánh sáng sao có thể bắt kịp nền vi sóng về mật độ năng lượng không? Để dự báo, phải biết các thế hệ sao sau còn phát ra bao nhiêu ánh sáng. Bức xạ của những ngôi sao đã tắt vẫn truyền đi, nhưng bước sóng của nó cũng dài ra theo sự giãn nở của vũ trụ. Chỉ tính phần năng lượng mất đi của nền vi sóng mà cộng nguyên phần ánh sáng sao từng phát ra thì cuộc so sánh đã thiên về một phía.\r\n"
+          ]
+        ],
+        [
+          301,
+          1,
+          [
+            "Có thể hình dung bằng cách thay đổi một giả định. Nếu từ một thời điểm trở đi không có thêm nguồn phát, hai nền bức xạ truyền tự do đều loãng đi và mất năng lượng theo cùng quy luật giãn nở. Chỉ riêng việc nền vi sóng nguội dần không khiến tỷ lệ giữa chúng đảo ngược.\r\n"
+          ]
+        ],
+        [
+          303,
+          1,
+          [
+            "Còn trong một thiên hà vẫn có sao mới ra đời, mỗi thế hệ sao lại góp thêm ánh sáng. Đó là lý do lịch sử hình thành sao, chứ không riêng số photon đếm được hôm nay, có mặt trong câu hỏi về tương lai của bầu trời.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "ao-giac-thoi-gian.md": {
+      "before": "75494534402b62c4208b5e549d704718ff9b43d828af25a47c814c9d7d15c42e",
+      "state": "qa-required",
+      "summary": "Thẩm định | Thời gian có tồn tại hay chỉ là ảo giác?",
+      "body_review": {
+        "before": 5768,
+        "after": 5780,
+        "exception": null
+      },
+      "reason": "Tách đổi hệ quy chiếu, tính bền của hạt nhân, thời gian riêng và ảnh hưởng độ cao. Không ghép lại ví dụ tàu khi chưa đủ giả thiết. Tách đổi hệ quy chiếu, tính bền của hạt nhân, thời gian riêng và ảnh hưởng độ cao. Không ghép lại ví dụ tàu khi chưa đủ giả thiết. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 32",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/ao-giac-thoi-gian.md",
+        "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale",
+        "https://www.einstein-online.info/en/spotlight/now/"
+      ],
+      "after": "e13699311a8ef38bf272b4139de99514e231e4abb94e365e06f3d8bb55553afd",
+      "delta": [
+        [
+          93,
+          1,
+          [
+            "Đặt một đồng hồ trên máy bay rồi so với đồng hồ để lại sân bay, ta phải tính ít nhất hai hiệu ứng. Độ cao làm thay đổi nhịp đồng hồ do hấp dẫn. Chuyển động của máy bay cũng góp một phần, và khi tính vận tốc trong hệ quy chiếu gắn với tâm Trái Đất, còn phải kể đến chiều quay của Trái Đất. Không thể chỉ nghe nói máy bay bay nhanh mà kết luận đồng hồ nào sẽ chạy chậm hơn.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Để thấy riêng ảnh hưởng của độ cao, có thể so hai đồng hồ đặt yên trong cùng một phòng. Năm 2010, nhóm nghiên cứu tại Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ đã nâng một đồng hồ quang học lên khoảng 33 xentimét. Đồng hồ ở cao hơn chạy nhanh hơn một chút. Với đồng hồ đeo tay, ta khó nhận ra độ chênh nhỏ như vậy.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "bao-ve-du-lieu.md": {
+      "before": "8618297ee17ef3fbd7502b12b58b7fa28c8b92a9055d1bf122692cab12d59d25",
+      "state": "qa-required",
+      "summary": "Thẩm định | Cách bảo vệ thông tin cá nhân trên mạng",
+      "body_review": {
+        "before": 10397,
+        "after": 10413,
+        "exception": null
+      },
+      "reason": "Phân biệt đăng nhập, khả năng bị tìm thấy, quyền ứng dụng và dữ liệu tại nguồn. Không suy nơi bán dữ liệu từ một quảng cáo. Phân biệt đăng nhập, khả năng bị tìm thấy, quyền ứng dụng và dữ liệu tại nguồn. Không suy nơi bán dữ liệu từ một quảng cáo. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 37",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/bao-ve-du-lieu.md",
+        "https://support.google.com/websearch/answer/9673730?hl=en",
+        "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "https://support.google.com/websearch/answer/12719076?hl=vi"
+      ],
+      "after": "03b34ff6a4a85f263777f64eac64aa9c84db35288facfa7ea8480cf6e95c78eb",
+      "delta": [
+        [
+          121,
+          1,
+          [
+            "Khi Google chấp nhận gỡ một kết quả tìm kiếm, thông tin vẫn có thể còn trên trang đã đăng. Hãy mở lại địa chỉ gốc để xem nội dung nào còn công khai. Nếu muốn xóa ở đó, bạn cần liên hệ với nơi quản lý trang. Nên lưu riêng ngày gửi và câu trả lời của từng bên, nhất là khi cùng một bức ảnh đã được đăng lại ở nhiều địa chỉ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "ban-sao-so-hoa.md": {
+      "before": "1d31b957ae7414df1fef78006783b75676edf9d8629a0a56826b548d609ddd86",
+      "state": "qa-required",
+      "summary": "Thẩm định | Bản sao số hỗ trợ điều trị tiểu đường ra sao?",
+      "body_review": {
+        "before": 7637,
+        "after": 7651,
+        "exception": null
+      },
+      "reason": "Kiểm mẫu số với người bỏ theo dõi, thay đổi thuốc và thời điểm dừng thiết bị. Không hứa hiệu quả cho từng người. Kiểm mẫu số với người bỏ theo dõi, thay đổi thuốc và thời điểm dừng thiết bị. Không hứa hiệu quả cho từng người. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 42",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/ban-sao-so-hoa.md",
+        "https://doi.org/10.1016/j.eprac.2023.03.067",
+        "https://doi.org/10.2337/dci21-0034",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4499693",
+        "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes/continuous-glucose-monitoring",
+        "https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test"
+      ],
+      "after": "d0d17a3b15936d0a8461d37a3c2783681211ee482a5375258fe146969d28a60a",
+      "delta": [
+        [
+          202,
+          1,
+          [
+            "Kết quả sau 12 tháng cho biết điều gì đã xảy ra trong thời gian người bệnh tham gia chương trình. Còn sau khi ngừng dùng thiết bị, họ có duy trì được những thay đổi ấy không? Muốn trả lời, phải tính thời gian theo dõi từ ngày từng người ngừng sử dụng, ghi nhận cả những thay đổi về thuốc và cho biết còn liên lạc được với bao nhiêu người. Những người bỏ dở có thể gặp chính những khó khăn mà nhóm theo dõi đến cuối ít gặp.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "bat-chanh-dao.md": {
+      "before": "961d9f4d3d32b36542be011667f91d54fe5cc1f660f9fa9e162f3a993fa36368",
+      "state": "qa-required",
+      "summary": "Thẩm định | Bát chánh đạo gồm những gì?",
+      "body_review": {
+        "before": 12906,
+        "after": 12654,
+        "exception": null
+      },
+      "reason": "Đối chiếu đối tượng của từng kinh, giữ bốn việc của tinh tấn. Không biến lời dạy về nghiệp thành cam kết sức khỏe hay tài sản. Đối chiếu đối tượng của từng kinh, giữ bốn việc của tinh tấn. Không biến lời dạy về nghiệp thành cam kết sức khỏe hay tài sản. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 60, 61, 62, 63",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/bat-chanh-dao.md",
+        "https://www.dhammatalks.org/suttas/MN/MN135.html",
+        "https://www.dhammatalks.org/suttas/MN/MN58.html",
+        "https://www.dhammatalks.org/suttas/AN/AN5_177.html",
+        "https://www.dhammatalks.org/suttas/SN/SN45_8.html",
+        "https://suttacentral.net/sn45.8/en/sujato",
+        "https://suttacentral.net/sn56.11/en/sujato"
+      ],
+      "after": "97e02f7a7c6bed92eb3bc7935448c98c1cb795b06cca6a4ad4d9cee7c047ae3a",
+      "delta": [
+        [
+          143,
+          1,
+          [
+            "Trong bài kinh số 58 thuộc Trung bộ, hoàng tử Abhaya hỏi liệu Đức Phật có nói điều khiến người nghe không ưa không. Câu trả lời còn tùy lời ấy có thật, có ích và được nói đúng lúc hay không. Có khi ta phải đính chính một thông tin sai ngay trong nhóm đã đọc nó. Còn chuyện người bạn vì sao lại chia sẻ tin ấy, có lẽ nên để dành lúc hai người nói riêng.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Khi nói về chánh nghiệp, các bản kinh nhắc đến việc tránh sát sinh và không lấy những gì người khác chưa cho. Đến điều thứ ba, cần để ý lời dạy dành cho ai. Bài kinh 45.8 thuộc Tương ưng bộ nói với các vị xuất gia về đời sống phạm hạnh, trong đó có việc từ bỏ quan hệ tình dục. Còn khi nói về giới của người tại gia, ta thường gặp lời dạy tránh tà dâm. Hai cách diễn đạt ấy không đặt ra cùng một yêu cầu.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Trong _Tiểu nghiệp phân biệt kinh_ – _Cūḷakammavibhaṅga Sutta,_ bài 135 của Trung bộ, thanh niên Subha hỏi Đức Phật vì sao giữa người với người lại có những khác biệt về tuổi thọ, sức khỏe và hoàn cảnh sống. Lời đáp đặt hành động của mỗi người trong quan niệm về nghiệp và tái sinh.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Chẳng hạn, khi đối chiếu sát sinh với từ bỏ sát sinh, bài kinh nói đến nơi tái sinh rồi mới xét trường hợp người ấy trở lại làm người. Bỏ qua điều kiện này, ta dễ đọc lời dạy thành một lời hứa rằng ai giữ giới hôm nay cũng sẽ sống lâu và không mắc bệnh. Càng không thể từ bệnh tật hay cảnh nghèo của một người mà suy ngược rằng họ hẳn đã làm điều xấu.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Có một hệ quả người thực hành có thể nhận ra ngay trong quan hệ với người khác. Khi ta từ bỏ ý định làm hại một người, họ bớt đi một mối đe dọa từ phía ta. Khi ta không lấy của ai thứ họ chưa cho, họ có thể yên tâm hơn lúc giao việc. Phần ta có thể tự xét mỗi ngày là hành động của mình, kể cả khi người khác chưa đáp lại như ta mong muốn.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Trong bài kinh số 177 thuộc chương Năm pháp của Tăng chi bộ, lời dạy dành cho người tại gia nêu năm việc buôn bán nên tránh: Vũ khí, sinh vật sống, thịt, chất say và chất độc. Danh sách nói đến việc kinh doanh. Khi áp dụng vào một công việc cụ thể, ta còn phải tự hỏi mình đang làm khâu nào và việc mình làm khiến ai có thể bị hại.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "an-chay-an-lanh.md": {
+      "before": "18c05350bb9bbbce037257e0501545630ae32205e9f0c836d619632e190515b5",
+      "state": "qa-required",
+      "summary": "Thẩm định | Ăn chay hay ăn mặn nhìn từ việc sát sinh",
+      "body_review": {
+        "before": 8238,
+        "after": 8268,
+        "exception": null
+      },
+      "reason": "Âm thanh siêu âm khác cảm giác đau. Không phán xét đạo đức chỉ từ thực đơn hay bỏ qua chủ ý và nguồn thực phẩm. Âm thanh siêu âm khác cảm giác đau. Không phán xét đạo đức chỉ từ thực đơn hay bỏ qua chủ ý và nguồn thực phẩm. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 67, 68",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/an-chay-an-lanh.md",
+        "https://doi.org/10.1016/j.cell.2023.03.009",
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://suttacentral.net/an8.39/en/sujato",
+        "https://suttacentral.net/mn55/en/sujato",
+        "https://suttacentral.net/an6.63/en/sujato",
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegetarian-diet/"
+      ],
+      "after": "7c4278c05f0a04f5ce6f5c97cd5d128e7af08d81c3268ba98fc8b036af78cfa6",
+      "delta": [
+        [
+          71,
+          1,
+          [
+            "Đứng bên một luống cây, ta có thể không nghe thấy gì khi một thân cây bị cắt. Nhưng tai người chỉ nghe được trong một dải tần nhất định. Năm 2023, Itzhak Khait và cộng sự công bố trên tạp chí _Cell_ kết quả ghi lại những tiếng bật ở tần số siêu âm từ cây cà chua và thuốc lá. Trong điều kiện thí nghiệm, cây thiếu nước hoặc bị cắt phát ra những âm này thường xuyên hơn cây đối chứng.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Để ý đến ý định của mình lúc cầm đũa là một việc. Còn trước bữa ăn, ta đã nhờ người bán làm gì, đặt mua bao nhiêu và bỏ phí bao nhiêu? Cứ theo một hạt lúa từ ruộng về đến bếp cũng sẽ gặp chuyện đất, nước và cách người trồng giữ vụ mùa. Mình có thể chưa biết hết những việc ấy, nhưng chừng nào còn hỏi, chừng ấy việc ăn chay hay ăn mặn chưa khép lại câu chuyện về lòng từ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "bai-hoc-ban-da.md": {
+      "before": "f0e335b50fcbdbd695228f98ec938fe17f8cd042182662b2a5cd99f062716a05",
+      "state": "qa-required",
+      "summary": "Thẩm định | Bài học về giá trị bản thân từ một viên đá",
+      "body_review": {
+        "before": 9883,
+        "after": 9848,
+        "exception": null
+      },
+      "reason": "Phân biệt công dụng của đá với giá đề nghị. Đối chiếu ví dụ bản thảo; không gán cho Marx một bảng giá. Phân biệt công dụng của đá với giá đề nghị. Đối chiếu ví dụ bản thảo; không gán cho Marx một bảng giá. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 75",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/bai-hoc-ban-da.md"
+      ],
+      "after": "3d61dac22b09190bb45a443745e5b32da9e530fd8744bc4170247b6699897d03",
+      "delta": [
+        [
+          45,
+          1,
+          [
+            "Thấy chú tiểu lắc đầu, bà hỏi lại, vậy 20 đồng có bán không? Bà cần một vật nặng để nén dưa muối. Nếu mượn cách phân biệt của Karl Marx (1818 – 1883) trong quyển đầu của _Tư bản_ (Karl Marx, 1867), công dụng nén dưa cho ta biết viên đá có giá trị sử dụng gì với bà. Còn vì sao bà trả 20 đồng mà không phải 10 hay 30, chỉ cân viên đá lên sẽ không biết được.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "ky-uc-do-thai.md": {
+      "before": "3d978ad045854cba9fd5bb64226ec4ecbcb7a5b2e1a4c9be429e5e70b6635b4d",
+      "state": "qa-required",
+      "summary": "Thẩm định | Ký ức Holocaust qua 3 thế hệ",
+      "body_review": {
+        "before": 12135,
+        "after": 11956,
+        "exception": null
+      },
+      "reason": "Tách lời kể gia đình khỏi đo cortisol và methyl hóa. So nhóm không chứng minh truyền ký ức hay hiệu quả trị liệu. Tách lời kể gia đình khỏi đo cortisol và methyl hóa. So nhóm không chứng minh truyền ký ức hay hiệu quả trị liệu. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 93, 94",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/ky-uc-do-thai.md",
+        "https://doi.org/10.1016/j.biopsych.2015.08.005",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.biopsych.2015.08.005&format=json&resultType=core",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6127768/",
+        "https://postmemory.net/"
+      ],
+      "after": "bf9e9b899236a854b4d719d8dbace8e06a18ac399523faad94dad2bdc20466b3",
+      "delta": [
+        [
+          40,
+          1,
+          [
+            "Khi nghiên cứu những gia đình sống sót sau Holocaust, nhà nghiên cứu có thể hỏi cả cha mẹ lẫn người con về điều họ đã trải qua. Họ cũng có thể lấy mẫu để đo một số chỉ dấu sinh học liên quan đến phản ứng với căng thẳng. Ở [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa), hai thế hệ thường cùng chia sẻ nơi ở, những thói quen sinh hoạt và cả những năm tháng bất an sau chiến tranh. Chính những điều gần gũi ấy khiến việc tách riêng từng đường ảnh hưởng trở nên khó khăn.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Trong những nghiên cứu về gia đình người sống sót, Rachel Yehuda và cộng sự quan tâm tới cortisol, một hormone tham gia điều hòa phản ứng với [căng thẳng](https://nhavan.vn/bai-viet/hanh-tinh-on-ao). Họ tìm hiểu liệu các đặc điểm của phản ứng ấy ở người con có liên hệ với việc cha hoặc mẹ từng gặp rối loạn sau sang chấn hay không.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Để đọc kết quả, trước hết cần phân biệt hai cách chia nhóm. Một người từng trải qua cùng biến cố với người khác chưa chắc đã có cùng triệu chứng. So con của người sống sót với con của người không trải qua Holocaust là một phép so sánh. So trong các gia đình sống sót theo tình trạng sức khỏe tâm thần của cha mẹ là một phép so sánh khác.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Có những điều người con chỉ biết rất lâu sau khi đã rời nhà. Đọc lại một lá thư, họ mới hiểu vì sao cha mẹ không chịu vứt thức ăn hay luôn để sẵn một chiếc túi bên cửa. Một nghiên cứu gia đình giữ được [tính nhân văn sâu sắc](https://nhavan.vn/bai-viet/chua-lanh-nguoi-khac) khi dành chỗ cho những khác biệt như thế, thay vì coi mọi người con là đại diện cho cùng một kinh nghiệm.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Một số nghiên cứu ghi nhận mức cortisol thấp hơn ở một số nhóm con của người sống sót so với nhóm đối chứng. Khi so các kết quả ấy cần biết mẫu được lấy giờ nào, là mức đo lúc nghỉ hay sau một tình huống gây căng thẳng. Hai phép đo đó không trả lời cùng một câu hỏi về cách người ấy ứng phó với những việc xảy ra trong [cuộc sống](https://nhavan.vn/bai-viet/lua-chon-cuoc-song) hằng ngày.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Khi một người con kể mình gặp [khó khăn](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) mỗi lần phải xa gia đình, câu chuyện ấy có thể mở đầu cho việc tìm hiểu những điều họ đã trải qua. Chỉ từ một chỉ số cortisol, ta không biết được họ lo cho ai, bắt đầu lo từ lúc nào hay từng phải đối diện với nguy hiểm gì trong chính đời mình.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Cảm giác _đang chờ đợi thảm họa xảy ra,_ ngay giữa một cuộc sống tương đối thuận lợi, là một cách diễn tả nỗi bất an ấy. Khi đọc kết quả so sánh những gia đình có và không có [cha mẹ](https://nhavan.vn/bai-viet/gap-go-cha-me) mắc rối loạn sau sang chấn, cần giữ riêng hai điều: Một người kể họ thấy thế nào, còn nhà nghiên cứu ghi nhận chênh lệch gì giữa các nhóm. Không thể lấy số đo trung bình để giải thích thay cho người kể.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Trong chăm sóc, có người thấy thực hành [chánh niệm](https://nhavan.vn/bai-viet/chanh-niem-cong-viec) giúp họ dễ nhận ra lúc cơ thể bắt đầu căng thẳng. Có người cần được hỗ trợ bằng cách khác. Đánh giá một phương pháp có giúp người bệnh bớt khổ hay sinh hoạt dễ hơn đòi hỏi dữ liệu điều trị, không thể chỉ dựa vào kết quả so sánh cortisol giữa các gia đình.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Trong các gia đình có người sống sót sau Holocaust, nhiều người con kể rằng nỗi bất an của cha mẹ cũng có mặt trong tuổi thơ mình. Khi nghiên cứu phản ứng với căng thẳng, một số nhóm tìm hiểu cả những khác biệt về methyl hóa ADN. Phép đo này cho biết điều gì mà một cuộc phỏng vấn gia đình không cho biết, và ngược lại?\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Methyl hóa là sự gắn nhóm methyl vào ADN. Tùy vị trí, dấu hóa học ấy có thể liên quan đến cách tế bào điều hòa hoạt động của gen mà không làm thay đổi trình tự ADN. Không thể đọc từ một dấu như thế tên biến cố một người đã trải qua.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Trong nghiên cứu công bố trực tuyến năm 2015 trên _Biological Psychiatry,_ Yehuda và cộng sự khảo sát gen FKBP5, có liên quan đến phản ứng với căng thẳng. Tại một vị trí được khảo sát, mức methyl hóa ở những người sống sót cao hơn nhóm đối chứng cùng thế hệ. Ở thế hệ con, chênh lệch so với nhóm đối chứng của họ lại theo chiều ngược lại.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Chính sự khác biệt về chiều biến đổi khiến cách nói cha mẹ truyền nguyên một dấu vết cho con dễ gây hiểu lầm. Từ so sánh giữa các gia đình, chưa thể tách riêng ảnh hưởng của [di truyền học](https://nhavan.vn/bai-viet/thach-thuc-di-truyen), điều kiện trong thai kỳ, cách nuôi dưỡng và những biến cố trong đời người con. Kết quả ở cấp nhóm cũng không dự báo chắc chắn ai sẽ gặp rối loạn sau sang chấn.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Trong lời kể của thế hệ thứ hai và thứ ba, có người nhớ cảm giác giật mình khi nghe tiếng gõ cửa, có người nhắc đến nỗi lo mỗi khi người thân về muộn. Muốn hiểu những [trải nghiệm](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2016) ấy, cần nghe cả hoàn cảnh chúng xuất hiện. Một cụm từ như _ký ức thể xác_ có thể diễn tả cảm giác rất thật mà người kể chưa gọi được thành tên.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Art Spiegelman (1948), [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) của _Maus_ (Art Spiegelman, 1980 – 1991), sinh ra sau chiến tranh. Khi ông kể về cái bóng của Auschwitz, người đọc còn nghe được cách cha con ông hỏi chuyện nhau, ngắt lời nhau và bất đồng về những điều nên kể. Đó là những con đường cụ thể mà quá khứ đi vào đời sống gia đình, kể cả khi câu hỏi về cơ chế sinh học còn bỏ ngỏ.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Khi xem xét hiệu quả của [trị liệu tâm lý](https://nhavan.vn/bai-viet/thuc-hanh-tri-lieu), việc một người ngủ yên hơn, bớt bị ký ức xâm lấn hay có thể trở lại làm việc đều đáng được ghi nhận. Muốn biết các dấu methyl hóa có thay đổi cùng lúc hay không, phải thực hiện phép đo riêng. Nghiên cứu so sánh hai thế hệ kể trên không thử nghiệm một phương pháp xóa dấu vết sang chấn.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Chẳng hạn, một mô hình đặt cạnh nhau ba yếu tố: Khuynh hướng sinh học, môi trường đầu đời và những biến cố về sau. Cách đặt câu hỏi ấy gợi cho người nghiên cứu điều cần tìm hiểu ở từng thời điểm, chứ không đặt ra ba điều kiện bắt buộc để một người có thể được chẩn đoán hay nhận trợ giúp.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "cai-thien-tinh-yeu.md": {
+      "before": "7e03bcc5a5705ff2e97f9ff56f25973541467be2b41bdc4817f077c8b53329fa",
+      "state": "qa-required",
+      "summary": "Thẩm định | Nietzsche nói gì về tình yêu và hôn nhân?",
+      "body_review": {
+        "before": 7755,
+        "after": 7719,
+        "exception": null
+      },
+      "reason": "Đọc mệnh đề 406 như câu hỏi suy tưởng. Không chẩn đoán Nietzsche hoặc quy mọi phát ngôn cho mẹ, em gái, bệnh hay tình yêu. Đọc mệnh đề 406 như câu hỏi suy tưởng. Không chẩn đoán Nietzsche hoặc quy mọi phát ngôn cho mẹ, em gái, bệnh hay tình yêu. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 126, 127",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/cai-thien-tinh-yeu.md",
+        "https://plato.stanford.edu/entries/nietzsche-life-works/",
+        "https://plato.stanford.edu/entries/nietzsche/",
+        "https://www.gutenberg.org/files/51935/51935-h/51935-h.htm"
+      ],
+      "after": "0ad3a58a592815e21b253b8d6e73f11be6295907d7963b63a69610b8068a3695",
+      "delta": [
+        [
+          65,
+          1,
+          [
+            "Trong những quan hệ gần gũi nhất, Friedrich Nietzsche nhiều lần cảm thấy bị ràng buộc bởi kỳ vọng của mẹ và em gái. Hình ảnh _xích xiềng_ giúp người đọc hình dung ông đã cảm nhận sức nặng của gia đình và [xã hội](https://nhavan.vn/bai-viet/hoc-cach-that-bai) ra sao. Nhưng giữa việc kể lại một cuộc bất hòa từ phía Nietzsche và việc quy mọi nhận xét của ông về phụ nữ cho hai người thân ấy còn một khoảng cách.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Qua hình ảnh bị _giật xích lại,_ ta nhận ra nỗi lo của Nietzsche rằng người thân muốn kéo ông về với những [niềm tin](https://nhavan.vn/bai-viet/chan-ly-duy-nhat) ông đã từ bỏ. Điều khó biết hơn là mẹ và em gái ông sẽ kể lại cùng những cuộc bất hòa ấy ra sao. Một lời than trách có thể nói rất rõ về người viết mà chỉ cho ta biết một phần động cơ của người bị trách.\r\n"
+          ]
+        ],
+        [
+          201,
+          1,
+          [
+            "Có thể nghe thấy sự giận dữ trong những câu ấy. Nhưng ngay cả khi đọc chúng bên cạnh thư từ kể chuyện bị từ chối, ta vẫn phải hỏi: Từ trải nghiệm với một người, Nietzsche dựa vào [lập luận](https://nhavan.vn/bai-viet/chong-lai-cai-chet) nào để nói thay cho cả một giới? Hiểu thêm nỗi đau của người viết không khiến lời khái quát ấy có thêm căn cứ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "chap-nhan-rui-ro.md": {
+      "before": "23d3ad46a7bca8ff29e9a6a4d9ec39ddd2993a8b2118e93e236bc917c1d2cbdf",
+      "state": "qa-required",
+      "summary": "Thẩm định | Nietzsche nói gì về chấp nhận rủi ro?",
+      "body_review": {
+        "before": 6613,
+        "after": 6657,
+        "exception": null
+      },
+      "reason": "Tách lời khuyên dấn thân trong tri thức khỏi nguy hiểm thể chất; so sánh thế hệ không xác nhận nguyên nhân. Tách lời khuyên dấn thân trong tri thức khỏi nguy hiểm thể chất; so sánh thế hệ không xác nhận nguyên nhân. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 130",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/chap-nhan-rui-ro.md",
+        "https://www.gutenberg.org/files/52881/52881-h/52881-h.htm",
+        "https://plato.stanford.edu/entries/nietzsche/"
+      ],
+      "after": "21593e19b89db4258c2796c2e2915c32726615e18c19f5cf7d5a32650b34e085",
+      "delta": [
+        [
+          231,
+          1,
+          [
+            "Khi thấy một người trẻ trao đổi qua màn hình nhiều hơn cha mẹ họ ngày trước, ta mới biết phương tiện liên lạc đã thay đổi. Muốn biết họ có ngại mạo hiểm hơn không, còn phải hỏi những gì họ đã chấp nhận đánh đổi cho [tương lai](https://nhavan.vn/bai-viet/hung-thinh-ao-giac) của mình. Có khi chính qua một tin nhắn mà họ dám gửi bản thảo đầu tay cho một người chưa từng gặp.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "chu-nghia-hu-vo.md": {
+      "before": "78893359737d90a146db627e5352b461e50602897adae8a8efc81fa270ec8636",
+      "state": "qa-required",
+      "summary": "Thẩm định | Chủ nghĩa hư vô là gì?",
+      "body_review": {
+        "before": 8840,
+        "after": 8838,
+        "exception": null
+      },
+      "reason": "Giữ cách giải thích phối hợp trong làng, tách tác dụng của niềm tin khỏi khả năng chắn đạn. Phân biệt các nghĩa hư vô. Giữ cách giải thích phối hợp trong làng, tách tác dụng của niềm tin khỏi khả năng chắn đạn. Phân biệt các nghĩa hư vô. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 137",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/chu-nghia-hu-vo.md",
+        "https://iep.utm.edu/nihilism/",
+        "https://yalebooks.yale.edu/book/9780300246759/seeing-like-a-state/",
+        "https://www.nber.org/papers/w23207"
+      ],
+      "after": "833c98a78f97b549eba85197f4d303acd9d769e7a587d63f646c9ca83d195472",
+      "delta": [
+        [
+          172,
+          1,
+          [
+            "Ở Congo, nếu niềm tin vào _gri – gri_ khiến nhiều người cùng ở lại bảo vệ làng, cơ hội đẩy lùi một cuộc tấn công có thể thay đổi. Người vừa sống sót có lý do để nhớ tới nghi lễ mình đã dự trước đó. Nhưng việc cả làng chống trả hiệu quả hơn có chứng minh thứ bột ấy ngăn được một viên đạn không?\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Kết quả của một lần cùng hành động có thể trở thành [động lực](https://nhavan.vn/bai-viet/dong-luc-noi-so) để người ta tiếp tục dự lễ. Đó là một cách giải thích vì sao niềm tin được duy trì, ngay cả khi ta chưa có bằng chứng về tác dụng bảo vệ cơ thể của thứ bột ấy.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "chu-nghia-tam-linh.md": {
+      "before": "78cb1bb532199515ad5c2357f66aa03c49717dc1ef87ad0f77e6b5c409b8b0f8",
+      "state": "qa-required",
+      "summary": "Thẩm định | Chất gây ảo giác và trải nghiệm tâm linh",
+      "body_review": {
+        "before": 9066,
+        "after": 9033,
+        "exception": null
+      },
+      "reason": "Phân biệt trải nghiệm của Huxley, ký ức người kể và khả năng dự báo. Cần cả các lần dự đoán sai. Phân biệt trải nghiệm của Huxley, ký ức người kể và khả năng dự báo. Cần cả các lần dự đoán sai. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 146",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/chu-nghia-tam-linh.md",
+        "https://parapsychology.org/our-history/",
+        "https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs",
+        "https://nsarchive.gwu.edu/briefing-book/intelligence/2024-12-23/cia-behavior-control-experiments-focus-new-scholarly"
+      ],
+      "after": "e40799f5348521ad659c16398dfbabc1f3188b1db1edeb8dd6fc0c4a9d0a0e0a",
+      "delta": [
+        [
+          272,
+          1,
+          [
+            "Aldous Huxley qua đời cùng ngày với [vụ ám sát](https://nhavan.vn/bai-viet/am-sat-doi-thuc) Tổng thống Kennedy. Đặt hai tin ấy cạnh lời kể về Maria, người ta dễ nhớ mãi giây phút tưởng như có điềm báo. Nhưng để biết một lời báo trước có chính xác hơn đoán ngẫu nhiên không, ta cần cả những lần người nói có cùng linh cảm mà sau đó chẳng xảy ra chuyện gì.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "chua-troi-ton-tai.md": {
+      "before": "52b71b55eaf5ebe302f77a9c8f0b70061d8aff650554a8fc755199de8094ea24",
+      "state": "qa-required",
+      "summary": "Thẩm định | Quy luật tự nhiên có chứng minh Chúa tồn tại?",
+      "body_review": {
+        "before": 9800,
+        "after": 9781,
+        "exception": null
+      },
+      "reason": "Phân biệt luật mô tả với luật do người đặt; làm rõ giả định khi so xác suất thay vì tuyên bố thắng bằng toán. Phân biệt luật mô tả với luật do người đặt; làm rõ giả định khi so xác suất thay vì tuyên bố thắng bằng toán. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 158",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/chua-troi-ton-tai.md",
+        "https://api.crossref.org/works/10.1111/nous.12364",
+        "https://plato.stanford.edu/entries/laws-of-nature/"
+      ],
+      "after": "3ec49c33b0eede4cefc88067e3db580fb9b827d298716981fac90ea9f26803e7",
+      "delta": [
+        [
+          296,
+          1,
+          [
+            "Với người ủng hộ lập luận từ thiết kế, một thế giới có trật tự là điều dễ chờ đợi hơn nếu có một trí tuệ sắp đặt. Người phản biện có thể hỏi vì sao ta biết một trí tuệ như thế sẽ ưu tiên chính trật tự này. Muốn so sánh xác suất, cả hai bên còn phải nói rõ họ chờ đợi quan sát thấy gì nếu giả thuyết của mình đúng. Sự bất đồng nằm ngay ở những giả định dùng để bắt đầu phép tính.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "chua-troi-tra-loi.md": {
+      "before": "9906942f9d8349de75a0ff826c4621a510096f434ed5e94bc416b98008b9986c",
+      "state": "qa-required",
+      "summary": "Thẩm định | Kierkegaard và Nietzsche nghĩ gì về đức tin?",
+      "body_review": {
+        "before": 7443,
+        "after": 7483,
+        "exception": null
+      },
+      "reason": "Không dựng cuộc tranh luận lịch sử. Tách tiếng nói người kể và trách nhiệm bảo vệ Isaac khỏi việc dùng niềm tin biện minh hành vi. Không dựng cuộc tranh luận lịch sử. Tách tiếng nói người kể và trách nhiệm bảo vệ Isaac khỏi việc dùng niềm tin biện minh hành vi. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 166",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/chua-troi-tra-loi.md",
+        "https://plato.stanford.edu/entries/kierkegaard/",
+        "https://www.gutenberg.org/files/52881/52881-h/52881-h.htm"
+      ],
+      "after": "99c99f0a9c248e8bd0e92d5cb8da4a16a990aa904a475fac668df0b678a0a839",
+      "delta": [
+        [
+          212,
+          1,
+          [
+            "Khó khăn của người kể chuyện là ông có thể ngưỡng mộ Abraham mà vẫn không hiểu nổi hành động ấy. Người đứng bên cạnh làm sao phân biệt một lời gọi thiêng liêng với một ngộ nhận có thể khiến đứa trẻ mất mạng? Trong đời sống chung, lời quả quyết rằng chỉ mình nghe được một mệnh lệnh không thể thay cho nghĩa vụ bảo vệ người đang gặp nguy hiểm.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "danh-cap-giang-sinh.md": {
+      "before": "ce0ce28134a44cb50080b3705d5606b143f0f31b3ef42cdddcb45588b87cdbeb",
+      "state": "qa-required",
+      "summary": "Thẩm định | Vì sao lễ Giáng sinh vào ngày 25 tháng 12?",
+      "body_review": {
+        "before": 11040,
+        "after": 11050,
+        "exception": null
+      },
+      "reason": "Đối chiếu giả thuyết tính lịch và vay mượn, không lấy hình mặt trời hay trùng ngày làm chứng cứ trực tiếp. Đối chiếu giả thuyết tính lịch và vay mượn, không lấy hình mặt trời hay trùng ngày làm chứng cứ trực tiếp. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 181",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/danh-cap-giang-sinh.md",
+        "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/how-december-25-became-christmas/",
+        "https://www.history.com/articles/when-massachusetts-banned-christmas",
+        "https://www.history.com/articles/saturnalia"
+      ],
+      "after": "a7eddd8dd18c8dfc0d3aaabb5203c54979b10c73624f4daa2287f76208b70618",
+      "delta": [
+        [
+          148,
+          1,
+          [
+            "Một ngày lễ gần đông chí có thể gợi ý nghĩa về ánh sáng cho nhiều cộng đồng. Nhưng muốn nói cộng đồng này đã mượn ngày lễ của cộng đồng kia, ta còn phải tìm được dấu vết cho thấy ai biết đến tục lệ ấy, vào lúc nào và vì sao họ quyết định theo. Sự trùng ngày tự nó chưa cho ta biết ảnh hưởng đi theo chiều nào.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "dau-hieu-vo-than.md": {
+      "before": "42d603ef6c79aa15e0fd970fd95963c6d69798f4a0ae6cc39a96a663de79d166",
+      "state": "qa-required",
+      "summary": "Thẩm định | Có thể nhận ra người vô thần qua hành vi?",
+      "body_review": {
+        "before": 7693,
+        "after": 7711,
+        "exception": null
+      },
+      "reason": "Đặt ví dụ lo việc, tức giận và quyên góp trong ngữ cảnh bài giảng; không suy ra lập trường của người khác. Đặt ví dụ lo việc, tức giận và quyên góp trong ngữ cảnh bài giảng; không suy ra lập trường của người khác. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 190",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/dau-hieu-vo-than.md",
+        "https://bigthink.com/thinking/atheism-2/",
+        "https://plato.stanford.edu/entries/atheism-agnosticism/"
+      ],
+      "after": "b606b141bd9507c0d914531e03df5840ab5ed77f4f2f5ddc66f145fefab3f0ae",
+      "delta": [
+        [
+          217,
+          1,
+          [
+            "Nếu một người vô thần góp tiền sửa mái nhà thờ vì đó là nơi cả xóm trú bão, ta có nên lấy khoản tiền ấy làm bằng chứng rằng người ấy tin vào Chúa? Đoán đức tin qua một lần từ chối đóng góp cũng vướng đúng khó khăn đó. Hỏi người trong cuộc có lẽ cho ta biết nhiều hơn nhìn số tiền họ đưa.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "giai-ma-nghich-ly.md": {
+      "before": "3601e7a3ceba54e8dfae85f8abc7e7863e03448a5af865b57280d61551d34ecc",
+      "state": "qa-required",
+      "summary": "Thẩm định | Khoa học và tôn giáo hỏi gì về sự sống?",
+      "body_review": {
+        "before": 8519,
+        "after": 8479,
+        "exception": null
+      },
+      "reason": "Tách cách kiểm tra giả thuyết quá khứ và xác suất sự sống. Không lấy danh mục hành tinh làm thống kê sinh vật. Tách cách kiểm tra giả thuyết quá khứ và xác suất sự sống. Không lấy danh mục hành tinh làm thống kê sinh vật. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 201",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/giai-ma-nghich-ly.md",
+        "https://bigthink.com/life/unraveling-paradoxes/",
+        "https://science.nasa.gov/exoplanets/",
+        "https://plato.stanford.edu/entries/religion-science/"
+      ],
+      "after": "39fbf9645db72e71b0370b878fefb64c03c7b24a07e772d2a7389389ff237943",
+      "delta": [
+        [
+          276,
+          1,
+          [
+            "Danh mục ngoại hành tinh cho ta biết đã xác nhận được bao nhiêu thế giới, chứ không phải bao nhiêu thế giới có sinh vật. Ngay cả nếu sự sống ở đây rất hiếm, ta vẫn chưa biết Trái Đất có phải trường hợp duy nhất hay không. Lời kêu gọi dùng tri thức để giúp những người bị lãng quên của Giáo hoàng Francis có sức nặng riêng, bởi [lòng trắc ẩn](https://nhavan.vn/bai-viet/khoi-nguon-kho-dau) đâu cần chờ một phép tính xác suất về sự sống ngoài Trái Đất.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "hoc-tap-hieu-qua.md": {
+      "before": "af61e85381af573fa50760f6bba282a1e9e74b03bf9b976e80167342f462b66e",
+      "state": "qa-required",
+      "summary": "Thẩm định | Học thế nào để nhớ và dùng được kiến thức?",
+      "body_review": {
+        "before": 8484,
+        "after": 8463,
+        "exception": null
+      },
+      "reason": "Giữ hướng dẫn theo trình độ. Tự kiểm tra có khoảng cách khác đọc lại; các bước đổi giá phải dùng đúng cơ số. Giữ hướng dẫn theo trình độ. Tự kiểm tra có khoảng cách khác đọc lại; các bước đổi giá phải dùng đúng cơ số. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 213",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/hoc-tap-hieu-qua.md",
+        "https://doi.org/10.1080/00461520802392240",
+        "https://doi.org/10.1007/s10648-019-09465-5",
+        "https://doi.org/10.1177/1529100612453266"
+      ],
+      "after": "8f5479370c911652b932e7cd44ccb1a7d44302868a008305008fbb38ad3b6008",
+      "delta": [
+        [
+          273,
+          1,
+          [
+            "Mệt sau một buổi học chưa cho ta biết mình đã hiểu đến đâu. Ngày mai, trước khi mở sách, hãy thử tự giải lại một bài và ghi ra chỗ phải dừng. Nếu vẫn vướng ở cùng một bước, có lẽ nên quay lại xem một lời giải mẫu. Nếu đã tự làm được, thử đổi dữ kiện. Tự kiểm tra và chia việc ôn ra nhiều buổi, hai cách được John Dunlosky và cộng sự bàn đến trong bài tổng quan về kỹ thuật học tập, có thể bắt đầu đơn giản như thế.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "hoi-giao-suy-tan.md": {
+      "before": "66d674f6b8b405b0dfcf96ac07e3a6abe7506334c3efb9b2518e3e02eab7d983",
+      "state": "qa-required",
+      "summary": "Thẩm định | Tư tưởng Hồi giáo thời Trung cổ đổi ra sao?",
+      "body_review": {
+        "before": 10892,
+        "after": 10957,
+        "exception": null
+      },
+      "reason": "Đối chiếu mihna, al Ghazali và Baghdad theo thời điểm. Không quy một truyền thống nhiều thế kỷ cho một biến cố. Đối chiếu mihna, al Ghazali và Baghdad theo thời điểm. Không quy một truyền thống nhiều thế kỷ cho một biến cố. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 215, 217",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/hoi-giao-suy-tan.md",
+        "https://plato.stanford.edu/entries/al-ghazali/",
+        "https://plato.stanford.edu/entries/arabic-islamic-greek/",
+        "https://bigthink.com/the-past/islam-rationality-modernity/"
+      ],
+      "after": "94ef86ef2d66027d2b0e024f99c403b9337b680f833eefc83094b1a9f761a557",
+      "delta": [
+        [
+          122,
+          1,
+          [
+            "Việc chấm dứt _mihna_ vào giữa thế kỷ IX đánh dấu thất bại của nỗ lực dùng quyền lực triều đình để buộc các học giả chấp nhận một lập trường thần học. Từ đó, câu hỏi ai có quyền giải thích giáo lý vẫn tiếp tục được đặt ra trong quan hệ giữa người cai trị, giới học giả và từng cộng đồng.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "Khi Baghdad thất thủ năm 1258, bạo lực làm đứt quãng cả những việc rất thường ngày của người dạy và người học. Một người mất thầy, một nhóm dịch thuật mất người bảo trợ, một bản chép không còn ai gìn giữ. Gọi đó là sự đối lập giữa văn minh và bạo lực [nguyên thủy](https://nhavan.vn/bai-viet/tien-hoa-don-bao) dễ khiến ta quên hỏi những mạng lưới học thuật nào đã tan rã ở Baghdad và những mạng lưới nào tiếp tục hoạt động tại các trung tâm khác.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "hoi-hoa-thien-mon.md": {
+      "before": "a0bc99e6214ffc9525bd474f66e09e7dfd18dfc0619661ab50c03ab5798ac75b",
+      "state": "qa-required",
+      "summary": "Thẩm định | Sáu quả hồng và cách ta nhìn tranh Thiền",
+      "body_review": {
+        "before": 9699,
+        "after": 9716,
+        "exception": null
+      },
+      "reason": "Tách quan sát sắc mực với lịch sử tiếp nhận ở Nhật và dụng ý tác giả, không áp đặt một chiều đọc tranh. Tách quan sát sắc mực với lịch sử tiếp nhận ở Nhật và dụng ý tác giả, không áp đặt một chiều đọc tranh. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 222",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/hoi-hoa-thien-mon.md",
+        "https://exhibitions.asianart.org/exhibitions/the-heart-of-zen/",
+        "https://bigthink.com/high-culture/zen-buddhism-muqi-six-persimmons/"
+      ],
+      "after": "50a858cb6b44b0697c12049a14f523189abb7209c6609a20a238c57aa10d2a1d",
+      "delta": [
+        [
+          247,
+          1,
+          [
+            "Khi _Sáu quả hồng_ được chọn để giới thiệu mỹ thuật Thiền ở Nhật Bản, người xem có thêm một lối đi vào bức tranh. Còn để biết người vẽ có định cho ta đọc sáu quả theo một trình tự tu tập nhất định hay không, chỉ nhìn sắc mực đậm nhạt thì chưa đủ. Lịch sử người ta thưởng thức một tác phẩm có khi còn dài và nhiều ngã rẽ hơn câu chuyện về lúc nó ra đời.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "khac-ky-doc-hai.md": {
+      "before": "fecf013a856929ae29dcf8511fc6815aa453557a07ae224105ee17f7f75e86f0",
+      "state": "qa-required",
+      "summary": "Thẩm định | Khắc kỷ có nghĩa là chịu đựng quan hệ độc hại?",
+      "body_review": {
+        "before": 10697,
+        "after": 10570,
+        "exception": null
+      },
+      "reason": "Đặt điều kiện an toàn trước hành động cắt quan hệ, giữ phần người đọc có thể tự quyết mà không trách nạn nhân. Đặt điều kiện an toàn trước hành động cắt quan hệ, giữ phần người đọc có thể tự quyết mà không trách nạn nhân. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 228",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/khac-ky-doc-hai.md",
+        "https://plato.stanford.edu/entries/epictetus/",
+        "https://classics.mit.edu/Epictetus/epicench.html",
+        "https://bigthink.com/thinking/stoicism-toxic-relationships/"
+      ],
+      "after": "91556c72c20b52dd6a56ab8937910d1b8726787ed073e6bbc5cac9ade524c913",
+      "delta": [
+        [
+          226,
+          1,
+          [
+            "Khi một người bạn thường xuyên đem điều bạn kể riêng ra chế giễu trước mặt người khác, bạn có thể thôi kể cho họ những chuyện ấy. Nếu cảm thấy an toàn, bạn có thể nói rõ vì sao. Chỗ khó là giữ cho lời đề nghị của mình khỏi trở thành một thứ [vũ khí](https://nhavan.vn/bai-viet/tuyen-truyen-vu-khi) để làm người kia bẽ mặt. Bạn cần họ ngừng hành vi nào, và bạn sẽ làm gì nếu chuyện ấy lặp lại?\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Có những quan hệ mà ngay cả việc nói lời từ chối cũng có thể khiến một người gặp nguy hiểm. Nếu có đe dọa hoặc bạo lực, bạn không cần bước vào một [cuộc đối đầu](https://nhavan.vn/bai-viet/doi-thu-truyen-kiep) để chứng tỏ mình đủ bản lĩnh. Tìm người đáng tin cậy hỗ trợ và một nơi an toàn có thể là việc cần làm trước. Người chưa thể rời đi ngay cũng có quyền được giúp đỡ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "lich-su-dia-nguc.md": {
+      "before": "4d90e155b58e6f9fab588e7736bd3641bc1d7a725a4792d02986e08dc033fb29",
+      "state": "qa-required",
+      "summary": "Thẩm định | Lược sử địa ngục từ Cựu Ước đến Thần khúc",
+      "body_review": {
+        "before": 9515,
+        "after": 9473,
+        "exception": null
+      },
+      "reason": "Đọc Sheol, Hades và Gehenna theo văn cảnh, tách lựa chọn của dịch giả và hình tượng văn học về sau. Đọc Sheol, Hades và Gehenna theo văn cảnh, tách lựa chọn của dịch giả và hình tượng văn học về sau. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 238, 240, 241",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/lich-su-dia-nguc.md",
+        "https://bigthink.com/high-culture/brief-history-hell/",
+        "https://plato.stanford.edu/entries/heaven-hell/",
+        "https://www.biblegateway.com/passage/?search=Genesis%2037%3A35&version=KJV",
+        "https://www.biblegateway.com/passage/?search=Matthew%2025%3A46&version=KJV",
+        "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-32/"
+      ],
+      "after": "ae9f664b6c502a4d55b7b9891c4f439c865f0734538d9e85cd4bb4d11a9b7bb7",
+      "delta": [
+        [
+          57,
+          1,
+          [
+            "Trong Kinh Thánh Hebrew, _Sheol_ thường gợi đến cõi người chết. Khi đọc một bản dịch dùng chữ _địa ngục,_ ta dễ mang theo cả hình ảnh phán xét và trừng phạt quen thuộc ở một thời kỳ [lịch sử](https://nhavan.vn/bai-viet/dau-vi-tinh-yeu) muộn hơn. Vậy trong đoạn đang đọc, người nói chỉ đang than khóc về cái chết hay còn nói đến hình phạt dành cho một hành vi cụ thể?\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Đến [Tân Ước](https://nhavan.vn/bai-viet/lich-su-tru-ta), cùng một chữ _địa ngục_ trong bản dịch có thể khiến người đọc bỏ qua sự khác nhau giữa hai từ Hy Lạp. Hades có thể chỉ cõi người chết. Gehenna, tên gọi gắn với thung lũng Hinnom gần Jerusalem, lại xuất hiện trong những lời cảnh báo về phán xét.\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Thử đọc lời Giacóp khóc con ở Sáng Thế 37, câu 35. Bản King James dùng từ chỉ phần mộ để dịch _Sheol_ ở đây. Nếu chỉ đếm số lần chữ _địa ngục_ xuất hiện trong bản dịch tiếng Anh, ta đã đếm cả lựa chọn của người dịch, chứ chưa hẳn đã biết tác giả từng đoạn hình dung thế giới bên kia ra sao.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "luan-hoi-co-that.md": {
+      "before": "e930e6411e14962e517a9e4eee4ee613c172fdc39d4261ce2d73221e89aa0698",
+      "state": "qa-required",
+      "summary": "Thẩm định | Di truyền học có chứng minh được luân hồi?",
+      "body_review": {
+        "before": 11203,
+        "after": 11093,
+        "exception": null
+      },
+      "reason": "Không đồng nhất đặc điểm ở đời con với ký ức tự truyện. Phân biệt kết quả ở giun với niềm tin luân hồi. Không đồng nhất đặc điểm ở đời con với ký ức tự truyện. Phân biệt kết quả ở giun với niềm tin luân hồi. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 246, 247, 248",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/luan-hoi-co-that.md",
+        "https://doi.org/10.1016/j.cell.2019.04.029",
+        "https://www.genome.gov/genetics-glossary/Epigenetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6127768/",
+        "https://bigthink.com/health/genetic-reincarnation/"
+      ],
+      "after": "cf6d7bf7398f0a894f92838727544ba828f74c5df1fd8e3ea55de27f02169e11",
+      "delta": [
+        [
+          45,
+          1,
+          [
+            "Trong sinh học, nói một đặc điểm xuất hiện ở đời con là nêu một câu hỏi có thể kiểm tra qua nhiều thế hệ. Còn khi nói một người nhớ đời sống trước của mình, ta đang hỏi về nội dung một trải nghiệm và về căn tính của người nhớ. Hai câu hỏi cùng gợi ý có sự tiếp nối, nhưng mỗi câu đòi hỏi một loại bằng chứng riêng.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Giả sử một con vật có xu hướng tìm đến nơi có thức ăn giống như cha mẹ nó. Xu hướng ấy có thể giúp nó [thích nghi](https://nhavan.vn/bai-viet/thich-nghi-bat-dinh) với môi trường. Muốn gọi đó là ký ức của cha mẹ, ta còn phải chỉ ra rằng nó nhớ được một sự việc cụ thể từng xảy ra với một cá thể khác. Phép đo hành vi tìm thức ăn không cung cấp chi tiết ấy.\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "Một ảnh hưởng từ thế hệ trước không quyết định trọn vẹn đời sống của người con. Còn con người có [tự do ý chí](https://nhavan.vn/bai-viet/tuong-lai-dinh-san) theo nghĩa nào lại là câu hỏi mà phép đo trên giun tròn không giải quyết được.\r\n"
+          ]
+        ],
+        [
+          327,
+          1,
+          [
+            "Ta vẫn có thể dùng hình ảnh luân hồi để suy nghĩ về những gì một đời người để lại cho đời sau. Với [khả năng tư duy](https://nhavan.vn/bai-viet/nhan-biet-tu-duy), con người còn có thể nhận ra và thay đổi một thói quen đã học từ gia đình. Ý nghĩa ấy thuộc về cách ta đọc câu chuyện, chứ chưa phải một kết luận của di truyền học về sự tái sinh.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "mua-xuan-den-muon.md": {
+      "before": "3c929972dbaa71cb274480386897586f75dba84df284390bcacdbe16968ba4b2",
+      "state": "qa-required",
+      "summary": "Thẩm định | Imbolc và những dấu hiệu đầu xuân ở Ireland",
+      "body_review": {
+        "before": 8569,
+        "after": 8523,
+        "exception": null
+      },
+      "reason": "Không đồng nhất nữ thần và vị thánh. Tách hướng công trình, phong tục vải, mùa sinh cừu và niên đại lễ. Không đồng nhất nữ thần và vị thánh. Tách hướng công trình, phong tục vải, mùa sinh cừu và niên đại lễ. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 254",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/mua-xuan-den-muon.md",
+        "https://bigthink.com/the-past/imbolc/"
+      ],
+      "after": "1093576441f9d49c99a162be5cd02caf8244aafc15fedffadd13b0ac67d1e3c8",
+      "delta": [
+        [
+          244,
+          1,
+          [
+            "Trong chuyện kể Ireland, ta gặp tên Brigid ở cả những câu chuyện về nữ thần lẫn những chuyện về vị thánh được nhớ đến vì [lòng từ bi](https://nhavan.vn/bai-viet/tu-vo-luong-tam). Hai truyền thống còn gặp nhau ở thời điểm đầu xuân. Theo dõi một phong tục cụ thể qua từng vùng sẽ giúp ta thấy điều gì được giữ lại, điều gì được giải thích theo cách mới và chỗ nào tư liệu chưa cho phép nối hai câu chuyện với nhau.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "nghi-qua-chon-cua.md": {
+      "before": "f4d8f95a0b40f2df82ce9cc51480e76473aab53ccd40fd73c026a30e801fbf95",
+      "state": "qa-required",
+      "summary": "Thẩm định | Quạ giải đố, cua ẩn sĩ chọn vỏ như thế nào?",
+      "body_review": {
+        "before": 9973,
+        "after": 9963,
+        "exception": null
+      },
+      "reason": "Tách đáp ứng tránh kích thích với trải nghiệm đau; lựa chọn vỏ là dữ kiện hành vi, không phải lời kể của cua. Tách đáp ứng tránh kích thích với trải nghiệm đau; lựa chọn vỏ là dữ kiện hành vi, không phải lời kể của cua. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 259",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/nghi-qua-chon-cua.md",
+        "https://bigthink.com/mini-philosophy/consciousness-peter-godfrey-smith/",
+        "https://doi.org/10.1016/j.anbehav.2009.01.028",
+        "https://sites.google.com/nyu.edu/nydeclaration/declaration"
+      ],
+      "after": "e065879fbe6c804e872cdfeca1eddceef1e8536d4f07a09c8ae6a3852646004e",
+      "delta": [
+        [
+          145,
+          1,
+          [
+            "Nếu chỉ cần tránh kích thích, ta có thể chờ đợi những con cua chịu kích thích như nhau sẽ rời vỏ với tỷ lệ tương tự. Trong thí nghiệm của Robert Elwood và Mirjam Appel công bố năm 2009, cua ẩn sĩ ít chịu bỏ loại vỏ ưa thích hơn. Giá trị của nơi trú ẩn vì thế cũng có phần trong cách chúng phản ứng. Kết quả ấy đáng chú ý khi cân nhắc khả năng cua biết đau, dù ta chưa thể biết cảm giác của chúng giống với cơn đau của người đến mức nào.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "so-hai-duc-tin.md": {
+      "before": "9b1ab772f399ccbf6c2db0bfbb9630a509372f472723de3eb709acbbbfbdfbc6",
+      "state": "qa-required",
+      "summary": "Thẩm định | Vì sao một số người Mỹ e ngại người vô thần?",
+      "body_review": {
+        "before": 13236,
+        "after": 13265,
+        "exception": null
+      },
+      "reason": "Tách quy định pháp lý khỏi lá phiếu cá nhân và áp lực đám đông. Không suy động cơ của mọi cử tri. Tách quy định pháp lý khỏi lá phiếu cá nhân và áp lực đám đông. Không suy động cơ của mọi cử tri. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 304",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/so-hai-duc-tin.md",
+        "https://www.archives.gov/founding-docs/constitution-transcript",
+        "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+        "https://www.pewresearch.org/politics/2016/01/27/faith-and-the-2016-campaign/",
+        "https://www.pewresearch.org/religion/2023/03/15/americans-feel-more-positive-than-negative-about-jews-mainline-protestants-catholics/"
+      ],
+      "after": "beb709e52a20bb181cc8f1df75c508d7d6298270ff71c4015ea1e56d9cb4d05f",
+      "delta": [
+        [
+          295,
+          1,
+          [
+            "Một quy định cấm dùng tiêu chuẩn tôn giáo để tuyển người vào công chức liên bang không quyết định lá phiếu của từng cử tri. Có người coi việc đi lễ là dấu hiệu đáng tin, có người quan tâm hơn đến những cam kết mà ứng viên đã giữ. Bởi vậy, một ứng viên có thể không gặp rào cản pháp lý nào về đức tin mà vẫn phải dành nhiều thời gian giải thích vì sao mình không theo đạo.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "suy-nghi-cua-chua.md": {
+      "before": "fd42167ea05567a8a80d9f60e4e582a97f711aa081a9db58880ac081e04618cf",
+      "state": "qa-required",
+      "summary": "Thẩm định | Nghĩ đến Chúa có khiến ta dễ nhận rủi ro hơn?",
+      "body_review": {
+        "before": 12748,
+        "after": 12722,
+        "exception": null
+      },
+      "reason": "Phép đo ở nhóm người Mỹ theo Kitô giáo là ý định tự báo cáo; không suy hành động thật hay cơ chế trừng phạt. Phép đo ở nhóm người Mỹ theo Kitô giáo là ý định tự báo cáo; không suy hành động thật hay cơ chế trừng phạt. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 310",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/suy-nghi-cua-chua.md",
+        "https://bigthink.com/thinking/thinking-about-god-may-encourage-risk-taking/"
+      ],
+      "after": "f54e0657efa6ba40da6b10776f9e8ae16182b81f59210024eb1afba659336f33",
+      "delta": [
+        [
+          155,
+          1,
+          [
+            "Một người có thể coi việc mạo hiểm để giúp bạn là có [mục đích](https://nhavan.vn/bai-viet/muc-dich-giang-sinh) tốt, nhưng lại ngần ngại trước hành động gây hại cho người khác. Khi được nhắc nghĩ đến Chúa, họ có thể trả lời khác nhau tùy cách hiểu về từng việc. Từ lựa chọn trên bảng hỏi, ta chưa biết họ đã nghĩ đến sự che chở, sợ bị trừng phạt hay đơn giản là muốn đưa ra câu trả lời mà họ cho là phù hợp.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "tam-linh-truc-tuyen.md": {
+      "before": "8dc418480104014391577b78d5f813f8b6c28191f1d3458ec8bdb0a3257258d2",
+      "state": "qa-required",
+      "summary": "Thẩm định | Trải nghiệm tâm linh qua màn hình",
+      "body_review": {
+        "before": 10416,
+        "after": 10425,
+        "exception": null
+      },
+      "reason": "Giữ tính giả định của ví dụ sinh hoạt trực tuyến. Nêu người chịu trách nhiệm khi phần mềm viết tiếp. Giữ tính giả định của ví dụ sinh hoạt trực tuyến. Nêu người chịu trách nhiệm khi phần mềm viết tiếp. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 317",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/tam-linh-truc-tuyen.md",
+        "https://www.pewresearch.org/religion/2023/06/02/online-religious-services-appeal-to-many-americans-but-going-in-person-remains-more-popular/",
+        "https://plato.stanford.edu/entries/phenomenology/"
+      ],
+      "after": "55e31842896c0f641d71614a96be46ada00d6a4e5f2c408adfe862ee478c7a44",
+      "delta": [
+        [
+          66,
+          1,
+          [
+            "Khi một người đặt câu hỏi riêng tư với chatbot, họ có thể tưởng người hướng dẫn trong cộng đồng đang trả lời. Nếu phần mềm trích một đoạn kinh rồi tự viết tiếp lời giải thích, người đọc nhận ra ranh giới ấy bằng cách nào? Muốn hiểu [mối quan hệ](https://nhavan.vn/bai-viet/tinh-ban-tri-tue) giữa người tham dự và người hướng dẫn, cần biết ai đã đọc câu hỏi, ai soạn câu trả lời và khi có nhầm lẫn thì có thể hỏi lại ai.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "tam-ly-ngoai-cam.md": {
+      "before": "84dba8d6469666f97fda19cdb42f7ee6e7ac03dc0dd50da45dccd995479082fd",
+      "state": "qa-required",
+      "summary": "Thẩm định | Vì sao nhà ngoại cảm đoán trúng ý ta?",
+      "body_review": {
+        "before": 9902,
+        "after": 9912,
+        "exception": null
+      },
+      "reason": "Tỷ lệ 20% cần giả thiết đồng xác suất. Không so hiệu số hai mẫu như một thử nghiệm có đối chứng. Tỷ lệ 20% cần giả thiết đồng xác suất. Không so hiệu số hai mẫu như một thử nghiệm có đối chứng. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 323",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/tam-ly-ngoai-cam.md",
+        "https://bigthink.com/neuropsych/psychology-of-psychic-telepathy/"
+      ],
+      "after": "9f91dee63e5ee4930f224305652a917fea1c5ddd74047a263e8c264402fab8de",
+      "delta": [
+        [
+          242,
+          1,
+          [
+            "Trong nhóm này, 32% người trả lời chọn ngôi sao. Mốc 20% chỉ đúng nếu mỗi hình trong năm hình có cơ hội được chọn như nhau. Tự nghĩ ra một hình và rút ngẫu nhiên một lá bài đã xáo kỹ là hai việc khác nhau. Cũng không thể lấy tỷ lệ 47% ở lần hỏi khác trừ thẳng cho 32% rồi coi phần chênh là hiệu quả của màn trình diễn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "tham-vong-dao-duc.md": {
+      "before": "7f07bf823905d31fadc2144bf2224edaf68ee9ffc2e811284f251e179dc41bf2",
+      "state": "qa-required",
+      "summary": "Thẩm định | Tham vọng đạo đức là gì?",
+      "body_review": {
+        "before": 7164,
+        "after": 7192,
+        "exception": null
+      },
+      "reason": "Tách tự đánh giá công việc và ích lợi xã hội, tách cấm buôn bán năm 1807 với bãi bỏ chế độ sau đó. Tách tự đánh giá công việc và ích lợi xã hội, tách cấm buôn bán năm 1807 với bãi bỏ chế độ sau đó. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 326",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/tham-vong-dao-duc.md",
+        "https://bigthink.com/high-culture/effective-altruism-moral-ambition/",
+        "https://doi.org/10.2139/ssrn.3162569"
+      ],
+      "after": "8de12de8efc9392021b45984901c01ba812cf869f9f42ae13d3aed901240eecd",
+      "delta": [
+        [
+          198,
+          1,
+          [
+            "Năm 1807, Quốc hội Anh thông qua đạo luật cấm buôn bán nô lệ trong phạm vi quyền tài phán của Anh. Một người đang bị bắt làm nô lệ chưa vì thế mà được tự do. Phải đến năm 1833, Quốc hội mới thông qua đạo luật bãi bỏ chế độ nô lệ ở phần lớn thuộc địa Anh, và việc thực thi còn kéo dài sau đó. Nhìn hai mốc ấy, ta thấy cả thành quả của cuộc vận động lẫn phần việc người khác còn phải tiếp tục.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "than-kinh-ton-giao.md": {
+      "before": "ea1b9a373ccd50a98a848ee4a1a51fc54ba51fd2533e7fce127a13e754a52007",
+      "state": "qa-required",
+      "summary": "Thẩm định | Não bộ khi con người trải nghiệm tôn giáo",
+      "body_review": {
+        "before": 11695,
+        "after": 11741,
+        "exception": null
+      },
+      "reason": "Phân biệt hồi tưởng theo hướng dẫn với trải nghiệm gốc, tránh suy từ ảnh não ra đức tin bẩm sinh hoặc bệnh. Phân biệt hồi tưởng theo hướng dẫn với trải nghiệm gốc, tránh suy từ ảnh não ra đức tin bẩm sinh hoặc bệnh. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 334",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/than-kinh-ton-giao.md",
+        "https://doi.org/10.1093/cercor/bhy102",
+        "https://bigthink.com/people/andrewnewberg/"
+      ],
+      "after": "76165b742518ffdefb167ad2cdb8af8ca8133767a3ca41ec4bd7d38219159e56",
+      "delta": [
+        [
+          374,
+          1,
+          [
+            "Trong nghiên cứu của Lisa Miller và cộng sự công bố trực tuyến năm 2018, chính người tham gia chọn trải nghiệm mà họ thấy có ý nghĩa tâm linh. Tín hiệu ghi được khi người tham gia nghe lại một đoạn kể về trải nghiệm của mình cho ta biết hoạt động não lúc gợi nhớ khác thế nào giữa các điều kiện so sánh. Đó chưa phải bản ghi khoảnh khắc trải nghiệm đầu tiên diễn ra. Cũng không thể từ một khác biệt trên ảnh não suy ra mọi người sinh ra đều có cùng một nhu cầu tâm linh.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "thi-nghiem-tu-tuong.md": {
+      "before": "dbd43b52ecf29a596453c8093477c949ff9655328264d0c5cff35ad89a78edf6",
+      "state": "qa-required",
+      "summary": "Thẩm định | Đồng thuận và giới hạn của thí nghiệm tư tưởng",
+      "body_review": {
+        "before": 12831,
+        "after": 12807,
+        "exception": null
+      },
+      "reason": "Giữ ngữ cảnh tình huống giả định, không suy quan điểm người tham gia thảo luận từ tên họ hay trộn với quan sát thật. Giữ ngữ cảnh tình huống giả định, không suy quan điểm người tham gia thảo luận từ tên họ hay trộn với quan sát thật. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 340",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/thi-nghiem-tu-tuong.md",
+        "https://doi.org/10.35995/jci03020005",
+        "https://plato.stanford.edu/entries/moral-animal/",
+        "https://doi.org/10.3389/fanim.2022.800186"
+      ],
+      "after": "d96ed77eda111bcc0a0e9750e1b9705eeae99ab4ec3bd5b5c33c0a0035dd5ed4",
+      "delta": [
+        [
+          343,
+          1,
+          [
+            "Alice là nhân vật trong tình huống giả định của tác giả dùng bút danh Fira Bensto. Những gì tác giả quy định cho nhân vật giúp ta nhận ra lập luận dựa vào giả định nào, chứ không cung cấp bằng chứng độc lập về hành vi của con vật. Việc Peter Singer tham gia thảo luận cũng không có nghĩa ông đồng ý với mọi kết luận của bài viết.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "thien-kien-sac-dep.md": {
+      "before": "97d6464fb56f94eaf86eb8bb1b7e5026b7ad9511c873de2842217b8be6e86fe3",
+      "state": "qa-required",
+      "summary": "Thẩm định | Vì sao ta dễ nghĩ người đẹp cũng tốt bụng?",
+      "body_review": {
+        "before": 10695,
+        "after": 10710,
+        "exception": null
+      },
+      "reason": "Tách điểm đánh giá khuôn mặt, quyết định giả định và bản án thật. Không đề xuất biện pháp như đã được thử nghiệm. Tách điểm đánh giá khuôn mặt, quyết định giả định và bản án thật. Không đề xuất biện pháp như đã được thử nghiệm. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 347",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/thien-kien-sac-dep.md",
+        "https://doi.org/10.1037/h0033731",
+        "https://link.springer.com/article/10.1007/s10919-021-00388-w"
+      ],
+      "after": "d9d9688cfdae91ffe9f7ec837b71829eb4bc24b0ea3c11830ee8d88a2f5e6789",
+      "delta": [
+        [
+          158,
+          1,
+          [
+            "Trong thí nghiệm, nhà nghiên cứu có thể giữ nguyên hồ sơ và chỉ thay ảnh bị cáo để xem nhận định của người đọc thay đổi ra sao. Trong một phiên tòa thật, còn có lời khai, chất vấn và quy tắc đánh giá chứng cứ. Độ chênh trong một bài tập mô phỏng cho ta lý do để xem xét thiên kiến, nhưng chưa cho biết bỏ ảnh khỏi hồ sơ sẽ làm thay đổi bao nhiêu bản án.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "thuong-yeu-dong-vat.md": {
+      "before": "c8c6ccbe60a3d832fe83a5ce04f742fe07c9fba1aa84691d94ade938e160ddef",
+      "state": "qa-required",
+      "summary": "Thẩm định | Đi lễ thường xuyên có liên quan đến nuôi mèo?",
+      "body_review": {
+        "before": 6562,
+        "after": 6562,
+        "exception": null
+      },
+      "reason": "Điều khảo sát là nuôi vật nuôi, không phải yêu thích. Tính đến hoàn cảnh sống và cách đo tôn giáo. Điều khảo sát là nuôi vật nuôi, không phải yêu thích. Tính đến hoàn cảnh sống và cách đo tôn giáo. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 363",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/thuong-yeu-dong-vat.md",
+        "https://doi.org/10.1111/jssr.12637",
+        "https://bigthink.com/thinking/religion-cats/"
+      ],
+      "after": "2601619f575c97a1942bf372405bcc1f14eaccfd29f8be4d0d4347f767f9d59b",
+      "delta": [
+        [
+          103,
+          1,
+          [
+            "Khi Perry và Burge phân tích dữ liệu khảo sát tại Mỹ, câu hỏi về chó mèo cho biết trong nhà có nuôi con vật nào. Một người thích mèo nhưng sống cùng người dị ứng với lông mèo sẽ được tính vào nhóm không nuôi. Nếu chuyển từ kết quả ấy sang chuyện người có đạo yêu loài nào hơn, ta đã đổi câu hỏi. Những hình dung phổ biến về người yêu chó và người yêu mèo cũng cần được phân biệt với những điều [tâm lý học động vật](https://nhavan.vn/bai-viet/dong-vat-noi-tam) có thể cho ta biết về chính con vật.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "tien-bo-triet-hoc.md": {
+      "before": "dc37898c1dc05112c96f29d7173cc98a0de9ca42e21c8913c5e46d01e05b321c",
+      "state": "qa-required",
+      "summary": "Thẩm định | 3 câu hỏi triết học đã giúp khoa học tiến bộ",
+      "body_review": {
+        "before": 10467,
+        "after": 10478,
+        "exception": null
+      },
+      "reason": "Phân biệt chứng minh tương đương và luận đề Church – Turing; bảng Bacon và thủ tục cộng số chỉ minh họa phương pháp. Phân biệt chứng minh tương đương và luận đề Church – Turing; bảng Bacon và thủ tục cộng số chỉ minh họa phương pháp. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 372",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/tien-bo-triet-hoc.md",
+        "https://plato.stanford.edu/entries/francis-bacon/",
+        "https://plato.stanford.edu/entries/church-turing/",
+        "https://plato.stanford.edu/entries/linguistics/"
+      ],
+      "after": "2e3d201a705f388ca9d864e6711e2dea7423bc432c31b20595b719d15ec4faa7",
+      "delta": [
+        [
+          215,
+          1,
+          [
+            "Có thể chứng minh những mô hình tính toán khác nhau cho cùng một lớp hàm tính được. Luận đề Church – Turing còn đi thêm một bước khi nối lớp hàm ấy với điều ta hiểu một cách trực giác là làm theo một thủ tục hữu hiệu. Sự tương đương giữa các mô hình là lý do mạnh để tin vào luận đề, nhưng không phải một chứng minh toán học cho chính khái niệm trực giác ấy.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "triet-hoc-phuong-dong.md": {
+      "before": "a44fba39c92b33b7ea5690fb470712917215616a23dd2192851c7fd9cbd446d2",
+      "state": "qa-required",
+      "summary": "Thẩm định | Có một nền triết học phương Đông không?",
+      "body_review": {
+        "before": 9298,
+        "after": 9267,
+        "exception": null
+      },
+      "reason": "Không phân vai Đông trực giác và Tây lý trí. Đọc theo văn bản, tiêu chí suy luận và phản ví dụ. Không phân vai Đông trực giác và Tây lý trí. Đọc theo văn bản, tiêu chí suy luận và phản ví dụ. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 394",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/triet-hoc-phuong-dong.md",
+        "https://bigthink.com/thinking/eastern-philosophy/",
+        "https://plato.stanford.edu/entries/logic-india/",
+        "https://plato.stanford.edu/entries/confucius/"
+      ],
+      "after": "20054575504f8603bbbbcbecaba6df4bbe252e69e8f7b88c897d24de3469d019",
+      "delta": [
+        [
+          280,
+          1,
+          [
+            "Khi bàn về trách nhiệm của người dùng [trí tuệ nhân tạo](https://nhavan.vn/bai-viet/minh-bach-suy-luan), chẳng hạn, ta có thể chọn một văn bản về bổn phận và một văn bản về hậu quả của hành động. Hãy hỏi mỗi tác giả sẽ quy trách nhiệm cho ai khi một quyết định gây hại, rồi tìm lý lẽ họ đưa ra. Nếu mặc định người phương Tây lo phần logic còn người phương Đông lo phần đạo đức, ta đã chia việc cho họ trước khi đọc.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "tuong-lai-ton-giao.md": {
+      "before": "86b04242806e2fea0d48279e7891fb644b6c8e12dd258b19625f07271489525e",
+      "state": "qa-required",
+      "summary": "Thẩm định | Phụ nữ và tương lai của Kitô giáo",
+      "body_review": {
+        "before": 9365,
+        "after": 9348,
+        "exception": null
+      },
+      "reason": "Bỏ nhắc lại tỷ lệ dự báo. Tách tỷ trọng Kitô hữu thế giới, tỷ trọng trong dân cư và vai trò phụ nữ. Bỏ nhắc lại tỷ lệ dự báo. Tách tỷ trọng Kitô hữu thế giới, tỷ trọng trong dân cư và vai trò phụ nữ. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 415",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/tuong-lai-ton-giao.md",
+        "https://bigthink.com/thinking/worlds-largest-religion-is-female/",
+        "https://www.pewresearch.org/religion/2016/03/22/the-gender-gap-in-religion-around-the-world/"
+      ],
+      "after": "9a54c8562f9ec54eed207ec842acb5a33edff8443424d207635a23a8c72b50e3",
+      "delta": [
+        [
+          128,
+          1,
+          [
+            "Trong cả ba mốc, mẫu số là tổng số Kitô hữu trên thế giới. Nếu tỷ trọng của một khu vực tăng, ta chưa thể biết tỷ lệ người theo Kitô giáo trong dân số khu vực ấy có tăng hay không. Càng chưa thể từ đó tính ra trong một giáo xứ có bao nhiêu phụ nữ đang gánh vác công việc chung. Muốn trả lời, phải trở về với những người có tên và cả những người không có tên trong sổ sách của giáo xứ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "vo-than-hanh-vi.md": {
+      "before": "16bd285fc27b7cc37305470a51775b3a5b8e2cc0c3221bd2bf4621fe77d93570",
+      "state": "qa-required",
+      "summary": "Thẩm định | 10 nhận định về lối sống của người vô thần",
+      "body_review": {
+        "before": 12158,
+        "after": 12103,
+        "exception": null
+      },
+      "reason": "Không lấy tương quan trí thông minh hoặc một nhãn tôn giáo thay quyết định và năng lực của cá nhân. Không lấy tương quan trí thông minh hoặc một nhãn tôn giáo thay quyết định và năng lực của cá nhân. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 431",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/vo-than-hanh-vi.md",
+        "https://plato.stanford.edu/entries/atheism-agnosticism/",
+        "https://doi.org/10.1177/1088868313497266",
+        "https://doi.org/10.1126/science.1251560"
+      ],
+      "after": "5d6a5ecf9c11c987ef17248b46bf628e391f4ba721d9827ad706b0a282508459",
+      "delta": [
+        [
+          337,
+          1,
+          [
+            "Khi một người nói mình không tin có thần linh, ta vừa biết câu trả lời của họ cho một câu hỏi. [Trí thông minh](https://nhavan.vn/bai-viet/tu-duy-phan-bien), thói quen xem xét bằng chứng và cách họ xử sự với người khác lại cần được tìm hiểu riêng. Ngay cả khi một khảo sát ghi nhận chênh lệch trung bình giữa hai nhóm, những người trong cùng nhóm vẫn có thể rất khác nhau.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "xoa-diu-tram-cam.md": {
+      "before": "0ed7eaa5c3e8441edf0d4926cf93b0fc9b978d8f36c2d14452682837115c7fe7",
+      "state": "qa-required",
+      "summary": "Thẩm định | Đức tin có giúp giảm triệu chứng trầm cảm?",
+      "body_review": {
+        "before": 9719,
+        "after": 9003,
+        "exception": null
+      },
+      "reason": "Mẫu trực tuyến ngoài cơ sở điều trị; phân biệt mô hình trung gian, trình tự thời gian và điều trị. Không quy lỗi người bệnh. Mẫu trực tuyến ngoài cơ sở điều trị; phân biệt mô hình trung gian, trình tự thời gian và điều trị. Không quy lỗi người bệnh. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 434, 435, 436, 437, 438, 439",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/xoa-diu-tram-cam.md",
+        "https://link.springer.com/article/10.1007/s43076-020-00036-0",
+        "https://bigthink.com/neuropsych/religion-natural-antidepressant/",
+        "https://www.nimh.nih.gov/health/topics/depression"
+      ],
+      "after": "56ff111051eb7c9c116218d52b181e38a79cc2538ae0420894bf24c51a5a3345",
+      "delta": [
+        [
+          38,
+          1,
+          [
+            "Trong [tâm lý học](https://nhavan.vn/bai-viet/cai-thien-tu-trong), có thể bắt đầu từ những việc người tham gia tự kể: Họ tìm đến ai khi thấy mất phương hướng, điều gì giúp họ giữ một cuộc hẹn và lúc nào họ thấy mình vẫn còn có ích cho một người khác? Với một số người, những câu trả lời ấy gắn với đời sống tôn giáo.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Để [thấu hiểu](https://nhavan.vn/bai-viet/chua-hieu-dan-ong) câu trả lời, còn cần biết người ấy coi việc dự lễ là bổn phận với gia đình, là dịp sinh hoạt cùng hàng xóm hay là một lựa chọn bắt nguồn từ đức tin của chính mình. Những lý do ấy cũng có thể cùng có mặt.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Nếu cùng dự một buổi lễ, có người thấy được an ủi nhờ [niềm tin](https://nhavan.vn/bai-viet/chan-ly-duy-nhat) của mình, có người thấy nhẹ nhõm vì gặp lại bạn bè. Một người khác có thể về nhà với nỗi lo bị phán xét. Muốn biết điều gì có liên hệ với tâm trạng của họ, cần hỏi rõ họ trải qua buổi lễ ấy như thế nào.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Một nhóm nghiên cứu tại Brazil đặt câu hỏi hẹp hơn: Trong số những người tham gia khảo sát, người coi đức tin là một phần quan trọng của đời sống có tự nhận mình ít gặp triệu chứng trầm cảm hơn không? Nếu có, cảm nhận của họ về ý nghĩa cuộc sống liên quan thế nào đến kết quả ấy?\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Công trình đăng trên tạp chí _Trends in Psychology._ Một điểm cần xem khi đọc và [phản biện](https://nhavan.vn/bai-viet/phan-bien-hoai-nghi) nghiên cứu là cách chọn người trả lời. Khảo sát ngoài cơ sở điều trị cho ta biết về những người đã nhận lời tham gia, chứ không riêng về người được bác sĩ chẩn đoán trầm cảm.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Có 279 người trả lời bảng [câu hỏi](https://nhavan.vn/bai-viet/song-cung-cau-hoi) trực tuyến. Họ tự đánh giá mức độ gắn bó với tôn giáo và những điều mình trải qua. Hai người có thể hiểu cùng một câu hỏi khá khác nhau, nhất là khi phải diễn tả một trải nghiệm riêng tư như cầu nguyện hay cảm giác đời mình có ý nghĩa.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Phụ nữ chiếm khoảng 72% số người trả lời. Mẫu số của [thống kê](https://nhavan.vn/bai-viet/ban-thao-voynich) này là toàn bộ người tham gia khảo sát. Muốn biết trong số phụ nữ có bao nhiêu người gặp triệu chứng trầm cảm, ta lại cần số người có triệu chứng trong nhóm nữ và tổng số phụ nữ đã trả lời.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Sự chênh lệch về thành phần mẫu vì thế là điều cần cân nhắc khi áp dụng kết quả cho cộng đồng khác. Đặc biệt, ta chưa biết người đang trong cơn [khủng hoảng](https://nhavan.vn/bai-viet/khoi-phuc-duc-hanh) và không đủ sức hoàn thành bảng hỏi có được đại diện đầy đủ trong khảo sát hay không.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Tuổi trung bình của nhóm là khoảng 33. Ngoài những câu hỏi về vai trò của tôn giáo và ý nghĩa cuộc sống, người tham gia còn trả lời các câu hỏi về triệu chứng trầm cảm, mức độ [lo lắng](https://nhavan.vn/bai-viet/khac-ky-lo-lang) và căng thẳng. Điểm trên thang tự đánh giá không thay thế cho chẩn đoán của bác sĩ.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Khi đặt những câu trả lời cạnh nhau, nhóm có thể tìm xem các điểm số thay đổi cùng nhau ra sao. Nhưng [dữ liệu](https://nhavan.vn/bai-viet/kinh-nghiem-song-con) thu ở cùng một thời điểm không kể lại được trình tự các sự việc. Chẳng hạn, một người đang trầm cảm cũng có thể thấy khó tìm được ý nghĩa trong những việc trước đây họ từng thiết tha.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Xét riêng mức độ gắn bó nội tâm với tôn giáo, người có điểm cao hơn thường báo cáo ít triệu chứng trầm cảm hơn. Khi nhóm nghiên cứu đưa cả cảm nhận về ý nghĩa cuộc sống vào cùng mô hình, chỉ mối liên hệ giữa cảm nhận này và triệu chứng trầm cảm còn có ý nghĩa thống kê.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Các tác giả nêu giả thuyết rằng cảm giác đời mình có ý nghĩa có thể là một khâu trung gian. Với một người vừa mất việc, chẳng hạn, lời mời cùng chuẩn bị bữa ăn cho người neo đơn có thể gợi ra một [nhận thức hoàn toàn mới](https://nhavan.vn/bai-viet/nam-bat-hom-nay) về những việc mình còn làm được. Đây là một ví dụ để hiểu giả thuyết, không phải diễn biến mà nhóm nghiên cứu đã quan sát ở từng người.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Muốn biết cảm nhận về [cuộc sống](https://nhavan.vn/bai-viet/lua-chon-cuoc-song) thay đổi trước hay sau khi triệu chứng thuyên giảm, người nghiên cứu cần gặp lại người tham gia nhiều lần. Cũng cần hỏi trong thời gian ấy họ có được điều trị, có ai giúp đỡ và hoàn cảnh của họ đã thay đổi ra sao.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Có [bệnh nhân](https://nhavan.vn/bai-viet/tho-lo-bac-si) kể rằng điều khó nhất là hình dung mình sẽ khá hơn. Một việc nhỏ như hẹn gặp bạn vào tuần sau cũng trở nên khó khăn, vì họ chưa biết sáng mai có đủ sức bước ra khỏi giường không.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Nếu chỉ đáp rằng hãy [cố gắng](https://nhavan.vn/bai-viet/bo-lo-tu-tin) hơn hay cầu nguyện nhiều hơn, người nghe có thể tưởng mình có lỗi vì vẫn còn bệnh. Ta có thể hỏi xem hôm nay họ muốn được giúp việc gì, chẳng hạn gọi đặt lịch khám hoặc cùng đến gặp người điều trị.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Đôi khi điều cản trở một người đi khám là chuyện [kinh tế](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam), quãng đường xa hay không có ai trông con. Một cộng đồng biết rõ hoàn cảnh của họ có thể giúp bằng cách thu xếp chuyến đi hoặc thay họ chăm con trong buổi hẹn.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "Có người tìm được lời an ủi khi nghe kể về một đời sống sau cái chết. Người khác lại quan tâm đến cách thoát khỏi [vòng luân hồi](https://nhavan.vn/bai-viet/tam-doc). Ngay cả khi cùng dùng một chữ hy vọng, điều mỗi người mong đợi có thể rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Đọc lại [lịch sử](https://nhavan.vn/bai-viet/dau-vi-tinh-yeu) một cộng đồng sau biến cố, ta có thể gặp chuyện người sống sót trở về nơi thờ tự để tìm tin tức người thân. Với họ, ngôi nhà ấy vừa là nơi cầu nguyện vừa là địa chỉ mà người thất lạc có thể tìm về.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Muốn hiểu vì sao một người còn quay lại nhiều năm sau đó, có lẽ nên bắt đầu từ điều họ nhớ về lần đầu trở về, thay vì định sẵn câu trả lời cho họ.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Có một [vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) mà bảng hỏi không giải đáp được. Nếu hai người cùng được chăm sóc, việc tham gia thêm một sinh hoạt tôn giáo tự nguyện có giúp họ khá lên so với trước hay không? Để đánh giá, cần biết tình trạng ban đầu, những hỗ trợ khác họ nhận được và diễn biến trong thời gian theo dõi.\r\n"
+          ]
+        ],
+        [
+          270,
+          1,
+          [
+            "Việc liên tục phải lên tiếng, theo dõi tin tức và đối mặt với công kích có thể khiến một người kiệt sức. Người khác lại tìm thấy bạn bè và việc làm có ý nghĩa qua chính hoạt động cộng đồng ấy. Muốn đánh giá ảnh hưởng đến [sức khỏe tinh thần](https://nhavan.vn/bai-viet/van-dong-tinh-than), cần nghe cả hai nhóm, kể cả những người đã rời đi.\r\n"
+          ]
+        ],
+        [
+          274,
+          1,
+          [
+            "Một người có thể dựa vào lời cầu nguyện, vào bạn bè cùng làm việc, hoặc vào cả hai. Việc họ không tin có một đấng tối cao chưa cho ta biết họ có ai để chia sẻ gánh nặng hay không.\r\n"
+          ]
+        ],
+        [
+          292,
+          1,
+          [
+            "So sánh sinh hoạt chính trị với sinh hoạt tôn giáo gợi ra câu hỏi về nhu cầu thuộc về một cộng đồng. Nhưng những ví dụ về tranh luận ở Mỹ không phải là dữ liệu của khảo sát tại Brazil. Không thể ghép hai nhóm người ấy thành một câu chuyện nhân quả về trầm cảm.\r\n"
+          ]
+        ],
+        [
+          296,
+          1,
+          [
+            "Khi một người nói việc trở lại giáo đường giúp họ có lý do để thức dậy mỗi sáng, ta có thể hỏi điều gì đang chờ họ ở đó. Có thể họ muốn dự lễ. Cũng có thể họ đã nhận lời đón một người bạn già và biết người ấy sẽ đứng chờ mình ở cửa.\r\n"
+          ]
+        ],
+        [
+          298,
+          1,
+          [
+            "Nếu một hôm họ không đến được, điều cần hỏi trước tiên có lẽ là họ đang thế nào. Một lần vắng mặt không đo được lòng thành, cũng như việc vẫn đều đặn đi lễ không bảo đảm rằng một người không còn cần được chăm sóc.\r\n"
+          ]
+        ],
+        [
+          300,
+          1,
+          [
+            "Với người đang dùng [thuốc chống trầm cảm](https://nhavan.vn/bai-viet/roi-loan-tram-cam-tai-dien), cảm giác được nâng đỡ trong cộng đồng có thể là một phần của đời sống trong khi điều trị. Nếu muốn thay đổi thuốc hoặc gặp tác dụng không mong muốn, họ nên trao đổi với người kê đơn.\r\n"
+          ]
+        ],
+        [
+          302,
+          1,
+          [
+            "Ở một gia đình khác, người bệnh có thể muốn đi bộ cùng em gái, trở lại lớp vẽ hoặc chỉ cần có người ngồi bên lúc ăn cơm. Những điều ấy cũng đáng được lắng nghe, kể cả khi họ không gọi đó là trải nghiệm tâm linh.\r\n"
+          ]
+        ],
+        [
+          304,
+          1,
+          [
+            "Người đến thăm không nhất thiết phải tìm ra ngay một câu trả lời cho câu hỏi về ý nghĩa cuộc đời. Biết lúc nào nên lắng nghe và lúc nào cần cùng người bệnh tìm sự trợ giúp chuyên môn đã là một cách chăm sóc.\r\n"
+          ]
+        ],
+        [
+          306,
+          1,
+          [
+            "Nếu người ấy muốn nói về [linh hồn](https://nhavan.vn/bai-viet/nhat-ky-linh-hon), ta có thể ngồi lại nghe họ kể. Nếu họ chỉ muốn nhờ sáng mai ghé đón đi khám, điều có ý nghĩa nhất lúc này có lẽ là nhớ đúng giờ hẹn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "cam-nang-seo.md": {
+      "before": "bcbfbe5026cd1f9308cf8235af8f6c52f21a02567c4094b1922b1edc7daa9d68",
+      "state": "qa-required",
+      "summary": "Thẩm định | Cẩm nang SEO cho người viết và biên tập",
+      "body_review": {
+        "before": 15250,
+        "after": 15238,
+        "exception": null
+      },
+      "reason": "Phân biệt nhu cầu người đọc với lượng tìm kiếm, mô tả với đoạn trích. Không đổi cả bài chỉ vì truy vấn lệch. Phân biệt nhu cầu người đọc với lượng tìm kiếm, mô tả với đoạn trích. Không đổi cả bài chỉ vì truy vấn lệch. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 465",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/cam-nang-seo.md",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "https://developers.google.com/search/docs/appearance/title-link",
+        "https://developers.google.com/search/docs/appearance/snippet",
+        "https://support.google.com/webmasters/answer/7576553?hl=vi",
+        "https://support.google.com/google-ads/answer/7337243?hl=vi"
+      ],
+      "after": "6e64732dfc7c0a4743cf326c30f0b12bc8a4cdcced21a95d77527cd9a19315fc",
+      "delta": [
+        [
+          146,
+          1,
+          [
+            "Một bài hướng dẫn đọc thơ có thể nhận nhiều lượt hiển thị từ người muốn tìm toàn văn một bài thơ để học thuộc. Nếu họ lướt qua kết quả, chưa chắc phần hướng dẫn viết dở. Hãy đặt truy vấn cạnh tiêu đề, đoạn trích và nội dung thật của trang. Có khi chỉ cần nói rõ bài hướng dẫn phân tích khổ thơ nào, thay vì sửa cả bài để đón một nhóm độc giả đang cần văn bản khác.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "cuu-tro-bao-lu.md": {
+      "before": "62cddb4e145aec994c70d7c8e77ffc44ef574e144b81c6b510aa6ef165faba9f",
+      "state": "qa-required",
+      "summary": "Thẩm định | Cứu trợ sau lũ cần gửi gì để tránh lãng phí?",
+      "body_review": {
+        "before": 18721,
+        "after": 18759,
+        "exception": null
+      },
+      "reason": "Tách hàng đã tới bến với đã phát, giữ hướng dẫn an toàn, tránh công khai dữ liệu người nhận. Không nhập hai bài toán khác mẫu. Tách hàng đã tới bến với đã phát, giữ hướng dẫn an toàn, tránh công khai dữ liệu người nhận. Không nhập hai bài toán khác mẫu. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 476",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/cuu-tro-bao-lu.md",
+        "https://baochinhphu.vn/tu-nam-phi-thu-tuong-chu-tri-cuoc-hop-truc-tuyen-ve-ung-pho-mua-lu-102251122212409072.htm",
+        "https://baochinhphu.vn/tu-ngay-25-11-mua-lon-o-trung-bo-co-xu-huong-giam-102251124080818472.htm",
+        "https://www.who.int/health-topics/floods",
+        "https://www.ready.gov/floods"
+      ],
+      "after": "62010e87ad3ef1416facc7f6a878113475ffb196c1a464f1f9dcb72c6ff1a58f",
+      "delta": [
+        [
+          607,
+          1,
+          [
+            "Các hộ nghèo, hộ có người già neo đơn, trẻ em mồ côi được ưu tiên hỗ trợ trước. Khi công khai báo cáo hằng tuần, nên tách số hàng đã giao ở bến khỏi số đã đến tay người nhận. Chẳng hạn, đoàn giao 40 bộ vệ sinh, thuyền mới chở được 25 bộ vào xóm thì 15 bộ còn ở bến phải có người nhận bàn giao. Người đóng góp có thể kiểm tra hàng đã dùng đúng [mục đích](https://nhavan.vn/bai-viet/muc-dich-giang-sinh) qua số liệu từng điểm, còn danh sách và thông tin liên lạc của các gia đình chỉ nên giao cho người cần dùng để đối chiếu.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "danh-tinh-ky-thuat.md": {
+      "before": "b7c0e1bf398d4cc46328f9059c0baa9d9f272e5ae3f1a84ffdcc79e043efc727",
+      "state": "qa-required",
+      "summary": "Thẩm định | Danh tính kỹ thuật số trong kỷ nguyên Web3",
+      "body_review": {
+        "before": 10859,
+        "after": 10874,
+        "exception": null
+      },
+      "reason": "Kiểm chủ thể cấp, tình trạng hiệu lực và phạm vi chia sẻ. Không đồng nhất quyền giữ điện thoại với danh tính pháp lý. Kiểm chủ thể cấp, tình trạng hiệu lực và phạm vi chia sẻ. Không đồng nhất quyền giữ điện thoại với danh tính pháp lý. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 485",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/danh-tinh-ky-thuat.md",
+        "https://www.w3.org/TR/did-core/",
+        "https://www.w3.org/TR/vc-data-model-2.0/"
+      ],
+      "after": "c15deb64269811c4b731701b1fc7b8d16b2918c8869981fbb56d06230fb5a145",
+      "delta": [
+        [
+          273,
+          1,
+          [
+            "Trở lại với tấm bằng, nơi tuyển dụng cần biết trường nào đã cấp bằng và văn bằng còn hiệu lực hay không. Người nộp hồ sơ lại cần biết đơn vị ấy sẽ giữ những dữ liệu nào sau khi kiểm tra. Nếu chiếc điện thoại bị mất, họ còn phải biết cách lấy lại quyền truy cập. Đó là những việc cần thử trên từng hệ thống trước khi gọi nó là tự chủ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "di-san-trung-hoa.md": {
+      "before": "a2ccc3095a840f3ac563491dd36ea368d8239cb2d3ed486150fdcac6c198f9a1",
+      "state": "qa-required",
+      "summary": "Thẩm định | Di sản Trung Hoa đã đổi thay ra sao ở Đông Á?",
+      "body_review": {
+        "before": 7949,
+        "after": 7954,
+        "exception": null
+      },
+      "reason": "Không xếp hạng quốc gia từ một di tích. Đặt Nara, Văn Miếu, Joseon và các lần tu sửa vào niên đại riêng. Không xếp hạng quốc gia từ một di tích. Đặt Nara, Văn Miếu, Joseon và các lần tu sửa vào niên đại riêng. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 490",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/di-san-trung-hoa.md",
+        "https://www.japan-guide.com/e/e4111.html",
+        "https://en.wikipedia.org/wiki/Heij%C5%8D-ky%C5%8D",
+        "https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi",
+        "https://plato.stanford.edu/entries/korean-confucianism/",
+        "https://en.wikipedia.org/wiki/Forbidden_City"
+      ],
+      "after": "bc7bf606aecf366bcd70373fbe6c501195e81aeed54a460ebb0dfcb9ae3380bd",
+      "delta": [
+        [
+          37,
+          1,
+          [
+            "Nhìn mặt bằng kinh đô Nara, ta có thể nhận ra dấu vết của cách tổ chức đô thị mà các sứ đoàn Nhật Bản từng có dịp quan sát ở Trung Hoa. Nhưng lấy một công trình còn lại để xếp hạng cả một quốc gia về khả năng bảo tồn thì khó. Những gì được tiếp nhận từ [thời kỳ hoàng kim](https://nhavan.vn/bai-viet/hoi-giao-suy-tan) của nhà Đường còn phải thích ứng với địa hình, nghi lễ và nhu cầu của triều đình Nhật Bản.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "giam-rac-thai-nhua.md": {
+      "before": "64cd567ee7af7d209413bd9f8f77ec28c5403943e78ec822a4033bbf4a45ddd0",
+      "state": "qa-required",
+      "summary": "Thẩm định | Giảm rác thải nhựa từ đâu cho hiệu quả?",
+      "body_review": {
+        "before": 4881,
+        "after": 4799,
+        "exception": null
+      },
+      "reason": "Gỡ ký hiệu rời, giữ quan sát điền dã. Phân biệt khối lượng và số vật, vị trí lấy mẫu với toàn biển, tỷ lệ thu hồi chung với nhựa. Gỡ ký hiệu rời, giữ quan sát điền dã. Phân biệt khối lượng và số vật, vị trí lấy mẫu với toàn biển, tỷ lệ thu hồi chung với nhựa. Gỡ số chú thích không đích và ghi lại ngữ cảnh. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 499, 501, 502, 503",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/giam-rac-thai-nhua.md",
+        "https://www.condorferries.co.uk/plastic-in-the-ocean-statistics",
+        "https://en.wikipedia.org/wiki/Michael_Phelan_(billiards)",
+        "https://en.wikipedia.org/wiki/John_Wesley_Hyatt",
+        "https://www.sciencehistory.org/education/classroom-activities/role-playing-games/case-of-plastics/history-and-future-of-plastics/",
+        "https://www.nature.com/articles/s41598-018-22939-w",
+        "https://doi.org/10.1073/pnas.1619818114",
+        "https://ourworldindata.org/plastic-pollution"
+      ],
+      "after": "e18a34d22434bead09e9333d1ac9ba7b644c5dff7361f0adbf0087ad6b15c226",
+      "delta": [
+        [
+          33,
+          1,
+          [
+            "Năm 1863, Michael Phelan (1819 – 1871), một tay cơ và nhà sản xuất dụng cụ billiard ở Mỹ, treo giải 10.000 USD cho người tìm được vật liệu thay ngà voi để làm bi. Trong số những người thử sức với bài toán ấy có John Wesley Hyatt (1837 – 1920).\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "Từ những lần thử nghiệm với cellulose, Hyatt phát triển một loại vật liệu có thể tạo hình, về sau được bán dưới tên celluloid. Đây là một trong những loại nhựa bán tổng hợp được sản xuất thương mại từ khá sớm.\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Làm bi billiard thì celluloid chưa hẳn đã vừa ý người chơi. Nhưng làm lược, hộp nhỏ hay đồ trang sức, nó có thể thay ngà voi và mai rùa. Điều mình thấy thú vị là có khi người ta đi tìm vật liệu cho một món đồ, rồi lại dùng nó nhiều hơn ở những món khác.\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "Một chiếc lược bằng celluloid có thể làm giống màu, giống vân của mai rùa mà không phải lấy mai rùa để đáp ứng [nhu cầu](https://nhavan.vn/bai-viet/nhu-cau-doc-dao) ấy. Dĩ nhiên, để làm ra chiếc lược mới, người ta vẫn cần nguyên liệu. Ngay chữ cellulose đã nhắc mình nhớ đến nguồn gốc thực vật của nó.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "Năm 1955, tạp chí _Life_ đăng bức ảnh một gia đình tung những món đồ dùng một lần lên không trung. Điều bài báo muốn người đọc hình dung là chừng ấy đồ đạc sẽ ngốn tới 40 giờ cọ rửa. Còn gia đình trong ảnh thì chẳng phải rửa gì cả, vì dùng xong cứ việc vứt đi.\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "Bởi vậy, nói đến [mục đích](https://nhavan.vn/bai-viet/muc-dich-giang-sinh) ban đầu của một món đồ, mình còn muốn biết nó đã thay cho thứ gì. Chiếc túi nhựa có quai do Sten Gustaf Thulin (1914 – 2006) thiết kế có thể xách về nhà rồi đem đi chợ lần nữa. Nhưng nếu mỗi lần mua một món mình lại nhận thêm một túi, cái tiện của chiếc quai vẫn còn mà lợi thế dùng đi dùng lại thì mình bỏ mất.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Các tỷ lệ so sánh nhựa với sinh vật phù du trong những chuyến lấy mẫu khác nhau cũng cần được đọc cùng thông tin về địa điểm, thời gian và loại lưới.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Chẳng hạn, lưới kéo trên mặt biển chỉ thu được những gì gặp nó ở lớp nước ấy và đủ lớn để mắc lại. Không thể lấy tỷ lệ trong một mẻ lưới để nói về mọi độ sâu, càng không thể dùng nó thay cho cả Thái Bình Dương.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Nhìn lại biểu đồ sản lượng nhựa toàn cầu trong bài _Plastic Pollution_ trên Our World in Data, mình để ý tới một vết lõm nhỏ vào quãng năm 2008 – 2009, trùng với thời kỳ [khủng hoảng](https://nhavan.vn/bai-viet/khoi-phuc-duc-hanh) kinh tế. Sau đó, sản lượng lại tăng. Điều biểu đồ cho mình biết là mỗi năm người ta làm ra bao nhiêu nhựa. Muốn biết bao nhiêu trong số đó trôi ra biển, mình còn phải lần theo đường đi của từng món đồ sau khi dùng.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Bản tổng hợp của Condor Ferries mà mình tham khảo khi viết bài có đưa ra một số ước tính. Có số nói về lượng nhựa được dùng, có số nói về rác tìm thấy trên bờ biển. Chúng khác nhau cả về phạm vi lẫn đơn vị tính, nên mình ghi riêng từng con số ở đây:\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "– Khoảng 1 triệu con chim biển và 100 nghìn động vật biển khác chết mỗi năm theo ước tính được dẫn.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "– Ở Anh, mỗi năm có hơn 2 triệu tấn bao bì nhựa được sử dụng. Bản tổng hợp còn dẫn hai ước tính về lượng nhựa của Anh và Mỹ, lần lượt là 1,7 triệu và 38 triệu tấn mỗi năm. Mình chưa có đủ thông tin để so hai số này với riêng lượng bao bì.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "– 381 triệu tấn rác nhựa mỗi năm theo bản tổng hợp. Mốc tăng gấp đôi vào năm 2034 là dự báo ở thời điểm đó.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "– Ước tính từ 437 triệu đến 8,3 tỷ ống hút nhựa trên các bãi biển thế giới.\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Theo số liệu được Tạp chí Môi trường dẫn năm 2019, lượng nhựa tiêu thụ bình quân ở [Việt Nam](https://nhavan.vn/bai-viet/di-san-trung-hoa) là 41 ký mỗi người một năm, so với 3,8 ký năm 1999. Còn con số khoảng 1,2 ký mỗi người mỗi ngày mà mình đọc được trong một báo cáo không chính thức là lượng rác các loại. Nhựa mua về có thứ dùng nhiều năm, không phải mua bao nhiêu thì hôm ấy thải ra bấy nhiêu.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Những con số mình ghi lại khi tìm hiểu chuyện thu gom rác ở các thành phố cũng khác nhau. Hà Nội mỗi ngày có khoảng 7.000 tấn rác, trong đó Nam Sơn và Xuân Sơn tiếp nhận khoảng 6.500 tấn. Đà Nẵng có khoảng 1.100 tấn, tỷ lệ thu gom ước tính ở thành thị là 95%, ở nông thôn là 72%. Còn tại Thành phố Hồ Chí Minh, lượng rác mỗi ngày khoảng 10.000 tấn, các bãi rác và khu xử lý tiếp nhận khoảng 9.000 tấn. Đây là số liệu ở thời điểm mình tìm hiểu, không phải thống kê hiện nay.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Chiếc túi chôn dưới đất ít gặp nắng hơn chiếc túi mắc trên hàng rào. Cả hai có thể giòn đi, rách ra, nhưng đến lúc mình không còn nhìn thấy hình dáng chiếc túi thì những mảnh nhựa nhỏ vẫn có thể còn đó. Trong [lịch sử](https://nhavan.vn/bai-viet/dau-vi-tinh-yeu) sử dụng nhựa, mình đã quen với rất nhiều loại vật liệu khác nhau. Khó mà lấy một con số về thời gian phân hủy dùng chung cho tất cả.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Chôn lấp giúp gom rác về một nơi để quản lý. Đổi lại, nơi ấy phải có người theo dõi cả sau ngày chiếc xe rác cuối cùng rời bãi.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Lấy chuyện nước rỉ rác làm ví dụ. Khi nước mưa ngấm qua các lớp rác, nó có thể mang theo nhiều chất hòa tan. Nếu lớp lót đáy bị hỏng hoặc hệ thống thu nước rỉ không hoạt động tốt, mình sẽ muốn biết nước chảy về đâu và kết quả đo ở những giếng quanh bãi thay đổi thế nào.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Đốt rác ngoài trời và xử lý rác trong lò có kiểm soát khí thải là hai chuyện khác nhau. Ngay cả khi lò đốt làm giảm lượng rác phải chôn, mình vẫn muốn biết khí thoát ra được xử lý thế nào và tro còn lại được đưa đi đâu. Muốn so với chôn lấp cũng phải tính đến những phần việc ấy.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Vừa trả lời, cô vừa bán hàng, và cũng không quên thực hành điều cô vừa nói cho mình xem – quàng thêm một cái túi nilon vào bịch đựng đồ của chú khách mới tới. Mình nhìn vào chỗ cô vừa rút túi, ở trong ấy cơ man là túi với đủ màu sắc và kích cỡ. Với cô, mình nhìn thấy rõ ràng túi nilon là một người bạn đồng hành đắc lực, giúp ích rất nhiều trong việc bán hàng thuận lợi.\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Khi rác theo sông ra biển, một phần chìm xuống, một phần dạt vào bờ. Dòng hải lưu còn gom rác nổi vào những vùng biển rộng. Mình hay nghe gọi đó là đảo rác, dễ hình dung thành một hòn đảo có thể đặt chân lên. Thực ra giữa những tấm lưới, những chai lọ trôi nổi còn có vô số mảnh nhỏ nằm rải trong nước.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Ở Henderson, một hòn đảo xa khu dân cư giữa Nam Thái Bình Dương, Jennifer Lavers và Alexander Bond khảo sát lượng rác dạt vào bờ. Nghiên cứu công bố năm 2017 ghi nhận cả những mảnh rác vùi trong cát. Đọc được tên nơi sản xuất trên một món đồ chưa chắc đã biết người ta vứt nó ở đâu. Điều mình cứ nghĩ tới là quãng đường món đồ ấy còn đi sau khi người dùng đã quên nó. Trên bờ, có những [sinh vật sống](https://nhavan.vn/bai-viet/quan-the-sinh-vat) phải tìm chỗ làm tổ giữa chính những mảnh nhựa trôi dạt ấy.\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "Có loại nhựa không còn dùng lại được vào việc cũ nhưng vẫn có thể gia công thành vật liệu khác. Còn thứ nào thu hồi được ở bãi lại tùy người mua phế liệu có nhận hay không. Theo lời anh nhân viên ở bãi rác, lượng thu hồi mỗi ngày chỉ vào khoảng 2 – 3% tổng lượng rác đổ vào bãi.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Thử lấy tròn 1.000 tấn rác sinh hoạt. Nếu nhựa chiếm 12% thì có 120 tấn nhựa. Giả sử 95% lượng nhựa ấy cũng được thu gom, ta có 114 tấn. Nhưng 2 – 3% anh vừa nói là tính trên cả bãi, gồm giấy, kim loại và nhiều thứ khác. Muốn biết trong 114 tấn ấy có bao nhiêu nhựa được lấy ra, mình còn thiếu một con số: Riêng phần nhựa anh em ở bãi bán được mỗi ngày là bao nhiêu?\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Với giấy, có những chuyện mình không nhìn thấy khi cầm chiếc túi ở quầy hàng. Nhà máy dùng bao nhiêu nước để làm bột giấy, tẩy trắng bằng cách nào, nước thải được xử lý ra sao? Còn về đến nhà, nếu đáy túi thấm nước rồi bục ngay chuyến đi chợ đầu tiên thì lần tới mình lại phải lấy một chiếc khác.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Thành ra, thay vì chỉ hỏi túi giấy hay túi nhựa tốt hơn, mình còn muốn biết chiếc túi đang có ở nhà dùng thêm được mấy lần. Đến khi rách, mình có thể sửa nó không, hay ở gần nhà có ai nhận thu mua loại vật liệu ấy?\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "Tiếp nữa là phân loại rác tại nguồn, nghe có vẻ cần phải thực hành rất vĩ mô, nhưng ở cấp độ vi mô bạn cũng có thể làm được rồi. Sàng, lựa và phân loại rác chúng ta thải ra mỗi ngày, với đồ có thể tái chế được – chai nước ngọt, lon bia, giấy tờ… – thì tự tái sử dụng hoặc đem bán đồng nát – nếu đủ nhiều; với rác hữu cơ – thức ăn, cỏ cây hoa lá… – thì tùy tình hình không gian sống mà có thể làm phân hữu cơ, cho người chăn gia súc… – với hộ gia đình.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Có điều, nhà mình phân loại được đến đâu còn tùy chỗ ở và cách thu gom. Nếu sáng nào xe cũng đến lấy chung một lượt, mấy túi rác tối qua mình ngồi tách riêng lại nằm cạnh nhau trong cùng một thùng xe.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Mình từng ghi lại một ước tính: Trong 100 ký rác thu gom có khoảng 60 ký rác hữu cơ, 22 ký có thể tái chế và 8 ký được xếp vào nhóm vô cơ. Cộng lại vẫn thiếu 10 ký. Ngay cả khi tạm coi ba nhóm không trùng nhau và tách được hết hai nhóm đầu, mình mới lấy ra được 82 ký. Tách được rồi, còn phải có nơi nhận ủ, nơi thu mua và xe chở riêng thì mới bớt được chừng ấy rác đem chôn.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Năm 2019, mình có ghi lại chuyện phân loại rác tại nguồn ở Đà Nẵng và Thành phố Hồ Chí Minh. Từ quy định đến quầy hàng còn một câu hỏi rất cụ thể: Cuối buổi, người bán đem từng loại rác ra đâu và xe nào sẽ đến lấy?\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Còn cô tiểu thương mình gặp ở chợ, có lẽ cô chẳng cần đợi một chuyến xe mới để thử hỏi khách có cần thêm túi không. Chú khách vừa ghé hàng cô có thể đã có sẵn một chiếc túi đủ rộng. Hỏi một câu trước khi rút túi, có khi cô đỡ tốn tiền mà chú cũng bớt được một thứ phải đem đi bỏ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "kim-ham-khoa-hoc.md": {
+      "before": "d5dc6e482d60820271162e7d6d9db308f1cd383b25456142d7abdc803a735fa0",
+      "state": "qa-required",
+      "summary": "Thẩm định | Tâm học Vương Dương Minh có cản khoa học?",
+      "body_review": {
+        "before": 6906,
+        "after": 6664,
+        "exception": null
+      },
+      "reason": "Gỡ ký hiệu rời, phân biệt giai thoại cách trúc với phép thử. Đặt cách đọc Needham cạnh tuyển dụng, nghề thủ công và thể chế. Gỡ ký hiệu rời, phân biệt giai thoại cách trúc với phép thử. Đặt cách đọc Needham cạnh tuyển dụng, nghề thủ công và thể chế. Gỡ số chú thích không đích và ghi lại ngữ cảnh. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 514, 515, 516, 517, 518",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/kim-ham-khoa-hoc.md",
+        "https://plato.stanford.edu/entries/wang-yangming/",
+        "https://plato.stanford.edu/entries/zhu-xi/",
+        "https://plato.stanford.edu/entries/chinese-phil-science/"
+      ],
+      "after": "96b865f89c1a66cdcf16327d82ffd2822042026e6160f502767baf1b82e5dbfd",
+      "delta": [
+        [
+          48,
+          1,
+          [
+            "Quan điểm này được Lục Cửu Uyên diễn đạt một cách cô đọng và có sức ảnh hưởng lâu dài trong tác phẩm _Tượng Sơn toàn tập,_ khi ông viết rằng vũ trụ chính là tâm ta, tâm ta tức là vũ trụ. Đây là một tuyên bố triết học mang tính cách mạng trong bối cảnh tư tưởng Trung Hoa thời bấy giờ, bởi nó đảo ngược hoàn toàn hướng tiếp cận nhận thức luận so với phái Lý học: Thay vì hướng ra bên ngoài để tìm hiểu và tích lũy tri thức về thế giới khách quan, con người chỉ cần quay vào bên trong, [thấu hiểu](https://nhavan.vn/bai-viet/chua-hieu-dan-ong) chính tâm của mình, thì tự nhiên sẽ nắm bắt được toàn bộ Lý của vũ trụ, bởi lẽ theo quan điểm này, không hề có sự tách biệt giữa tâm chủ quan và vũ trụ khách quan.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Nếu xem lần ngồi nhìn trúc ấy như một thí nghiệm thực vật học, ta sẽ khó hiểu vì sao Vương Dương Minh lại thất vọng đến thế. Điều ông muốn tìm là con đường thành người hiền. Một lần [thất bại](https://nhavan.vn/bai-viet/to-mo-xuat-chung) có thể khiến ông xét lại cách mình đọc sách, nhưng không đủ bác bỏ mọi cách tìm hiểu sự vật của Chu Hy.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Trong _Science and Civilisation in China,_ Joseph Needham phê phán mặt bất lợi mà ông nhận thấy ở lối [tư duy](https://nhavan.vn/bai-viet/con-duong-cua-tra) đặt trọng tâm vào việc xét lòng mình khi người học muốn tìm hiểu tự nhiên. Đó là nhận định của Needham về một khuynh hướng triết học, chưa phải kết luận rút ra từ việc so sánh hoạt động khoa học ở từng nước.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Ở đây có hai việc cần tìm hiểu riêng. Một là người học được khuyên nên tìm hiểu sự vật như thế nào. Hai là sau khi rời trường, họ có dịp quan sát, thử làm rồi sửa một dụng cụ hay không. Muốn so sánh Việt Nam với Nhật Bản, ngoài sách họ cùng đọc, còn phải xét đề thi, cách tuyển người và công việc triều đình giao cho người đỗ đạt.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Trên thực tế, Nho học tại Việt Nam từng bị quy kết là nguyên nhân kìm hãm sự phát triển của khoa học kỹ thuật, một cáo buộc đã được chính học giả Việt Nam Trần Trọng Kim, sống trong khoảng những năm 1883 đến 1953, phân tích một cách sắc bén trong các trước tác của mình. Trần Trọng Kim viết rằng vào thời bấy giờ, Nho học rất thịnh, nhưng chỉ thịnh về đường từ chương, khi học giả đều đua nhau rong ruổi ở chỗ hư văn, chải chuốt lời nói cho đẹp đẽ để cầu lấy [danh lợi](https://nhavan.vn/bai-viet/di-chua-danh-loi), chứ không có mấy người thực tiễn những việc đạo đức, cho nên mới thành ra tình trạng văn thịnh thực suy, tức là hình thức bên ngoài của việc học tập văn chương thì rất phát triển và rực rỡ, nhưng nội dung thực chất và giá trị thực tiễn lại suy yếu nghiêm trọng.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Để có được những thành tựu công nghệ như vậy, đã có nhiều học giả, trí thức và đại thần thuộc giới tinh hoa của Việt Nam tham gia sâu sắc vào quá trình cải tiến, phát minh và truyền bá các công nghệ này. Sự tham gia [tích cực](https://nhavan.vn/bai-viet/vuot-qua-kho-khan) của giới trí thức Nho học vào các hoạt động sáng tạo kỹ thuật như vậy càng củng cố thêm luận điểm rằng bản thân nền tảng tư tưởng Nho học tại Việt Nam không hề có tính chất cản trở một cách hệ thống đối với việc phát triển khoa học kỹ thuật, mà ngược lại, trong nhiều giai đoạn lịch sử, chính đội ngũ trí thức được đào tạo theo truyền thống Nho học lại là những người tiên phong trong việc tiếp thu, cải tiến và sáng tạo công nghệ mới.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "So sánh những tuyến biển ấy giúp ta thấy mỗi nơi có những thuận lợi và trở ngại khác nhau. Tuy vậy, cùng một đường biển có thể được dùng để buôn bán, để tuần phòng hoặc để đưa quân đi xa. Muốn giải thích một triều đình chọn việc nào, cần xem cả những khoản họ chịu chi và những việc họ cho phép thương nhân làm.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Một chi tiết đáng chú ý trong ghi chép về việc đóng thuyền năm 1838 được dẫn từ _Đại Nam thực lục_ là chuyện cấp ván làm sống thuyền. Cái khó ở đây nằm ở mấy chữ liền khúc. Có đủ gỗ tính theo khối lượng chưa hẳn đã tìm được một tấm ván dài 4 – 5 trượng mà không phải ghép.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Nếu thiếu ván dài, người thợ có thể thay đổi cách ghép hay phải đợi gỗ được cấp theo quy cách cũ? Phải biết thêm cách xưởng thuyền giải quyết việc ấy mới đánh giá được ảnh hưởng của nguồn gỗ đối với kỹ thuật đóng tàu. Chuyện cấp ván cho thấy một khó khăn cụ thể, chưa cho ta biết cả ngành đã đi đến giới hạn nào.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Đặt trường thi bên cạnh xưởng đóng thuyền, ta thấy mỗi nơi đòi hỏi một cách chứng tỏ năng lực. Bài văn cho quan chấm thi biết người học đọc kinh sách ra sao. Còn người coi xưởng phải biết chiếc thuyền ghép theo cách mới có chịu nổi một chuyến đi biển không. Điều đáng tìm hiểu là bằng con đường nào kinh nghiệm của người thợ có thể đến được với người ra quyết định.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Đặt cách đọc Chu Hy bên cạnh cách đọc Vương Dương Minh của Needham, ta thấy ngay trong Nho học đã có bất đồng về con đường đi đến hiểu biết. Cũng cần phân biệt câu hỏi một lối học có điểm nào gần với [phương pháp luận khoa học](https://nhavan.vn/bai-viet/nhan-thuc-khoa-hoc) và câu hỏi vì sao khoa học hiện đại phát triển theo một quỹ đạo nhất định ở châu Âu. Việc một triều đình chuộng một lối học chưa cho biết người đóng thuyền đã học nghề ở đâu, thử vật liệu ra sao hay có được phép làm khác quy cách cũ không.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Vì thế, khi bàn về ảnh hưởng của Nho học ở Việt Nam, tôi muốn giữ lại cả hai câu hỏi. Việc học kinh điển dành chỗ nào cho sự tìm tòi? Và trong từng thời kỳ, một người giỏi tính toán hay chế tạo có cơ hội nào để theo đuổi sở trường, truyền nghề và sửa điều người trước làm chưa được? Trả lời câu thứ hai có khi phải tìm đến sổ sách của một công xưởng, bên cạnh những văn bản bàn về đạo học.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "nha-hat-descartes.md": {
+      "before": "0b7e8cc7d68b69412156979050459258511d79233093b44135d800c16e938f44",
+      "state": "qa-required",
+      "summary": "Thẩm định | Nhà hát Descartes và người xem trong đầu",
+      "body_review": {
+        "before": 21349,
+        "after": 21332,
+        "exception": null
+      },
+      "reason": "Tách khả năng đáp ứng vận động với ý thức. Hội chứng khóa trong không cùng loại với rối loạn ý thức. Tách khả năng đáp ứng vận động với ý thức. Hội chứng khóa trong không cùng loại với rối loạn ý thức. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 529",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/nha-hat-descartes.md",
+        "https://doi.org/10.1126/science.1130197",
+        "https://plato.stanford.edu/entries/consciousness/",
+        "https://plato.stanford.edu/entries/dualism/",
+        "https://plato.stanford.edu/entries/freewill/"
+      ],
+      "after": "68f60ead78bca63ea3d11a124d9ac61f2053321ef494570eab0f6f7d651b6270",
+      "delta": [
+        [
+          219,
+          1,
+          [
+            "Sau chấn thương não, một người có thể mở mắt, có chu kỳ thức ngủ nhưng chưa cho thấy đáp ứng có chủ đích khi thăm khám. Khi đánh giá các [rối loạn ý thức](https://nhavan.vn/bai-viet/sang-khong-do-ruou-khac), bác sĩ phải tính đến cả khả năng nghe, hiểu yêu cầu và vận động để đáp lại. Hội chứng khóa trong là một trường hợp cần phân biệt: Người bệnh có thể vẫn tỉnh táo nhưng liệt nặng, đôi khi chỉ còn giao tiếp được bằng cử động mắt.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Trong nghiên cứu của Adrian Owen và cộng sự, một người bệnh được yêu cầu hình dung mình chơi quần vợt hoặc đi qua các phòng trong nhà. Những kiểu hoạt động não khác nhau theo yêu cầu gợi ý người ấy đã hiểu và làm theo lời hướng dẫn. Nếu một người khác không cho thấy tín hiệu tương tự, riêng kết quả âm tính ấy chưa đủ để kết luận họ không có trải nghiệm nào.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "thoi-gian-triet-hoc.md": {
+      "before": "af1cd4406ede44a5b267bba8f65c6528fd5528bb4ca6185e656d48983c9cdbe1",
+      "state": "qa-required",
+      "summary": "Thẩm định | Triết học phương Tây dạy gì về thời gian?",
+      "body_review": {
+        "before": 6583,
+        "after": 6552,
+        "exception": null
+      },
+      "reason": "Không gộp các cộng đồng bản địa; ngày giỗ lặp và thứ tự các biến cố cùng đúng theo hai câu hỏi khác nhau. Không gộp các cộng đồng bản địa; ngày giỗ lặp và thứ tự các biến cố cùng đúng theo hai câu hỏi khác nhau. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 544",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/thoi-gian-triet-hoc.md",
+        "https://www.theguardian.com/news/2018/sep/25/about-time-why-western-philosophy-can-only-teach-us-so-much",
+        "https://julianbaggini.com/how-the-world-thinks/",
+        "https://plato.stanford.edu/entries/time/"
+      ],
+      "after": "00a7b4e19a979183552cdb372de5dc79ec4c88c0004e1763cd66adecf1baaced",
+      "delta": [
+        [
+          195,
+          1,
+          [
+            "Khi đặt cách kể về thời gian của người Māori ở New Zealand bên cạnh một câu chuyện của một cộng đồng bản địa Úc, cần giữ lại cả tên nơi chốn và quan hệ giữa những người đang kể. Nếu chỉ ghi rằng cả hai cùng hình dung thời gian theo vòng tròn, ta không còn thấy ai đang nhắc đến tổ tiên nào và vì sao câu chuyện lại được kể ở chính nơi ấy.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "toi-uu-aio.md": {
+      "before": "26ed552568c56121ecaf2f4e22d27e8de77f11172e9fcd3b9a9144f07afbad64",
+      "state": "qa-required",
+      "summary": "Thẩm định | Cách tối ưu nội dung cho Google AI Overviews",
+      "body_review": {
+        "before": 10258,
+        "after": 10222,
+        "exception": null
+      },
+      "reason": "Giữ thông tin kiểm chứng bản dịch, không hứa thuật toán trích dẫn. Thiếu báo cáo khác giá trị bằng 0. Giữ thông tin kiểm chứng bản dịch, không hứa thuật toán trích dẫn. Thiếu báo cáo khác giá trị bằng 0. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 550",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/toi-uu-aio.md",
+        "https://developers.google.com/search/docs/appearance/ai-features",
+        "https://support.google.com/webmasters/answer/16984139",
+        "https://support.google.com/webmasters/answer/16908024"
+      ],
+      "after": "a0495bde324fb106d2f978e41a66f8b8b9b4881a95ce52d248eb3fe3db2bfa99",
+      "delta": [
+        [
+          190,
+          1,
+          [
+            "Giả sử bài viết đối chiếu hai bản dịch một truyện ngắn. Người đọc cần biết dịch giả, năm in và vị trí đoạn trích để mở sách ra kiểm tra. Nếu chỉ có một bản trong tay, hãy nói rõ nhận xét nào mới dựa trên bản ấy. Trang tải nhanh giúp độc giả đến được đoạn văn, còn việc một hệ thống tìm kiếm có chọn trích đoạn đó cho một truy vấn cụ thể hay không thì phải quan sát riêng.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "toi-uu-seo.md": {
+      "before": "6368b5ac7849150993b9422fca8cb5b4d005ba58f5f400239d75f4efcb3bdcfb",
+      "state": "qa-required",
+      "summary": "Thẩm định | Cẩm nang SEO cho website trên Google",
+      "body_review": {
+        "before": 11075,
+        "after": 11093,
+        "exception": null
+      },
+      "reason": "Tách kiểm tra trực tiếp với chỉ mục, canonical và ý định. Không hứa hiển thị nguyên văn hoặc gộp vì chung từ khóa. Tách kiểm tra trực tiếp với chỉ mục, canonical và ý định. Không hứa hiển thị nguyên văn hoặc gộp vì chung từ khóa. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 559",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/toi-uu-seo.md",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "https://developers.google.com/search/docs/crawling-indexing/block-indexing",
+        "https://developers.google.com/search/docs/appearance/title-link",
+        "https://developers.google.com/search/docs/appearance/snippet"
+      ],
+      "after": "2edbd9d847b7096b9f13920cf0eda2854e7c756c6af4fd0b0b0bc2a7af88e060",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Hãy bắt đầu bằng địa chỉ chính xác của bài trong công cụ kiểm tra URL của Google Search Console. Nếu Google chưa biết địa chỉ, hãy xem đã có trang nào liên kết đến bài chưa. Nếu đã thu thập mà chưa lập chỉ mục, hãy đối chiếu ngày thu thập với lần sửa gần nhất. Phép kiểm tra trực tiếp có thể đã truy cập được trang trong khi báo cáo vẫn ghi lỗi cũ. Còn khi bài đã nằm trong chỉ mục, điều cần xem tiếp là người đọc dùng câu hỏi nào để tìm đến nó.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "bat-dinh-luong-tu.md": {
+      "before": "b28321e4e29f78f14c0098f244bd36385fe1b68efd4a1047046d305696659478",
+      "state": "qa-required",
+      "summary": "Thẩm định | Nguồn gốc của sự bất định lượng tử là gì?",
+      "body_review": {
+        "before": 9227,
+        "after": 9262,
+        "exception": null
+      },
+      "reason": "Tách tương quan Bell với bất định của một hệ, lưu ý trục đo, hướng và phân bố của nhiều phép đo. Tách tương quan Bell với bất định của một hệ, lưu ý trục đo, hướng và phân bố của nhiều phép đo. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 576",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/bat-dinh-luong-tu.md",
+        "https://plato.stanford.edu/entries/qt-uncertainty/",
+        "https://www.nobelprize.org/prizes/physics/2022/summary/"
+      ],
+      "after": "5efe078fb2c4400ca3a82d6a97c2750b1616498e27cc099f2b778f0d07cc0f12",
+      "delta": [
+        [
+          138,
+          1,
+          [
+            "Định lý Bell đặt ra giới hạn cho những tương quan mà một lớp mô hình biến ẩn cục bộ có thể tạo ra, với các giả thiết về cách chọn phép đo. Thí nghiệm có thể kiểm tra giới hạn ấy bằng cách so kết quả ở hai phía. Còn khi hỏi một trạng thái có thể cho phân bố vị trí và động lượng cùng hẹp đến mức nào, ta đang hỏi về bất định của hai đại lượng trên chính hệ ấy. Không cần một cặp hạt rối mới đặt được câu hỏi sau.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "cau-hoi-su-song.md": {
+      "before": "e3b62d3ec3125a4262ce929d9115b3c2c8bc7e96900ccd5652b1f2bdceba9f4b",
+      "state": "qa-required",
+      "summary": "Thẩm định | 5 câu hỏi về nguồn gốc sự sống trong vũ trụ",
+      "body_review": {
+        "before": 10211,
+        "after": 10193,
+        "exception": null
+      },
+      "reason": "Giữ ví dụ Bennu đã hứa trong mô tả, tách hợp chất hữu cơ, môi trường có thể sống và bằng chứng sinh vật. Giữ ví dụ Bennu đã hứa trong mô tả, tách hợp chất hữu cơ, môi trường có thể sống và bằng chứng sinh vật. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 596",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/cau-hoi-su-song.md",
+        "https://www.nasa.gov/news-release/nasas-asteroid-bennu-sample-reveals-mix-of-lifes-ingredients/",
+        "https://science.nasa.gov/mission/europa-clipper/",
+        "https://science.nasa.gov/exoplanets/search-for-life/",
+        "https://science.nasa.gov/mission/roman-space-telescope/"
+      ],
+      "after": "7411b0d19e9e8deb9955f08d39941b19e607b714457cfb96838ae00ba8b43cbd",
+      "delta": [
+        [
+          75,
+          1,
+          [
+            "Một ví dụ đến từ Bennu. Trong mẫu vật tàu OSIRIS–REx mang về từ một trong những [tiểu hành tinh](https://nhavan.vn/bai-viet/be-mat-mat-trang) gần Trái Đất, các nhà nghiên cứu đã nhận diện nhiều axit amin và cả năm loại bazơ thường gặp trong ADN và ARN. Tìm thấy những thành phần ấy giúp ta biết thêm về nguồn vật liệu có thể đến một hành tinh từ bên ngoài. Chưa có căn cứ từ đó để nói trên Bennu từng có tế bào sống.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "cum-dan-sup-do.md": {
+      "before": "75f5c459cc694b1c67fac5575e367011e28453d44e74c43142f678cb4d7d72d9",
+      "state": "qa-required",
+      "summary": "Thẩm định | Cụm thiên hà Bullet và dấu vết vật chất tối",
+      "body_review": {
+        "before": 7883,
+        "after": 7920,
+        "exception": null
+      },
+      "reason": "Giữ cách đọc ảnh đa lớp, khối lượng chiếu và vị trí khí; không coi màu bản đồ là ảnh chụp hạt. Giữ cách đọc ảnh đa lớp, khối lượng chiếu và vị trí khí; không coi màu bản đồ là ảnh chụp hạt. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 609",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/cum-dan-sup-do.md",
+        "https://chandra.harvard.edu/photo/2006/1e0657/",
+        "https://arxiv.org/abs/astro-ph/0608407",
+        "https://arxiv.org/abs/astro-ph/0703232",
+        "https://science.nasa.gov/universe/dark-energy-dark-matter/dark-matter/"
+      ],
+      "after": "d1fc8284daba25a376efe862d89b395144de5da00ff1992573d3940aafbd876d",
+      "delta": [
+        [
+          121,
+          1,
+          [
+            "Trong ảnh tổng hợp về Cụm Đạn, có thể đối chiếu hai lớp thông tin mà Douglas Clowe và cộng sự phân tích năm 2006. Trên ảnh, màu xanh lam biểu diễn bản đồ khối lượng suy ra từ cách ánh sáng của các thiên hà phía sau bị bẻ cong. Đó là khối lượng chiếu dọc theo đường nhìn, không phải ảnh chụp từng hạt vật chất tối. Hai vùng có khối lượng tập trung cao nằm gần các nhóm thiên hà đã vượt lên trước, trong khi phần lớn khí nóng phát tia X, tô màu hồng, nằm lại gần giữa vùng va chạm.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "da-vu-tru-ton-tai.md": {
+      "before": "c2ad5c379942a8f9351d372f013511e79d67d7bc145c4e86534ad521b45bfdc3",
+      "state": "qa-required",
+      "summary": "Thẩm định | Vì sao có giả thuyết đa vũ trụ?",
+      "body_review": {
+        "before": 8178,
+        "after": 8184,
+        "exception": null
+      },
+      "reason": "Tách tính tự duy trì tương lai khỏi quá khứ vô tận và khỏi cách giải thích cơ học lượng tử. Tách tính tự duy trì tương lai khỏi quá khứ vô tận và khỏi cách giải thích cơ học lượng tử. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 619",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/da-vu-tru-ton-tai.md",
+        "https://science.nasa.gov/universe/overview/",
+        "https://plato.stanford.edu/entries/cosmology/"
+      ],
+      "after": "04561f4beb0e951b52ecba506aa892a5a18a307b251551dd26f141e0559575df",
+      "delta": [
+        [
+          207,
+          1,
+          [
+            "Trong một số mô hình, có những vùng mà trường đi xuống gần đáy thế năng, lạm phát kết thúc và năng lượng chuyển sang các hạt trong giai đoạn tái nung nóng. Cùng lúc, thể tích những vùng còn lạm phát có thể tiếp tục tăng. Chính cơ chế tự duy trì về [tương lai](https://nhavan.vn/bai-viet/hung-thinh-ao-giac) ấy được gọi là lạm phát vĩnh cửu. Nó không tự trả lời câu hỏi quá trình này có khởi đầu hay không.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "du-hanh-thoi-gian.md": {
+      "before": "a8dd1489ec19701729f907e6a2e1b85f011cb41be90ceb54639f529e281d13f3",
+      "state": "qa-required",
+      "summary": "Thẩm định | Liệu có thể du hành ngược thời gian?",
+      "body_review": {
+        "before": 7858,
+        "after": 7889,
+        "exception": null
+      },
+      "reason": "Tách thời gian trôi khác nhau và đường về quá khứ. Khả năng toán học chưa xác nhận thiết bị có thật. Tách thời gian trôi khác nhau và đường về quá khứ. Khả năng toán học chưa xác nhận thiết bị có thật. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 641",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/du-hanh-thoi-gian.md",
+        "https://plato.stanford.edu/entries/time-travel-phys/",
+        "https://plato.stanford.edu/entries/time-travel/"
+      ],
+      "after": "2c3ebb93030e83c0e712ab93b939ca43a1567a7c3b388dbf96a8f7fc5ee3c18a",
+      "delta": [
+        [
+          276,
+          1,
+          [
+            "Nếu người du hành trở về trẻ hơn người em đã ở lại, hai người vẫn gặp nhau sau ngày chia tay. Điều còn thiếu để biến câu chuyện ấy thành chuyến đi ngược thời gian là một con đường thật sự đưa người đi về trước ngày khởi hành. Đến nay ta chưa biết một hành trình như vậy có thể thực hiện trong tự nhiên hay không.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "electron-su-song.md": {
+      "before": "01ac65660fdd542ef8eedd58f619bf451849222fc419715a9977c9f9eb8e37fc",
+      "state": "qa-required",
+      "summary": "Thẩm định | Khối lượng electron ảnh hưởng gì đến sự sống?",
+      "body_review": {
+        "before": 10657,
+        "after": 9930,
+        "exception": null
+      },
+      "reason": "Hiệu chỉnh theo khối lượng rút gọn, tách muon không bền khỏi electron giả định và phân biệt mức nguyên tử với cả sinh quyển. Hiệu chỉnh theo khối lượng rút gọn, tách muon không bền khỏi electron giả định và phân biệt mức nguyên tử với cả sinh quyển. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 652, 653, 654, 655, 656",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/electron-su-song.md",
+        "https://physics.nist.gov/cgi-bin/cuu/Value?mmusme",
+        "https://www.nature.com/articles/nature09250"
+      ],
+      "after": "34bb6dbab6984031981538a7922c291cafefb060d88a5d2bc07a2af7307b1709",
+      "delta": [
+        [
+          177,
+          1,
+          [
+            "Muon âm có điện tích bằng điện tích của electron và khối lượng xấp xỉ 206,8 lần khối lượng electron. Nếu đặt hai hạt lần lượt ở cùng một khoảng cách đến proton, lực điện có cùng độ lớn. Vậy vì sao trạng thái liên kết của muon với proton lại có kích thước nhỏ hơn nhiều?\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Nếu coi proton đứng yên, ta sẽ dự đoán bán kính đặc trưng của hydro muon nhỏ hơn khoảng 207 lần, theo tỷ lệ khối lượng giữa muon và electron. Nhưng proton cũng chuyển động quanh khối tâm. Khi tính đến chuyển động của cả hai hạt bằng khối lượng rút gọn, hệ số thu nhỏ còn khoảng 186.\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "Còn một khác biệt khiến ta không thể dùng hydro muon như một mẫu vật bền để theo dõi phản ứng hóa học lâu dài. Muon tự do có thời gian sống trung bình chỉ khoảng 2,2 microgiây. Trong khoảng ngắn ngủi đó, người làm thí nghiệm vẫn có thể đo những chuyển mức năng lượng giúp khảo sát cấu trúc của proton.\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "Trong mô hình gần đúng trên, năng lượng cần để đưa hydro muon từ mức cơ bản lên mức chính thứ hai vào khoảng 1,9 kiloelectronvolt. Để ion hóa từ mức cơ bản cần khoảng 2,5 kiloelectronvolt. Cả hai giá trị đều phụ thuộc vào khối lượng rút gọn. Nếu bắt đầu từ một trạng thái đã kích thích, hai mức có thể gần nhau hơn nhiều.\r\n"
+          ]
+        ],
+        [
+          209,
+          1,
+          [
+            "Hóa học quen thuộc phụ thuộc vào cách các electron lớp ngoài liên kết các nguyên tử. Nếu thay đổi khối lượng của hạt mang điện âm, khoảng cách và năng lượng liên kết cũng thay đổi. Đó là lý do để hỏi liệu những phân tử như protein hay ADN còn bền trong điều kiện đang xét. Riêng phép tính cho một nguyên tử hydro chưa đủ để loại trừ mọi dạng sống có thể hình dung.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "[Câu hỏi](https://nhavan.vn/bai-viet/song-cung-cau-hoi) đặt ra là trong tự nhiên có nguồn nào phát photon đủ năng lượng để ion hóa hydro muon từ trạng thái cơ bản hay không. Mốc khoảng 2,5 kiloelectronvolt giúp ta xác định cần nhìn vào vùng nào của phổ bức xạ.\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "[Câu trả lời](https://nhavan.vn/bai-viet/khong-the-tra-loi) nằm trong vùng tia X. Mặt Trời có phát tia X, đặc biệt từ các vùng hoạt động của vành nhật hoa. Nhưng phổ bức xạ một nguyên tử nhận được còn phụ thuộc vào vị trí của nó và trạng thái hoạt động của nguồn phát.\r\n"
+          ]
+        ],
+        [
+          227,
+          1,
+          [
+            "Ở khoảng cách trung bình từ Trái Đất đến Mặt Trời, mỗi mét vuông đặt vuông góc với tia sáng ngoài khí quyển nhận công suất khoảng 1.361 watt. Phần lớn năng lượng đến ở vùng ánh sáng nhìn thấy và hồng ngoại.\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Còn lượng tia X mà một hành tinh nhận được có thể thay đổi mạnh theo mức hoạt động của ngôi sao. Biết tổng công suất chiếu tới chưa cho biết có bao nhiêu photon đủ năng lượng để gây ra một chuyển mức cụ thể.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Một photon ánh sáng nhìn thấy có năng lượng cỡ vài electronvolt. Đem so với mức hàng nghìn electronvolt vừa tính, ta hiểu vì sao nó không đủ để đưa hydro muon từ trạng thái cơ bản lên mức chính thứ hai trong một lần hấp thụ.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "Cần giữ đúng phạm vi của phép so sánh trong [vật lý lượng tử](https://nhavan.vn/bai-viet/vat-the-hanh-tinh) này. Một phân tử còn có thể quay, dao động và tương tác với bức xạ ở những mức năng lượng khác. Không thể lấy khoảng cách giữa hai mức của một nguyên tử thay cho toàn bộ phổ của một phân tử.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Để bàn đến quá trình [trao đổi chất](https://nhavan.vn/bai-viet/nguoi-thu-hut-muoi), ta còn phải biết những phân tử nào hình thành được, chúng tồn tại bao lâu và có thể trao đổi năng lượng bằng con đường nào. Tới đây, ta đã đi khá xa khỏi điều có thể đo trực tiếp ở nguyên tử hydro muon.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Muốn xét một vũ trụ có electron nặng gấp 10 lần, ta phải quay lại giả định ban đầu: Hạt ấy có bền như electron không, còn những khối lượng và tương tác nào được giữ nguyên? Muon trong phòng thí nghiệm giúp kiểm tra một phần của phép tính, nhưng nó không phải là một electron bền đã được tăng khối lượng.\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "Có hai cách hỏi về một hằng số vật lý. Nếu giá trị của nó khác đi, phép đo nào trong phòng thí nghiệm sẽ thay đổi trước? Và trong những điều kiện mới ấy, có thể hình thành một môi trường sống hay không? Khoảng cách giữa hai câu hỏi này hiện rõ khi ta thử thay đổi khối lượng electron.\r\n"
+          ]
+        ],
+        [
+          327,
+          1,
+          [
+            "Đối với câu hỏi đầu, ta có thể giữ cố định khối lượng proton và độ mạnh của tương tác điện từ, rồi tính lại kích thước nguyên tử và khoảng cách giữa các mức năng lượng. Nếu thay nhiều tham số cùng lúc, một thay đổi có thể bù một phần cho thay đổi khác.\r\n"
+          ]
+        ],
+        [
+          329,
+          1,
+          [
+            "Có thể kiểm tra độ nhạy của phép tính bằng cách bắt đầu với một hệ đơn giản rồi thêm từng điều kiện. Chính lúc thay giả định proton đứng yên bằng chuyển động của cả hai hạt, ta đã thấy kết quả đổi đi một lượng đo được.\r\n"
+          ]
+        ],
+        [
+          331,
+          1,
+          [
+            "Đến một phân tử, việc tính toán phức tạp hơn. Cần biết những hạt nhân nào ở gần nhau, các electron phân bố thế nào và cần bao nhiêu năng lượng để phá vỡ một liên kết hay sắp xếp lại các nguyên tử.\r\n"
+          ]
+        ],
+        [
+          333,
+          1,
+          [
+            "Còn ở một hành tinh, muốn biết một phân tử tồn tại được bao lâu, ta phải đặt nó vào một môi trường cụ thể. Một phân tử có thể bị phá hủy rất nhanh dưới ánh sáng trực tiếp nhưng tồn tại lâu hơn dưới một lớp nước hay một tầng khí hấp thụ bức xạ.\r\n"
+          ]
+        ],
+        [
+          335,
+          1,
+          [
+            "Nếu electron nhẹ hơn, trong mô hình hydro vừa xét, nguyên tử lớn hơn và năng lượng liên kết giảm. Cùng một photon trước kia không đủ sức ion hóa nguyên tử nay có thể đủ. Phần còn phải tính là hành tinh nhận được bao nhiêu photon như thế.\r\n"
+          ]
+        ],
+        [
+          337,
+          1,
+          [
+            "Nếu electron nặng hơn, năng lượng cần cho một số chuyển mức lại tăng. Điều ấy có thể khiến một nguồn sáng quen thuộc trở nên kém hữu ích đối với một phản ứng. Ta vẫn phải xét nguồn năng lượng khác và những phản ứng khác có thể diễn ra.\r\n"
+          ]
+        ],
+        [
+          339,
+          1,
+          [
+            "Ở một tế bào sống, điều quan trọng còn là sự [hợp tác](https://nhavan.vn/bai-viet/vong-tron-hop-tac) giữa nhiều quá trình. Sản phẩm của phản ứng này lại là nguyên liệu cho phản ứng khác. Biết một liên kết rất bền chưa cho biết cả chuỗi sẽ vận hành ra sao.\r\n"
+          ]
+        ],
+        [
+          341,
+          1,
+          [
+            "Liệu chúng ta có [cô đơn](https://nhavan.vn/bai-viet/co-don-nguy-hiem) trong vũ trụ? Để trả lời, ta vẫn cần quan sát những thế giới khác. Thay đổi một tham số trên giấy cho thấy một số điều kiện để hóa học quen thuộc với ta vận hành. Nó không đếm được những nơi đã có sự sống.\r\n"
+          ]
+        ],
+        [
+          343,
+          1,
+          [
+            "Điều ta có thể mang trở lại phòng thí nghiệm là một dự đoán cụ thể hơn nhiều: Khi thay hạt mang điện âm trong nguyên tử hydro, phải tìm vạch phổ ở đâu? Chính những vạch phổ ấy giúp kiểm tra xem ta đã tính đúng chuyển động của từng hạt hay chưa.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "hanh-tinh-su-song.md": {
+      "before": "842023fd43ad405c7ed7a6b0f5047575cc200d9a926b17a39536e041678152c2",
+      "state": "qa-required",
+      "summary": "Thẩm định | 24 ứng viên cho sự sống ngoài Trái Đất",
+      "body_review": {
+        "before": 8775,
+        "after": 8724,
+        "exception": null
+      },
+      "reason": "Bảo toàn mốc 2020, 24 là ứng viên khảo sát, không phải 24 thế giới chắc chắn ưu việt hay đã có sự sống. Bảo toàn mốc 2020, 24 là ứng viên khảo sát, không phải 24 thế giới chắc chắn ưu việt hay đã có sự sống. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 669, 670",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/hanh-tinh-su-song.md",
+        "https://news.wsu.edu/press-release/2020/10/05/planets-may-better-life-earth/",
+        "https://science.nasa.gov/exoplanets/search-for-life/"
+      ],
+      "after": "b764f9726833d2ed9c399d6f06fafa11f16d9d02a4f78c6e30d47a85708b4992",
+      "delta": [
+        [
+          246,
+          1,
+          [
+            "Danh sách 24 ứng viên có ích nhất khi ta phải chọn nơi để hướng kính thiên văn tới. Với từng ứng viên, có thể hỏi đặc điểm nào đã được đo, đặc điểm nào được suy từ ngôi sao mẹ và còn thiếu phép đo nào để loại bớt một cách giải thích khác. Chưa có bằng chứng rằng cả 24 nơi đều thuận lợi hơn Trái Đất, càng chưa biết ở đó có sinh vật hay không.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Một thế giới hơi ấm hơn có thể có nhiều diện tích thích hợp cho một số loài nếu đồng thời có đủ nước. Đó là một giả định khi so sánh các hành tinh khác nhau. Không thể đảo chiều lập luận để kết luận rằng làm Trái Đất nóng lên nhanh chóng sẽ có lợi cho những hệ sinh thái đang sống trong điều kiện hiện nay.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "ket-cau-thoi-gian.md": {
+      "before": "578e4ee76f42cdb12ae6ff39cf2e3729fa989d89bfb8d33688c9036735875ef3",
+      "state": "qa-required",
+      "summary": "Thẩm định | Chiều thời gian khác chiều không gian ở đâu?",
+      "body_review": {
+        "before": 12041,
+        "after": 11810,
+        "exception": null
+      },
+      "reason": "Dùng độ dời và chênh thời gian cùng đơn vị. Dấu âm trong khoảng bất biến không phải chứng minh thời gian ảo hay một chiều. Dùng độ dời và chênh thời gian cùng đơn vị. Dấu âm trong khoảng bất biến không phải chứng minh thời gian ảo hay một chiều. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 713, 715",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/ket-cau-thoi-gian.md",
+        "https://plato.stanford.edu/entries/spacetime-iframes/",
+        "https://www.gutenberg.org/files/5001/5001-h/5001-h.htm",
+        "https://plato.stanford.edu/entries/time-travel-phys/"
+      ],
+      "after": "937134efa71ff67ae93f597285f01bbf6a269b9c3168088a9737990ab40a6d0b",
+      "delta": [
+        [
+          287,
+          1,
+          [
+            "Trong không gian ba chiều, nếu gọi các độ dời dọc ba trục là x, y và z, ta có thể cộng bình phương của chúng để tính bình phương độ dài. Với hai sự kiện xảy ra ở những thời điểm khác nhau, ta còn có độ chênh thời gian t. Nhân t với tốc độ ánh sáng c đưa cả bốn số về cùng đơn vị đo.\r\n"
+          ]
+        ],
+        [
+          289,
+          1,
+          [
+            "Cùng đơn vị chưa có nghĩa là cùng vai trò. Hãy xét một chớp sáng đi từ nơi phát tới máy thu. Nếu ánh sáng truyền trong chân không thì quãng đường giữa hai nơi bằng ct trong hệ quy chiếu đang xét. Lấy bình phương quãng đường trừ bình phương ct, ta được số 0.\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "Người quan sát chuyển động so với máy thu có thể ghi một khoảng thời gian khác và một quãng đường khác. Nhưng họ cũng đo được cùng tốc độ ánh sáng trong chân không. Bởi thế, ở phép trừ vừa rồi, họ cũng nhận được số 0.\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "Tổng quát hơn, theo quy ước lấy dấu dương cho các chiều không gian, bình phương khoảng không thời gian có dạng s² = x² + y² + z² – c²t². Phép biến đổi Lorentz giữ nguyên giá trị ấy giữa các hệ quy chiếu quán tính, kể cả khi hai sự kiện không nối với nhau bằng một tia sáng.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "Trong một số cách trình bày trước đây, người ta viết tọa độ thời gian là ict để khi bình phương, thừa số i² cho dấu trừ. Đây là một cách ghi công thức. Ta có thể dùng bốn tọa độ thực và viết thẳng dấu trừ như trên, không cần coi thời gian là một đại lượng tưởng tượng.\r\n"
+          ]
+        ],
+        [
+          297,
+          1,
+          [
+            "Với quy ước này, nếu s² âm, một vật chuyển động chậm hơn ánh sáng có thể đi qua cả hai sự kiện. Nếu s² dương, ngay cả ánh sáng cũng không kịp đi từ sự kiện này đến sự kiện kia. Dấu của khoảng giúp phân loại quan hệ nhân quả có thể có giữa các sự kiện, chứ chưa giải thích vì sao ta nhớ quá khứ mà không nhớ tương lai.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "khoi-dau-vu-tru.md": {
+      "before": "510a79f60c58870ae7be3ec01d17cb10cc4c7dbadb560e0a690e26f9b4a78dd0",
+      "state": "qa-required",
+      "summary": "Thẩm định | Big Bang có phải khởi đầu của vũ trụ?",
+      "body_review": {
+        "before": 11421,
+        "after": 11407,
+        "exception": null
+      },
+      "reason": "Phân biệt tín hiệu phân cực với nguồn bụi, giới hạn trên với phát hiện và giai đoạn nóng với khởi đầu tuyệt đối. Phân biệt tín hiệu phân cực với nguồn bụi, giới hạn trên với phát hiện và giai đoạn nóng với khởi đầu tuyệt đối. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 724",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/khoi-dau-vu-tru.md",
+        "https://science.nasa.gov/universe/overview/",
+        "https://arxiv.org/abs/1807.06211",
+        "https://arxiv.org/abs/1502.00612",
+        "https://arxiv.org/abs/2110.00483",
+        "https://arxiv.org/abs/gr-qc/0110012"
+      ],
+      "after": "7eede5803ee7d58a18bbc34491ab00664e88864369bed21f47d1796b0fc9efcd",
+      "delta": [
+        [
+          328,
+          1,
+          [
+            "Câu chuyện BICEP2 cho thấy [niềm tin](https://nhavan.vn/bai-viet/chan-ly-duy-nhat) vào một cách giải thích có thể thay đổi dù tín hiệu ban đầu vẫn có thật. Bụi trong Ngân Hà cũng phát bức xạ phân cực. Khi phân tích chung dữ liệu của BICEP2, Keck Array và Planck, người ta không còn đủ căn cứ để quy tín hiệu công bố năm 2014 cho sóng hấp dẫn nguyên thủy.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "khong-gian-sau-tham.md": {
+      "before": "bd9bfa3221df38accdb46f8706865b3ade4f4331a52ecd5a9312af5f0ddaa632",
+      "state": "qa-required",
+      "summary": "Thẩm định | New Horizons đo bóng tối vũ trụ thế nào?",
+      "body_review": {
+        "before": 9290,
+        "after": 8756,
+        "exception": null
+      },
+      "reason": "Giữ 11,16 và 8,17 cùng đơn vị, 2,99 ± 2,03 chưa khác 0 có ý nghĩa. Không lấy sigma làm xác suất giả thuyết đúng. Giữ 11,16 và 8,17 cùng đơn vị, 2,99 ± 2,03 chưa khác 0 có ý nghĩa. Không lấy sigma làm xác suất giả thuyết đúng. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 729, 730, 731, 732, 733",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/khong-gian-sau-tham.md",
+        "https://doi.org/10.3847/1538-4357/ad5ffc",
+        "https://doi.org/10.3847/1538-4357/abc881",
+        "https://science.nasa.gov/mission/new-horizons/"
+      ],
+      "after": "2eae7ecf2fc9c290b0fcc7075a2e0d9e89e0df6c470c970d88df4d86c7f34bd2",
+      "delta": [
+        [
+          245,
+          1,
+          [
+            "Cũng theo đơn vị trên, phần đóng góp ước tính của ánh sáng tích lũy từ các thiên hà là 8,17 với độ bất định 1,18. Lấy 11,16 trừ 8,17 còn 2,99. Để biết phần chênh này có đáng kể không, ta cần tính cả độ bất định của hai số đem trừ.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Chẳng hạn, nếu hai sai số độc lập, độ bất định của hiệu bằng căn bậc hai của tổng bình phương hai độ bất định, ở đây xấp xỉ 2,03. So với thước đo ấy, 2,99 chỉ bằng khoảng một lần rưỡi.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Cũng cần tách hai câu hỏi [thống kê](https://nhavan.vn/bai-viet/ban-thao-voynich). Máy ảnh có đo được ánh sáng nền hay không? Và sau khi trừ phần ánh sáng có thể giải thích bằng các thiên hà, phần còn dư có khác 0 một cách đáng kể hay không?\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Với cách ước tính ánh sáng tán xạ mới, mức chênh khoảng 1,5 sigma trong kết quả năm 2024 chưa đủ thuyết phục để công bố một nguồn sáng mới.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Không thể từ con số ấy đọc ra xác suất một giả thuyết vật lý là đúng. Nếu có một thành phần ánh sáng yếu hơn độ bất định hiện nay, phép đo này cũng khó phân biệt nó với phần còn lại.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "Một ý tưởng nghe như chuyện [khoa học viễn tưởng](https://nhavan.vn/bai-viet/khoa-hoc-vien-tuong) vẫn có thể được đem ra thử nếu người đề xuất nói rõ nguồn ấy phải sáng đến mức nào, ở bước sóng nào và ở vùng trời nào.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "Một cách kiểm tra là lặp lại phép đo ở những vùng trời có lượng bụi Ngân Hà khác nhau. Nếu phần chênh thay đổi theo lượng bụi, ta có lý do xem lại cách trừ ánh sáng tiền cảnh trước khi tìm lời giải ở ngoài Ngân Hà.\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "Ngược lại, nếu phần dư gần như nhau ở các hướng, ta vẫn phải kiểm tra xem máy ảnh có một độ lệch chung hay không. Đổi hướng kính không loại được sai số có mặt trong mọi khung hình.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "Bởi vậy, khi so hai ước tính về [ánh sáng vũ trụ](https://nhavan.vn/bai-viet/anh-sang-vu-tru), điều đáng hỏi là chúng dựa vào những phép đo độc lập nào và có cùng trừ đi một bản đồ tiền cảnh hay không.\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "Trong [phương pháp luận khoa học](https://nhavan.vn/bai-viet/nhan-thuc-khoa-hoc), dao cạo Ockham là một cách lựa chọn giữa những lời giải thích phù hợp với quan sát. Nếu hai mô hình giải thích dữ liệu tốt như nhau, có lý do để thử mô hình cần ít giả định hơn trước.\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "Điều làm thay đổi phép so sánh lần này là cách ước tính ánh sáng tán xạ từ bụi. Nhóm nghiên cứu dùng thêm các vùng trời để hiệu chỉnh quan hệ giữa bức xạ hồng ngoại xa của bụi và ánh sáng nhìn thấy mà bụi tán xạ. Nhờ vậy, cách giải thích [truyền thống](https://nhavan.vn/bai-viet/chuyen-bay-dot-pha) dựa vào ánh sáng thiên hà có thể được kiểm tra sát hơn.\r\n"
+          ]
+        ],
+        [
+          273,
+          1,
+          [
+            "Với độ chính xác hiện có, ánh sáng từ các thiên hà đã biết phù hợp với cường độ nền quan sát được. Đây là lý do để chưa cần giả định một nguồn phát khác, chứ chưa phải giới hạn cuối cùng về độ sáng của những thiên hà quá mờ để đếm riêng.\r\n"
+          ]
+        ],
+        [
+          275,
+          1,
+          [
+            "Muốn kiểm tra bằng một con đường khác, ta có thể nhìn xem chuyện gì xảy ra với tia gamma trên đường đi qua chính nền ánh sáng ấy.\r\n"
+          ]
+        ],
+        [
+          281,
+          1,
+          [
+            "Phép đo này cũng có điều khó riêng. Muốn biết bao nhiêu tia gamma đã mất trên đường đi, người ta phải ước tính phổ mà nguồn ở xa đã phát ra lúc đầu.\r\n"
+          ]
+        ],
+        [
+          283,
+          1,
+          [
+            "Nếu khoảng giá trị suy từ tia gamma giao với khoảng đo được bằng máy ảnh, hai phương pháp có thể cùng phù hợp với một mức nền. Muốn biết chúng đã đủ sức phân biệt hai mô hình gần nhau chưa, ta còn phải xem mỗi khoảng ấy rộng đến đâu.\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "Điều đáng giữ lại từ tranh luận này là cách một phép đo trong [khoa học hiện đại](https://nhavan.vn/bai-viet/khoa-hoc-hien-dai) được sửa khi người quan sát hiểu rõ hơn thứ nằm giữa máy ảnh và nơi mình muốn nhìn. Lần tới, nếu độ bất định nhỏ đi mà phần chênh vẫn còn, câu hỏi về nguồn sáng sẽ lại đáng đặt ra.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "lien-lac-vu-tru.md": {
+      "before": "1d5f17dea061b6dc47d09527e288588d9f7326bf6ad01203d6024db993cf6097",
+      "state": "qa-required",
+      "summary": "Thẩm định | Có thể liên lạc giữa các sao bằng neutrino?",
+      "body_review": {
+        "before": 15464,
+        "after": 15517,
+        "exception": null
+      },
+      "reason": "Tách vận tốc hạt với tốc độ truyền dữ liệu. Gộp 2 lần nêu khoảng cách của cùng thí nghiệm. Tách vận tốc hạt với tốc độ truyền dữ liệu. Gộp 2 lần nêu khoảng cách của cùng thí nghiệm. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 756",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/lien-lac-vu-tru.md",
+        "https://arxiv.org/abs/1203.2847",
+        "https://arxiv.org/abs/0805.2429",
+        "https://arxiv.org/abs/2006.16734"
+      ],
+      "after": "dacb6faed1512c4cbb84cffaa9095c88d7b2c220c54931ca17f6f9e6b8b7b040",
+      "delta": [
+        [
+          242,
+          1,
+          [
+            "Dù bên phát đã bật, vẫn có thể không hạt nào tương tác theo cách máy ghi nhận được. Bên thu phải phân biệt khoảng trống có chủ ý với khoảng trống do tình cờ. Năm 2012, Daniel Stancil và cộng sự công bố kết quả truyền tin bằng chùm neutrino NuMI ở Fermilab. Trên quãng đường 1.035 mét từ nguồn tới máy dò MINERvA có 240 mét đất. Tốc độ dữ liệu sau giải mã đạt 0,1 bit mỗi giây với tỷ lệ lỗi bit khoảng 1%. Như vậy, riêng 8 bit đã mất khoảng 80 giây. Hạt đi rất nhanh, còn bản tin đến rất chậm.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "loai-nguoi-co-don.md": {
+      "before": "5c33e3ebaa4837e04a3ff92057d53b111ebbc6a19f22794020bfb5bb19a9b487",
+      "state": "qa-required",
+      "summary": "Thẩm định | Vì sao loài người có thể cô đơn trong vũ trụ?",
+      "body_review": {
+        "before": 9390,
+        "after": 9277,
+        "exception": null
+      },
+      "reason": "Không biến chưa thấy thành không tồn tại. Nêu giới hạn kênh quan sát và cửa sổ liên lạc bằng ví dụ khoảng cách. Không biến chưa thấy thành không tồn tại. Nêu giới hạn kênh quan sát và cửa sổ liên lạc bằng ví dụ khoảng cách. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 760, 761, 762, 763",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/loai-nguoi-co-don.md",
+        "https://arxiv.org/abs/1806.02404",
+        "https://science.nasa.gov/exoplanets/search-for-life/"
+      ],
+      "after": "b80d0f6bb45ccbf061fc02ec19eb8db7fcbcc20bdff6f8cbb12cbe3730d7441e",
+      "delta": [
+        [
+          297,
+          1,
+          [
+            "Một ngôi sao cách ta 1.000 năm ánh sáng nhận được ánh sáng Trái Đất đã phát đi từ 1.000 năm trước. Nếu có người quan sát ở đó, họ vẫn chưa thể thu được những buổi phát thanh đầu tiên của loài người. Dù họ có máy thu đủ nhạy, thời điểm mở máy vẫn là một phần của bài toán.\r\n"
+          ]
+        ],
+        [
+          299,
+          1,
+          [
+            "Đến lượt mình, ta cũng có thể nhìn đúng nơi mà nghe sai lúc, hoặc chỉ tìm một loại tín hiệu người khác không dùng. Cũng có thể các nền văn minh thực sự rất hiếm. Điều khó là tìm một phép quan sát giúp phân biệt những khả năng cùng dẫn đến im lặng ấy.\r\n"
+          ]
+        ],
+        [
+          301,
+          1,
+          [
+            "Một lần tìm kiếm [thất bại](https://nhavan.vn/bai-viet/to-mo-xuat-chung) vẫn có thể cho ta biết thêm điều gì đó nếu biết đài quan sát đã nghe ở dải tần nào, trong bao lâu và nhận ra được tín hiệu yếu đến đâu. Phần bầu trời đã nghe kỹ tới mức ấy khác với phần ta chưa từng nghe.\r\n"
+          ]
+        ],
+        [
+          303,
+          1,
+          [
+            "Có lẽ điều khiến mình bận lòng nhất là dù câu trả lời có đến từ một ngôi sao khác, nó cũng có thể đến rất muộn. Còn sức lực và [tình yêu thương](https://nhavan.vn/bai-viet/van-nho-mot-nguoi) mà ta dành cho hành tinh này thì những người cùng sống ở đây đã cần đến ngay hôm nay.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "luong-tu-song-song.md": {
+      "before": "9633c884b2c757b627019d249beeec91a08b411562287ec790f6ac7d994ec622",
+      "state": "qa-required",
+      "summary": "Thẩm định | Máy tính lượng tử có dùng vũ trụ song song?",
+      "body_review": {
+        "before": 7289,
+        "after": 7282,
+        "exception": null
+      },
+      "reason": "Tách thời gian máy chạy với ước tính mô phỏng và quan điểm diễn giải. Giữ lời trích, không suy động cơ từ quan điểm. Tách thời gian máy chạy với ước tính mô phỏng và quan điểm diễn giải. Giữ lời trích, không suy động cơ từ quan điểm. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 771, 772, 775",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/luong-tu-song-song.md",
+        "https://blog.google/technology/research/google-willow-quantum-chip/",
+        "https://www.nature.com/articles/s41586-024-08449-y",
+        "https://plato.stanford.edu/entries/qm-manyworlds/"
+      ],
+      "after": "07ba373c345b1f864e8fdb7b8e09a47c65b79a3ebb1df588d670ade3db25cddb",
+      "delta": [
+        [
+          155,
+          1,
+          [
+            "Trong phép so sánh này, thời gian Willow chạy là số đo. Thời gian dành cho siêu máy tính là ước tính dựa trên cách mô phỏng cổ điển được chọn làm mốc. Nếu tìm được cách mô phỏng nhanh hơn, khoảng cách giữa hai con số có thể thu hẹp dù bản thân Willow không thay đổi.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Để thấy ranh giới giữa kết quả và cách diễn giải trong [ngôn ngữ khoa học](https://nhavan.vn/bai-viet/ngon-ngu-khoa-hoc), hãy đọc hai phần liên tiếp trong phát biểu của Hartmut Neven. Trước hết là con số ông công bố: _Willow thực hiện bài kiểm tra lấy mẫu mạch ngẫu nhiên với hiệu suất đáng kinh ngạc: Nó thực hiện phép tính trong chưa đầy năm phút mà một trong những siêu máy tính nhanh nhất hiện nay sẽ mất 10²⁵ hoặc 10 septillion năm. Nếu bạn muốn viết ra, đó là 10.000.000.000.000.000.000.000.000 năm._\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "Chưa thể dùng kết quả của Willow để phân biệt những cách diễn giải cùng dự đoán một phân bố kết quả đo. Muốn coi phép thử này là bằng chứng riêng cho cách hiểu nhiều thế giới, ta phải chỉ ra ở đâu một cách hiểu khác dự báo kết quả khác, rồi đối chiếu với phép đo.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "mon-qua-neutron.md": {
+      "before": "5780828031cdd422ee3255c02956163b1f3c1fe5a9565383d680292f9e2e8e29",
+      "state": "qa-required",
+      "summary": "Thẩm định | Vàng đến từ những vụ va chạm sao neutron?",
+      "body_review": {
+        "before": 7482,
+        "after": 7490,
+        "exception": null
+      },
+      "reason": "Phân biệt suy từ màu với nhận diện stronti qua phổ. Tách thời điểm phát hiện sóng với năm công bố nguyên tố. Phân biệt suy từ màu với nhận diện stronti qua phổ. Tách thời điểm phát hiện sóng với năm công bố nguyên tố. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 792",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/mon-qua-neutron.md",
+        "https://www.eso.org/public/news/eso1917/",
+        "https://arxiv.org/abs/1710.05832",
+        "https://www.nature.com/articles/s41586-019-1676-3",
+        "https://doi.org/10.1146/annurev-nucl-101916-123246",
+        "https://doi.org/10.3847/1538-4357/ac721c"
+      ],
+      "after": "5d42b1891637c542c9344435966b4029a66c5face5cce61a48c085133e33984d",
+      "delta": [
+        [
+          188,
+          1,
+          [
+            "Năm 2019, một nhóm nghiên cứu nhận diện dấu hiệu của stronti trong quang phổ nguồn sáng đi kèm GW170817. Hạt nhân stronti có 38 proton. Điều giúp các nhà thiên văn gọi tên nguyên tố này là những đặc trưng trong phổ hấp thụ, chứ không chỉ là việc đám vật chất phát sáng rồi đỏ dần khi nguội đi.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "mua-dong-toi-nhanh.md": {
+      "before": "2b90b5b01daea9ee3a37fca3cdf67a3e00134c1bda0eeb1a1b45b8daa4fe9bc5",
+      "state": "qa-required",
+      "summary": "Thẩm định | Vì sao mùa đông trời tối nhanh hơn?",
+      "body_review": {
+        "before": 6990,
+        "after": 6929,
+        "exception": null
+      },
+      "reason": "Tách giờ lặn và thời lượng chạng vạng. Mốc góc cách đều không mặc định thời lượng hoặc thứ tự ở mọi vĩ độ. Tách giờ lặn và thời lượng chạng vạng. Mốc góc cách đều không mặc định thời lượng hoặc thứ tự ở mọi vĩ độ. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 799",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/mua-dong-toi-nhanh.md",
+        "https://aa.usno.navy.mil/faq/RST_defs",
+        "https://aa.usno.navy.mil/faq/alt_az",
+        "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/"
+      ],
+      "after": "4c6de73e9ff8f1124e0da36bb41da5983b596a41915908eda92779718e84b88e",
+      "delta": [
+        [
+          226,
+          1,
+          [
+            "Người quan sát quy ước các mốc kết thúc chạng vạng dân dụng, hàng hải và thiên văn khi tâm Mặt Trời lần lượt xuống 6°, 12° và 18° dưới chân trời. Ba khoảng góc bằng nhau chưa chắc kéo dài bằng nhau. Ở vĩ độ cao vào mùa hè, có đêm Mặt Trời đã bắt đầu đi lên trước khi chạm mốc cuối cùng. Muốn so hai buổi chiều, cần biết cả nơi quan sát lẫn ngày trong năm.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    },
+    "mui-ten-thoi-gian.md": {
+      "before": "e675958ff52ea590510f463abab3347b2aaa476eab64adf8d55415eec1a9d243",
+      "state": "qa-required",
+      "summary": "Thẩm định | Vì sao mũi tên thời gian chỉ một chiều?",
+      "body_review": {
+        "before": 8260,
+        "after": 8301,
+        "exception": null
+      },
+      "reason": "Phân biệt giảm entropy cục bộ và đảo toàn hệ, giữ điều kiện của Landauer. Ví dụ đếm trạng thái chỉ dùng khi nêu giả thiết. Phân biệt giảm entropy cục bộ và đảo toàn hệ, giữ điều kiện của Landauer. Ví dụ đếm trạng thái chỉ dùng khi nêu giả thiết. Đối chiếu đoạn trước hoàn nguyên, làm rõ giới hạn, giữ ví dụ và sửa chỗ suy diễn. Vị trí từ 0: 804",
+      "checks": "Tự kiểm bản sửa, SHA, cấu trúc, đường dẫn, bảng, hình, YAML, đối chiếu delta khi chốt. Tổng kiểm chuyển QA.",
+      "sources": [
+        "tracking/20270101-073321/mui-ten-thoi-gian.md",
+        "https://plato.stanford.edu/entries/time-thermo/",
+        "https://plato.stanford.edu/entries/information-entropy/"
+      ],
+      "after": "6e33d13f1a318815462c9edc9b148e9085cff3fe8093fc2827b071c81deefaee",
+      "delta": [
+        [
+          278,
+          1,
+          [
+            "Qua các [thí nghiệm tư tưởng](https://nhavan.vn/bai-viet/thi-nghiem-tu-tuong) trên, cần phân biệt việc làm giảm entropy của một phần hệ với việc buộc cả hệ và môi trường đi ngược lại diễn biến trước đó. Tủ lạnh đưa nhiệt ra khỏi ngăn mát và tỏa nhiệt vào phòng. Cốc nước lạnh đi, nhưng đồng hồ trong bếp vẫn chạy tới. Muốn hiểu chiều diễn biến thường gặp, ta còn phải giải thích vì sao hệ khởi đầu ở trạng thái cho phép những thay đổi ấy.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T21:01:42.172801+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "Thẩm định 824 vị trí sau hoàn nguyên và gỡ chú thích số không đích trong phạm vi 580 bài.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T21:01:42.172801+07:00"
+}

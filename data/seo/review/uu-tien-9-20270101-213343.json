@@ -1,0 +1,1492 @@
+{
+ "moc_truoc": "20270101-210139",
+ "moc": "20270101-213343",
+ "quy_chuan": "1.3.27",
+ "skill_event": "416455c70de8",
+ "skill_may": "69a58772dc50f49f38ba628a13a98747663e1919db2a8aa9faf5ba16022a5d29",
+ "snapshot": "5edb47e7cfff6c9a34a519844c2f6e412b11d82fa9cbd62cfe252a146e1d1b45",
+ "phan_bo": {
+  "1.3.25": 448,
+  "1.3.27": 9,
+  "1.3.24": 22,
+  "1.3.26": 64,
+  "1.3.22": 37
+ },
+ "kiem_thu": [
+  "8 ca ngưỡng và ngoại lệ",
+  "17 + 6 số rời ở bản trước sửa, 5 dãy dữ liệu được giữ",
+  "Mẫu tổng hợp: 3 chú thích, bỏ qua mã và liên kết có đích",
+  "Tự kiểm 9 bài, 0 E, phục hồi delta và đối chiếu từng dòng."
+ ],
+ "doi_chieu_19": [
+  {
+   "id": "282",
+   "tep": "niem-tin-vo-than.md",
+   "dong_cu": "61",
+   "dong_xem": "61",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "283",
+   "tep": "niem-tin-vo-than.md",
+   "dong_cu": "59",
+   "dong_xem": "59",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "434",
+   "tep": "xoa-diu-tram-cam.md",
+   "dong_cu": "44",
+   "dong_xem": "48, 106",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "435",
+   "tep": "xoa-diu-tram-cam.md",
+   "dong_cu": "46",
+   "dong_xem": "102, 108, 130",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "436",
+   "tep": "xoa-diu-tram-cam.md",
+   "dong_cu": "76",
+   "dong_xem": "116 – 118, 298",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "437",
+   "tep": "xoa-diu-tram-cam.md",
+   "dong_cu": "82",
+   "dong_xem": "300 – 306",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "438",
+   "tep": "xoa-diu-tram-cam.md",
+   "dong_cu": "34",
+   "dong_xem": "92 – 100",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "439",
+   "tep": "xoa-diu-tram-cam.md",
+   "dong_cu": "22",
+   "dong_xem": "90 – 104",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "448",
+   "tep": "bai-hoc-cuoi-nam-2019.md",
+   "dong_cu": "61",
+   "dong_xem": "61",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "449",
+   "tep": "bai-hoc-cuoi-nam-2019.md",
+   "dong_cu": "147",
+   "dong_xem": "147",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "450",
+   "tep": "bai-hoc-cuoi-nam-2019.md",
+   "dong_cu": "157",
+   "dong_xem": "157",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "451",
+   "tep": "bai-hoc-cuoi-nam-2019.md",
+   "dong_cu": "181",
+   "dong_xem": "181",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "452",
+   "tep": "bai-hoc-cuoi-nam-2020.md",
+   "dong_cu": "55",
+   "dong_xem": "55",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "453",
+   "tep": "bai-hoc-cuoi-nam-2020.md",
+   "dong_cu": "81",
+   "dong_xem": "81 – 95",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "499",
+   "tep": "giam-rac-thai-nhua.md",
+   "dong_cu": "33",
+   "dong_xem": "53 – 57",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "500",
+   "tep": "giam-rac-thai-nhua.md",
+   "dong_cu": "23",
+   "dong_xem": "105 – 109",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "501",
+   "tep": "giam-rac-thai-nhua.md",
+   "dong_cu": "69",
+   "dong_xem": "135",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "502",
+   "tep": "giam-rac-thai-nhua.md",
+   "dong_cu": "67",
+   "dong_xem": "133 – 135",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  },
+  {
+   "id": "503",
+   "tep": "giam-rac-thai-nhua.md",
+   "dong_cu": "101",
+   "dong_xem": "183 – 189",
+   "tinh_trang": "Điểm đọc sau biên tập, không tự đóng đối chiếu QA"
+  }
+ ],
+ "bai": {
+  "bieu-cam.md": {
+   "prior": "20261230-070020",
+   "before": "04372e0e97a6c4f377d52fc687750e7b6036404ee76c8f79b44047ad5f2e25c6",
+   "after": "14a074bfd6cce714f6b0607011c9dbcd5b7188698fa86ce1189d52ef7e209256",
+   "reason": "Thay lời hứa tuyệt đối bằng cách kiểm chi tiết và cảm xúc, giữ quyền riêng tư người viết.",
+   "review": {
+    "before": 10290,
+    "after": 10202,
+    "exception": null
+   },
+   "sources": [
+    "Bản /van trước sửa SHA 04372e0e97a6c4f377d52fc687750e7b6036404ee76c8f79b44047ad5f2e25c6"
+   ],
+   "log": [
+    {
+     "line": 114,
+     "before": "Chính sự đa dạng trong cách cảm nhận này làm cho văn biểu cảm trở nên phong phú, sinh động và không bao giờ nhàm chán. Khi 10 người viết về cùng một đề tài, ta sẽ có 10 bài văn hoàn toàn khác nhau về góc nhìn, cảm xúc và cách diễn đạt.",
+     "after": "Cùng viết về buổi tan học cuối năm, có bạn chỉ nhớ tiếng chân chạy ùa xuống cầu thang, có bạn lại nhớ lúc quay vào lớp lấy chiếc áo bỏ quên. Trường đã vắng, tiếng chân của chính mình nghe rõ lạ. Cảm giác chia tay có thể đến muộn như thế."
+    },
+    {
+     "line": 142,
+     "before": "Nếu muốn thể hiện nỗi buồn, từ ngữ cần có sắc thái u ám, trầm lắng hơn. Tuy nhiên, cần tránh lạm dụng từ ngữ hoa mỹ, rườm rà khiến bài viết trở nên nặng nề, khó đọc. Ngôn ngữ văn biểu cảm cần vừa đẹp, vừa tự nhiên, vừa chân thành. Đó là sự kết hợp hài hòa giữa nghệ thuật và chân thật, giữa hình thức và nội dung.",
+     "after": "Nỗi buồn có nhất thiết phải đi cùng màu xám, mưa dầm hay một buổi chiều tắt nắng? Có bạn nhớ rất rõ hôm chia tay lớp, trời nắng đến nỗi ai chụp ảnh cũng nheo mắt. Phải mấy tháng sau, nhìn lại những gương mặt nhăn nhó ấy, bạn mới thấy nhớ. Nếu đổi buổi sáng đầy nắng thành một chiều mưa cho hợp với nỗi buồn, có lẽ bạn sẽ mất chi tiết riêng nhất của mình."
+    },
+    {
+     "line": 144,
+     "before": "Khi đạt được sự cân bằng này, bài viết của bạn sẽ có sức hút mạnh mẽ, khiến người đọc không thể rời mắt.",
+     "after": "Khi đọc lại, bạn thử che những từ trực tiếp gọi tên cảm xúc. Chi tiết nào vẫn khiến bạn muốn dừng lại? Giữ chi tiết ấy rồi đọc cả câu một lần nữa để xem có cần nói thêm mình đã cảm thấy thế nào không."
+    },
+    {
+     "line": 394,
+     "before": "Sai lầm thứ hai là thiếu chi tiết cụ thể, viết chung chung. Một bài văn biểu cảm lớp 9 hay không thể chỉ nói _tôi yêu mẹ nhiều lắm_ hay _thầy giáo của tôi rất tốt_ mà không có chi tiết minh họa. Những câu văn chung chung này không tạo được ấn tượng, không giúp người đọc hình dung được đối tượng và cũng không thể hiện được cảm xúc thật sự.",
+     "after": "Sai lầm thứ hai là dừng lại ở một lời nhận xét chung. Câu _tôi yêu mẹ nhiều lắm_ có thể rất thật. Nhưng nếu bài văn dừng ở đó, người đọc chưa biết bạn đang nhớ đến mẹ vào lúc nào, vì chuyện gì."
+    },
+    {
+     "line": 396,
+     "before": "Thay vào đó, bạn cần cung cấp những chi tiết cụ thể, sinh động về hành động, lời nói, cử chỉ của đối tượng để làm rõ và minh chứng cho cảm xúc của mình. Chi tiết là linh hồn của văn biểu cảm, là cầu nối giữa cảm xúc của người viết và người đọc.",
+     "after": "Chẳng hạn, hãy kể nốt chuyện mẹ đợi cửa. Mẹ đã nhắc bạn về sớm mấy lần? Lúc nghe tiếng xe ngoài ngõ, mẹ nói gì? Có khi câu nói làm bạn khó chịu hôm ấy lại là câu bạn muốn được nghe nhất trong những ngày xa nhà."
+    },
+    {
+     "line": 426,
+     "before": "Những câu hỏi này giúp bạn không chỉ cảm nhận bề mặt mà còn đào sâu vào tầng ý nghĩa sâu xa hơn. Khi bạn có được những suy ngẫm sâu sắc, việc viết chúng ra sẽ trở nên dễ dàng hơn. Bài viết của bạn sẽ không chỉ là câu chuyện riêng của bạn mà còn chứa đựng những giá trị phổ quát mà nhiều người có thể đồng cảm.",
+     "after": "Bạn không cần đưa hết câu trả lời vào bài. Có câu chỉ giúp bạn hiểu vì sao giữa bao chuyện trong một ngày, bạn lại chọn kể đúng cái lúc mẹ đứng đợi cửa."
+    },
+    {
+     "line": 428,
+     "before": "Cuối cùng, hãy luôn giữ thái độ chân thành và khiêm tốn trong viết lách. Văn biểu cảm là thể loại văn đòi hỏi sự mở lòng, sẵn sàng chia sẻ những cảm xúc thật của mình với người khác. Đừng sợ bị phán xét hay chế giễu, vì cảm xúc là điều tự nhiên nhất của con người.",
+     "after": "Cũng có chuyện bạn nhớ rất rõ nhưng chưa muốn kể cho cả lớp nghe. Bạn có thể chọn một kỷ niệm khác, hoặc chỉ kể phần mình thấy thoải mái khi chia sẻ."
+    },
+    {
+     "line": 430,
+     "before": "Khi bạn viết với tâm thế chân thành, không giả tạo, người đọc sẽ cảm nhận được và họ sẽ trân trọng sự thật thà đó. Hãy nhớ rằng, mục đích của văn biểu cảm không phải để khoe khoang tài năng hay để được khen ngợi, mà để chia sẻ cảm xúc, để kết nối con người với nhau, và để tạo nên những giá trị đẹp đẽ trong đời sống tinh thần.",
+     "after": "Chân thành trong văn biểu cảm còn là dám giữ lại một cảm xúc chưa dễ gọi tên. Lúc ấy bạn vừa thương mẹ, vừa bực vì bị nhắc. Nếu cả hai điều đều đúng, hãy thử viết cả hai rồi xem chúng thay đổi thế nào từ đầu đến cuối câu chuyện."
+    }
+   ]
+  },
+  "ho-tro-viet-lach.md": {
+   "prior": "20261230-070020",
+   "before": "51e09b70854df9fe815d7037ca55ae8511d63d6c8c9a5bf5056b5fb7b64c5a6d",
+   "after": "2b0698c5a3cdfd04b793c4f1eaeb834edbfc4718e649c6bebdb387d2d81e161c",
+   "reason": "Thay quy kết về AI và người dùng bằng các tình huống biên tập có thể thử, giữ lời khuyên về dàn ý.",
+   "review": {
+    "before": 7710,
+    "after": 6518,
+    "exception": null
+   },
+   "sources": [
+    "Bản /van trước sửa SHA 51e09b70854df9fe815d7037ca55ae8511d63d6c8c9a5bf5056b5fb7b64c5a6d"
+   ],
+   "log": [
+    {
+     "line": 46,
+     "before": "Về mặt bản chất kỹ thuật sâu xa, các hệ thống thuật toán này hoàn toàn không thực sự có năng lực tư duy hay có bất kỳ một quan điểm cá nhân, lập trường chính trị nào riêng biệt, mà chúng chỉ đơn thuần làm nhiệm vụ dự đoán từ ngữ tiếp theo dựa trên những thuật toán xác suất thống kê được rút ra từ khối lượng văn bản khổng lồ đã được nạp vào để huấn luyện.",
+     "after": "Khi viết tiếp một câu, mô hình dự đoán những phần văn bản có thể nối vào đoạn đã có. Cả lời yêu cầu của bạn lẫn những dòng bản thảo gửi kèm đều góp phần định hình câu trả lời. Bởi thế, cùng một đoạn văn, yêu cầu viết cho gọn và yêu cầu giữ nguyên giọng kể có thể dẫn đến hai bản sửa rất khác nhau."
+    },
+    {
+     "line": 48,
+     "before": "Khả năng tính toán siêu việt này khiến chúng có khả năng đặc biệt trong việc tạo ra những câu văn nối tiếp nhau nghe có vẻ hợp lý, logic, mạch lạc và trôi chảy, dựa trên những gì đã được viết trước đó trong cùng một đoạn văn hoặc bài viết.",
+     "after": "Một câu nối rất êm với câu đứng trước vẫn có thể làm sai ý người viết. Chẳng hạn, từ chỗ hai sự việc xảy ra cùng lúc, chỉ cần thêm hai chữ vì thế, người đọc đã có thể hiểu sự việc trước gây ra sự việc sau."
+    },
+    {
+     "line": 50,
+     "before": "Vấn đề rủi ro bắt đầu nảy sinh khi ngày càng có nhiều người dùng trên toàn thế giới có chung một xu hướng là yêu cầu các công cụ Trí tuệ nhân tạo viết theo hướng rõ ràng, thể hiện sự chuyên nghiệp hoặc mang tính trung tính, những tiêu chí thoạt nghe có vẻ rất tích cực nhưng lại vô tình dẫn đến một hệ quả không hề mong muốn: Kết quả đầu ra từ hàng triệu người dùng khác nhau, ở nhiều bối cảnh quốc gia và văn hóa khác nhau, sẽ dần dần trở nên giống nhau đến mức đáng lo ngại.",
+     "after": "Ở cấp độ cả bài, nếu nhiều người cùng đưa một yêu cầu chung chung như viết cho chuyên nghiệp hơn, những bản sửa có thể giống nhau ở cách vào đề, cách chuyển đoạn và cả kiểu kết luận. Bạn sẽ nhận ra điều này rõ hơn nếu giữ lại bản ban đầu để so."
+    },
+    {
+     "line": 52,
+     "before": "Mặc dù một người dùng có kinh nghiệm và am hiểu sâu sắc về công cụ hoàn toàn có thể khéo léo yêu cầu hệ thống viết theo những giọng văn, cấu trúc và mức độ trang trọng khác biệt, từ đó tạo ra sự đa dạng nhất định trong sản phẩm cuối cùng; tuy nhiên, trên thực tế, phần lớn người dùng phổ thông thường có thói quen lười biếng sử dụng các thiết lập mặc định có sẵn, vốn dĩ luôn có khuynh hướng thiếu đi tính cụ thể, loại bỏ ngôn ngữ chuyên ngành và có xu hướng tạo ra những câu văn chung chung mà đa số người đọc cảm thấy có thể chấp nhận được, thay vì tạo ra những câu văn có sức nặng triết lý riêng biệt.",
+     "after": "Bạn có thể yêu cầu công cụ giữ cách xưng hô, câu ngắn hay nhịp kể chậm. Nhưng trước khi mô tả giọng văn bằng tính từ, hãy thử chỉ ra một chỗ trong bản gốc mà bạn muốn giữ nguyên và nói rõ vì sao."
+    },
+    {
+     "line": 54,
+     "before": "Đối với những công việc mang tính sự vụ hành chính thường nhật, chẳng hạn như việc soạn thảo một bản tóm tắt nội dung cuộc họp, một bức thư điện tử mang tính lịch sự xã giao thông thường, một thông báo nội bộ đơn giản hay việc yêu cầu một bản dịch thô phục vụ mục đích tham khảo tài liệu nhanh, sự đồng nhất hóa ngôn từ này hoàn toàn không phải là một vấn đề nghiêm trọng, bởi lẽ mục tiêu tối thượng của những văn bản này chủ yếu là để truyền đạt thông tin một cách nhanh chóng và chính xác nhất có thể, không hề đòi hỏi tính độc đáo hay dấu ấn cá nhân của người viết.",
+     "after": "Với thông báo đổi lịch họp, cách diễn đạt thống nhất lại có ích. Người nhận cần tìm nhanh giờ mới, địa điểm và việc phải chuẩn bị. Nếu mỗi phòng ban đặt những thông tin ấy ở một chỗ khác nhau, người đọc mất công tìm."
+    },
+    {
+     "line": 56,
+     "before": "Ngược lại hoàn toàn, đối với những thể loại văn bản đòi hỏi tính thuyết phục cao và bản sắc riêng không thể trộn lẫn, như một bài diễn thuyết truyền cảm hứng trước công chúng, một bài tranh luận nảy lửa trong không gian công cộng, một tác phẩm báo chí điều tra gai góc, một bài bình luận học thuật chuyên sâu hay một bộ tài liệu tư vấn chuyên môn phức tạp, sự đồng nhất hóa văn phong lại bất ngờ trở thành một điểm yếu chí mạng.",
+     "after": "Còn trong một lá thư xin lỗi, dùng đúng mẫu chưa chắc đã đủ. Người nhận muốn biết bạn có hiểu mình đã làm gì khiến họ buồn hay không. Hai chữ _bất tiện_ trong một mẫu thư có thể che mất chuyện họ đã đợi bạn suốt một buổi chiều."
+    },
+    {
+     "line": 60,
+     "before": "Bởi vì trong những thể loại văn bản đặc thù này, người viết cần phải chủ động đưa ra quyết định xem điều gì họ thực sự muốn độc giả lưu tâm, thông qua cách nhấn nhá câu chữ nghệ thuật, lựa chọn những ví dụ minh họa đắt giá, xây dựng hệ thống lập luận phản biện sắc bén và sử dụng những từ ngữ có chủ đích rõ ràng, tất cả những yếu tố tinh tế mang đậm tính người đó mà một thứ văn phong trơn tru, mặc định của máy móc thường không bao giờ có thể tái tạo được.",
+     "after": "Thử đọc hai cách viết, _Tôi xin lỗi vì sự bất tiện này_ và _Tôi xin lỗi vì đã để bạn chờ đến lúc thư viện đóng cửa._ Câu sau nhận trách nhiệm về một việc cụ thể. Nếu đó là chuyện đã xảy ra, đừng để lần sửa cho gọn xóa mất cả buổi chiều của người đợi."
+    },
+    {
+     "line": 68,
+     "before": "Xét về mặt kỹ thuật, đây thực chất là một hệ quả hoàn toàn tự nhiên của toàn bộ quá trình huấn luyện mô hình ngôn ngữ dựa trên khối lượng dữ liệu khổng lồ thu thập được, trong đó những cách diễn đạt phổ biến, xuất hiện với tần suất lặp lại cao sẽ được mô hình thuật toán ưu tiên tái tạo, trong khi những cách thức diễn đạt hiếm gặp hơn, dù cho chúng mang giá trị đặc thù cao, lại rất dễ bị hệ thống coi là những dữ liệu bất thường hoặc cần phải được điều chỉnh cho phù hợp với số đông.",
+     "after": "Giả sử bản thảo có câu _Mạ dặn tôi đem áo mưa._ Người biên tập có thể đổi mạ thành mẹ để độc giả ở nhiều vùng hiểu ngay. Nếu đây là lời kể về Huế, một tiếng mạ có khi lại cho ta nghe được cả giọng người đang đứng ở cửa. Muốn quyết định có nên đổi hay không, phải biết ai đang kể và kể cho ai."
+    },
+    {
+     "line": 70,
+     "before": "Thuật toán ưu tiên xác suất cao, đồng nghĩa với việc nó luôn đứng về phía ngôn ngữ của sự tầm thường.",
+     "after": "Cả hai cách gọi đều đúng. Điều dễ mất khi bạn chấp nhận một loạt thay đổi cùng lúc là cơ hội cân nhắc từng chữ như thế."
+    },
+    {
+     "line": 92,
+     "before": "Một văn bản khi đọc lên thấy trơn tru, mạch lạc tuyệt đối không bao giờ đồng nghĩa với việc nó thực sự chứa đựng những suy nghĩ sâu sắc, mang tính độc đáo hoặc đã được người viết cân nhắc kỹ lưỡng; đây là hai phạm trù hoàn toàn khác biệt nhau nhưng lại đang thường xuyên bị đánh đồng, nhầm lẫn trong nhận thức của rất nhiều người dùng thiếu kinh nghiệm.",
+     "after": "Bạn có thể kiểm tra ngay trên một câu rất trôi chảy. Hãy đánh dấu từng chỗ người viết chuyển từ quan sát sang giải thích rồi hỏi bằng chứng cho bước chuyển ấy nằm ở đâu."
+    },
+    {
+     "line": 102,
+     "before": "Đây là cái bẫy tâm lý tinh vi, đáng sợ nhất của việc lạm dụng công nghệ: Nó không hề ngang nhiên tước đoạt đi quyền viết của con người một cách trực tiếp, thô bạo, mà nó lại âm thầm, lặng lẽ định hình nên một khung tham chiếu chật hẹp mà trong đó con người buộc phải tư duy và diễn đạt theo sự sắp xếp của máy móc.",
+     "after": "Một bản nháp có mở đầu, ba đề mục và kết luận trông đã gần xong. Bởi thế, khi mở nó ra, ta dễ bắt tay sửa câu đầu tiên mà quên hỏi vì sao bài lại có đúng ba mục ấy."
+    },
+    {
+     "line": 104,
+     "before": "Một khi cấu trúc tổng thể, giọng điệu văn phong và trật tự logic triển khai ý tưởng đã được cỗ máy tự động thiết lập sẵn, người dùng sẽ lập tức rơi vào một tình trạng tâm lý khó thoát khỏi cái khung tham chiếu đã được định hình đó, bởi lẽ tâm lý tự nhiên của con người luôn có xu hướng lười biếng, ngại thay đổi những gì đã được dọn ra, bày sẵn một cách hoàn chỉnh, ngay cả khi lý trí của họ nhận thức được một cách rõ ràng rằng cấu trúc đó có thể chưa phải là một sự lựa chọn tối ưu nhất cho ý tưởng mà họ thực sự khát khao muốn truyền tải.",
+     "after": "Chẳng hạn, bạn muốn viết về một thư viện ít người đến. Dàn ý gợi sẵn có thể chia nguyên nhân theo số đầu sách, diện tích và kinh phí. Nếu điều khiến bạn chú ý lại là thư viện đóng cửa đúng lúc học sinh tan trường, bạn sẽ đặt chi tiết ấy ở đâu?"
+    },
+    {
+     "line": 106,
+     "before": "Hiện tượng tâm lý này, đôi khi được giới chuyên môn gọi là hiệu ứng neo trong khoa học hành vi, đã trực tiếp khiến cho người viết dần dần bị giáng cấp, trở thành một người biên tập thụ động chuyên đi sửa lỗi cho những ý tưởng của máy móc, thay vì tự hào đứng ở vị trí là tác giả chủ động của chính văn bản mà mình đứng tên.",
+     "after": "Trong ví dụ này, dàn ý ban đầu có thể trở thành một cái neo. Cứ tìm chỗ cho giờ đóng cửa trong ba mục có sẵn, bạn dễ bỏ qua một cách viết khác: Bắt đầu từ thời khóa biểu của người đọc."
+    },
+    {
+     "line": 108,
+     "before": "Về mặt dài hạn, thói quen độc hại này chắc chắn có thể làm suy yếu nghiêm trọng năng lực tư duy độc lập và khả năng tự xây dựng lập luận từ đầu của chính người viết, một hệ quả mang tính tích lũy tiêu cực mà không phải bất kỳ ai cũng có thể nhận thức được ngay từ những lần sử dụng công cụ đầu tiên.",
+     "after": "Để thử xem mình có đang lệ thuộc vào dàn ý ấy không, hãy tạm đóng bản nháp và kể lại cho một người bạn nghe điều mình vừa phát hiện. Nếu câu chuyện mở ra theo một trật tự khác, hãy đặt hai cách kể cạnh nhau trước khi sửa tiếp."
+    },
+    {
+     "line": 124,
+     "before": "Theo quan điểm học thuật sâu sắc được Tiến sĩ Byron Mason đề xuất, một quy trình viết lách thực sự hiệu quả khi có sự tham gia hỗ trợ của máy móc cần phải được bắt đầu từ một giai đoạn mang tính bản lề diễn ra trước khi người viết nhập bất kỳ một câu lệnh hay từ khóa nào vào công cụ.",
+     "after": "Trong cách làm mà Byron Mason gợi ý, phần việc đầu tiên diễn ra trước khi người viết mở công cụ. Bạn thử ghi một câu về điều mình muốn người đọc hiểu sau khi gấp bài lại."
+    },
+    {
+     "line": 126,
+     "before": "Cụ thể hơn, với cùng một ý định viết lách ban đầu, người viết luôn luôn nên tự mình nỗ lực xây dựng một dàn ý tổng thể, tự mình quyết định các luận điểm chính yếu sẽ được trình bày trong bài, tự tay lựa chọn những ví dụ minh họa thực tiễn phù hợp, xác định rõ ràng đối tượng độc giả mục tiêu mà bài viết đang hướng đến, cũng như tự mình hình dung ra cách thức triển khai mạch ý logic từ đầu đến cuối bài viết.",
+     "after": "Dưới câu ấy, ghi bằng chứng bạn đã có và điều còn phải hỏi. Với bài về thư viện, tấm biển ghi giờ mở cửa cho bạn một mốc giờ. Muốn biết mốc ấy có làm học sinh lỡ buổi đọc hay không, bạn còn cần biết các em tan học lúc nào, đi bao xa và có thể đến vào những ngày nào khác."
+    },
+    {
+     "line": 128,
+     "before": "Chỉ sau khi đã hoàn thành xuất sắc giai đoạn chuẩn bị mang tính tư duy độc lập cao độ này, người viết mới nên cho phép bản thân chuyển sang sử dụng công cụ để hỗ trợ hoàn thiện phần việc còn lại của toàn bộ quá trình soạn thảo. Máy móc chỉ nên được gọi đến khi con người đã biết chính xác mình muốn nói gì.",
+     "after": "Ngay cả khi chưa biết sẽ kết luận thế nào, bạn vẫn có thể nhờ AI chỉ ra những giả định trong dàn ý. Một yêu cầu có ích lúc này là _Hãy tìm một cách giải thích khác cho việc ít người đến thư viện và cho biết cần thêm dữ liệu nào để phân biệt hai cách giải thích._"
+    },
+    {
+     "line": 130,
+     "before": "Nguyên tắc làm việc này, dù nghe qua có vẻ đơn giản và mang tính thủ công, nhưng lại mang một tính ứng dụng cao trong việc bảo đảm một cách chắc chắn rằng suy nghĩ của chính bản thân tác giả và cấu trúc tổng thể của bài viết luôn luôn được đặt ở vị trí ưu tiên tối thượng, vượt lên trên so với sự trau chuốt đơn thuần về mặt từ ngữ bề ngoài mà máy móc có thể mang lại.",
+     "after": "Giả sử công cụ gợi ý rằng học sinh ít đến vì các em đã tìm được sách điện tử. Bạn vừa có thêm một câu hỏi để đem theo khi gặp học sinh, chứ chưa có thêm một kết quả để viết vào bài."
+    },
+    {
+     "line": 132,
+     "before": "Khi người viết đã tự trang bị sẵn cho mình một khung tư duy rõ ràng, bao gồm luận điểm sắc bén, ví dụ minh họa và mạch triển khai liền mạch, sự hỗ trợ của hệ thống thuật toán ở giai đoạn sau sẽ chỉ tập trung duy nhất vào việc làm cho những ý tưởng đã có sẵn đó trở nên rõ ràng hơn, mạch lạc hơn và mang tính thuyết phục cao hơn, thay vì để máy móc tự do tung hoành tự ý quyết định nội dung cốt lõi của toàn bộ bài viết.",
+     "after": "Trong sổ ghi chép, bạn có thể dành một trang cho những gì đã quan sát và một trang cho điều còn phỏng đoán. Khi chuyển một ý từ trang sau sang trang trước, hãy ghi bên cạnh ngày bạn kiểm tra và căn cứ khiến bạn đổi ý."
+    },
+    {
+     "line": 134,
+     "before": "Đây là lằn ranh khác biệt mang tính căn bản nhất giữa việc dùng máy móc như một công cụ đắc lực phục vụ cho tư duy của con người, và việc hèn nhát để cho máy móc thay thế hoàn toàn công đoạn tư duy sáng tạo đó. Sự chủ động này giúp duy trì tính nguyên bản, đảm bảo rằng mỗi bài viết mang một DNA tư tưởng riêng biệt không thể sao chép.",
+     "after": "Có khi một câu trả lời của học sinh khiến bạn phải bỏ cả dàn ý ban đầu. Khả năng đổi hướng khi bằng chứng thay đổi cũng là một cách làm chủ bài viết."
+    },
+    {
+     "line": 136,
+     "before": "Trong thực tiễn áp dụng hằng ngày, nguyên tắc này đòi hỏi người viết phải trang bị cho mình một mức độ kỷ luật thép nhất định, bởi vì sức cám dỗ của việc để hệ thống đảm nhận toàn bộ công việc ngay từ đầu, như đã được phân tích kỹ ở phần trước, là khổng lồ, đặc biệt là trong bối cảnh người viết phải đối mặt với áp lực thời gian khủng khiếp của khối lượng công việc hằng ngày.",
+     "after": "Lúc sát giờ nộp bài, phần khó nhất thường là quyết định dừng ở đâu. Nếu chưa kịp gặp học sinh, bạn vẫn có thể đối chiếu lịch học với giờ mở cửa và nêu rõ khoảng thời gian hai bên không khớp."
+    },
+    {
+     "line": 138,
+     "before": "Tuy nhiên, chính việc kiên trì duy trì kỷ luật này mới bảo đảm một cách tuyệt đối rằng sản phẩm cuối cùng khi ra mắt thực sự phản ánh tư duy, trí tuệ và quan điểm của người viết, chứ tuyệt đối không phải là một tập hợp các ý tưởng vô hồn được máy móc lựa chọn và sắp xếp một cách ngẫu nhiên theo xác suất thống kê.",
+     "after": "Đọc lại nhan đề lúc này sẽ thấy ngay sự khác biệt. _Thư viện đóng cửa lúc học sinh tan trường_ là điều có thể kiểm tra trên hai tờ thông báo. _Học sinh bỏ thư viện vì giờ mở cửa_ lại là một kết luận bạn chưa có đủ căn cứ để đưa ra."
+    },
+    {
+     "line": 140,
+     "before": "Đối với những thể loại văn bản đặc thù đòi hỏi tính nguyên bản cực cao như một bài báo phân tích tình hình, bình luận học thuật sâu sắc hay đề xuất chính sách vĩ mô, việc tuân thủ nghiêm ngặt nguyên tắc xây dựng dàn ý trước khi dùng công cụ gần như là một điều kiện bắt buộc mang tính sống còn để bảo đảm chất lượng và tính xác thực của sản phẩm cuối cùng.",
+     "after": "Với bài báo phân tích hay đề xuất chính sách, hãy giữ dàn ý, bản ghi nguồn và bản đã sửa cạnh nhau. Khi một đồng nghiệp hỏi vì sao bạn chọn kiến nghị thay đổi giờ mở cửa thay vì mua thêm sách, bạn cần chỉ được dữ liệu nào khiến mình đi đến lựa chọn ấy."
+    },
+    {
+     "line": 160,
+     "before": "Ngược lại hoàn toàn, nếu người viết lười biếng giao phó hoàn toàn công đoạn phán đoán ban đầu, tức là việc quan trọng nhất bao gồm hình thành ý tưởng, xác định luận điểm cốt lõi và quyết định hướng tiếp cận vấn đề, cho máy móc thực hiện thay mình, thì sản phẩm cuối cùng, dù bề mặt có vẻ trôi chảy về mặt hình thức, chắc chắn sẽ bị yếu đi một cách đáng kể về mặt chất lượng tư duy và triệt tiêu tính nguyên bản.",
+     "after": "Còn nếu một người nhận bản nháp, thay vài từ rồi ký tên mà không biết những con số lấy ở đâu, thì dù sửa đến mấy lượt, phần kiểm chứng vẫn còn nguyên. Có khi một câu giữ nguyên sau khi đối chiếu với sổ gốc lại đòi hỏi nhiều công việc hơn cả đoạn vừa được viết lại."
+    },
+    {
+     "line": 184,
+     "before": "Tuy nhiên, giới chuyên môn cũng cần phải mạnh mẽ nhấn mạnh rằng cho dù công cụ có được các kỹ sư thiết kế tốt và ưu việt đến đâu theo hướng hỗ trợ tư duy, thì cái nguyên tắc gác cổng cuối cùng vẫn cần do chính người dùng có trách nhiệm thiết lập và duy trì bằng kỷ luật cá nhân, chứ tuyệt đối không thể hoàn toàn phó thác sinh mệnh văn bản cho thiết kế kỹ thuật của công cụ.",
+     "after": "Dù công cụ có hiển thị từng thay đổi, người viết vẫn phải quyết định khi nào cần mở lại tài liệu gốc. Chẳng hạn, để biết nên viết số lượt mượn hay số người mượn, phải xem thư viện ghi gì ở đầu cột thống kê."
+    },
+    {
+     "line": 186,
+     "before": "Nguyên tắc cốt lõi mang tính đạo đức cần luôn được ghi nhớ là người dùng tuyệt đối không bao giờ nên yêu cầu máy móc đưa ra những nhận định mà bản thân họ chưa tự mình suy nghĩ và quyết định được, bởi lẽ việc làm này đồng nghĩa với việc họ đang tự nguyện chuyển giao quyền phán đoán, vốn là bản chất cốt lõi của công việc viết lách có giá trị, sang cho một hệ thống vận hành hoàn toàn dựa trên xác suất thống kê toán học chứ không hề dựa trên sự thấu hiểu bối cảnh và trách nhiệm giải trình như một con người thực thụ.",
+     "after": "Bạn có thể hỏi máy về một nhận định mình chưa từng nghĩ tới. Thậm chí, đó có thể là phần hữu ích nhất của buổi làm việc. Hãy thử yêu cầu công cụ đưa ra lý lẽ mạnh nhất chống lại kết luận của bạn, rồi tìm trong tài liệu xem lý lẽ ấy đứng vững đến đâu."
+    },
+    {
+     "line": 188,
+     "before": "Cho dù công nghệ tương lai có phát triển thần tốc đến đâu đi chăng nữa, thì trách nhiệm đạo đức cuối cùng về nội dung và quan điểm được trình bày trong một văn bản vẫn luôn thuộc về người đứng tên tác giả, và do đó cái quyền quyết định cốt lõi cũng cần phải được người đó nắm giữ một cách chặt chẽ.",
+     "after": "Nếu lý lẽ ấy làm bạn đổi ý, hãy ghi lại bằng chứng đã thuyết phục mình. Đến lúc có người hỏi, bạn có thể mở đúng trang sách, đúng bảng số liệu hoặc đúng đoạn ghi âm để cùng họ xem lại."
+    },
+    {
+     "line": 202,
+     "before": "Một luận điểm đáng chú ý và mang tính đột phá trong cách tiếp cận vấn đề này là quan điểm mạnh mẽ cho rằng Việt Nam hoàn toàn không cần thiết phải mù quáng sao chép nguyên vẹn cái tư duy thực dụng về năng suất vốn đang rất phổ biến tại các trung tâm công nghệ hàng đầu như Thung lũng Silicon, đồng thời cũng hoàn toàn không cần phải lo ngại một cách thái quá về vấn đề gian lận học thuật theo đúng cái cách mà nhiều trường đại học lớn ở phương Tây đang phải mệt mỏi trải qua.",
+     "after": "Một tòa soạn nhận hai bản tin về cùng một quyết định thay đổi giờ mở cửa thư viện. Bản thứ nhất đến sớm hơn 10 phút. Bản thứ hai ghi thêm rằng lịch mới chỉ áp dụng vào ngày thường. Nếu bạn đọc định đến vào sáng thứ bảy, chi tiết nào có ích hơn?"
+    },
+    {
+     "line": 204,
+     "before": "Đây thực sự là một góc nhìn có giá trị định hướng rất lớn, bởi lẽ nó tôn trọng và thừa nhận rằng bối cảnh văn hóa, nền tảng giáo dục và môi trường nghề nghiệp của Việt Nam luôn có những đặc thù riêng biệt, do đó không nhất thiết phải gò ép rập khuôn theo những mô hình đã được xây dựng ở những bối cảnh hoàn toàn khác biệt, mặc dù cho những mô hình ngoại nhập đó có thể đã trải qua quá trình thử nghiệm và điều chỉnh lâu dài hơn.",
+     "after": "Tốc độ vẫn đáng kể. Nếu thư viện đóng cửa đột xuất sáng nay, bản tin đến sau giờ tan học có thể đã quá muộn. Câu hỏi của người biên tập là có thể rút ngắn khâu nào mà vẫn giữ được chi tiết giúp người đọc quyết định có nên lên đường."
+    },
+    {
+     "line": 206,
+     "before": "Sự lo âu của các nền giáo dục phương Tây bắt nguồn từ cách họ đánh giá sinh viên, trong khi chúng ta có thể thiết kế lại phương pháp đánh giá để vô hiệu hóa những công cụ gian lận đó.",
+     "after": "Trong lớp học, mục đích lại khác. Nếu bài tập yêu cầu sinh viên tập tóm tắt một văn bản, nhờ công cụ làm sẵn bản tóm tắt có thể lấy mất chính phần việc cần luyện. Nếu đề bài yêu cầu tìm lỗi trong một bản tóm tắt, bản do máy viết có thể trở thành tài liệu cho cả lớp cùng đọc."
+    },
+    {
+     "line": 208,
+     "before": "Tư duy đề cao năng suất kiểu Thung lũng Silicon, vốn thường mù quáng nhấn mạnh vào tốc độ sản xuất, quy mô mở rộng và hiệu suất tối đa, hoàn toàn có thể phù hợp với những mục tiêu kinh doanh cụ thể trong lĩnh vực công nghệ cao, nhưng khi bị đem áp dụng một cách máy móc, giáo điều vào lĩnh vực viết lách học thuật hay báo chí chuyên sâu, tư duy này mang theo một nguy cơ khổng lồ đẩy người viết vào xu hướng chỉ chăm chăm ưu tiên khối lượng sản phẩm tạo ra hơn là đầu tư cho chất lượng tư duy.",
+     "after": "Bởi vậy, khi tham khảo quy định của một tòa soạn hay trường đại học ở nước ngoài, điều đáng hỏi trước tiên là họ muốn bảo vệ khâu nào của công việc. Người làm tin cần kịp giờ phát. Người dạy cần biết sinh viên có tự đọc được tài liệu hay chưa."
+    },
+    {
+     "line": 210,
+     "before": "Đây là một hệ quả đi ngược lại hoàn toàn với những giá trị cốt lõi, thiêng liêng của các thể loại văn bản luôn đòi hỏi chiều sâu suy nghĩ và tính chính xác tuyệt đối.",
+     "after": "Giả sử bạn dành 15 phút để đối chiếu một thông báo bằng tiếng Anh với bản tin tiếng Việt. Công cụ có thể giúp đặt hai bản cạnh nhau, đánh dấu giờ giấc, tên riêng và những câu có điều kiện. Phần thời gian tiết kiệm được có thể dành để gọi lại nơi ra thông báo."
+    },
+    {
+     "line": 212,
+     "before": "Hoàn toàn tương tự, nỗi lo âu thường trực về các hành vi gian lận học thuật liên quan đến công nghệ này tại nhiều trường đại học ở phương Tây, dù có những cơ sở chính đáng trong bối cảnh học thuật của họ, cũng tuyệt đối không nhất thiết phải trở thành một cái khuôn mẫu duy nhất để hệ thống giáo dục Việt Nam bắt buộc tham chiếu khi xây dựng chính sách và ban hành các quy định về việc sử dụng công cụ trong môi trường giáo dục và nghề nghiệp nước nhà.",
+     "after": "Nếu gặp chữ _may_ trong câu nói thư viện có thể mở thêm vào cuối tuần, hãy coi chừng bản dịch _sẽ mở._ Chỉ một chữ ấy đủ khiến độc giả hiểu một phương án đang được cân nhắc thành lịch đã chốt."
+    },
+    {
+     "line": 214,
+     "before": "Thay vào đó, giới cầm bút và học thuật người Việt hoàn toàn có đủ năng lực để tự xây dựng một cách tiếp cận mang đậm dấu ấn riêng đối với việc viết lách có công cụ hỗ trợ, cho dù là được thực hiện bằng cả tiếng Việt lẫn tiếng Anh, sao cho các tác phẩm vừa đủ mức độ mạch lạc và tính chuyên nghiệp cao để phục vụ hiệu quả cho các hoạt động giao lưu học thuật và nghề nghiệp mang tính toàn cầu, lại vừa khéo léo bám sát được bối cảnh văn hóa và bảo tồn được cách tư duy đặc trưng của người Việt.",
+     "after": "Đến lượt chuyển một bài tiếng Việt sang tiếng Anh, bạn cũng có thể gặp điều ngược lại. Một cách xưng hô cho biết cả quan hệ họ hàng trong bản gốc có thể chỉ còn là một đại từ trong bản dịch."
+    },
+    {
+     "line": 216,
+     "before": "Cách tiếp cận dung hòa này gay gắt đòi hỏi một sự cân bằng tinh tế: Chúng ta tuyệt đối không hèn nhát né tránh công nghệ vì lo ngại đánh mất bản sắc, nhưng đồng thời cũng không dễ dãi áp dụng công nghệ một cách thiếu chọn lọc theo những chuẩn mực xa lạ được xây dựng cho các bối cảnh khác biệt.",
+     "after": "Nhớ lại tiếng mạ ở đầu bài. Nếu nhân vật đang gọi mẹ giữa chợ, người dịch có thể chọn một tiếng gọi thân thuộc. Nhưng nếu người kể vừa nhận ra một người đồng hương nhờ nghe tiếng mạ, bản dịch cần giúp độc giả hiểu vì sao chỉ một tiếng gọi lại tiết lộ được quê quán."
+    },
+    {
+     "line": 218,
+     "before": "Đây là một quá trình dài hơi đòi hỏi sự chủ động không ngừng trong việc thử nghiệm, đánh giá và điều chỉnh liên tục từ chính cộng đồng người viết, người dạy viết và các tổ chức quản lý liên quan tại Việt Nam, thay vì cứ mãi chờ đợi và hèn nhát áp dụng một cách thụ động những mô hình đã được định hình sẵn từ nơi khác mang về.",
+     "after": "Một cách thử là nhờ người chưa đọc bản gốc kể lại vì sao hai nhân vật bắt chuyện. Nếu họ tưởng hai người đã quen nhau từ trước, bạn biết cần xem lại câu nào."
+    },
+    {
+     "line": 220,
+     "before": "Chúng ta phải là người làm chủ luật chơi trên sân nhà của mình.",
+     "after": "Đó cũng là lúc có thể cân nhắc xem nên giữ tiếng địa phương, thêm một chi tiết trong lời kể hay giải thích ngắn ở lần xuất hiện đầu tiên."
+    }
+   ]
+  },
+  "tu-su.md": {
+   "prior": "20261230-070020",
+   "before": "398ac3a15e28a18fb8ee5a5de78b8cceb02769375b31277e5c9d2a948a80db63",
+   "after": "aafc400268ef802ca5e26328f834b2399bd1d2445eed9a5486357b9933f8b310",
+   "reason": "Gỡ 7 dấu nghiêng dính chữ, phân biệt trình tự và nhân quả, làm rõ ngôi kể qua cùng cảnh, đối chiếu ghi chú nhà văn.",
+   "review": {
+    "before": 6997,
+    "after": 6856,
+    "exception": null
+   },
+   "sources": [
+    "Bản /van trước sửa SHA 398ac3a15e28a18fb8ee5a5de78b8cceb02769375b31277e5c9d2a948a80db63",
+    "Danh mục nội bộ đối chiếu huong-dan-tan-van.md và tu-dien-van-chuong.md"
+   ],
+   "log": [
+    {
+     "line": 36,
+     "before": "Một chiếc xe nằm bên đường có thể là chi tiết tả cảnh. Khi có người nhận ra chiếc xe, dừng lại rồi quay về gọi người giúp, ta bắt đầu theo dõi một chuỗi sự việc. Chính việc này dẫn đến việc kia làm nên mạch kể.",
+     "after": "Thử kể lại một lần bạn đi học muộn. Bạn ra khỏi nhà lúc mấy giờ, dọc đường xảy ra chuyện gì, khi bạn đến lớp thì các bạn đang làm gì? Trả lời lần lượt ba câu hỏi ấy, bạn đã có một bản kể ngắn."
+    },
+    {
+     "line": 38,
+     "before": "Đây là hình thức văn xuôi kết hợp nhiều yếu tố nghệ thuật: Từ cách xây dựng cốt truyện logic, khắc họa nhân vật sinh động, đến việc sử dụng ngôn ngữ để truyền tải cảm xúc và thông điệp sâu sắc.",
+     "after": "Bây giờ hãy mở đầu bằng cảnh bạn đứng ngoài cửa lớp. Từ chỗ ấy, bạn nhìn thấy gì qua ô cửa? Có thể một bạn ở bàn đầu đã thấy bạn từ lâu mà vẫn chưa dám ra hiệu."
+    },
+    {
+     "line": 40,
+     "before": "Trong phần này, chúng ta sẽ cùng tìm hiểu chi tiết về bản chất của văn tự sự, những đặc điểm nổi bật giúp phân biệt nó với các thể loại khác, và lý do tại sao đây là kỹ năng quan trọng không chỉ trong học tập mà còn trong đời sống hàng ngày.",
+     "after": "Người đọc biết bạn đến muộn, nhưng chưa biết vì sao. Bạn có thể để thầy giáo hỏi rồi mới kể chuyện dọc đường. Bạn cũng có thể để người bạn ngồi bàn đầu kể lại cảnh cả lớp đang chờ."
+    },
+    {
+     "line": 42,
+     "before": "Việc nắm vững những kiến thức cơ bản này sẽ giúp bạn có nền tảng vững chắc để phát triển kỹ năng viết bài văn tự sự một cách chuyên nghiệp và hiệu quả.",
+     "after": "Cùng một buổi sáng, chỉ cần đổi nơi bắt đầu và người kể, ta đã có những cách dẫn người đọc đi qua câu chuyện khác nhau. Vậy điều gì giúp ta nhận ra cả hai bản đều là tự sự?"
+    },
+    {
+     "line": 46,
+     "before": "Văn tự sự là gì? Đây là câu hỏi mà nhiều người học viết thường đặt ra khi bắt đầu hành trình sáng tác. Về bản chất, văn tự sự là thể loại văn xuôi có nhiệm vụ kể lại một sự việc, một câu chuyện hoặc một chuỗi sự kiện diễn ra theo trình tự thời gian nhất định.",
+     "after": "Tự sự là cách kể lại một hoặc nhiều sự việc có liên hệ với nhau. Ta có thể kể từ lúc đứa trẻ rời cổng trường cho đến khi nó nhận ra chiếc xe của bố. Ta cũng có thể bắt đầu bằng cái quay đầu bất ngờ của nó rồi mới kể vì sao nó đã đợi ở cổng trường lâu đến thế."
+    },
+    {
+     "line": 48,
+     "before": "Khác với văn miêu tả tập trung vào việc khắc họa chân dung, cảnh vật, hay [văn nghị luận](https://nhavan.vn/bai-viet/nghi-luan) hướng đến phân tích, đánh giá vấn đề, văn tự sự chú trọng đến yếu tố kể chuyện_tức là tái hiện lại diễn biến của sự việc một cách sinh động và có mạch lạc._",
+     "after": "Cùng một chiếc xe, bài miêu tả có thể dừng lâu ở vết xước trên bình xăng. Một bài [văn nghị luận](https://nhavan.vn/bai-viet/nghi-luan) có thể bàn về việc đón trẻ ở cổng trường. Trong câu chuyện vừa kể, điều đáng chú ý ở vết xước là nhờ nó mà đứa trẻ nhận ra xe nhà mình giữa bao nhiêu chiếc xe giống nhau."
+    },
+    {
+     "line": 60,
+     "before": "Mỗi bài văn tự sự đều có một cốt truyện với đầy đủ các yếu tố: Mở đầu giới thiệu bối cảnh và nhân vật, phần thân bài triển khai sự việc qua các giai đoạn khởi, thừa, chuyển, hợp, và phần kết thúc tổng kết lại câu chuyện cùng bài học rút ra.",
+     "after": "Một cách dựng cốt truyện quen thuộc là giới thiệu hoàn cảnh, kể những biến cố làm tình thế thay đổi rồi cho biết chuyện kết thúc ra sao. Khi tập viết, bạn có thể dựa vào bốn bước khởi, thừa, chuyển, hợp. Đến lúc kể, bạn vẫn có quyền mở đầu ngay ở chỗ tình thế đổi khác."
+    },
+    {
+     "line": 62,
+     "before": "Trình tự thời gian trong văn tự sự thường tuân theo quy luật nhân quả: Sự việc này dẫn đến sự việc khác một cách tự nhiên và hợp lý.",
+     "after": "Hai sự việc xảy ra nối tiếp nhau chưa chắc đã có quan hệ nhân quả. Hãy so sánh _Tôi quay đầu lại. Bố gọi._ với _Nghe bố gọi, tôi quay đầu lại._ Câu sau cho biết vì sao người kể quay đầu. Câu trước để ngỏ lý do ấy."
+    },
+    {
+     "line": 64,
+     "before": "Đặc điểm thứ hai là sự hiện diện của nhân vật_những con người sống động với tính cách, hành động và lời nói riêng biệt. Nhân vật trong văn tự sự không nhất thiết phải hoàn hảo, mà quan trọng là phải chân thực và có sức thuyết phục. Đặc điểm thứ ba nằm ở không gian và thời gian cụ thể._",
+     "after": "Đặc điểm thứ hai là nhân vật. Ta nhận ra tính cách một người qua việc họ làm, lời họ nói và cả những lúc họ im lặng. Hai người cùng đến đón con muộn, người vừa xuống xe đã rối rít xin lỗi, người lại lẳng lặng lấy áo mưa trùm cho con."
+    },
+    {
+     "line": 66,
+     "before": "Một bài văn tự sự hay luôn đặt câu chuyện trong một bối cảnh xác định: Nơi nào, lúc nào, hoàn cảnh ra sao. Yếu tố này giúp người đọc dễ dàng hình dung và đồng cảm với tình huống được kể. Đặc điểm thứ tư là sự kết hợp hài hòa giữa tự sự và các yếu tố phụ trợ khác như miêu tả, biểu cảm và đối thoại.",
+     "after": "Đặc điểm thứ ba là bối cảnh. Chỉ cần cho biết sân trường đã vắng và bác bảo vệ đang kéo cổng, bạn đã gợi được cả nơi chốn lẫn thời điểm. Đặc điểm thứ tư cũng hiện ra trong câu ấy: Lời kể có thể đan với miêu tả, biểu cảm và đối thoại."
+    },
+    {
+     "line": 68,
+     "before": "Trong văn tự sự và miêu tả lớp 6, các em học cách xen kẽ việc kể chuyện với những đoạn miêu tả ngắn gọn về nhân vật hay cảnh vật để bài văn thêm phần sinh động. Cuối cùng, văn tự sự luôn mang một thông điệp hoặc bài học nhất định_đó có thể là sự trưởng thành, bài học về tình bạn, hay nhận thức mới về cuộc sống._",
+     "after": "Khi viết bài tự sự ở lớp 6, bạn có thể thử kết thúc ngay ở hành động cuối cùng của nhân vật. Nếu cảnh người bố trùm áo mưa cho con đã gợi được điều bạn muốn nói, có cần thêm một câu giải thích tình cha con là gì nữa không?"
+    },
+    {
+     "line": 110,
+     "before": "Sau khi chọn chủ đề, bước tiếp theo là xác định trọng tâm của câu chuyện. Mỗi bài văn tự sự cần có một điểm nhấn_đó có thể là khoảnh khắc bạn nhận ra điều gì đó, một tình huống bất ngờ, hay một cảm xúc đặc biệt. Hãy tự hỏi: _Tôi muốn người đọc cảm nhận được điều gì sau khi đọc xong câu chuyện này?_ Câu trả lời sẽ giúp bạn định hướng cách kể và lựa chọn chi tiết để đưa vào bài viết._",
+     "after": "Sau khi chọn chủ đề, hãy xác định trọng tâm câu chuyện. Đó có thể là khoảnh khắc bạn nhận ra điều gì đó, một tình huống bất ngờ hay một cảm xúc khó quên. Hãy tự hỏi: _Tôi muốn người đọc cảm nhận được điều gì sau khi đọc xong câu chuyện này?_ Câu trả lời sẽ giúp bạn chọn cách kể và những chi tiết cần giữ."
+    },
+    {
+     "line": 234,
+     "before": "_Cô kể cho tôi nghe về những nhà văn lớn như Nam Cao, Nguyễn Minh Châu, họ không phải là thiên tài bẩm sinh mà là những người làm việc chăm chỉ, đọc hàng nghìn cuốn sách, viết hàng nghìn trang giấy, trải nghiệm cuộc sống sâu sắc mới tạo nên những tác phẩm bất hủ._",
+     "after": "_Cô kể cho tôi nghe về công việc viết văn của Nam Cao (1915 – 1951) và Nguyễn Minh Châu (1930 – 1989). Trước đó, tôi chỉ biết đến những trang văn được chọn in trong sách. Ít khi tôi nghĩ đến chuyện một nhà văn cũng phải ngồi trước trang giấy, viết đi rồi sửa lại._"
+    },
+    {
+     "line": 302,
+     "before": "Bí quyết thứ hai là tạo ra một điểm nhấn trong câu chuyện_một khoảnh khắc đặc biệt mà tất cả các sự kiện hướng đến. Đây có thể là phần cao trào, là khoảnh khắc nhận ra, hay là tình huống bất ngờ làm thay đổi cục diện. Một câu chuyện có điểm nhấn rõ ràng sẽ luôn hấp dẫn hơn một câu chuyện kể đều đều từ đầu đến cuối._",
+     "after": "Bí quyết thứ hai là biết kể chậm lại ở điểm nhấn của câu chuyện. Một buổi đợi bố có thể kể gọn trong vài dòng. Còn mấy giây từ lúc nhận ra chiếc xe đến lúc quyết định chạy theo, bạn có thể dành hẳn một đoạn để kể."
+    },
+    {
+     "line": 314,
+     "before": "Văn tự sự là gì? Qua những trang viết trên đây, tôi hy vọng bạn đã có câu trả lời toàn diện và sâu sắc cho câu hỏi này. Văn tự sự không chỉ đơn thuần là một thể loại văn học được dạy trong nhà trường, mà còn là nghệ thuật kể chuyện_một kỹ năng sống quan trọng giúp chúng ta ghi lại ký ức, chia sẻ trải nghiệm và kết nối với người khác._",
+     "after": "Thử trở lại cổng trường ở đầu bài. Lần này, bạn hãy viết hai đoạn thật ngắn về cùng một buổi tan học. Giữ nguyên vị trí chiếc xe và giờ đón con. Điều duy nhất bạn đổi là người xưng tôi."
+    },
+    {
+     "line": 316,
+     "before": "Từ những bài văn tự sự mẫu lớp 6 đơn giản về kỷ niệm gia đình, đến những bài văn tự sự lớp 9 sâu sắc về sự trưởng thành, mỗi tác phẩm đều mang trong mình dấu ấn riêng của người viết và những giá trị nhân văn vượt thời gian.",
+     "after": "Ở đoạn thứ nhất, đứa trẻ kể. Nó có thể đếm được những người bạn đã lần lượt ra về, nhớ mình đã đứng chờ ở chỗ nào và kể lúc nào nó bắt đầu giận bố."
+    },
+    {
+     "line": 318,
+     "before": "Để viết tốt văn tự sự, bạn cần có ba yếu tố: Hiểu biết về lý thuyết, thực hành đều đặn và sự chân thành trong cách kể. Hãy bắt đầu từ những điều nhỏ nhất_viết nhật ký mỗi ngày, quan sát cuộc sống xung quanh, đọc nhiều và học hỏi từ những tác phẩm hay._",
+     "after": "Ở đoạn thứ hai, người bố kể. Ông biết điều gì đã giữ chân mình trên đường. Khi tới nơi, ông thấy con đứng khoanh tay. Ông có thể nghĩ con đang giận, nhưng cũng có thể tưởng con lạnh."
+    },
+    {
+     "line": 320,
+     "before": "Đừng ngại thất bại hay nhận xét, vì mỗi lần viết đều là một bước tiến trong hành trình rèn luyện kỹ năng. Nhớ rằng, không có công thức chung nào cho một bài văn hoàn hảo, nhưng có những nguyên tắc cơ bản mà bạn cần nắm vững: Cốt truyện rõ ràng, nhân vật sống động, chi tiết cụ thể, ngôn ngữ chân thực và thông điệp ý nghĩa.",
+     "after": "Bây giờ hãy đặt hai đoạn cạnh nhau. Gạch dưới những điều người kể tận mắt thấy, khoanh tròn chỗ họ đoán. Nếu người bố biết con đã đợi bao lâu, trong bài có chi tiết nào cho biết ông đã nhìn đồng hồ, hỏi con hay nghe bác bảo vệ kể lại không?"
+    },
+    {
+     "line": 322,
+     "before": "Văn tự sự là cầu nối giữa quá khứ và hiện tại, giữa cá nhân và cộng đồng, giữa trải nghiệm và bài học.",
+     "after": "Bạn có thể giữ lại cả một phỏng đoán sai. Người bố tưởng con lạnh nên đưa áo. Đứa trẻ đang giận lại quay đi. Chỉ một cử chỉ thôi, hai người đã có hai chuyện khác nhau để kể."
+    },
+    {
+     "line": 324,
+     "before": "Mỗi câu chuyện bạn viết ra không chỉ giúp bạn hiểu rõ hơn về chính mình mà còn có thể chạm đến trái tim của người đọc, khiến họ nhìn lại cuộc sống của chính họ dưới một góc độ mới. Đó là sức mạnh kỳ diệu của văn chương nói chung và văn tự sự nói riêng.",
+     "after": "Nếu muốn hai người hiểu nhau ngay lúc ấy, bạn sẽ để ai nói trước? Còn nếu muốn người đọc tự nhận ra sự hiểu lầm, bạn có thể dừng lại ở cử chỉ nào?"
+    }
+   ]
+  },
+  "nhat-ky-ifhue-2016.md": {
+   "prior": "20261230-070020",
+   "before": "1e8690e0275926d9397908a3bd5422f562096fdd95f993a632f5c5a041a6b3c0",
+   "after": "953f2af2ac004ec6d473564d1893ddcec2c8e18152c8fc963327e90957a2e437",
+   "reason": "Giữ ngôi kể, nhân vật và kết quả tranh biện. Sửa lỗi đại diện, nghiêng, phe chống và câu lặp.",
+   "review": {
+    "before": 3755,
+    "after": 3590,
+    "exception": null
+   },
+   "sources": [
+    "Bản /van trước sửa SHA 1e8690e0275926d9397908a3bd5422f562096fdd95f993a632f5c5a041a6b3c0"
+   ],
+   "log": [
+    {
+     "line": 59,
+     "before": "Như nhóm chúng tôi, đa phần các bạn đều ở thành phố Huế, riêng bạn Phương lại là người Hà Nội, phần làm việc này chủ yếu qua skype trước khi gặp mặt, các ý kiến, thảo luận đưa ra trước màn hình máy tính, nghe giọng nhau qua cái loa.",
+     "after": "Nhóm tôi đa phần là các bạn ở Huế, riêng Phương ở Hà Nội. Trước khi gặp mặt, chúng tôi chủ yếu làm việc qua Skype, nhìn nhau qua màn hình máy tính, nghe giọng nhau qua cái loa."
+    },
+    {
+     "line": 61,
+     "before": "Công việc bàn bạc và thảo luận không quá khó khăn để kết nối và thách thức để làm khó các bạn trong nhóm, việc phân công và xác định đầu mục công việc diễn ra nhanh chóng, trước ngày diễn ra Diễn đàn, chúng tôi có một buổi gặp mặt để thống nhất nội dung và hình thức trình bày, qua đó có sự tiếp xúc đầu tiên với các bạn khác trong nhóm.",
+     "after": "Nhóm chúng tôi bàn bạc và chia việc khá nhanh. Trước ngày diễn ra Diễn đàn, chúng tôi có một buổi gặp mặt để thống nhất nội dung và cách trình bày. Đấy cũng là lần đầu tôi gặp các bạn khác trong nhóm."
+    },
+    {
+     "line": 63,
+     "before": "Kết thúc của ngày hôm đó và phần nghỉ trưa của ngày hôm sau, chúng tôi vẫn say sưa vào việc trình bày thế nào cho khớp thời gian, bỏ ý này thêm ý kia, mọi việc diễn ra rất tập trung nhưng cũng rất tôn trọng ý kiến lẫn nhau.",
+     "after": "Đến cuối ngày hôm đó, rồi cả giờ nghỉ trưa hôm sau, chúng tôi vẫn còn say sưa bàn xem bỏ ý nào, thêm ý nào cho vừa thời gian thuyết trình. Ai cũng muốn phần của nhóm thật gọn mà ý kiến của bạn nào cũng được lắng nghe."
+    },
+    {
+     "line": 93,
+     "before": "Trong buổi sáng, các đại hiện của các nước lên phát biểu mở đầu, trình bày sơ qua về đất nước mình và mong muốn sau hội nghị, phần đó đem đến một cái nhìn toàn diện về ý đồ của các quốc gia tham gia Diễn đàn, để các nước có chính sách hay phương hướng phát triển thích hợp với tình hình của đất nước đại hiện ấy.",
+     "after": "Trong phiên mở đầu buổi sáng, đại diện từng nước giới thiệu đôi nét về đất nước mình và những điều mong đạt được sau hội nghị. Nghe các bạn trình bày, chúng tôi cũng hình dung được nước nào có cùng mối quan tâm với mình để còn tìm gặp trong giờ vận động hành lang."
+    },
+    {
+     "line": 99,
+     "before": "Qua đó mà mỗi đại biểu đại diện có một cái nhìn tổng quan toàn diện hơn về các nước trong khối cộng đồng chung ASEAN và cả vị thế của Việt Nam trong quá trình hội nhập.",
+     "after": "Đại diện cho một nước trong cuộc chơi, tôi lại có dịp nhìn vị thế của Việt Nam trong ASEAN từ phía những người ngồi bên kia bàn hội nghị."
+    },
+    {
+     "line": 101,
+     "before": "Sau phần Hội chợ là một phần vô cùng thú vị, đó là trò chơi Tìm việc. Đây là một trò chơi mô phỏng trong tình huống hội nhập, mỗi ứng cử viên của công việc không chỉ đối mặt với sự đa dạng của các lựa chọn nghề nghiệp mà còn là sự cạnh tranh với các ứng cử viên trong khu vực. Phần đăng tin đem đến các bạn trẻ khả năng sàng lọc thông tin và nhận định giá trị việc làm đem lại thông qua những bản tin tuyển dụng để lựa chọn bản tin phù hợp và chính xác nhất có thể.",
+     "after": "Một hoạt động khác trong ngày mà tôi thấy thú vị là trò chơi Tìm việc. Đọc những bản tin tuyển dụng, chúng tôi phải tự lọc lấy công việc phù hợp với mình. Chọn được chỗ muốn làm rồi, mỗi ứng viên còn phải cạnh tranh với các bạn đến từ những nước khác trong khu vực."
+    },
+    {
+     "line": 121,
+     "before": "Xoay quanh chủ đề Hệ thống chăm sóc sức khỏe phải được miễn phí để làm đề bài cho cuộc tranh biện, Diễn đàn ngày thứ ba đã có một cuộc chiến không cân sức giữa 5 phiếu thuận và 25 phiếu chống. Phần trình bày của mỗi nhóm là trận đấu 1 vs 5 cực căng thẳng và đầy thử thách cho cả phe thuận lẫn phe chống.",
+     "after": "Đề tranh biện ngày thứ ba là _Hệ thống chăm sóc sức khỏe phải được miễn phí._ Ngay từ lúc bỏ phiếu, hai bên đã chênh lệch khá xa: 5 phiếu thuận và 25 phiếu chống. Đến lượt trình bày, cứ 1 bạn phe thuận lại phải đối đáp với 5 bạn phe chống."
+    },
+    {
+     "line": 123,
+     "before": "Tựu chung lại, quan điểm của phe thuận nghiên về vấn đề nhân đạo còn phe chống nghiên về vấn đề tài chính, chính sự khác biệt ấy đã đẩy những cuộc tranh biện lên đến cao trào, với hàng loạt luận điểm và luận cứ, dẫn chứng được đưa ra mỗi bên của mỗi đội. Kết thúc phần này, phần thắng nghiên đậm về phe chống, có lẽ do ưu thế áp đảo và tâm lý đối chất mỗi lượt 5 người đã đem đến cơ hội chiến thắng cho phe phống.",
+     "after": "Phe thuận nghiêng về khía cạnh nhân đạo, còn phe chống đặt nặng chuyện lấy kinh phí ở đâu. Cứ thế, bên này đưa ra một dẫn chứng, bên kia lại tìm cách chất vấn. Phe chống thắng áp đảo ở phần thi theo đội. Có lẽ việc một mình phải đối đáp với 5 người cũng khiến các bạn phe thuận chịu khá nhiều sức ép."
+    },
+    {
+     "line": 125,
+     "before": "Ngay sau phần thi đấu theo đội ấy là phần thi đấu cá nhân ưu tú của mỗi đội, theo hình thứ 1 vs 1 như các phiên tranh cử tổng thống Mỹ, với đại điện phe thuận là Kim Yến – nhân tố đem lại chiến thắng duy nhất cho phe thuận trong phiên đấu theo đội và Quang Minh – cậu nhóc 9x đời cuối với cách nhìn và hiểu biết đầy sâu sắc.",
+     "after": "Ngay sau đó là phần tranh biện tay đôi, theo hình thức mà tôi từng thấy trong các cuộc tranh cử tổng thống Mỹ. Đại diện phe thuận là Kim Yến, người đem lại chiến thắng duy nhất cho phe mình ở phần thi theo đội. Đối diện với bạn là Quang Minh, cậu nhóc 9x đời cuối có cách nhìn thật sâu sắc."
+    }
+   ]
+  },
+  "niem-tin-vo-than.md": {
+   "prior": "20270101-082100",
+   "before": "7d8e0ec08bcf513eca44decfd92f6b70e5724e90f292e42b97d100a47a817c53",
+   "after": "d3cb13c1a84bd7ad39d5ad224c21f98d454ac715232fad6b88fc564f6928c116",
+   "reason": "Giữ câu chuyện Cua, chuyển nhận định về niềm tin sang ngôi mình. Tách đạo đức và tư cách tôn giáo.",
+   "review": {
+    "before": 3224,
+    "after": 2480,
+    "exception": {
+     "category": "khác có căn cứ",
+     "location": "39 – 53, 65 – 109, 113 – 125",
+     "reason": "Giữ câu chuyện Cua, chuyển nhận định về niềm tin sang ngôi mình. Tách đạo đức và tư cách tôn giáo.",
+     "evidence": "Câu 91 cũ quy chung đạo đức người vô thần; câu 97 khẳng định lựa chọn duy nhất. Cả hai vượt trải nghiệm cá nhân.",
+     "preserved": "Cua và cảm giác an toàn 19 – 33, lời bạn 51 – 79, khoa học và đức tin 81 – 125.",
+     "source": "Bản gốc của tác giả trong tracking."
+    }
+   },
+   "sources": [
+    "Bản /van trước sửa SHA 7d8e0ec08bcf513eca44decfd92f6b70e5724e90f292e42b97d100a47a817c53"
+   ],
+   "log": [
+    {
+     "line": 39,
+     "before": "Với bản thân mình, đó là sự phi logic mà tôn giáo đem lại – [niềm tin](https://nhavan.vn/bai-viet/chan-ly-duy-nhat) đóng vai trò quan trọng, nhưng niềm tin ấy không hướng vào một cá thể hay sự kiện hữu hình mà dựa trên những điển tích, những câu chuyện thần thánh. Nếu thời gian có thể dịch chuyển và mình được đặt vào bối cảnh của hàng ngàn năm trước, thì niềm tin ấy có thể chấp nhận bởi bối cảnh đương thời không có một lời giải nào hợp lý hơn.",
+     "after": "Ngồi trong nhà thờ, mình cứ vướng ở chỗ ấy. Mình quen đặt [niềm tin](https://nhavan.vn/bai-viet/chan-ly-duy-nhat) vào những điều có thể kiểm chứng. Còn chuyện có ai ở trên cao nghe thấy những lời mình vừa nói trong đầu hay không, mình chẳng biết phải kiểm chứng cách chi."
+    },
+    {
+     "line": 41,
+     "before": "Bên cạnh đó, có một nhận xét đại ý rằng, niềm tin một [tôn giáo](https://nhavan.vn/bai-viet/nguoi-tre-truong-thanh) được củng cố bởi sự yếu ớt trong tâm hồn, nói một cách khác: Tôn giáo là điểm tựa tâm lý của những người tin vào nó.",
+     "after": "Mình từng nghe người ta bảo, phải yếu lòng lắm mới tìm đến một [tôn giáo](https://nhavan.vn/bai-viet/nguoi-tre-truong-thanh) để nương tựa. Nghĩ đến Cua, mình lại thấy cách giải thích ấy có chỗ không ổn."
+    },
+    {
+     "line": 43,
+     "before": "Nhưng nếu nói như thế, thì phải chăng niềm tin tôn giáo là khái niệm phản ánh sự yếu đuối của bản thân – không đủ sự mạnh mẽ để đương đầu với mọi chuyện trong [cuộc sống](https://nhavan.vn/bai-viet/lua-chon-cuoc-song)? Nếu là bản thân, thì điều tin tưởng nhất đó là chính mình. Khi càng lớn và càng phải ra quyết định nhiều, mình lại càng cảm thấy phải có trách nhiệm chấp nhận và không nương nhờ vào ai.",
+     "after": "Muốn có một chỗ dựa và đủ sức tự quyết định những chuyện trong [cuộc sống](https://nhavan.vn/bai-viet/lua-chon-cuoc-song) của mình, hai điều ấy có gì trái nhau đâu? Có điều, hồi ấy, càng phải tự quyết nhiều chuyện, mình càng muốn tin là mình chẳng cần nương nhờ ai cả."
+    },
+    {
+     "line": 45,
+     "before": "Có như thế, khi [thất bại](https://nhavan.vn/bai-viet/to-mo-xuat-chung) hay không được như ý chẳng có lựa chọn nào khác ngoài bản thân để đổ lỗi.",
+     "after": "Nghĩ vậy cũng tiện. Lỡ có [thất bại](https://nhavan.vn/bai-viet/to-mo-xuat-chung), mình biết ngay người để đổ lỗi là ai."
+    },
+    {
+     "line": 47,
+     "before": "Nhưng nếu giữ suy nghĩ như thế, mình cảm thấy thật sự không công bằng với tôn giáo. Và nếu như đó là một cách giải thích đúng đắn, thì tôn giáo trên thế giới này hẳn đã chết từ lâu lắm rồi. Để tìm câu trả lời cho thỏa đáng, mình thử lên chùa rồi gặp gỡ những sư thầy xong đặt câu hỏi, [đọc sách](https://nhavan.vn/bai-viet/doc-lai-tuoi-tho) ở đó cho đến trò chuyện cùng các bạn có niềm tin khác nhau.",
+     "after": "Nhưng lấy cái cách mình muốn sống để giải thích chuyện Cua đi nhà thờ thì chẳng công bằng với bạn chút nào. Mình thử lên chùa, gặp các sư thầy, hỏi chuyện rồi ngồi [đọc sách](https://nhavan.vn/bai-viet/doc-lai-tuoi-tho) ở đó. Mình cũng đem câu hỏi ấy đi trò chuyện với những người bạn có niềm tin khác mình."
+    },
+    {
+     "line": 49,
+     "before": "Những lần ấy khiến mình nhận ra rằng, không phải bản chất của tôn giáo là không đúng, mà do cách tiếp cận và diễn giải [vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) sai.",
+     "after": "Dần dà, mình nhận ra ngay từ đầu mình đã hỏi về một [vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) khác với điều bạn kể. Mình loay hoay tìm cách biết lời cầu nguyện có ứng nghiệm không. Còn bạn kể mình nghe cảm giác khi ngồi ở đó."
+    },
+    {
+     "line": 53,
+     "before": "Tôn giáo được định hình từ khái niệm _religion_ – tôn trọng linh thiêng, tôn kính thần linh. Thần linh trong mỗi một tôn giáo sẽ đóng vai trò thể hiện câu chuyện và truyền đạt giáo lý, theo đó thì khái niệm này ở nghĩa nguyên gốc chính là việc hướng bản thân đến gần với thần linh hơn. Điều đó bạn có thể dễ dàng chứng kiến qua những nghi lễ hằng ngày, hay việc thể hiện [tư duy](https://nhavan.vn/bai-viet/con-duong-cua-tra) hướng về đạo khi đối mặt trước các vấn đề của những người tin theo.",
+     "after": "Nghe bạn nói, mình mới để ý, mỗi lần nhắc hai chữ tôn giáo là mình lại nghĩ ngay đến chuyện thờ ai, tin vào điều gì, đến những câu chuyện được kể trong kinh sách. Cái lối [tư duy](https://nhavan.vn/bai-viet/con-duong-cua-tra) ấy khiến mình dễ bỏ qua những việc rất đỗi bình thường mà bạn vẫn làm mỗi ngày."
+    },
+    {
+     "line": 65,
+     "before": "Những điều này cho thấy rằng, các tư tưởng tôn giáo đã đi vào, gắn liền với đời sống [xã hội](https://nhavan.vn/bai-viet/hoc-cach-that-bai) một cách chân thực, gần gũi và ít có khoảng cách, xung đột. Nhưng, quay trở lại vấn đề ban đầu – nếu tôn giáo là một khái niệm phi logic, thì điều gì đã tạo nên sự gần gũi ấy?",
+     "after": "Mình kể mấy chuyện rất thường gặp trong đời sống [xã hội](https://nhavan.vn/bai-viet/hoc-cach-that-bai) ấy vì cứ nhìn vào chuyện đi chùa, ăn chay hay đón Giáng sinh, có khi bạn cũng đoán trật lất mình theo đạo gì. Vậy điều gì khiến mình thấy gần gũi với những nơi ấy đến vậy?"
+    },
+    {
+     "line": 67,
+     "before": "[Câu trả lời](https://nhavan.vn/bai-viet/khong-the-tra-loi) chính là sự tin theo những giáo lý, câu chuyện ở mỗi một tôn giáo của những người hướng đạo, và cả những người ngoại đạo. Hay có thể dùng một từ gọn gàng hơn, đó là Đức tin.",
+     "after": "Nghĩ một hồi, mình lại quay về với [Câu trả lời](https://nhavan.vn/bai-viet/khong-the-tra-loi) của người bạn nọ. Có những điều mình tin và muốn làm theo, dẫu mình không nhận là người của một đạo nào."
+    },
+    {
+     "line": 69,
+     "before": "Tôn giáo có ba thành tố quan trọng tạo nên ảnh hưởng lan tỏa, đó là: Tính trừu tượng – câu chuyện thần thánh, gốc tích, giáo lý – quy tắc thực hành, ứng xử – và lễ nghi – sự thành kính, thói quen, kết nối. Ba thành tố này từ mỗi một tôn giáo mà thành chứ không phải ở bản thân mỗi người quyết định. Đức tin thì lại khác, đó là lựa chọn và được phản ánh ra bên ngoài một cách chủ động.",
+     "after": "Nghe một câu chuyện trong kinh, hiểu lời dạy trong đó và đem ra thực hành, với mình là ba chuyện khác nhau. Có khi mình còn nghi ngờ câu chuyện, nhưng lại nhớ lời dạy đúng lúc đang phân vân không biết nên cư xử với một người thế nào."
+    },
+    {
+     "line": 71,
+     "before": "Nói về đức tin, bạn dẫn một một ví dụ để minh họa với mình. Đó là hồi nhỏ khi vắng ba mẹ thì tâm trạng chúng ta sẽ thế nào, chẳng hạn như lúc phải đi học mẫu giáo, hoặc ba mẹ đi công chuyện để mình ở nhà với anh chị? Chắc chắn là không vui, cảm thấy sợ hãi và thiếu an toàn rồi òa khóc đúng không. Nhưng nếu lúc ấy cô giáo dạy trẻ, hay anh chị bảo rằng ơ ba mẹ kia kìa thì tâm trạng của chúng ta có được cải thiện hay không?",
+     "after": "Nói về đức tin, bạn lấy một ví dụ. Hồi nhỏ, đi học mẫu giáo, có khi nào vừa thấy ba mẹ quay lưng đi là mình òa khóc không? Rồi cô giáo dỗ, ơ, ba mẹ kia kìa. Mới nghe chừng ấy thôi, mình đã ngó ra cửa."
+    },
+    {
+     "line": 73,
+     "before": "Có đúng không, dù rằng ta không biết chắc ba mẹ ở ngoài kia đã về hay chưa, có đang đứng đợi mình hay không. Nhưng cái thông điệp ba mẹ đang ở đâu đó, ở nơi rất gần và quan sát chúng ta là một thông điệp đầy tính an toàn, tạo nên cảm giác thoải mái, được chở che.",
+     "after": "Có khi chưa kịp thấy ba mẹ đâu, mình đã nín khóc. Điều bạn muốn nói với mình là cái cảm giác yên tâm khi tin rằng người thương mình vẫn còn ở đâu đó rất gần."
+    },
+    {
+     "line": 75,
+     "before": "Đức tin, hay nương tựa vào Chúa vào Phật cũng tương tự như vậy – đó là tìm đến khi chúng ta cần làm nhòa đi những lo lắng trong lòng. Khi nào thì cảm giác thiếu an toàn, bất ổn về mặt cảm xúc và có những hành động sai trái – như òa khóc ở cấp độ đơn giản nhất – ở [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) sẽ xuất hiện? Đó là khi ta gặp vấn đề về sự tin tưởng, ở cả bản thân, và lẫn ở người khác.",
+     "after": "Mình không nghĩ một đứa nhỏ òa khóc thì có gì sai. Chỉ là lúc sợ, [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) ta hay tìm về chỗ mình thấy an toàn. Có bạn tìm đến Chúa, có bạn tìm đến Phật. Nghe bạn giải thích, mình thấy chuyện ấy gần gũi hơn mình tưởng."
+    },
+    {
+     "line": 79,
+     "before": "Bởi vì thế, tôn giáo làm tốt vai trò nền tảng để xây dựng lên những câu chuyện thần thánh, những quy tắc giáo lý thông thường. Nhưng nói về sự gần gũi thì khái niệm này không làm tốt bằng đức tin. Bởi chính xác, đó là sự hướng thiện – khuyến khích con người trở nên tử tế và tốt đẹp với nhau hơn.",
+     "after": "Bạn kể chuyện ba mẹ, còn mình lại nhớ đến Cua. Mình chẳng biết bạn đã cầu nguyện điều gì hôm đó, nhưng cái cảm giác được chở che mà bạn nói thì đến đây mình đã hình dung ra được chút ít."
+    },
+    {
+     "line": 81,
+     "before": "Như đã viết ở phần trên trong một cái đóng mở ngoặc, mình không phải Phật tử, cũng không đi nhà thờ. Mình là một người vô thần, không tin vào thần thánh hay sự tồn tại của [ma quỷ](https://nhavan.vn/bai-viet/lich-su-tru-ta). Niềm tin lớn lao nhất của mình đó chính là khoa học, đó không phải là niềm tin duy nhất, vì mình còn tin vào sự tốt đẹp mà tôn giáo đem lại.",
+     "after": "Mình không phải Phật tử, cũng không có thói quen đi lễ nhà thờ. Mình là người vô thần, không tin vào thần thánh hay [ma quỷ](https://nhavan.vn/bai-viet/lich-su-tru-ta). Mình tin vào khoa học, mà mình cũng tin có những điều tốt đẹp bạn mình tìm thấy ở tôn giáo."
+    },
+    {
+     "line": 83,
+     "before": "Và có thể các bạn thấy mâu thuẫn, nhưng mình nghĩ rằng đức tin là một điều cần thiết cho tất cả mọi người, kể cả khi bạn không tin vào đạo.",
+     "after": "Chỗ có vẻ mâu thuẫn là mình còn muốn dùng hai chữ đức tin để nói về vài điều mà chính mình, một đứa không theo đạo, vẫn tin."
+    },
+    {
+     "line": 85,
+     "before": "Kết luận này dựa trên hai luận điểm thể hiện vai trò của đức tin với mỗi người, thứ nhất là nền tảng để chúng ta thực hành những điều tốt, và thứ hai là lựa chọn để ta thoát khỏi sự [bất ổn](https://nhavan.vn/bai-viet/xa-hoi-bien-doi) do không chấp nhận được chính mình.",
+     "after": "Mình nghĩ tới hai chuyện. Một là điều gì khiến mình muốn làm một việc tử tế. Hai là những lúc thấy [bất ổn](https://nhavan.vn/bai-viet/xa-hoi-bien-doi), mình biết vịn vào đâu."
+    },
+    {
+     "line": 87,
+     "before": "Đầu tiên là về nền tảng, nếu giáo lý mang tính khuôn mẫu khi truyền tải, thì đức tin lại linh hoạt trong cách thể hiện. Có thể xem rằng đức tin chính là cái thước kẻ để phân định lựa chọn đúng sai, nên hay không khi thực hành những giáo lý của một người tin vào nó. Đức tin như điều kiện cần để nhìn thấy sự lan tỏa của một tôn giáo, bởi có thể bạn không xuất hiện ở nhà thờ, không ăn chay vào ngày rằm thì có thể rằng nó không phải vấn đề quá lớn, vì rằng cứ không phải thường xuyên cầu nguyện rồi đi lễ là tâm tốt, cuộc sống gặp nhiều phước lành.",
+     "after": "Chuyện thứ nhất, mình có thể nhớ rất rõ ngày nào nên ăn chay, mà ngay trong bữa cơm chay ấy lại buông một câu làm người ngồi cùng mình buồn. Lúc đứng dậy ra về, điều khiến mình áy náy đâu phải là hôm nay mình đã ăn món gì."
+    },
+    {
+     "line": 89,
+     "before": "Nhưng nếu bạn không tin vào sự tốt đẹp khi làm việc tốt, không thấy an lạc khi từ chối một điều sai trái thì khó để xem rằng bạn thuộc về tôn giáo ấy được, bởi đơn giản đó là [ý thức](https://nhavan.vn/bai-viet/cau-hoi-nhan-thuc), là kết nối và cảm giác được lắng nghe, được chia sẻ để tin vào điều mình đang thực hành là đúng đắn.",
+     "after": "Có khi đến lúc [ý thức](https://nhavan.vn/bai-viet/cau-hoi-nhan-thuc) được mình vừa làm người khác tổn thương, mình vẫn còn ngại mở lời xin lỗi. Từ lúc biết mình sai đến khi chịu quay lại nói với người ta có một quãng, ngắn dài tùy cái tính bướng của mình."
+    },
+    {
+     "line": 91,
+     "before": "Với một người vô thần, cây thước kẻ chính là những tiêu chuẩn đạo đức, nhưng nó không phải toàn diện. Đạo đức mang trong mình sự đơn điệu của lựa chọn, một đúng hai sai, không có nhưng và càng không thêm bên cạnh đó. Đồng thời, trong một số trường hợp nhất định thì sự đánh đổi khi lựa chọn – ví dụ lựa chọn giữa lợi ích cá nhân và lợi ích tập thể – hay giá trị nhận lại không tương xứng khiến những tiêu chuẩn đạo đức trở nên cồng kềnh, dễ lung lay hơn.",
+     "after": "Mình không nghĩ người theo đạo và người vô thần dùng hai cây thước khác nhau để đo xem ai đúng ai sai. Cũng có khi cả hai đều thấy mình cần xin lỗi, rồi cùng ngần ngại vì sợ người kia không còn muốn nghe."
+    },
+    {
+     "line": 95,
+     "before": "Lúc này đây, sự xuất hiện của đức tin sẽ làm mềm lựa chọn của mỗi người bằng việc thêm vào đó là những thông điệp về nhân quả, tha thứ hay đối nhân xử thế.",
+     "after": "Với bạn, có thể lời dạy về sự tha thứ giúp bạn bước qua quãng ấy. Còn mình, mình muốn tin rằng dẫu người ta chưa sẵn lòng tha thứ, một lời xin lỗi thật lòng vẫn đáng để nói."
+    },
+    {
+     "line": 97,
+     "before": "Thứ hai là sự bất ổn, ở khía cạnh này thì đức tin thể hiện tốt hơn so với những giải pháp khác, hoặc diễn giải chính xác hơn – đây là lựa chọn duy nhất. Người vô thần nghi ngờ sự tồn tại các những yếu tố tâm linh, đặt niềm tin phần nhiều vào khoa học. Trong xã hội, khoa học xét theo nghĩa hẹp đóng một vai trò vô cùng quan trọng, nó là bàn đạp để thúc đẩy xã hội phát triển.",
+     "after": "Chuyện thứ hai lại liên quan đến một điều mình rất tin, ấy là khoa học. Nghe hơi ngược đời, bởi cái khiến mình thấy bất an đôi khi chính là tốc độ thay đổi của những thứ mình vẫn mong mỗi ngày một tốt hơn."
+    },
+    {
+     "line": 103,
+     "before": "Nhưng, không một gì là hoàn hảo, và khoa học cũng không loại lệ. Sự phát triển của khoa học tri thức, thành tựu xã hội xuất hiện là một điều tất yếu. Nó tạo nên một nhịp đà để ngay từ cấp độ giáo dục nhỏ nhất là gia đình, cũng đã phải trang bị cho mỗi cá nhân những hành trang cần thiết trước khi bước vào đời.",
+     "after": "Có điều, những thứ giúp mình làm việc nhanh hơn cũng khiến mình phải học thêm bao nhiêu thứ mới theo kịp công việc. Ngay từ trong gia đình, ba mẹ đã phải nghĩ xem nên chuẩn bị gì cho con trước lúc nó bước vào đời."
+    },
+    {
+     "line": 105,
+     "before": "Trạng thái sẵn sàng khi một người trưởng thành đó là phải làm được một chút gì đó, nhằm tạo ra của cải vật chất và định hình sự phát triển của bản thân. Hệ quả là gì? Là chúng ta bị cuốn theo nó – cuốn theo sự phát triển, [cố gắng](https://nhavan.vn/bai-viet/bo-lo-tu-tin) phát triển theo mẫu số chung của xã hội, trong khi bản sắc và những vấn đề cá nhân lại ít được đối diện, xem trọng.",
+     "after": "Đến khi đi làm, mình lại lo phải làm được một cái gì đó cho ra trò. Cứ mải [cố gắng](https://nhavan.vn/bai-viet/bo-lo-tu-tin) theo cho kịp người ta, có lúc mình quên mất một chuyện, cái điều mình đang đuổi theo có thật là điều mình muốn không?"
+    },
+    {
+     "line": 109,
+     "before": "Vậy đức tin đóng vai trò gì để cải thiện sự bất ổn này? Sự bất ổn đến khi chúng ta không ý thức được giá trị và năng lượng của chính mình, đức tin xuất hiện để định vị tâm hồn và chỉ lối phù hợp cho mỗi người. Bởi rằng, đức tin không khuyến khích và dẫn dắt con người ta đến với [thành công](https://nhavan.vn/bai-viet/cung-co-quan-he), mà nó dẫn lối ta đến với hạnh phúc cùng sự tử tế.",
+     "after": "Vậy mình vịn vào đâu? Có lẽ trước hết là tin rằng mình vẫn có thể sống tử tế và vui vẻ, kể cả lúc chưa làm được những điều mình từng lấy làm thước đo [thành công](https://nhavan.vn/bai-viet/cung-co-quan-he). Nghĩ vậy, mình bớt sốt ruột với chính mình một chút."
+    },
+    {
+     "line": 113,
+     "before": "Nhưng vào lúc này đây, sẽ có một [câu hỏi](https://nhavan.vn/bai-viet/song-cung-cau-hoi) nho nhỏ được đặt ra, điểm khác biệt của một tín đồ tôn giáo và một kẻ vô thần trong khía cạnh đức tin là gì? Bởi nếu đức tin quan trọng như thế, thì việc gia nhập một tôn giáo nào đó không phải lựa chọn đúng đắn hơn hay sao. Câu trả lời, thú vị thay lại đến từ đặc quyền riêng biệt của một kẻ vô thần: Có thể lựa chọn và thực hành theo bất kỳ đức tin nào mà họ muốn.",
+     "after": "Đến đây hẳn bạn sẽ có một [câu hỏi](https://nhavan.vn/bai-viet/song-cung-cau-hoi) dành cho mình. Nếu đã tìm thấy ở tôn giáo nhiều điều gần gũi như vậy, sao mình không theo một đạo nào đi?"
+    },
+    {
+     "line": 115,
+     "before": "Dẫu rằng tự do tôn giáo là một khái niệm có thật, việc từ bỏ tôn giáo này để sang một tôn giáo khác là một điều được phép, nhưng dường như nó không được khuyến khích và không được xem là lựa chọn đúng đắn.",
+     "after": "Mình nghĩ, có những điều mình thấy hay và muốn làm theo, lại có những điều bạn tin mà mình không tin được. Mình có thể chọn cách sống cho mình, chứ đâu thể quyết định từ sáng mai mình sẽ tin một điều mà tối nay mình còn nghi ngại."
+    },
+    {
+     "line": 119,
+     "before": "Là một người vô thần, mình được quyền lựa chọn để thực hành niềm tin vào những điều bản thân tin, và từ chối cho những điều mình cảm thấy vô lý. Buổi sáng mình có thể lên chùa để thắp hương niệm Phật, hành thiền chân đất cùng các sư thầy và buổi tối đứng cùng bạn để cùng cầu nguyện. Những điều này có thể khó xảy ra, hoặc là chấp nhận ở các tín đồ tôn giáo.",
+     "after": "Buổi sáng, mình có thể lên chùa thắp hương, đi chân đất hành thiền cùng các sư thầy. Buổi tối, mình vẫn có thể đứng cạnh bạn trong nhà thờ lúc bạn cầu nguyện. Mình không nhất thiết phải nghĩ giống bạn mới có thể ở bên cạnh bạn những lúc ấy."
+    },
+    {
+     "line": 123,
+     "before": "Kết luận lại, đức tin thật sự cần với tất cả mọi người, không chỉ xếp riêng cho những người tin vào đạo, mà ngay ở những người ngoại đạo hay vô thần. Bởi rằng, đức tin không phân biệt kẻ sang hay người hèn, chấp nhận hay phớt lờ sự tồn tại của thần linh, thánh thiện hay tràn đầy u mê lạc lối, hoặc bất kỳ một phân định rạch ròi nào khác.",
+     "after": "Nghĩ đi nghĩ lại, có lẽ mình với Cua sẽ còn gọi cái cảm giác an toàn ấy bằng những cái tên khác nhau. Bạn kể mình nghe về Chúa. Mình thì cứ nhớ hoài chuyện một đứa nhỏ nghe nhắc tới ba mẹ liền ngó ra cửa."
+    },
+    {
+     "line": 125,
+     "before": "Nó vẫn ở đó, bao dung chở che mọi người trước mọi khổ đau, dẫn lối vượt qua thử thách và xóa nhòa đi những hiềm khích. Đức tin, là một khái niệm phi tôn giáo.",
+     "after": "Nếu bạn hỏi một người vô thần như mình có đức tin không, mình nghĩ là có. Chỉ là khi dùng hai chữ ấy, mình không nhất thiết đang nói về một tôn giáo."
+    }
+   ]
+  },
+  "bai-hoc-cuoi-nam-2019.md": {
+   "prior": "20270101-082100",
+   "before": "809dd5c8ebb8c07140bb915036dec79ea48e46988ad90eff2aa4ddc10eec3c4e",
+   "after": "c78b37c666d8ea6acd96b189dd2f64c9140ef772e20aacbd5aa51559d0c7d3f5",
+   "reason": "Sửa tuổi bị lặp, câu thừa, giữ lời kể và lời phim, tách năm phim khỏi nhan đề.",
+   "review": {
+    "before": 5992,
+    "after": 5967,
+    "exception": null
+   },
+   "sources": [
+    "Bản /van trước sửa SHA 809dd5c8ebb8c07140bb915036dec79ea48e46988ad90eff2aa4ddc10eec3c4e"
+   ],
+   "log": [
+    {
+     "line": 73,
+     "before": "6 năm là một con số đủ dài nếu so với tuổi hai 25 của mình, nhưng nó cũng như cái chớp mắt bởi từ ngày nào còn chập chững thì nay đã quyết định dừng bước. Có một bạn từng nói với mình cuộc sống này rất là [vô thường](https://nhavan.vn/bai-viet/tam-phap-an), hôm nay mình cười với nhau như thế này, nhưng biết liệu ngày mai chúng có còn gặp lại.",
+     "after": "6 năm, so với tuổi 25 của mình, là một quãng khá dài. Vậy mà nhìn lại cứ như một cái chớp mắt, mới ngày nào còn chập chững, nay đã quyết định dừng bước. Có bạn từng nói với mình, cuộc sống này [vô thường](https://nhavan.vn/bai-viet/tam-phap-an) lắm. Hôm nay mình còn ngồi cười với nhau như ri, liệu ngày mai có còn gặp lại?"
+    },
+    {
+     "line": 75,
+     "before": "Bởi vì cái liệu ấy, tại sao chúng ta không cười thật lòng, vui vẻ với những cảm xúc thật lòng cho nhau đi? Bởi vì mình đã thật lòng vui, thật lòng buồn với những cảm xúc của những chuyện đã trải qua, cho nên giờ nhìn lại cả hành trình dài sáu năm, thật lòng mình không [hối tiếc](https://nhavan.vn/bai-viet/noi-so-quyet-dinh) hay muốn làm khác đi một điều gì khác.",
+     "after": "Bởi cái chữ liệu ấy, mình nghĩ, sao lúc còn gặp nhau không cứ cười với nhau cho thật lòng đi? Mình đã thật lòng vui, cũng đã thật lòng buồn. Giờ nhìn lại cả hành trình 6 năm, mình chẳng [hối tiếc](https://nhavan.vn/bai-viet/noi-so-quyet-dinh) hay muốn làm khác đi điều gì."
+    },
+    {
+     "line": 77,
+     "before": "Vì mọi thứ đã quá đẹp tự như cái bản chất của nó.",
+     "after": "Cứ để mọi thứ như nó đã từng. Với mình, như thế đã đẹp lắm rồi."
+    },
+    {
+     "line": 119,
+     "before": "Những lần như thế, mình điều trả lời rằng rồi sẽ có một ngày mình sẽ trở về, chỉ là chưa phải bây giờ.",
+     "after": "Những lần như thế, mình đều trả lời rằng rồi sẽ có một ngày mình trở về, chỉ là chưa phải bây giờ."
+    },
+    {
+     "line": 181,
+     "before": "Trong phim _Trời sáng rồi ta ngủ đi thôi, 2019,_ có một chi tiết mà mình nhớ mãi. Đấy là đoạn cuối cùng của phim, khi hai nhân vật chính ở hai góc trong phòng, người đàn người hát một bài xong nữ chính nói, _Còn ít phút nữa thôi, xe sắp lăn bánh rồi, để em chở anh ra bến._ Nam chính ừ rồi cả hai cùng bước đi.",
+     "after": "Trong phim _Trời sáng rồi ta ngủ đi thôi_ (2019), có một chi tiết mà mình nhớ mãi. Đấy là đoạn cuối cùng của phim, khi hai nhân vật chính ở hai góc trong phòng, người đàn, người hát. Hết bài, nữ chính nói, _Còn ít phút nữa thôi, xe sắp lăn bánh rồi, để em chở anh ra bến._ Nam chính ừ rồi cả hai cùng bước đi."
+    }
+   ]
+  },
+  "bai-hoc-cuoi-nam-2020.md": {
+   "prior": "20270101-082100",
+   "before": "a476488f9d520dee7c1b14d69f2c506e1bca134f24ba12bd1d414081f4c4768e",
+   "after": "d67d7765dd37833fcc49a3582b2090a9c199c075df01589ed6d1b77e37cbe323",
+   "reason": "Giữ lời mẹ theo lối kể gián tiếp và các con số người viết nhớ. Tách việc mất việc khỏi quy lỗi cá nhân, giới hạn nhận xét về biên chế.",
+   "review": {
+    "before": 4813,
+    "after": 4613,
+    "exception": null
+   },
+   "sources": [
+    "Bản /van trước sửa SHA a476488f9d520dee7c1b14d69f2c506e1bca134f24ba12bd1d414081f4c4768e"
+   ],
+   "log": [
+    {
+     "line": 77,
+     "before": "Covid – 19 phá vỡ niềm kiêu hãnh của mình. Khi trước lúc nó đến, mình tin mình sống một mình vẫn được, độc lập tự chủ quen rồi, đi ăn một mình, xem film hay cà phê cũng thế đã quá quen thuộc và chẳng gì là ngại ngùng. Nhưng những tháng ngày cách ly đã đẩy sự độc lập ấy đến giới hạn, nuôi dưỡng bản thân mình trong sự cô quạnh quá là lâu, làm mình ngột ngạt và thèm khát được trò chuyện, được gặp gỡ người khác nhiều đến thế nào.",
+     "after": "Covid – 19 làm mình bớt đi một niềm kiêu hãnh. Trước đó mình vẫn nghĩ, sống một mình có chi khó đâu. Đi ăn, đi xem phim hay đi cà phê một mình, mình quen cả rồi. Phải đến mấy tháng cách ly, mình mới thấy thích đi một mình khác với chuyện muốn gặp ai đó mà không gặp được. Có những hôm mình thèm được ngồi nói chuyện với một người khác quá chừng."
+    },
+    {
+     "line": 81,
+     "before": "Mình không định hướng làm việc môi trường nhà nước, hay được biên chế. Bởi cảm thấy rằng nó thui chột sự phát triển, và không tạo nên thử thách cho bản thân mình. Nó được mẹ mình diễn giải đơn giản bằng thắc mắc, rằng công việc ấy _mà hiện tại mình đang theo đuổi_ có làm được cả đời không? Cái làm được cả đời của mẹ, chính là một công việc để gắn bó dài lâu, ổn định và không bị lung lay theo năm tháng.",
+     "after": "Mình chưa từng tính chuyện vào làm ở một cơ quan nhà nước để có biên chế. Hồi ấy mình cứ nghĩ, làm mãi một việc, có chi mới cho mình thử sức nữa đâu. Mẹ thì chỉ thắc mắc công việc mình đang làm có làm được cả đời không."
+    },
+    {
+     "line": 83,
+     "before": "Dù có nghiêm túc hay nặng nhẹ thế nào, mình vẫn không thể giúp mẹ hiểu được rằng – bản thân mình sẽ không bao giờ làm một công việc đến hết cả cuộc đời được, bởi như thế là rất chán, và rất ngán.",
+     "after": "Cái chữ cả đời của mẹ là có một công việc ổn định để yên tâm gắn bó dài lâu. Còn mình, mới nghĩ tới chuyện phải làm một công việc cho đến hết đời đã thấy chán, thấy ngán. Thành ra, hai mẹ con nói đi nói lại vẫn chẳng ai thuyết phục được ai."
+    },
+    {
+     "line": 85,
+     "before": "Covid đến, thử thách điều ấy theo cách mình không tưởng. Trong những cuộc trò chuyện của mình và bạn, diễn ra xuyên các đợt cách ly rồi phong tỏa, sự chống chọi của cả thành phố hay diễn biến phức tạp không được nhắc nhiều bằng sự chống chọi của những cá nhân trong cơn đại dịch. Không xa xôi ở đâu hết, bạn bè mình rất nhiều người bị ảnh hưởng, người thì bị cắt từ 30 đến 70% lương, rồi người vì dịch mà thất nghiệp với ở nhà, xong không biết nên đi hay ở lại thành phố… Trong từng biến cố ấy, cả mình và bạn đều hiểu rằng: Phần vì năng lực cá nhân chưa đủ sức thuyết phục người ta giữ lại, phần nữa là giải pháp của các bạn đang chịu tổn thương trực tiếp.",
+     "after": "Rồi Covid đến. Suốt mấy đợt cách ly, phong tỏa, mình với bạn nói chuyện thành phố chống chọi với dịch thì ít, nói chuyện từng người xoay xở ra sao thì nhiều. Ngay trong đám bạn mình, có người bị cắt từ 30% đến 70% lương, có người mất việc, ở nhà hoài chẳng biết nên đi hay ở lại thành phố. Trước giờ mình cứ bận tâm chuyện làm sao cho giỏi để người ta còn muốn giữ mình lại. Đến lúc chỗ mình làm cũng lao đao thì giỏi thôi liệu đã đủ chưa?"
+    },
+    {
+     "line": 87,
+     "before": "Nhưng trong cơn khủng hoảng nhân sự đó, những bạn có biên chế nhà nước lại ít chịu sự tác động hơn cả. Nếu có chăng, thì cũng chỉ là sự trao đổi đầy vô vọng giữa các bạn trong vai trò giáo viên và các ô ảnh là học sinh trên màn hình. Nhưng những điều ấy, vẫn đảm bảo được miếng cơm manh áo, khi tổ chúc của các bạn không quá lo chuyện tiền bạc, doanh thu giảm sút.",
+     "after": "Lúc ấy, nhìn mấy bạn mình đã có biên chế, mình thấy họ đỡ phải lo chuyện tháng tới còn việc làm hay không. Tất nhiên, nhìn bạn làm giáo viên xoay xở với mấy ô ảnh học trò trên màn hình, mình cũng biết bạn có cái khó của bạn. Điều mình để ý nhất lúc đó lại là chuyện miếng cơm manh áo, chuyện mẹ đã hỏi mình từ lâu."
+    },
+    {
+     "line": 89,
+     "before": "Và như thế, cái lựa chọn thiếu trải nghiệm, không tạo nên sự thú vị mà trước đó mình nhận định và từ chối theo đuổi; Thì nay lại tỏ ra an toàn, vững vàng đầy yên ổn trong cơn sóng dữ. Điều ấy khiến mình đặt ra câu hỏi, liệu việc theo đuổi sự nghiệp theo hướng nào mới là điều mình nên làm? Nên chọn công việc ổn định, an toàn dù thu nhập thấp; Hay thả mình vào những trải nghiệm mới mẻ cùng cái đầu lạnh để kiểm soát tốt tài chính bản thân?",
+     "after": "Cái sự đều đặn mà trước đây mình thấy ngán, giữa những ngày ấy lại khiến mình thèm. Mình bắt đầu tự hỏi, có phải muốn được thử sức ở nhiều công việc thì mình đành chịu cảnh thấp thỏm mỗi lần công việc thay đổi? Hay mình có thể tính trước chuyện tiền nong để đến lúc muốn rẽ sang hướng khác, mình vẫn còn được lựa chọn?"
+    },
+    {
+     "line": 93,
+     "before": "Mình nghĩ, sẽ đến một lúc nào đó, một độ tuổi nào khác, bản thân ai cũng sẽ tự đặt câu hỏi như thế, trong vòng quay cuồng của những con số và giấy tờ trên bàn, để liệu xem lựa chọn hiện tại đã đúng, đã phù hợp với mình hay chưa.",
+     "after": "Mình chẳng biết đến tuổi nào thì mình sẽ có câu trả lời cho mẹ. Có điều, bây giờ nghe mẹ hỏi, mình đã thôi nghĩ ngay đến chuyện phải ngồi ở một chỗ suốt mấy chục năm."
+    },
+    {
+     "line": 95,
+     "before": "Một điều rõ ràng, nếu không có covid, thì suy nghĩ ấy sẽ đến với mình chậm hơn, và được dự báo trước bằng những tín hiệu vô vị của cuộc sống. Mà thì, điều gì đến rồi cũng đến, điều chi cần suy nghĩ rồi cũng làm mình đau đầu. Quyết định cho những suy nghĩ ấy, vẫn luôn là thứ khiến mình phải băn khoăn, và bối rối bởi liệu chuyện gì sẽ xảy ra tiếp theo – như cách mà đại dịch tác động, diễn biến đầy phức tạp trong năm qua, và có khi cả năm tiếp theo nữa…",
+     "after": "Không có đợt dịch ấy, có lẽ mình còn lâu mới nghĩ đến chuyện này. Mà thì, điều chi cần suy nghĩ rồi cũng làm mình đau đầu. Nhất là khi ngồi ở đây, cuối năm 2020, mình vẫn chưa biết năm tới rồi sẽ ra răng…"
+    },
+    {
+     "line": 145,
+     "before": "Vậy, có gì là đọng lại, còn gì là lưu luyến lúc mình biến mất khỏi đây? Trong một giây phút miệt mài nào đó với con chữ của công việc, cùng tiếng xe cộ náo nhiệt ngoài kia, mình bất chợt nghĩ lúc nhìn vào những lá bơ. Đó là thành quả mà Hảo Hảo đem đến lúc chúng mình là đồng nghiệp, em đem những trái bơ từ quê em đến, mình giữ lại hạt mà châm trong chậu nước.",
+     "after": "Vậy, có gì là đọng lại, còn gì là lưu luyến lúc mình biến mất khỏi đây? Trong một giây phút miệt mài nào đó với con chữ của công việc, cùng tiếng xe cộ náo nhiệt ngoài kia, mình bất chợt nghĩ lúc nhìn vào những lá bơ. Đó là thành quả mà Hảo Hảo đem đến lúc chúng mình là đồng nghiệp, em đem những trái bơ từ quê em đến, mình giữ lại hạt mà ngâm trong chậu nước."
+    }
+   ]
+  },
+  "giam-rac-thai-nhua.md": {
+   "prior": "20270101-210139",
+   "before": "e18a34d22434bead09e9333d1ac9ba7b644c5dff7361f0adbf0087ad6b15c226",
+   "after": "b492688367c1aadbcad23b0140d1958257c6bbb336ee75b63bb98135fd0534d7",
+   "reason": "Phân biệt giảm rác ở quầy và quá tải toàn thành phố. Không gán động cơ cho mọi doanh nghiệp. Sửa thừa chữ và lời kết.",
+   "review": {
+    "before": 4799,
+    "after": 4465,
+    "exception": null
+   },
+   "sources": [
+    "Bản /van trước sửa SHA e18a34d22434bead09e9333d1ac9ba7b644c5dff7361f0adbf0087ad6b15c226"
+   ],
+   "log": [
+    {
+     "line": 113,
+     "before": "Nhưng với mình, dù rằng tiểu thương ở chợ như cô có thực hành, có sử dụng túi nilon sinh học, hay hạn chế quàng thêm túi cho khách đi chăng nữa, cũng không hề thay đổi được vấn đề là ô nhiễm môi trường từ rác thải nhựa. Như đã viết ở phần trên, những vấn đề của rác thải nhựa xuất phát từ việc lượng rác quá tải ở trên đất liền, và không kiểm soát được nguồn rác trôi ra biển.",
+     "after": "Bữa ấy, mình cứ nghĩ, giả như cô bớt quàng một cái túi cho mỗi người đã có túi rồi, cuối buổi cô sẽ còn dư bao nhiêu cái? Chắc chắn cô đỡ phải mua thêm túi. Còn nếu hỏi chừng ấy có đủ để bãi rác Khánh Sơn thôi quá tải không, mình lại đang đem chuyện ở một quầy hàng ra trả lời cho cả thành phố."
+    },
+    {
+     "line": 115,
+     "before": "Cho nên để giải quyết, chúng ta cần xử lý dứt điểm những vấn đề ấy.",
+     "after": "Từ quầy của cô đến bãi rác còn bao nhiêu chỗ khác có thể bớt đi một phần việc cho người thu gom."
+    },
+    {
+     "line": 117,
+     "before": "Mình rất ngại trò chuyện với những bạn yêu môi trường cực đoan, không phải vì cách các bạn ấy tuyệt đối hóa mọi thứ, cũng không phải vì sự bài trừ và kỳ thị đến khắc nghiệt những người dùng đồ nhựa; mà là bởi cách cách các bạn đang thực hành – khiến mình liên tưởng đến sự chạy theo trào lưu. Khi một bạn hỏi tại sao nhiều doanh nghiệp, cửa hàng ăn uống chung tay bảo vệ môi trường bằng cách giảm thiểu đồ dùng nhựa – nhưng vấn đề ô nhiễm vẫn còn tồn tại, có phải chăng vì những hành động ấy quá là nhỏ bé hay không?",
+     "after": "Có bạn hỏi mình, nhiều doanh nghiệp, cửa hàng ăn uống đã cùng nhau giảm đồ nhựa dùng một lần, sao ô nhiễm vẫn còn? Có phải mấy việc các bạn làm nhỏ quá không?"
+    },
+    {
+     "line": 119,
+     "before": "Thì mình trả lời rằng, họ – những doanh nghiệp, cửa hàng… – khi thực hành bảo vệ môi trường bằng cách giảm đồ nhựa dùng một lần, hạn chế túi nilon, chuyển sang ống hút inox hay thủy tinh… thì có thể họ quan tâm đến môi trường đấy, nhưng điều họ quan tâm hơn đó là nếu không làm – thì có thể bị tẩy chay.",
+     "after": "Mình hay để ý tới cái ống hút. Có quán đổi từ ống hút nhựa sang ống hút inox, có quán để sẵn ống hút thủy tinh. Cũng có quán cứ thế bưng ly nước ra, ai cần ống hút thì hỏi xin."
+    },
+    {
+     "line": 121,
+     "before": "Chính điều này, mà việc thực hành ấy diễn ra một cách hời hợt, bề nổi và lượng nhựa mà họ sử dụng, thải ra mỗi ngày cũng không giảm được bao nhiêu.",
+     "after": "Nhìn một ly nước, mình không biết quán đổi vì sợ khách tẩy chay, vì muốn bớt rác hay vì thấy đỡ tốn tiền. Điều có thể hỏi người bán là từ ngày đổi, mỗi tháng quán còn mua bao nhiêu ống hút dùng một lần, trong khi bán được chừng nào ly nước."
+    },
+    {
+     "line": 123,
+     "before": "Và dù rằng họ có giảm đến tuyết đối đi chăng nữa, lượng nhựa thải ra mỗi ngày ở một doanh nghiệp bằng với một hộ dân bình thường, thì vấn đề môi trường mà họ hướng đến chưa chắc đã được giải quyết. Bởi họ không dùng chất liệu này, thì sẽ cần đến một chất liệu khác để thay thế. Việc sử dụng chất liệu ấy, nếu không được kiểm soát, vẫn vô tội vạ như thói quen dùng đồ nhựa – thì những vấn đề với môi trường là vẫn còn, và đối tượng được bêu tên sẽ được chuyển dịch.",
+     "after": "Còn nếu cứ mỗi ly nước lại kèm một chiếc ống hút giấy, số ống hút nhựa có thể giảm về không mà cuối buổi người dọn quán vẫn phải gom cả túi đầy ống hút. Bấy giờ, lại phải tìm hiểu chiếc ống hút mới được làm ra thế nào, dùng xong rồi đi đâu."
+    },
+    {
+     "line": 125,
+     "before": "Như trong phần đầu bài viết mình đã nêu, nhựa xuất phát điểm của nó là để giải quyết những vấn đề môi trường. Khi nạn săn bắt diễn ra tràn lan, tác động xấu đến sự [đa dạng sinh học](https://nhavan.vn/bai-viet/quan-the-da-dang); khi giấy được dùng nhiều để đựng thực phẩm, cũng đồng nghĩa rằng cần nhiều gỗ hơn, cần nhiều nước hơn để sản xuất. Những vấn đề ấy, trong bối cảnh hiện tại vẫn đang rất bức thiết như lúc nhựa mới ra đời, chỉ có nhựa là bị thay đổi góc nhìn.",
+     "after": "Mình nhớ lại chuyện chiếc lược bằng celluloid. Dùng nó thay cho mai rùa có thể bớt đi một lý do săn bắt rùa, một điều có ích cho [đa dạng sinh học](https://nhavan.vn/bai-viet/quan-the-da-dang). Còn chiếc lược ấy bền được mấy năm, lúc gãy thì mình làm chi với nó, lại là chuyện người mua như mình cũng có phần quyết định."
+    },
+    {
+     "line": 157,
+     "before": "Khi nhắc đến việc bài trừ đồ nhựa dùng một lần, mình đôi lần tự hỏi, nếu chúng ta diệt trừ được đồ nhựa thật, thế giới này sạch bóng và không còn miếng nhựa nào thật, thì cái gì sẽ là nạn nhân nên tiếp theo của người yêu môi trường?",
+     "after": "Mỗi lần nghe ai đó nói phải bỏ hết đồ nhựa dùng một lần, mình lại thắc mắc, ngày mai đi chợ mình sẽ đem gì về thay cho mấy cái túi nilon?"
+    },
+    {
+     "line": 167,
+     "before": "Đầu tiên đó là có ý thức hơn trong việc sử dụng, và thải đồ dùng nhựa mỗi ngày. Có một điều chắc chắn rằng, chúng ta không thể nào sống mà thiếu đồ nhựa, và nếu không dùng đồ nhựa, thì vẫn phải cần một chất liệu khác thay thế. Sẽ như thế nào nếu, chúng ta đối xử với chất liệu mới như đối xử với nhựa, là sử dụng một cách vô tội vạ, và thải ra môi trường đầy vô tư?",
+     "after": "Chuyện đầu tiên, mình thử bắt đầu từ lúc còn chưa nhận món đồ. Mua một chai nước có sẵn quai xách, mình có cần thêm cái túi để xách chai nước ấy không?"
+    },
+    {
+     "line": 169,
+     "before": "Thì tất nhiên, chúng lại – vẫn – mang tiếng xấu là ảnh hưởng đến môi trường.",
+     "after": "Cũng có bữa đi chợ tay không, mua một lúc mấy món, tới hàng cuối cùng mới thấy mình cần một cái túi thật."
+    },
+    {
+     "line": 171,
+     "before": "Trong khi, gốc rễ cần xử lý đó chính là [ý thức con người](https://nhavan.vn/bai-viet/ky-uc-chekhov) lại ít được chú ý đến. Nếu sau khi bạn dùng ly trà sữa và đặt nó vào thùng rác thay vì tiện tay vứt ra đường; nếu bạn từ chối quàng thêm bao nilon vì đồ được mua sẽ bỏ trong cốp xe; nếu bạn thay vì order ly cà phê ở Circle K, mà đem theo chai nước để đựng; và nếu nhiều cái nếu khác, diễn ra khi bạn nghĩ rằng, ừ mình có thể giảm nhựa một chút nè, thì môi trường sống sẽ rất khác, lượng nhựa thải ra cũng rất khác và sẽ không còn một nạn nhân nào để đổ lỗi.",
+     "after": "Mấy lúc ấy, nói chuyện [ý thức con người](https://nhavan.vn/bai-viet/ky-uc-chekhov) nghe thiệt lớn lao. Với mình, có khi chỉ là nhớ bỏ lại cái túi còn lành vào cốp xe cho lần đi chợ sau. Hay hôm nào ghé Circle K mua cà phê, mình đem theo chai và hỏi xem có rót vào đó được không. Quán chịu nhận thì mình mới bớt được một cái ly."
+    },
+    {
+     "line": 185,
+     "before": "Chúng ta đang sống trong thời đại mà chủ nghĩa tiêu dùng đang lên ngôi, vật chất thể hiện và chi phối mọi hành vi của con người. Các đợt flash sale được các sàn thương mại điện tử cạnh nhau mà chạy suốt năm suốt tháng, thúc đẩy hành vi mua hàng và xả ra môi trường vô vàn túi, hộp đựng sản phẩm. Hòa mình vào xu hướng ấy, chúng ta dễ dàng nắm bắt được những thị hiếu, thực hành những điều [thú vị](https://nhavan.vn/bai-viet/chu-x-bi-an) của cuộc sống.",
+     "after": "Mà có những hôm mình chẳng đi chợ, chẳng ghé quán nào, rác vẫn cứ theo mấy đơn hàng về tới cửa. Các sàn thương mại điện tử đua nhau giảm giá quanh năm. Cái [thú vị](https://nhavan.vn/bai-viet/chu-x-bi-an) của chuyện ngồi nhà lựa đồ là mình có thể mua đủ thứ ở nhiều nơi. Đến lúc bóc hàng mới thấy món nào cũng có túi, có hộp riêng."
+    },
+    {
+     "line": 187,
+     "before": "Và nếu đứng ở ngoài, có thể chúng ta sẽ giảm được phẩn nào lượng rác thải ra môi trường. Với từng lựa chọn, giá trị nhận lại sẽ là khác nhau, nhưng không có nghĩa là chúng ta cần rạch ròi giữa từng lựa chọn ấy. Việc dung hòa, chọn đủ và có trách nhiệm với những gì mình thải ra là điều quan trọng hơn, phù hợp trong nhịp sống này.",
+     "after": "Có thứ mình cần mua ngay. Có thứ để dành, đợi mua chung một chuyến cũng được. Mình bớt một lần đặt hàng chưa chắc đã bớt một cái hộp, còn tùy người bán đóng gói và giao hàng ra sao."
+    },
+    {
+     "line": 189,
+     "before": "Cho nên, đừng lên án những người dùng đồ nhựa một lần, cũng đừng bài trừ những lựa chọn gắn liền với nó; mà hãy lên tiếng cho những hành vi vô ý thức với môi trường, với sự thờ ơ vì yêu thích cảm giác tiện và lợi cho chính mình.",
+     "after": "Bởi vậy, lần tới đi chợ, mình muốn thử nói với cô bán hàng trước khi cô kịp rút thêm một cái túi, thôi cô ơi, con có rồi. Còn bữa nào phải xin cô một cái, mình cứ nhận, đem về dùng lại. Chuyện giảm rác với mình có thể bắt đầu từ đó."
+    }
+   ]
+  },
+  "xoa-diu-tram-cam.md": {
+   "prior": "20270101-210139",
+   "before": "56ff111051eb7c9c116218d52b181e38a79cc2538ae0420894bf24c51a5a3345",
+   "after": "5d5d48cad43e2d90ea1a01f5029334eecee3c8f2ff5ef1f894e5039552b22ee9",
+   "reason": "Tách tương quan khỏi điều trị, thành viên khỏi tần suất dự lễ, bình luận khỏi số liệu. Sửa 3 xuất xứ 2013 theo bản dẫn năm 2021, đối chiếu Pew, Gallup, WHO.",
+   "review": {
+    "before": 9003,
+    "after": 6393,
+    "exception": {
+     "category": "khác có căn cứ",
+     "location": "26 – 36, 50 – 88, 112, 132 – 288",
+     "reason": "Tách tương quan khỏi điều trị, thành viên khỏi tần suất dự lễ, bình luận khỏi số liệu. Sửa 3 xuất xứ 2013 theo bản dẫn năm 2021, đối chiếu Pew, Gallup, WHO.",
+     "evidence": "WHO 2023, Pew 2018 – 2019, Gallup 2020 và Beres 2021. Dòng 190 cũ ghi 2013 nhưng kể biến cố 2017. Lặp kết luận và suy cơ chế từ khảo sát.",
+     "preserved": "Khảo sát 90 – 108, chăm sóc 116 – 134 và 290 – 306, ba trích đoạn ở 190, 214, 248; đối chiếu hai phía 256 – 288.",
+     "source": "https://www.who.int/news-room/fact-sheets/detail/depression; https://www.pewresearch.org/religion/2019/10/17/in-u-s-decline-of-christianity-continues-at-rapid-pace/; https://news.gallup.com/poll/341963/church-membership-falls-below-majority-first-time.aspx; https://bigthink.com/neuropsych/religion-natural-antidepressant/; https://link.springer.com/article/10.1007/s43076-020-00036-0"
+    }
+   },
+   "sources": [
+    "Bản /van trước sửa SHA 56ff111051eb7c9c116218d52b181e38a79cc2538ae0420894bf24c51a5a3345",
+    "https://www.who.int/news-room/fact-sheets/detail/depression",
+    "https://www.pewresearch.org/religion/2019/10/17/in-u-s-decline-of-christianity-continues-at-rapid-pace/",
+    "https://news.gallup.com/poll/341963/church-membership-falls-below-majority-first-time.aspx",
+    "https://bigthink.com/neuropsych/religion-natural-antidepressant/",
+    "https://link.springer.com/article/10.1007/s43076-020-00036-0"
+   ],
+   "log": [
+    {
+     "line": 26,
+     "before": "## Cuộc khủng hoảng trầm cảm toàn cầu và vai trò của hệ thống tín ngưỡng",
+     "after": "## Đọc những con số về trầm cảm"
+    },
+    {
+     "line": 28,
+     "before": "Trong bối cảnh [xã hội](https://nhavan.vn/bai-viet/hoc-cach-that-bai) đương đại, khi các cuộc cách mạng công nghiệp và sự bùng nổ của kỷ nguyên kỹ thuật số đã mang lại những bước tiến vĩ đại về mặt vật chất và tuổi thọ sinh học, nhân loại lại đang phải đối mặt với một nghịch lý vô cùng tàn nhẫn: Sự suy kiệt nghiêm trọng về mặt sức khỏe tinh thần.",
+     "after": "Muốn biết trầm cảm ảnh hưởng đến bao nhiêu người trong một [xã hội](https://nhavan.vn/bai-viet/hoc-cach-that-bai), trước hết cần biết người ta đã hỏi ai và hỏi về khoảng thời gian nào. Một báo cáo có thể tính trên toàn bộ dân số, một báo cáo khác chỉ xét người trưởng thành."
+    },
+    {
+     "line": 30,
+     "before": "Trầm cảm, từ một trạng thái tâm lý cá nhân, nay đã bùng phát thành một đại dịch toàn cầu âm thầm nhưng có sức tàn phá khủng khiếp đối với cấu trúc xã hội và nền kinh tế. Theo những số liệu thống kê đáng báo động, hiện nay có khoảng 4,4% dân số toàn cầu đang phải gánh chịu những biểu hiện tàn phá của căn [bệnh trầm cảm](https://nhavan.vn/bai-viet/nguyen-nhan-tram-cam).",
+     "after": "Trong bản cập nhật này, có thể lấy ước tính của Tổ chức Y tế Thế giới cho năm 2023 làm ví dụ. Khoảng 4% dân số thế giới trải qua [bệnh trầm cảm](https://nhavan.vn/bai-viet/nguyen-nhan-tram-cam) trong năm ấy. Nếu chỉ xét người trưởng thành, tỷ lệ ước tính là 5,2%."
+    },
+    {
+     "line": 32,
+     "before": "Sự phân bổ của căn bệnh này cũng phản ánh những [bất bình đẳng](https://nhavan.vn/bai-viet/binh-dang-tieu-chuan) sâu sắc về mặt giới tính và cấu trúc sinh học xã hội, khi phụ nữ phải đối mặt với nguy cơ gặp các triệu chứng trầm cảm cao gấp 1, 5 đến 3 lần so với nam giới. Bức tranh về sức khỏe tinh thần càng trở nên u ám và phức tạp hơn khi chúng ta quan sát thực trạng tại các quốc gia phát triển bậc nhất.",
+     "after": "Cũng trong nhóm trưởng thành, tỷ lệ ước tính là 6,2% ở nữ và 4,1% ở nam. Muốn biết những [bất bình đẳng](https://nhavan.vn/bai-viet/binh-dang-tieu-chuan) trong điều kiện sống hay khả năng tiếp cận dịch vụ chăm sóc góp phần ra sao vào chênh lệch ấy, ta cần thêm dữ liệu về từng hoàn cảnh."
+    },
+    {
+     "line": 34,
+     "before": "Tiêu biểu như tại nước Mỹ, một quốc gia hiện được thế giới công nhận là quốc gia giàu có thứ mười hai trên toàn cầu, nhưng lại đang phải hứng chịu một tỷ lệ trầm cảm lên tới gần 8%, qua đó đứng vị trí thứ ba trên toàn thế giới về mức độ [phổ biến](https://nhavan.vn/bai-viet/giang-sinh-truyen-thong) của căn bệnh này.",
+     "after": "Khi so mức độ [phổ biến](https://nhavan.vn/bai-viet/giang-sinh-truyen-thong) của trầm cảm giữa các nước, còn phải xem các khảo sát có dùng cùng cách nhận diện bệnh và cùng mốc thời gian hay không. Nếu một bên đếm người đã được chẩn đoán, bên kia đếm người tự báo cáo triệu chứng, việc xếp hai tỷ lệ cạnh nhau có thể gây hiểu lầm."
+    },
+    {
+     "line": 36,
+     "before": "Thực tế phũ phàng này đã minh chứng một cách hùng hồn cho một chân lý cổ xưa rằng tiền bạc và sự dư dả về mặt vật chất sẽ không bao giờ có thể mua được hạnh phúc trọn vẹn. Đứng trước hố sâu của sự tuyệt vọng hiện sinh đó, câu hỏi về ý nghĩa cuộc sống vẫn luôn là một trong những câu hỏi lớn nhất và mang tính cấp bách nhất của sự tồn tại [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa).",
+     "after": "Từ mức thu nhập bình quân của một nước, ta cũng khó biết một [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) cụ thể có đủ tiền đi khám, có được nghỉ làm để điều trị hay có ai ở bên lúc bệnh trở nặng. Những câu hỏi ấy đưa ta từ bức tranh dân số trở lại với đời sống của người bệnh."
+    },
+    {
+     "line": 50,
+     "before": "Việc nghiên cứu về mối tương quan giữa tôn giáo và sức khỏe tâm lý đòi hỏi một sự phân định rạch ròi về mặt khái niệm, bởi lẽ bản thân hiện tượng tôn giáo là một phổ cấu trúc vô cùng rộng lớn và phức tạp. Theo các nhà nghiên cứu, tôn giáo được định nghĩa một cách khái quát là một hệ thống bao gồm _niềm tin, thực hành và nghi lễ chung liên quan đến thiêng liêng và thay đổi tùy theo từng truyền thống tôn giáo._ Thiết chế vĩ mô này cung cấp một nền tảng vững chắc để con người có thể [giao tiếp](https://nhavan.vn/bai-viet/giao-tiep-khoa-truong) với sự thiêng liêng, tạo ra một trật tự vũ trụ quan giúp định hướng hành vi và đạo đức của cộng đồng.",
+     "after": "Để hiểu giả thuyết này, hãy thử nghĩ tới một người nhận phần nấu ăn cho bếp chung ở nhà thờ. Với người ấy, nấu ăn có thể là cách thực hành một lời dạy trong đạo. Đó cũng là dịp [giao tiếp](https://nhavan.vn/bai-viet/giao-tiep-khoa-truong) với những người vẫn nhớ họ thích ăn gì và nhận ra ngay hôm nào họ vắng mặt. Khi người ấy nói việc ở bếp giúp mình thấy khá hơn, nên hỏi thêm điều gì?"
+    },
+    {
+     "line": 54,
+     "before": "Bằng việc bóc tách những [dữ liệu thực nghiệm](https://nhavan.vn/bai-viet/tien-bo-triet-hoc) và đối chiếu với các mô hình tâm lý học nhận thức, chúng ta có thể nhận diện được rằng bản thân hệ thống giáo lý không trực tiếp xóa bỏ sự đau khổ, mà nó hoạt động như một cỗ máy sản xuất ý nghĩa, cung cấp cho con người một lăng kính để diễn dịch lại những bi kịch, từ đó khôi phục lại khả năng hy vọng vào một tương lai tươi sáng hơn.",
+     "after": "Cũng nên phân biệt hai loại bằng chứng. Lời kể của từng người giúp ta biết nên hỏi thêm điều gì. Còn khi đọc [dữ liệu thực nghiệm](https://nhavan.vn/bai-viet/tien-bo-triet-hoc), ta cần xem bảng hỏi đã ghi nhận được phần nào của những lời kể ấy và phần nào vẫn còn nằm ngoài các thang điểm."
+    },
+    {
+     "line": 56,
+     "before": "### Khái niệm tôn giáo nội tại và sự phân lập với các chiều kích thực dụng",
+     "after": "### Đức tin có vai trò gì trong đời sống của người trả lời?"
+    },
+    {
+     "line": 58,
+     "before": "Để có thể đo lường và đánh giá một cách khách quan tác động của niềm tin đối với tâm trí, giới [khoa học thần kinh](https://nhavan.vn/bai-viet/doc-nhanh-nham-nhi) và tâm lý học hành vi đã thiết lập một ranh giới học thuật vô cùng rõ ràng giữa các biểu hiện bề ngoài của tôn giáo và chiều sâu cốt lõi của nó.",
+     "after": "Để tìm hiểu điều một người tin, ta có thể bắt đầu bằng cách hỏi họ. Cách làm này khác với một thí nghiệm [khoa học thần kinh](https://nhavan.vn/bai-viet/doc-nhanh-nham-nhi) ghi lại hoạt động của não khi người tham gia nhớ đến một trải nghiệm tâm linh."
+    },
+    {
+     "line": 60,
+     "before": "Như định nghĩa nền tảng đã được nêu, tôn giáo nói chung bao hàm một tập hợp các _niềm tin, thực hành và nghi lễ chung liên quan đến thiêng liêng và thay đổi tùy theo từng truyền thống tôn giáo._ Đây là phần nổi của tảng băng chìm, bao gồm việc đi lễ nhà thờ, tham gia các buổi tụng niệm hay tuân thủ các quy tắc ăn chay, những hành vi có thể dễ dàng được quan sát và đo lường bằng các phương pháp [xã hội học](https://nhavan.vn/bai-viet/choi-dua-ton-giao) truyền thống.",
+     "after": "Trong một khảo sát [xã hội học](https://nhavan.vn/bai-viet/choi-dua-ton-giao), câu hỏi tháng qua anh chị đến nơi thờ tự bao nhiêu lần có ưu điểm là chỉ rõ khoảng thời gian cần nhớ. Người trả lời có thể lần lại từng tuần để đếm."
+    },
+    {
+     "line": 64,
+     "before": "Tuy nhiên, nếu chỉ dừng lại ở việc đánh giá tần suất tham gia các nghi lễ này, các nhà nghiên cứu sẽ rơi vào cái bẫy của tính thực dụng, bởi nhiều cá nhân có thể tham gia vào các hoạt động tôn giáo không xuất phát từ một niềm tin mãnh liệt, mà chỉ đơn thuần là để tìm kiếm sự chấp nhận từ cộng đồng, duy trì các [mối quan hệ](https://nhavan.vn/bai-viet/tinh-ban-tri-tue) xã hội hoặc củng cố địa vị chính trị.",
+     "after": "Nhưng có những [mối quan hệ](https://nhavan.vn/bai-viet/tinh-ban-tri-tue) chỉ bắt đầu sau một buổi lễ. Một người có thể tiếp tục đến vì đã hẹn gặp bạn, vì đang giúp chuẩn bị một lễ cưới, hoặc vì đó là nơi duy nhất họ có thể nói tiếng mẹ đẻ với người cùng quê."
+    },
+    {
+     "line": 66,
+     "before": "Sự thực dụng này thuộc về chiều kích bên ngoài của tôn giáo, và nó thường không mang lại một sự bảo vệ tâm lý đủ mạnh mẽ khi cá nhân phải đơn độc đối mặt với những biến cố tàn khốc của số phận.",
+     "after": "Những lý do ấy không cho ta biết họ có thành tâm hay không. Một người vừa có thể coi trọng việc cầu nguyện, vừa thật lòng mong đến lúc được ngồi lại trò chuyện với bạn bè."
+    },
+    {
+     "line": 68,
+     "before": "Ngược lại hoàn toàn với những biểu hiện mang tính hình thức đó, khái niệm tôn giáo nội tại, vốn là trọng tâm cốt lõi của [nghiên cứu tâm lý học](https://nhavan.vn/bai-viet/thien-kien-sac-dep) này, lại nghiêng hẳn về việc kiến tạo và duy trì các mối quan hệ mang tính chất cá nhân sâu sắc với những giá trị thiêng liêng, hoàn toàn không bị chi phối bởi các yếu tố thực dụng.",
+     "after": "Trong [nghiên cứu tâm lý học](https://nhavan.vn/bai-viet/thien-kien-sac-dep) được bàn đến ở đây, tính tôn giáo nội tại nói đến mức độ một người coi đức tin là một phần quan trọng trong cách mình sống. Để tìm hiểu điều đó, người nghiên cứu cần hỏi cả về những lựa chọn ngoài giờ dự lễ."
+    },
+    {
+     "line": 70,
+     "before": "Một cá nhân sở hữu tính tôn giáo nội tại cao là người đã nội tâm hóa hoàn toàn hệ thống giáo lý, biến những lời răn dạy của thần linh thành kim chỉ nam tuyệt đối cho mọi suy nghĩ và hành động tự nguyện của mình, bất chấp việc có được cộng đồng tán thưởng hay không.",
+     "after": "Chẳng hạn, khi phải quyết định có nhận một công việc ở xa nhà hay không, người ấy có cân nhắc lời dạy trong đạo của mình không? Đó là một ví dụ để hình dung khái niệm, không phải nguyên văn một câu trong thang đo."
+    },
+    {
+     "line": 72,
+     "before": "Đối với họ, niềm tin không phải là một công cụ để mặc cả lợi ích với đấng tối cao hay với xã hội, mà nó là [mục đích](https://nhavan.vn/bai-viet/muc-dich-giang-sinh) tự thân, là nền tảng bản thể luận giúp họ định vị bản thân trong vũ trụ bao la. Khi các giá trị thiêng liêng được hòa quyện vào cấu trúc nhân cách, chúng sẽ tạo ra một lớp giáp phòng vệ sinh học thần kinh vô hình.",
+     "after": "Một người có thể nói chính nhờ đức tin mà họ tìm thấy [mục đích](https://nhavan.vn/bai-viet/muc-dich-giang-sinh) để tiếp tục công việc chăm sóc người thân. Một người khác vẫn coi đức tin là điều quan trọng nhưng lại đang day dứt vì thấy mình chưa làm tròn bổn phận."
+    },
+    {
+     "line": 74,
+     "before": "Lớp giáp này không ngăn chặn những tai ương hay sự mất mát xảy đến với cơ thể vật lý, nhưng nó có khả năng ngăn chặn sự sụp đổ của hệ thống ý nghĩa bên trong tâm trí, giúp cá nhân duy trì được một trạng thái cân bằng nội tâm kiên định ngay cả khi thế giới vật chất xung quanh đang vỡ vụn.",
+     "after": "Nếu chỉ nghe nửa đầu của hai câu chuyện, có lẽ ta sẽ xếp hai người vào cùng một nhóm. Đến lúc hỏi họ đang ngủ ra sao, còn thấy hứng thú với những việc thường ngày hay không, ta mới có thêm thông tin về tâm trạng của họ."
+    },
+    {
+     "line": 76,
+     "before": "Tuy nhiên, việc thừa nhận sức mạnh của tôn giáo nội tại cũng đồng thời mở ra một cuộc [tranh luận triết học](https://nhavan.vn/bai-viet/tranh-luan-triet-hoc) sâu sắc về tính độc quyền của các hệ thống đức tin truyền thống trong việc kiến tạo ý nghĩa cuộc sống.",
+     "after": "Câu hỏi liệu ta có cần một niềm tin tôn giáo để sống có ý nghĩa từ lâu đã là đề tài của những cuộc [tranh luận triết học](https://nhavan.vn/bai-viet/tranh-luan-triet-hoc). Trong một khảo sát, điều có thể hỏi trực tiếp là người tham gia thấy đời mình có ý nghĩa đến mức nào."
+    },
+    {
+     "line": 78,
+     "before": "Bài viết đã đặt ra một câu hỏi mang tính phản biện vô cùng sắc sảo: Liệu tôn giáo [truyền thống](https://nhavan.vn/bai-viet/chuyen-bay-dot-pha) có thực sự là yếu tố cần thiết và duy nhất để dẫn xuất ra ý nghĩa cho sự tồn tại của con người hay không?",
+     "after": "Với người gắn bó với một [truyền thống](https://nhavan.vn/bai-viet/chuyen-bay-dot-pha) tôn giáo, câu trả lời có thể bắt đầu từ một lời nguyện. Người khác lại kể về công việc họ đang theo đuổi hoặc một người cần đến họ."
+    },
+    {
+     "line": 80,
+     "before": "Liệu một cách tiếp cận mang màu sắc Phật giáo hiện đại và thế tục có thể hoạt động tốt hơn, trong đó ý nghĩa được con người chủ động bắt nguồn từ việc duy trì nhận thức sâu sắc trong từng khoảnh khắc của hiện tại, thay vì phải dành trọn vẹn niềm tin cho một sự mặc khải thần thánh nào đó sẽ chỉ diễn ra vào một thời điểm xa xôi trong tương lai?",
+     "after": "Cũng có người thực hành thiền theo cách họ học từ Phật giáo mà không nhận mình là Phật tử. Nếu chỉ cho chọn một trong hai ô có đạo và không có đạo, ta sẽ ghi nhận phần nào trong câu chuyện của họ?"
+    },
+    {
+     "line": 82,
+     "before": "Mặc dù những câu hỏi mang tính vĩ mô này không được trả lời một cách triệt để trong khuôn khổ của bài viết, nhưng việc nêu ra chúng đã chứng minh rằng [ý nghĩa cuộc sống](https://nhavan.vn/bai-viet/y-nghia-vu-tru) là một cấu trúc đa chiều, có thể được kiến tạo thông qua con đường hướng ngoại – chờ đợi sự cứu rỗi từ đấng tối cao – hoặc hướng nội – tự tỉnh thức thông qua thiền định.",
+     "after": "Những câu hỏi ấy gợi ra nhiều cách tìm [ý nghĩa cuộc sống](https://nhavan.vn/bai-viet/y-nghia-vu-tru). Cùng một người có thể vừa cầu nguyện, vừa tìm được niềm vui trong việc chăm sóc gia đình. Muốn biết điều gì giúp họ đi qua một đợt trầm cảm, ta cần nghe họ kể và theo dõi diễn biến bệnh, chứ chưa thể chọn thay họ một cách sống."
+    },
+    {
+     "line": 84,
+     "before": "Dù tiếp cận theo trường phái triết học nào, điểm chung cốt lõi vẫn là [nhu cầu](https://nhavan.vn/bai-viet/nhu-cau-doc-dao) bức thiết của tâm trí con người trong việc tìm kiếm một hệ tọa độ phi vật chất để neo đậu tâm hồn trước những cơn bão của sự trầm cảm.",
+     "after": "Cũng nên để chỗ cho người chưa thể trả lời câu hỏi về ý nghĩa. Trong những ngày rất mệt, [nhu cầu](https://nhavan.vn/bai-viet/nhu-cau-doc-dao) trước mắt của họ có thể chỉ là ngủ được một đêm hay có người giúp chuẩn bị bữa sáng."
+    },
+    {
+     "line": 86,
+     "before": "### Bằng chứng thực nghiệm từ nghiên cứu tâm lý học đương đại",
+     "after": "### Khảo sát 279 người ở Brazil cho biết điều gì?"
+    },
+    {
+     "line": 88,
+     "before": "Để chuyển hóa những suy ngẫm triết học trừu tượng về giá trị của đức tin thành những [lập luận](https://nhavan.vn/bai-viet/chong-lai-cai-chet) mang tính khoa học vững chắc, giới học thuật bắt buộc phải dựa vào các phương pháp nghiên cứu thực nghiệm với các bộ dữ liệu đo lường được về mặt định lượng.",
+     "after": "Một [lập luận](https://nhavan.vn/bai-viet/chong-lai-cai-chet) thường gặp là đức tin giúp người ta tìm thấy ý nghĩa trong cuộc sống, nhờ đó họ ít gặp triệu chứng trầm cảm hơn. Có thể kiểm tra phần nào của cách giải thích này bằng bảng hỏi?"
+    },
+    {
+     "line": 110,
+     "before": "### Triệu chứng của sự tuyệt vọng và cơ chế xoa dịu thông qua ý nghĩa",
+     "after": "### Khi người bệnh khó hình dung mình sẽ khá hơn"
+    },
+    {
+     "line": 112,
+     "before": "Để thấu hiểu tại sao ý nghĩa cuộc sống lại đóng vai trò như một tấm khiên chống đạn hiệu quả trước sự tấn công của chứng trầm cảm, chúng ta cần phải giải phẫu cấu trúc của chính căn bệnh tâm lý tàn khốc này. Các chuyên gia y tế và [tâm lý học lâm sàng](https://nhavan.vn/bai-viet/nhan-thuc-bo-nao) đều đồng thuận rằng, một trong những triệu chứng mang tính chất xác định và nguy hiểm nhất của bệnh trầm cảm chính là việc người bệnh hoàn toàn đánh mất khả năng nhận thức và không thể thấy trước được một tương lai tốt đẹp hơn.",
+     "after": "Trong [tâm lý học lâm sàng](https://nhavan.vn/bai-viet/nhan-thuc-bo-nao), cảm giác vô vọng là một trong những điều cần lưu ý khi tìm hiểu tình trạng của người đang trầm cảm. Có người không còn mong đợi điều gì ở ngày mai. Có người vẫn biết mình muốn làm gì, nhưng chỉ nghĩ đến việc bắt đầu thôi đã thấy kiệt sức."
+    },
+    {
+     "line": 132,
+     "before": "Tôn giáo nội tại không phải là một viên thuốc ma thuật có thể áp dụng đại trà và [thành công](https://nhavan.vn/bai-viet/cung-co-quan-he) trên mọi cá thể. Nó đòi hỏi một sự phù hợp về mặt cấu trúc nhân cách, nền tảng văn hóa và sự sẵn sàng về mặt tinh thần của từng người bệnh.",
+     "after": "Ngay cả khi một sinh hoạt chung giúp người bệnh thấy bớt cô đơn, họ vẫn có thể mất ngủ hoặc khó tập trung. Muốn biết việc chăm sóc có [thành công](https://nhavan.vn/bai-viet/cung-co-quan-he) hay không, cần hỏi người bệnh về những thay đổi họ mong đợi và theo dõi từng triệu chứng cùng người điều trị."
+    },
+    {
+     "line": 134,
+     "before": "Hơn thế nữa, nếu niềm tin tôn giáo bị biến tướng thành sự cuồng tín, hoặc bị chi phối bởi các cảm giác tội lỗi và sự trừng phạt cực đoan, nó hoàn toàn có thể phản tác dụng và đẩy người bệnh chìm sâu hơn vào tình trạng rối loạn tâm lý. Do đó, việc công nhận tiềm năng của hệ thống đức tin như một phương tiện tạo ra ý nghĩa và bảo vệ [sức khỏe tâm thần](https://nhavan.vn/bai-viet/ky-uc-dau-buon) phải được tiến hành song song với việc xây dựng một môi trường xã hội dung nạp đa dạng, nơi mọi người có thể tự do lựa chọn cho mình những đường ống dẫn ý nghĩa phù hợp nhất, cho dù đó là tôn giáo truyền thống, triết học thế tục, hay nghệ thuật và sự cống hiến vì cộng đồng.",
+     "after": "Điều đáng lưu ý với người làm công tác [sức khỏe tâm thần](https://nhavan.vn/bai-viet/ky-uc-dau-buon) là có người muốn nhờ một chức sắc tôn giáo cùng hỗ trợ, có người lại lo sẽ bị phán xét nếu để cộng đồng biết mình đang điều trị. Hỏi ý người bệnh trước khi liên hệ với người khác là cách tôn trọng cả niềm tin lẫn sự riêng tư của họ."
+    },
+    {
+     "line": 136,
+     "before": "## Sự suy thoái của tôn giáo truyền thống và cuộc khủng hoảng ý nghĩa trong kỷ nguyên số",
+     "after": "## Khi người ta không còn nhận mình thuộc một tôn giáo"
+    },
+    {
+     "line": 138,
+     "before": "Sự chuyển dịch của các mô hình xã hội trong kỷ nguyên hiện đại đã mang đến những biến đổi sâu sắc không chỉ trong cấu trúc kinh tế hay công nghệ, mà còn làm rung chuyển tận gốc rễ những nền tảng [tư tưởng](https://nhavan.vn/bai-viet/nghi-ngo-nhan-thuc) và hệ thống niềm tin truyền thống của nhân loại. Khi xã hội ngày càng trở nên thế tục hóa và khoa học kỹ thuật vươn lên chiếm lĩnh vị trí độc tôn trong việc giải thích các hiện tượng tự nhiên, vai trò của tôn giáo truyền thống trong việc định hướng giá trị đạo đức và cung cấp ý nghĩa hiện sinh đã bắt đầu chứng kiến một sự suy thoái chưa từng có trong lịch sử.",
+     "after": "Một người từng đi lễ đều đặn từ nhỏ, đến khi đi làm xa lại không còn sinh hoạt ở giáo xứ cũ. Nếu gặp người ấy trong một cuộc khảo sát, ta có thể hỏi họ theo tôn giáo nào, tháng qua họ dự lễ mấy lần, hoặc những [tư tưởng](https://nhavan.vn/bai-viet/nghi-ngo-nhan-thuc) nào vẫn ảnh hưởng đến cách họ sống."
+    },
+    {
+     "line": 140,
+     "before": "Tuy nhiên, sự rút lui của các thiết chế tôn giáo không hề làm biến mất nhu cầu tâm lý [nguyên thủy](https://nhavan.vn/bai-viet/tien-hoa-don-bao) của con người về việc tìm kiếm một hệ tọa độ ý nghĩa để neo đậu tâm hồn.",
+     "after": "Ba câu hỏi có thể cho ba câu trả lời tưởng như trái ngược. Người ấy không còn là thành viên của giáo xứ, vẫn cầu nguyện mỗi tối và vẫn tin rằng mong muốn được ở bên người thân là một nhu cầu rất [nguyên thủy](https://nhavan.vn/bai-viet/tien-hoa-don-bao)."
+    },
+    {
+     "line": 142,
+     "before": "Thay vào đó, nó tạo ra một khoảng trống khổng lồ về mặt hiện sinh, đẩy hàng triệu cá nhân vào trạng thái chông chênh, mất phương hướng và dễ dàng trở thành nạn nhân của đại dịch trầm cảm. Đứng trước sự đứt gãy của các di sản tinh thần cũ, con [người hiện đại](https://nhavan.vn/bai-viet/tuoi-gia-hien-dai), đặc biệt là các thế hệ trẻ, đã bắt đầu một cuộc di cư vô tiền khoáng hậu để tìm kiếm những nguồn an ủi mới.",
+     "after": "Điều gì đã thay đổi đối với họ? Có thể điều họ nhớ nhất lại là bữa cơm sau buổi lễ. Nếu chỉ hỏi [người hiện đại](https://nhavan.vn/bai-viet/tuoi-gia-hien-dai) còn tin vào Chúa hay không, ta sẽ bỏ qua một điều thiết thực là từ ngày chuyển nhà họ thường ăn tối một mình."
+    },
+    {
+     "line": 144,
+     "before": "Họ dấn thân vào không gian [kỹ thuật số](https://nhavan.vn/bai-viet/vo-thuc-tap-the-so) bao la, nơi những thuật toán và các hình mẫu truyền thông xã hội đang trỗi dậy như những thế lực đạo đức mới, hứa hẹn mang lại những liều thuốc chữa lành tức thời.",
+     "after": "Bây giờ, cũng người ấy có thể dự lễ qua một màn hình, nhắn tin cho bạn cũ hay tìm người cùng cảnh ngộ trong một cộng đồng [kỹ thuật số](https://nhavan.vn/bai-viet/vo-thuc-tap-the-so). Mỗi cách giữ liên lạc giúp họ được việc gì?"
+    },
+    {
+     "line": 146,
+     "before": "Tuy nhiên, sự thay thế mang tính chắp vá này lại bộc lộ những giới hạn sinh tử, bởi những nền tảng [thương mại hóa](https://nhavan.vn/bai-viet/tieu-chuan-hinh-the) không bao giờ có thể lấp đầy được hố sâu thăm thẳm của sự khao khát thiêng liêng, khiến cuộc khủng hoảng ý nghĩa càng trở nên trầm trọng và phức tạp hơn bao giờ hết.",
+     "after": "Câu hỏi này càng đáng đặt ra khi lời an ủi đi cùng lời mời mua một khóa học. Để bàn đến chuyện [thương mại hóa](https://nhavan.vn/bai-viet/tieu-chuan-hinh-the) nhu cầu được chăm sóc, trước hết cần phân biệt những điều cuộc khảo sát đo được với cách các tác giả lý giải chúng."
+    },
+    {
+     "line": 148,
+     "before": "### Sự gia tăng của nhóm dân số phi tôn giáo và hiện tượng định danh không có",
+     "after": "### Không theo tôn giáo nào có nghĩa là gì?"
+    },
+    {
+     "line": 150,
+     "before": "Sự thay đổi về bức tranh tín ngưỡng tại các quốc gia phát triển, tiêu biểu là Hợp chủng quốc Hoa Kỳ, đang diễn ra với một tốc độ chóng mặt, phản ánh một [cuộc cách mạng thầm lặng](https://nhavan.vn/bai-viet/thi-nghiem-cuoc-song) trong cách con người định hình bản sắc tâm linh của chính mình. Dữ liệu xã hội học đã phác họa một thực tế không thể chối cãi: Bối cảnh tôn giáo rộng lớn hơn ở nước Mỹ đã thay đổi một cách vô cùng đáng kể chỉ trong vòng một thế hệ trước đó.",
+     "after": "Có người gọi sự thay đổi trong sinh hoạt tôn giáo ở Mỹ là một [cuộc cách mạng thầm lặng](https://nhavan.vn/bai-viet/thi-nghiem-cuoc-song). Để hình dung quy mô của thay đổi ấy, ta có thể bắt đầu từ cách người trưởng thành tự giới thiệu về mình."
+    },
+    {
+     "line": 152,
+     "before": "Theo những số liệu thống kê từ một cuộc thăm dò dư luận quy mô lớn được thực hiện vào năm 2019 bởi trung tâm nghiên cứu uy tín Pew, tỷ lệ những người Mỹ trưởng thành chính thức tuyên bố bản thân thuộc về đạo Kitô giáo đã sụt giảm nghiêm trọng tới 12 điểm phần trăm chỉ tính riêng trong thập kỷ qua.",
+     "after": "Trong các cuộc khảo sát qua điện thoại năm 2018 và 2019 do Trung tâm Nghiên cứu Pew thực hiện, 65% người trưởng thành ở Mỹ tự nhận là Kitô hữu. So với 10 năm trước, tỷ lệ này giảm 12 điểm phần trăm."
+    },
+    {
+     "line": 154,
+     "before": "Sự sụt giảm này không diễn ra một cách ngẫu nhiên, mà nó là hệ quả của một quá trình thế tục hóa liên tục, nơi các giá trị truyền thống bị đặt lên bàn cân hoài nghi trước sự trỗi dậy của chủ nghĩa cá nhân và [tư duy](https://nhavan.vn/bai-viet/con-duong-cua-tra) phản biện khoa học.",
+     "after": "Các con số cho biết tỷ lệ trong dân số đã thay đổi. Muốn hiểu vì sao một người thay đổi cách trả lời, ta còn phải hỏi về gia đình, cộng đồng họ từng sinh hoạt và cả những chuyển biến trong [tư duy](https://nhavan.vn/bai-viet/con-duong-cua-tra) của chính họ."
+    },
+    {
+     "line": 156,
+     "before": "Thay vì gắn bó với các giáo hội có tổ chức chặt chẽ, ngày càng có nhiều người lựa chọn rời bỏ hoàn toàn các định chế tôn giáo chính thống. Nhìn chung trên toàn bộ bình diện dân số, đã có tới 26% người trưởng thành tại Mỹ tự xác định bản thân thuộc vào nhóm _không có_ tôn giáo nào.",
+     "after": "Cũng theo Pew, tỷ lệ người trưởng thành không nhận mình thuộc tôn giáo nào tăng từ 17% năm 2009 lên 26% trong đợt khảo sát 2018 – 2019."
+    },
+    {
+     "line": 158,
+     "before": "Thuật ngữ _không có_ ở đây không chỉ đơn thuần là một nhãn dán thống kê khô khan, mà nó bao hàm một phổ nhận thức vô cùng phức tạp và đa dạng về mặt triết học. Khái niệm này hoạt động như một chiếc ô ngôn ngữ rộng lớn, biểu thị cho hàng loạt các lập trường tư tưởng khác nhau: Từ một [người vô thần](https://nhavan.vn/bai-viet/niem-tin-vo-than) kiên định bác bỏ hoàn toàn sự tồn tại của thần linh, một người theo chủ nghĩa bất khả tri cho rằng con người không bao giờ có đủ năng lực để nhận thức được đấng tối cao, cho đến một cá nhân đơn giản là hoàn toàn không quan tâm đến bất cứ điều gì cụ thể liên quan đến các vấn đề tâm linh hay siêu nhiên.",
+     "after": "Nhóm này gồm cả [người vô thần](https://nhavan.vn/bai-viet/niem-tin-vo-than), người bất khả tri và những người trả lời rằng họ không theo một tôn giáo cụ thể nào. Một người chọn câu trả lời cuối vẫn có thể tin vào một đấng tối cao."
+    },
+    {
+     "line": 160,
+     "before": "Sự đa dạng bên trong nhóm dân số này phản ánh một xu hướng tự do hóa tư tưởng, nơi mỗi cá nhân tự cho mình quyền tối thượng trong việc phán xét và lựa chọn các giá trị sống. Đôi khi, sự tự do này còn bao gồm cả việc những người trẻ tuổi hoạt động như những người lái xe kéo thu thập kiến thức từ nhiều truyền thống triết học và tôn giáo khác nhau trên toàn cầu, kết hợp chúng lại thành một hệ thống tín ngưỡng cá nhân hóa, nhưng lại tuyệt nhiên không cảm thấy có nhu cầu hay sự thôi thúc phải đầu tư niềm tin trung thành vào một hệ thống giáo lý duy nhất nào.",
+     "after": "Thử nghĩ đến hai người cùng đánh dấu vào ô cuối ấy. Một người vừa rời hội thánh, người kia từ nhỏ đã không theo đạo. Chỉ người thứ nhất từng đứng trước việc phải quyết định có quay lại dự lễ hay không."
+    },
+    {
+     "line": 162,
+     "before": "Sự chối bỏ tính cam kết này mang lại cho họ cảm giác tự do, nhưng đồng thời cũng tước đi của họ một bệ phóng tâm lý vững chắc khi phải đối mặt với những cơn bão lớn của cuộc đời.",
+     "after": "Ngay với người đã rời đi, ta cũng chưa biết họ thấy nhẹ nhõm hay cô đơn hơn. Có người vẫn gặp bạn cũ hằng tuần. Có người phải mất một thời gian dài mới tìm được nơi để kể lại chuyện mình vừa trải qua."
+    },
+    {
+     "line": 164,
+     "before": "Sự chuyển dịch hệ hình tín ngưỡng này thể hiện rõ nét và khốc liệt nhất ở thế hệ những người trẻ tuổi, những người được sinh ra và lớn lên trong sự bùng nổ của mạng lưới thông tin toàn cầu. [Tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) Leigh Stein (1984) đã tiến hành những phân tích sâu sắc về sự biến đổi này và chỉ ra rằng, có tới 22% thế hệ millennials hiện nay tự xác định bản thân là những _nones_ – những người không theo tôn giáo nào.",
+     "after": "[Tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) Leigh Stein (1984) đặt câu hỏi về những người cùng thế hệ với mình. Khi cần một lời chỉ dẫn về cách sống, họ đang tìm đến ai? Bà bắt đầu từ kinh nghiệm của bản thân với hoạt động xã hội và những lời mời chăm sóc sức khỏe trên mạng."
+    },
+    {
+     "line": 166,
+     "before": "Việc một phần tư lực lượng lao động và sáng tạo nòng cốt của xã hội từ chối các định chế tôn giáo truyền thống đã tạo ra một khoảng trống quyền lực khổng lồ trong lĩnh vực tư vấn đạo đức và định hướng lối sống.",
+     "after": "Câu hỏi của Stein khác câu hỏi trong khảo sát của Pew. Người theo đạo vẫn có thể mua một khóa học thiền trên mạng, cũng như một người không theo đạo có thể chẳng bao giờ tìm lời khuyên ở đó."
+    },
+    {
+     "line": 168,
+     "before": "Khi không còn những vị mục sư, linh mục hay các bậc tu hành đóng vai trò là người dẫn dắt tinh thần, thế hệ này buộc phải tự mình dò dẫm trong bóng tối của sự bất định để tự tìm kiếm câu trả lời cho những nỗi đau hiện sinh. Sự thiếu vắng một cộng đồng đức tin gắn kết, thiếu vắng những nghi lễ thanh tẩy tập thể và sự mất đi một ngôn ngữ chung để chia sẻ những khổ đau sâu kín nhất đã khiến cho thế hệ millennials trở nên vô cùng cô độc và mỏng manh trước những áp lực khổng lồ của [nền kinh tế thị trường](https://nhavan.vn/bai-viet/thay-tro-hien-dai), tạo điều kiện thuận lợi cho sự xâm nhập của những thế lực định hướng tâm lý hoàn toàn mới mẻ mang tính chất thị trường.",
+     "after": "Điều đáng chú ý ở đây là cách [nền kinh tế thị trường](https://nhavan.vn/bai-viet/thay-tro-hien-dai) đưa một lời mời mua hàng đến đúng lúc người đọc đang mệt mỏi và cần có ai đó lắng nghe."
+    },
+    {
+     "line": 170,
+     "before": "### Không gian kỹ thuật số và sự trỗi dậy của những thần tượng chăm sóc sức khỏe",
+     "after": "### Khi lời khuyên trên mạng đi kèm lời mời mua hàng"
+    },
+    {
+     "line": 172,
+     "before": "Khi các giáo đường truyền thống dần vắng bóng người trẻ, câu hỏi về ý nghĩa cuộc sống vẫn luôn vang vọng và đòi hỏi một lời giải đáp thỏa đáng. Trong bối cảnh khoảng trống tâm linh đang không ngừng mở rộng, không gian kỹ thuật số đã nhanh chóng vươn lên [nắm bắt](https://nhavan.vn/bai-viet/nghe-thuat-mo-ho) lấy cơ hội này để định hình lại cách thức con người đương đại tìm kiếm sự an ủi.",
+     "after": "Một người kể chuyện mất ngủ nhiều tháng có thể [nắm bắt](https://nhavan.vn/bai-viet/nghe-thuat-mo-ho) ngay điều người cùng cảnh ngộ muốn hỏi. Tối nay, khi lại nằm thức một mình, họ có thể làm gì?"
+    },
+    {
+     "line": 174,
+     "before": "Leigh Stein đã vô cùng tinh nhạy khi xác định chính xác một xu hướng xã hội mới nổi lên đầy mạnh mẽ: Đó là hiện tượng những người có ảnh hưởng trên các nền tảng mạng xã hội đang ngày càng được công chúng [đối xử](https://nhavan.vn/bai-viet/y-thuc-ai) và tôn sùng y hệt như những người có thẩm quyền đạo đức tối cao.",
+     "after": "Theo Stein, có những người làm nội dung trên mạng được độc giả [đối xử](https://nhavan.vn/bai-viet/y-thuc-ai) như người chỉ dẫn về lối sống. Khi họ kể tiếp mình đã mua gì để ngủ ngon hơn, lời kể riêng tư và lời giới thiệu sản phẩm bắt đầu xen vào nhau."
+    },
+    {
+     "line": 176,
+     "before": "Trong các bài luận phân tích của mình, cô đã chỉ ra 1 cách vô cùng thuyết phục rằng chính sự suy giảm của đức tin truyền thống là 1 lý do tiềm năng và trực tiếp nhất dẫn đến hiện tượng này: Khi không còn chỗ dựa từ các tôn giáo truyền thống, mọi người đang điên cuồng tìm kiếm ý nghĩa và sự dẫn dắt trong không gian kỹ thuật số chật chội và đầy rẫy sự [nhiễu loạn thông tin](https://nhavan.vn/bai-viet/qua-tai-thong-tin).",
+     "after": "Giữa lúc có quá nhiều lời khuyên trái ngược, một giọng nói quen thuộc có thể giúp người đọc bớt cảm giác [nhiễu loạn thông tin](https://nhavan.vn/bai-viet/qua-tai-thong-tin). Người kể đã thử một cách nào đó, nói rõ chỗ khó và cho thấy họ đã vượt qua ra sao."
+    },
+    {
+     "line": 178,
+     "before": "Những thuật toán [trí tuệ nhân tạo](https://nhavan.vn/bai-viet/minh-bach-suy-luan), vốn được thiết kế để tối đa hóa sự chú ý, nay lại đóng vai trò như những vị giáo sĩ hiện đại, phân phối các thông điệp đạo lý và những triết lý sống được đóng gói đẹp mắt dưới dạng các video ngắn hoặc các bài đăng truyền cảm hứng.",
+     "after": "Một hệ thống gợi ý dùng [trí tuệ nhân tạo](https://nhavan.vn/bai-viet/minh-bach-suy-luan) có thể tiếp tục đưa đến những video giống đoạn người xem vừa dừng lại xem lâu nhất. Việc một lời khuyên xuất hiện nhiều lần trên màn hình chưa cho biết có bao nhiêu nguồn độc lập đã kiểm tra nó."
+    },
+    {
+     "line": 180,
+     "before": "Sự bùng nổ của ngành công nghiệp chăm sóc sức khỏe tinh thần và thể chất trên [mạng xã hội](https://nhavan.vn/bai-viet/bao-chi-tut-hau) là minh chứng rõ nét nhất cho việc thương mại hóa những nỗi đau hiện sinh. Stein nhận thấy 1 thực tế vô cùng chua xót rằng, những người có ảnh hưởng thuộc lĩnh vực sức khỏe và lối sống đã nhanh chóng đổ xô vào để lấp đầy khoảng trống tâm linh khổng lồ đó, bất kể hành động của họ là xuất phát từ ý định cứu rỗi cố ý hay chỉ là vô tình bị cuốn theo sự vận hành của dòng vốn tư bản.",
+     "after": "Nếu người kể trên [mạng xã hội](https://nhavan.vn/bai-viet/bao-chi-tut-hau) gắn đường dẫn bán hàng, độc giả có thêm một câu hỏi để cân nhắc. Khi họ đặt mua sản phẩm, người giới thiệu có được trả tiền hay không?"
+    },
+    {
+     "line": 182,
+     "before": "Khác với các nhà lãnh đạo tôn giáo truyền thống, những người cung cấp sự hướng dẫn dựa trên hệ thống thần học lâu đời và các nguyên tắc vị tha, những thần tượng kỹ thuật số này thường xây dựng quyền lực đạo đức của họ dựa trên tính thẩm mỹ cá nhân, [kỹ năng kể chuyện](https://nhavan.vn/bai-viet/ky-nang-ke-chuyen) lay động cảm xúc và sự hỗ trợ đắc lực của các chiến dịch tiếp thị tinh vi.",
+     "after": "Nhờ [kỹ năng kể chuyện](https://nhavan.vn/bai-viet/ky-nang-ke-chuyen), một người có thể diễn tả rất đúng cảm giác nằm chờ trời sáng. Muốn biết cách họ dùng để ngủ ngon hơn có phù hợp với người khác hay không, ta lại cần thông tin về nguyên nhân mất ngủ, lợi ích và tác dụng không mong muốn của cách ấy."
+    },
+    {
+     "line": 186,
+     "before": "Họ liên tục rao giảng về lối sống [chánh niệm](https://nhavan.vn/bai-viet/chanh-niem-cong-viec), sự chữa lành lượng tử, hay các phương pháp ăn kiêng thanh lọc cơ thể, biến những thực hành chăm sóc cá nhân này thành những giáo lý mới mẻ, hứa hẹn mang lại sự bình yên tuyệt đối cho những tâm hồn đang chịu nhiều tổn thương. Người theo dõi, trong sự khao khát được xoa dịu, đã không ngần ngại trao trọn niềm tin và sự trung thành của mình cho những biểu tượng ảo này.",
+     "after": "Chẳng hạn, một người có thể chia sẻ miễn phí bài tập [chánh niệm](https://nhavan.vn/bai-viet/chanh-niem-cong-viec) họ vẫn làm trước khi đi ngủ, rồi mời người xem đăng ký một khóa học. Ta có thể thấy bài tập dễ làm mà vẫn muốn biết người dạy dựa vào đâu khi hứa hẹn khóa học sẽ giúp điều trị trầm cảm."
+    },
+    {
+     "line": 188,
+     "before": "Tuy nhiên, nền tảng của sự sùng bái kỹ thuật số này lại chứa đựng những lỗ hổng đạo đức và những mục đích thương mại tàn nhẫn được che đậy vô cùng khéo léo. Bằng chính [trải nghiệm](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2016) đau thương của bản thân, Stein đã vạch trần cơ chế bóc lột cảm xúc tinh vi của nền công nghiệp này.",
+     "after": "Stein kể lại thời điểm bà bắt đầu chú ý đến cách những lời mời ấy tìm đến phụ nữ đang gặp khó khăn. Câu chuyện bắt đầu từ một [trải nghiệm](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2016) của chính bà:"
+    },
+    {
+     "line": 190,
+     "before": "_Tôi đã từng là một trong những thiên niên kỷ đã biến chính trị thành tôn giáo của mình; Tôi đã kéo dài ba năm với tư cách là một nhà hoạt động và tổ chức nữ quyền trước khi tôi kiệt sức vào năm 2017. Đó là khi tôi bắt đầu nhận thấy có bao nhiêu sản phẩm và chương trình chăm sóc sức khỏe được tiếp thị cho phụ nữ đau đớn và cách ngành công nghiệp truyền thông xã hội dựa vào việc khiến chúng ta phẫn nộ và tham gia. Không có gì lạ khi chúng tôi đang tìm kiếm sự cứu trợ._ – Leigh Stein, Tôn giáo có làm giảm tình trạng trầm cảm không?, 2013.",
+     "after": "_Tôi từng là một trong những người thuộc thế hệ thiên niên kỷ đã biến chính trị thành tôn giáo của mình. Tôi hoạt động và tổ chức phong trào nữ quyền được 3 năm thì kiệt sức vào năm 2017. Khi ấy tôi bắt đầu để ý có bao nhiêu sản phẩm và chương trình chăm sóc sức khỏe được tiếp thị cho những phụ nữ đang đau khổ, và ngành truyền thông xã hội dựa vào việc giữ cho chúng ta phẫn nộ và tiếp tục tham gia như thế nào. Chẳng lạ gì khi chúng ta tìm cách khuây khỏa._ – Leigh Stein, dẫn theo Derek Beres trên _Big Think_ năm 2021."
+    },
+    {
+     "line": 192,
+     "before": "Đoạn tự thú này phơi bày một sự thật tàn khốc: Các thuật toán mạng xã hội không được thiết kế để mang lại sự bình an nội tâm, mà chúng tồn tại dựa trên việc liên tục kích động sự phẫn nộ, sự so sánh độc hại và trạng thái bất an thường trực của người dùng. Sau khi vắt kiệt năng lượng tinh thần của người dùng thông qua các [cuộc tranh luận](https://nhavan.vn/bai-viet/van-de-tranh-cai) vô bổ, nền tảng này lại tiếp tục biến chính sự kiệt quệ đó thành một thị trường béo bở để tiếp thị các sản phẩm chăm sóc sức khỏe đắt đỏ.",
+     "after": "Stein nhận ra mình có thể bị cuốn từ một [cuộc tranh luận](https://nhavan.vn/bai-viet/van-de-tranh-cai) khiến bà tức giận sang một quảng cáo hứa giúp bà thư giãn. Điều đáng hỏi là ai được lợi từ cả hai lần bà dừng lại trước màn hình."
+    },
+    {
+     "line": 194,
+     "before": "Niềm tin của con người, thay vì được hướng thượng tới những giá trị vĩnh cửu, nay lại bị biến thành một loại hàng hóa có thể định giá và mua bán công khai trên các giao diện màn hình cảm ứng.",
+     "after": "Trải nghiệm ấy cho ta một lý do để xem kỹ lời mời mua hàng. Nó chưa cho biết những phụ nữ khác đã tìm thấy gì khi đến với cùng một chương trình."
+    },
+    {
+     "line": 196,
+     "before": "### Giới hạn của những thần tượng mới trong việc giải đáp những vấn đề hiện sinh",
+     "after": "### Người đọc cần gì ngoài một lời khuyên?"
+    },
+    {
+     "line": 198,
+     "before": "Mặc dù ngành công nghiệp những người có ảnh hưởng đã thu được những thành công thương mại khổng lồ thông qua việc bán các giải pháp chữa lành ngắn hạn, nhưng sự hào nhoáng đó không thể che đậy được sự bất lực hoàn toàn của họ khi phải đối diện với những câu hỏi mang tính bản thể luận sâu sắc của [nhân loại](https://nhavan.vn/bai-viet/dong-vat-bac-cao).",
+     "after": "Một câu hỏi đã theo [nhân loại](https://nhavan.vn/bai-viet/dong-vat-bac-cao) từ lâu là vì sao con người phải chịu đau khổ. Nhưng khi một người vừa mất người thân tìm đến ta, điều họ muốn hỏi có khi giản dị hơn nhiều. Tối nay, lúc mọi người về hết, ai sẽ ở lại với họ?"
+    },
+    {
+     "line": 200,
+     "before": "Stein coi việc chính trị hóa tôn giáo – hay nói 1 cách chính xác hơn là tính tôn giáo của chính trị và các hệ tư tưởng tiêu dùng – như 1 sự [thất bại](https://nhavan.vn/bai-viet/to-mo-xuat-chung) thảm hại của trí tưởng tượng tập thể. Sự nghèo nàn về mặt triết học của thời đại thể hiện qua việc con người đã tự nguyện hạ thấp các tiêu chuẩn tìm kiếm ý nghĩa của mình.",
+     "after": "Stein lo rằng ta có thể trông đợi quá nhiều ở người mình thường xuyên theo dõi trên mạng. Người ấy có thể kể rất gần gũi về một lần [thất bại](https://nhavan.vn/bai-viet/to-mo-xuat-chung) của họ mà không hề biết đến hoàn cảnh của từng độc giả."
+    },
+    {
+     "line": 202,
+     "before": "Cô trăn trở đặt ra 1 câu hỏi mang tính chất phản biện vô cùng gai góc: Tại sao mọi người lại có thể dễ dàng đặt cược toàn bộ niềm tin và số phận tinh thần của mình vào những người có ảnh hưởng, những người mà thực chất chỉ đang thực hiện hành vi bán các cuốn hồi ký thương mại hay tiếp thị các lọ thực phẩm bổ sung, thay vì tìm đến những bậc vĩ nhân đã thực sự đạt được điều gì đó lớn lao trong cuộc sống của họ ngoài việc vận hành các chiến dịch tiếp thị chìa khóa trao tay vô hồn?",
+     "after": "Chẳng hạn, người viết hồi ký có thể kể tỉ mỉ mình đã sống qua năm đầu tiên sau một mất mát ra sao. Độc giả có thể thấy mình trong từng trang sách. Nhưng đến lúc cần nói về một chuyện khác hẳn những gì tác giả từng trải qua, họ sẽ hỏi ai?"
+    },
+    {
+     "line": 204,
+     "before": "Sự sùng bái các cá nhân chỉ có chuyên môn về thuật toán hiển thị mà thiếu vắng hoàn toàn trải nghiệm tu tập tâm linh đã tạo ra 1 thế hệ những người dẫn dắt mù lòa, đang cố gắng dắt tay 1 bầy cừu đi lạc vào trong 1 sa mạc của các giá trị giả tạo.",
+     "after": "Một cuốn sách không trả lời được câu hỏi ấy vẫn có thể là cuốn sách quý. Có khi nhờ đọc một đoạn văn, người đọc mới tìm được lời để nói với gia đình về chuyện mình không ngủ được."
+    },
+    {
+     "line": 206,
+     "before": "Khoảng trống quyền lực tinh thần này càng trở nên rõ rệt hơn bao giờ hết khi các cá nhân phải đối mặt với những bi kịch mang tính hủy diệt như sự mất mát người thân, căn bệnh hiểm nghèo hay sự sụp đổ của lý tưởng sống. Stein tiếp tục xoáy sâu vào [nghịch lý](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) này khi cô tự hỏi: Tại sao chúng ta lại tuyệt vọng tìm đến những người được công chúng tung hô gọi là nhà lãnh đạo, trong khi bản thân họ hoàn toàn không có khả năng trả lời những câu hỏi lớn của cuộc sống, hoặc ít nhất là thiếu đi năng lực để mang lại 1 sự an ủi chân thành và sâu sắc khi chúng ta phải đối mặt với sự không chắc chắn tột cùng của định mệnh?",
+     "after": "Đó cũng là một [nghịch lý](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) của sự gần gũi trên mạng. Ta có thể biết rất rõ những đêm mất ngủ của một người ở cách mình nửa vòng trái đất, trong khi người ở phòng bên cạnh vẫn chưa hay ta đã thức trắng mấy đêm rồi."
+    },
+    {
+     "line": 208,
+     "before": "Vai trò cung cấp sự an ủi và lý giải về đau khổ này vốn dĩ, theo truyền thống lịch sử, luôn là vai trò cổ điển của các nhà lãnh đạo tôn giáo. Các linh mục, các [vị thiền sư](https://nhavan.vn/bai-viet/loi-khuyen-thien-tot) hay các nhà thần học, bằng sự thấu hiểu các văn bản linh thiêng và trải nghiệm rèn luyện nội tâm khắc nghiệt, có khả năng cung cấp 1 khung diễn giải siêu việt giúp người đau khổ hiểu được vị trí của bi kịch trong bức tranh lớn của vũ trụ.",
+     "after": "Với một số người, linh mục hay các [vị thiền sư](https://nhavan.vn/bai-viet/loi-khuyen-thien-tot) là người họ có thể tìm gặp nhiều lần. Qua mỗi lần trò chuyện, người lắng nghe biết thêm về gia đình họ và có thể hỏi lại xem điều khiến họ lo từ tuần trước đến nay đã được thu xếp chưa."
+    },
+    {
+     "line": 210,
+     "before": "Trái lại, các thần tượng mạng xã hội, với sự nông cạn của những câu trích dẫn truyền [động lực](https://nhavan.vn/bai-viet/dong-luc-noi-so) sáo rỗng, sẽ ngay lập tức trở nên lố bịch và câm lặng trước những nỗi đau thương thực sự có sức nặng đè nát tâm hồn con người.",
+     "after": "Một lời nhắn trên mạng cũng có thể đem lại [động lực](https://nhavan.vn/bai-viet/dong-luc-noi-so) để ai đó tìm người giúp đỡ. Điều quan trọng tiếp theo là họ có liên lạc được với người có thể đáp lại nhu cầu cụ thể của mình hay không."
+    },
+    {
+     "line": 212,
+     "before": "Nhận thức sâu sắc về sự chênh lệch khủng khiếp giữa nhu cầu được chữa lành của con người và những gì [thế giới ảo](https://nhavan.vn/bai-viet/hung-thinh-ao-giac) có thể cung cấp đã buộc các nhà tư tưởng phải xem xét lại tầm quan trọng của các thiết chế cộng đồng truyền thống. Stein đã đúc kết lại toàn bộ cuộc khủng hoảng ý nghĩa này bằng 1 lời cảnh tỉnh vô cùng sắc bén:",
+     "after": "Khi bàn về giới hạn của những lời chỉ dẫn trong [thế giới ảo](https://nhavan.vn/bai-viet/hung-thinh-ao-giac), Stein đặt câu hỏi:"
+    },
+    {
+     "line": 214,
+     "before": "_Có một khoảng cách giữa phạm vi rộng lớn của nhu cầu của chúng tôi và những gì những người có ảnh hưởng có thể cung cấp. Chúng tôi đang tìm kiếm hướng dẫn ở những nơi sai. Thay vì giúp chúng ta tham gia vào các câu hỏi quan trọng nhất, màn hình của chúng ta có thể khiến chúng ta mất tập trung khỏi chúng. Có lẽ chúng ta thực sự cần phải đi đến một cái gì đó như nhà thờ?_ – Leigh Stein, Tôn giáo có làm giảm tình trạng trầm cảm không?, 2013.",
+     "after": "_Có một khoảng cách rất lớn giữa bao nhiêu điều chúng ta cần và những gì người có ảnh hưởng có thể đem lại. Chúng ta đang tìm lời chỉ dẫn nhầm chỗ. Thay vì giúp ta đối diện với những câu hỏi quan trọng nhất, màn hình có thể đang khiến ta xao lãng chúng. Có lẽ điều chúng ta thực sự cần là đến một nơi nào đó như nhà thờ chăng?_ – Leigh Stein, dẫn theo Derek Beres trên _Big Think_ năm 2021."
+    },
+    {
+     "line": 216,
+     "before": "Sự phân tâm liên tục do các thiết bị điện tử tạo ra không bao giờ có thể giải quyết được gốc rễ của căn bệnh trầm cảm hiện sinh. Nó chỉ đóng vai trò như 1 loại thuốc tê có tác dụng ngắn hạn, làm gián đoạn tạm thời dòng suy nghĩ [tiêu cực](https://nhavan.vn/bai-viet/cam-xuc-tieu-cuc) nhưng đồng thời cũng tước đi cơ hội để con người thực sự đối diện, nghiền ngẫm và giải quyết triệt để các câu hỏi quan trọng nhất về sự tồn tại.",
+     "after": "Với một người từng có trải nghiệm [tiêu cực](https://nhavan.vn/bai-viet/cam-xuc-tieu-cuc) ở nơi thờ tự, lời mời trở lại có thể gợi lên nỗi sợ. Hỏi họ thấy an toàn khi nói chuyện với ai có lẽ hữu ích hơn là mặc định họ cần quay về nơi cũ."
+    },
+    {
+     "line": 218,
+     "before": "Lời đề nghị quay trở lại với 1 cái gì đó như nhà thờ không mang ý nghĩa kêu gọi sự hồi sinh của 1 hệ thống giáo điều bảo thủ, mà nó là 1 tiếng kêu gọi thống thiết về việc khôi phục lại các không gian thiêng liêng, nơi con người có thể cùng nhau quy tụ lại, rũ bỏ những lớp mặt nạ hào nhoáng trên mạng xã hội để trực diện đối thoại với những nỗi đau nguyên thủy, và từ đó, cùng nhau kiến tạo lại 1 hệ tọa độ ý nghĩa thực sự có khả năng che chở họ trước những giông bão của số phận.",
+     "after": "Cách Stein dùng chữ nhà thờ còn gợi ra một câu hỏi khác. Ngoài nơi thờ tự, còn những nơi nào người ta thường xuyên gặp nhau, chia sẻ một niềm tin và nhận việc chung về mình?"
+    },
+    {
+     "line": 220,
+     "before": "## Khi chính trị trở thành hệ thống tôn giáo thay thế",
+     "after": "## Khi người ta ví chính trị với tôn giáo"
+    },
+    {
+     "line": 222,
+     "before": "Khi 1 bức tranh xã hội bị tước đoạt mất những biểu tượng tôn giáo thiêng liêng truyền thống, năng lượng tâm linh và sự khao khát đức tin của con người tuyệt nhiên không bị triệt tiêu, mà chúng sẽ tìm cách chuyển hóa và ngưng tụ vào những hình thái [ý thức](https://nhavan.vn/bai-viet/cau-hoi-nhan-thuc) hệ mới mẻ khác. Theo các nhà quan sát xã hội học chính trị, chính trị đương đại đang dần đánh mất đi tính chất thực dụng và sự thỏa hiệp vốn có của nó để khoác lên mình 1 tấm áo choàng giáo điều cuồng tín.",
+     "after": "Một người dành ngày nghỉ để đi vận động cho một ứng viên. Họ gõ cửa từng nhà, gặp lại bạn bè và có [ý thức](https://nhavan.vn/bai-viet/cau-hoi-nhan-thuc) rất rõ rằng việc mình đang làm sẽ ảnh hưởng đến đời sống của cả khu phố."
+    },
+    {
+     "line": 224,
+     "before": "Sự chuyển dịch này không phải là 1 hiện tượng ngẫu nhiên, mà nó là 1 hệ quả tất yếu của quá trình [di cư](https://nhavan.vn/bai-viet/ban-sac-tan-phai) ý nghĩa, khi con người khao khát tìm kiếm sự thuộc về 1 cộng đồng sở hữu những chân lý tuyệt đối.",
+     "after": "Có thể họ vừa chuyển đến và nhờ nhóm vận động mà quen được hàng xóm. Cũng có thể gia đình họ sắp chịu ảnh hưởng trực tiếp của một chính sách về [di cư](https://nhavan.vn/bai-viet/ban-sac-tan-phai). Hai lý do ấy có thể cùng thúc đẩy một người bước ra khỏi nhà."
+    },
+    {
+     "line": 226,
+     "before": "Những cuộc tranh luận về chính sách kinh tế hay phúc lợi xã hội nay đã bị đẩy lên thành những cuộc thánh chiến tư tưởng, nơi những người bất đồng quan điểm không còn được coi là những công dân có góc nhìn khác biệt, mà bị dán nhãn là những kẻ dị giáo tà đạo cần phải bị loại trừ hoàn toàn khỏi đời sống công cộng.",
+     "after": "Nếu chỉ nhìn số giờ người ấy dành cho chiến dịch, ta khó biết vì sao họ lại tận tâm đến vậy. Muốn hiểu vai trò của nhóm trong đời sống của họ, có thể hỏi chuyện gì xảy ra sau ngày bỏ phiếu. Khi ứng viên thất cử, họ còn gặp nhau không?"
+    },
+    {
+     "line": 228,
+     "before": "Hiện tượng cực đoan hóa này xuất hiện mạnh mẽ ở cả 2 bờ của phổ quang chính trị, minh chứng rõ ràng cho việc sự vắng bóng của tôn giáo không dẫn đến 1 xã hội dựa trên nền tảng lý trí khai sáng như người ta từng kỳ vọng, mà ngược lại, nó tạo ra 1 thời đại của những niềm tin chính trị mù quáng và sự phân mảnh xã hội sâu sắc không thể hàn gắn.",
+     "after": "Đến đây, phép so sánh giữa sinh hoạt chính trị và sinh hoạt tôn giáo có thể giúp ta đặt câu hỏi về tình bạn, sự gắn bó và cách một cộng đồng đối xử với người bất đồng. Phép so sánh ấy có giới hạn ở đâu?"
+    },
+    {
+     "line": 230,
+     "before": "### Hiện tượng cuồng tín chính trị và sự phân mảnh tư tưởng xã hội",
+     "after": "### Sự phân cực ở Mỹ có liên hệ gì với sinh hoạt tôn giáo?"
+    },
+    {
+     "line": 232,
+     "before": "Nhà phân tích chính trị Shadi Hamid (1983) đã đóng góp 1 góc nhìn vô cùng thấu đáo khi ông cũng chiếm giữ 1 vị trí lập luận tương tự như Leigh Stein, mặc dù ông hướng sự tập trung phân tích của mình vào 1 khía cạnh khác biệt: Ông xác định các liên kết chính trị mang tính chất bộ lạc chính là sự thay thế trực tiếp cho tôn giáo – đặc biệt là để thay thế cho nhu cầu đi tìm ý nghĩa cuộc sống đang bị bỏ trống.",
+     "after": "Nhà phân tích chính trị Shadi Hamid (1983) cho rằng với một bộ phận người Mỹ, sự gắn bó với phe phái chính trị đang đảm nhận một số vai trò trước kia họ tìm thấy ở tôn giáo. Để hiểu lập luận của ông, cần phân biệt vài cách đo sự gắn bó ấy."
+    },
+    {
+     "line": 234,
+     "before": "Để minh chứng cho sự sụp đổ của cấu trúc tôn giáo hành đạo truyền thống, ông đã dẫn chiếu các số liệu thống kê đáng báo động, tuyên bố rằng có tới 1 phần tư số lượng người Mỹ trưởng thành hiện nay hoàn toàn đủ điều kiện để được xếp vào nhóm _không có_ tôn giáo.",
+     "after": "Trong khảo sát của Pew vừa nhắc ở trên, người trả lời cho biết mình theo tôn giáo nào. Còn khi hỏi về tư cách thành viên, người khảo sát muốn biết người ấy có thuộc về một cộng đồng cụ thể hay không."
+    },
+    {
+     "line": 236,
+     "before": "Đáng chú ý hơn nữa, ông lưu ý rằng hiện nay chỉ còn chưa đến 1 nửa dân số nước Mỹ còn duy trì tư cách là những tín đồ của tôn giáo truyền thống – tức là những người vẫn thường xuyên tham dự các buổi lễ tại nhà thờ Kitô giáo, dữ liệu này được dựa trên nền tảng của 1 cuộc thăm dò dư luận uy tín do tổ chức Gallup thực hiện vào năm 2019.",
+     "after": "Theo Gallup, năm 2020 có 47% người trưởng thành ở Mỹ cho biết mình là thành viên của một nhà thờ, hội đường Do Thái hoặc thánh đường Hồi giáo. Gallup công bố kết quả này năm 2021. Câu hỏi ấy không đo số lần họ đi lễ."
+    },
+    {
+     "line": 238,
+     "before": "Sự sụt giảm số lượng tín đồ [thực hành tôn giáo](https://nhavan.vn/bai-viet/chanh-niem-tron-ven) này đã tạo ra 1 lượng lớn những công dân mang trong mình 1 năng lượng niềm tin khổng lồ nhưng lại không có bất kỳ 1 định chế thiêng liêng nào để định hướng và giải phóng chúng.",
+     "after": "Muốn biết một người có dành thời gian trước đây dùng để [thực hành tôn giáo](https://nhavan.vn/bai-viet/chanh-niem-tron-ven) cho hoạt động chính trị hay không, cần theo dõi cả hai sinh hoạt trong đời người ấy. Tỷ lệ thành viên ở hai thời điểm không cho ta biết họ đã làm gì vào những ngày cuối tuần."
+    },
+    {
+     "line": 240,
+     "before": "Sự chuyển dịch của dòng chảy năng lượng niềm tin này đã gây ra những biến động kinh hoàng đối với đời sống chính trị quốc gia. Hamid lập luận 1 cách vô cùng sắc bén rằng sự xoay trục đầy bạo lực này xảy ra chính xác vào thời điểm khi tôn giáo dần rời khỏi vị trí trung tâm trong cuộc sống hàng ngày của chúng ta.",
+     "after": "Chẳng hạn, một người có thể bắt đầu tham gia chính trị ngay tại nhà thờ, sau khi nghe hàng xóm kể về nguy cơ trường học trong vùng bị đóng cửa. Trong trường hợp này, hai sinh hoạt hỗ trợ nhau."
+    },
+    {
+     "line": 242,
+     "before": "Khác với dự đoán của các nhà tư tưởng duy vật về 1 tương lai vô thần lạnh lùng và hoàn toàn lý tính, sự rút lui của các giáo hội lại mở đường cho 1 kỷ nguyên của sự cuồng tín mới.",
+     "after": "Hamid chú ý nhiều hơn đến trường hợp một nhóm chính trị trở thành nơi người ta tìm kiếm cả tình bạn, lẽ sống lẫn chuẩn mực để phân biệt điều đúng với điều sai."
+    },
+    {
+     "line": 244,
+     "before": "Năng lượng sùng bái nguyên thủy của con người, thay vì được thăng hoa qua các [lời cầu nguyện](https://nhavan.vn/bai-viet/cau-nguyen-vi-ky) hay các nghi lễ thánh thể, nay lại được nén chặt và giải phóng vào các phong trào chính trị mang tính chất bộ lạc, biến các đảng phái chính trị thành những giáo phái thế tục.",
+     "after": "Những người từng cùng đọc một [lời cầu nguyện](https://nhavan.vn/bai-viet/cau-nguyen-vi-ky) có thể bỏ phiếu cho hai ứng viên khác nhau. Ngược lại, hai người cùng bỏ phiếu cho một ứng viên chưa chắc đã thống nhất được điều gì làm nên một cuộc đời đáng sống."
+    },
+    {
+     "line": 246,
+     "before": "Khi mục tiêu chính trị bị đánh đồng với sự cứu rỗi nhân loại, mọi thủ đoạn bạo lực và sự dập tắt các tiếng nói đối lập đều được biện minh 1 cách dễ dàng dưới danh nghĩa của 1 chân lý tối cao vô hình nào đó.",
+     "after": "Điều khiến Hamid lo ngại là lúc bất đồng về một chính sách lại bị hiểu thành bằng chứng cho thấy người kia không còn xứng đáng đứng trong cộng đồng."
+    },
+    {
+     "line": 248,
+     "before": "Để diễn tả 1 cách sinh động về sự thay hình đổi dạng của đức tin này, Hamid đã đưa ra 1 quan sát có tính chất lột tả vô cùng sâu sắc về bản chất của xã hội hiện đại: _Khi sự nắm giữ của Kitô giáo, đặc biệt, đã suy yếu, cường độ ý thức hệ và sự phân mảnh đã tăng lên. Hóa ra, đức tin của người Mỹ vẫn nhiệt thành hơn bao giờ hết; Chỉ là những gì đã từng là niềm tin tôn giáo bây giờ đã được chuyển thành niềm tin chính trị. Các cuộc tranh luận chính trị về ý nghĩa của nước Mỹ đã mang đặc tính của các cuộc tranh luận thần học. Đây là những gì tôn giáo không có tôn giáo trông giống như._ – Shadi Hamid, Tôn giáo có làm giảm tình trạng trầm cảm không?, 2013.",
+     "after": "Hamid viết: _Khi ảnh hưởng của Kitô giáo nói riêng suy yếu, mức độ quyết liệt và sự phân mảnh về ý thức hệ lại gia tăng. Hóa ra niềm tin của người Mỹ vẫn nồng nhiệt như trước, chỉ có điều niềm tin từng dành cho tôn giáo nay đã chuyển sang chính trị. Những cuộc tranh luận chính trị về việc nước Mỹ phải mang ý nghĩa gì đã mang dáng dấp của những cuộc tranh luận thần học. Đó là hình hài của tôn giáo không có tôn giáo._ – Shadi Hamid, dẫn theo Derek Beres trên _Big Think_ năm 2021."
+    },
+    {
+     "line": 250,
+     "before": "Sự phân mảnh mà Hamid đề cập đến chính là hệ quả của việc đánh mất 1 hệ thống văn bản thiêng liêng chung, khiến cho mỗi phe phái chính trị tự kiến tạo ra 1 bộ kinh thánh riêng biệt và hoàn toàn không thể tương thích với nhau. Bằng cách biến các cuộc tranh luận về chính sách công thành những [cuộc đối đầu](https://nhavan.vn/bai-viet/doi-thu-truyen-kiep) thần học sống còn, tính chất khoan dung và sự thỏa hiệp – nền tảng của 1 nền dân chủ vận hành trơn tru – đã bị phá hủy hoàn toàn.",
+     "after": "Đó là cách Hamid đọc những [cuộc đối đầu](https://nhavan.vn/bai-viet/doi-thu-truyen-kiep) trong xã hội Mỹ. Hai xu hướng diễn ra cùng thời kỳ vẫn có thể bắt nguồn từ những nguyên nhân khác nhau. Muốn kiểm tra cách giải thích của ông, ta cần tìm cả những cộng đồng ít đi lễ mà vẫn hợp tác được với người khác chính kiến."
+    },
+    {
+     "line": 254,
+     "before": "Tôn giáo không có tôn giáo là 1 trạng thái vô cùng nguy hiểm, bởi nó tước bỏ đi khái niệm về [lòng vị tha](https://nhavan.vn/bai-viet/loai-nguoi-vi-tha) và sự tha thứ của thần thánh, chỉ để lại sự phán xét tàn nhẫn và sự trừng phạt cực đoan của tòa án đám đông.",
+     "after": "Một phép thử cụ thể hơn cho [lòng vị tha](https://nhavan.vn/bai-viet/loai-nguoi-vi-tha) là nhìn xem nhóm làm gì khi một thành viên nhận lỗi. Họ có cơ hội sửa điều đã gây ra không? Người chịu thiệt hại có được lắng nghe không? Hai câu hỏi này có thể đặt ra ở cả một giáo xứ lẫn một tổ chức vận động xã hội."
+    },
+    {
+     "line": 256,
+     "before": "### Cấu trúc thần học ẩn giấu trong các phong trào xã hội của Cánh Tả",
+     "after": "### Trách nhiệm và cơ hội sửa sai trong hoạt động xã hội"
+    },
+    {
+     "line": 258,
+     "before": "Việc chính trị hóa tôn giáo không diễn ra theo 1 hình mẫu đồng nhất, mà nó được nhào nặn và biến tấu để phù hợp với bản sắc ý thức hệ của từng phe phái. Hamid tin rằng cả phong trào Cánh Tả và Cánh Hữu đều đang hướng đến sự kết hợp chính trị – tôn giáo của riêng họ theo 1 cách thức hoàn toàn khác nhau, tạo ra những hệ thống giáo lý thế tục vô cùng phức tạp.",
+     "after": "Khi so một cuộc tranh luận công khai với việc phán xét lỗi lầm trong tôn giáo, ta dễ chú ý đến cảnh một người bị cả nhóm chỉ trích. Nhưng cũng cần nhìn lại việc gì đã khiến tranh luận nổ ra."
+    },
+    {
+     "line": 260,
+     "before": "Đối với các phong trào hoạt động xã hội thuộc Cánh Tả, đặc biệt là nhóm Cánh Tả thức tỉnh – Woke Left, quá trình này diễn ra thông qua việc vay mượn, tái sử dụng và thế tục hóa hàng loạt các khái niệm nền tảng của thần học Kitô giáo cổ điển.",
+     "after": "Trong một số phong trào cánh tả ở Mỹ, người tham gia kêu gọi xem xét những bất công mà trước đó ít người chịu thừa nhận. Với người từng bị phân biệt đối xử, việc có người chịu lắng nghe và lên tiếng có thể là bước đầu để đòi lại quyền lợi."
+    },
+    {
+     "line": 262,
+     "before": "Họ đã vô tình hoặc cố ý tái lập lại các khái niệm như tội lỗi nguyên thủy, sự chuộc tội, các nghi lễ thanh tẩy và đặc biệt là cơ chế vạ tuyệt thông, biến chúng thành những con đường mang tính bắt buộc dẫn đến việc kiến tạo ra 1 xã hội công bằng hơn theo định nghĩa của riêng họ. Trong hệ thống tín ngưỡng mới này, sự bất bình đẳng hay đặc quyền bẩm sinh đóng vai trò y hệt như tội lỗi nguyên thủy mà con người sinh ra đã phải gánh chịu, và quá trình tự kiểm điểm hay việc liên tục lên tiếng bảo vệ các nhóm yếu thế chính là hình thức chuộc tội không hồi kết.",
+     "after": "Hamid nhận thấy trong một số cuộc tranh luận có những đòi hỏi gợi ông liên tưởng đến việc thú nhận lỗi lầm. Tuy vậy, người yêu cầu một cơ quan nhận trách nhiệm có thể đang chờ một việc rất cụ thể, chẳng hạn xét lại quyết định sa thải."
+    },
+    {
+     "line": 264,
+     "before": "Hệ thống thần học thế tục này thiết lập 1 cấu trúc đạo đức vô cùng khắt khe, đòi hỏi những tín đồ của nó phải liên tục chứng minh sự thanh sạch về mặt ý thức hệ thông qua các nghi lễ tuyên xưng đức tin công khai trên các [nền tảng mạng xã hội](https://nhavan.vn/bai-viet/duc-tinh-rieng-tu). Tuy nhiên, sự khác biệt chí mạng giữa tôn giáo truyền thống và tôn giáo Cánh Tả thức tỉnh nằm ở cơ chế tha thứ.",
+     "after": "Trên các [nền tảng mạng xã hội](https://nhavan.vn/bai-viet/duc-tinh-rieng-tu), lời xin lỗi có thể đến với hàng nghìn người ngay trong đêm. Còn chuyện người bị sa thải đã được nhận trở lại hay chưa có khi chỉ vài người trong cơ quan biết."
+    },
+    {
+     "line": 266,
+     "before": "Trong khi các tôn giáo lớn luôn cung cấp 1 con đường cứu rỗi và 1 ân sủng tha thứ cho những kẻ biết ăn năn hối cải, thì hệ thống chính trị hiện đại này lại áp dụng cơ chế vạ tuyệt thông – cancel culture – 1 cách vô cùng tàn nhẫn và triệt để.",
+     "after": "Một nhóm có thể giữ yêu cầu bồi thường thiệt hại mà vẫn cho người gây ra sai sót cơ hội sửa sai. Ngược lại, cả trong lẫn ngoài một cộng đồng tôn giáo, lời kêu gọi tha thứ cũng có thể đến quá sớm với người chịu thiệt."
+    },
+    {
+     "line": 268,
+     "before": "1 phát ngôn sai lầm trong quá khứ hoặc 1 sự chệch hướng nhỏ khỏi giáo điều trung tâm có thể dẫn đến việc 1 cá nhân bị trục xuất vĩnh viễn khỏi cộng đồng số, bị tước đoạt sinh kế và bị bêu rếu như 1 kẻ dị giáo nguy hiểm, mà không hề tồn tại bất kỳ 1 cơ chế rửa tội hay phục hồi danh dự nào. Bầu không khí chính trị đậm đặc sự thanh trừng này tạo ra 1 trạng thái lo âu và căng thẳng thần kinh tột độ cho chính những người tham gia phong trào, khiến họ liên tục sống trong nỗi sợ hãi bị đồng [loại phán xét](https://nhavan.vn/bai-viet/dao-duc-phan-xet).",
+     "after": "Để biết một người đang phải đối mặt với [loại phán xét](https://nhavan.vn/bai-viet/dao-duc-phan-xet) nào, cần xem họ bị yêu cầu giải thích một quyết định cụ thể hay bị quy kết về cả con người mình từ một câu nói đã tách khỏi ngữ cảnh."
+    },
+    {
+     "line": 272,
+     "before": "Việc biến các cuộc đấu tranh đòi quyền lợi xã hội, vốn dĩ đầy rẫy sự mâu thuẫn và sự phức tạp của bản tính con người, thành 1 tôn giáo thuần khiết đã vượt quá sức chịu đựng của [hệ thần kinh](https://nhavan.vn/bai-viet/doc-hieu-tam-tri) con người.",
+     "after": "Chỉ từ việc một người thấy kiệt sức khi tham gia phong trào, ta chưa biết điều gì đang xảy ra trong [hệ thần kinh](https://nhavan.vn/bai-viet/doc-hieu-tam-tri) của họ. Cũng chưa thể kết luận họ mắc trầm cảm hay hoạt động chính trị là nguyên nhân gây bệnh."
+    },
+    {
+     "line": 276,
+     "before": "### Xu hướng tôn giáo hóa thuyết âm mưu trong nền tảng tư tưởng Cánh Hữu",
+     "after": "### Khi một nhóm chính trị tin vào thuyết âm mưu"
+    },
+    {
+     "line": 278,
+     "before": "Ở phía bên kia của phổ quang tư tưởng, phong trào Cánh Hữu cũng không hề tránh khỏi quỹ đạo của sự tôn giáo hóa chính trị, mặc dù phương thức biểu hiện của họ lại mang 1 màu sắc tối tăm và đậm chất khải huyền hơn rất nhiều. Theo sự phân tích của Hamid, các thế lực Cánh Hữu đã loại bỏ phần lớn những giá trị đạo đức truyền thống và cốt lõi nhân văn của tôn giáo khỏi hệ thống tín ngưỡng chính trị của họ, nhằm mục đích tập trung toàn bộ nỗi lo lắng hiện sinh đang sục sôi của cộng đồng vào những chủ đề mang tính nguyên thủy nhất như máu và đất.",
+     "after": "Ở một bộ phận cực hữu tại Mỹ, Hamid chú ý đến cách người ta gắn tư cách thành viên của một quốc gia với nguồn gốc gia đình. Theo cách nhìn ấy, có người dù sinh ra và lớn lên tại Mỹ vẫn luôn bị đòi hỏi phải chứng tỏ mình thuộc về nơi này."
+    },
+    {
+     "line": 280,
+     "before": "Bằng cách khai thác triệt để nỗi sợ hãi về sự thay đổi nhân khẩu học, sự pha trộn văn hóa và sự đe dọa đến quyền lợi cốt lõi của các nhóm thống trị lịch sử, phong trào Cánh Hữu đã kiến tạo nên 1 chủ nghĩa dân tộc cực đoan mang đậm tính thiêng liêng, nơi biên giới quốc gia và dòng máu thuần chủng được nâng lên thành những thánh tích cần phải được bảo vệ bằng mọi giá trước sự xâm lăng của những thế lực [ma quỷ](https://nhavan.vn/bai-viet/lich-su-tru-ta) đến từ thế giới bên ngoài.",
+     "after": "Cần phân biệt tranh luận về chính sách nhập cư với việc miêu tả cả một nhóm người như thế lực [ma quỷ](https://nhavan.vn/bai-viet/lich-su-tru-ta). Trong trường hợp sau, những người bị quy kết hầu như không còn cơ hội trả lời bằng chính câu chuyện của họ."
+    },
+    {
+     "line": 282,
+     "before": "Biểu hiện cực đoan và đáng kinh ngạc nhất của sự biến tướng tôn giáo này chính là sự trỗi dậy mạnh mẽ của các phong trào gắn liền với [thuyết âm mưu](https://nhavan.vn/bai-viet/bo-nao-thuc-te), tiêu biểu nhất là hiện tượng QAnon. Hamid đã đưa ra 1 nhận định vô cùng chuẩn xác khi cho rằng, QAnon về cơ bản không phải là 1 lý thuyết chính trị thông thường, mà nó đã vận hành y hệt như 1 học thuyết tôn giáo chính cống, đòi hỏi những tín đồ tham gia vào mạng lưới của nó phải có 1 niềm tin mù quáng và tương tự như sự quy phục trước thánh thần.",
+     "after": "Một ví dụ khác về lối chia thế giới thành hai phe thiện và ác là QAnon, một [thuyết âm mưu](https://nhavan.vn/bai-viet/bo-nao-thuc-te) lan truyền trên mạng. Không thể lấy những người tin vào QAnon làm đại diện cho mọi cử tri cánh hữu."
+    },
+    {
+     "line": 284,
+     "before": "Hệ thống giáo lý của QAnon được xây dựng dựa trên 1 vũ trụ quan phân cực tuyệt đối giữa cái thiện và cái ác, nơi 1 đấng cứu thế chính trị được khắc họa đang đơn độc tiến hành 1 cuộc [chiến tranh](https://nhavan.vn/bai-viet/loi-ich-chien-tranh) bí mật để chống lại 1 liên minh ma quỷ gồm những kẻ ấu dâm và những thế lực ngầm đang thâu tóm toàn cầu.",
+     "after": "Trong câu chuyện mà những người theo QAnon truyền nhau, các biến cố thời sự được diễn giải như dấu hiệu của một cuộc [chiến tranh](https://nhavan.vn/bai-viet/loi-ich-chien-tranh) bí mật. Chính việc người ngoài không tìm được bằng chứng đôi khi lại được dùng để nói rằng đối phương che giấu rất giỏi."
+    },
+    {
+     "line": 286,
+     "before": "Sự ly kỳ của [cốt truyện](https://nhavan.vn/bai-viet/van-hoc-co-dai) này cung cấp cho những người theo dõi 1 ảo giác mãnh liệt về việc được tham gia vào 1 cuộc chiến tranh thánh thiện mang tính vũ trụ, mang lại cho họ 1 cảm giác về ý nghĩa và 1 mục đích sống cao cả mà thế giới hiện thực tẻ nhạt đã hoàn toàn không thể cung cấp.",
+     "after": "Một khi đã tin vào [cốt truyện](https://nhavan.vn/bai-viet/van-hoc-co-dai) ấy, người đọc có thể dành hàng giờ cùng những người khác ghép nối các mẩu tin. Cảm giác được góp sức khám phá một bí mật có thể rất thật ngay cả khi lời đồn mà cả nhóm theo đuổi là sai."
+    },
+    {
+     "line": 288,
+     "before": "Mối nguy hiểm khôn lường của những hệ thống giáo lý thế tục mang hình hài thuyết âm mưu này nằm ở chỗ chúng hoàn toàn miễn nhiễm với mọi bằng chứng của lý trí và khoa học. Bất kỳ 1 sự thật nào đi ngược lại với niềm tin trung tâm đều bị coi là 1 sự dối trá của thế lực bóng tối, khiến cho các tín đồ ngày càng chìm sâu vào 1 thực tại song song đầy hoang tưởng.",
+     "after": "Điều đáng lo là khi một lời buộc tội thiếu căn cứ nhắm đến một người có tên tuổi, địa chỉ cụ thể. Muốn bảo vệ người bị nhắm tới, trước hết phải kiểm tra thông tin và ngừng phát tán lời buộc tội ấy."
+    },
+    {
+     "line": 294,
+     "before": "## Tầm quan trọng của việc kiến tạo ý nghĩa và sự trở lại của những giá trị thiêng liêng",
+     "after": "## Điều gì có ích cho người đang trầm cảm?"
+    }
+   ]
+  }
+ }
+}

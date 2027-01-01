@@ -1,4 +1,5 @@
 import argparse
+import csv
 import difflib
 import hashlib
 import json
@@ -47,11 +48,14 @@ def body_words(raw):
 
 def check_cut(old,new,exception=None):
     a,b=body_words(old),body_words(new)
-    need(10*b>=7*a,f'Cắt quá 30% thân bài: {a} → {b}')
     if 5*b<4*a:
-        need(isinstance(exception,dict) and exception.get('category') in ('lan man','lặp lại','sai thông tin khoa học')
+        need(b>0 and isinstance(exception,dict) and exception.get('category') in ('lan man','lặp lại','sai thông tin khoa học','khác có căn cứ')
              and all(isinstance(exception.get(k),str) and exception[k].strip() for k in ('location','reason')),
              f'Cắt quá 20% thân bài: {a} → {b}. Cần chỉ rõ vị trí và căn cứ ngoại lệ')
+        if 10*b<7*a or exception['category']=='khác có căn cứ':
+            need(all(isinstance(exception.get(k),str) and exception[k].strip()
+                     for k in ('evidence','preserved')),
+                 f'Cần căn cứ và vị trí giữ ý cho ngoại lệ: {a} → {b}')
         if exception['category']=='sai thông tin khoa học':
             need(isinstance(exception.get('source'),str) and exception['source'].strip(),
                  'Thiếu nguồn đối chiếu thông tin khoa học sai')
@@ -258,6 +262,41 @@ def queue(van, requested=()):
             continue
         source(van,name)
         yield name
+
+
+def qa_points():
+    """Load the closed editorial handoff only after the blind round."""
+    folder=ROOT/'data/seo/review'
+    ledger=folder/'tham-dinh-20270101-210139.csv'
+    updates=folder/'uu-tien-9-20270101-213343.json'
+    need(sha(ledger.read_bytes())=='22f92d6fedfeda212dce789a17bc6acf04872d04debd40930969843c0993ed5d'
+         and sha(updates.read_bytes())=='418e68c188d938b7c786e5ea5fa5d1a6a24db21040fc2355e46ea6bbf86d6a63',
+         'Hồ sơ bàn giao thay đổi, cần đối chiếu lại mốc trước khi phản biện')
+    extra=load(updates)['doi_chieu_19']
+    by_file={}
+    with ledger.open(encoding='utf-8-sig',newline='') as stream:
+        for row in csv.DictReader(stream):
+            point=dict(source_line=row['dong_073321'],hint=row['dong_doi_chieu'],
+                       location_type=row['dinh_vi'],previous=row['quyet_dinh'],check=row['qa'])
+            by_file.setdefault(row['tep'],{})[row['id']]=point
+    for r in extra:
+        point=by_file[r['tep']][r['id']]
+        point.update(hint=r['dong_xem'],location_type=r['tinh_trang'])
+    return by_file
+
+
+def confirm_qa_scope(name,note,scope):
+    need(note.get('scope_id')==scope['scope_id'],'Chưa xác nhận đúng phạm vi phản biện: '+name)
+    entries=note.get('points',[])
+    need(isinstance(entries,list) and all(isinstance(e,dict) and isinstance(e.get('id'),str)
+         for e in entries),'Sai định dạng points: '+name)
+    ids=[e['id'] for e in entries]
+    need(len(ids)==len(set(ids)) and set(ids)==set(scope['points']),
+         'Thiếu, trùng hoặc sai ID đối chiếu: '+name+'; cần '+', '.join(scope['points']))
+    for e in entries:
+        need(e.get('decision') in ('giữ','sửa','không khôi phục','gộp')
+             and all(isinstance(e.get(k),str) and e[k].strip() for k in ('location','evidence','reason')),
+             'Thiếu vị trí, quyết định, bằng chứng hoặc lý do: '+name+' ID '+e['id'])
 
 
 def validate_final(path, note):
@@ -485,6 +524,8 @@ def main(argv):
     targets=set()
     review_path=ROOT/'.marketing-local'/('review-'+a.sid+'.json')
     reviewed={}
+    points=qa_points()
+    history_hashes={}
     for name,blind in first['blind'].items():
         if name not in scope:
             continue
@@ -506,7 +547,20 @@ def main(argv):
             print('Ưu tiên bản trong /van, giải trình khác biệt:',name)
         reviewed[name]=[ids[-1],sha((H/(edit['session_id']+'.json')).read_bytes()),
                         sha((H/(ids[-1]+'.json')).read_bytes()),sha(json.dumps(blind,sort_keys=True).encode())]
+        for key in ids:
+            need(re.fullmatch(STAMP,key),'Sai mã lịch sử: '+key)
+            if key not in history_hashes:
+                history_hashes[key]=sha((H/(key+'.json')).read_bytes())
+        context=dict(file=name,first=a.sid,rule=first['version'],sha256=sha(raw),
+                     edit=edit['session_id'],edit_rule=edit.get('version'),historical_after=item.get('after'),
+                     history=ids,points=points.get(name,{}))
+        binding=[context,reviewed[name],[history_hashes[key] for key in ids]]
+        context['scope_id']=sha(json.dumps(binding,sort_keys=True).encode())
+        reviewed[name].append(context['scope_id'])
         if a.cmd=='review':
+            print('Phạm vi phản biện:',json.dumps(context,ensure_ascii=False))
+            if context['points']:
+                print('Đọc theo ID trong data/seo/review/tham-dinh-20270101-210139.csv, nguồn tracking/20270101-073321 và phiếu qa-20270101-213343.md. Dòng gợi ý không phải bằng chứng.')
             print(name,ids[-1],edit['session_id'],json.dumps({k:v for k,v in item.items() if k!='delta'},ensure_ascii=False))
             if ids[-1]!=edit['session_id']:
                 print(load(H/(ids[-1]+'.json'))['articles'][name])
@@ -522,6 +576,8 @@ def main(argv):
                     decision=note,edit=edit['session_id'],previous=ids[-1],historical_after=item.get('after'),
                     before=sha(raw),after=sha(raw))
         if state=='qa-passed':
+            confirm_qa_scope(name,note,context)
+            result['review_scope']=context
             need(re.fullmatch('[0-9a-f]{64}',note.get('final_sha256') or ''),'Thiếu SHA bản cuối '+name)
             if prior['state']=='blocked':
                 need(str(note.get('resolution') or '').strip(),'Thiếu căn cứ gỡ chặn '+name)

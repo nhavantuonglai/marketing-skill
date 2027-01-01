@@ -113,8 +113,10 @@ def frontmatter(lines, issue, image):
             if norm in ('title','description','metatitle','metadescription','seotitle','seodescription'):
                 if re.search(r'''[:()"'“”‘’]''',value):
                     issue(n, "Giá trị meta chứa dấu hai chấm, ngoặc hoặc dấu nháy")
-                if re.search(r"(?<!^)(?<! )–|–(?! )",value):
+                if re.search(r"(?<!^)(?<! )–|–(?! )",re.sub(r'(?<=[^\W\d_])–(?=\w)', '', URL.sub('',value))):
                     issue(n, "Cần khoảng trắng quanh –")
+                if re.search(r'[-‐‑—]|&#(?:8209|x2011);', URL.sub('',value), re.I):
+                    issue(n, "Dùng gạch dài – ở chữ hiển thị")
             if norm in ('qa','qastatus','qastate','status','workstate','sessionid','tracking','history'):
                 issue(n,'Trạng thái chỉ lưu trong history')
             if key == "pubDatetime":
@@ -141,6 +143,27 @@ def frontmatter(lines, issue, image):
     return fields, end + 1
 
 
+def numeric_notes(text, start, refs, issue):
+    """Find orphan prose references without editing literals or numerical data."""
+    for n, row in enumerate(text.splitlines(), start + 1):
+        row = re.sub(r"!?\[[^]\n]*\]\([^)]+\)", " ", TAG.sub(" ", row))
+        row = URL.sub(" ", row)
+        for m in re.finditer(r"(?<![\\!])\[(\^?\d+)\]", row):
+            left, right = row[:m.start()], row[m.end():]
+            if m[1] in refs or (not left.strip() and right.startswith(":")):
+                continue
+            label = re.match(r"\[([^]]*)\]", right)
+            if label and (label[1] or m[1]).casefold() in refs:
+                continue
+            if not m[1].startswith("^"):
+                if (not re.search(r"[^\W\d_]", row) or
+                    (re.search(r"(?:^|[\s(])\w+$", left) and re.match(r"\s*[=+*/]", right))):
+                    continue
+                if left.endswith("]") and not re.search(r"\[\d+\]$", left):
+                    continue
+            issue(n, f"Kiểm tra chú thích số không có đích: {m[0]}", not m[1].startswith("^"))
+
+
 def prose(lines, start, image, issue):
     clean, fence = [], None
     for n, line in enumerate(lines[start:], start + 1):
@@ -165,6 +188,7 @@ def prose(lines, start, image, issue):
     for match in IMAGE.finditer(text):
         image(start + 1 + text.count("\n", 0, match.start()), match[1] or match[2])
     refs = {m[1].casefold(): m[2] for m in re.finditer(r"(?m)^ {0,3}\[([^]]+)\]:\s*<?([^\s>]+)", text)}
+    numeric_notes(text, start, refs, issue)
     for match in re.finditer(r"!\[([^]]*)\]\[([^]]*)\]", text):
         image(start + 1 + text.count("\n", 0, match.start()),
               refs.get((match[2] or match[1]).casefold(), ""))
@@ -179,8 +203,12 @@ def prose(lines, start, image, issue):
         if re.match(r"^#{1,6} |^_.*\._$", line):
             references = bool(re.fullmatch(r"(?:#{1,6} |_)Tài liệu tham khảo(?:\._)?", line))
         # Multiple authors plus a research consortium can exceed 180 characters.
-        apa = references and re.match(r"^[^#|\n]{2,1024}?\. \((?:\d{4}[a-z]?|n\.d\.(?:-[a-z])?)(?:, [^()]+)?\)\. \S", line)
+        apa = references and re.match(r"^[^#|\n]{2,1024}?\. \((?:\d{4}[a-z]?|n\.d\.(?:[–-][a-z])?)(?:, [^()]+)?\)\. \S", line)
         if apa:
+            if not line.endswith(('.', '._', '?_', '!_')) or re.search(r'_[.,;:!?]',line):
+                issue(n, "Kiểm tra dấu kết thúc và dấu câu trong vùng nhấn APA")
+            if re.search(r'[-‐‑—]', URL.sub('',line)):
+                issue(n, "Dùng gạch dài – trong chữ hiển thị của thư mục")
             if not re.search(r"\S\s+\S",line[apa.end()-1:]):
                 issue(n, "Kiểm tra nhan đề và xuất xứ APA", True)
             if re.search(r"\bet al\.",line):
@@ -208,6 +236,56 @@ def prose(lines, start, image, issue):
         yield n, line
 
 
+NOTE_YEAR = r"\d{1,4}\??(?: (?:TCN|SCN))?"
+NOTE_DATE = rf"{NOTE_YEAR}(?: – {NOTE_YEAR})?"
+NOTE_AUTHOR = r"[A-ZÀ-ỸĐ][^\d_()[\]\n:;!?]{0,145}"
+FIRST_NOTE = re.compile(
+    rf"(?:(?P<work>_[^_\n]+_) \((?P<book>{NOTE_DATE}|{NOTE_AUTHOR}(?:, {NOTE_DATE})?)\)"
+    rf"|(?P<person>[^\W\d_][\w’'–]*) \((?P<life>{NOTE_DATE})\))"
+)
+
+
+def heading_audit(rows, issue, pillar=False):
+    # H1 do giao diện dựng từ title. Tính theo cây, không cộng nhan đề.
+    root = dict(level=1, line=1, title="H1", words=0, lead=0, children=0)
+    stack, nodes = [root], [root]
+    last_content = max((n for n, line in rows if re.match(r"^##\s+", line)
+                        and not re.fullmatch(r"## (?:Tài liệu (?:tham khảo|đọc thêm)|Về (?:dự án|nghiên cứu|sổ tay)(?: .*)?|Đọc tiếp(?: .*)?)", line)), default=0)
+    for n, line in rows:
+        m = re.match(r"^ {0,3}(#{1,6})\s+(.+)", line)
+        if m:
+            level, title = len(m[1]), m[2].strip()
+            if level > 4:
+                issue(n, "Đề mục nội dung chỉ dùng H2 đến H4")
+            if level == 2 and n > last_content:
+                break
+            if level == 1:
+                root["line"] = n
+                continue
+            while stack[-1]["level"] >= level:
+                stack.pop()
+            stack[-1]["children"] += 1
+            node = dict(level=level, line=n, title=title, words=0, lead=0, children=0)
+            nodes.append(node)
+            stack.append(node)
+        elif not line.startswith("image:"):
+            count = sum(bool(re.search(r"[^\W_]", w)) for w in line.split())
+            for node in stack:
+                node["words"] += count
+            if not stack[-1]["children"] and not re.match(r"^\s*(?:\||[–*+-] )", line) and not line.endswith(":"):
+                stack[-1]["lead"] += count
+    for node in nodes:
+        n, level = node["line"], node["level"]
+        if node["children"] == 1:
+            issue(n, f"H{level} chỉ có một heading con")
+        minimum = 200 if pillar and level == 2 else 150
+        if node["children"] and node["lead"] < minimum:
+            issue(n, f"H{level} có {node['lead']} chữ dẫn trước mục con, cần ít nhất {minimum}")
+        if level > 1 and node["words"] < 450:
+            issue(n, f"H{level} có {node['words']} chữ, xét mạch ý trước khi gộp hoặc làm giàu mục", True)
+    return nodes
+
+
 def inspect(path, args):
     content = path.read_text(encoding="utf-8-sig")
     lines = unicodedata.normalize("NFC", content).splitlines()
@@ -216,7 +294,7 @@ def inspect(path, args):
     def issue(n, message, warn=False):
         level = "W" if warn else "E"
         counts[level] += 1
-        if len(examples) < 30:
+        if level == "E" or len(examples) < getattr(args, "max_examples", 30):
             examples.append(f"  {level} L{n}: {message[:150]}")
 
     if content.endswith(("\n", "\r", " ", "\t")):
@@ -243,16 +321,25 @@ def inspect(path, args):
     previous = 1 if fields.get("title") else 0
     sections, body = [], []
     h2 = h3 = None
-    for n, line in prose(lines, start, image, issue):
+    visible = list(prose(lines, start, image, issue))
+    heading_audit(visible, issue, args.mode == "pillar-academic")
+    seen_notes = set()
+    for n, line in visible:
         if re.fullmatch(r"\s*\|(?:\s*:?-{3,}:?\s*\|){2,}\s*", line):
             continue
         if capitalize(line) != line:
-            issue(n, "Viết hoa chữ đầu tiên sau dấu hai chấm")
+            # Giữ cách xuống dòng và chữ thường khi trích thơ liên tiếp.
+            verse = all(1 <= j <= len(lines) and re.fullmatch(r"_[^_]{1,120}_", lines[j-1])
+                        for j in (n-2, n, n+2))
+            literary = verse or (re.fullmatch(r"tuyen-tap-van-\d{4}", path.stem)
+                                 and line[:1].islower())
+            issue(n, "Đối chiếu chữ thường trong nguyên tác" if literary else
+                  "Viết hoa chữ đầu tiên sau dấu hai chấm", bool(literary))
         for finding in number_issues(line):
             issue(n, finding, True)
         if sentence_issue(INLINE.sub('~', lines[n-1])):
             issue(n, 'Kiểm tra chữ đầu câu và tên riêng', True)
-        if "—" in line:
+        if re.search(r'[—‐‑]|&#(?:8209|x2011);', line, re.I):
             issue(n, "Dùng gạch ngang – trong văn xuôi")
         if FLAG in line:
             flags += line.count(FLAG)
@@ -295,17 +382,22 @@ def inspect(path, args):
         line = re.sub(r"^\s*-\s+", "", line)
         if "..." in line:
             issue(n, "dùng … thay ...")
-        # Dấu nối trong tên riêng và nhan đề gốc không phải gạch ngang văn xuôi.
-        other = re.sub(r"\b[A-ZÀ-Ỹ][^\W\d_]+(?:-[A-ZÀ-Ỹ][^\W\d_]+)+\b", "", line)
-        if "-" in re.sub(r"(?<=[^\W\d_])-(?=[^\W\d_])", "", other):
+        if "-" in line:
             issue(n, "kiểm tra - hoặc --, dùng – trong văn xuôi")
-        elif "-" in other:
-            issue(n, "Đối chiếu dấu nối nội từ với nguyên ngữ hoặc tên riêng", True)
         # L'Avare, l'art và One’s Own: Dấu lược âm trong từ không mở hoặc đóng lời dẫn.
         unquoted = re.sub(r"(?<=[^\W\d_])['’](?=[^\W\d_])", "", line)
+        unquoted = re.sub(r"\bMothers['’] Union\b", "Mothers Union", unquoted)
+        unquoted = re.sub(r"√\([a-zA-Z0-9²³]+(?:\s*[+−×÷]\s*[a-zA-Z0-9²³]+)+\)", "√", unquoted)
+        for note in FIRST_NOTE.finditer(line):
+            identity = (("work", note["work"].casefold()) if note["work"] else
+                        (note["person"].casefold(), note["life"].casefold()))
+            if identity in seen_notes:
+                issue(n, "Đối chiếu ghi chú tác giả hoặc tác phẩm có thể lặp", True)
+            seen_notes.add(identity)
+        unquoted = FIRST_NOTE.sub(lambda m:m["work"] or m["person"], unquoted)
         if re.search(r'''[()"'“”‘’]''',unquoted):
             issue(n, 'Không dùng ngoặc hoặc dấu nháy trong văn xuôi')
-        if re.search(r'(?<!^)(?<! )–|–(?! )| –  |  –',line):
+        if re.search(r'(?<!^)(?<! )–|–(?! )| –  |  –',re.sub(r'(?<=[^\W\d_])–(?=\w)', '', line)):
             issue(n,'Gạch ngang cần một khoảng trắng mỗi phía, trừ đầu câu')
         if re.search(r'\*\*|__|(?<!\*)\*[^*\n]+\*',line):
             issue(n,'Chỉ nhấn bằng _…_')

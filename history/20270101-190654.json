@@ -1,0 +1,1822 @@
+{
+  "session_id": "20270101-190654",
+  "started": "2027-01-01T19:06:54.327414+07:00",
+  "version": "1.3.25",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "di-san-trung-hoa.md": {
+      "before": "2187e9080608fb3622eb38502b41bd7e01b77a120216051c51085cc91aadc834",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Di sản Trung Hoa đã đổi thay ra sao ở Đông Á?",
+      "body_review": {
+        "before": 7797,
+        "after": 7949,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-212630/di-san-trung-hoa.md"
+      ],
+      "after": "a2ccc3095a840f3ac563491dd36ea368d8239cb2d3ed486150fdcac6c198f9a1",
+      "delta": [
+        [
+          41,
+          1,
+          [
+            "Muốn hiểu người Nhật đã tiếp nhận và thay đổi những gì, trước hết cần biết vào lúc các sứ đoàn lên đường, họ tìm đến một kinh đô như thế nào.\r\n"
+          ]
+        ],
+        [
+          44,
+          0,
+          [
+            "\r\n",
+            "Nhà Tùy được thành lập năm 581 bởi Tùy Văn Đế Dương Kiên, kết thúc giai đoạn phân liệt kéo dài gần bốn thế kỷ của Trung Quốc. Mặc dù chỉ tồn tại trong thời gian ngắn, từ năm 581 đến 618, nhà Tùy đã đặt nền móng quan trọng cho sự thịnh vượng của triều đại kế tiếp. Tùy Văn Đế thống nhất đất nước, thiết lập hệ thống hành chính trung ương tập quyền với chế độ Tam Tỉnh Lục Bộ, hoàn thiện kênh đào Đại Vận Hà nối liền Nam Bắc, và khởi xướng chế độ khoa cử tuyển chọn quan lại dựa trên năng lực thay vì xuất thân.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Chẳng hạn, cùng đọc một bộ sách về nghi lễ, người soạn điển lệ ở triều đình Joseon còn phải quyết định chi tiết nào có thể dùng ngay và chi tiết nào cần thay đổi cho hợp với quan hệ trong hoàng gia và đời sống ở địa phương.\r\n"
+          ]
+        ],
+        [
+          164,
+          0,
+          [
+            "\r\n",
+            "Nhà Minh được sáng lập năm 1368 bởi Minh Thái Tổ Chu Nguyên Chương sau khi lật đổ nhà Nguyên do người Mông Cổ thống trị. Triều đại này tồn tại từ thế kỷ XIV đến thế kỷ XVII, kết thúc năm 1644 khi quân Mãn Châu xâm chiếm Bắc Kinh và thành lập nhà Thanh. Thời Minh được đánh giá là giai đoạn phục hưng văn hóa Hán tộc sau gần một thế kỷ bị người ngoại tộc thống trị, với sự quay trở lại các giá trị Nho giáo chính thống và khôi phục các thiết chế văn hóa – chính trị truyền thống Trung Hoa.\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "Một ngôi điện có thể đã nhiều lần được dựng lại trên nền cũ. Cột gỗ trước mắt người tham quan thuộc về lần tu sửa gần nhất, còn cách bố trí sân và cổng có thể đã có từ rất lâu. Nếu hỏi công trình còn giữ được gì, ta phải nói rõ đang xét vật liệu, cách tổ chức không gian hay sinh hoạt của người sử dụng.\r\n"
+          ]
+        ],
+        [
+          222,
+          0,
+          [
+            "\r\n",
+            "Trung Hoa trung đại bao gồm các triều đại từ Tùy, Đường, Tống, Nguyên, Minh đến Thanh, trải dài từ thế kỷ VI đến đầu thế kỷ XX, là giai đoạn hình thành và phát triển các thiết chế văn hóa – chính trị cơ bản của văn minh Trung Hoa. Mỗi triều đại đều có những đóng góp riêng biệt vào kho tàng văn hóa chung, từ hệ thống pháp luật, tổ chức hành chính, chế độ khoa cử, đến nghệ thuật, văn học, triết học và khoa học kỹ thuật.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "dieu-chinh-phap-luat.md": {
+      "before": "8fa201d66e9d498bf11e352e19f9fc644663ee670f279f40637e54fdca1f7924",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Pháp luật điều chỉnh con người hay ngược lại?",
+      "body_review": {
+        "before": 13076,
+        "after": 13241,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-212630/dieu-chinh-phap-luat.md"
+      ],
+      "after": "5daae64303a08281ffb48f04854aaf07473b380fd001c947cee731d13db4a873",
+      "delta": [
+        [
+          20,
+          1,
+          [
+            "_Con người làm ra pháp luật, rồi chính những điều luật ấy lại giới hạn việc mỗi người được làm. Khi đời sống thay đổi, ai có thể yêu cầu sửa một quy định và dựa vào đâu để biết đã đến lúc cần sửa?_\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Một con đường vừa đổi chiều lưu thông. Người vẫn đạp xe đến chợ mỗi sáng nay phải đi vòng, còn người đi bộ sang đường trước cổng trường lại thấy yên tâm hơn. Đọc tấm biển ở đầu phố, ta biết kể từ hôm nay mình được đi theo hướng nào. Muốn biết vì sao phải thay đổi và ai đã có tiếng nói trong quyết định ấy, ta phải tìm thêm ở nơi khác.\r\n",
+            "\r\n",
+            "Nếu sau một tháng, những gia đình sống trên phố muốn đề nghị điều chỉnh giờ áp dụng, chính họ lại cần biết có thể gửi ý kiến cho ai và dựa vào quy định nào để yêu cầu được trả lời.\r\n",
+            "\r\n",
+            "## Tình thế tư tưởng\r\n",
+            "\r\n",
+            "Câu hỏi về mối quan hệ giữa pháp luật và con người là một trong những vấn đề triết học pháp lý cốt lõi, đã được bàn luận xuyên suốt lịch sử [tư tưởng](https://nhavan.vn/bai-viet/nghi-ngo-nhan-thuc) nhân loại. Từ thời cổ đại với các học thuyết về luật tự nhiên của Aristotle (384 – 322 TCN) cho đến hiện đại với thuyết thực định pháp của Hans Kelsen (1881 – 1973), các nhà tư tưởng luôn tìm cách giải mã bản chất của pháp luật trong mối tương quan với con người và xã hội.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Từ phía người đi đường, quy định hiện ra như một giới hạn. Từ phía những gia đình muốn góp ý, pháp luật còn cho họ một cách để yêu cầu người ra quyết định xem xét lại giới hạn ấy.\r\n",
+            "\r\n",
+            "### Pháp luật như một thực thể quen thuộc nhưng gây tranh cãi\r\n"
+          ]
+        ],
+        [
+          33,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "giam-rac-thai-nhua.md": {
+      "before": "0d924189a3ef9d89eea0a231408967fb41fa83d7eedff5678414e5e065c55f25",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Giảm rác thải nhựa từ đâu cho hiệu quả?",
+      "body_review": {
+        "before": 4866,
+        "after": 4881,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-213147/giam-rac-thai-nhua.md"
+      ],
+      "after": "64cd567ee7af7d209413bd9f8f77ec28c5403943e78ec822a4033bbf4a45ddd0",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "_Một vật liệu từng được tìm đến để thay ngà voi nay lại thành thứ người ta muốn bớt dùng. Muốn giảm rác nhựa, ta nên đổi vật liệu, đổi cách dùng hay thôi mua thêm một món đồ?_\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Hãy lấy một chiếc hộp đựng cơm. Nếu so với hộp dùng một lần, điều đáng hỏi là hộp mới sẽ theo mình đi làm được bao nhiêu bữa, cần rửa thế nào và có thay được nắp khi nắp hỏng hay không. Nếu chiếc hộp cũ vẫn dùng tốt, mua hộp mới chỉ để đổi chất liệu lại đặt ra một bài toán khác.\r\n",
+            "\r\n",
+            "Tương tự, khi kể chuyện một vật liệu được đón nhận vì thay thế được vật liệu quý hiếm, cần nhìn cả hai đầu câu chuyện. Việc khai thác nào có thể giảm đi lúc người ta chuyển sang dùng thứ mới? Và nhiều năm sau, thứ mới ấy sẽ đi đâu khi không còn dùng được nữa?\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Trong thế kỷ XIX, người ta dùng ngà voi để làm bi billiard. Người sản xuất cần một vật liệu đủ cứng, có thể gia công thành hình cầu đều và cho đường lăn ổn định. [Vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) đặt ra là tìm được thứ thay ngà mà người chơi vẫn chấp nhận dùng trên bàn đấu.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "im-lang-dung-nguoi.md": {
+      "before": "074908ed3c799ed3199372df963c9394c56fba6a221c145a76fe7763ff1e488f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Im lặng trong tình yêu có phải là xa xỉ?",
+      "body_review": {
+        "before": 8892,
+        "after": 8957,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-213147/im-lang-dung-nguoi.md"
+      ],
+      "after": "a2f55056ca485c837cb9e4661bc30f58e8cd497eea28073da47ef124aad3cfc6",
+      "delta": [
+        [
+          92,
+          0,
+          [
+            "Có những lúc phải ngồi cạnh nhau đủ lâu, ta mới nghe ra người kia đã thôi thở dài.\r\n",
+            "\r\n",
+            "### Hình ảnh tình yêu trong những khoảnh khắc không lời\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          99,
+          2,
+          []
+        ],
+        [
+          154,
+          1,
+          [
+            "Một người có thể kể cho ta nghe chuyện rất riêng vì tin rằng ngày mai họ vẫn được quyền tự quyết định có muốn kể chuyện ấy cho ai khác không.\r\n"
+          ]
+        ],
+        [
+          157,
+          0,
+          [
+            "\r\n",
+            "Tình yêu tôi muốn bây giờ không phải là màn trình diễn. Đó là nhịp điệu. Loại nhịp điệu được xây dựng chậm rãi. Loại không hoảng loạn khi nhịp độ thay đổi. Loại tin tưởng mối liên kết đủ để để cho sự im lặng kéo dài mà không đứt gãy. Tôi muốn ngồi với ai đó trong một căn phòng và không nói gì trong ba giờ đồng hồ và vẫn cảm thấy như người quan trọng nhất trên thế giới.\r\n"
+          ]
+        ],
+        [
+          264,
+          1,
+          [
+            "Chẳng hạn, một người rửa bát, người kia lau khô rồi cất lên kệ.\r\n"
+          ]
+        ],
+        [
+          267,
+          0,
+          [
+            "\r\n",
+            "Khi tôi nghĩ về những mối quan hệ lâu dài nhất, những mối quan hệ mà mọi người vẫn yêu thương nhau sau nhiều thập kỷ, tôi không nghĩ về những kỷ niệm lớn lao hay những cử chỉ hoành tráng. Tôi nghĩ về những khoảnh khắc nhỏ bé. Những buổi sáng ngồi uống cà phê bên nhau trong im lặng. Những buổi chiều dài đi dạo không cần nói gì.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "kim-ham-khoa-hoc.md": {
+      "before": "ffb826b5ac73b1aa58e18120d8d4ac26efb74e8cfbad4a1b9d9b3cc36bc28d64",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tâm học Vương Dương Minh có cản khoa học?",
+      "body_review": {
+        "before": 6885,
+        "after": 6906,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-213147/kim-ham-khoa-hoc.md"
+      ],
+      "after": "d5dc6e482d60820271162e7d6d9db308f1cd383b25456142d7abdc803a735fa0",
+      "delta": [
+        [
+          146,
+          1,
+          [
+            "Muốn biết điều gì đã bị kìm hãm, trước hết cần nhìn rõ những việc người đương thời đã làm được.\r\n"
+          ]
+        ],
+        [
+          149,
+          0,
+          [
+            "\r\n",
+            "Cần nhấn mạnh một cách rõ ràng rằng không phải thời đại nào nước ta cũng là vùng trũng về công nghệ như định kiến phổ biến vẫn thường gán cho [lịch sử Việt Nam](https://nhavan.vn/bai-viet/sau-luy-tre-lang). Trong suốt một ngàn năm tự chủ, đã có những giai đoạn mà Việt Nam tiếp thu rất nhanh chóng những công nghệ mới của thế giới, chẳng hạn như kỹ thuật in ấn, la bàn và hỏa súng vào thế kỷ XIV, súng hỏa mai cùng đại bác nạp hậu vào thế kỷ XVI, và tàu hơi nước vào thế kỷ XIX, những công nghệ có tính đột phá và đóng vai trò quan trọng trong lịch sử phát triển kỹ thuật quân sự cũng như dân sự của nhiều quốc gia trên thế giới.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "nghe-thuat-mo-ho.md": {
+      "before": "216448f78a196bc674327dc1f49ac3bef257896e0700477e5a16f9748600518d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nghệ thuật của sự mơ hồ trong tình yêu",
+      "body_review": {
+        "before": 10131,
+        "after": 10484,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-213608/nghe-thuat-mo-ho.md"
+      ],
+      "after": "8ccce23883734639edda64de292d467f9c4ab083389e3b9c1d5d2b50ead93f4a",
+      "delta": [
+        [
+          31,
+          1,
+          [
+            "Thử nhớ lại lần gần nhất có người hỏi cuối tuần bạn làm gì. Bạn có thể kể rất hào hứng về một quán vừa tìm ra, rồi chợt dừng vì thấy người kia không thích chỗ đông. Nếu lần nào cũng đổi câu trả lời theo nét mặt người nghe, đến lúc họ tò mò muốn biết thật ra bạn thích gì, có lẽ chính bạn cũng phải nghĩ khá lâu mới trả lời được. Vậy mình đã thích làm gì trước cuộc hẹn ấy?\r\n"
+          ]
+        ],
+        [
+          34,
+          0,
+          [
+            "\r\n",
+            "Hãy nói thẳng: Nếu toàn bộ sự tồn tại của bạn xoay quanh hẹn hò, các mối quan hệ, hay việc khiến ai đó để ý đến mình, bạn đã thua ngay từ đầu. Không phải vì ham muốn kết nối là sai – kết nối là một trong những [nhu cầu](https://nhavan.vn/bai-viet/nhu-cau-doc-dao) cơ bản nhất của con người, được ghi nhận trong tháp nhu cầu của Abraham Maslow (1908 – 1970) như một phần thiết yếu của sự phát triển tâm lý.\r\n"
+          ]
+        ],
+        [
+          95,
+          0,
+          [
+            "Một người trồng cây trên ban công có thể nói cả buổi về hai chậu húng mua cùng ngày mà lớn khác hẳn nhau. Họ đã đổi chỗ, đổi giờ tưới, quan sát ngọn nào hứng nắng và cuối cùng tìm được góc vừa đủ sáng. Người nghe chẳng cần có vườn để thấy thú vị. Qua mấy chậu cây, họ vừa biết thêm người trước mặt mình hay để ý điều gì và kiên nhẫn đến đâu. Đó là một câu chuyện chỉ họ mới kể được.\r\n",
+            "\r\n",
+            "### Chiều sâu được tạo ra trong những giờ bạn dành cho bản thân\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          98,
+          2,
+          []
+        ],
+        [
+          149,
+          0,
+          [
+            "Nếu tắt điện thoại để đọc nốt cuốn sách đang dở, hai giờ sau có thể bạn đã quên cả chuyện ai vừa nhắn mình. Nếu tắt máy để chờ người ấy sốt ruột, suốt hai giờ bạn vẫn đang trò chuyện với họ trong tưởng tượng. Nhìn từ ngoài, cả hai lần bạn đều vắng mặt. Còn nếu tính khoảng thời gian thực sự được ở riêng, bạn sẽ tính lần nào? Hai giờ ấy đã thuộc về ai?\r\n",
+            "\r\n",
+            "### Bí ẩn sống ở những phần không cần nhân chứng\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          152,
+          2,
+          []
+        ],
+        [
+          261,
+          0,
+          [
+            "Có người thích chụp ảnh đến mức sáng chủ nhật nào cũng dậy sớm đi bộ tìm ánh sáng đẹp. Khi nhận chụp buổi lễ đầu tiên, họ còn phải học cách hỏi khách cần những tấm hình nào, hẹn ngày giao và tính công ngồi chọn ảnh. Phần nào trong buổi sáng chủ nhật ấy họ muốn đem vào công việc, phần nào muốn giữ cho riêng mình?\r\n",
+            "\r\n",
+            "### Khi đam mê trở thành phương kế sinh nhai\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          264,
+          2,
+          []
+        ],
+        [
+          311,
+          1,
+          [
+            "Tối nay, nếu dành được mười phút, hãy chọn một việc mà làm xong bạn không cần chụp lại, đăng lên hay đợi một lời nhận xét mới thấy vui.\r\n"
+          ]
+        ],
+        [
+          314,
+          0,
+          [
+            "\r\n",
+            "Giữ một cuốn nhật ký – và để điện thoại ở phòng khác – là một trong những hành động đơn giản nhất nhưng chuyển đổi mạnh mẽ nhất bạn có thể thực hiện. Hãy ghi lại sự biến đổi của mình, suy nghĩ của mình, kiến trúc của thế giới nội tâm. Hãy để trang giấy trở thành nơi bạn tạo ra ý nghĩa từ ham muốn, tham vọng và nỗi đau.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "tinh-yeu-trao-em.md": {
+      "before": "cdc638e360d1969f0f44bb4af84b9a1d1f3572fd9335aa3c762c411b406b8a0c",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tình yêu tôi trao là của em mãi mãi",
+      "body_review": {
+        "before": 8793,
+        "after": 8920,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-214208/tinh-yeu-trao-em.md"
+      ],
+      "after": "45af50fb70609cd333a2a7625c5d82eb4dac66c2a4e5d8dea1d0fafe806dbe8d",
+      "delta": [
+        [
+          21,
+          0,
+          [
+            "Một cánh hoa ép trong trang sách có thể giữ được màu lâu hơn ta tưởng. Nhưng mở sách ra, làm sao biết buổi chiều ấy ai đã hái hoa, ai chìa tay trước, vì sao người nhận lại mang về cất giữa đúng hai trang này? Hai người có mặt hôm ấy có lẽ sẽ kể hai câu chuyện khác nhau.\r\n",
+            "\r\n",
+            "Có những điều ta muốn giữ lại sau một cuộc tình mà chẳng kỷ vật nào làm chứng được. Chẳng hạn, cái cách mình từng nhìn một con đường quen, vừa đi vừa nghĩ lát nữa sẽ kể cho người kia nghe chuyện gì. Khi nhớ một người, có bao nhiêu phần trong nỗi nhớ ấy dành cho chính mình ngày còn ở cạnh họ?\r\n",
+            "\r\n",
+            "## Bản chất phản chiếu của cái tôi và sự vĩnh cửu của tình yêu trong nghịch lý chia ly\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          24,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "bac-thang-nang-luong.md": {
+      "before": "1e5de52088c084a84da4841fba98d9b210b4b8a44c10f0ff61f7223be2d1163f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vũ trụ nguội dần qua các bậc thang năng lượng",
+      "body_review": {
+        "before": 14367,
+        "after": 14495,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-214805/bac-thang-nang-luong.md"
+      ],
+      "after": "a3b28b87835e85227800ea8c03a93a69346007e6193fb0d1fc163c1c6ce47070",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Muốn biết vì sao có nguyên tử, ta có thể bắt đầu từ một cốc nước rồi lần ngược đến lúc các electron chưa thể gắn lâu với hạt nhân. Lùi xa hơn nữa, ta tới một thời kỳ mà ngay cả những hạt nhân nhẹ cũng khó tồn tại vì vừa hình thành đã có thể bị bức xạ phá vỡ.\r\n",
+            "\r\n",
+            "Mỗi lần đi ngược như thế, ta gặp một câu hỏi về năng lượng. Một cấu trúc liên kết bền đến đâu và những va chạm quanh nó có đủ sức làm nó tan ra không? Đọc theo chiều thời gian từ quá khứ đến hôm nay, ta sẽ thấy vì sao vũ trụ nguội dần lại mở đường cho nhiều cấu trúc mới xuất hiện.\r\n",
+            "\r\n",
+            "## Khái quát về chuỗi bước xuống bậc thang năng lượng trong vũ trụ học hiện đại\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "ban-the-song-song.md": {
+      "before": "c3ef273b051393557ebd66802c76a5af37362a5dc75b8de65d772d2b8190b59f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Có một bản sao của bạn trong đa vũ trụ?",
+      "body_review": {
+        "before": 7283,
+        "after": 7731,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-214805/ban-the-song-song.md"
+      ],
+      "after": "0d40beec6702e84914a0f202c2f386c4c5b754bcd934baaefc2614874350c50c",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Nếu có một người mang cùng tên, lớn lên trong một căn nhà giống hệt và nhớ cả lần bạn làm vỡ chiếc cốc lúc lên năm, bạn sẽ gọi người ấy là ai? Một người rất giống bạn, một bản sao hay chính bạn đã sống qua một ngày khác? Trước khi nhờ vật lý trả lời, ta còn phải nói rõ hai người trong tình huống ấy có thể gặp nhau ở đâu.\r\n",
+            "\r\n",
+            "Một vùng rất xa trong cùng không gian, một miền hình thành trong một mô hình vũ trụ khác và một nhánh trong cách diễn giải cơ học lượng tử là những ý tưởng khác nhau. Gọi chung cả ba là thế giới song song dễ khiến ta tưởng một lời giải thích dùng được cho cả ba.\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Trong quá trình nhận thức về thực tại, [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) luôn bị ám ảnh bởi tính chất tuyến tính tàn nhẫn của thời gian và tính độc nhất của các sự kiện vật lý. Ở đây, trong Vũ Trụ mà chúng ta biết, một khi một kết quả đã thực sự xảy ra, thì vĩnh viễn không có cách nào để quay lại trạng thái ban đầu. Một khi bạn xé mở một túi khoai tây chiên, bạn không bao giờ có thể trả nó về nguyên vẹn trạng thái chưa mở được nữa – các phân tử không khí bên trong và bên ngoài đã trộn lẫn hỗn loạn với nhau không thể tách rời, ngay cả khi bạn cố gắng đóng kín túi lại.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Trong một thí nghiệm, ta có thể lặp lại cùng cách chuẩn bị rồi ghi xem mỗi kết quả xuất hiện bao nhiêu lần. Ý nghĩa của những kết quả không được ghi nhận trong một lần đo lại là chuyện khác. Đó là lúc các cách diễn giải bắt đầu khác nhau.\r\n"
+          ]
+        ],
+        [
+          51,
+          0,
+          [
+            "\r\n",
+            "Khái niệm đầu tiên, chúng ta có Đa Vũ Trụ lượng tử. Ý tưởng vĩ đại này xuất phát trực tiếp từ quan niệm nền tảng trong [cơ học lượng tử](https://nhavan.vn/bai-viet/hoa-hop-luong-tu) rằng mỗi khi hai hạt cơ bản tương tác với nhau, hoàn toàn không có một kết quả chắc chắn và duy nhất nào bắt buộc phải xảy ra, mà thay vào đó luôn luôn là một phổ chứa một loạt các khả năng có thể xảy ra với các xác suất khác nhau.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Chẳng hạn, một thiên hà có thể ở xa đến mức ánh sáng đầu tiên của nó vẫn chưa đến chỗ ta. Ranh giới ta nhìn tới vì thế không nhất thiết là nơi không gian kết thúc. Có thể có gì ở bên kia tầm nhìn ấy?\r\n"
+          ]
+        ],
+        [
+          95,
+          0,
+          [
+            "\r\n",
+            "Khái niệm thứ hai này đến từ lĩnh vực vũ trụ học lạm phát. Theo lý [thuyết lạm phát vũ trụ](https://nhavan.vn/bai-viet/khoi-dau-vu-tru) hiện đại, vào thời điểm trước khi xảy ra Big Bang, kết cấu không gian hoàn toàn không được lấp đầy bởi các hạt vật chất và bức xạ ánh sáng như hiện tại, mà thay vào đó nó hoàn toàn là trống rỗng, chỉ chứa đựng duy nhất một dạng năng lượng vốn gắn liền chặt chẽ với chính không gian: Đó là năng lượng trường – năng lượng chân không – vốn không thể tách rời khỏi chính cấu trúc của không gian.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Ngay cả khi giả sử có nhiều miền tách biệt, ta vẫn cần một lý do để cho rằng giá trị đo được của một đại lượng ở miền này có thể khác giá trị của nó ở miền kia. Điều gì sẽ quyết định sự khác biệt đó?\r\n"
+          ]
+        ],
+        [
+          129,
+          0,
+          [
+            "\r\n",
+            "Khi chúng ta đo đạc trong giới hạn của vũ trụ quan sát được của chúng ta, chúng ta luôn thấy rằng các hằng số vật lý cơ bản – như hằng số hấp dẫn G, tốc độ ánh sáng c, hằng số cấu trúc tinh tế alpha – đều giống nhau ở mọi nơi mà chúng ta tiến hành quan sát, và điều này cũng đúng trong mọi khoảnh khắc thời gian của [lịch sử](https://nhavan.vn/bai-viet/dau-vi-tinh-yeu) vũ trụ.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Giả sử hai mô hình đều phù hợp với những quan sát hiện có, nhưng một mô hình còn dự đoán những miền mà ta chưa thể thấy. Điều có thể giúp phân biệt chúng là một hệ quả đo được ngay trong miền của chúng ta. Cần nói rõ phép đo nào có thể cho hai kết quả khác nhau và nếu kết quả không như dự tính thì phần nào trong lập luận phải được xem xét lại. Vậy có thể đo gì từ đây?\r\n"
+          ]
+        ],
+        [
+          171,
+          0,
+          [
+            "\r\n",
+            "Một câu hỏi còn lại là ta có thể đi bao xa khi kết hợp thuyết tương đối rộng với lý thuyết [trường lượng tử](https://nhavan.vn/bai-viet/ton-tai-chat-toi). Cả 2 đều có những dự đoán đã được kiểm nghiệm trong phạm vi thích hợp. Nhưng không phải kết luận nào rút ra khi kéo dài một mô hình đến những điều kiện chưa thể quan sát cũng được hưởng cùng mức độ chắc chắn ấy. Điều này đặc biệt quan trọng khi nói về những miền mà ánh sáng chưa thể truyền tới chúng ta.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Một bản danh sách dài những trạng thái toán học có thể có không cho biết có bao nhiêu trạng thái đã từng được hiện thực hóa. Cũng như biết một nhạc cụ có thể phát ra nhiều âm khác nhau chưa cho biết trong căn phòng bên cạnh có ai đang chơi đàn, ta vẫn cần một dấu hiệu độc lập về điều đã xảy ra. Điều gì có thể đóng vai trò của âm thanh ấy?\r\n"
+          ]
+        ],
+        [
+          211,
+          0,
+          [
+            "\r\n",
+            "Để hiểu được mức độ khó khăn này, điều quan trọng là chúng ta phải nhận ra một cách khách quan rằng bản chất thực sự của lý thuyết dây là gì: Đó là một hệ thống lý thuyết vô cùng phong phú và cực kỳ phức tạp với một tập hợp chằng chịt các [mối quan hệ](https://nhavan.vn/bai-viet/tinh-ban-tri-tue) đa chiều phức tạp hơn rất nhiều giữa các hạt, các trường, các lực tương tác, và bất kỳ thứ gì khác mà bạn có thể dùng toán học tưởng tượng ra so với thực tế của vũ trụ mà chúng ta biết, yêu thích và đang trực tiếp sống trong đó.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "cau-hoi-su-song.md": {
+      "before": "6960ad3d5dfaf3eafbeec1949ea01a93420d511c345132974423751e97071e53",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 5 câu hỏi về nguồn gốc sự sống trong vũ trụ",
+      "body_review": {
+        "before": 10092,
+        "after": 10211,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-053019/cau-hoi-su-song.md"
+      ],
+      "after": "e3b62d3ec3125a4262ce929d9115b3c2c8bc7e96900ccd5652b1f2bdceba9f4b",
+      "delta": [
+        [
+          33,
+          0,
+          [
+            "Giả sử một đài quan sát ở rất xa nhận được ánh sáng phản chiếu từ Trái Đất nhưng không đủ sức phân biệt đại dương với một khu rừng. Người ở đó sẽ biết gì về chúng ta? Họ có thể tìm dấu vết của một số khí trong bầu khí quyển. Còn để nói những khí ấy có liên quan đến sự sống, họ cần hiểu thêm ánh sáng Mặt Trời và những quá trình đang diễn ra trên mặt đất.\r\n",
+            "\r\n",
+            "Đổi chỗ cho người quan sát tưởng tượng ấy, ta gặp lại một khó khăn quen thuộc. Đôi khi điều dễ nhận ra nhất từ xa lại là một dấu hiệu có nhiều cách giải thích.\r\n",
+            "\r\n",
+            "## Lời giải mã từ các vì sao và những giới hạn của nhận thức sinh học vũ trụ\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          36,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "cay-su-song-thien-ha.md": {
+      "before": "601a62548db06c8f3fcdd1019ee354e8fe4347e27d616f102fd82f37b4ebd83d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Cây sự sống có thể vươn khắp thiên hà?",
+      "body_review": {
+        "before": 10479,
+        "after": 10629,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-053019/cay-su-song-thien-ha.md"
+      ],
+      "after": "9209963a8e959914e796486c9de1fb1c1016ae2d409b7db80dec5cb39fa31bc9",
+      "delta": [
+        [
+          18,
+          1,
+          [
+            "_Những sinh vật trên Trái Đất có họ hàng với nhau. Nếu một ngày tìm được sự sống ở nơi khác, điều gì có thể cho biết nó cùng nguồn gốc hay đã xuất hiện độc lập?_\r\n",
+            "\r\n",
+            "Khi vẽ cây phả hệ, ta lần từ những người đang sống về các thế hệ trước. Đến chỗ hai nhánh gặp nhau, ta tìm được một người có quan hệ họ hàng với cả hai phía. Nhưng người ấy vẫn có cha mẹ. Tìm thấy một tổ tiên chung và đi đến tận điểm khởi đầu là hai việc khác nhau.\r\n",
+            "\r\n",
+            "Sự phân biệt ấy cũng quan trọng khi người ta dùng hình ảnh một cái cây để kể lịch sử sự sống. Ngay cả khi có thể lần ngược từ những sinh vật hôm nay về một tổ tiên chung rất xa, ta vẫn chưa biết trước đó đã có những gì. Và nếu ở một nơi khác trong thiên hà cũng có sự sống, dựa vào đâu ta có thể đặt nó lên cùng một cây?\r\n",
+            "\r\n",
+            "## Mở đầu\r\n"
+          ]
+        ],
+        [
+          23,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "cuoc-song-vu-tru.md": {
+      "before": "dbd73f253e1d1fdeb55bb74a280946566f08238466cec1c9982b1251fac90e81",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Sự sống ngoài Trái Đất có thể giống ta không?",
+      "body_review": {
+        "before": 8353,
+        "after": 8483,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-053502/cuoc-song-vu-tru.md"
+      ],
+      "after": "41ce7e001531813b421da6bef24d155c05758166f473af3081b8c8b6151563d9",
+      "delta": [
+        [
+          18,
+          1,
+          [
+            "_Tìm thấy dấu vết của một sinh vật ngoài Trái Đất đã là một phát hiện lớn. Còn để gặp một loài có lịch sử giống con người, bao nhiêu biến cố trong quá khứ của hành tinh này phải lặp lại ở nơi khác?_\r\n",
+            "\r\n",
+            "Nếu một ngày tìm được một hành tinh có cả đại dương và lục địa, ta có thể đem bản đồ ấy so với Trái Đất. Nhưng từ đường bờ biển đến việc hình dung ra người đi dọc bờ biển còn có rất nhiều chặng. Ngay trên hành tinh này, biển đã có từ rất lâu trước khi có người đứng bên bờ.\r\n",
+            "\r\n",
+            "Thử chia câu hỏi về sự sống ngoài Trái Đất thành vài câu nhỏ. Ở đâu có những điều kiện ta biết là phù hợp với sự sống? Ở đâu có dấu hiệu của sinh vật? Và ở đâu có dấu vết của một hoạt động mà ta đủ căn cứ để gọi là công nghệ?\r\n",
+            "\r\n",
+            "## Sự tìm kiếm sự sống ngoại hành tinh và vị thế độc tôn của nhân loại trong vũ trụ\r\n"
+          ]
+        ],
+        [
+          23,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "da-vu-tru-ton-tai.md": {
+      "before": "3e25dcc12b5fa4654bd56175d87cd8a2703f5c516387ab2e6f240fe0cf327fcf",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao có giả thuyết đa vũ trụ?",
+      "body_review": {
+        "before": 8042,
+        "after": 8178,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-053502/da-vu-tru-ton-tai.md"
+      ],
+      "after": "c2ad5c379942a8f9351d372f013511e79d67d7bc145c4e86534ad521b45bfdc3",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Khi nhìn thấy hai bức ảnh của cùng một thiên hà do ánh sáng đi theo hai đường khác nhau, ta có thể đối chiếu hình dạng và quang phổ để nhận ra chúng cùng một nguồn. Với một vũ trụ khác được giả định là hoàn toàn tách khỏi chúng ta, ngay việc nhận một tín hiệu để đối chiếu đã thành vấn đề.\r\n",
+            "\r\n",
+            "Vậy vì sao ý tưởng ấy vẫn xuất hiện trong các cuộc thảo luận vật lý? Để hiểu, có thể lần ngược về câu hỏi ban đầu mà mỗi mô hình định giải quyết, rồi xem đến bước nào người ta mới nói đến sự tồn tại của những miền khác.\r\n",
+            "\r\n",
+            "## Nghịch lý định vị Vụ nổ lớn và bản chất của sự giãn nở không gian\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ],
+        [
+          159,
+          1,
+          [
+            "Trước khi đặt hai bức tranh cạnh nhau, hãy xem trong mỗi bức tranh có thứ gì đang giãn nở.\r\n"
+          ]
+        ],
+        [
+          162,
+          0,
+          [
+            "\r\n",
+            "Để Lạm phát có thể hoạt động, trường năng lượng điều khiển nó phải có những đặc tính nhất định. Về mặt toán học, có một lượng tối thiểu mức độ lạm phát bắt buộc phải xảy ra để có thể tái tạo lại được hình dáng của một Vũ trụ giống như những gì mà chúng ta đang quan sát được, và yêu cầu này đồng nghĩa với việc sẽ có những điều kiện vật lý nghiêm ngặt mà bản thân quá trình lạm phát bắt buộc phải thỏa mãn để có thể thành công.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "danh-sap-lo-den.md": {
+      "before": "b443e7b70da68b82eb5cb93c8e530a237e0e16f0b0df4fb1d146469eed4ff336",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Sóng hấp dẫn có thể tạo ra lỗ đen không?",
+      "body_review": {
+        "before": 12015,
+        "after": 12143,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-053502/danh-sap-lo-den.md"
+      ],
+      "after": "db00eeb4f1e005e9694d371b6ec116ba5b1bd59964b371ee3faa71aa6e9bbf18",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Hãy hình dung hai bản tin về cùng một vụ hợp nhất. Bản thứ nhất cho biết trong một khoảng thời gian rất ngắn, hệ đã phát đi bao nhiêu năng lượng dưới dạng sóng hấp dẫn. Bản thứ hai mô tả tín hiệu nhỏ đến mức nào khi nó đi qua một đài quan sát trên Trái Đất. Cả hai có thể cùng đúng.\r\n",
+            "\r\n",
+            "Muốn biết liệu năng lượng trong sóng có thể góp phần hình thành một lỗ đen khác hay không, còn cần biết nó tập trung trong một vùng lớn đến đâu, các sóng đang đi ra xa nhau hay hội tụ và sự tập trung ấy kéo dài bao lâu. Chỉ một con số về tổng năng lượng chưa đủ để trả lời.\r\n",
+            "\r\n",
+            "## Sóng hấp dẫn và giới hạn năng lượng cực đại trong cấu trúc vũ trụ học\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "dat-do-sao-hoa.md": {
+      "before": "3bfb3937505d769ca2ce91855063b3ccde4e85f870f7907aea063974bd98144e",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao đất trên Sao Hỏa có màu đỏ?",
+      "body_review": {
+        "before": 6963,
+        "after": 7072,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-053502/dat-do-sao-hoa.md"
+      ],
+      "after": "01f50bb9a5cb9e2ab5f8ed635ac215020acff7a2ae6a9dd884be19504404bddc",
+      "delta": [
+        [
+          40,
+          1,
+          [
+            "Trên một con đường đất sau ngày nắng, chiếc xe đi trước có thể phủ lên lá cây ven đường một lớp bụi cùng màu với mặt đường. Nhìn từ xa, màu của cả hàng cây đổi theo. Muốn biết lá vốn màu gì, ta chỉ cần lật một chiếc lá lên.\r\n",
+            "\r\n",
+            "Trên Sao Hỏa, một vệt bánh xe hay chỗ mũi khoan vừa chạm vào đá cũng cho ta dịp nhìn xuống dưới lớp phủ. Màu của bụi, màu của đá còn tươi và màu của cả hành tinh khi nhìn qua kính thiên văn có thể cho ta ba manh mối khác nhau về bề mặt ấy.\r\n"
+          ]
+        ],
+        [
+          43,
+          0,
+          [
+            "\r\n",
+            "Khi chúng ta chuyển hướng quan sát từ bầu khí quyển mù mịt bụi mờ để nhìn sâu xuống bề mặt của Sao Hỏa, bức tranh về một hành tinh đỏ rực đồng nhất bắt đầu bộc lộ những vết nứt, mở ra một câu chuyện địa chất học vô cùng [thú vị](https://nhavan.vn/bai-viet/chu-x-bi-an) và phức tạp hơn rất nhiều so với những gì nhân loại từng lầm tưởng. Từ không gian, lớp sương mù quang học do sự tán xạ của các hạt bụi giàu sắt lơ lửng đã che khuất đi một thực tại rằng, bề mặt của hành tinh này không hề tĩnh lặng hay mang một màu sắc duy nhất, mà nó là một sân khấu năng động nơi các lực lượng phong hóa đang không ngừng tái tạo lại cảnh quan.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "du-hanh-thoi-gian.md": {
+      "before": "36cb2c6afab62e31a3926fb0b96351c59134c239c9fe9af9fa9b2068a811dc6a",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Liệu có thể du hành ngược thời gian?",
+      "body_review": {
+        "before": 7628,
+        "after": 7858,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-053854/du-hanh-thoi-gian.md"
+      ],
+      "after": "a8dd1489ec19701729f907e6a2e1b85f011cb41be90ceb54639f529e281d13f3",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "_Ta đã đo được độ chênh giữa những chiếc đồng hồ đi theo những hành trình khác nhau. Còn trở về quá khứ như trong phim khoa học viễn tưởng là một khả năng chưa được chứng minh có thể thực hiện._\r\n",
+            "\r\n",
+            "Một người rời Trái Đất, đi xa rồi trở về và thấy em mình nay đã già hơn mình. Một người khác vừa về tới nhà đã gặp chính mình đang sửa soạn lên đường. Trong phim, cả hai chuyến đi đều có thể được kể bằng cảnh mở một cánh cửa và nhìn thấy một gương mặt quen. Với vật lý, giữa hai cảnh ấy có một khoảng cách rất lớn.\r\n",
+            "\r\n",
+            "Trường hợp đầu chỉ đòi hỏi khoảng thời gian trôi qua trên hai hành trình khác nhau. Trường hợp sau đòi hỏi con đường của người đi phải dẫn về một sự kiện đã có trong quá khứ của chính họ. Khi đọc tin về du hành thời gian, ta cần hỏi người viết đang nói đến chuyến đi nào.\r\n",
+            "\r\n",
+            "## Mở đầu\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ],
+        [
+          48,
+          1,
+          [
+            "Nếu muốn hẹn gặp một người ở sân ga, chỉ nói số sân ga thì chưa đủ. Hai người còn phải cùng hiểu giờ hẹn được đọc trên chiếc đồng hồ nào.\r\n"
+          ]
+        ],
+        [
+          51,
+          0,
+          [
+            "\r\n",
+            "Theo hệ thống lý thuyết của Einstein, không gian và thời gian hoàn toàn không phải là những thực thể vật lý tách biệt hay mang tính chất tuyệt đối, mà thay vào đó, chúng được đan xen chặt chẽ vào nhau để tạo thành một kết cấu không thể tách rời: Được gọi là _không – thời_ – hoặc không thời gian. Trong toán học của [thuyết tương đối](https://nhavan.vn/bai-viet/thuyet-tuong-doi), có một đại lượng quan trọng được biết đến là bất biến – gọi là _khoảng không – thời_ – đôi khi được giới vật lý gọi là khoảng Einstein – đại lượng này đại diện cho sự chuyển động tổng hợp của bạn trong cả hai chiều kích không gian và thời gian.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Trên đường [chạy](https://nhavan.vn/bai-viet/chay-vi-suc-khoe) vòng quanh sân, người chạy có thể trở lại vạch xuất phát mà chẳng cần quay đầu. Họ trở lại cùng một chỗ vào một lúc khác. Trong một số nghiệm toán học của thuyết tương đối rộng, người ta còn xét những đường khép kín trong không thời gian mà người đi dọc theo đường ấy luôn tiến về tương lai gần của mình. Đường đi như thế có thể dẫn về chính sự kiện xuất phát. Tìm được nghiệm ấy trên giấy chưa có nghĩa ta đã tìm thấy một nơi trong tự nhiên có thể đi theo đường đó.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Nhưng tìm được một đường đi trên bản vẽ và biết có thể đi theo đường ấy là hai chuyện khác nhau. Cần xem hình học nào cho phép nó và vật chất nào có thể tạo ra hình học đó.\r\n"
+          ]
+        ],
+        [
+          91,
+          0,
+          [
+            "\r\n",
+            "Nguyên lý cơ bản ở đây là: Trong khi chuyển động của bất kỳ một thực thể thực nào di chuyển bên trong kết cấu không – thời đều bị giới hạn tuyệt đối bởi vận tốc của ánh sáng trong chân không, thì bản thân cái cấu trúc không – thời đó lại _không_ bị bắt buộc phải phẳng phiu và bất biến. Thay vào đó, theo các phương trình của thuyết tương đối rộng của Einstein, không gian vật lý hoàn toàn có thể tiến hóa, nó có thể bị uốn cong bởi khối lượng, có thể giãn nở hoặc co lại theo [động lực](https://nhavan.vn/bai-viet/dong-luc-noi-so) học, và thậm chí kỳ diệu nhất là nó có thể tạo ra và duy trì được một sự kết nối vật lý trực tiếp giữa hai điểm vốn cách biệt nhau rất xa trong nó.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "dua-rac-vao-mat-troi.md": {
+      "before": "1231f5c4f41b4424931466d552abfc47084caa9c65c79952c814d2abc6aeb1b1",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao không phóng rác vào Mặt Trời?",
+      "body_review": {
+        "before": 7265,
+        "after": 7387,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-053854/dua-rac-vao-mat-troi.md"
+      ],
+      "after": "611b8dc2abbd09fc3f7806daf23a066377c04f23f2cbfd0c1fcf53001d8fdcc1",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "_Nếu định phóng rác thải nguy hại vào Mặt Trời, làm thế nào để tên lửa không chỉ bay vòng quanh ngôi sao ấy? Quỹ đạo của Trái Đất khiến một ý tưởng tưởng như đơn giản trở nên tốn kém._\r\n",
+            "\r\n",
+            "Trước khi hỏi cần bao nhiêu tên lửa, hãy thử theo dõi một kiện hàng vừa rời bệ phóng. Lúc còn nằm yên trên mặt đất, nó đã cùng Trái Đất chuyển động quanh Mặt Trời. Đưa kiện hàng ra khỏi bầu khí quyển không làm mất đi chuyển động ấy. Nếu chỉ thả nó ra, vì sao nó phải rơi thẳng vào Mặt Trời thay vì tiếp tục đi vòng quanh?\r\n",
+            "\r\n",
+            "Rồi còn quãng đường ngắn hơn rất nhiều, từ nơi chứa rác đến khi tên lửa rời khỏi mặt đất. Một phương án xử lý chất thải nguy hại phải tính cả điều gì xảy ra với kiện hàng nếu chuyến đi dừng lại ngay trên quãng đường đầu tiên.\r\n",
+            "\r\n",
+            "## Vì sao lại nghĩ đến việc đưa rác vào Mặt Trời?\r\n"
+          ]
+        ],
+        [
+          33,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "electron-su-song.md": {
+      "before": "1841e88801914fe7fe03e8355f6541224f783b9864bfc99f66b51bca6edb4bf6",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khối lượng electron ảnh hưởng gì đến sự sống?",
+      "body_review": {
+        "before": 10516,
+        "after": 10657,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-053854/electron-su-song.md"
+      ],
+      "after": "01ac65660fdd542ef8eedd58f619bf451849222fc419715a9977c9f9eb8e37fc",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "_Nếu giữ nguyên khối lượng của proton mà thay đổi khối lượng của electron, nguyên tử hydro còn bền không? Từ câu hỏi ấy, ta có thể xét một điều kiện để những dạng vật chất quen thuộc tồn tại._\r\n",
+            "\r\n",
+            "Muốn thử thay đổi một con số trong các phương trình vật lý, trước hết ta phải nói rõ những con số nào được giữ nguyên. Nếu mọi khối lượng cùng đổi chỉ vì ta dùng một đơn vị cân khác, nguyên tử trong cốc nước trước mặt ta vẫn như cũ. Điều đáng hỏi là chuyện gì sẽ xảy ra nếu electron nặng hơn so với proton, còn những điều kiện khác trong phép tính vẫn như trước.\r\n",
+            "\r\n",
+            "Khi ấy, ta có thể lần theo từng hệ quả. Kích thước của nguyên tử thay đổi ra sao? Những trạng thái nào của vật chất còn bền? Và từ một thay đổi trong phép tính ấy đến kết luận về khả năng có sự sống, ta còn phải đi qua những giả định nào?\r\n",
+            "\r\n",
+            "## Sự vi chỉnh của vũ trụ và câu đố về các hằng số cơ bản\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "hanh-tinh-mo-coi.md": {
+      "before": "8873ce06cba2706a1e3054b61702f8f67aaa2405f6bfa584c14452494b76413e",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Hành tinh mồ côi được tìm thấy bằng cách nào?",
+      "body_review": {
+        "before": 9423,
+        "after": 9446,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-054259/hanh-tinh-mo-coi.md"
+      ],
+      "after": "b593a18a10d0056749000c0dcccf83888cebce9dc848ae31eaa166d2a60cc5dc",
+      "delta": [
+        [
+          27,
+          1,
+          [
+            "Muốn biết vật vừa đi qua có một ngôi sao ở gần hay không, người quan sát còn phải tìm dấu hiệu nào?\r\n"
+          ]
+        ],
+        [
+          30,
+          0,
+          [
+            "\r\n",
+            "Trong suốt chiều dài lịch sử của nền thiên văn học nhân loại, nhận thức của [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) về cấu trúc của vũ trụ luôn được định hình bởi ánh sáng. Chúng ta hướng những chiếc kính viễn vọng khổng lồ lên bầu trời đêm, ngước nhìn những vì sao rực rỡ và mặc định coi chúng là những trung tâm quyền lực tuyệt đối của không gian, nơi quy tụ và duy trì trật tự cho các hệ hành tinh quay xung quanh.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "hanh-tinh-su-song.md": {
+      "before": "1a2658b507fb82cfd3a9bd10ab2abe471dab272a37a2e185d8f68e686c3e1341",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 24 ứng viên cho sự sống ngoài Trái Đất",
+      "body_review": {
+        "before": 8694,
+        "after": 8775,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-054259/hanh-tinh-su-song.md"
+      ],
+      "after": "842023fd43ad405c7ed7a6b0f5047575cc200d9a926b17a39536e041678152c2",
+      "delta": [
+        [
+          20,
+          0,
+          [
+            "Ta có thể bắt đầu bằng việc nhìn lại tên gọi _hành tinh giống Trái Đất._ Một nơi có bán kính gần bằng hành tinh của ta chưa chắc đã có biển. Một nơi nhận được lượng ánh sáng gần như ta nhận từ Mặt Trời cũng chưa chắc có bầu khí quyển tương tự. Khi lập danh sách những thế giới đáng quan sát tiếp, điều nào đã đo được và điều nào mới là lý do để hy vọng?\r\n",
+            "\r\n",
+            "## Kỷ nguyên khám phá ngoại hành tinh và định nghĩa lại giới hạn của sự sống trong vũ trụ\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "hap-dan-lo-den.md": {
+      "before": "4f5dd2375c5001a2b9e59a8c98d10f3a5496063502b3dc6a6c79c25d36506a6b",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Điều gì xảy ra khi sóng hấp dẫn gặp lỗ đen?",
+      "body_review": {
+        "before": 6956,
+        "after": 7173,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-054259/hap-dan-lo-den.md"
+      ],
+      "after": "20c3e3be84e92f5ca904a9d5173f2c240a0398d99a591b6463ead942c466b07b",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "_Hai lỗ đen quay quanh nhau và hợp nhất có thể phát ra sóng hấp dẫn. Nếu trên đường lan đi, sóng ấy lại gặp một lỗ đen khác, phần nào của tín hiệu sẽ đến được với chúng ta?_\r\n",
+            "\r\n",
+            "Giả sử một cặp lỗ đen ở rất xa vừa hợp nhất. Trên đường đến Trái Đất, một phần sóng hấp dẫn do cặp ấy phát ra đi ngang qua một lỗ đen khác. Từ chỗ đứng của người quan sát, ta có thể hỏi tín hiệu đến sớm hay muộn, mạnh hơn hay yếu đi và có còn giữ hình dạng ban đầu hay không.\r\n",
+            "\r\n",
+            "Đổi sang nhìn từ phía lỗ đen nằm giữa đường, câu hỏi lại khác. Phần năng lượng nào đi tiếp ra xa, phần nào đi qua chân trời sự kiện? Để theo dõi cuộc gặp này, trước hết ta cần phân biệt đường đi sát bên ngoài lỗ đen với đường đã vượt qua ranh giới ấy.\r\n",
+            "\r\n",
+            "## Khúc dạo đầu của những thực thể quyền năng nhất vũ trụ\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ],
+        [
+          53,
+          1,
+          [
+            "Thử đặt hai nguồn phát tín hiệu ở hai vị trí rất gần nhau, một phía ngoài và một phía trong ranh giới ấy. Khoảng cách giữa chúng có thể nhỏ, nhưng câu hỏi có đường nào đưa tín hiệu ra xa mãi hay không sẽ nhận hai câu trả lời khác nhau.\r\n"
+          ]
+        ],
+        [
+          56,
+          0,
+          [
+            "\r\n",
+            "Theo [thuyết tương đối tổng quát](https://nhavan.vn/bai-viet/trong-luong-hap-dan) của Albert Einstein (1879 – 1955), trọng lực không phải là một lực kéo vô hình giữa các vật thể, mà chính là sự biểu hiện của độ cong của không thời gian. Khi bạn di chuyển tiến ngày một gần hơn và gần hơn nữa đến vị trí tập trung của khối lượng, kết cấu của không gian sẽ trở nên cong một cách nặng nề và rõ rệt hơn, điều này cuối cùng sẽ dẫn đến việc tạo ra một vị trí giới hạn mà từ đó ngay cả ánh sáng – thực thể di chuyển nhanh nhất trong vũ trụ – cũng không thể nào thoát ra được: Ranh giới đó được gọi là chân trời sự kiện.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Ta có thể bắt đầu với hai vật đang rơi tự do cạnh nhau. Nếu một sóng hấp dẫn truyền qua, khoảng cách đo được giữa chúng sẽ thay đổi theo hướng nào?\r\n"
+          ]
+        ],
+        [
+          104,
+          0,
+          [
+            "\r\n",
+            "Khác biệt hoàn toàn với tất cả các hiện tượng vật lý khác, sóng hấp dẫn không giống như bất kỳ một loại hạt vật chất hay một dạng bức xạ điện từ nào khác đang tồn tại trong vũ trụ. Theo định nghĩa của [vật lý lượng tử](https://nhavan.vn/bai-viet/vat-the-hanh-tinh) và tương đối tính, chúng tuyệt đối không được coi là những hạt vật chất thực thể đang lan truyền qua lại trong môi trường không – thời gian, mà bản chất thực sự của chúng là những gợn sóng rung động xảy ra ở ngay trong chính cấu trúc nền tảng của không – thời gian.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "hinh-dang-su-song.md": {
+      "before": "ce79a83057611b5002e9ecce26ea6e32abea905eae7697bd19b062ec9dffcf60",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Sự sống ngoài hành tinh sẽ trông thế nào?",
+      "body_review": {
+        "before": 12570,
+        "after": 12593,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-054715/hinh-dang-su-song.md"
+      ],
+      "after": "60d9924036ab3724aee784479f4037178e0ead90ec9e3de851b7e7a9f1ac54a9",
+      "delta": [
+        [
+          20,
+          1,
+          [
+            "Trước khi tìm dấu hiệu của một nền văn minh, hãy xem một tế bào cần gì để tồn tại ở nơi ấy.\r\n"
+          ]
+        ],
+        [
+          23,
+          0,
+          [
+            "\r\n",
+            "Trong suốt chiều dài lịch sử của nền văn minh nhân loại, từ những đêm dài quan sát các vì sao của các triết gia thời Cổ đại cho đến những nỗ lực quét tín hiệu vô tuyến xuyên thiên hà của vật lý [thiên văn hiện đại](https://nhavan.vn/bai-viet/su-lieu-thien-van), có một câu hỏi mang tính hiện sinh luôn ám ảnh tâm thức của chúng ta: Liệu loài người có đơn độc giữa vũ trụ bao la này hay không.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "hinh-dang-vu-no-lon.md": {
+      "before": "c471e6fa5782d5b5842cbd078ee73ccd8f19f1b7b6706148b4ac7df2c401a0d8",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao Big Bang thường được vẽ như một ống?",
+      "body_review": {
+        "before": 12928,
+        "after": 13052,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-054715/hinh-dang-vu-no-lon.md"
+      ],
+      "after": "19c32bc01de34d25dbb18e7a5117c5c1722f7ff0cebf0babadef1914b75bdc51",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Nếu đặt ngón tay ở đầu hẹp của hình rồi lần theo đường viền sang phía rộng, ta rất dễ hình dung một vật đang phình ra trong căn phòng tối. Nhưng trên bức hình ấy, chiều từ trái sang phải thường dùng để chỉ thời gian. Đi thêm một đoạn sang phải là đến một thời điểm muộn hơn, chứ không phải tới một thiên hà nằm bên phải thiên hà ban đầu.\r\n",
+            "\r\n",
+            "Còn vòng tròn ở một lát cắt ngang cho biết gì? Trước khi tìm tâm hay mép của vũ trụ trên hình, hãy xem người vẽ đã chọn phần không gian nào để minh họa, phần nào đã phải bỏ đi để đưa cả một lịch sử lên mặt giấy.\r\n",
+            "\r\n",
+            "## Sự tái hiện lịch sử vũ trụ qua lăng kính đồ họa\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "ket-cau-cheshire.md": {
+      "before": "c9dad176a0d861b7510145b07ef5f5f818fb6d8e99137f2beb277f4064ed85ce",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao không gian giống mèo Cheshire?",
+      "body_review": {
+        "before": 10294,
+        "after": 10424,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-055216/ket-cau-cheshire.md"
+      ],
+      "after": "381c795bd08f5ec0d5bbd2a5e071cc851afad6082a66b82906e3122df7a301db",
+      "delta": [
+        [
+          28,
+          0,
+          [
+            "Khi một người nói ở đầu phòng, không khí gần miệng họ dao động. Một lát sau màng nhĩ người nghe ở cuối phòng cũng dao động. Không cần đợi một luồng không khí từ miệng người nói bay đến tai, ta đã nghe được lời họ. Vậy cái gì đã đi qua căn phòng và cái gì chỉ chuyển động quanh vị trí ban đầu?\r\n",
+            "\r\n",
+            "Đem hai câu hỏi ấy ra khoảng không giữa Mặt Trời và Trái Đất, ta gặp một tình huống khác. Ở đây ánh sáng vẫn truyền được qua cả những vùng gần như không có vật chất. Khi nói có một sóng đang đi tới, ta muốn biết đại lượng nào đang thay đổi và dùng vật gì để ghi nhận thay đổi ấy.\r\n",
+            "\r\n",
+            "## Sự lan truyền sóng và cấu trúc của không gian\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          31,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "ket-cau-thoi-gian.md": {
+      "before": "89a88487527099c81f0da110c1585651ed5780dbff25e698a44279ba07fae5ff",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Chiều thời gian khác chiều không gian ở đâu?",
+      "body_review": {
+        "before": 11918,
+        "after": 12041,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-055216/ket-cau-thoi-gian.md"
+      ],
+      "after": "578e4ee76f42cdb12ae6ff39cf2e3729fa989d89bfb8d33688c9036735875ef3",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Hai người cùng tới một ngã tư nhưng cách nhau một giờ sẽ không gặp nhau. Người hẹn đã ghi đúng tên cả hai con phố, chỉ quên nói lúc nào có mặt. Trong một cuộc hẹn, thời gian có vẻ cũng chỉ là thêm một con số cần điền cho đủ địa chỉ của sự việc.\r\n",
+            "\r\n",
+            "Thế nhưng nếu đi quá ngã tư một đoạn, ta có thể quay đầu và trở lại đúng chỗ ấy. Nếu đến trễ một giờ, không con đường vòng nào quanh khu phố giúp ta trở về đúng giờ đã hẹn. Sự khác biệt quen thuộc ấy hiện ra thế nào khi nhà vật lý tính khoảng cách giữa hai sự kiện trong không thời gian?\r\n",
+            "\r\n",
+            "## Sự thống nhất và dị biệt của cấu trúc không – thời gian\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "ket-cuc-vat-ly-hat.md": {
+      "before": "b6926924a05689640ceae55faba986b0f50b295e4e63b1d9bba436c4392e1156",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vật lý hạt sẽ đi đâu sau máy gia tốc LHC?",
+      "body_review": {
+        "before": 10931,
+        "after": 11042,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-055216/ket-cuc-vat-ly-hat.md"
+      ],
+      "after": "d0a33361a1bb8ee231aff28108eec993c2d10b263b11c2bf55dfd50cfbf48506",
+      "delta": [
+        [
+          30,
+          1,
+          [
+            "_Sau máy va chạm hadron lớn, thường gọi là LHC, ta nên xây dựng một máy lớn hơn nữa hay tìm dấu hiệu của những hạt chưa biết bằng những phép đo ngày càng chính xác?_\r\n",
+            "\r\n",
+            "Một phòng thí nghiệm có thể tìm hạt mới bằng cách tạo ra những va chạm đủ năng lượng để hạt ấy xuất hiện. Cũng có thể người ta đo đi đo lại một quá trình đã biết, tìm xem kết quả có lệch khỏi dự đoán một lượng rất nhỏ hay không. Hai cách tìm kiếm ấy đặt ra những yêu cầu khác nhau cho người thiết kế máy.\r\n",
+            "\r\n",
+            "Nếu có thêm kinh phí, ta muốn mỗi lần va chạm đạt năng lượng cao hơn, hay muốn ghi được nhiều va chạm hơn để nhận ra một sự kiện hiếm? Câu trả lời tùy thuộc vào dấu hiệu mà thí nghiệm kế tiếp có cơ hội nhìn thấy.\r\n",
+            "\r\n",
+            "## Hành trình khám phá vật chất và tương lai của vật lý hạt\r\n"
+          ]
+        ],
+        [
+          33,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "khong-gian-sau-tham.md": {
+      "before": "598b16d1537623746063ddd92d82ec6cc50b4f984862314ff5cb54152bb30edf",
+      "state": "qa-required",
+      "summary": "Lời dẫn | New Horizons đo bóng tối vũ trụ thế nào?",
+      "body_review": {
+        "before": 9155,
+        "after": 9290,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-055633/khong-gian-sau-tham.md"
+      ],
+      "after": "bd9bfa3221df38accdb46f8706865b3ade4f4331a52ecd5a9312af5f0ddaa632",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Hãy hình dung bạn đứng trên đồi nhìn xuống một thành phố tối trời. Dù dùng tay che những bóng đèn đường nhìn thấy rõ nhất, bạn vẫn thấy một quầng sáng phía trên mái nhà. Để biết có bao nhiêu ánh sáng đến từ những ô cửa sổ quá xa, trước hết phải biết bao nhiêu ánh đèn đường đã bị mây và bụi hắt lại.\r\n",
+            "\r\n",
+            "Khi đo ánh sáng nền của bầu trời, người quan sát cũng phải tính đến cả những nguồn nằm ngoài khung ảnh. Đưa máy ảnh ra xa Trái Đất giúp bớt một số nguồn sáng ở gần. Những nguồn nào vẫn còn trong phép đo?\r\n",
+            "\r\n",
+            "## Khám phá bản chất của bóng tối trong không gian sâu thẳm và hành trình giải mã nền quang học vũ trụ\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ],
+        [
+          231,
+          1,
+          [
+            "Một chỗ nhỏ trong phép tính ánh sáng tiền cảnh có thể làm thay đổi bao nhiêu phần của kết quả cuối cùng?\r\n"
+          ]
+        ],
+        [
+          234,
+          0,
+          [
+            "\r\n",
+            "Trong dải bước sóng khoảng 0,4 đến 0,9 micromét, nhóm công bố cường độ nền quang học là 11,16 với độ bất định 1,65 nanowatt trên mét vuông trên steradian. Steradian là đơn vị góc khối, giúp ta so độ sáng trên những phần bầu trời có độ mở xác định.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "kiem-tra-nhan-loai.md": {
+      "before": "e05188c80e76b530581b5d066348a71b32594a8a0af2fe7bbce73fe62eb4de8f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Bài kiểm tra cuối cùng của nhân loại đo gì?",
+      "body_review": {
+        "before": 9923,
+        "after": 9943,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-055633/kiem-tra-nhan-loai.md"
+      ],
+      "after": "659662acc1f8f0ae28a0dbe0f66db4ba8f2532699af4a18e16c64466718e020c",
+      "delta": [
+        [
+          136,
+          1,
+          [
+            "Nếu người và máy cùng đọc một câu, chi tiết thừa nào khiến mỗi bên dễ đổi đáp án nhất?\r\n"
+          ]
+        ],
+        [
+          139,
+          0,
+          [
+            "\r\n",
+            "Phương pháp dễ dàng và trực quan nhất để có thể nhận thấy rõ ràng nơi mà các hệ thống LLM hiện đại đạt được [thành công](https://nhavan.vn/bai-viet/cung-co-quan-he) hay gánh chịu thất bại là chúng ta hoàn toàn không cần cất công tìm đến các vấn đề lý thuyết quá đỗi phức tạp hay trừu tượng. Các chuyên gia chỉ ra rằng bạn chỉ cần đơn giản đặt ra một câu hỏi thỏa mãn ba điều kiện cốt lõi: Thứ nhất, khu vực kiến thức đó có một lượng lớn thông tin sai lệch đang tồn tại trôi nổi, và người dùng không dễ dàng để tìm ra thông tin chính xác; thứ hai, phần lớn các câu trả lời đang có sẵn thường quá đơn giản hóa vấn đề hoặc chỉ được xây dựng dựa trên một tập hợp các giả định vô cùng hạn chế – và đôi khi là không cần thiết; thứ ba, câu trả lời đúng thực sự lại đòi hỏi một nền tảng kiến thức chuyên môn sâu sắc mà không phải bất kỳ ai cũng có thể nắm giữ hoặc biết cách đánh giá cao giá trị của nó.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "lao-hoa-dau-chan.md": {
+      "before": "48f01493658f9b14fe2a15b1678bf7451f5a3c81c0954ed6c1f68bd643505aea",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao đồng hồ ở đầu chạy nhanh hơn ở chân?",
+      "body_review": {
+        "before": 6635,
+        "after": 6955,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-055633/lao-hoa-dau-chan.md"
+      ],
+      "after": "4b982cd9db316e47638a4d5c2ae0d4f8b2d3c744ac5946a6e6182fd76e8a0cb9",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "_Hai chiếc đồng hồ đặt ngang đầu và dưới chân một người đang đứng trên mặt đất tích lũy những khoảng thời gian hơi khác nhau. Làm sao đo được chênh lệch nhỏ đến thế và điều ấy có nghĩa gì đối với cơ thể?_\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Giả sử bạn có hai chiếc đồng hồ đủ nhạy, một đặt ngay sát sàn và một đặt trên giá sách. Bạn để cả hai chạy suốt một ngày rồi so lại. Nếu chúng lệch nhau một chút, điều đầu tiên có lẽ là nghi một chiếc chạy sai. Bây giờ hãy đổi chỗ hai chiếc và lặp lại phép đo. Phần chênh lệch nào đi theo chiếc đồng hồ, phần nào đi theo vị trí trên giá?\r\n",
+            "\r\n",
+            "Đó cũng là cách để hiểu vì sao nói về tuổi của đầu và chân dễ gây nhầm. Điều đang được so sánh ở đây là thời gian tích lũy ở hai độ cao, chứ không phải tốc độ lão hóa của da hay xương.\r\n"
+          ]
+        ],
+        [
+          47,
+          0,
+          [
+            "\r\n",
+            "Trong nhận thức trực quan hàng ngày, [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) thường hình dung thời gian như một dòng chảy vô hình, tĩnh lặng và tuyệt đối, một nhịp đập vũ trụ chung cho mọi vạn vật không phân biệt vị trí hay trạng thái vận động. Giả định này đã từng thống trị vật lý học cổ điển suốt nhiều thế kỷ. Tuy nhiên, dưới lăng kính của vật lý hiện đại, đặc biệt là thông qua các phát kiến vĩ đại của Albert Einstein (1879 – 1955), một chân lý khắc nghiệt và kỳ lạ hơn rất nhiều đã được phơi bày: Không có bất kỳ thứ gì có thể được định nghĩa là thời gian tuyệt đối.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Một người ngồi cạnh chiếc đồng hồ đặt ngay dưới sàn nhà không thấy kim giây của mình bỗng chạy chậm. Người ở trên cao cũng có thể dùng đồng hồ ngay bên cạnh để làm mọi phép đo quen thuộc. Sự chênh lệch chỉ hiện ra khi họ tìm cách đối chiếu hai kết quả với nhau.\r\n"
+          ]
+        ],
+        [
+          97,
+          0,
+          [
+            "\r\n",
+            "Một trong những nền tảng vững chắc nhất mà [nền khoa học tự nhiên](https://nhavan.vn/bai-viet/triet-hoc-vo-nghia) dựa vào là niềm tin rằng các quy luật vật lý mang tính chất phổ quát trên toàn vũ trụ. Mặc dù các thuộc tính cụ thể của vũ trụ có thể thay đổi và biến thiên tùy thuộc theo thời gian lịch sử, mức năng lượng tổng thể hoặc vị trí tọa độ của bạn, nhưng các quy tắc vận hành và các hằng số vật lý cơ bản chi phối nó – như vận tốc ánh sáng, hằng số Planck – thì vẫn vĩnh viễn không thay đổi.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Khi máy thu đếm được ít đỉnh sóng hơn trong mỗi giây, ta cần biết nguồn sáng có đang lùi xa nó hay không. Muốn xem riêng ảnh hưởng của độ cao, ta có thể giữ nguồn và máy thu đứng yên ở hai tầng của cùng một tòa nhà rồi so tần số với một đồng hồ chuẩn đặt ngay bên cạnh ở mỗi tầng.\r\n"
+          ]
+        ],
+        [
+          129,
+          0,
+          [
+            "\r\n",
+            "Trước tiên, chúng ta cần hiểu về sự dịch chuyển màu sắc do chuyển động cơ học thông thường. Nếu một vật thể đang di chuyển với một tốc độ gần bằng [tốc độ ánh sáng](https://nhavan.vn/bai-viet/vu-tru-mo-rong) và phát ra chùm ánh sáng, thì tùy thuộc vào vị trí tương đối của người quan sát, ánh sáng mà vật thể đó phát ra sẽ xuất hiện với những bước sóng bị dịch chuyển khác nhau.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Đồng hồ càng nhạy, người đo càng phải để ý đến những khác biệt rất nhỏ giữa hai nơi đặt máy. Nếu muốn dùng chúng để so giờ giữa hai phòng thí nghiệm, độ cao là điều cần tính đến. Nếu đã biết các sai lệch khác, chính độ chênh nhịp ấy lại có thể cho biết thêm về trường hấp dẫn tại hai nơi đặt máy.\r\n"
+          ]
+        ],
+        [
+          191,
+          0,
+          [
+            "\r\n",
+            "Mặc dù trong đời sống sinh hoạt bình thường, chúng ta không thường xuyên chú ý hay nghĩ về nó, nhưng [sự thật khoa học](https://nhavan.vn/bai-viet/su-that-khoa-hoc) là những người có vị trí đầu nằm cách xa tâm Trái Đất hơn – ví dụ như sống ở vùng núi cao – đang thực sự trải nghiệm thời gian trôi qua với một tốc độ hơi khác biệt so với những người có phần đầu nằm gần tâm Trái Đất hơn – như sống ở vùng đồng bằng ven biển.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "loai-nguoi-co-don.md": {
+      "before": "081cb4d02227682271878fc793a04a94f9be0ff6154151c97c15e3a1a1430f95",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao loài người có thể cô đơn trong vũ trụ?",
+      "body_review": {
+        "before": 9272,
+        "after": 9390,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-060112/loai-nguoi-co-don.md"
+      ],
+      "after": "5c33e3ebaa4837e04a3ff92057d53b111ebbc6a19f22794020bfb5bb19a9b487",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "Hãy thử tưởng tượng một đài phát thanh chỉ hoạt động trong một mùa hè. Một người ở bên kia thành phố có thể nghe được nếu mở máy đúng giờ và dò đúng kênh. Nếu họ đến ở vào mùa đông, khoảng cách đến đài vẫn vậy mà nghe cả ngày cũng chẳng thấy gì.\r\n",
+            "\r\n",
+            "Đổi quãng đường qua thành phố thành quãng đường giữa hai hệ sao, ta còn phải tính thời gian tín hiệu đi từ nơi phát đến nơi thu. Một nền văn minh có thể đã ngừng phát từ rất lâu trước khi tín hiệu đầu tiên tới đây. Nếu ta gửi lời đáp, đến lượt ai sẽ còn ở đó để nghe?\r\n",
+            "\r\n",
+            "## Mở đầu\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          22,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "luat-hap-dan-co-ban.md": {
+      "before": "4ebea60b1b70e706de2bbd5b9c6311d3c53ede6cb9b141c524a8f8bfde7161ba",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Einstein giải thích lực hấp dẫn Newton ra sao?",
+      "body_review": {
+        "before": 9471,
+        "after": 9610,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-060112/luat-hap-dan-co-ban.md"
+      ],
+      "after": "dae6dea6d4188b0fbaa65deac24d223f67f3c4c1a897424f23f77b371a22d49e",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "_Ở xa tâm Trái Đất gấp đôi, lực hút của hành tinh lên cùng một vật giảm còn khoảng một phần tư. Quy luật nghịch đảo bình phương xuất hiện từ đâu và vì sao có những trường hợp ta cần đến thuyết tương đối rộng?_\r\n",
+            "\r\n",
+            "Hãy đặt một ngọn đèn nhỏ ở giữa căn phòng tối. Cầm một tờ giấy cách đèn một mét rồi lùi ra xa gấp đôi, bạn sẽ thấy cùng một chùm sáng trải trên diện tích lớn hơn. Nếu ánh sáng tỏa đều và không bị hấp thụ, mỗi phần giấy nhận được khoảng một phần tư lượng sáng lúc trước.\r\n",
+            "\r\n",
+            "Lực hút của một vật có dạng cầu ở bên ngoài vật ấy cũng giảm theo bình phương khoảng cách tính từ tâm trong cơ học Newton. Hình ảnh ngọn đèn gợi cho ta một câu hỏi về hình học của không gian. Nhưng để hiểu vì sao một vật rơi lại đi theo quỹ đạo ta quan sát được, còn cần thêm điều gì?\r\n",
+            "\r\n",
+            "## Cuộc hành trình từ cơ học cổ điển đến thuyết tương đối tổng quát\r\n"
+          ]
+        ],
+        [
+          29,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "luong-tu-song-song.md": {
+      "before": "a45d33d25edc96176048498a3d39a25f49afb546eb29c947b5d9e64a35de6763",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Máy tính lượng tử có dùng vũ trụ song song?",
+      "body_review": {
+        "before": 7150,
+        "after": 7289,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-060112/luong-tu-song-song.md"
+      ],
+      "after": "9633c884b2c757b627019d249beeec91a08b411562287ec790f6ac7d994ec622",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "_Một phép tính lượng tử chạy nhanh và một thiết bị giữ được thông tin lâu hơn nhờ sửa lỗi là hai thành tựu khác nhau. Liệu kết quả nào trong đó có thể cho ta biết có vũ trụ song song hay không?_\r\n",
+            "\r\n",
+            "Một nhóm nghiên cứu công bố chiếc máy của họ hoàn thành một phép tính trong thời gian ngắn hơn nhiều so với ước tính cho một máy tính thông thường. Muốn hiểu con số ấy, ta cần biết họ giao cho máy việc gì, lấy cách tính nào làm mốc và chấp nhận sai số bao nhiêu. Một nhóm khác có thể dùng chính những thông tin ấy để kiểm tra lại phép so sánh.\r\n",
+            "\r\n",
+            "Còn khi có người nói chiếc máy làm nhanh được như vậy là nhờ những bản sao của nó ở các thế giới khác, ta cần hỏi thêm một câu. Cách giải thích ấy dự đoán kết quả đo nào khác với những cách hiểu còn lại của cơ học lượng tử?\r\n",
+            "\r\n",
+            "## Sự rạch ròi giữa đột phá công nghệ và những ảo tưởng truyền thông trong tính toán lượng tử\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "mat-troi-giam-luong.md": {
+      "before": "5f474dfa41b0e4a89d8eeaedb6b779d7a97fb048dd75c379ed7458411b3d3f06",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Mặt Trời nhẹ đi, Trái Đất có lạnh hơn?",
+      "body_review": {
+        "before": 7445,
+        "after": 7556,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-060630/mat-troi-giam-luong.md"
+      ],
+      "after": "db49539be9c27f0b54af150b93f1598291462af231bba2ce9e0f1ea95c1ad0c1",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Một buổi tối ngồi cạnh bếp lửa, nếu thấy nóng hơn lúc nãy dù đã kéo ghế ra xa, bạn có thể nhìn xem ai vừa thêm củi. Khoảng cách từ chỗ ngồi đến bếp chỉ là một phần của câu chuyện. Còn phải biết mỗi giây bếp tỏa ra bao nhiêu nhiệt.\r\n",
+            "\r\n",
+            "Khi xét tương lai của Trái Đất, ta cũng phải theo dõi đồng thời hai thay đổi. Quỹ đạo hành tinh dịch ra ngoài bao nhiêu khi Mặt Trời mất dần khối lượng? Và trong cùng quãng thời gian ấy, lượng năng lượng mà ngôi sao của chúng ta phát ra mỗi giây tăng hay giảm bao nhiêu?\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Một trong những quy tắc quan trọng nhất và mang tính nền tảng nhất trong toàn bộ hệ thống [vật lý học](https://nhavan.vn/bai-viet/hinh-dang-su-song) hiện đại chính là sự tương đương tuyệt đối giữa khối lượng và năng lượng, một khái niệm vĩ đại được Albert Einstein (1879 – 1955) đề xuất hơn 100 năm trước thông qua phương trình danh tiếng E = mc². Nguyên lý này không chỉ là một công thức nằm trên giấy, mà nó thực sự là bản thiết kế vận hành của vũ trụ, và có lẽ là quá trình nổi tiếng nhất đang diễn ra liên tục, bền bỉ bên trong tất cả các ngôi sao, bao gồm cả Mặt Trời của chúng ta.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "mat-xich-lo-den.md": {
+      "before": "5475d127b96cadfaa57bcfc2971513bd015e9c78d0618c828b995a630404cd60",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Lỗ đen khối lượng trung gian ẩn ở đâu?",
+      "body_review": {
+        "before": 9893,
+        "after": 10007,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-060630/mat-xich-lo-den.md"
+      ],
+      "after": "d325780fbc27eb334eae8880e95540bb187ed4e3597a1030183f3f7fd1138b5d",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Một bức ảnh chỉ cho biết mỗi chấm sáng nằm ở đâu trên bầu trời. Đặt cạnh nó một bức ảnh chụp nhiều năm trước, người quan sát có thể đo xem chấm sáng ấy đã xê dịch bao xa so với những chấm chung quanh. Gần tâm một cụm sao đông đúc, chỉ riêng việc nhận ra đúng ngôi sao cũ giữa những láng giềng mới đã là một phần khó của phép đo.\r\n",
+            "\r\n",
+            "Khi đã có vận tốc, ta có thể làm ngược lại một phép tính quen thuộc. Muốn giữ những ngôi sao chuyển động nhanh như vậy trong cụm, vùng gần tâm phải chứa ít nhất bao nhiêu khối lượng?\r\n",
+            "\r\n",
+            "## Sự vĩ đại của lực hấp dẫn và khoảng trống nhận thức trong hệ thống phân loại lỗ đen\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "mua-dong-toi-nhanh.md": {
+      "before": "55c3733a27ff77249898d25cecd166ae0739e0a88f2e1a16818a1f0cf13e0232",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao mùa đông trời tối nhanh hơn?",
+      "body_review": {
+        "before": 6834,
+        "after": 6990,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-060630/mua-dong-toi-nhanh.md"
+      ],
+      "after": "2b90b5b01daea9ee3a37fca3cdf67a3e00134c1bda0eeb1a1b45b8daa4fe9bc5",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "_Mùa đông, trời tối sớm hơn. Nhưng nếu bắt đầu bấm giờ từ lúc Mặt Trời vừa khuất, liệu chạng vạng có thật sự ngắn hơn trong những tháng hè không?_\r\n",
+            "\r\n",
+            "Thử đánh dấu giờ tan học lên một cuốn lịch có ghi cả giờ Mặt Trời lặn. Có những tuần, ngày nào bạn cũng rời cổng trường đúng giờ ấy, vậy mà về đến đầu ngõ thì đèn đường đã bật. Từ chỗ còn đủ nắng để chơi thêm một lúc đến chỗ phải đi thẳng về nhà có khi chỉ cách nhau mấy buổi chiều.\r\n",
+            "\r\n",
+            "Cảm giác trời tối nhanh có thể đến từ hai việc. Mặt Trời xuống dưới chân trời sớm hơn theo đồng hồ. Còn từ lúc vành Mặt Trời khuất hẳn đến khi không đủ sáng để nhìn đường lại là một khoảng thời gian khác. Muốn biết điều gì đang đổi ở nơi mình sống, ta có thể theo dõi riêng từng mốc suốt vài tuần trước và sau ngày đông chí.\r\n",
+            "\r\n",
+            "## Sự nhận thức ánh sáng và bóng tối qua các mùa\r\n"
+          ]
+        ],
+        [
+          31,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "mui-ten-thoi-gian.md": {
+      "before": "24156885c26da9b49297a6d0288d466a8a814b1f3992ceb1cec912d499647198",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao mũi tên thời gian chỉ một chiều?",
+      "body_review": {
+        "before": 7935,
+        "after": 8260,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-061108/mui-ten-thoi-gian.md"
+      ],
+      "after": "e675958ff52ea590510f463abab3347b2aaa476eab64adf8d55415eec1a9d243",
+      "delta": [
+        [
+          30,
+          0,
+          [
+            "Nếu dừng phim ở một khung hình duy nhất, ta có thể chỉ được chỗ nào còn đậm màu cà phê, chỗ nào sữa vừa loang đến. Nhưng muốn quyết định người chiếu phim có đang trêu mình hay không, ta thường đợi xem những vệt trắng ấy tản ra hay gom dần về một chỗ.\r\n",
+            "\r\n",
+            "Điều gì trong kinh nghiệm khiến ta tin chắc rằng giọt sữa sẽ không tự trở lại đầu thìa? Và nếu chỉ nhìn đường đi của một phân tử giữa rất nhiều phân tử khác, liệu ta còn nhận ra đoạn phim đang chạy theo chiều nào?\r\n",
+            "\r\n",
+            "## Khái quát về mũi tên thời gian và sự cảm nhận hiện sinh của con người\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          33,
+          2,
+          []
+        ],
+        [
+          58,
+          1,
+          [
+            "Hãy theo dõi một lần hai quả bi va vào nhau trên mặt bàn thật nhẵn. Nếu bỏ qua ma sát và coi va chạm là đàn hồi, ta có thể hình dung hai quả bi đi ngược lại, gặp nhau rồi tách ra theo đúng đường cũ. Trong một tách cà phê, số va chạm lớn hơn rất nhiều. Liệu chỉ riêng việc có thêm nhiều vật chuyển động đã đủ để giải thích sự khác biệt mà ta nhìn thấy?\r\n"
+          ]
+        ],
+        [
+          61,
+          0,
+          [
+            "\r\n",
+            "Trong vật lý cơ bản, hầu hết mọi định luật đều mang tính đảo ngược. Các định luật tự nhiên, với rất rất ít những ngoại lệ hiếm hoi – như vi phạm CP trong tương tác yếu, được đánh giá là hoàn toàn đối xứng về mặt thời gian. Từ cơ học cổ điển của Newton định hình quỹ đạo của các hành tinh đến thuyết tương đối của Einstein làm cong không gian, từ phương trình điện từ học của Maxwell đến các định luật bảo toàn của Bohr, từ cơ học lượng tử của Dirac đến điện động lực học lượng tử của Feynman – tất cả các phương trình toán học nền tảng dùng để chi phối và mô tả thực tại vũ trụ đều không hề ưu tiên hay [thiên vị](https://nhavan.vn/bai-viet/lich-su-thien-vi) bất kỳ chiều nào của dòng thời gian.\r\n"
+          ]
+        ],
+        [
+          92,
+          0,
+          [
+            "Nếu chỉ nói sữa đã trộn đều, ta không phải chỉ chỗ của từng phân tử sữa. Rất nhiều cách sắp đặt khác nhau đều cho cùng một màu khi nhìn từ ngoài. Ngược lại, để thấy nguyên một giọt sữa ở đầu thìa, ta đã đặt ra một điều kiện khá chặt về vị trí của các phân tử ấy.\r\n",
+            "\r\n",
+            "### Bản chất của Entropy – Xác suất thống kê và sự hỗn loạn\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          95,
+          2,
+          []
+        ],
+        [
+          226,
+          1,
+          [
+            "Entropy giúp ta hiểu vì sao nhiều quá trình trong đời sống có chiều diễn biến rất rõ. Điều còn phải giải thích là vì sao trong quá khứ vũ trụ lại ở một trạng thái có entropy thấp so với những trạng thái nó có thể đạt tới. Ở đây cần xét cả vai trò của hấp dẫn đối với sự phân bố vật chất trong vũ trụ [nguyên thủy](https://nhavan.vn/bai-viet/tien-hoa-don-bao).\r\n",
+            "\r\n",
+            "Hãy nhìn lại khung hình đầu tiên. Có người vừa rót cà phê, lấy sữa từ một bình riêng rồi đưa thìa lên trên miệng tách. Ta biết vì sao lúc mở phim hai chất lỏng còn tách biệt, bởi có thể kể lại những gì người pha đã làm trước đó. Với vũ trụ, ta không có sẵn câu chuyện về người pha và cũng không thể tùy ý chọn một thời điểm xa hơn để bắt đầu lại.\r\n",
+            "\r\n",
+            "### Từ trạng thái đặc biệt của Vụ Nổ Lớn đến sự can thiệp của nhận thức và lượng tử\r\n"
+          ]
+        ],
+        [
+          229,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "nang-luong-vat-chat-toi.md": {
+      "before": "8bf976d1ab986677a8b9042323d124d581cf75779751ea19f06a49e152160233",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vật chất tối có phải là năng lượng tối?",
+      "body_review": {
+        "before": 9350,
+        "after": 9467,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-061108/nang-luong-vat-chat-toi.md"
+      ],
+      "after": "783e03155bef74e6900cce9967d236daab10f40c073818ab22c4a77ead7c1e6c",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Khi đo chuyển động của các ngôi sao quanh tâm một thiên hà, người quan sát muốn biết khối lượng nào nằm bên trong quỹ đạo của chúng. Khi so độ sáng và độ dịch đỏ của những vụ nổ sao ở rất xa, người quan sát lại muốn biết khoảng cách giữa các thiên hà đã thay đổi ra sao trong lịch sử vũ trụ.\r\n",
+            "\r\n",
+            "Chữ _tối_ xuất hiện trong cả hai câu chuyện, nhưng thứ cần giải thích ở mỗi câu chuyện lại khác. Nếu muốn dùng một ý tưởng chung cho cả hai, ta phải thử nó ở cả quy mô một thiên hà lẫn những khoảng cách lớn hơn thiên hà rất nhiều.\r\n",
+            "\r\n",
+            "## Vật chất tối và Năng lượng tối trong cấu trúc vũ trụ\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "nguon-goc-sieu-tan-tinh.md": {
+      "before": "0485d0f42f1c6715abfec16ee3b5a2d2e1d9ce11716c6296de875f3e582fd902",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao sao lùn trắng có thể nổ 2 lần?",
+      "body_review": {
+        "before": 10549,
+        "after": 10655,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20270101-061108/nguon-goc-sieu-tan-tinh.md"
+      ],
+      "after": "b5c94b104482b3fea5e486679bc9e45969356c01a060ea5c97758ca403db8796",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Ảnh chụp một đám mây đang nở rộng có thể khiến ta liên tưởng đến những vòng khói lồng vào nhau. Nhưng đường viền sáng chưa chắc là nơi tập trung nhiều vật chất nhất. Khí ở chỗ đó có thể nóng hơn, hoặc ta đang nhìn qua một lớp khí dày hơn vì góc nhìn.\r\n",
+            "\r\n",
+            "Bởi vậy, muốn đọc lại diễn biến của vụ nổ, các nhà thiên văn còn phải tìm xem nguyên tố nào phát sáng ở từng vị trí, khí chuyển động về phía ta hay ra xa và mô hình nào tạo được các lớp có thứ tự như trên ảnh.\r\n"
+          ]
+        ],
+        [
+          25,
+          0,
+          [
+            "\r\n",
+            "Trong bức tranh toàn cảnh của vật lý [thiên văn hiện đại](https://nhavan.vn/bai-viet/su-lieu-thien-van), siêu tân tinh loại Ia luôn được giới học thuật tôn vinh và định vị như những ngọn hải đăng vĩ đại nhất của vũ trụ khả kiến. Chúng đóng vai trò là những ngọn _nến chuẩn_ xa nhất được biết đến trong thiên văn học, cung cấp một hệ thống thước đo khoảng cách không gian vô cùng chính xác để từ đó nhân loại có thể đo lường và khám phá ra tốc độ giãn nở gia tốc của toàn bộ cấu trúc không – thời gian.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    },
+    "than-kinh-tam-tri.md": {
+      "before": "065d99778e6e259a980738ec6d1ccf9c910dc33ee92846075960127064e2d881",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Não bộ khi thiền và cầu nguyện",
+      "body_review": {
+        "before": 5473,
+        "after": 5520,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060321/than-kinh-tam-tri.md"
+      ],
+      "after": "fd76d887cf9bdc3d9985de3367aadc75cca4823913741ae52ab8af063402c2d4",
+      "delta": [
+        [
+          42,
+          0,
+          [
+            "Cũng cần hỏi từng phép đo cho biết điều gì về trải nghiệm mà người tham gia vừa kể lại. Hai người có thể cùng đọc một lời nguyện mà một người đang nhớ đến người thân, người kia chỉ đang cố nhớ cho đúng từng chữ.\r\n",
+            "\r\n",
+            "### Đối tượng nghiên cứu\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          45,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:06:58.645953+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "Trả đề mục về đúng mạch nội dung và viết thêm phần dẫn riêng theo chủ đề.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T19:06:58.645953+07:00"
+}

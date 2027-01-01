@@ -1,0 +1,1043 @@
+{
+ "summary": "50 bài, 128 mục nhật ký bổ sung, 0 E, phục hồi đủ delta. Sáu phiên 456 bài riêng biệt, 622 delta, 51/125 bài có sửa: {'1.3.9': 7, '1.3.24': 35, '1.3.15': 9}.",
+ "prior": "20270101-190654",
+ "sessions": [
+  "20270101-183040",
+  "20270101-184310",
+  "20270101-185231",
+  "20270101-190013",
+  "20270101-190654",
+  "20270101-192737"
+ ],
+ "articles": {
+  "doc-hieu-tho.md": {
+   "before": "f911d895e687e87572a9e1eb1d00e175d834d4219203e4fc0a3450814efb3b56",
+   "after": "651f970a8c858504a1a1c8c550ab82ec30cd487ebf340903e2b7c25737e3037a",
+   "log": [
+    [
+     "Tây Tiến",
+     "_Tây Tiến_ (Quang Dũng) là tên đơn vị mà Quang Dũng (1921 – 1988) từng tham gia.",
+     "Nhan đề bài thơ _Tây Tiến_ (Quang Dũng, 1948) gợi lại tên đơn vị mà Quang Dũng (1921 – 1988) từng tham gia."
+    ]
+   ],
+   "net": 6
+  },
+  "nghi-luan-van-hoc.md": {
+   "before": "cd1dfbcd5bef6d8c6175f8915b58b9d382249f7def056681674f523c588ddcb8",
+   "after": "927d5a021022a3f3e811ef3c98d506c908fa3df448dcd445fdd21ae0aeb0b9c4",
+   "log": [
+    [
+     "Vợ nhặt",
+     "_Vợ nhặt_ (Kim Lân)",
+     "_Vợ nhặt_ (Kim Lân, 1962)"
+    ],
+    [
+     "Chiếc thuyền ngoài xa",
+     "_Chiếc thuyền ngoài xa_ (Nguyễn Minh Châu)",
+     "_Chiếc thuyền ngoài xa_ (Nguyễn Minh Châu, 1983)"
+    ]
+   ],
+   "net": 2
+  },
+  "tho-tru-tinh.md": {
+   "before": "59806c0f840459d2c67b4875febb4c2dad0ebe254bfd00ff1a5907c74ad3ea31",
+   "after": "7b83140d70f4d9255843f174915cd512ad33cc4cd2d459a8d3a51585f2ae67a5",
+   "log": [
+    [
+     "Tây Tiến",
+     "_Tây Tiến_ của Quang Dũng (1921 – 1988)",
+     "_Tây Tiến_ (Quang Dũng, 1948) của Quang Dũng (1921 – 1988)"
+    ]
+   ],
+   "net": 3
+  },
+  "than-phan-phu-nu.md": {
+   "before": "3845ceac8960280ad8aeaa71e8eecb9db74167272076f26b88f8c80ce1c11cf3",
+   "after": "cd0a16955f19ddecc7ba913f04674d1bc8e1ffe6bd14ebb3647389848b662753",
+   "log": [
+    [
+     "Bỉ vỏ",
+     "_Bỉ vỏ_ (1938) của Nguyên Hồng (1918",
+     "_Bỉ vỏ_ (Nguyên Hồng, 1938) của Nguyên Hồng (1918"
+    ]
+   ],
+   "net": 2
+  },
+  "tu-dien-van-chuong.md": {
+   "before": "db1fa5c9d07ac6a5d2f954bdcf31f3f26caef08c31bcd113afe831a4cc47afaa",
+   "after": "f4f2f4f84f99fa52aca53d730e7725a9eff165adffc1ad4796a7b381538547c6",
+   "log": [
+    [
+     "Hoài Chân",
+     "Hoài Chân (1914? – 2004?)",
+     "Hoài Chân (1914 – 2004)"
+    ],
+    [
+     "Chân dung và đối thoại",
+     "_Chân dung và đối thoại_ (1998) của Trần Đăng Khoa (1958",
+     "_Chân dung và đối thoại_ (Trần Đăng Khoa, 1998) của Trần Đăng Khoa (1958"
+    ],
+    [
+     "Người lái đò Sông Đà",
+     "_Người lái đò Sông Đà_ (1960) của Nguyễn Tuân (1910",
+     "_Người lái đò Sông Đà_ (Nguyễn Tuân, 1960) của Nguyễn Tuân (1910"
+    ],
+    [
+     "Cơm thầy cơm cô",
+     "_Cơm thầy cơm cô_ (1936) của Vũ Trọng Phụng (1912",
+     "_Cơm thầy cơm cô_ (Vũ Trọng Phụng, 1936) của Vũ Trọng Phụng (1912"
+    ],
+    [
+     "Những ngày thơ ấu",
+     "_Những ngày thơ ấu_ (1938) của Nguyên Hồng (1918",
+     "_Những ngày thơ ấu_ (Nguyên Hồng, 1938) của Nguyên Hồng (1918"
+    ],
+    [
+     "Chiến tranh và hòa bình",
+     "_Chiến tranh và hòa bình_ (1869) – _Война и мир_ – của Lev Tolstoy (1828",
+     "_Chiến tranh và hòa bình_ (Lev Tolstoy, 1869) – _Война и мир_ – của Lev Tolstoy (1828"
+    ],
+    [
+     "Trăm năm cô đơn",
+     "_Trăm năm cô đơn_ (1967) – _Cien años de soledad_ – của Gabriel García Márquez (1927",
+     "_Trăm năm cô đơn_ (Gabriel García Márquez, 1967) – _Cien años de soledad_ – của Gabriel García Márquez (1927"
+    ],
+    [
+     "Hai đứa trẻ",
+     "_Hai đứa trẻ_ (1938) của Thạch Lam (1910",
+     "_Hai đứa trẻ_ (Thạch Lam, 1938) của Thạch Lam (1910"
+    ],
+    [
+     "Ông già và biển cả",
+     "_Ông già và biển cả_ (1952) – _The Old Man and the Sea_ – của Ernest Hemingway (1899",
+     "_Ông già và biển cả_ (Ernest Hemingway, 1952) – _The Old Man and the Sea_ – của Ernest Hemingway (1899"
+    ],
+    [
+     "Hóa thân",
+     "_Hóa thân_ (1915) – _Die Verwandlung_ – của Franz Kafka (1883",
+     "_Hóa thân_ (Franz Kafka, 1915) – _Die Verwandlung_ – của Franz Kafka (1883"
+    ],
+    [
+     "Những người đi tới biển",
+     "_Những người đi tới biển_ (1977) của Thanh Thảo (1946",
+     "_Những người đi tới biển_ (Thanh Thảo, 1977) của Thanh Thảo (1946"
+    ],
+    [
+     "Đường tới thành phố",
+     "_Đường tới thành phố_ (1979) của Hữu Thỉnh (1942",
+     "_Đường tới thành phố_ (Hữu Thỉnh, 1979) của Hữu Thỉnh (1942"
+    ],
+    [
+     "Lão hà tiện",
+     "_Lão hà tiện_ (1668) – _L'Avare_ – của Molière (1622",
+     "_Lão hà tiện_ (Molière, 1668) – _L'Avare_ – của Molière (1622"
+    ],
+    [
+     "Ông Tây An Nam",
+     "_Ông Tây An Nam_ (1931) của Nam Xương (1905",
+     "_Ông Tây An Nam_ (Nam Xương, 1931) của Nam Xương (1905"
+    ],
+    [
+     "Lá cỏ",
+     "_Lá cỏ_ (1855) – _Leaves of Grass_ – của Walt Whitman (1819",
+     "_Lá cỏ_ (Walt Whitman, 1855) – _Leaves of Grass_ – của Walt Whitman (1819"
+    ],
+    [
+     "Những bài thơ nhỏ bằng văn xuôi",
+     "_Những bài thơ nhỏ bằng văn xuôi_ (1869) – _Petits Poèmes en prose_ – của Charles Baudelaire (1821",
+     "_Những bài thơ nhỏ bằng văn xuôi_ (Charles Baudelaire, 1869) – _Petits Poèmes en prose_ – của Charles Baudelaire (1821"
+    ],
+    [
+     "Lời dâng",
+     "_Lời dâng_ (1910) – _Gitanjali_ – của Rabindranath Tagore (1861",
+     "_Lời dâng_ (Rabindranath Tagore, 1910) – _Gitanjali_ – của Rabindranath Tagore (1861"
+    ],
+    [
+     "Tiểu luận",
+     "_Tiểu luận_ (1580) – _Essais_ – của Michel de Montaigne (1533",
+     "_Tiểu luận_ (Michel de Montaigne, 1580) – _Essais_ – của Michel de Montaigne (1533"
+    ],
+    [
+     "Những người khốn khổ",
+     "_Những người khốn khổ_ (1862) – _Les Misérables_ – của Victor Hugo (1802",
+     "_Những người khốn khổ_ (Victor Hugo, 1862) – _Les Misérables_ – của Victor Hugo (1802"
+    ],
+    [
+     "Lolita",
+     "_Lolita_ (1955) của Vladimir Nabokov (1899",
+     "_Lolita_ (Vladimir Nabokov, 1955) của Vladimir Nabokov (1899"
+    ],
+    [
+     "Ulysses",
+     "_Ulysses_ (1922) của James Joyce (1882",
+     "_Ulysses_ (James Joyce, 1922) của James Joyce (1882"
+    ],
+    [
+     "Âm thanh và cuồng nộ",
+     "_Âm thanh và cuồng nộ_ (1929) – _The Sound and the Fury_ – của William Faulkner (1897",
+     "_Âm thanh và cuồng nộ_ (William Faulkner, 1929) – _The Sound and the Fury_ – của William Faulkner (1897"
+    ],
+    [
+     "Rừng xà nu",
+     "_Rừng xà nu_ (1965) của Nguyễn Trung Thành (1932",
+     "_Rừng xà nu_ (Nguyễn Trung Thành, 1965) của Nguyễn Trung Thành (1932"
+    ],
+    [
+     "Thi pháp văn học Nga cổ",
+     "_Thi pháp văn học Nga cổ_ (1967) – _Поэтика древнерусской литературы_ – của Dmitry Likhachev (1906",
+     "_Thi pháp văn học Nga cổ_ (Dmitry Likhachev, 1967) – _Поэтика древнерусской литературы_ – của Dmitry Likhachev (1906"
+    ]
+   ],
+   "net": 50
+  },
+  "van-hoc-khang-chien.md": {
+   "before": "891d7177c5dfadb8143ca45dbf49ab9a6752605c722d76969da299fe9002cfb7",
+   "after": "1f9f7154cef12b30222accc578f06c0543cf3899489bf1109e8221a342ded018",
+   "log": [
+    [
+     "Tây Tiến",
+     "_Tây Tiến_ của Quang Dũng (1921 – 1988)",
+     "_Tây Tiến_ (Quang Dũng, 1948) của Quang Dũng (1921 – 1988)"
+    ]
+   ],
+   "net": 3
+  },
+  "van-hoc-van-hoa.md": {
+   "before": "dd64477319d20ad0252376c1b5eaf9d953a17574732f8f2e57f078e36b7f02d9",
+   "after": "1d003ae21d05751f69fa6514fdfe97711dd48942a9448d6e11b1e96debc6e7d4",
+   "log": [
+    [
+     "Hoài Chân",
+     "Hoài Chân (1914? – 2004?)",
+     "Hoài Chân (1914 – 2004)"
+    ]
+   ],
+   "net": 0
+  },
+  "vi-nghe-thuat.md": {
+   "before": "a29565e087df4f7fdbeb448b8feec7e140b03c40061ca2d5e5349bb5c793622d",
+   "after": "9ab5afd472a64f84d3cbcf789f9200bd31e41a49ea8c6c263d4de3e452a5f442",
+   "log": [
+    [
+     "Hoài Chân",
+     "Hoài Chân (1914? – 2004?)",
+     "Hoài Chân (1914 – 2004)"
+    ],
+    [
+     "Nguyễn Thị Hoàng",
+     "1939",
+     "1939"
+    ],
+    [
+     "Thoạt kỳ thủy",
+     "_Thoạt kỳ thủy_ năm 2004",
+     "_Thoạt kỳ thủy_ (Nguyễn Bình Phương, 2004?)"
+    ],
+    [
+     "Thi nhân Việt Nam",
+     "_Thi nhân Việt Nam_ của Hoài Thanh và Hoài Chân (1914 – 2004) xuất bản năm 1942",
+     "_Thi nhân Việt Nam_ (Hoài Thanh và Hoài Chân, 1942) do Hoài Thanh cùng em trai là Hoài Chân (1914 – 2004) biên soạn"
+    ]
+   ],
+   "net": 8
+  },
+  "vi-nhan-sinh.md": {
+   "before": "479f5746524515c7e9d070d434c2e9c9ee62c40fbd519ceeeef261e47bcf298e",
+   "after": "b06fa052a631e6aad54452dfd44282b925527652ee861553cc2c7bef16d9f2db",
+   "log": [
+    [
+     "Bảo Ninh",
+     "1952",
+     "1952"
+    ]
+   ],
+   "net": -1
+  },
+  "xu-huong-van-hoc.md": {
+   "before": "733780a5a79538520c93f4c70fd87e1c8fda532910e7cf4e3a3bd0df52aa5288",
+   "after": "5db8940687c5cd9761998ed360a65b8d6f59e87827e24dad7ffb1ad07fe3559e",
+   "log": [
+    [
+     "Hoài Chân",
+     "Hoài Chân (1914? – 2004?)",
+     "Hoài Chân (1914 – 2004)"
+    ],
+    [
+     "Inrasara",
+     "1957",
+     "1957"
+    ],
+    [
+     "Nguyễn Thị Hoàng",
+     "1939",
+     "1939"
+    ],
+    [
+     "Túy Hồng",
+     "1938",
+     "1938? – 2020"
+    ],
+    [
+     "Thoạt kỳ thủy",
+     "_Thoạt kỳ thủy_ năm 2004",
+     "_Thoạt kỳ thủy_ (Nguyễn Bình Phương, 2004?)"
+    ],
+    [
+     "Thi nhân Việt Nam",
+     "Cuốn _Thi nhân Việt Nam_ (Hoài Thanh và Hoài Chân, 1942) của Hoài Thanh (1909 – 1982) và Hoài Chân (1914 – 2004) xuất bản năm 1942, khi",
+     "Hoài Thanh (1909 – 1982) và em trai là Hoài Chân (1914 – 2004) biên soạn _Thi nhân Việt Nam_ (Hoài Thanh và Hoài Chân, 1942) khi"
+    ],
+    [
+     "Tây Tiến",
+     "_Tây Tiến_ năm 1948",
+     "_Tây Tiến_ (Quang Dũng, 1948)"
+    ],
+    [
+     "Tố Tâm",
+     "_Tố Tâm_ (1925) của Hoàng Ngọc Phách (1896",
+     "_Tố Tâm_ (Hoàng Ngọc Phách, 1925) của Hoàng Ngọc Phách (1896"
+    ],
+    [
+     "Rừng xà nu",
+     "_Rừng xà nu_ (1965) của Nguyễn Trung Thành (1932",
+     "_Rừng xà nu_ (Nguyễn Trung Thành, 1965) của Nguyễn Trung Thành (1932"
+    ]
+   ],
+   "net": 6
+  },
+  "tiep-nhan-van-hoc.md": {
+   "before": "da1047209e45752596b75f6598e8cab8ad44d78a46423f09caacf47b47ba4cb9",
+   "after": "543043b519962feeb7977a22e8e855eb7efbb1884add9bc4fd97060c69eec023",
+   "log": [
+    [
+     "Hoài Chân",
+     "Hoài Chân (1914? – 2004?)",
+     "Hoài Chân (1914 – 2004)"
+    ],
+    [
+     "Vợ nhặt",
+     "Đây là lúc bạn không còn đọc một cách tự phát mà bắt đầu áp dụng phương pháp luận có hệ thống. Ví dụ, khi phân tích _Vợ nhặt_ của Kim Lân (1920 – 2007), ở tầng cảm thụ bạn có thể cảm thấy thương cảm cho Tị và cô vợ nhặt, nhưng ở tầng lý giải, bạn sẽ hiểu rằng Kim Lân đã sử dụng nghệ thuật trắc ngang – không miêu tả trực tiếp mà gợi tả qua chi tiết – để phơi bày thảm cảnh nạn đói 1945 một cách sâu sắc hơn bất kỳ lời tường thuật dài dòng nào.",
+     "Ở tầng cảm thụ, khi đọc _Vợ nhặt_ (Kim Lân, 1962), bạn có thể thấy thương Tràng và người vợ nhặt. Sang tầng lý giải, hãy thử đọc lại cảnh bà cụ Tứ bưng nồi cháo cám lên. Vì sao Kim Lân (1920 – 2007) để người mẹ gọi món ăn ấy là chè khoán? Từ cách bà cố làm cho các con vui trong bữa cơm đầu tiên có nàng dâu mới, người đọc nhận ra cả cái đói năm 1945 lẫn nỗi lo của người mẹ."
+    ]
+   ],
+   "net": -14
+  },
+  "dien-tu-van-hoc-1995.md": {
+   "before": "6f60504c9c9a4758caea3cda9b46e48ad6f0ec0c4645e44789dee5c5d29c11ef",
+   "after": "34e0d8910373c85889abde5787f57136ddfb191e8596e5273a0fef9b3a70075e",
+   "log": [
+    [
+     "Beowulf",
+     "bản dịch kiệt tác sử thi _Beowulf_ năm 2000",
+     "bản dịch sử thi _Beowulf_ (Seamus Heaney dịch, 1999) có ấn bản bìa mềm năm 2000"
+    ]
+   ],
+   "net": 7
+  },
+  "dien-tu-van-hoc-1999.md": {
+   "before": "68a23714e05841007df83d5013323db4ebc88999c5d709a3f24dfeb15dbb0db8",
+   "after": "9aed73605dabf90dfcbb80ee7c60fe32c18cba435c3f4910f8498e79e15b9736",
+   "log": [
+    [
+     "Gösta Berling",
+     "_Gösta Berling_ (1891) của Selma Lagerlöf (1858",
+     "_Gösta Berling_ (Selma Lagerlöf, 1891) của Selma Lagerlöf (1858"
+    ]
+   ],
+   "net": 2
+  },
+  "huong-dan-tan-van.md": {
+   "before": "20c8f4e28edb4285b616a237415ca434346261045abb42e11734241e09effa18",
+   "after": "b50a8ae24725ff82c7790e4c33a6c6e6fa44631f30037a4391a15a2893b353d5",
+   "log": [
+    [
+     "Peter Elbow",
+     "1935",
+     "1935 – 2025"
+    ]
+   ],
+   "net": 0
+  },
+  "ngon-ngu-nghe-thuat.md": {
+   "before": "54bd54e6d3fc17d813608520572b874ea03139b0cc82013f25ce0ae4d9c0b905",
+   "after": "8a6b5c906f8fde5b7ec2e17dcb410f756c8cace2c4dc4cabdd2f2b337b0052d4",
+   "log": [
+    [
+     "Vợ nhặt",
+     "Lấy ví dụ điển hình trong truyện ngắn _Vợ nhặt_ của Kim Lân (1920 – 2007), hình ảnh",
+     "Hãy đọc nhan đề truyện ngắn _Vợ nhặt_ (Kim Lân, 1962). Chỉ với hai tiếng, Kim Lân (1920 – 2007) đã khiến người đọc phải dừng lại ở chữ _nhặt._ Hình ảnh"
+    ]
+   ],
+   "net": 14
+  },
+  "giao-thuc-hkdf.md": {
+   "before": "bb40f7859121444f56fdfb216f7309e0ce346f2ecf4bec5ad18a11c74969e87b",
+   "after": "b8a504de97e8f3644b782b203a3dcb5f58e5eaef4793158e5b48a7761f313267",
+   "log": [
+    [
+     "Mihir Bellare",
+     "1962",
+     "1962?"
+    ],
+    [
+     "Ran Canetti",
+     "1963",
+     "1962?"
+    ]
+   ],
+   "net": -2
+  },
+  "giao-thuc-pqxdh.md": {
+   "before": "fa571b59b0a09708e6578171329262ab5a717bd4ed3511b29a7a3066d8a62687",
+   "after": "4350743ca1e684c293946dca5ba0126336a6764d363b5418cd9f2adba3a5ba37",
+   "log": [
+    [
+     "Lov Grover",
+     "1961",
+     "1961"
+    ]
+   ],
+   "net": -1
+  },
+  "thuat-toan-aead.md": {
+   "before": "fb3c1ee1116d665bf94b9f8ef0097fc9694fa253644deb570cc644bb7a0bb636",
+   "after": "d842309affc19b996193bdc4fd866ad37e48ab9745602ef33d66129dd7b6f161",
+   "log": [
+    [
+     "Serge Vaudenay",
+     "1968",
+     "1968"
+    ],
+    [
+     "Phillip Rogaway",
+     "1963",
+     "1963?"
+    ],
+    [
+     "Mihir Bellare",
+     "",
+     "1962?"
+    ]
+   ],
+   "net": -1
+  },
+  "khoang-cach-big-bang.md": {
+   "before": "ac8f89ddbcf4c290e93e850cd29b95ac0708d8325b4b01dc155ad8fa817ea820",
+   "after": "aa0ee985f813cce45cebd42623d3d1918503e4d7f689116cea34e5288bdd1b80",
+   "log": [
+    [
+     "Robert Wilson",
+     "1936",
+     "1936"
+    ]
+   ],
+   "net": -1
+  },
+  "nhiet-do-vu-tru.md": {
+   "before": "e8321d8bdf5749f1e132f7ab9a3c89967fc14e13ccd20fc7c2d2c621de9ec1b8",
+   "after": "e4e84a9837571d72e7ae61e619b9f831fbd214301ea6813fdb7bd1cfeea90405",
+   "log": [
+    [
+     "Robert Wilson",
+     "Robert Wilson",
+     "Robert Wilson (1936)"
+    ]
+   ],
+   "net": 1
+  },
+  "tam-guong-phan-chieu.md": {
+   "before": "1ec2f58b100b5478510bb99d77be84004ca267e5a2da66355489939359950625",
+   "after": "c2a97c681106540e2d9f390f3c3212930c69c2c5877c67bef63a57e5659fc34e",
+   "log": [
+    [
+     "Bill Clinton",
+     "1946",
+     "1946"
+    ]
+   ],
+   "net": -1
+  },
+  "thuyet-tuong-doi-rong.md": {
+   "before": "282c140d3cc64a3ef148833f59fc80cd2395db62d23ec44a7af0006b46f5ae41",
+   "after": "02ff66b106081edb99903db7f2e6b560486ac690fcc73b0a0eb31ffc4eacf5e2",
+   "log": [
+    [
+     "Robert Wilson",
+     "Robert Wilson",
+     "Robert Wilson (1936)"
+    ]
+   ],
+   "net": 1
+  },
+  "can-phong-trung-hoa.md": {
+   "before": "6da19836f8f6c969a6760cc0bfebf761ceff550ee09f8ea4c57ea476cfef2100",
+   "after": "643a5a370c7c5ab092805534a20d46faccb5b9e229f4b15b4ba96363c9f54dac",
+   "log": [
+    [
+     "Ned Block",
+     "1942",
+     "1942"
+    ],
+    [
+     "Stevan Harnad",
+     "1945",
+     "1945"
+    ],
+    [
+     "Lawrence Barsalou",
+     "1951",
+     "1951"
+    ],
+    [
+     "Neil Cohn",
+     "1980",
+     "1980"
+    ],
+    [
+     "Anil Seth",
+     "1972",
+     "1972"
+    ],
+    [
+     "Tomas Mikolov",
+     "1982",
+     "1982"
+    ],
+    [
+     "Emily Bender",
+     "1973",
+     "1973"
+    ],
+    [
+     "Antonio Damasio",
+     "1944",
+     "1944 – 2026"
+    ],
+    [
+     "Tomáš Mikolov",
+     "Tomas Mikolov (1982)",
+     "Tomáš Mikolov (1982)"
+    ],
+    [
+     "Emily Bender",
+     "Emily Bender (1973) và Alexander Koller năm 2020 lập luận",
+     "Emily Bender (1973) và Alexander Koller lập luận trong bài báo năm 2020"
+    ]
+   ],
+   "net": -4
+  },
+  "phep-tinh-nhan-tao.md": {
+   "before": "d7259351d82e5f255018356de275b0216e6a690a02c220ac4bed4c1aa6728501",
+   "after": "b33888646a098db07feb1944d19154b6ff9946dc191020d699717051ffc5373e",
+   "log": [
+    [
+     "Andy Clark",
+     "1957",
+     "1957"
+    ],
+    [
+     "Anil Seth",
+     "1972",
+     "1972"
+    ],
+    [
+     "Antonio Damasio",
+     "1944",
+     "1944 – 2026"
+    ]
+   ],
+   "net": -2
+  },
+  "chan-troi-ca-nhan.md": {
+   "before": "51ae5676a303ba0987617f22f922eb1cdc652bc440a4ec41d5227c903157ae51",
+   "after": "e157996ae5fa20d5a681de8ca4393145946e777bce7212b14de792d5646229eb",
+   "log": [
+    [
+     "Jürgen Habermas",
+     "Jürgen Habermas – 1929 –",
+     "Jürgen Habermas (1929 – 2026)"
+    ],
+    [
+     "Chiến tranh và hòa bình",
+     "_Chiến tranh và hòa bình_ (1869) – _Voyna i mir_ – của Lev Tolstoy (1828",
+     "_Chiến tranh và hòa bình_ (Lev Tolstoy, 1869) – _Voyna i mir_ – của Lev Tolstoy (1828"
+    ]
+   ],
+   "net": 3
+  },
+  "kiet-tac-nhat-ban.md": {
+   "before": "8a9b7b5c9b4f870e1b98683820d56ed9d8de5e52e5d52790361de39916e5c155",
+   "after": "7ab55c96a46c2bc23fd894a7b7a9071058a8381217d47ded5c4c33a67eab6684",
+   "log": [
+    [
+     "Lá ẩn trong bóng cây",
+     "_Lá ẩn trong bóng cây_ (1716) – _Hagakure_ – của Yamamoto Tsunetomo (1659",
+     "_Lá ẩn trong bóng cây_ (Yamamoto Tsunetomo, 1716) – _Hagakure_ – của Yamamoto Tsunetomo (1659"
+    ]
+   ],
+   "net": 2
+  },
+  "nguy-bien-y-thuc.md": {
+   "before": "faf5c4b7f488113d72c963f7038e1f5d50b9270b2cba8d6a417b4733e030398d",
+   "after": "e05a62c8a6fc2b0a6d62732bec2e4d0ad98ccfe54d00a0da21cd9cfbd31ab94f",
+   "log": [
+    [
+     "Antonio Damasio",
+     "Antonio Damasio (1944)",
+     "Antonio Damasio (1944 – 2026)"
+    ],
+    [
+     "Eleanor Rosch",
+     "1938",
+     "1938"
+    ],
+    [
+     "Jeff Greenberg",
+     "",
+     "1954?"
+    ],
+    [
+     "Sheldon Solomon",
+     "",
+     "1954?"
+    ],
+    [
+     "Tom Pyszczynski",
+     "",
+     "1954"
+    ]
+   ],
+   "net": 4
+  },
+  "tam-de-munchhausen.md": {
+   "before": "a85feec68aba61161493139c619a126c29c87f21a12f1556850ff269fbf54ec2",
+   "after": "353cfb0b6834807c6115a856100e20de339827494c25978e6a12234fad0568a6",
+   "log": [
+    [
+     "Erik Conway",
+     "1965",
+     "1965"
+    ],
+    [
+     "Jeff Greenberg",
+     "1954",
+     "1954?"
+    ],
+    [
+     "Sheldon Solomon",
+     "1954",
+     "1954?"
+    ],
+    [
+     "Tom Pyszczynski",
+     "1954",
+     "1954"
+    ],
+    [
+     "Sheldon Solomon",
+     "Sheldon Solomon (1954?), và Tom",
+     "Sheldon Solomon (1954?) và Tom"
+    ]
+   ],
+   "net": 0
+  },
+  "utopianism-moi.md": {
+   "before": "021d390d27c402b24f01f0a83fda8893ad4f203d74071218a191cb1e894f294f",
+   "after": "c945419542a8e50930ca441619418149ef185cf2f714b1671bbcfa6dc5b4619f",
+   "log": [
+    [
+     "Russell Jacoby",
+     "1945",
+     "1945"
+    ],
+    [
+     "Dario Amodei",
+     "1983",
+     "1983"
+    ]
+   ],
+   "net": 0
+  },
+  "an-chay-an-lanh.md": {
+   "before": "9e32fe2ce628f50cfc2e248f29a32a15b777939c5e17979f8c7a7e80682bfea2",
+   "after": "18c05350bb9bbbce037257e0501545630ae32205e9f0c836d619632e190515b5",
+   "log": [
+    [
+     "Peter Singer",
+     "1946",
+     "1946"
+    ]
+   ],
+   "net": 0
+  },
+  "cuoc-song-sau-cai-chet.md": {
+   "before": "bb38779f4e2dcd4630a48dfa0ee75185cdf43b5bf844031a64034ef594cbd851",
+   "after": "b83e78223f65f79c5b51d99b2e6f6fdb6b72c2f5ec13d80ede8349210480bc68",
+   "log": [
+    [
+     "Bill Nye",
+     "1955",
+     "1955"
+    ],
+    [
+     "Michael Shermer",
+     "1954",
+     "1954"
+    ],
+    [
+     "Rob Bell",
+     "1970",
+     "1970"
+    ]
+   ],
+   "net": 0
+  },
+  "hoa-hop-ton-giao.md": {
+   "before": "0464a4dea2378cac96793f7d3519da6a5afd1c21c014926a67c77eb6082be4cd",
+   "after": "66c65a8417da4a4ccb4a3da62977ebca6803b69b0787ceacc1d3250b3f857d30",
+   "log": [
+    [
+     "Frans de Waal",
+     "1948",
+     "1948 – 2024"
+    ]
+   ],
+   "net": 1
+  },
+  "kiet-tac-the-ky-xxi.md": {
+   "before": "9ecfcf130dabea7aa7567edcbd60fc75b37cd8ce34a78d96c0527a1442de2532",
+   "after": "e3099957b71e4d31a8ae730743492bdb40edbe75c9150b43ccfa6afed06d2f2b",
+   "log": [
+    [
+     "Jiang Qing",
+     "1953",
+     "1953"
+    ]
+   ],
+   "net": 0
+  },
+  "thuc-hanh-an-chay.md": {
+   "before": "a60c8b03af723e156bbff24d5fd87a4d35fcedd3c5a8636f656a01cb7908987b",
+   "after": "0d23427556f5a34ae80d92745b0f28d10bf7092e2d66a88cc6f1fe943bc75e68",
+   "log": [
+    [
+     "Peter Singer",
+     "1946",
+     "1946"
+    ]
+   ],
+   "net": 0
+  },
+  "to-mo-xuat-chung.md": {
+   "before": "ce0fc6ba0d88c0168be41f10efb5bbcc30c801b86003c6ee6c222db40bf0bf07",
+   "after": "2c497b67aeec99608c29e61522f94078bba7d420529993081bac2f8d7dc36359",
+   "log": [
+    [
+     "Colin Camerer",
+     "1959",
+     "1959"
+    ],
+    [
+     "George Loewenstein",
+     "1955",
+     "1955"
+    ],
+    [
+     "Amy Edmondson",
+     "1959",
+     "1959?"
+    ]
+   ],
+   "net": 0
+  },
+  "trac-an-vua-du.md": {
+   "before": "4bdae3abef84592c280a2e026c1c91cb9f17830e80f5f2825314923aa7532659",
+   "after": "a196355aeb54ea9bebda6e6adeb3ddbd47a7cde9cd29c22e79f8becbce252633",
+   "log": [
+    [
+     "Bill Gates",
+     "1955",
+     "1955"
+    ],
+    [
+     "Barack Obama",
+     "1961",
+     "1961"
+    ],
+    [
+     "Benjamin Schmidt",
+     "1981",
+     "1981?"
+    ],
+    [
+     "Karl Voss",
+     "1960",
+     "1960?"
+    ]
+   ],
+   "net": -5
+  },
+  "trich-dan-phat-giao.md": {
+   "before": "7a70ac6848987d52a93c836d64f65a5b76c98a5850b3bb07a8663f969ab67cbd",
+   "after": "72ac3cf27fe1b47c9e7c73577504658497e45e056545d50594e81b2238727104",
+   "log": [
+    [
+     "Stephen Batchelor",
+     "",
+     "1953"
+    ],
+    [
+     "Mark Epstein",
+     "",
+     "1953"
+    ],
+    [
+     "Pankaj Mishra",
+     "1969",
+     "1969"
+    ],
+    [
+     "Robert Thurman",
+     "1941",
+     "1941 – 2026"
+    ]
+   ],
+   "net": 3
+  },
+  "giai-ma-nghich-ly.md": {
+   "before": "f1c796dd9df93f16e101afd20c02164200db08f07db579c55a0ef49b9baf7902",
+   "after": "3601e7a3ceba54e8dfae85f8abc7e7863e03448a5af865b57280d61551d34ecc",
+   "log": [
+    [
+     "Steven Benner",
+     "1954",
+     "1954"
+    ]
+   ],
+   "net": -3
+  },
+  "hoc-tap-hieu-qua.md": {
+   "before": "830e5d2e9020215b770c60daf6c5356ab6ca796eaf33d22476af3a91dce9c83d",
+   "after": "af61e85381af573fa50760f6bba282a1e9e74b03bf9b976e80167342f462b66e",
+   "log": [
+    [
+     "David Geary",
+     "1957",
+     "1957"
+    ],
+    [
+     "John Sweller",
+     "1946",
+     "1946"
+    ]
+   ],
+   "net": -2
+  },
+  "luan-hoi-co-that.md": {
+   "before": "045326e8bb98460c5a01e7edaa4ae4606ea31f8b5684bc496f6c84d242d947ea",
+   "after": "e930e6411e14962e517a9e4eee4ee613c172fdc39d4261ce2d73221e89aa0698",
+   "log": [
+    [
+     "Oded Rechavi",
+     "1981",
+     "1981"
+    ]
+   ],
+   "net": -1
+  },
+  "nghi-thuc-hang-ngay.md": {
+   "before": "18eb901dd24e64d0ca0e4a04b317d637ee53498b531673d50c3b6c4243b3ac75",
+   "after": "42e2473fbe84c87bdf118228f736fc88d2a745913fcab5a484dca99c81c78142",
+   "log": [
+    [
+     "Bradd Shore",
+     "1945",
+     "1945"
+    ]
+   ],
+   "net": -3
+  },
+  "thi-nghiem-tu-tuong.md": {
+   "before": "fd4cd7a8670be1c22ce9c4e3aed0d88eec979e994e2497736b57cee307a5852f",
+   "after": "dbd43b52ecf29a596453c8093477c949ff9655328264d0c5cff35ad89a78edf6",
+   "log": [
+    [
+     "Peter Singer",
+     "1946",
+     "1946"
+    ]
+   ],
+   "net": -2
+  },
+  "trich-dan-dau-kho.md": {
+   "before": "ec40c0d20e218032b5c9dc5363aaf538057889d08298e42a8c5ee4caf02a8b6a",
+   "after": "a8ec71ada5308a1ded4c05d949a713dc6eed894aed526d2d085028c5cbabf01b",
+   "log": [
+    [
+     "Stephen Batchelor",
+     "1953",
+     "1953"
+    ],
+    [
+     "Mark Epstein",
+     "1953",
+     "1953"
+    ],
+    [
+     "Pankaj Mishra",
+     "1969",
+     "1969"
+    ]
+   ],
+   "net": 0
+  },
+  "y-nghia-vu-tru.md": {
+   "before": "fbce11f56060e38deab16c20ce5ec853f8a3f3a20b429c1d7d441d28ac0b3f5c",
+   "after": "c95cd1a4e076bb0d178221be55337ef3f71de778480e27c94de2bed74f30bf73",
+   "log": [
+    [
+     "Robert Wilson",
+     "1936",
+     "1936"
+    ]
+   ],
+   "net": 0
+  },
+  "nghe-thuat-mo-ho.md": {
+   "before": "8ccce23883734639edda64de292d467f9c4ab083389e3b9c1d5d2b50ead93f4a",
+   "after": "baa53c915f48318822cf3b4febc5d5752500e7a6e3fdf4eb6277390853af0ef2",
+   "log": [
+    [
+     "Kiêu hãnh và định kiến",
+     "_Kiêu hãnh và định kiến_ (1813) – _Pride and Prejudice_ – của Jane Austen (1775",
+     "_Kiêu hãnh và định kiến_ (Jane Austen, 1813) – _Pride and Prejudice_ – của Jane Austen (1775"
+    ]
+   ],
+   "net": 2
+  },
+  "nha-hat-descartes.md": {
+   "before": "7a7c0825e4c2530f64f44df2e9023b54ebe34858d933491a907aa39a64301cab",
+   "after": "0b7e8cc7d68b69412156979050459258511d79233093b44135d800c16e938f44",
+   "log": [
+    [
+     "Irvin Yalom",
+     "1931",
+     "1931"
+    ],
+    [
+     "Jeff Greenberg",
+     "",
+     "1954?"
+    ],
+    [
+     "Sheldon Solomon",
+     "",
+     "1954?"
+    ],
+    [
+     "Tom Pyszczynski",
+     "",
+     "1954"
+    ]
+   ],
+   "net": 3
+  },
+  "danh-sap-lo-den.md": {
+   "before": "db00eeb4f1e005e9694d371b6ec116ba5b1bd59964b371ee3faa71aa6e9bbf18",
+   "after": "aa5d610469c048a7205be1bc27a0f2bf1efaaa67a2a217bbe1f06404ef4d8660",
+   "log": [
+    [
+     "Ernest Rutherford",
+     "Ernest Rutherford",
+     "Ernest Rutherford (1871 – 1937)"
+    ],
+    [
+     "Ernest Rutherford",
+     "Khám phá vĩ đại diễn ra vào năm 1909 này đã mang về cho Ernest Rutherford giải thưởng Nobel danh giá, nhưng bên cạnh ánh hào quang đó, bản thân ông lại cảm thấy khá bối rối trước những hệ quả [nghịch lý](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) mà phát hiện này mang lại.",
+     "Rutherford nhận Nobel Hóa học năm 1908 cho nghiên cứu về sự phân rã của các nguyên tố và tính chất hóa học của các chất phóng xạ. Thí nghiệm tán xạ năm 1909 là một mốc khác. Từ kết quả ấy, năm 1911 ông đề xuất mô hình nguyên tử có hạt nhân. Mô hình này đặt ra một [nghịch lý](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) cho vật lý cổ điển."
+    ]
+   ],
+   "net": 20
+  },
+  "ket-cuc-vat-ly-hat.md": {
+   "before": "d0a33361a1bb8ee231aff28108eec993c2d10b263b11c2bf55dfd50cfbf48506",
+   "after": "7b8b6e326a9f462e55512da528879b4ecacaa777f818098ab0f9b9555234750f",
+   "log": [
+    [
+     "Ernest Rutherford",
+     "Ernest Rutherford",
+     "Ernest Rutherford (1871 – 1937)"
+    ]
+   ],
+   "net": 2
+  },
+  "khoi-dau-vu-tru.md": {
+   "before": "92826c25aa7ba1d954f3e23c8ac254988d83b6ebec484f51a9f8825330ae268a",
+   "after": "510a79f60c58870ae7be3ec01d17cb10cc4c7dbadb560e0a690e26f9b4a78dd0",
+   "log": [
+    [
+     "Alan Guth",
+     "1947",
+     "1947"
+    ]
+   ],
+   "net": 0
+  },
+  "lien-lac-vu-tru.md": {
+   "before": "e4410b46f2536839d121245308a24debd1b201ef3ea5db8af82f1ad824a5883e",
+   "after": "1d5f17dea061b6dc47d09527e288588d9f7326bf6ad01203d6024db993cf6097",
+   "log": [
+    [
+     "Anthony Zee",
+     "1945",
+     "1945"
+    ],
+    [
+     "John Learned",
+     "1940",
+     "1940?"
+    ]
+   ],
+   "net": -1
+  }
+ },
+ "sources": {
+  "Hoài Chân": [
+   "https://vnexpress.net/ai-tung-doc-hang-van-tac-pham-tho-moi-4289681-p4.html",
+   "https://tapchisonghuong.com.vn/tap-chi/c175/n3372/Dam-minh-trong-tho.html"
+  ],
+  "Peter Elbow": [
+   "https://www.umass.edu/english/news/memoriam-peter-elbow",
+   "https://www.funerals.coop/obituaries/peter-elbow"
+  ],
+  "Jürgen Habermas": [
+   "https://www.britannica.com/biography/Jurgen-Habermas"
+  ],
+  "Antonio Damasio": [
+   "https://www.fchampalimaud.org/news/champalimaud-foundation-mourns-death-antonio-damasio-trustee-and-friend"
+  ],
+  "Robert Thurman": [
+   "https://en.wikipedia.org/wiki/Robert_Thurman"
+  ],
+  "Robert Wilson": [
+   "https://www.nobelprize.org/prizes/physics/1978/wilson/facts/"
+  ],
+  "Ernest Rutherford": [
+   "https://www.nobelprize.org/prizes/chemistry/1908/rutherford/facts/"
+  ],
+  "Thoạt kỳ thủy": [
+   "https://vi.wikipedia.org/wiki/Nguyễn_Bình_Phương"
+  ],
+  "Túy Hồng": [
+   "https://vi.wikipedia.org/wiki/Túy_Hồng"
+  ],
+  "Vợ nhặt": [
+   "https://vi.wikipedia.org/wiki/Vợ_nhặt"
+  ],
+  "Beowulf": [
+   "https://en.wikipedia.org/wiki/Beowulf:_A_New_Verse_Translation"
+  ]
+ },
+ "heading_report": "loi-dan-20270101-190654.json",
+ "scope": "456 vị trí phục hồi, 1 đã xử lý, 1 gộp. Nguồn ngoài theo mục có dữ kiện mới, các trường khác đối chiếu trong bài và danh mục. Chưa xác minh độc lập mọi tên khác, bản dịch hoặc dị bản. Dấu hỏi gắn với trường còn nghi vấn."
+}

@@ -1,0 +1,370 @@
+---
+pubDatetime: 2022-09-24T10:10:00Z
+title: Thơ trữ tình là gì? Đặc trưng và ví dụ
+description: Thơ trữ tình có đặc điểm gì? Tập xác định nhân vật trữ tình, phân biệt người nói với tác giả và theo dõi từng mạch cảm xúc qua Sóng, Tây Tiến và Việt Bắc.
+image: https://nhavan.org/anh/van/tho-tru-tinh-01.jpg
+tags:
+  - viet lach
+  - ngu van
+  - kien thuc ngu van
+  - tho tru tinh
+  - tho
+  - tho cap 3
+  - nhan vat tru tinh
+  - mach cam xuc
+  - kien thuc van hoc
+  - doc hieu tho
+  - ngon ngu tho
+  - nguyen dan nguyen
+author: nguyen dan nguyen
+---
+
+_Thơ trữ tình lấy cảm xúc và suy tư của người nói làm trung tâm. Để nhận ra tiếng nói ấy, hãy tìm lời xưng hô, đối tượng được hướng tới và những chỗ giọng thơ đổi khác._
+
+Nhân vật trữ tình là người bộc lộ cảm xúc trong bài thơ. Đó có thể là một người con đang nhớ mẹ, dù chữ _con_ không xuất hiện. Hãy dựa vào lời gọi, điểm nhìn và kỷ niệm được kể trước khi đồng nhất tiếng nói ấy với tác giả.
+
+Một bài thơ có thể ghi tên tác giả rất rõ mà không hề cho biết người nói là ai. Cũng có khi người kể mượn lời một người mẹ, một người lính hoặc một người đang đợi bạn trở về.
+
+Đọc _Việt Bắc_ của Tố Hữu, ta gặp ngay một lời hỏi về nỗi nhớ. Nếu chỉ ghi người nói là Tố Hữu, rất khó giải thích vì sao có lúc lời thơ như của người ở lại, có lúc lại như của người ra đi.
+
+Hãy thử viết tên người đang nói ở một bên trang giấy và tên người được gọi ở bên kia. Có bài chỉ một bên hiện rõ. Trong lời ru, ta có thể nhận ra đứa trẻ qua tiếng gọi mà phải dựa vào cách dỗ dành mới đoán được ai đang ru.
+
+## Thơ trữ tình là gì? Những đặc trưng cơ bản
+
+Để hiểu sâu sắc về thơ trữ tình, trước hết chúng ta cần nắm vững những khái niệm nền tảng và đặc trưng cơ bản nhất của loại hình nghệ thuật này.
+
+Thơ nói chung và thơ trữ tình nói riêng đều có những đặc điểm riêng biệt so với các thể loại văn học khác. Phần này sẽ giúp người học phân biệt rõ ràng giữa thơ với văn xuôi, giữa thơ trữ tình với các thể loại thơ khác như thơ tự sự hay thơ triết lý.
+
+Đồng thời, chúng ta cũng sẽ làm rõ chức năng biểu đạt đặc biệt của thơ trữ tình – điều làm nên sức hấp dẫn và giá trị lâu bền của nó trong kho tàng văn học nhân loại. Việc nắm vững những tri thức này là bước đệm quan trọng để tiếp cận và cảm thụ sâu sắc các tác phẩm thơ trữ tình kinh điển.
+
+### Thơ và tiếng nói trữ tình
+
+Thơ là một hình thức nghệ thuật ngôn từ đặc biệt, trong đó ngôn ngữ được tổ chức có tính nhịp điệu và âm thanh rõ rệt. Không giống như văn xuôi thông thường, thơ có cấu trúc chặt chẽ với sự sắp xếp có chủ đích của các yếu tố như vần, nhịp, tiết tấu và hình ảnh nghệ thuật.
+
+Đặc điểm nổi bật nhất của thơ là tính cô đọng – khả năng diễn tả nhiều ý nghĩa sâu xa bằng ít lời nhất, giàu hình ảnh – tạo nên những bức tranh sinh động trong tâm trí người đọc, và giàu nhạc tính – mang lại cảm giác êm tai, du dương khi ngâm nga.
+
+Thơ có khả năng diễn tả cảm xúc, suy nghĩ một cách tinh tế và trực tiếp, chạm đến tận đáy lòng người.
+
+Từ thời cổ đại đến hiện đại, thơ luôn là phương tiện để con người bộc lộ những tâm tư, tình cảm mà văn xuôi khó có thể truyền đạt được trọn vẹn. Trong văn học Việt Nam, từ những bài ca dao dân gian đến thơ Đường luật, từ thơ Nôm đến thơ mới, thơ luôn giữ vị trí đặc biệt quan trọng trong đời sống tinh thần của dân tộc.
+
+### Khái niệm về thơ trữ tình là gì
+
+Thơ trữ tình là loại hình thơ ca chủ yếu thể hiện tâm trạng, cảm xúc nội tâm của nhân vật trữ tình – người nói trong tác phẩm.
+
+Đây là thể loại văn học nghệ thuật tập trung vào việc bộc lộ thế giới quan, nhân sinh quan, những xúc cảm riêng tư nhất của con người trước hiện thực cuộc sống. Nội dung chủ yếu của thơ trữ tình là những xúc cảm, suy tư, ấn tượng về đời sống, về thiên nhiên, về con người và xã hội.
+
+Điều đặc biệt là thơ trữ tình không kể lại một câu chuyện hay sự kiện cụ thể như văn xuôi tự sự, mà tập trung vào những rung động của tâm hồn, những khoảnh khắc cảm xúc mãnh liệt hoặc tinh tế.
+
+Đặc trưng của kiến thức về thơ trữ tình nằm ở tính nhạc – âm thanh hài hòa tạo cảm giác êm dịu hoặc sôi động, tính hoạ – khả năng vẽ nên những hình ảnh sinh động, và tính tượng trưng – sử dụng hình ảnh cụ thể để ám chỉ những ý nghĩa trừu tượng sâu xa hơn.
+
+Chính những đặc trưng này giúp thơ trữ tình trở thành nghệ thuật đưa con người trở về với chính mình, giúp ta nhìn sâu vào nội tâm, hiểu rõ hơn về bản thân và thế giới xung quanh.
+
+### Chức năng biểu đạt đặc biệt của thơ trữ tình
+
+Thơ trữ tình có chức năng biểu đạt cảm xúc sâu sắc của con người một cách tinh tế và nghệ thuật nhất. Khác với các thể loại văn học khác, thơ trữ tình không nhằm kể chuyện hay miêu tả sự việc, mà tập trung vào việc truyền tải những trạng thái tâm lý, những dao động nội tâm phức tạp.
+
+Khi đọc một bài thơ trữ tình, người đọc không chỉ tiếp nhận thông tin mà còn được gợi liên tưởng và tưởng tượng phong phú.
+
+Một hình ảnh đơn giản như _hoa rơi,_ _nước chảy,_ _trăng thu_ có thể mở ra cả một thế giới cảm xúc về sự vô thường, về nỗi buồn xa cách, về vẻ đẹp thoáng qua của cuộc đời. Thơ trữ tình chạm tới tầng sâu tâm hồn bằng sự phối hợp tài tình giữa nhịp điệu, vần luật và tiết tấu âm thanh.
+
+Nhờ đó, những cảm xúc khó diễn tả bằng lời thường ngày – như nỗi cô đơn trước vũ trụ bao la, niềm hạnh phúc thoáng chốc khi gặp người thương, hay nỗi hoài niệm về quá khứ – đều được truyền đạt một cách chân thực và cảm động.
+
+Đó là sức mạnh độc đáo của tri thức ngữ văn về thơ trữ tình, giúp nghệ thuật này vượt qua biên giới ngôn ngữ và thời gian, luôn đồng hành cùng nhân loại.
+
+image: https://nhavan.org/anh/van/tho-tru-tinh-04.jpg
+
+## Nhân vật trữ tình, đề tài và chủ đề trong thơ
+
+Cách xác định nhân vật trữ tình trong một bài thơ không có đại từ _tôi_ là tìm xem ai đang quan sát và ai đang được gọi. Chẳng hạn, trong lời ru, đứa trẻ thường là người nghe. Tiếng nói bộc lộ nỗi lo, niềm mong đợi lại thuộc về người ru.
+
+Thơ trữ tình là một tổng thể nghệ thuật phức tạp được cấu thành từ nhiều yếu tố hình thức và nội dung khác nhau, phối hợp chặt chẽ với nhau. Mỗi yếu tố đều có vai trò riêng nhưng cùng hướng tới mục đích chung là truyền tải cảm xúc, tư tưởng của nhà thơ một cách sinh động và cảm động nhất.
+
+Từ thể thơ, nhan đề, đề tài cho đến nhân vật trữ tình, hình ảnh, biểu tượng, ngôn ngữ, vần nhịp, cấu tứ và tứ thơ – tất cả đều là những yếu tố của thơ trữ tình mà học sinh cần nắm vững để có thể phân tích tác phẩm một cách toàn diện.
+
+Đừng nhầm thể thơ với [xu hướng văn học](https://nhavan.vn/bai-viet/xu-huong-van-hoc). Đếm tiếng có thể giúp ta nhận ra thể thơ, nhưng để bàn về khuynh hướng sáng tác còn cần xem nhà thơ chọn viết về điều gì và nhìn đời sống ra sao.
+
+### Nhận biết thể thơ qua số tiếng và cách gieo vần
+
+Muốn nhận diện thể thơ, hãy đếm số tiếng trong từng dòng rồi xem các vần nối với nhau ở đâu. Trong _Truyện Kiều_ của Nguyễn Du, câu sáu tiếng luân phiên với câu tám tiếng. Tiếng cuối câu sáu thường bắt vần với tiếng thứ sáu của câu tám, còn tiếng cuối câu tám nối vần với tiếng cuối câu sáu tiếp theo.
+
+Một khổ song thất lục bát theo dạng quen thuộc gồm 2 dòng 7 tiếng, tiếp theo là một dòng 6 tiếng và một dòng 8 tiếng. Vì vậy, chỉ nhìn dòng đầu chưa đủ để xác định thể thơ.
+
+Trong _Sóng_ của Xuân Quỳnh (1942 – 1988), mỗi dòng thường có 5 tiếng. _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử lại có 7 tiếng mỗi dòng. Đếm tiếng giúp ta nhận ra khuôn dòng, còn cách đọc từng dòng cần dựa vào mạch câu và cảm xúc.
+
+Ở thơ tự do, số tiếng trong dòng và số dòng trong khổ có thể thay đổi. Hãy tìm thêm những từ mở đầu được lặp lại, những câu song song hoặc khoảng dừng để nhận ra cách tổ chức nhịp.
+
+image: https://nhavan.org/anh/van/tho-tru-tinh-01.jpg
+
+Tác dụng của thể thơ không chỉ là tạo nhịp điệu, nhạc tính mà còn giúp hình thức phù hợp với nội dung, làm nổi bật ý nghĩa mà nhà thơ muốn truyền tải.
+
+### Nhan đề và vai trò định hướng tư tưởng
+
+Nhan đề của một tác phẩm thơ trữ tình có vai trò quan trọng trong việc gợi mở chủ đề và vấn đề trung tâm mà nhà thơ muốn chia sẻ. Một nhan đề được đặt tên khéo léo không chỉ thu hút sự chú ý của người đọc mà còn định hướng cảm xúc và trường liên tưởng ngay từ những dòng đầu tiên.
+
+Ví dụ, nhan đề _Sóng_ của Xuân Quỳnh, gợi ngay hình ảnh về biển cả, về những con sóng không ngừng vỗ về bờ – biểu tượng cho tình yêu mãnh liệt, trung thành và vĩnh cửu.
+
+Nhan đề _Mùa xuân nho nhỏ_ của Thanh Hải nối mùa xuân của đất trời với mong muốn được góp một phần công sức khiêm nhường vào đời sống chung.
+
+Nhiều nhan đề mang tính biểu tượng cao, sử dụng các hình ảnh tự nhiên như trăng, sao, sóng, mùa xuân, thu vàng để ẩn dụ cho những cảm xúc, tình trạng nội tâm của con người. Việc phân tích nhan đề là bước đầu tiên quan trọng trong quá trình cảm thụ thơ, giúp người đọc nắm bắt được mạch cảm xúc chủ đạo và hiểu sâu hơn về ý đồ nghệ thuật của tác giả.
+
+Trong các bài thi Trung học phổ thông quốc gia, kỹ năng làm rõ mối quan hệ giữa nhan đề với nội dung, hình thức bài thơ là yêu cầu quan trọng mà học sinh cần rèn luyện.
+
+### Đề tài, chủ đề và cảm hứng chủ đạo
+
+Đề tài trong thơ trữ tình là mảng đời sống được nhà thơ lựa chọn để phản ánh trong tác phẩm, có thể là tình yêu nam nữ, tình yêu quê hương đất nước, vẻ đẹp thiên nhiên, nỗi niềm con người trong xã hội, hay những triết lý nhân sinh sâu sắc. Mỗi đề tài mở ra một không gian cảm xúc riêng biệt và đòi hỏi cách thức biểu đạt phù hợp.
+
+Đề tài cho biết tác phẩm viết về điều gì. Chủ đề cho biết cách tác phẩm đặt ra vấn đề ấy. Với _Việt Bắc_ của Tố Hữu, từ cuộc chia tay giữa người đi và người ở, có thể nhận ra nỗi băn khoăn về việc giữ gìn nghĩa tình khi hoàn cảnh sống đổi thay.
+
+Cảm hứng chủ đạo là dòng cảm xúc xuyên suốt tác phẩm, có thể là bi phẫn, lãng mạn, thương nhớ, hào hùng, hay trầm tư triết lý. Cảm hứng này tạo nên màu sắc tình cảm đặc trưng cho từng bài thơ, giúp người đọc cảm nhận được tâm trạng của nhà thơ.
+
+Việc phân biệt rõ ba khái niệm đề tài, chủ đề và cảm hứng là một trong những tri thức nền tảng về thơ trữ tình mà học sinh cần nắm chắc để phân tích tác phẩm một cách toàn diện và sâu sắc.
+
+### Nhân vật trữ tình và tiếng nói nội tâm
+
+Nhân vật trữ tình là chủ thể phát ngôn trong bài thơ, người trực tiếp bộc lộ tâm tư, tình cảm. Đây có thể là giọng nói ngôi thứ nhất với những xưng hô như _tôi,_ _ta,_ _em,_ _anh,_ hoặc đôi khi được ẩn giấu sau những hình ảnh, biểu tượng.
+
+Điểm đặc biệt của nhân vật trữ tình là không có chân dung cụ thể, rõ nét như nhân vật trong tiểu thuyết hay truyện ngắn, mà chỉ thể hiện qua tâm trạng và tiếng nói nội tâm.
+
+Chúng ta không biết nhân vật trữ tình có dung mào ra sao, ở đâu, làm nghề gì, nhưng chúng ta cảm nhận được rõ ràng nỗi đau, niềm vui, sự hoài niệm hay khát vọng của họ.
+
+Ở đầu _Tây Tiến_ của Quang Dũng, lời gọi hướng tới một đoàn quân đã xa. Người nói đứng ở hiện tại mà nhìn về những chặng đường từng đi qua. Đặt tiếng gọi ấy trước những cảnh núi rừng, ta hiểu vì sao cảnh vật hiện lên qua nỗi nhớ.
+
+Giọng điệu và cảm xúc của nhân vật trữ tình được thể hiện qua cách sử dụng từ ngữ, hình ảnh, nhịp điệu – đây chính là những yếu tố của thơ trữ tình giúp người đọc kết nối với tâm hồn của nhà thơ, cảm nhận được những rung động tinh tế nhất của tình yêu thương, của nỗi niềm con người.
+
+### Hình ảnh thơ và sức gợi nghệ thuật
+
+[Hình ảnh thơ](https://nhavan.vn/bai-viet/hinh-anh-tho) là hình tượng nghệ thuật được xây dựng bằng ngôn từ, mang tính gợi cảm và giàu sức liên tưởng, gắn chặt với cảm xúc của chủ thể trữ tình. Khác với hình ảnh thông thường trong đời sống, hình ảnh thơ không chỉ mô tả hiện tượng khách quan mà còn chứa đựng cảm xúc, tâm trạng của người sáng tạo.
+
+Mỗi hình ảnh trong thơ đều có khả năng khơi gợi nhiều liên tưởng khác nhau tùy theo trải nghiệm và cảm thụ của từng người đọc. Ví dụ, hình ảnh _trăng_ trong thơ Việt Nam có thể gợi lên nỗi nhớ nhà của người xa xứ, có thể tượng trưng cho sự vĩnh hằng, cho tình yêu trong sáng, hoặc cho vẻ đẹp buồn của sự cô đơn.
+
+Trong _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử, nắng trên hàng cau, khu vườn xanh và lá trúc hiện lên ở khổ đầu. Sang khổ hai, gió và mây đi hai ngả. Sự chuyển cảnh khiến cảm giác gần gũi ban đầu dần nhường chỗ cho nỗi cách xa.
+
+Việc xây dựng và sử dụng hình ảnh thơ khéo léo là dấu hiệu của tài năng nghệ thuật, giúp tác phẩm vượt qua thời gian để trở thành kinh điển.
+
+### Cách đọc biểu tượng trong thơ trữ tình
+
+Biểu tượng trong thơ trữ tình là hình ảnh vượt khỏi nghĩa tả thực, mang nhiều tầng nghĩa và có tính khái quát cao. Đây là một trong những đặc điểm thơ trữ tình hiện đại quan trọng, giúp bài thơ trở nên sâu sắc và đa nghĩa hơn. Một biểu tượng có thể được hiểu theo nhiều cách khác nhau tùy thuộc vào bối cảnh, vào cảm xúc mà nhà thơ gửi gắm.
+
+Ví dụ, hình ảnh _sóng_ trong thơ Xuân Quỳnh là biểu tượng cho tình yêu mãnh liệt, kiên định, không ngừng nghỉ. Hình ảnh _trăng_ có thể tượng trưng cho sự vĩnh hằng, cho vẻ đẹp xa vời, hoặc cho nỗi cô đơn trong đêm tối. Hình ảnh _con đường_ thường là biểu tượng cho cuộc đời, cho những lựa chọn, cho hành trình tìm kiếm ý nghĩa.
+
+Trong _Ánh trăng_ của Nguyễn Duy, vầng trăng từng thân thuộc, rồi trở nên xa lạ giữa đời sống thành phố. Hãy theo dõi sự thay đổi trong cách con người nhìn trăng. Chính sự thay đổi ấy cho ta căn cứ để nói đến kí ức và lòng biết ơn.
+
+Biểu tượng không chỉ làm phong phú thêm nội dung mà còn tạo nên vẻ đẹp huyền ảo, đa chiều cho tác phẩm thơ.
+
+### Ngôn ngữ thơ và tính cá thể hóa
+
+Ngôn ngữ thơ có những đặc điểm riêng biệt so với ngôn ngữ đời thường và ngôn ngữ văn xuôi: Hàm súc, giàu nhạc tính, giàu hình ảnh và thường có tính cá thể hóa cao. Hàm súc có nghĩa là dùng ít lời nhưng truyền đạt nhiều ý nghĩa, mỗi từ ngữ đều được chọn lọc kỹ lưỡng để vừa phù hợp về mặt âm thanh, vừa chính xác về nghĩa.
+
+Tính nhạc của ngôn ngữ thơ thể hiện qua sự sắp xếp hài hòa các âm tiết, vần điệu, tạo nên giai điệu du dương hoặc mạnh mẽ tùy theo cảm hứng. Tính hình ảnh thể hiện ở khả năng gợi ra những bức tranh sinh động trong tâm trí người đọc chỉ qua vài từ ngữ.
+
+Đặc biệt, tính cá thể hóa là điểm đặc trưng nhất của ngôn ngữ thơ – mỗi nhà thơ có một giọng văn riêng, một cách sử dụng từ ngữ độc đáo, bất ngờ và khác biệt. Chẳng hạn, Hàn Mặc Tử thường dùng những từ ngữ lạ lùng, màu sắc kỳ ảo như _tím hoa sim,_ _đỏ quạch quẹ,_ _vàng rơm rạ._ Nguyễn Du sử dụng ngôn ngữ hàm súc, tinh tế, giàu triết lý.
+
+Tố Hữu có [giọng thơ](https://nhavan.vn/bai-viet/giong-dieu-tho) hào hùng, trong sáng. Ngôn ngữ thơ không ngừng đổi mới, sáng tạo, tạo nên sự phong phú và đa dạng của nền thơ ca dân tộc.
+
+### Vần, nhịp và nhạc điệu
+
+Vần, nhịp và nhạc điệu là ba yếu tố hình thức quan trọng tạo nên nhạc tính đặc trưng của thơ trữ tình. Vần là sự lặp lại có quy luật của các âm tiết cuối câu hoặc cuối vế, tạo nên âm hưởng du dương, liên kết các câu thơ thành một tổng thể hài hòa.
+
+Trong thơ lục bát, vần thường rơi vào tiếng thứ sáu của câu sáu chữ và tiếng thứ sáu, tiếng thứ tám của câu tám chữ, tạo nên vần điệu đặc trưng.
+
+Nhịp là những chỗ ngắt, chỗ nghỉ trong câu thơ, giúp biểu đạt cảm xúc nhanh hay chậm, dồn dập hay lắng đọng. Nhịp thơ không chỉ phụ thuộc vào cấu trúc câu mà còn vào cách đọc, cách ngắt hơi của người ngâm nga. Một bài thơ có thể đọc với nhịp nhanh để thể hiện sự sôi nổi, hào hứng, hoặc đọc chậm rãi để truyền tải sự trầm tư, buồn bã.
+
+Nhạc điệu là sự phối hợp tổng hòa giữa vần, nhịp, thanh điệu và từ ngữ, tạo nên giai điệu âm nhạc đặc trưng cho từng bài thơ. Nhạc điệu có thể êm dịu như ru ngủ, có thể vang dội như khúc hành khúc, có thể buồn man mác, có thể rộn ràng vui tươi.
+
+Chính nhờ sự kết hợp tinh tế giữa ba yếu tố này mà thơ trữ tình có sức hấp dẫn mạnh mẽ, làm người đọc không chỉ hiểu bằng lý trí mà còn cảm nhận bằng cả trái tim.
+
+### Cấu tứ và nghệ thuật bố cục
+
+Cấu tứ là cách tổ chức toàn bộ hình ảnh, cảm xúc và ý thơ thành một chủ thể thống nhất, chặt chẽ. Một bài thơ được cấu tứ tốt sẽ có sự liên kết chặt chẽ giữa các đoạn, các ý, tạo nên dòng chảy cảm xúc tự nhiên và logic.
+
+Có nhiều kiểu cấu tứ khác nhau tùy theo ý đồ nghệ thuật của nhà thơ. Cấu tứ theo mạch cảm xúc là cách sắp xếp các đoạn thơ theo sự biến đổi của tâm trạng, từ buồn đến vui, từ thất vọng đến hy vọng, từ nhớ nhung đến quyết tâm.
+
+Trong đoạn trích _Đất Nước_ thuộc trường ca _Mặt đường khát vọng_ của Nguyễn Khoa Điềm, mạch liên tưởng đi từ chuyện ăn trầu, bới tóc, làm ra hạt gạo đến những câu chuyện về núi sông. Cách tổ chức ấy đưa trải nghiệm hằng ngày của mỗi gia đình vào suy ngẫm rộng hơn về nhân dân.
+
+Cấu tứ theo thời gian và không gian là cách sắp xếp theo trình tự thời gian – từ quá khứ đến hiện tại, từ sáng đến tối – hoặc theo không gian – từ gần đến xa, từ trong ra ngoài.
+
+Cấu tứ theo bố cục Đường luật truyền thống gồm khởi, thừa, chuyển, hợp, trong đó phần khởi mở đầu vấn đề, phần thừa tiếp tục phát triển, phần chuyển đột biến làm thay đổi cảm xúc, phần hợp kết thúc một cách ấn tượng.
+
+Hiểu rõ về cấu tứ giúp người đọc nắm bắt được mạch văn, thấy được sự tinh tế trong nghệ thuật sắp đặt của nhà thơ.
+
+### Tứ thơ tổ chức cảm xúc trong bài thơ ra sao?
+
+Nếu bài thơ bắt đầu từ tiếng chuông rồi lần lượt gợi sân trường, bạn cũ và ngày chia tay, tứ thơ có thể nảy sinh từ khả năng đánh thức ký ức của âm thanh. Còn cách tác giả đưa người đọc đi từ hiện tại về quá khứ thuộc về [cấu tứ](https://nhavan.vn/bai-viet/cau-tu).
+
+Đề tài cho biết bài thơ viết về điều gì. Tứ thơ là cách người viết hình dung và tổ chức một phát hiện riêng về điều ấy. Hai người cùng viết về nỗi nhớ có thể chọn hai cái tứ khác nhau, một bên từ cuộc gặp lại, một bên từ một vật đã mất.
+
+Bài _Ánh trăng_ của Nguyễn Duy được viết năm 1978. Tứ thơ nảy ra từ một cuộc gặp bất ngờ. Khi điện tắt, người sống giữa thành phố mở cửa sổ và bắt gặp vầng trăng từng gắn bó với mình ở đồng quê và trong chiến tranh. Vầng trăng vẫn như xưa, còn người nhìn trăng nhận ra mình đã đổi khác.
+
+Tứ thơ là xương sống của bài thơ, giúp tác phẩm không bị phai mờ theo thời gian mà ngày càng tỏa sáng khi được đọc đi đọc lại.
+
+Khi [phân tích một bài thơ](https://nhavan.vn/bai-viet/phan-tich-tho), việc tìm ra và làm rõ tứ thơ là bước quan trọng giúp người đọc thấu hiểu chiều sâu nghệ thuật, đồng thời đánh giá được giá trị của tác phẩm.
+
+Đây cũng là tiêu chí quan trọng để đánh giá năng lực sáng tạo của một nhà thơ – nhà thơ càng có tứ thơ độc đáo, bất ngờ, càng để lại dấu ấn sâu đậm trong lòng người đọc.
+
+## Biện pháp tu từ trong thơ trữ tình
+
+Biện pháp tu từ là những kỹ thuật nghệ thuật mà nhà thơ sử dụng để làm tăng sức biểu cảm, sức gợi và vẻ đẹp của ngôn ngữ thơ.
+
+Khác với ngôn ngữ thông thường, ngôn ngữ thơ được trau chuốt kỹ lưỡng qua nhiều lớp tu từ khác nhau, từ ngữ âm, từ vựng đến cú pháp. Mỗi loại biện pháp tu từ có công dụng riêng, giúp nhà thơ thể hiện cảm xúc theo cách độc đáo và ấn tượng nhất.
+
+Việc nhận diện và phân tích các biện pháp tu từ không chỉ giúp người đọc hiểu rõ hơn về nghệ thuật của nhà thơ mà còn nâng cao khả năng cảm thụ văn học, đồng thời rèn luyện [kỹ năng viết lách](https://nhavan.vn/bai-viet/cai-thien-viet-lach) sáng tạo.
+
+Phần này sẽ hệ thống hóa các biện pháp tu từ phổ biến trong thơ trữ tình, từ đó giúp học sinh vận dụng vào việc phân tích tác phẩm một cách khoa học và thuyết phục.
+
+### Tu từ ngữ âm và tạo nhạc tính
+
+Tu từ ngữ âm là những biện pháp sử dụng âm thanh ngôn ngữ để tạo hiệu quả nghệ thuật, góp phần làm tăng tính nhạc và sức gợi cảm cho bài thơ. Điệp âm là sự lặp lại có chủ đích của một âm hoặc một nhóm âm trong câu thơ, tạo nên sự liên tục, du dương. Ví dụ trong câu _lá vàng rơi đầy sân_ có sự lặp lại âm _a,_ tạo cảm giác buồn man mác.
+
+image: https://nhavan.org/anh/van/tho-tru-tinh-02.jpg
+
+Điệp vần là sự lặp lại các vần giống nhau hoặc gần giống nhau, làm cho câu thơ có tính liên kết chặt chẽ hơn. Điệp thanh là việc sử dụng nhiều từ có thanh điệu giống nhau – thanh bằng, thanh huyền, thanh sắc, thanh nặng – để tạo hiệu ứng riêng.
+
+Thanh bằng, huyền thường tạo cảm giác êm dịu, trầm lắng, trong khi thanh sắc, nặng tạo cảm giác mạnh mẽ, gay gắt.
+
+Hài thanh là sự kết hợp hài hòa giữa các thanh điệu khác nhau trong cùng một câu hoặc một đoạn thơ để tạo nên nhịp điệu cân đối. Tác dụng của các biện pháp tu từ ngữ âm là tạo nhạc tính cho thơ, làm nổi bật cảm xúc, khiến câu thơ trở nên mềm mại hoặc vang dội tùy theo ý đồ của nhà thơ.
+
+Nhờ có tu từ ngữ âm, thơ không chỉ là nghệ thuật ngôn từ mà còn gần gũi với nghệ thuật âm nhạc, tạo nên sức hấp dẫn đặc biệt đối với người nghe và người đọc.
+
+### Tu từ từ vựng và xây dựng hình ảnh
+
+Tu từ từ vựng bao gồm các biện pháp sử dụng từ ngữ một cách sáng tạo để khắc họa hình ảnh, tăng sức gợi và làm phong phú ý nghĩa của bài thơ. So sánh là biện pháp đặt hai sự vật, hiện tượng có điểm tương đồng cạnh nhau theo công thức _A như B,_ giúp làm rõ đặc điểm của sự vật được nói tới.
+
+Ví dụ _má em hồng hào như đào xuân_ giúp người đọc hình dung rõ vẻ đẹp tươi trẻ của người con gái.
+
+Ẩn dụ là cách nói dựa trên sự tương đồng giữa hai sự vật, trong đó sự vật này được thay thế hoàn toàn bằng sự vật kia, tạo hiệu quả bất ngờ và mạnh mẽ hơn so sánh.
+
+Ví dụ _mái tóc mây đen_ không nói _tóc như mây_ mà nói thẳng _tóc mây._ Hoán dụ dựa trên mối quan hệ tương cận, liền kề giữa các sự vật, như dùng _lưỡi hái_ để chỉ người nông dân, dùng _mái trường_ để chỉ trường học.
+
+Nhân hóa là biện pháp gán cho sự vật, hiện tượng tự nhiên những hành động, tính cách của con người, làm cho hình ảnh trở nên sinh động, gần gũi.
+
+Nói quá là phóng đại sự việc lên để nhấn mạnh, còn nói giảm là giảm nhẹ đi để tạo hiệu quả hài hước hoặc châm biếm. Tác dụng chung của các biện pháp tu từ từ vựng là khắc họa hình ảnh một cách sinh động, tăng sức gợi tưởng tượng và làm phong phú tầng nghĩa của thơ.
+
+### Tu từ cú pháp và tạo nhịp cảm xúc
+
+Liệt kê là cách đặt nhiều chi tiết nối tiếp nhau để làm nổi bật một ấn tượng. Trong _Việt Bắc,_ Tố Hữu gợi lại những địa danh như Ngòi Thia, sông Đáy, suối Lê. Mỗi tên riêng khiến miền ký ức có thêm một địa điểm cụ thể.
+
+Điệp cú pháp là sự lặp lại một kiểu cấu tạo câu. Ở phần mở đầu bài thơ, những câu hỏi cùng hướng về người sắp đi tạo cảm giác người ở lại vẫn còn điều muốn hỏi. Khi phân tích, hãy chỉ ra phần nào được lặp và phần nào thay đổi sau mỗi lần hỏi.
+
+Câu hỏi tu từ có thể bộc lộ một tâm trạng mà không đòi hỏi câu trả lời trực tiếp. Ở cuối _Đây thôn Vĩ Dạ,_ sự lặp lại của đại từ _ai_ khiến người đọc khó xác định người nói đang hỏi về tình cảm của người kia hay về khả năng người kia hiểu được lòng mình.
+
+Tác dụng của tu từ cú pháp là nhấn mạnh ý tưởng, tạo nhịp cảm xúc rõ rệt, tăng tính kịch tính và giúp bài thơ có sức lay động mạnh mẽ hơn đối với người đọc.
+
+## Lưu ý khi học và ôn tập tri thức nền tảng về thơ trữ tình
+
+Việc nắm vững tri thức nền tảng về thơ trữ tình không chỉ dừng lại ở việc học thuộc các khái niệm, định nghĩa mà quan trọng hơn là phải biết vận dụng vào thực tế phân tích và cảm thụ tác phẩm. Học sinh cần kết hợp giữa lý thuyết và thực hành, thường xuyên đọc thơ, ngâm nga để cảm nhận nhịp điệu, vần luật và cảm xúc.
+
+Mỗi khi đọc một bài thơ, hãy tự đặt câu hỏi: Bài thơ này thuộc thể thơ nào, nhân vật trữ tình là ai, cảm hứng chủ đạo là gì, có những hình ảnh nào đặc sắc, biện pháp tu từ nào được sử dụng. Việc so sánh các tác phẩm cùng đề tài hoặc khác đề tài cũng giúp hiểu sâu hơn về đặc điểm thơ trữ tình hiện đại và thơ trữ tình cổ điển.
+
+Đặc biệt, học sinh nên chú ý đến việc viết bài văn phân tích, nghị luận về thơ một cách mạch lạc, có dẫn chứng cụ thể từ tác phẩm. Không nên học vẹt mà cần hiểu bản chất, tìm ra quy luật chung để áp dụng linh hoạt.
+
+Trong kỳ thi Trung học phổ thông quốc gia, phần thi về thơ trữ tình thường yêu cầu học sinh phân tích một đoạn thơ hoặc toàn bộ bài thơ, đánh giá giá trị nội dung và nghệ thuật, vì vậy việc rèn luyện kỹ năng viết bài văn [nghị luận văn học](https://nhavan.vn/bai-viet/nghi-luan-van-hoc) là vô cùng cần thiết.
+
+Hãy dành thời gian đọc các bài mẫu, tham khảo cách triển khai ý, cách dẫn chứng, cách kết luận để có thể tự tin hơn trong kỳ thi quan trọng sắp tới.
+
+Dưới đây là phần đề thi mẫu đã được chỉnh sửa với nội dung thơ chính xác:
+
+## 5 đề luyện đọc thơ trữ tình và gợi ý trả lời
+
+Để củng cố và vận dụng tri thức nền tảng về thơ trữ tình vào thực tế, việc luyện tập với các đề thi mẫu là vô cùng cần thiết. Phần này cung cấp các đề thi được thiết kế dựa trên cấu trúc đề thi Trung học phổ thông quốc gia, bám sát nội dung chương trình Ngữ văn và các kiến thức đã trình bày ở các phần trước.
+
+Mỗi đề thi đều kèm theo hướng dẫn làm bài chi tiết, giúp học sinh nắm được cách triển khai ý, cách dẫn chứng và cách kết luận một cách khoa học. Các giáo viên có thể sử dụng những đề mẫu này làm tài liệu giảng dạy, còn học sinh có thể tự luyện tập để nâng cao kỹ năng viết bài văn nghị luận văn học.
+
+Việc thực hành thường xuyên với các đề thi mẫu sẽ giúp các em tự tin hơn, làm quen với dạng bài và rút ngắn thời gian làm bài trong kỳ thi thực sự.
+
+### Đề thi mẫu số 1
+
+Phân tích ý nghĩa hình tượng sóng trong khổ thứ năm bài _Sóng_ của Xuân Quỳnh. Chú ý bước chuyển từ lời kể về sóng sang lời tự bạch của em.
+
+Gợi ý phân tích:
+
+Đây là dạng bài [phân tích đoạn thơ](https://nhavan.vn/bai-viet/phan-tich-doan-tho) trữ tình, yêu cầu học sinh vận dụng kiến thức về hình ảnh thơ và biểu tượng.
+
+Mở bài có thể đi thẳng vào một nét khác thường của khổ thứ năm trong _Sóng._ Trong khi các khổ còn lại có 4 dòng, khổ này có 6 dòng. Vì sao nỗi nhớ lại cần thêm 2 dòng thơ?
+
+Trong thân bài, học sinh cần chú ý phân tích hình ảnh _con sóng dưới lòng sâu_ và _con sóng trên mặt nước_ thể hiện tình yêu có nhiều tầng lớp, vừa sâu kín trong nội tâm vừa bộc lộ ra bên ngoài. Cụm từ _nhớ bờ,_ _ngày đêm không ngủ được_ thể hiện sự khát khao, nỗi nhớ nhung da diết.
+
+Bốn dòng đầu nói về sóng, hai dòng cuối chuyển sang em. Sóng nhớ bờ đến mức không ngủ được. Đến lượt em, ngay cả giấc mơ cũng không làm nỗi nhớ ngừng lại. Lời tự bạch đi xa hơn điều hình ảnh sóng vừa diễn tả.
+
+Thử dừng khổ thơ ở dòng thứ tư. Điều gì còn thiếu? Trả lời được câu hỏi ấy, bạn đã có thể kết đoạn bằng một nhận xét về sự xuất hiện trực tiếp của người nói.
+
+### Đề thi mẫu số 2
+
+Phân tích ngôn ngữ và các biện pháp tu từ trong khổ thứ nhất bài _Đây thôn Vĩ Dạ_ của Hàn Mặc Tử.
+
+Gợi ý phân tích:
+
+Đề bài yêu cầu phân tích hai vấn đề chính: Đặc điểm ngôn ngữ thơ và biện pháp tu từ. Về ngôn ngữ thơ, học sinh cần chỉ ra tính chất giản dị, tự nhiên, gần gũi với lời mời chào thân mật.
+
+Câu hỏi _sao anh không về chơi thôn Vĩ_ mang âm hưởng trò chuyện, thân tình, tạo cảm giác gần gũi. Ngôn ngữ thơ Hàn Mặc Tử ở đoạn này sử dụng những từ ngữ đời thường như _chơi,_ _nhìn,_ _mướt quá_ nhưng vẫn tạo nên vẻ đẹp thơ mộng.
+
+Trong câu thơ thứ hai, từ _nắng_ xuất hiện hai lần. Lần đầu cho biết nắng ở đâu, lần sau gợi thời điểm nắng vừa lên. Ở câu tiếp theo, phép so sánh với ngọc làm hiện lên độ trong và sáng của màu xanh trong vườn.
+
+Hình ảnh _lá trúc che ngang mặt chữ điền_ vừa là hình ảnh cụ thể vừa mang tính hội họa cao, tạo nên bức tranh thôn quê thanh bình. Thể thơ bảy chữ với nhịp 3 – 2 – 2 hoặc 2 – 2 – 3 tạo vần điệu êm tai.
+
+Kết luận cần khẳng định ngôn ngữ thơ Hàn Mặc Tử trong đoạn này vừa giản dị vừa tinh tế, các biện pháp tu từ được sử dụng hài hòa để vẽ nên bức tranh thôn Vĩ Dạ đẹp như tranh, thể hiện tâm hồn nhạy cảm và tài năng hội họa bằng ngôn từ của nhà thơ.
+
+### Đề thi mẫu số 3
+
+Phân tích cảm hứng chủ đạo và hình tượng người lính trong _Tây Tiến_ của Quang Dũng. Đối chiếu đoạn mở đầu kể về đường hành quân với khổ thơ khắc họa chân dung đoàn binh.
+
+Gợi ý phân tích:
+
+Bài _Tây Tiến_ được Quang Dũng viết năm 1948 tại Phù Lưu Chanh khi đã xa đơn vị. Hãy bắt đầu từ tiếng gọi ở câu mở đầu. Nỗi nhớ đưa người nói trở lại những dốc núi, những chặng đường chìm trong sương và cả nơi đồng đội từng ngã xuống.
+
+Ở đoạn khắc họa đoàn binh, ngoại hình tiều tụy được đặt cạnh dáng vẻ oai phong. Đến hình ảnh Hà Nội trong giấc mơ, người đọc lại thấy đời sống riêng tư của những người lính. Cần phân biệt người đang hồi tưởng với cả đoàn quân hiện lên trong hồi tưởng ấy.
+
+image: https://nhavan.org/anh/van/tho-tru-tinh-03.jpg
+
+Kết luận cần khẳng định _Tây Tiến_ là một trong những bài thơ trữ tình chiến tranh đẹp nhất, thể hiện tâm hồn người lính Việt Nam vừa dũng cảm vừa đa cảm, sẵn sàng hy sinh vì Tổ quốc.
+
+### Đề thi mẫu số 4
+
+Phân tích vần, nhịp và nhạc điệu trong tám câu mở đầu bài thơ _Việt Bắc_ của Tố Hữu.
+
+Gợi ý phân tích:
+
+Bốn câu đầu là lời người ở lại, bốn câu tiếp chuyển sang tâm trạng người ra đi. Hãy đánh dấu tiếng cuối mỗi câu sáu và tiếng thứ sáu của câu tám đi liền sau để nhận ra cách gieo vần lục bát.
+
+Câu mở đầu có sáu tiếng, có thể đọc theo nhịp hai, hai, hai. Đến câu thứ tám, cách ngắt nhịp ba, ba, hai làm lời thơ chậm và ngập ngừng. Đó cũng là lúc hai người đã cầm tay nhau mà chưa biết nói gì.
+
+Về nhạc điệu, đoạn thơ có giai điệu chậm rãi, da diết, tràn đầy tình cảm nhờ các từ ngữ _thiết tha,_ _mặn nồng_ và thanh điệu chủ yếu là thanh huyền, thanh ngang tạo cảm giác nhẹ nhàng nhưng sâu lắng.
+
+Cần chỉ ra biện pháp điệp từ _mình,_ _nhớ_ xuất hiện nhiều lần tạo sự nhấn mạnh. Câu hỏi tu từ _mình về mình có nhớ ta,_ _mình về mình có nhớ không_ không cần câu trả lời mà thể hiện sự trăn trở, khẳng định tình cảm sâu đậm.
+
+Kết luận khẳng định sự kết hợp hài hòa giữa vần, nhịp và nhạc điệu đã tạo nên giọng điệu thân thiết, tha thiết của Việt Bắc khi tiễn người ra đi, thể hiện nghệ thuật ngôn ngữ thơ đặc sắc của Tố Hữu.
+
+### Đề thi mẫu số 5
+
+So sánh nỗi nhớ trong khổ thơ thứ năm của _Sóng_ do Xuân Quỳnh sáng tác với đoạn Tố Hữu ví nỗi nhớ Việt Bắc như nỗi nhớ người yêu trong bài _Việt Bắc._
+
+Gợi ý phân tích:
+
+Ở khổ thứ năm của _Sóng,_ nỗi nhớ bao trùm cả chiều sâu lẫn mặt nước, kéo dài cả ngày lẫn đêm. Bốn dòng nói về sóng nhớ bờ rồi hai dòng cuối chuyển sang lời em nói với anh.
+
+Sự chuyển lời ấy đem đến một nét nghĩa mới. Nếu sóng không ngủ thì em ngay cả trong mơ vẫn thức. Nghịch lý ấy gợi sức ám ảnh của nỗi nhớ trong tình yêu.
+
+Phần hai phân tích nỗi nhớ trong đoạn thơ Tố Hữu – đây là nỗi nhớ quê hương đất nước, nhớ Việt Bắc chiến khu. Câu _nhớ gì như nhớ người yêu_ sử dụng so sánh để nhấn mạnh tình cảm sâu đậm với Việt Bắc.
+
+Các hình ảnh cụ thể _trăng lên đầu núi,_ _nắng chiều lưng nương,_ _bản khói cùng sương,_ _bếp lửa người thương_ tạo nên bức tranh Việt Bắc thân thiết, ấm áp.
+
+Nỗi nhớ này mang tính cộng đồng, gắn với ký ức kháng chiến.
+
+Phần ba so sánh điểm giống và khác: Giống nhau ở chỗ cả hai đều thể hiện nỗi nhớ sâu sắc, chân thành, đều sử dụng hình ảnh cụ thể để diễn tả cảm xúc trừu tượng, đều có tính nhạc cao; khác nhau ở chỗ Xuân Quỳnh thể hiện nỗi nhớ tình yêu cá nhân qua biểu tượng sóng – bờ, mang tính triết lý và vĩnh cửu, còn Tố Hữu thể hiện nỗi nhớ quê hương chiến khu qua những chi tiết sinh hoạt đời thường, mang tính cách mạng và nhân văn sâu sắc.
+
+Kết luận khẳng định cả hai cách thể hiện nỗi nhớ đều thành công, góp phần làm phong phú kho tàng thơ trữ tình Việt Nam, thể hiện hai khía cạnh khác nhau của tình cảm con người trong thơ ca.
+
+## Phân biệt người nói trong thơ với nhà thơ
+
+Tri thức nền tảng về thơ trữ tình là một hệ thống kiến thức phong phú, bao gồm nhiều khía cạnh từ khái niệm cơ bản đến các yếu tố cấu thành và biện pháp nghệ thuật.
+
+Việc nắm vững lí luận văn học về đặc trưng của thơ trữ tình không chỉ giúp học sinh đạt kết quả tốt trong các kỳ thi mà còn mở ra cánh cửa dẫn vào thế giới nghệ thuật ngôn từ tuyệt vời, nơi con người có thể tìm thấy những cảm xúc chân thật nhất, những suy tư sâu sắc nhất về cuộc sống.
+
+Thơ trữ tình thật sự là nghệ thuật đưa con người trở về với chính mình, giúp ta hiểu rõ hơn về tâm hồn, về những rung động tinh tế của tình cảm.
+
+Qua bài viết này, hy vọng các em học sinh và những người yêu thơ đã có được cái nhìn toàn diện, có hệ thống về tri thức ngữ văn về thơ trữ tình, từ đó tự tin hơn trong việc học tập, nghiên cứu và sáng tạo.
+
+Hãy tiếp tục đọc thơ mỗi ngày, trau dồi khả năng cảm thụ nghệ thuật, vì chỉ khi thật sự yêu thơ, chúng ta mới có thể thấu hiểu hết chiều sâu và vẻ đẹp của nó.
+
+Trước khi nộp bài, đọc lại từng chỗ bạn viết _tác giả._ Nếu điều bạn phân tích là lời một người mẹ đang ru con hay một người lính đang nhớ nhà, gọi đúng người cất tiếng sẽ giúp lời bình chính xác hơn.
+
+image: https://nhavan.org/anh/bia/0001-0046.jpg

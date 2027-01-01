@@ -1,0 +1,2115 @@
+{
+  "session_id": "20270101-190013",
+  "started": "2027-01-01T19:00:13.600735+07:00",
+  "version": "1.3.25",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "tre-can-ton-giao.md": {
+      "before": "cf5031e12208e95111d6dcb6048478355f4dbf3a757c85da741f031340758268",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tôn giáo có vai trò gì trong đời sống trẻ?",
+      "body_review": {
+        "before": 5809,
+        "after": 5873,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060641/tre-can-ton-giao.md"
+      ],
+      "after": "e4858a08fca6dbb2ecc33d523d92eb0cbf162e79dd1c502500dc778ec572446f",
+      "delta": [
+        [
+          27,
+          0,
+          [
+            "Hôm sau, một bạn cùng lớp đến chơi và không cúi đầu như mọi người. Đứa trẻ sẽ mời bạn làm theo, để bạn đứng nhìn hay cho rằng bạn vừa làm một điều sai? Có khi chính lúc giải thích cho bạn, em mới cho người lớn biết hôm qua em đã hiểu lời dặn của người lớn trong nhà theo nghĩa nào.\r\n",
+            "\r\n",
+            "## Trẻ học cách phân biệt đúng sai\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          30,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "trich-dan-nhap-mon.md": {
+      "before": "16cbdc9f843d64611a4e87bcc6abb04ba07be506e332c63167a079e403c33349",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nhập môn Phật giáo qua 4 bài kinh",
+      "body_review": {
+        "before": 11064,
+        "after": 11111,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-060641/trich-dan-nhap-mon.md"
+      ],
+      "after": "aa7f68cb9bb81f289834ceb87ad89d7ca7eb1db5e99838b691eee10df9e3b9bb",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Chuyện nhổ tên không khiến mọi câu hỏi về mũi tên trở nên vô ích. Chuyện lên dây đàn cũng không cho ta một độ căng dùng được cho mọi cây đàn. Điều gì khiến một lời chỉ dẫn trở nên đúng lúc với người đang nghe?\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Nền tảng của toàn bộ hệ thống triết học Phật giáo nằm trọn vẹn trong bài thuyết giảng đầu tiên của Đức Phật sau khi Ngài đạt được sự giác ngộ. Trong bài thuyết pháp mang tính bước ngoặt này, Ngài đã giảng về khái niệm _Bốn sự thật cao quý,_ hay còn được biết đến rộng rãi với tên gọi Tứ diệu đế. Những sự thật cốt lõi này đóng vai trò như một bản chẩn đoán y khoa toàn diện về tình trạng tồn tại của con người, giải thích một cách cặn kẽ rằng khổ đau chính là bản chất không thể tránh khỏi của cuộc sống sinh diệt.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "trich-dan-phat-giao.md": {
+      "before": "fc8262d41f6ede66438fa816520f200deee2135ed3d691ee581a8ed8f12ee124",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Đọc trích dẫn Phật giáo khi gặp khó khăn",
+      "body_review": {
+        "before": 8301,
+        "after": 8316,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-061007/trich-dan-phat-giao.md"
+      ],
+      "after": "7a70ac6848987d52a93c836d64f65a5b76c98a5850b3bb07a8663f969ab67cbd",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Lúc ấy, có lẽ ta cũng muốn biết câu mình nhớ được trích từ đâu.\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Khi tiếp cận với hệ thống triết học Phật giáo, giới nghiên cứu phương Tây và cả những người thực hành tâm linh đương đại thường có xu hướng thần thánh hóa hoặc siêu hình hóa các giáo lý nguyên thủy. Tuy nhiên, nếu chúng ta tạm gác lại những lớp màn sương mù của các nghi lễ tôn giáo phức tạp được bồi đắp qua nhiều thế kỷ, chúng ta sẽ nhận ra một cốt lõi vô cùng thực tế và bén rễ sâu sắc vào đời sống trần tục.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "triet-hoc-da-chet.md": {
+      "before": "c0a1b162f995b0d38b1c11959bf1ba6205e0530139408ac286f5749704ce0f98",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Triết học còn vai trò gì trong đời sống?",
+      "body_review": {
+        "before": 10472,
+        "after": 10584,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-061007/triet-hoc-da-chet.md"
+      ],
+      "after": "9e71ea195187802ddc76038827dc3ef2e600c2e1cb0463c6b13f943eca289f0d",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Ví dụ, một người muốn biết có nên giao cho máy tính việc chọn hồ sơ xin việc. Họ có thể tìm đến một nhà nghiên cứu đang viết về sự công bằng trong quyết định tự động mà không hề nghĩ mình vừa tìm đến triết học. Còn người nghiên cứu có thể đã dành nhiều năm chỉ để làm rõ một chữ trong câu hỏi ấy. Hai người gặp nhau ở đâu?\r\n",
+            "\r\n",
+            "## Khi triết học đi sâu vào chuyên môn\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Ngay trong một cuộc tranh luận tưởng chỉ dành cho người trong nghề, cách dùng chữ _biết_ khác chữ _tin_ ở đâu vẫn có thể khiến ta nghĩ lại về một lời quả quyết rất đỗi thường ngày.\r\n",
+            "\r\n",
+            "### Triết học phân tích\r\n"
+          ]
+        ],
+        [
+          36,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "triet-hoc-noi-dau.md": {
+      "before": "420ddb2b5d1062e3b3c4754dddec71bc96b7f463bdd2fd2417dc3ee8ca892684",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 3 cách triết học đối diện với nỗi đau",
+      "body_review": {
+        "before": 9228,
+        "after": 9290,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-061007/triet-hoc-noi-dau.md"
+      ],
+      "after": "95c849890272a69fa02e9a0686981f26129cf74f4300409c1ec1457da16067e5",
+      "delta": [
+        [
+          28,
+          1,
+          [
+            "Người vừa mất mẹ có thể đã nghe bác sĩ giải thích cặn kẽ căn bệnh của bà. Về đến nhà, đứng trước căn bếp vắng, họ vẫn hỏi tại sao lại là mẹ mình. Nếu coi đó là một yêu cầu cung cấp thêm thông tin về bệnh, ta có thể trả lời đúng mà vẫn chưa nghe hết câu hỏi.\r\n"
+          ]
+        ],
+        [
+          31,
+          0,
+          [
+            "\r\n",
+            "Việc đối diện với sự hữu hạn của kiếp nhân sinh không diễn ra theo cùng một cách thức đối với tất cả mọi người. Sự khác biệt giữa việc biết về cái chết như một khái niệm trừu tượng và việc nếm trải nó như một thực tại hiện sinh tàn khốc là ranh giới phân định những trạng thái trưởng thành khác nhau của tâm hồn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "tro-nen-dao-duc.md": {
+      "before": "0ae173881e88437884894d8236ca60ca22aabd43cd4e4499c6299b2cb905901c",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Sống có đạo đức có cần đến tôn giáo?",
+      "body_review": {
+        "before": 7808,
+        "after": 7866,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-061007/tro-nen-dao-duc.md"
+      ],
+      "after": "70b5f4c249de20b5b1b615531e4964f1c74a74bae4b385952b56e9410fdf2116",
+      "delta": [
+        [
+          27,
+          1,
+          [
+            "Người tìm được chiếc ví có thể nghĩ đến những giấy tờ rất khó làm lại, nhớ lần chính mình từng đánh rơi ví hay đơn giản là biết chỗ gần nhất để gửi trả. Những lý do khác nhau ấy có thể đưa họ đến cùng một việc làm trước khi ta kịp hỏi về đức tin.\r\n"
+          ]
+        ],
+        [
+          30,
+          0,
+          [
+            "\r\n",
+            "Thay vì tiếp tục quẩn quanh trong những cuộc tranh luận siêu hình về ý chí của thần linh hay những lý luận triết học trừu tượng không có điểm dừng, ngày nay, những hướng tiếp cận sắc bén nhất và những câu trả lời có sức nặng thực chứng cao nhất cho vấn đề nguồn gốc của đạo đức lại không đến từ triết học Hy Lạp cổ đại mà đến trực tiếp từ các công trình nghiên cứu khoa học thực nghiệm hiện đại.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "truong-phai-triet-hoc.md": {
+      "before": "b2e0c6f471d8659e373c49dbd64871e49985b0b13d5a5661600d9371ea9012c5",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 10 trường phái triết học qua những câu hỏi",
+      "body_review": {
+        "before": 11202,
+        "after": 11372,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-061007/truong-phai-triet-hoc.md"
+      ],
+      "after": "117aaa26893561abdcddd8306023e256341ccf164f7bb4d28b2868c4031ace6d",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Thử nghe hai người cùng nói họ không tin có một đáp án chung. Một người vẫn muốn tìm ra cách sống thích hợp với mình. Người kia cho rằng tìm tiếp cũng vô ích. Nếu chỉ dựa vào câu đầu tiên để xếp họ vào cùng một trường phái, ta đã bỏ qua điểm nào trong cách họ nghĩ?\r\n"
+          ]
+        ],
+        [
+          26,
+          0,
+          [
+            "\r\n",
+            "Được mệnh danh một cách đầy trào phúng là trường phái triết học hàng đầu thu hút sự quan tâm của giới thanh thiếu niên buồn bã, chủ nghĩa hư vô thực chất là một hiện tượng triết học phức tạp hơn rất nhiều so với những biểu hiện chán chường hay thái độ phản kháng xã hội bề ngoài. Gốc của từ _nihilism_ trong thuật ngữ chuyên ngành bắt nguồn trực tiếp từ tiếng Latin _nihil,_ một từ mang ý nghĩa tuyệt đối là _không có gì._ Không giống như các hệ thống triết lý có cấu trúc chặt chẽ như thần học hay chủ nghĩa duy tâm, chủ nghĩa hư vô không phải là một trường phái tư tưởng duy nhất, mà nó bao trùm một loạt các vị trí và vấn đề liên quan mật thiết đến sự phủ nhận hoặc thiếu hụt niềm tin hơn.\r\n"
+          ]
+        ],
+        [
+          149,
+          0,
+          [
+            "Chẳng hạn, một xưởng dệt vừa thay máy và giảm số giờ cần để dệt xong một tấm vải. Người quan sát có thể hỏi ai làm chủ chiếc máy, người thợ được trả công ra sao và phần thời gian tiết kiệm được thuộc về ai. Người khác lại muốn biết những sổ sách nào có thể giúp kiểm tra lời kể của cả chủ lẫn thợ.\r\n",
+            "\r\n",
+            "Hai người có thể cùng quan tâm đến sự thật mà chưa hề làm cùng một việc. Một người đang tìm quan hệ cần giải thích, người kia đang xét căn cứ để tin vào lời giải thích vừa được đề nghị.\r\n",
+            "\r\n",
+            "### Chủ nghĩa Marx\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          152,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "tu-duy-an-lanh.md": {
+      "before": "8083137fda77a392428238bc2d062c379bc8508bfd490317ae6917b0e4d74589",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tư duy xanh bắt đầu trước khi mua sắm",
+      "body_review": {
+        "before": 5803,
+        "after": 5910,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-061007/tu-duy-an-lanh.md"
+      ],
+      "after": "06271ba4a60cd3affb98d2583eff6e06dcce110eccebf5d002ecf9ec02067e9c",
+      "delta": [
+        [
+          28,
+          0,
+          [
+            "Nếu mua thêm một chiếc túi rồi tối về lại treo nó cạnh những chiếc đã có, ngày mai tôi vẫn có thể đứng ở đây với hai bàn tay không. Đáng lẽ điều cần đổi từ tối hôm trước chỉ là chỗ treo túi. Nhưng lúc xếp hàng, trước mắt tôi có đủ loại túi in hình chiếc lá và chẳng có mấy thì giờ để nghĩ về cái móc còn bỏ trống cạnh cửa nhà mình.\r\n",
+            "\r\n",
+            "## Khi nhãn xanh thay cho câu hỏi về nhu cầu\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Thử bỏ hết chữ trên nhãn rồi kể lại mình định dùng món đồ ấy ở đâu, bao nhiêu lần, và nó sẽ thay cho thứ gì trong nhà.\r\n",
+            "\r\n",
+            "### Khi sống xanh thành trào lưu\r\n"
+          ]
+        ],
+        [
+          39,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "vai-tro-chua-viet.md": {
+      "before": "05febb057efa611ab787b59772a4091c080d6bd36c1d09436ceb1b63e3d9edb6",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ngôi chùa trong đời sống người Việt",
+      "body_review": {
+        "before": 8693,
+        "after": 8768,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-061007/vai-tro-chua-viet.md"
+      ],
+      "after": "4605dd8eaa08fb44f26cf7ceef356d920fda445f6286b241ab50b3ef039a4ce9",
+      "delta": [
+        [
+          27,
+          1,
+          [
+            "Một tấm bia có thể ghi tên người góp tiền dựng lại mái chùa. Người ở làng còn nhớ nhà nào cho mượn sân tập kết gỗ, bác nào nấu cơm cho thợ và bọn trẻ rủ nhau đi đường nào để xem cất nóc. Hai nguồn ấy giúp ta nhìn thấy những phần việc khác nhau trong cùng một lần tu sửa. Chuyện ngôi chùa cũng là chuyện người trong làng tìm đến nhau.\r\n"
+          ]
+        ],
+        [
+          30,
+          0,
+          [
+            "\r\n",
+            "Sự hiện diện bền bỉ và sức sống mãnh liệt của ngôi chùa trong tâm thức người Việt Nam không phải là một hiện tượng ngẫu nhiên, mà là kết quả của một quá trình bản địa hóa tôn giáo vô cùng tinh tế và phức tạp, kéo dài từ những thế kỷ đầu tiên của Công nguyên cho đến tận ngày nay. Khi những tư tưởng triết học Phật giáo mang đậm tính trừu tượng và triết lý giải thoát sâu sắc từ Ấn Độ du nhập vào đồng bằng sông Hồng, chúng đã không gạt bỏ hay tiêu diệt các tín ngưỡng dân gian bản địa, mà thay vào đó, chọn cách thích nghi, hòa quyện và tái cấu trúc chính mình để phù hợp với bối cảnh xã hội nông nghiệp lúa nước.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "vung-xam-khoa-hoc.md": {
+      "before": "8ce82b1966c61e24e3d9ee666acf76038f08a33fa0a423feffd0d2b2592b0988",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ranh giới giữa khoa học và ngụy khoa học",
+      "body_review": {
+        "before": 9518,
+        "after": 9587,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-061007/vung-xam-khoa-hoc.md"
+      ],
+      "after": "f067eb0fc1a3412f47daffd9a9fb9661d54d509226564b8290eb95f825df1e37",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Hãy thử đọc cả những gì nhóm nghiên cứu công bố sau lần thử không thành công. Họ có mô tả rõ chỗ hai cách bố trí khác nhau, thay đổi dự đoán hay cho biết trong trường hợp nào mình sẽ rút lại kết luận ban đầu không? Một phần câu trả lời nằm ở cách người ta đón nhận tin xấu về chính công trình của mình.\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Để có thể thấu hiểu một cách sâu sắc về bản chất của ngụy khoa học, chúng ta không thể chỉ nhìn vào trạng thái hiện tại của các học thuyết này, mà bắt buộc phải đặt chúng vào trong một lăng kính khảo sát mang tính chất động lực học lịch sử. Ngụy khoa học không phải là một khối thực thể tĩnh tại, bất biến từ khi sinh ra cho đến khi diệt vong, mà nó là kết quả của những cuộc đấu tranh nhận thức, những sự chuyển dịch mô hình tư duy và những cuộc cạnh tranh gay gắt nhằm giành quyền định đạt chân lý trong nội bộ cộng đồng những người làm nghiên cứu.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "y-chi-vuot-ngheo.md": {
+      "before": "9afc439d7b5c8d0d52e89a21504e816d8b3058ea06019a57cb7a03807206df22",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao người trẻ rời quê để tìm việc?",
+      "body_review": {
+        "before": 7663,
+        "after": 7736,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-061007/y-chi-vuot-ngheo.md"
+      ],
+      "after": "9eb6092b7ac2e2b168a986763f900a41478a7eddeab464c4e7a956f2e8f86b3e",
+      "delta": [
+        [
+          27,
+          1,
+          [
+            "Trong phép tính tiền thuê nhà và tiền đi lại còn thiếu một dòng khó điền. Nếu sau một năm muốn đổi chỗ làm, ở mỗi nơi người ấy có thể nộp đơn vào đâu? Có người đi vì công việc đang chờ sẵn, có người đi vì muốn thử vài việc khác nhau trước khi biết mình sẽ theo nghề gì. Cùng một chuyến xe rời quê có thể chở cả hai.\r\n"
+          ]
+        ],
+        [
+          30,
+          0,
+          [
+            "\r\n",
+            "Sự chênh lệch về trình độ phát triển giữa các vùng miền là một trong những nguyên nhân căn bản nhất định hình nên các luồng di cư quy mô lớn. Tại nhiều vùng nông thôn, cấu trúc kinh tế nông nghiệp truyền thống đang ngày càng bộc lộ những giới hạn nghiêm trọng trong việc đáp ứng nhu cầu nâng cao chất lượng cuộc sống của người dân.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "bai-hoc-dao-giao.md": {
+      "before": "7f81b18ea7791a76b510eb62afd14ed3138a3d21b219975f3f1b0ddc3df8f502",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 4 bài học cuộc sống từ Đạo giáo",
+      "body_review": {
+        "before": 14743,
+        "after": 14790,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-192426/bai-hoc-dao-giao.md"
+      ],
+      "after": "cd4565573998f42170a682b85e74861dd264353dfd815e74ad6cd898038573d1",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Người xem có thể bị thu hút bởi những đường dao rất nhanh. Nhưng nếu muốn hiểu người đầu bếp, có lẽ nên nhìn cả lúc ông chậm tay trước một chỗ khó. Ông đã thấy gì ở đó mà người vừa học nghề chưa nhận ra?\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Đạo giáo bao gồm nhiều truyền thống tư tưởng và thực hành hình thành ở Trung Hoa qua nhiều thế kỷ. Hai văn bản thường được tìm đọc trước tiên là _Đạo Đức Kinh_ và _Trang Tử._ Một bên có những câu rất ngắn, đọc đi đọc lại vẫn còn nhiều cách hiểu. Bên kia, một người đầu bếp hay một cái cây mọc bên đường cũng có thể làm ta thay đổi cách nhìn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "buc-tuong-qua-khu.md": {
+      "before": "4bf07d58cb0f5c768a3d2acb52ce0099f7b02c6e83d50631c4bad7e8f8042c86",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tiếng vọng kể gì về quá khứ?",
+      "body_review": {
+        "before": 10911,
+        "after": 11020,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-192426/buc-tuong-qua-khu.md"
+      ],
+      "after": "a4371fe52810be0bb0a24be1c6527967b5e984946d41077e94541e5346a1564d",
+      "delta": [
+        [
+          20,
+          0,
+          [
+            "Muốn thử đoán, ta có thể đem theo hai tấm bản đồ khi vào hang. Một tấm ghi vị trí các hình vẽ. Tấm kia đánh dấu nơi một tiếng động nhỏ có thể ngân lên thật lâu. Nếu nhiều dấu trên hai tấm bản đồ trùng nhau, ta có thêm một điều đáng tìm hiểu.\r\n",
+            "\r\n",
+            "Nhưng chỗ vang ấy có thể cũng là nơi vách đá phẳng, dễ đặt tay lên hoặc dễ tới hơn những ngách khác. Để biết âm thanh có phần nào trong việc chọn chỗ vẽ, ta còn phải ghé cả những nơi không có hình vẽ mà tiếng vỗ tay vẫn dội về.\r\n",
+            "\r\n",
+            "## Hiện tượng âm thanh vọng lại và chiều kích giao cảm không gian lịch sử\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          23,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "chap-nhan-rui-ro.md": {
+      "before": "c5e3689410b02888f9c71170c1bf3fa3aeb0dfd155dbbcd73a9ea72ddc7df953",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nietzsche nói gì về chấp nhận rủi ro?",
+      "body_review": {
+        "before": 6535,
+        "after": 6613,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-192813/chap-nhan-rui-ro.md"
+      ],
+      "after": "23d3ad46a7bca8ff29e9a6a4d9ec39ddd2993a8b2118e93e236bc917c1d2cbdf",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "Chẳng hạn, ta vừa nói được nửa câu thì thấy người bạn cau mày. Ta ngừng lại, người đang ngồi đối diện liền hỏi có phải ta muốn nói thế này không. Đến lúc nghe bạn nhắc lại bằng những chữ khác, chính ta mới nhận ra mình định nói gì. Nếu đợi nghĩ cho thật rõ rồi mới gửi một đoạn văn đã sửa kỹ, liệu ta có đi được đến ý nghĩ ấy một mình trước màn hình điện thoại không?\r\n",
+            "\r\n",
+            "Trích _In Emergency, Break Glass: What Nietzsche Can Teach Us About Joyful Living in a Tech–Saturated World_ (Nate Anderson, 2022).\r\n",
+            "\r\n",
+            "## Sự thống trị của công nghệ và tinh thần mạo hiểm trong triết học Friedrich Nietzsche\r\n"
+          ]
+        ],
+        [
+          24,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "choi-dua-ton-giao.md": {
+      "before": "7dceceaf21350b830ccc299cd63787a69ea085044808103abba8bf072d8f76cd",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Trò chơi và nghi lễ tôn giáo có gì chung?",
+      "body_review": {
+        "before": 8534,
+        "after": 8645,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-192813/choi-dua-ton-giao.md"
+      ],
+      "after": "2f93640d8b909c118d91d3208f33545e8af79d704a810478673b546072a0dbac",
+      "delta": [
+        [
+          19,
+          0,
+          [
+            "Trước lúc chơi, hai đứa trẻ có thể ngồi bàn xem có cho quân cờ đi chéo không. Khi ván cờ đã bắt đầu, đứa sắp thua không thể tự đổi luật rồi bảo rằng dù sao cũng chỉ là một trò chơi. Điều gì đã xảy ra trong vài phút từ lúc chúng còn được quyền chọn cho đến lúc cả hai đều thấy mình phải giữ lời?\r\n",
+            "\r\n",
+            "Đặt câu hỏi ấy bên cạnh một nghi lễ, ta có thể nhìn kỹ hơn việc một nhóm người cùng bước vào một khoảng thời gian riêng, cùng biết cử chỉ nào được chờ đợi và khi nào buổi lễ đã xong.\r\n",
+            "\r\n",
+            "## Sự chuyển dịch mô hình nhận thức đối với hiện tượng tôn giáo\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          22,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "chu-nghia-tam-linh.md": {
+      "before": "ed077e9e04cea8247241101be8845a30f0da554511f69a183a99aacff4a20ef6",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Chất gây ảo giác và trải nghiệm tâm linh",
+      "body_review": {
+        "before": 8978,
+        "after": 9066,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-193117/chu-nghia-tam-linh.md"
+      ],
+      "after": "78cb1bb532199515ad5c2357f66aa03c49717dc1ef87ad0f77e6b5c409b8b0f8",
+      "delta": [
+        [
+          22,
+          1,
+          [
+            "Hai người có thể dùng những chữ rất giống nhau để kể lại chuyện đã qua, dù người thứ nhất vừa trải qua một thời gian tĩnh tâm còn người thứ hai đang thuật lại một trải nghiệm trong nghiên cứu có giám sát. Sự giống nhau trong lời kể là một điều có thể so sánh. Muốn kết luận hai người đã trải qua cùng một trạng thái, ta còn phải hỏi giống nhau ở điểm nào, trong bao lâu và điều gì xảy ra sau đó.\r\n"
+          ]
+        ],
+        [
+          25,
+          0,
+          [
+            "\r\n",
+            "Trong suốt chiều dài lịch sử của nền văn minh nhân loại, khát vọng thấu hiểu bản chất của ý thức và khám phá những cõi giới nằm ngoài ranh giới của thực tại vật lý luôn là một trong những động lực trí tuệ mãnh liệt nhất. Tác giả Erika Dyck, thông qua cuốn sách _Psychedelics: A Visual Odyssey,_ 2016, đã mở ra một cánh cửa hiếm hoi để nhân loại đương đại có thể nhìn nhận lại một cách nghiêm túc về [mối quan hệ](https://nhavan.vn/bai-viet/tinh-ban-tri-tue) lịch sử đầy thăng trầm giữa chất kích thích ảo giác, chủ nghĩa tâm linh và các nỗ lực nghiên cứu tâm linh siêu nhiên.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "chua-troi-hoan-hao.md": {
+      "before": "c0544dfdeb6365af8d9215779eacf9015cd20e40c608e47bdc38df4a984d8b92",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao Chúa để con người chịu đau khổ?",
+      "body_review": {
+        "before": 9631,
+        "after": 9749,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-193117/chua-troi-hoan-hao.md"
+      ],
+      "after": "69a65b38db277d0c682df7f7c26c177e7b15e1bd33520630f73949dd350a8b1c",
+      "delta": [
+        [
+          22,
+          0,
+          [
+            "Giả sử bạn trông thấy một người cố tình để vật cản trên đường và một người đi xe đạp đang tiến tới. Bạn có thể kịp dọn vật cản dù không kịp ngăn người kia đặt nó xuống. Khi ấy, người gây chuyện đã lựa chọn và đã làm điều mình muốn. Điều chưa xảy ra là người đi xe bị ngã.\r\n",
+            "\r\n",
+            "Nếu ta cho rằng bạn nên bước ra dọn đường, lý do nào khiến ta nghĩ khác khi người có thể can thiệp biết trước cả điều sắp xảy ra? Đó là chỗ cuộc tranh luận chuyển từ tự do của người làm điều ác sang sự an toàn của người có thể bị hại.\r\n",
+            "\r\n",
+            "## Nếu có thể ngăn một việc ác\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "chua-troi-kinh-thanh.md": {
+      "before": "8e9034163c6641c7e13f329d1433d9f0a78acb978fbbf84a4dc9d33c25b34743",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Ai viết Kinh Thánh theo quan điểm Công giáo?",
+      "body_review": {
+        "before": 9006,
+        "after": 9120,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-193117/chua-troi-kinh-thanh.md"
+      ],
+      "after": "df1d297254daca01095ebe4d7fd017090be33c86bca0e2cce76361d29052f718",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Một người đọc gặp hai bản thuật cùng một sự việc có thể tò mò vì sao bản này giữ lại lời một nhân vật, còn bản kia lại dành nhiều chỗ cho phản ứng của đám đông. Để tìm hiểu, người ấy phải để ý cả cách kể chuyện, những nguồn người viết có thể đã biết và cộng đồng mà họ muốn ngỏ lời.\r\n",
+            "\r\n",
+            "Người đọc có đức tin còn có thể hỏi qua những lời kể khác nhau ấy mình được mời gọi hiểu điều gì. Trong cách đọc của Công giáo, việc tìm hiểu công việc của từng tác giả có vị trí nào trong câu hỏi về linh hứng?\r\n",
+            "\r\n",
+            "## Cuộc đối thoại lịch sử giữa thần học, khoa học và bản chất của văn bản thánh\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "chua-troi-tra-loi.md": {
+      "before": "7e4860aeaf14c8633219ce2705c7e1a75d99d6933c4490962291d0f5a10bb9a6",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Kierkegaard và Nietzsche nghĩ gì về đức tin?",
+      "body_review": {
+        "before": 7327,
+        "after": 7443,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-194940/chua-troi-tra-loi.md"
+      ],
+      "after": "9906942f9d8349de75a0ff826c4621a510096f434ed5e94bc416b98008b9986c",
+      "delta": [
+        [
+          26,
+          0,
+          [
+            "Hãy nghĩ đến một người vẫn đi lễ đều đặn vì cả nhà đã làm thế từ nhiều đời. Một hôm, khi có người hỏi mình tin gì, anh chợt nhận ra mình chỉ vừa kể được thói quen của gia đình. Anh có thể bắt đầu đi tìm xem thế nào là tự mình tin. Anh cũng có thể tự hỏi vì sao trước giờ mình chưa từng nghĩ đến chuyện sống theo một cách khác.\r\n",
+            "\r\n",
+            "Từ cùng một thoáng ngập ngừng, hai hướng suy nghĩ đã mở ra. Đặt hai tác giả cạnh nhau giúp ta nhìn rõ hơn họ gặp nhau ở câu hỏi nào và từ đâu mỗi người đi một ngả.\r\n",
+            "\r\n",
+            "## Kierkegaard và Nietzsche đặt câu hỏi gì về đức tin?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          29,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "co-doc-khong-co-don.md": {
+      "before": "2b7b718ed64776c1a81d45365fcef95b89b52171a120c75baff61b7e0c4d536a",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Cô độc và cô đơn khác nhau thế nào?",
+      "body_review": {
+        "before": 9255,
+        "after": 9378,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-194940/co-doc-khong-co-don.md"
+      ],
+      "after": "3770b81e0528019608aa9075501abb4a7a5e3371945423e5a32bd2d562d69246",
+      "delta": [
+        [
+          20,
+          0,
+          [
+            "Người ở một mình cả ngày trong xưởng vẽ có thể thỉnh thoảng nhìn ra cửa, chỉ mong đừng có ai ghé vào trước lúc bức tranh khô màu. Đến tối, người ấy lại muốn mang bức tranh đi cho một người bạn xem. Nếu bạn đi vắng, nỗi trống trải có thể đến đúng lúc công việc vừa hoàn thành, dù căn phòng vẫn còn nguyên mọi thứ như ban sáng.\r\n",
+            "\r\n",
+            "Đếm số giờ ở một mình, ta rất khó nhận ra chỗ đổi khác ấy. Có lẽ cần hỏi thêm ai đã chọn khoảng thời gian này, muốn dùng nó vào việc gì và đến lúc muốn chia sẻ một điều vừa xảy ra thì có ai để tìm đến không.\r\n",
+            "\r\n",
+            "## Sự phân định ranh giới giữa cô độc và cô đơn trong tâm lý học hiện sinh\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          23,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "cong-san-trung-quoc.md": {
+      "before": "a8d3df7f32350ab06dc9a768e7056ff64ba87f68d17aa88ed734ce9992c685c4",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Chủ nghĩa Marx vào Trung Quốc như thế nào?",
+      "body_review": {
+        "before": 9568,
+        "after": 9683,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-194940/cong-san-trung-quoc.md"
+      ],
+      "after": "5e4a64879186ee5ae796b8f80bb9b19dc78e3e4a154c851f92f2793ef4003ca9",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Một người thợ làm việc cùng hàng trăm người khác trong nhà máy và một gia đình làm ruộng trên mảnh đất thuê có những cơ hội gặp gỡ, bàn bạc và hành động chung rất khác nhau. Nếu muốn biết vì sao một phong trào lan nhanh từ làng này sang làng khác, ta cần tìm đến những nơi nông dân vốn gặp nhau và những việc họ đã quen đứng ra thu xếp.\r\n",
+            "\r\n",
+            "Trong trường hợp Hồ Nam, còn có một câu hỏi dành cho chính người đi khảo sát. Những việc trông thấy ở làng buộc ông phải trả lời thế nào trước những người xem nhẹ vai trò của nông dân?\r\n",
+            "\r\n",
+            "## Từ dự đoán của Marx đến cách mạng ở Trung Quốc\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "danh-cap-giang-sinh.md": {
+      "before": "513da23cebb4408c751a48f606fcf4a74f5113c82b20d0cafe76281999c4e0e3",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao lễ Giáng sinh vào ngày 25 tháng 12?",
+      "body_review": {
+        "before": 10915,
+        "after": 11040,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-194940/danh-cap-giang-sinh.md"
+      ],
+      "after": "ce0ce28134a44cb50080b3705d5606b143f0f31b3ef42cdddcb45588b87cdbeb",
+      "delta": [
+        [
+          22,
+          0,
+          [
+            "Có ít nhất ba ngày tháng người đọc dễ lẫn vào nhau. Ngày một đứa trẻ ra đời là một ngày. Ngày người ta chọn để tưởng niệm sự ra đời ấy có thể là một ngày khác. Còn ngày ghi trên bản lịch cổ nhất mà ta hiện tìm được có khi muộn hơn cả hai rất nhiều.\r\n",
+            "\r\n",
+            "Nếu trên cùng một tờ lịch còn có một lễ hội khác vào mùa đông, điều đó cho biết hai lễ từng được ghi nhận trong cùng một môi trường văn hóa. Để nói người ta chọn ngày của lễ này vì đã có lễ kia, ta cần biết thêm ai đã chọn, chọn ở đâu và họ có để lại lời giải thích nào không.\r\n",
+            "\r\n",
+            "## Khởi nguồn và những luận điểm học thuật xoay quanh lịch sử hình thành lễ Giáng Sinh\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "dau-hieu-vo-than.md": {
+      "before": "c796f89becb7f7d6b1515026d971ec57a661e5dea267a8f5531307912360374f",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Có thể nhận ra người vô thần qua hành vi?",
+      "body_review": {
+        "before": 7644,
+        "after": 7693,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-195835/dau-hieu-vo-than.md"
+      ],
+      "after": "42d603ef6c79aa15e0fd970fd95963c6d69798f4a0ae6cc39a96a663de79d166",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "Trong một bài viết ở Alaska, mục sư Tad Lindley nêu ba dấu hiệu của điều ông gọi là chủ nghĩa vô thần cấp độ thấp. Cách gọi ấy dễ khiến người đọc tưởng ông muốn phân loại những người không tin có Chúa. Nhưng nếu lời nhắc dành cho chính người đi lễ, ta cần đọc chữ _vô thần_ theo nghĩa nào?\r\n",
+            "\r\n",
+            "Nếu lần sau người ấy bớt lo, ta cũng chưa biết họ vừa nhận được tin tốt, đã tìm được việc khác hay cảm thấy được nâng đỡ sau khi cầu nguyện. Muốn hiểu họ đặt lòng tin ở đâu, có lẽ phải nghe chính họ kể về những ngày chờ tin.\r\n",
+            "\r\n",
+            "## Lời khuyên trong một bài giảng và lập trường vô thần\r\n"
+          ]
+        ],
+        [
+          24,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "giai-ma-nghich-ly.md": {
+      "before": "56a53b590e4801ff8a00db54fea043dccea395cff9f97f64dce6242567f0f1ed",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khoa học và tôn giáo hỏi gì về sự sống?",
+      "body_review": {
+        "before": 8407,
+        "after": 8522,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-195835/giai-ma-nghich-ly.md"
+      ],
+      "after": "f1c796dd9df93f16e101afd20c02164200db08f07db579c55a0ef49b9baf7902",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Từ phía cuối một căn phòng đông người, ta có thể nhìn rõ người chủ trì mà người ấy không hề biết tên mình. Chi tiết vui trong lời kể của Benner cũng nhắc đến một việc dễ bị bỏ qua khi đọc tin về một cuộc gặp giữa các nhà khoa học và Giáo hội. Có mặt trong cùng một căn phòng chưa cho biết mỗi bên đã đồng ý với điều gì.\r\n",
+            "\r\n",
+            "Muốn biết cuộc gặp ấy có ý nghĩa gì, hãy thử lần theo những câu hỏi người tham dự mang đến, điều họ có thể trình bày bằng kết quả nghiên cứu và những điều còn để ngỏ khi ra về.\r\n",
+            "\r\n",
+            "## Cuộc gặp gỡ lịch sử giữa khoa học và tôn giáo trong việc giải mã cội nguồn sự sống\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "hoc-tap-hieu-qua.md": {
+      "before": "4f4216c4e1e416dff1924a7e572dbfa73c5614ad0627bb5422195dd29c5bd54e",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Học thế nào để nhớ và dùng được kiến thức?",
+      "body_review": {
+        "before": 8365,
+        "after": 8486,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-195835/hoc-tap-hieu-qua.md"
+      ],
+      "after": "830e5d2e9020215b770c60daf6c5356ab6ca796eaf33d22476af3a91dce9c83d",
+      "delta": [
+        [
+          21,
+          0,
+          [
+            "Thử mở sách lại đúng một dòng rồi dừng. Nếu chỉ cần nhìn thấy hình phụ được vẽ thêm là bạn làm được hết phần còn lại, chỗ cần học có lẽ nằm ở quyết định vẽ hình ấy. Trong bản giải in sẵn, một nét bút đã thay cho cả quãng thời gian người giải thử kẻ đường này, xóa đi rồi chọn đường khác.\r\n",
+            "\r\n",
+            "Lần tới gặp một bài hơi khác, điều bạn cần nhớ chưa chắc là vị trí của nét vẽ. Dấu hiệu nào trong đề khiến người giải nghĩ đến việc nối hai điểm đó với nhau? Đây cũng là câu hỏi dễ bị bỏ qua nhất khi ta đọc một lời giải quá rõ ràng.\r\n",
+            "\r\n",
+            "## Bản chất của việc học và nghịch lý của giáo dục chính quy\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          24,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "hoi-hoa-thien-mon.md": {
+      "before": "04bde2e97d8dcd031d4cf25bc3c9feb3f47472bfe7157ce1bc19dd6d0c5fc2f3",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Sáu quả hồng và cách ta nhìn tranh Thiền",
+      "body_review": {
+        "before": 9584,
+        "after": 9699,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-200605/hoi-hoa-thien-mon.md"
+      ],
+      "after": "a0bc99e6214ffc9525bd474f66e09e7dfd18dfc0619661ab50c03ab5798ac75b",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Có thể làm thêm một việc mà trước bức tranh thật ta khó có dịp làm. Đặt hai mảnh giấy trắng ở hai bên ảnh, từ từ đẩy chúng vào cho đến khi chỉ còn vừa đủ chỗ cho sáu quả hồng. Chúng vẫn đậm nhạt như trước, vậy mà khoảng cách giữa những quả ở ngoài cùng với mép tranh giờ có vẻ chật chội.\r\n",
+            "\r\n",
+            "Kéo giấy ra, để ý xem mắt mình dừng ở cuống quả nào, đi qua khoảng trắng nào rồi mới quay lại. Có lẽ trước khi tìm lời giải thích về Thiền, ta có thể dành thêm một lát cho cách người vẽ đặt sáu quả ấy bên nhau.\r\n",
+            "\r\n",
+            "## Giải phẫu một biểu tượng triết học – Bức tranh sáu quả hồng và sự kiến tạo huyền thoại trong nghệ thuật Thiền tông\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "lap-luan-chua-troi.md": {
+      "before": "e29a3553f04ade5bec18c476ed455b774ee785fddd43eda9326c841e29315faa",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 5 lập luận ủng hộ và phản đối Thượng Đế",
+      "body_review": {
+        "before": 7320,
+        "after": 7434,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-200605/lap-luan-chua-troi.md"
+      ],
+      "after": "1b5b8078a517b62b9365a70071b273287e379761235bc4dd85986107f9a57a61",
+      "delta": [
+        [
+          26,
+          1,
+          [
+            "Giả sử cả hai cùng nhận rằng chưa biết vì sao vũ trụ có mặt. Từ đó, một người đề nghị xem xét khả năng có một đấng sáng tạo. Người kia muốn biết giả thuyết ấy giúp giải thích thêm điều gì và vì sao nên chọn nó giữa những khả năng còn lại. Việc thừa nhận mình chưa biết chưa khiến ai phải nhận luôn câu trả lời của người đối diện.\r\n",
+            "\r\n",
+            "Khi đọc một lập luận về sự tồn tại của Chúa, thử viết riêng điều người nói muốn chứng minh và những điều họ mong người nghe chấp nhận từ đầu. Đâu là chỗ hai bên bắt đầu bất đồng?\r\n"
+          ]
+        ],
+        [
+          29,
+          0,
+          [
+            "\r\n",
+            "Trong toàn bộ lịch sử [tư tưởng](https://nhavan.vn/bai-viet/nghi-ngo-nhan-thuc) của nhân loại, hiếm có một vấn đề nào lại mang sức sống bền bỉ và tạo ra những cuộc tranh luận dai dẳng, sâu sắc và đầy cảm xúc bằng câu hỏi mang tính chất bản thể luận: Liệu Chúa có thực sự tồn tại hay không? Khác với những lý thuyết vật lý hay toán học có thể được kiểm chứng thông qua các phòng thí nghiệm, câu hỏi về Thượng Đế vượt ra ngoài giới hạn của thực nghiệm không gian và thời gian, chạm đến cội nguồn của ý nghĩa sự sống và cấu trúc của vũ trụ.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "lich-su-dia-nguc.md": {
+      "before": "4cfd78ea323b326213c99434d1e68f4e105ca7c6d3bae3cffa16d7f6ca787a2b",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Lược sử địa ngục từ Cựu Ước đến Thần khúc",
+      "body_review": {
+        "before": 9447,
+        "after": 9515,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-201933/lich-su-dia-nguc.md"
+      ],
+      "after": "4d90e155b58e6f9fab588e7736bd3641bc1d7a725a4792d02986e08dc033fb29",
+      "delta": [
+        [
+          21,
+          1,
+          [
+            "_Từ nơi ở của người chết đến hình ảnh những kẻ có tội chịu hình phạt đời đời là một quãng lịch sử dài. Những cuộc gặp gỡ giữa các truyền thống tôn giáo quanh Địa Trung Hải đã góp phần thay đổi cách người ta hình dung địa ngục như thế nào?_\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Nếu lần ngược từ những hình ảnh ấy về các văn bản cổ, ta cần hỏi người viết đang nói đến nơi người chết đi về, một cuộc phán xét hay hình phạt dành riêng cho người có tội. Ba ý ấy đã luôn đi cùng nhau chưa?\r\n"
+          ]
+        ],
+        [
+          30,
+          0,
+          [
+            "\r\n",
+            "Trong suốt nhiều thế kỷ, bức tranh về thế giới bên kia của văn minh phương Tây đã bị thống trị bởi những hình ảnh rùng rợn và ám ảnh về một vương quốc chìm trong biển lửa, nơi những kẻ tội đồ phải gánh chịu sự đọa đày vĩnh viễn. Bức tranh này được khắc họa một cách kinh điển và sâu sắc nhất thông qua tác phẩm _Thần Khúc_ của nhà thơ vĩ đại Dante Alighieri, một trụ cột vững chắc của nền văn học phương Tây.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "mua-xuan-den-muon.md": {
+      "before": "62dad6681a7a8a2cb864b6bbdae5890ae55a3a0f57059b16788f41ae0514ab33",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Imbolc và những dấu hiệu đầu xuân ở Ireland",
+      "body_review": {
+        "before": 8467,
+        "after": 8569,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-201933/mua-xuan-den-muon.md"
+      ],
+      "after": "3c929972dbaa71cb274480386897586f75dba84df284390bcacdbe16968ba4b2",
+      "delta": [
+        [
+          20,
+          1,
+          [
+            "_Khi nào mới có thể nói mùa đông đã qua? Trong lịch lễ hội của người Ireland, ngày đầu tháng hai đã gắn với mùa xuân, dù nhiều nơi ngoài trời vẫn còn rất lạnh._\r\n",
+            "\r\n",
+            "Có những buổi sáng lúc mở cửa, điều đầu tiên người ta nghe thấy là tiếng nước nhỏ từ mái nhà. Băng đã tan ở phía có nắng, nhưng ở bên kia hàng rào đất vẫn cứng và tối đến nước có thể đóng băng trở lại. Với người sắp đem hạt ra gieo, điều cần biết là cái ấm sẽ ở lại bao lâu.\r\n",
+            "\r\n",
+            "Một ngày hội có thể lặp lại đúng hẹn hằng năm. Mùa xuân ngoài đồng lại có thể đến sớm ở thửa ruộng đón nắng và muộn hơn ở thửa ruộng nằm khuất sau một triền đồi. Người ta dựa vào dấu hiệu gì để nhận ra mùa đã chuyển?\r\n",
+            "\r\n",
+            "## Lễ hội Imbolc và ý nghĩa của sự chuyển giao mùa màng trong lịch sử văn hóa nhân loại\r\n"
+          ]
+        ],
+        [
+          23,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "nghi-thuc-hang-ngay.md": {
+      "before": "360d92ed61c6c936083b3db2788bf7a26fe193219e26748571a523bae1ca11be",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi nào thói quen trở thành nghi thức?",
+      "body_review": {
+        "before": 10185,
+        "after": 10258,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-201933/nghi-thuc-hang-ngay.md"
+      ],
+      "after": "18eb901dd24e64d0ca0e4a04b317d637ee53498b531673d50c3b6c4243b3ac75",
+      "delta": [
+        [
+          20,
+          1,
+          [
+            "Chẳng hạn, uống một chén trà buổi sáng có thể chỉ là cách chờ cho tỉnh ngủ. Cũng chén trà ấy, nếu cả nhà có hẹn cùng ngồi lại trước khi người đầu tiên đi làm, hôm vắng một người ta sẽ nhận ra ngay chiếc ghế trống. Từ lúc nào việc đun nước, lấy chén và ngồi xuống lại mang thêm ý nghĩa của một cuộc hẹn mà chẳng cần ai nhắc?\r\n"
+          ]
+        ],
+        [
+          23,
+          0,
+          [
+            "\r\n",
+            "Trong bối cảnh của một thế giới hiện đại đầy rẫy những biến động khôn lường, thân phận [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) thường xuyên bị đặt vào một trạng thái thụ động và chông chênh trước những dòng chảy vĩ mô của lịch sử. Thực tế khách quan chỉ ra rằng cuộc sống của chúng ta luôn luôn bị chi phối một cách mạnh mẽ bởi rất nhiều lực lượng khổng lồ bủa vây xung quanh – từ những hệ thống kinh tế phức tạp, những cấu trúc chính trị quyền lực, cho đến những quy luật tất yếu của sinh lý học cơ thể và những biến đổi rộng lớn của sinh thái học tự nhiên – những lĩnh vực mà ở đó, các cá nhân nhỏ bé chúng ta có rất ít hoặc gần như không có chút quyền kiểm soát thực sự nào.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "nguy-trang-ton-giao.md": {
+      "before": "ab6c4dabb1ae82c5948c9d8cfa2efe3d8317f2b66139931fc8fcc9a89edbd188",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Chủ nghĩa khắc kỷ có phải là tôn giáo?",
+      "body_review": {
+        "before": 9362,
+        "after": 9424,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-203238/nguy-trang-ton-giao.md"
+      ],
+      "after": "9b04b9a7f2a8c89b49d71fd85ebc485a7bdd4ce35879dded16379364cf68c965",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Nếu chỉ nhìn thấy một người ngồi im trước khi đi ngủ, ta khó lòng biết họ đang tự hỏi điều gì. Họ đối chiếu việc đã làm với lời dạy của ai? Khi tự nhắc ngày mai phải xin lỗi, họ nghĩ mình có lỗi với người đã nghe lời nặng, với lương tâm hay với cả một đấng thiêng liêng?\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Trong suốt chiều dài thăm thẳm của lịch sử nhân loại, bức tranh về sự tồn tại của [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) luôn được tô điểm và định hình bởi sự hiện diện của các thế lực siêu nhiên. Trong phần lớn lịch sử nhân loại, chúng ta đã sống và nương tựa dưới cái bóng vĩ đại của các vị thần, những thực thể vô hình nhưng lại nắm giữ quyền năng chi phối toàn bộ trật tự của vũ trụ và sinh mệnh của mỗi cá nhân.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "niem-tin-bien-minh.md": {
+      "before": "099c239ef2e8f3735642e1f3c95ef15d359065cdda5727a61bca518b2e076dd6",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Biết trước tương lai, bạn có chọn lại?",
+      "body_review": {
+        "before": 10408,
+        "after": 10521,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-203238/niem-tin-bien-minh.md"
+      ],
+      "after": "bc1f2987e3cc2c4791b5e01ef5c82e3eac80e41b458c695934681d701cb271f9",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Chỉ cần bắt đầu dò xét từng lời người bạn nói, bạn đã làm tình bạn hôm nay khác đi. Có thể bạn thôi kể những chuyện riêng, tìm cớ tránh những cuộc gặp và không giải thích vì sao mình bỗng lạnh nhạt. Ba năm sau, nếu tình bạn đổ vỡ, bạn sẽ nhớ tới lời báo trước hay những lần chính mình đã khước từ một bàn tay đưa ra?\r\n",
+            "\r\n",
+            "Điều khó trong câu chuyện biết trước tương lai nằm ngay ở buổi sáng đầu tiên sau khi biết tin. Bạn sẽ làm gì với một điều mình tin chắc, trong khi mọi người quanh bạn vẫn được quyền ngạc nhiên?\r\n",
+            "\r\n",
+            "## Nghịch lý của sự thấu thị và gánh nặng hiện sinh của con người trong dòng chảy thời gian\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "noi-so-quyet-dinh.md": {
+      "before": "6f59a73e255c6956f4ae6dc1ddcae76998fed3b2deb151027d4b0408313953da",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nỗi sợ hối tiếc chi phối lựa chọn ra sao?",
+      "body_review": {
+        "before": 9032,
+        "after": 9067,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-203238/noi-so-quyet-dinh.md"
+      ],
+      "after": "dc2fb9e4812b76090b0df46f7c744a47b5fc661058ebcf9c6264a97cf033800c",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Có khi ta mua vé chuyến sớm vì sợ lỡ hẹn. Đến lúc biết chuyến sau cũng đến kịp, ta có tiếc giấc ngủ đã mất hay vẫn thấy mình chọn đúng lúc đặt vé?\r\n",
+            "\r\n",
+            "## Bản chất tâm lý học của sự ra quyết định và rào cản của nỗi sợ hối tiếc\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "noi-so-tri-tue.md": {
+      "before": "2db02c38e7bce53c5adbb8b4a33f0ba5385b4d864787ed5eb3e4d65f6fd750c8",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khi Thung lũng Silicon nói về AI như tôn giáo",
+      "body_review": {
+        "before": 11921,
+        "after": 12033,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-203238/noi-so-tri-tue.md"
+      ],
+      "after": "3502ee255ac75d301e9fa134edbb360046a3d45684877495868a0ee3f1d5ff86",
+      "delta": [
+        [
+          28,
+          0,
+          [
+            "Một người dự đoán máy tính sẽ sớm giỏi hơn mình trong công việc đang làm. Một người khác hình dung đến ngày một trí tuệ vượt xa con người có quyền phán xét cách họ đã sống. Cả hai có thể nói về tương lai bằng cùng những chữ như _trí tuệ_ hay _học hỏi,_ nhưng điều khiến họ mất ngủ chưa chắc giống nhau.\r\n",
+            "\r\n",
+            "Gọi niềm tin thứ hai là tôn giáo giúp ta nhận ra những hình ảnh quen thuộc nào? Và phép so sánh ấy bắt đầu gây khó hiểu từ lúc nào, nhất là khi chính người trong cuộc không nhận mình thuộc về một tôn giáo?\r\n",
+            "\r\n",
+            "## Tôn giáo công nghệ và khát vọng siêu việt của con người trong kỷ nguyên số\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          31,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "so-hai-duc-tin.md": {
+      "before": "a2058cf70cf78681f40479149a9c669d5fe230545a5f8a48eee5891e2aaba9d6",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao một số người Mỹ e ngại người vô thần?",
+      "body_review": {
+        "before": 13119,
+        "after": 13236,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-203833/so-hai-duc-tin.md"
+      ],
+      "after": "9b1ab772f399ccbf6c2db0bfbb9630a509372f472723de3eb709acbbbfbdfbc6",
+      "delta": [
+        [
+          23,
+          0,
+          [
+            "Thử đặt ba câu hỏi cho một người vừa chuyển đến nơi ở mới. Khi điền phiếu khảo sát, họ ghi mình theo đạo nào? Trong tháng vừa rồi, họ có đến nơi thờ tự không? Còn ở nhà, họ có giữ thói quen cầu nguyện hay đọc kinh cùng con trước khi đi ngủ không?\r\n",
+            "\r\n",
+            "Có người vẫn nhận mình theo đạo của gia đình nhưng chưa tìm được cộng đồng để sinh hoạt. Có người đến nhà thờ đều đặn vì hát trong ca đoàn mà vẫn băn khoăn về đức tin. Đếm số người theo từng câu trả lời, ta có thể vẽ ra những bức tranh rất khác về cùng một khu phố.\r\n",
+            "\r\n",
+            "## Tự nhận có đạo và thực hành tôn giáo ở Mỹ\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "suy-nghi-cua-chua.md": {
+      "before": "5069cf7f7836b624fecd2fa642262a9e840bc98494b8ef1ac08ae5160d3b098e",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nghĩ đến Chúa có khiến ta dễ nhận rủi ro hơn?",
+      "body_review": {
+        "before": 12632,
+        "after": 12748,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-203833/suy-nghi-cua-chua.md"
+      ],
+      "after": "fd42167ea05567a8a80d9f60e4e582a97f711aa081a9db58880ac081e04618cf",
+      "delta": [
+        [
+          19,
+          1,
+          [
+            "Muốn biết người ấy có thực sự gửi đơn không, ta có thể hẹn hỏi lại sau hạn tuyển dụng. Nhưng ngay cả khi hồ sơ đã được gửi đi, còn nhiều điều ta chưa biết. Có phải sau khi cầu nguyện người ấy thấy cơ hội trúng tuyển cao hơn? Hay họ vẫn nghĩ cơ hội rất thấp, chỉ bớt lo mình sẽ buồn đến đâu nếu bị từ chối?\r\n",
+            "\r\n",
+            "Hai cách giải thích ấy dẫn tới hai câu hỏi khác nhau khi nghiên cứu một quyết định có rủi ro. Người lựa chọn đã đánh giá lại khả năng xảy ra sự việc hay thay đổi cách nhìn về điều mình có thể mất?\r\n"
+          ]
+        ],
+        [
+          22,
+          0,
+          [
+            "\r\n",
+            "Trong [suốt chiều dài lịch sử](https://nhavan.vn/bai-viet/thanh-to-bui-sao) nhân loại, tôn giáo và các hệ thống tín ngưỡng siêu nhiên luôn đóng một vai trò trung tâm không chỉ trong việc kiến tạo nền tảng đạo đức xã hội mà còn trong việc định hình các cơ chế tâm lý cốt lõi của từng cá nhân. Khác với những lăng kính triết học hay xã hội học truyền thống thường đánh giá tôn giáo như một công cụ quản lý đám đông và thiết lập trật tự giai cấp, tâm lý học nhận thức hiện đại tiếp cận niềm tin tôn giáo như một bộ khung diễn dịch – interpretive framework – mang tính sinh tồn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "tam-linh-truc-tuyen.md": {
+      "before": "1b9cb63e39828db4ddd1ddd605864ea975721d599666c1007b8db046f978175b",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Trải nghiệm tâm linh qua màn hình",
+      "body_review": {
+        "before": 10298,
+        "after": 10416,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-203833/tam-linh-truc-tuyen.md"
+      ],
+      "after": "8dc418480104014391577b78d5f813f8b6c28191f1d3458ec8bdb0a3257258d2",
+      "delta": [
+        [
+          222,
+          0,
+          [
+            "Hãy hình dung một người lần đầu mở đường dẫn vào phòng sinh hoạt chung. Trên màn hình có một gương mặt quen thuộc cất lời chào và nhắc mọi người tắt micro. Nếu đó là một đoạn ghi sẵn, người mới đến sẽ hỏi ai khi không nghe được phần hướng dẫn tiếp theo? Nếu có người đang trực, bằng cách nào họ biết tin nhắn riêng của mình sẽ tới tay người ấy?\r\n",
+            "\r\n",
+            "Trước khi bàn xem hình ảnh trên màn hình có đủ sống động không, người tổ chức đã phải quyết định ai đang có mặt, phần nào của buổi gặp được ghi lại và người tham dự có thể rời đi lúc nào.\r\n",
+            "\r\n",
+            "### Hình đại diện của người hướng dẫn\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          225,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "tam-ly-ngoai-cam.md": {
+      "before": "3e2522b7fc29943940818185cbfd67a606168cbf08c3c72e328bfa68058d24e5",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao nhà ngoại cảm đoán trúng ý ta?",
+      "body_review": {
+        "before": 9786,
+        "after": 9902,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-203833/tam-ly-ngoai-cam.md"
+      ],
+      "after": "84dba8d6469666f97fda19cdb42f7ee6e7ac03dc0dd50da45dccd995479082fd",
+      "delta": [
+        [
+          20,
+          0,
+          [
+            "Đừng đổi số vội. Hãy hình dung cả khán phòng cùng viết đáp án lên giấy, gấp lại rồi mới nghe người trên sân khấu đọc ra một con số. Với những ai vừa viết trúng số ấy, có lẽ điều đáng ngạc nhiên nhất là từ nãy đến giờ chưa ai đến gần tờ giấy của mình.\r\n",
+            "\r\n",
+            "Còn nếu được mở tất cả các mảnh giấy, ta có thể hỏi một câu khác. Có bao nhiêu số thật sự được chọn và mỗi số xuất hiện mấy lần? Biết điều đó, ta sẽ hiểu thêm vì sao đoán ý một người và đoán điều nhiều người cùng nghĩ tới lại là hai việc khác nhau.\r\n",
+            "\r\n",
+            "## Vì sao nhiều người cùng nghĩ đến số 37?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          23,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "tham-vong-dao-duc.md": {
+      "before": "c3e7da8bb25f4ba62818d8a6c58abb189cb6e92e8123615e085706de2bf09f0d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tham vọng đạo đức là gì?",
+      "body_review": {
+        "before": 7048,
+        "after": 7164,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-204327/tham-vong-dao-duc.md"
+      ],
+      "after": "7f07bf823905d31fadc2144bf2224edaf68ee9ffc2e811284f251e179dc41bf2",
+      "delta": [
+        [
+          20,
+          0,
+          [
+            "Một sinh viên sắp tốt nghiệp nhận được hai lời mời làm việc. Ở chỗ thứ nhất, em biết rõ sau ba năm mình có thể giữ chức vụ gì, được trả bao nhiêu và cần học thêm những gì để tiến xa hơn. Ở chỗ thứ hai, điều em biết rõ nhất là một việc đang rất cần người làm mà lâu nay ít ai nhận.\r\n",
+            "\r\n",
+            "Nếu hỏi em có tham vọng không, người nghe có thể nghĩ ngay đến công việc đầu tiên. Nhưng giả sử điều em muốn làm trong mười năm tới là giải quyết cho được việc còn bỏ ngỏ kia, ta sẽ dùng chữ nào để gọi mong muốn ấy?\r\n",
+            "\r\n",
+            "## Mở đầu\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          23,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "thien-kien-sac-dep.md": {
+      "before": "e40d830c103362d2d680bd1082ff8adcf4fa05192da29b41594a614fea7aaf31",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao ta dễ nghĩ người đẹp cũng tốt bụng?",
+      "body_review": {
+        "before": 10636,
+        "after": 10695,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-204327/thien-kien-sac-dep.md"
+      ],
+      "after": "97d6464fb56f94eaf86eb8bb1b7e5026b7ad9511c873de2842217b8be6e86fe3",
+      "delta": [
+        [
+          24,
+          1,
+          [
+            "Thử giữ nguyên tấm ảnh và đổi câu hỏi. Nếu chỉ cần chọn người để bắt chuyện trong giờ nghỉ, có lẽ bạn chẳng đòi hỏi thêm bao nhiêu thông tin. Còn để giao cho người ấy giữ tiền chung của cả nhóm, bạn sẽ muốn biết họ đã làm gì trong những lần nhận trách nhiệm tương tự.\r\n"
+          ]
+        ],
+        [
+          27,
+          0,
+          [
+            "\r\n",
+            "Ta vẫn thường đi từ cảm tình với một khuôn mặt đến phán đoán về lòng tốt của người mang khuôn mặt ấy. Trong tâm lý học, đây là một biểu hiện của hiệu ứng hào quang. Ấn tượng thuận lợi ở một phương diện lan sang những phẩm chất mà ta chưa có dịp quan sát.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "thuc-tai-khach-quan.md": {
+      "before": "7d39cf4d29a510ab95ba623509e407cc397d94d8758fc1dfbea85b70e748107a",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Không có Chúa, còn đúng sai khách quan không?",
+      "body_review": {
+        "before": 9393,
+        "after": 9538,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-205923/thuc-tai-khach-quan.md"
+      ],
+      "after": "b99711100726750ab8dce660418f0ae0d43f89b63c2092189f17892d1f52bb96",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Nếu không có Chúa, liệu ta còn có thể nói một việc là đúng hay sai dù người ta nghĩ gì về nó? Cuộc đối thoại _Euthyphro_ của Plato (428? – 348? TCN) đặt ra một câu hỏi liên quan, thường được gọi chung dưới thuật ngữ [nghịch lý](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) Euthyphro.\r\n",
+            "\r\n",
+            "Nếu một việc đúng chỉ vì có lệnh phải làm, liệu cùng một việc ấy có thể trở thành sai vào hôm có lệnh ngược lại? Còn nếu người ban lệnh đã có lý do để chọn việc đúng, ta có thể tìm hiểu lý do ấy ngay cả khi chưa biết ai đã ra lệnh hay không?\r\n",
+            "\r\n",
+            "Đây là hai cách rất khác nhau để giải thích vì sao ta có bổn phận làm một điều. Chúng cũng giúp tách câu hỏi về nguồn gốc của điều thiện khỏi câu hỏi về động cơ của người làm việc thiện. Một người có thể hành động vì tin vào Chúa mà vẫn băn khoăn điều gì khiến hành động của mình đáng được gọi là tốt.\r\n",
+            "\r\n",
+            "## Những hệ quy chiếu đạo đức và nghịch lý nền tảng về thực tại khách quan\r\n"
+          ]
+        ],
+        [
+          28,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "thuong-yeu-dong-vat.md": {
+      "before": "53805dcb81555c04dd968f19b9d3297d22796458b0385a7ed0df4458412afa1a",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Đi lễ thường xuyên có liên quan đến nuôi mèo?",
+      "body_review": {
+        "before": 6544,
+        "after": 6562,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-205923/thuong-yeu-dong-vat.md"
+      ],
+      "after": "c8c6ccbe60a3d832fe83a5ce04f742fe07c9fba1aa84691d94ade938e160ddef",
+      "delta": [
+        [
+          29,
+          1,
+          [
+            "Thay câu hỏi về vật nuôi bằng câu hỏi về cách chăm sóc, ta sẽ gặp những ai?\r\n"
+          ]
+        ],
+        [
+          32,
+          0,
+          [
+            "\r\n",
+            "[Mối quan hệ](https://nhavan.vn/bai-viet/tinh-ban-tri-tue) gắn bó giữa con người và thế giới động vật đã được thiết lập từ thuở bình minh của nền văn minh, trải qua hàng thiên niên kỷ tiến hóa từ sự hợp tác sinh tồn đến sự kết nối cảm xúc sâu sắc. Trong xã hội hiện đại, thú cưng không chỉ đơn thuần là những vật nuôi trong nhà, mà chúng đã trở thành những thành viên thực thụ của gia đình, những tấm gương phản chiếu sinh động nội tâm, thói quen và cả hệ thống niềm tin của người chủ sở hữu.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "trich-dan-dau-kho.md": {
+      "before": "9352d86e5f8b75a0584ca7ba7b86a45688cdc918a1de6ff1e42c73db919738c7",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 10 trích dẫn về khổ đau trong Phật giáo",
+      "body_review": {
+        "before": 10643,
+        "after": 10773,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-210412/trich-dan-dau-kho.md"
+      ],
+      "after": "ec40c0d20e218032b5c9dc5363aaf538057889d08298e42a8c5ee4caf02a8b6a",
+      "delta": [
+        [
+          22,
+          0,
+          [
+            "Khi đang đau, có lẽ ít ai muốn nghe ngay một lời giải thích về lợi ích của đau khổ. Vậy mà nhiều năm sau, cũng người ấy có thể mở lại một trang sách cũ và dừng rất lâu ở một câu mình từng thấy khó chịu. Câu chữ vẫn vậy. Điều đã khác đi có thể là câu hỏi người đọc mang đến.\r\n",
+            "\r\n",
+            "Với những lời bàn dưới đây, thử để ý xem người viết đang tự nhắc mình cách đi qua một ngày khó khăn hay đang khuyên một người khác phải chịu đựng. Một lời tự nhủ có thể nâng đỡ chính người viết vào một lúc nào đó mà chưa chắc đã là điều thích hợp để nói với người đang ngồi trước mặt mình.\r\n",
+            "\r\n",
+            "## Ai đã viết những lời bàn về khổ đau?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "triet-gia-dao-duc.md": {
+      "before": "ff46757a20a95b6e07e0d00a0f63c5471dc8caa2272463e576dda986c4e99ece",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Khổng Tử và Aristotle bàn về đức hạnh",
+      "body_review": {
+        "before": 10137,
+        "after": 10272,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-210412/triet-gia-dao-duc.md"
+      ],
+      "after": "3acf3c2fa224d77f63b7eea74085f8acb8273e92821e446352b078f3d58175f6",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Một đứa trẻ được nhắc phải đứng lên nhường ghế khi người lớn tuổi bước vào phòng. Lúc đầu em làm theo vì người nhà vẫn dặn thế. Một hôm em nhận ra người khách trẻ hơn đang bế con mới là người cần ngồi nhất. Nếu em mời người ấy, em có làm đúng điều đã được dạy không?\r\n",
+            "\r\n",
+            "Đem chuyện nhỏ ấy đến với Khổng Tử (551 – 479 TCN) và Aristotle (384 – 322 TCN), ta có thể hỏi vai trò của lễ trong cách đối đãi với người khác, rồi hỏi vì sao phải tập làm điều tốt nhiều lần mới biết lựa chọn cho phải trong một hoàn cảnh mới. Chỗ khó khi đọc hai người cùng lúc là giữ được nét riêng của mỗi câu hỏi, ngay ở những chỗ lời khuyên nghe có vẻ giống nhau.\r\n",
+            "\r\n",
+            "## Sự hội thoại xuyên không gian giữa các hệ thống triết học đạo đức vĩ đại\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ],
+        [
+          34,
+          1,
+          [
+            "Nhằm giải đáp cho khát vọng tri thức này, một bài viết học thuật chuyên sâu được xuất bản trong tạp chí triết học _Dao_ đã dũng cảm thực hiện nhiệm vụ khó khăn này bằng cách tiến hành so sánh triết lý của Khổng Tử và Aristotle, hai trong số những triết gia vĩ đại và có tầm ảnh hưởng sâu rộng nhất trong toàn bộ lịch sử [nhân loại](https://nhavan.vn/bai-viet/dong-vat-bac-cao).\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "triet-hoc-phuong-dong.md": {
+      "before": "46715461d5ef8a8ff684de8fc607c768c1fa67df277c9272e438daac086989be",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Có một nền triết học phương Đông không?",
+      "body_review": {
+        "before": 9181,
+        "after": 9298,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-210412/triet-hoc-phuong-dong.md"
+      ],
+      "after": "a44fba39c92b33b7ea5690fb470712917215616a23dd2192851c7fd9cbd446d2",
+      "delta": [
+        [
+          20,
+          0,
+          [
+            "Hãy thử mở một cuốn lịch sử triết học ở mục lục. Nếu các chương đầu được chia theo tên từng người, còn hàng trăm năm tranh luận ở một nơi khác lại nằm gọn trong một chương mang tên cả châu lục, người đọc sẽ nhớ được ai đã phản đối ai ở nơi ấy?\r\n",
+            "\r\n",
+            "Cách xếp sách còn ảnh hưởng đến những gì ta đi tìm. Một cuộc đối thoại về bổn phận có thể nằm trong một bộ kinh, một lời chú giải hoặc thư từ giữa hai người học. Ta dùng tiêu chí nào để nhận ra lập luận triết học khi nó đến từ một hình thức viết mà ta ít gặp?\r\n",
+            "\r\n",
+            "## Định kiến châu Âu trung tâm và thách thức trong việc định nghĩa triết học\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          23,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "triet-hoc-tien-bo.md": {
+      "before": "d92032f4af19be392fa2a6c8385537a169794e145ba02e1a4e828491208533a8",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Triết học có tiến bộ không?",
+      "body_review": {
+        "before": 8560,
+        "after": 8677,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-210821/triet-hoc-tien-bo.md"
+      ],
+      "after": "cd76f41afafe4d4dba7c017b2adf6bb8c3959b2b0b61c6a45aa31efc37f37857",
+      "delta": [
+        [
+          21,
+          0,
+          [
+            "Nếu đo bằng số câu hỏi đã có câu trả lời được mọi người chấp nhận, một cuộc tranh luận kéo dài hàng trăm năm có vẻ là một thất bại. Nhưng thử trở lại với một câu hỏi cũ sau khi đã biết một phản ví dụ rất hay. Ta có thể chưa biết phải trả lời thế nào, song đã biết vì sao một câu trả lời từng có vẻ hiển nhiên lại không đứng vững.\r\n",
+            "\r\n",
+            "Liệu việc bớt đi một ngộ nhận có đáng được ghi nhận như một bước tiến? Và làm sao phân biệt điều ấy với chuyện người sau chỉ đổi cách gọi cho một bất đồng đã có từ trước?\r\n",
+            "\r\n",
+            "## Sự tồn tại và thước đo tiến bộ của triết học\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          24,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "tro-chuyen-cuoi-doi.md": {
+      "before": "278253cd009d90560288ef0d62c3a4bda8d99a86271626deb597234902e6c8b0",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Nói với người thân về mong muốn cuối đời",
+      "body_review": {
+        "before": 12366,
+        "after": 12487,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-210821/tro-chuyen-cuoi-doi.md"
+      ],
+      "after": "c42488085c297606faae6a0c4e3ad01123bd2d63a89720c2cc8185bbb89e63e2",
+      "delta": [
+        [
+          21,
+          0,
+          [
+            "Có những gia đình biết rất rõ người thân muốn uống trà gì, thích ngồi gần cửa sổ nào và lúc mệt muốn có người bên cạnh hay thích nằm yên một mình. Đến khi bác sĩ hỏi nếu bệnh nặng hơn người ấy mong được chăm sóc ở đâu, mọi người mới nhận ra chưa ai từng hỏi.\r\n",
+            "\r\n",
+            "Mở lời trong một ngày bình thường có thể khó vì sợ người nghe nghĩ mình vừa được báo tin xấu. Có lẽ nên bắt đầu từ một việc nhỏ mà người ấy muốn gia đình biết, rồi hỏi xem hôm nay họ có muốn nói tiếp không. Một cuộc trò chuyện như thế có thể kéo dài qua nhiều lần gặp.\r\n",
+            "\r\n",
+            "## Sự lảng tránh cái chết và ý nghĩa của việc đối diện với sự hữu hạn\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          26,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "tu-bo-triet-hoc.md": {
+      "before": "904f857b38bbc3510fcc7294114c3415e01dc6c68b0863e3b53c3df6f1b93b25",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao Arendt không nhận mình là triết gia?",
+      "body_review": {
+        "before": 15223,
+        "after": 15353,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-210821/tu-bo-triet-hoc.md"
+      ],
+      "after": "a9cb7e8d488d32f7e84031700be42a19a6eeb9c8e595f89134fc6b31555e58f1",
+      "delta": [
+        [
+          18,
+          1,
+          [
+            "_Hannah Arendt (1906 – 1975) cho rằng triết học thế kỷ XX đã trở nên quá thụ động và trừu tượng. Bà kêu gọi suy nghĩ chủ động chuẩn bị cho chúng ta sống trong thế giới thực._\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Hãy hình dung một người được mời lên truyền hình vì những cuốn sách về tự do, quyền lực và trách nhiệm. Ngay đầu buổi, người dẫn chương trình giới thiệu bà là một triết gia. Bà ngắt lời để nói rằng mình làm công việc khác. Nếu tiếp tục gọi bà bằng tên nghề quen thuộc với khán giả, ta có thể bỏ lỡ chính điều bà muốn giải thích về những cuốn sách ấy.\r\n",
+            "\r\n",
+            "Với Hannah Arendt, điều đáng nghe kỹ là tên bà chọn cho công việc của mình và lý do bà muốn giữ khoảng cách với một truyền thống mà bà hiểu rất rõ. Trong lời từ chối ấy có cả một nhận xét về cách người suy tưởng nhìn người đang hành động.\r\n",
+            "\r\n",
+            "## Khái quát về sự khước từ danh xưng triết gia và triết lý dấn thân của Hannah Arendt\r\n",
+            "\r\n",
+            "Vào năm 1964, nhà báo người Đức Günter Gaus (1929 – 2004) đã mở đầu một cuộc phỏng vấn truyền hình nổi tiếng với nữ học giả Hannah Arendt, bằng việc đặt ra một câu hỏi liên quan đến [trải nghiệm](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2016) của bà khi làm một nữ triết gia trong một ngành nghề học thuật vốn dĩ vẫn chủ yếu do nam giới chi phối.\r\n"
+          ]
+        ],
+        [
+          23,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "tuong-lai-ton-giao.md": {
+      "before": "76f43e15f01638b94c858959ffc8ff52fe5707fefb3088c0e17d38ce2b5f0a13",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Phụ nữ và tương lai của Kitô giáo",
+      "body_review": {
+        "before": 9241,
+        "after": 9365,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-210821/tuong-lai-ton-giao.md"
+      ],
+      "after": "86b04242806e2fea0d48279e7891fb644b6c8e12dd258b19625f07271489525e",
+      "delta": [
+        [
+          20,
+          1,
+          [
+            "_Muốn biết phụ nữ góp phần thế nào vào đời sống của các cộng đồng Kitô giáo, ta thường tìm đến những bảng thống kê. Nhưng liệu những việc phụ nữ làm có được ghi nhận trong đó không?_\r\n",
+            "\r\n",
+            "Giả sử một giáo xứ muốn biết ai đang làm những công việc giúp cộng đồng duy trì sinh hoạt hằng tuần. Nhìn danh sách người đứng đầu, ta có thể biết ai chịu trách nhiệm chính thức. Còn người dạy trẻ, thăm người bệnh, chuẩn bị phòng họp hoặc ghé đón người già mỗi sáng chủ nhật có thể chẳng xuất hiện trong danh sách ấy.\r\n",
+            "\r\n",
+            "Nếu chỉ có một cột ghi tổng số người đến dự lễ, người đọc cũng không biết trong từng nhóm tuổi có bao nhiêu phụ nữ và bao nhiêu nam giới. Muốn bàn đến tương lai của một cộng đồng, ta cần biết hiện tại những ai đang góp mặt và công việc của ai chưa được đếm.\r\n",
+            "\r\n",
+            "## Khởi nguyên của khoảng trống dữ liệu giới tính và bối cảnh nghiên cứu tôn giáo\r\n"
+          ]
+        ],
+        [
+          23,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "van-de-tranh-cai.md": {
+      "before": "79ae3c0b191aa004c38d6ec43ecb4b75d84382796f198cd28c90e532d6249438",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 3 nguyên tắc thảo luận vấn đề gây tranh cãi",
+      "body_review": {
+        "before": 10857,
+        "after": 10959,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-210821/van-de-tranh-cai.md"
+      ],
+      "after": "4ab7a3eeb783c74d06adcee8d394546f90f78365f1064aa1f5d3f3bacabe8087",
+      "delta": [
+        [
+          21,
+          0,
+          [
+            "Giả sử hai người cùng lo giá thuê nhà tăng nhưng phản đối nhau kịch liệt về cách giải quyết. Nếu người này kể lại được điều người kia sợ sẽ xảy ra với gia đình mình, họ đã tiến thêm một bước dù chưa đổi ý về chính sách.\r\n",
+            "\r\n",
+            "Có điều, nhắc lại lời người khác theo cách họ thấy đúng thường khó hơn tìm ra một câu để bác bỏ. Ta cần hỏi thế nào để người đối diện còn muốn sửa chỗ ta hiểu lầm, thay vì phải quay về bảo vệ mình ngay từ đầu cuộc nói chuyện?\r\n",
+            "\r\n",
+            "## Bối cảnh phân cực và yêu cầu cấp thiết về nguyên tắc thảo luận\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          24,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "vo-than-dao-duc.md": {
+      "before": "66fd61f1f053bf416ccd233416b4b0c11494dc07ec3c2ab22970a06726287045",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Vì sao người vô thần hay bị nghi ngờ đạo đức?",
+      "body_review": {
+        "before": 8187,
+        "after": 8357,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-211334/vo-than-dao-duc.md"
+      ],
+      "after": "96f201d59d6dca59687467194aa7687fa89a796c319265c4c898260cc3bec86d",
+      "delta": [
+        [
+          22,
+          0,
+          [
+            "Thử đọc một câu chuyện về người đã nhiều lần làm hại người khác. Người kể cho bạn biết khá rõ người ấy đã làm gì, nhưng không nói một chữ nào về tôn giáo. Nếu sau đó có ai hỏi người ấy có tin vào Chúa không, bạn sẽ dựa vào chi tiết nào trong câu chuyện để đoán?\r\n",
+            "\r\n",
+            "Ở đây có hai điều rất dễ bị đánh tráo. Một cuộc khảo sát có thể ghi nhận người trả lời hay gắn một hành vi xấu với nhóm người nào. Muốn biết hành vi ấy thực sự xảy ra với tần suất ra sao trong mỗi nhóm, ta lại phải đi tìm những dữ liệu hoàn toàn khác. Nhớ sự phân biệt này đặc biệt quan trọng khi đọc một nghiên cứu về định kiến.\r\n",
+            "\r\n",
+            "## Lịch sử của một định kiến và cuộc tranh luận về cội nguồn của nền tảng đạo đức\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ],
+        [
+          166,
+          1,
+          [
+            "Điều cần xem trước khi so hai kết quả là người tham gia đã tự kể về mình, phán đoán người khác hay thực sự được trao một cơ hội để giúp ai đó.\r\n"
+          ]
+        ],
+        [
+          169,
+          0,
+          [
+            "\r\n",
+            "Sự tranh luận học thuật luôn là ngọn lửa thúc đẩy sự tiến bộ của tri thức, và quan điểm của tác giả Dimitris Xygalatas ngay lập tức đã vấp phải những sự phản biện vô cùng mạnh mẽ từ các học giả khác trong cùng lĩnh vực. Đứng trên lập trường bảo vệ sự phức tạp của vấn đề, nhà nghiên cứu Connor Wood, người sáng lập trang blog khoa học nổi tiếng Science on Religion, đã bày tỏ sự không hoàn toàn đồng tình với những kết luận mang tính chất phủ nhận sạch trơn đó.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "vo-than-hanh-vi.md": {
+      "before": "e984edc40fb382f798342420952949b7e23acf5eee8f97bc6db9286de7ecbdbe",
+      "state": "qa-required",
+      "summary": "Lời dẫn | 10 nhận định về lối sống của người vô thần",
+      "body_review": {
+        "before": 12105,
+        "after": 12158,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-211334/vo-than-hanh-vi.md"
+      ],
+      "after": "16bd285fc27b7cc37305470a51775b3a5b8e2cc0c3221bd2bf4621fe77d93570",
+      "delta": [
+        [
+          23,
+          1,
+          [
+            "Một người vẫn ghi tên tôn giáo của gia đình vào tờ khai nhưng không cầu nguyện khi gặp chuyện khó khăn. Người khác không nhận mình thuộc giáo hội nào lại có thói quen cầu nguyện hằng tối. Nếu chỉ hỏi một trong hai câu, ta sẽ xếp họ vào nhóm nào?\r\n"
+          ]
+        ],
+        [
+          26,
+          0,
+          [
+            "\r\n",
+            "Trong suốt tiến trình lịch sử phát triển của nhân loại, tôn giáo đã luôn đóng vai trò là một trong những thiết chế [xã hội](https://nhavan.vn/bai-viet/hoc-cach-that-bai) quyền lực nhất, định hình hệ thống giá trị đạo đức, cung cấp các khung diễn ngôn về ý nghĩa sự tồn tại và kiến tạo nên sự gắn kết cho các cộng đồng rộng lớn. Từ những nền văn minh cổ đại cho đến các xã hội cận đại, niềm tin vào một hoặc nhiều đấng siêu nhiên không chỉ là chỗ dựa tinh thần mà còn là nền tảng để hợp thức hóa luật pháp và các trật tự chính trị.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "xoa-diu-tram-cam.md": {
+      "before": "aed371b62b186e5e27c107f31edff5fbd707d24ef161b79f2f563d99f62b12a9",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Đức tin có giúp giảm triệu chứng trầm cảm?",
+      "body_review": {
+        "before": 9670,
+        "after": 9719,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-211334/xoa-diu-tram-cam.md"
+      ],
+      "after": "0ed7eaa5c3e8441edf0d4926cf93b0fc9b978d8f36c2d14452682837115c7fe7",
+      "delta": [
+        [
+          20,
+          1,
+          [
+            "_Ở một số người, đức tin gắn với cảm giác cuộc sống có ý nghĩa. Khi những người ấy cũng cho biết họ ít gặp triệu chứng trầm cảm hơn, ta có thể rút ra điều gì từ mối liên hệ ấy? Khảo sát này có đủ để kết luận về hiệu quả điều trị hay không?_\r\n",
+            "\r\n",
+            "Chẳng hạn, hai người cùng đến một nơi sinh hoạt tôn giáo mỗi tuần. Một người coi niềm tin là chỗ dựa để sắp xếp lại đời sống sau một mất mát. Người kia đến vì có bạn đón đi và muốn gặp những người quen. Đếm số buổi có mặt chưa giúp ta biết hai người tìm được điều gì ở đó.\r\n",
+            "\r\n",
+            "Khi đọc kết quả, cũng cần phân biệt điểm số trên bảng hỏi về triệu chứng với chẩn đoán của người làm chuyên môn. Mối liên hệ giữa hai thang điểm chưa cho biết điều gì đã giúp một người cụ thể bớt bệnh.\r\n",
+            "\r\n",
+            "## Cuộc khủng hoảng trầm cảm toàn cầu và vai trò của hệ thống tín ngưỡng\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ],
+        [
+          36,
+          1,
+          [
+            "Để tìm hiểu vai trò của [tôn giáo](https://nhavan.vn/bai-viet/nguoi-tre-truong-thanh), có thể hỏi người tham gia về vị trí của đức tin trong đời sống của họ, về ý nghĩa họ tìm thấy trong những việc thường ngày và những triệu chứng họ đang gặp. Những câu hỏi ấy không thay thế việc thăm khám và điều trị trầm cảm.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Ở đây cần phân biệt lời ví von của [nhà khoa học thần kinh](https://nhavan.vn/bai-viet/y-thuc-ngac-nhien) Robert Sapolsky (1957) với một kết luận lâm sàng. Cảm giác đời sống có ý nghĩa có thể là chỗ dựa cho một người đang gặp khó khăn. Từ lời kể ấy, ta chưa thể kết luận đức tin tác động lên cơ thể như thuốc chống trầm cảm hay mang lại hiệu quả tương đương.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "Một cộng đồng có thể nâng đỡ người gặp khó khăn, nhưng nếu thành viên bị buộc phải im lặng trước những lời miệt thị người khác, áp lực phải thuận theo số đông có thể cản trở [khả năng tư duy](https://nhavan.vn/bai-viet/nhan-biet-tu-duy) độc lập của họ. Chỉ biết một người có tham gia sinh hoạt tôn giáo chưa cho biết họ đang được hỗ trợ hay đang chịu thêm áp lực.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "bai-hoc-cuoi-nam-2018.md": {
+      "before": "1a83e3490e38beac9ec14574a41bcdb31604f3d4c6d3c7012944c8aa18d85c29",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Tuổi trẻ này đẹp nhất là những ngày nào?",
+      "body_review": {
+        "before": 3904,
+        "after": 3926,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-211934/bai-hoc-cuoi-nam-2018.md"
+      ],
+      "after": "4aad7d7589c6dc168403164e82abdfe8227e3da6f9b125654ee82945e77487c8",
+      "delta": [
+        [
+          25,
+          0,
+          [
+            "Chẳng hạn, có tấm ảnh phải nhìn lại ngày chụp mình mới để ý hôm ấy đã gần Tết đến thế nào.\r\n",
+            "\r\n",
+            "## Cảm giác đợi về nhà ngày Tết là như thế nào?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          30,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "bong-bong-nft.md": {
+      "before": "5245f2975c3b5fa068d816ab1679b23e57b81e3cd881f8ee25820d10618fad29",
+      "state": "qa-required",
+      "summary": "Lời dẫn | NFT có phải bong bóng đầu cơ không?",
+      "body_review": {
+        "before": 10272,
+        "after": 10402,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-212144/bong-bong-nft.md"
+      ],
+      "after": "3b90c142edf7d5108f1b2b20427c49c1b877e65888b74ef955ab6d0635b7881c",
+      "delta": [
+        [
+          24,
+          0,
+          [
+            "Giả sử một họa sĩ đưa tranh lên mạng. Bạn có thể lưu bức ảnh vào máy, mua một bản in có chữ ký để treo trong phòng hoặc mua một token mà người bán giới thiệu là gắn với tác phẩm ấy. Sau ba việc đó, bạn đang giữ ba thứ khác nhau. Nếu muốn dùng tranh làm bìa sách, bạn vẫn phải xem ai có quyền cho phép việc sử dụng này.\r\n",
+            "\r\n",
+            "Câu hỏi ấy càng đáng đặt ra khi một món đồ đang được mua đi bán lại với giá cao. Người mua sau có thể kiểm tra lịch sử chuyển token, nhưng họ còn cần biết hình ảnh được lưu ở đâu, ai tạo ra token và người tạo có quyền gì đối với tác phẩm.\r\n",
+            "\r\n",
+            "## Nhận thức lại về giá trị của tài sản không thể thay thế trong kỷ nguyên công nghệ số\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          27,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "can-bang-cuoi-tuan.md": {
+      "before": "1c556a75989798eb6863fec87ab721ae21424dad94b84ebf7e4a852db8bde688",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Làm sao để cuối tuần thật sự được nghỉ?",
+      "body_review": {
+        "before": 7144,
+        "after": 7263,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-212144/can-bang-cuoi-tuan.md"
+      ],
+      "after": "d00beb792e8344beab5c7f6fa16efcc9a1d27af6a3fbeed72b18ed3528846bad",
+      "delta": [
+        [
+          22,
+          0,
+          [
+            "Có người vừa hết giờ làm đã muốn lao ngay vào một trận cầu. Có người nghe đến chuyện phải hẹn giờ, thay quần áo và chạy thêm một quãng đường thì chỉ mong được nằm dài ở nhà. Nếu cả hai đều thấy dễ chịu hơn vào sáng thứ hai, ta biết được gì từ việc so số giờ họ đã nằm nghỉ?\r\n",
+            "\r\n",
+            "Khó hơn là trường hợp đã tắt máy từ chiều thứ sáu mà đến tối chủ nhật vẫn còn tập dượt trong đầu một cuộc họp. Công việc không lấy thêm một ô nào trên lịch, nhưng nó đã chen vào những lúc đáng lẽ ta được tự chọn mình muốn nghĩ đến điều gì.\r\n",
+            "\r\n",
+            "## Nghỉ làm rồi, vì sao vẫn thấy mệt?\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          25,
+          2,
+          []
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    },
+    "danh-tinh-ky-thuat.md": {
+      "before": "6487136b21a10444285563e8a5d3e1477f86b03cc4f03caa8bca5076ff2df72d",
+      "state": "qa-required",
+      "summary": "Lời dẫn | Danh tính kỹ thuật số trong kỷ nguyên Web3",
+      "body_review": {
+        "before": 10801,
+        "after": 10859,
+        "exception": null
+      },
+      "reason": "Trả nội dung về dưới đề mục theo nhật ký cũ. Viết lời dẫn theo câu hỏi của bài và liên hệ giữa các mục.",
+      "checks": "Đọc hai phía, kiểm cây đề mục, chữ dẫn, SHA, YAML, ảnh, URL, Markdown và bảng.",
+      "sources": [
+        "tracking/20261231-212630/danh-tinh-ky-thuat.md"
+      ],
+      "after": "b7c0e1bf398d4cc46328f9059c0baa9d9f272e5ae3f1a84ffdcc79e043efc727",
+      "delta": [
+        [
+          25,
+          1,
+          [
+            "Hãy lấy việc xuất trình bằng tốt nghiệp khi xin việc. Nhà trường xác nhận bạn đã hoàn thành chương trình, bạn chọn nơi gửi văn bằng, còn đơn vị tuyển dụng muốn biết giấy tờ ấy có đúng do trường cấp không. Ba bên cần biết những gì về nhau để kiểm tra một thông tin ấy?\r\n"
+          ]
+        ],
+        [
+          28,
+          0,
+          [
+            "\r\n",
+            "Khi nền văn minh nhân loại chính thức bước vào một giai đoạn phát triển hoàn toàn mới mang tên kỷ nguyên mạng lưới toàn cầu thế hệ thứ ba, những nền tảng kiến trúc xoay quanh khái niệm về sự tồn tại của [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) trên không gian mạng đang trải qua một cuộc cách chuyển mình mang tính lịch sử.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T19:00:20.981663+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "Trả đề mục về đúng mạch nội dung và viết thêm phần dẫn riêng theo chủ đề.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T19:00:20.981663+07:00"
+}

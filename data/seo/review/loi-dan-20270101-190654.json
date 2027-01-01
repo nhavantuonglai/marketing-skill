@@ -1,0 +1,610 @@
+{
+ "summary": "39 bài, 65 vị trí, 5420 chữ dẫn mới, ròng 5418 chữ. 0 E, phục hồi đủ delta. Lũy kế 456 vị trí trên 344 bài.",
+ "prior": "20270101-190013",
+ "articles": {
+  "di-san-trung-hoa.md": {
+   "before": "2187e9080608fb3622eb38502b41bd7e01b77a120216051c51085cc91aadc834",
+   "after": "a2ccc3095a840f3ac563491dd36ea368d8239cb2d3ed486150fdcac6c198f9a1",
+   "headings": [
+    [
+     393,
+     "### Sơ lược về giai đoạn lịch sử Trung Hoa trung đại",
+     70
+    ],
+    [
+     392,
+     "### Sơ lược về giai đoạn lịch sử thời Minh",
+     50
+    ],
+    [
+     391,
+     "### Sơ lược về giai đoạn lịch sử thời Đường – Tùy",
+     32
+    ]
+   ],
+   "net": 152
+  },
+  "dieu-chinh-phap-luat.md": {
+   "before": "8fa201d66e9d498bf11e352e19f9fc644663ee670f279f40637e54fdca1f7924",
+   "after": "5daae64303a08281ffb48f04854aaf07473b380fd001c947cee731d13db4a873",
+   "headings": [
+    [
+     395,
+     "### Pháp luật như một thực thể quen thuộc nhưng gây tranh cãi",
+     41
+    ],
+    [
+     394,
+     "## Tình thế tư tưởng",
+     118
+    ]
+   ],
+   "net": 165
+  },
+  "giam-rac-thai-nhua.md": {
+   "before": "0d924189a3ef9d89eea0a231408967fb41fa83d7eedff5678414e5e065c55f25",
+   "after": "64cd567ee7af7d209413bd9f8f77ec28c5403943e78ec822a4033bbf4a45ddd0",
+   "headings": [
+    [
+     396,
+     "## Nhựa từng là lựa chọn thân thiện với môi trường, tiện lợi với người dùng",
+     123
+    ]
+   ],
+   "net": 15
+  },
+  "im-lang-dung-nguoi.md": {
+   "before": "074908ed3c799ed3199372df963c9394c56fba6a221c145a76fe7763ff1e488f",
+   "after": "a2f55056ca485c837cb9e4661bc30f58e8cd497eea28073da47ef124aad3cfc6",
+   "headings": [
+    [
+     399,
+     "### Những khoảnh khắc đơn giản tạo nên tình yêu lâu dài",
+     14
+    ],
+    [
+     398,
+     "### Xây dựng mối quan hệ trên nền tảng của những khoảnh khắc thật",
+     32
+    ],
+    [
+     397,
+     "### Hình ảnh tình yêu trong những khoảnh khắc không lời",
+     19
+    ]
+   ],
+   "net": 65
+  },
+  "kim-ham-khoa-hoc.md": {
+   "before": "ffb826b5ac73b1aa58e18120d8d4ac26efb74e8cfbad4a1b9d9b3cc36bc28d64",
+   "after": "d5dc6e482d60820271162e7d6d9db308f1cd383b25456142d7abdc803a735fa0",
+   "headings": [
+    [
+     400,
+     "### Những thành tựu công nghệ Việt Nam từng đạt được trong lịch sử",
+     21
+    ]
+   ],
+   "net": 21
+  },
+  "nghe-thuat-mo-ho.md": {
+   "before": "216448f78a196bc674327dc1f49ac3bef257896e0700477e5a16f9748600518d",
+   "after": "8ccce23883734639edda64de292d467f9c4ab083389e3b9c1d5d2b50ead93f4a",
+   "headings": [
+    [
+     405,
+     "### Nhật ký, đọc sách và học nhạc – Nuôi dưỡng thế giới nội tâm",
+     30
+    ],
+    [
+     404,
+     "### Khi đam mê trở thành phương kế sinh nhai",
+     69
+    ],
+    [
+     403,
+     "### Bí ẩn sống ở những phần không cần nhân chứng",
+     80
+    ],
+    [
+     402,
+     "### Chiều sâu được tạo ra trong những giờ bạn dành cho bản thân",
+     88
+    ],
+    [
+     401,
+     "### Sự tuyệt vọng có hương riêng của nó",
+     86
+    ]
+   ],
+   "net": 353
+  },
+  "tinh-yeu-trao-em.md": {
+   "before": "cdc638e360d1969f0f44bb4af84b9a1d1f3572fd9335aa3c762c411b406b8a0c",
+   "after": "45af50fb70609cd333a2a7625c5d82eb4dac66c2a4e5d8dea1d0fafe806dbe8d",
+   "headings": [
+    [
+     406,
+     "## Bản chất phản chiếu của cái tôi và sự vĩnh cửu của tình yêu trong nghịch lý chia ly",
+     127
+    ]
+   ],
+   "net": 127
+  },
+  "bac-thang-nang-luong.md": {
+   "before": "1e5de52088c084a84da4841fba98d9b210b4b8a44c10f0ff61f7223be2d1163f",
+   "after": "a3b28b87835e85227800ea8c03a93a69346007e6193fb0d1fc163c1c6ce47070",
+   "headings": [
+    [
+     407,
+     "## Khái quát về chuỗi bước xuống bậc thang năng lượng trong vũ trụ học hiện đại",
+     128
+    ]
+   ],
+   "net": 128
+  },
+  "ban-the-song-song.md": {
+   "before": "c3ef273b051393557ebd66802c76a5af37362a5dc75b8de65d772d2b8190b59f",
+   "after": "0d40beec6702e84914a0f202c2f386c4c5b754bcd934baaefc2614874350c50c",
+   "headings": [
+    [
+     413,
+     "### Sự phức tạp thừa thãi của Lý thuyết dây",
+     78
+    ],
+    [
+     412,
+     "### Đa vũ trụ từ lạm phát và từ lý thuyết dây khác nhau thế nào?",
+     87
+    ],
+    [
+     411,
+     "### Tính bất biến của hằng số trong vũ trụ quan sát được và sự biến thiên trong Đa Vũ Trụ dây",
+     49
+    ],
+    [
+     410,
+     "### Quá trình giãn nở theo cấp số mũ và sự hình thành Big Bang cục bộ",
+     48
+    ],
+    [
+     409,
+     "### Sự chồng chập trạng thái và tính bất định của thế giới vi mô",
+     53
+    ],
+    [
+     408,
+     "## Mở đầu",
+     133
+    ]
+   ],
+   "net": 448
+  },
+  "cau-hoi-su-song.md": {
+   "before": "6960ad3d5dfaf3eafbeec1949ea01a93420d511c345132974423751e97071e53",
+   "after": "e3b62d3ec3125a4262ce929d9115b3c2c8bc7e96900ccd5652b1f2bdceba9f4b",
+   "headings": [
+    [
+     414,
+     "## Lời giải mã từ các vì sao và những giới hạn của nhận thức sinh học vũ trụ",
+     119
+    ]
+   ],
+   "net": 119
+  },
+  "cay-su-song-thien-ha.md": {
+   "before": "601a62548db06c8f3fcdd1019ee354e8fe4347e27d616f102fd82f37b4ebd83d",
+   "after": "9209963a8e959914e796486c9de1fb1c1016ae2d409b7db80dec5cb39fa31bc9",
+   "headings": [
+    [
+     415,
+     "## Mở đầu",
+     139
+    ]
+   ],
+   "net": 150
+  },
+  "cuoc-song-vu-tru.md": {
+   "before": "dbd73f253e1d1fdeb55bb74a280946566f08238466cec1c9982b1251fac90e81",
+   "after": "41ce7e001531813b421da6bef24d155c05758166f473af3081b8c8b6151563d9",
+   "headings": [
+    [
+     416,
+     "## Sự tìm kiếm sự sống ngoại hành tinh và vị thế độc tôn của nhân loại trong vũ trụ",
+     120
+    ]
+   ],
+   "net": 130
+  },
+  "da-vu-tru-ton-tai.md": {
+   "before": "3e25dcc12b5fa4654bd56175d87cd8a2703f5c516387ab2e6f240fe0cf327fcf",
+   "after": "c2ad5c379942a8f9351d372f013511e79d67d7bc145c4e86534ad521b45bfdc3",
+   "headings": [
+    [
+     418,
+     "### Động lực học của đồi lạm phát và quá trình hầm lượng tử",
+     20
+    ],
+    [
+     417,
+     "## Nghịch lý định vị Vụ nổ lớn và bản chất của sự giãn nở không gian",
+     116
+    ]
+   ],
+   "net": 136
+  },
+  "danh-sap-lo-den.md": {
+   "before": "b443e7b70da68b82eb5cb93c8e530a237e0e16f0b0df4fb1d146469eed4ff336",
+   "after": "db00eeb4f1e005e9694d371b6ec116ba5b1bd59964b371ee3faa71aa6e9bbf18",
+   "headings": [
+    [
+     419,
+     "## Sóng hấp dẫn và giới hạn năng lượng cực đại trong cấu trúc vũ trụ học",
+     128
+    ]
+   ],
+   "net": 128
+  },
+  "dat-do-sao-hoa.md": {
+   "before": "3bfb3937505d769ca2ce91855063b3ccde4e85f870f7907aea063974bd98144e",
+   "after": "01f50bb9a5cb9e2ab5f8ed635ac215020acff7a2ae6a9dd884be19504404bddc",
+   "headings": [
+    [
+     420,
+     "## Động lực học bề mặt và sự phân bố không đồng nhất của sắc đỏ",
+     109
+    ]
+   ],
+   "net": 109
+  },
+  "du-hanh-thoi-gian.md": {
+   "before": "36cb2c6afab62e31a3926fb0b96351c59134c239c9fe9af9fa9b2068a811dc6a",
+   "after": "a8dd1489ec19701729f907e6a2e1b85f011cb41be90ceb54639f529e281d13f3",
+   "headings": [
+    [
+     423,
+     "### Sự không phẳng của không thời gian và Cầu Einstein – Rosen",
+     41
+    ],
+    [
+     422,
+     "### Khoảng không – thời và sự đánh đổi giữa không gian và thời gian",
+     32
+    ],
+    [
+     421,
+     "## Mở đầu",
+     132
+    ]
+   ],
+   "net": 230
+  },
+  "dua-rac-vao-mat-troi.md": {
+   "before": "1231f5c4f41b4424931466d552abfc47084caa9c65c79952c814d2abc6aeb1b1",
+   "after": "611b8dc2abbd09fc3f7806daf23a066377c04f23f2cbfd0c1fcf53001d8fdcc1",
+   "headings": [
+    [
+     424,
+     "## Vì sao lại nghĩ đến việc đưa rác vào Mặt Trời?",
+     122
+    ]
+   ],
+   "net": 122
+  },
+  "electron-su-song.md": {
+   "before": "1841e88801914fe7fe03e8355f6541224f783b9864bfc99f66b51bca6edb4bf6",
+   "after": "01ac65660fdd542ef8eedd58f619bf451849222fc419715a9977c9f9eb8e37fc",
+   "headings": [
+    [
+     425,
+     "## Sự vi chỉnh của vũ trụ và câu đố về các hằng số cơ bản",
+     134
+    ]
+   ],
+   "net": 141
+  },
+  "hanh-tinh-mo-coi.md": {
+   "before": "8873ce06cba2706a1e3054b61702f8f67aaa2405f6bfa584c14452494b76413e",
+   "after": "b593a18a10d0056749000c0dcccf83888cebce9dc848ae31eaa166d2a60cc5dc",
+   "headings": [
+    [
+     426,
+     "## Sự tồn tại tĩnh lặng của các hành tinh mồ côi trong vũ trụ",
+     23
+    ]
+   ],
+   "net": 23
+  },
+  "hanh-tinh-su-song.md": {
+   "before": "1a2658b507fb82cfd3a9bd10ab2abe471dab272a37a2e185d8f68e686c3e1341",
+   "after": "842023fd43ad405c7ed7a6b0f5047575cc200d9a926b17a39536e041678152c2",
+   "headings": [
+    [
+     427,
+     "## Kỷ nguyên khám phá ngoại hành tinh và định nghĩa lại giới hạn của sự sống trong vũ trụ",
+     81
+    ]
+   ],
+   "net": 81
+  },
+  "hap-dan-lo-den.md": {
+   "before": "4f5dd2375c5001a2b9e59a8c98d10f3a5496063502b3dc6a6c79c25d36506a6b",
+   "after": "20c3e3be84e92f5ca904a9d5173f2c240a0398d99a591b6463ead942c466b07b",
+   "headings": [
+    [
+     430,
+     "### Sóng hấp dẫn như những gợn sóng của không thời gian",
+     33
+    ],
+    [
+     429,
+     "### Sự uốn cong của không thời gian và chân trời sự kiện",
+     53
+    ],
+    [
+     428,
+     "## Khúc dạo đầu của những thực thể quyền năng nhất vũ trụ",
+     123
+    ]
+   ],
+   "net": 217
+  },
+  "hinh-dang-su-song.md": {
+   "before": "ce79a83057611b5002e9ecce26ea6e32abea905eae7697bd19b062ec9dffcf60",
+   "after": "60d9924036ab3724aee784479f4037178e0ead90ec9e3de851b7e7a9f1ac54a9",
+   "headings": [
+    [
+     431,
+     "## Mở đầu",
+     23
+    ]
+   ],
+   "net": 23
+  },
+  "hinh-dang-vu-no-lon.md": {
+   "before": "c471e6fa5782d5b5842cbd078ee73ccd8f19f1b7b6706148b4ac7df2c401a0d8",
+   "after": "19c32bc01de34d25dbb18e7a5117c5c1722f7ff0cebf0babadef1914b75bdc51",
+   "headings": [
+    [
+     432,
+     "## Sự tái hiện lịch sử vũ trụ qua lăng kính đồ họa",
+     124
+    ]
+   ],
+   "net": 124
+  },
+  "ket-cau-cheshire.md": {
+   "before": "c9dad176a0d861b7510145b07ef5f5f818fb6d8e99137f2beb277f4064ed85ce",
+   "after": "381c795bd08f5ec0d5bbd2a5e071cc851afad6082a66b82906e3122df7a301db",
+   "headings": [
+    [
+     433,
+     "## Sự lan truyền sóng và cấu trúc của không gian",
+     130
+    ]
+   ],
+   "net": 130
+  },
+  "ket-cau-thoi-gian.md": {
+   "before": "89a88487527099c81f0da110c1585651ed5780dbff25e698a44279ba07fae5ff",
+   "after": "578e4ee76f42cdb12ae6ff39cf2e3729fa989d89bfb8d33688c9036735875ef3",
+   "headings": [
+    [
+     434,
+     "## Sự thống nhất và dị biệt của cấu trúc không – thời gian",
+     123
+    ]
+   ],
+   "net": 123
+  },
+  "ket-cuc-vat-ly-hat.md": {
+   "before": "b6926924a05689640ceae55faba986b0f50b295e4e63b1d9bba436c4392e1156",
+   "after": "d0a33361a1bb8ee231aff28108eec993c2d10b263b11c2bf55dfd50cfbf48506",
+   "headings": [
+    [
+     435,
+     "## Hành trình khám phá vật chất và tương lai của vật lý hạt",
+     119
+    ]
+   ],
+   "net": 111
+  },
+  "khong-gian-sau-tham.md": {
+   "before": "598b16d1537623746063ddd92d82ec6cc50b4f984862314ff5cb54152bb30edf",
+   "after": "bd9bfa3221df38accdb46f8706865b3ade4f4331a52ecd5a9312af5f0ddaa632",
+   "headings": [
+    [
+     437,
+     "### Sự tiêu biến của nguồn sáng dị thường trước các phân tích toán học chính xác",
+     23
+    ],
+    [
+     436,
+     "## Khám phá bản chất của bóng tối trong không gian sâu thẳm và hành trình giải mã nền quang học vũ trụ",
+     112
+    ]
+   ],
+   "net": 135
+  },
+  "kiem-tra-nhan-loai.md": {
+   "before": "e05188c80e76b530581b5d066348a71b32594a8a0af2fe7bbce73fe62eb4de8f",
+   "after": "659662acc1f8f0ae28a0dbe0f66db4ba8f2532699af4a18e16c64466718e020c",
+   "headings": [
+    [
+     438,
+     "### Lỗ hổng trong việc xử lý thông tin chuyên ngành vật lý và toán học cơ bản",
+     20
+    ]
+   ],
+   "net": 20
+  },
+  "lao-hoa-dau-chan.md": {
+   "before": "48f01493658f9b14fe2a15b1678bf7451f5a3c81c0954ed6c1f68bd643505aea",
+   "after": "4b982cd9db316e47638a4d5c2ae0d4f8b2d3c744ac5946a6e6182fd76e8a0cb9",
+   "headings": [
+    [
+     442,
+     "### Sự chính xác tuyệt đối của đồng hồ nguyên tử",
+     67
+    ],
+    [
+     441,
+     "### Dịch chuyển Doppler tương đối học do chuyển động",
+     66
+    ],
+    [
+     440,
+     "### Sự bất biến của các quy luật vật lý và mức năng lượng lượng tử",
+     58
+    ],
+    [
+     439,
+     "## Lời mở đầu – Sự ảo tưởng về thời gian tuyệt đối và chân lý của Thuyết Tương đối",
+     123
+    ]
+   ],
+   "net": 320
+  },
+  "loai-nguoi-co-don.md": {
+   "before": "081cb4d02227682271878fc793a04a94f9be0ff6154151c97c15e3a1a1430f95",
+   "after": "5c33e3ebaa4837e04a3ff92057d53b111ebbc6a19f22794020bfb5bb19a9b487",
+   "headings": [
+    [
+     443,
+     "## Mở đầu",
+     118
+    ]
+   ],
+   "net": 118
+  },
+  "luat-hap-dan-co-ban.md": {
+   "before": "4ebea60b1b70e706de2bbd5b9c6311d3c53ede6cb9b141c524a8f8bfde7161ba",
+   "after": "dae6dea6d4188b0fbaa65deac24d223f67f3c4c1a897424f23f77b371a22d49e",
+   "headings": [
+    [
+     444,
+     "## Cuộc hành trình từ cơ học cổ điển đến thuyết tương đối tổng quát",
+     126
+    ]
+   ],
+   "net": 139
+  },
+  "luong-tu-song-song.md": {
+   "before": "a45d33d25edc96176048498a3d39a25f49afb546eb29c947b5d9e64a35de6763",
+   "after": "9633c884b2c757b627019d249beeec91a08b411562287ec790f6ac7d994ec622",
+   "headings": [
+    [
+     445,
+     "## Sự rạch ròi giữa đột phá công nghệ và những ảo tưởng truyền thông trong tính toán lượng tử",
+     128
+    ]
+   ],
+   "net": 139
+  },
+  "mat-troi-giam-luong.md": {
+   "before": "5f474dfa41b0e4a89d8eeaedb6b779d7a97fb048dd75c379ed7458411b3d3f06",
+   "after": "db49539be9c27f0b54af150b93f1598291462af231bba2ce9e0f1ea95c1ad0c1",
+   "headings": [
+    [
+     446,
+     "## Khúc dạo đầu của vũ trụ và mối quan hệ năng lượng giữa Trái Đất cùng Mặt Trời",
+     111
+    ]
+   ],
+   "net": 111
+  },
+  "mat-xich-lo-den.md": {
+   "before": "5475d127b96cadfaa57bcfc2971513bd015e9c78d0618c828b995a630404cd60",
+   "after": "d325780fbc27eb334eae8880e95540bb187ed4e3597a1030183f3f7fd1138b5d",
+   "headings": [
+    [
+     447,
+     "## Sự vĩ đại của lực hấp dẫn và khoảng trống nhận thức trong hệ thống phân loại lỗ đen",
+     114
+    ]
+   ],
+   "net": 114
+  },
+  "mua-dong-toi-nhanh.md": {
+   "before": "55c3733a27ff77249898d25cecd166ae0739e0a88f2e1a16818a1f0cf13e0232",
+   "after": "2b90b5b01daea9ee3a37fca3cdf67a3e00134c1bda0eeb1a1b45b8daa4fe9bc5",
+   "headings": [
+    [
+     448,
+     "## Sự nhận thức ánh sáng và bóng tối qua các mùa",
+     138
+    ]
+   ],
+   "net": 156
+  },
+  "mui-ten-thoi-gian.md": {
+   "before": "24156885c26da9b49297a6d0288d466a8a814b1f3992ceb1cec912d499647198",
+   "after": "e675958ff52ea590510f463abab3347b2aaa476eab64adf8d55415eec1a9d243",
+   "headings": [
+    [
+     452,
+     "### Từ trạng thái đặc biệt của Vụ Nổ Lớn đến sự can thiệp của nhận thức và lượng tử",
+     80
+    ],
+    [
+     451,
+     "### Bản chất của Entropy – Xác suất thống kê và sự hỗn loạn",
+     61
+    ],
+    [
+     450,
+     "### Sự mâu thuẫn giữa phương trình vật lý và tính hướng của hiện thực",
+     82
+    ],
+    [
+     449,
+     "## Khái quát về mũi tên thời gian và sự cảm nhận hiện sinh của con người",
+     103
+    ]
+   ],
+   "net": 325
+  },
+  "nang-luong-vat-chat-toi.md": {
+   "before": "8bf976d1ab986677a8b9042323d124d581cf75779751ea19f06a49e152160233",
+   "after": "783e03155bef74e6900cce9967d236daab10f40c073818ab22c4a77ead7c1e6c",
+   "headings": [
+    [
+     453,
+     "## Vật chất tối và Năng lượng tối trong cấu trúc vũ trụ",
+     117
+    ]
+   ],
+   "net": 117
+  },
+  "nguon-goc-sieu-tan-tinh.md": {
+   "before": "0485d0f42f1c6715abfec16ee3b5a2d2e1d9ce11716c6296de875f3e582fd902",
+   "after": "b5c94b104482b3fea5e486679bc9e45969356c01a060ea5c97758ca403db8796",
+   "headings": [
+    [
+     454,
+     "## Sự tiến hóa của nhận thức vật lý thiên văn đối với siêu tân tinh",
+     106
+    ]
+   ],
+   "net": 106
+  },
+  "than-kinh-tam-tri.md": {
+   "before": "065d99778e6e259a980738ec6d1ccf9c910dc33ee92846075960127064e2d881",
+   "after": "fd76d887cf9bdc3d9985de3367aadc75cca4823913741ae52ab8af063402c2d4",
+   "headings": [
+    [
+     455,
+     "### Đối tượng nghiên cứu",
+     47
+    ]
+   ],
+   "net": 47
+  }
+ },
+ "pending": [],
+ "other": {
+  "than-kinh-tam-tri.md": "Phục hồi H3 trước định nghĩa neurotheology. Đã có 202 chữ dẫn chưa kể phần bổ sung.",
+  "toi-uu-seo.md": "Đã có lời dẫn mới trong phiên 175007. H3 đứng trước đoạn khám phá URL, không cần dời.",
+  "lam-tuong-chanh-niem.md": "H3 Thiết bị đã gộp trong H2 Ta có toàn quyền điều khiển sự chú ý không. Không dựng lại một H3 đơn độc."
+ }
+}

@@ -1,0 +1,381 @@
+---
+pubDatetime: 2026-08-04T10:10:00Z
+title: 10 nhà văn Việt Nam và tác phẩm nên đọc
+description: Chọn sách của 10 nhà văn Việt Nam từ Nguyễn Tuân, Nam Cao và Tô Hoài đến Nguyễn Huy Thiệp, Nguyễn Nhật Ánh và Nguyễn Ngọc Tư qua các tác phẩm tiêu biểu.
+image: https://nhavan.org/anh/van/nha-van-noi-tieng-01.jpg
+tags:
+  - nha van
+  - nha van viet nam
+  - van hoc viet nam
+  - van hoc
+  - cac nha van noi tieng viet nam
+  - cac nha van lang man viet nam
+  - cac nha van noi tieng nhat viet nam
+  - nha van noi tieng
+  - nha van viet nam noi tieng
+  - tac pham van hoc viet nam
+  - sach nen doc
+  - nguyen dan nguyen
+author: nguyen dan nguyen
+---
+
+_Muốn đọc văn học Việt Nam từ chuyện làng quê, tuổi thơ hay ký ức chiến tranh? Với mỗi mối quan tâm, bạn có thể chọn 2 nhà văn và đọc cách họ kể cùng một chuyện từ những vị trí khác nhau._
+
+10 tác giả dưới đây là những gợi ý để chọn sách. Thứ tự giới thiệu giúp người đọc lần theo những thay đổi của văn xuôi và thơ Việt Nam qua thế kỷ XX và XXI.
+
+Bạn muốn nghe một người hàng xóm cố hiểu điều đã xảy ra sau cánh cửa nhà bên, hay muốn theo chân một đứa trẻ kể chuyện gia đình mình? Chỉ riêng lựa chọn ấy đã có thể đưa bạn đến hai cuốn sách khác nhau.
+
+## Nên bắt đầu từ tác phẩm nào?
+
+Để so sánh hai cách kể về làng quê, có thể đọc _Lão Hạc_ của Nam Cao bên cạnh _Cánh đồng bất tận_ của Nguyễn Ngọc Tư. Một bên là người hàng xóm cố hiểu những việc lão Hạc làm, một bên là cô con gái kể từ bên trong gia đình mình. Vị trí của người kể quyết định những điều ta biết và cả những điều ta chỉ có thể đoán.
+
+Sau khi đọc, hãy thử kể lại một cảnh từ phía người không được cất tiếng trong cảnh ấy. Có chi tiết nào người kể ban đầu không thể biết? Đó cũng là cách nhận ra cái riêng trong lối kể của từng nhà văn.
+
+- Truyện ngắn về gia đình và làng quê có _Lão Hạc_ của Nam Cao, _Tướng về hưu_ của Nguyễn Huy Thiệp và _Cánh đồng bất tận_ của Nguyễn Ngọc Tư.
+- Viết về tuổi thơ và tuổi mới lớn có _Dế Mèn phiêu lưu ký_ của Tô Hoài và _Mắt biếc_ của Nguyễn Nhật Ánh.
+- Để so sánh cách tả cảnh trong tùy bút và thơ, có thể đọc _Người lái đò Sông Đà_ của Nguyễn Tuân và _Đất nước_ của Nguyễn Đình Thi.
+- Với tiểu thuyết, hãy thử _Những thiên đường mù_ của Dương Thu Hương, _Nỗi buồn chiến tranh_ của Bảo Ninh hoặc _Mình và họ_ của Nguyễn Bình Phương.
+
+Nếu mới làm quen với một tác giả, hãy thử đọc một truyện ngắn trước khi tìm đến những nhận xét về phong cách. Sau khi đọc _Lão Hạc,_ chẳng hạn, bạn có thể tự hỏi lúc nào mình bắt đầu hiểu vì sao lão phải bán con chó.
+
+Đến lần đọc sau, hãy xem ai đã đưa đến cho bạn từng mẩu tin. Có chuyện lão Hạc tự kể, có chuyện ông giáo chỉ nghe người bên ngoài nói lại. Giữa 2 nguồn tin ấy là một quãng ngờ vực mà người đọc cũng phải trải qua.
+
+Câu hỏi về người kể vẫn dùng được khi bạn chuyển sang _Tướng về hưu._ Lần này người kể ở ngay trong gia đình. Biết nhiều chuyện trong nhà liệu có giúp anh hiểu được cha mình?
+
+## Những nhà văn Việt Nam nổi tiếng nửa đầu thế kỷ XX
+
+Giai đoạn nửa đầu thế kỷ XX đánh dấu một thời kỳ quá độ phức tạp nhưng cũng đầy rực rỡ của nền văn học Việt Nam, khi những hệ giá trị Nho giáo truyền thống bắt đầu va chạm và giao thoa mãnh liệt với luồng tư tưởng dân chủ tư sản phương Tây.
+
+Đây là thời kỳ mà các nhà văn nổi tiếng Việt Nam bắt đầu rũ bỏ những khuôn vàng thước ngọc của văn chương biền ngẫu cổ điển để dấn thân vào con đường hiện đại hóa ngôn từ, sử dụng chữ quốc ngữ như một công cụ đắc lực để mổ xẻ những vấn đề bức thiết của xã hội đương thời.
+
+Bối cảnh xã hội thực dân nửa phong kiến đầy rẫy những bất công, nghèo đói và áp bức đã trở thành chất xúc tác mạnh mẽ, thôi thúc giới trí thức cầm bút phải đưa ra những lựa chọn nghiệt ngã: Hoặc trốn tránh vào thế giới lãng mạn thoát ly, hoặc dũng cảm đối diện để phơi bày sự thật trần trụi.
+
+Từ trong bối cảnh phân hóa sâu sắc ấy, văn đàn Việt Nam đã chứng kiến sự định hình của những phong cách nghệ thuật kiệt xuất, tiêu biểu là sự kết hợp nhuần nhuyễn giữa khuynh hướng lãng mạn và chủ nghĩa hiện thực phê phán, qua đó đặt những viên gạch nền móng vô cùng vững chắc cho toàn bộ sự phát triển của văn xuôi hiện đại nước nhà trong các thập kỷ tiếp theo.
+
+Bài viết này sẽ phân tích đại diện ba gương mặt ưu tú nhất của thời kỳ này bao gồm Nguyễn Tuân, Nam Cao và Tô Hoài.
+
+### Nguyễn Tuân và nghệ thuật miêu tả trong tùy bút
+
+Nguyễn Tuân, 1910 – 1987, có thể dành nhiều trang cho một công việc chỉ diễn ra trong khoảnh khắc. Muốn biết ông nhìn một người thợ hay một nghệ sĩ như thế nào, hãy để ý những động từ tả bàn tay họ.
+
+Xuất thân từ chốn ngàn năm văn hiến, ông sinh ra và lớn lên tại thủ đô Hà Nội trong một gia đình mang đậm truyền thống Nho học, một môi trường giáo dục đặc biệt đã giúp ông từ thuở ấu thơ được đắm mình và tiếp xúc với nền văn hóa truyền thống vô cùng sâu đậm của dân tộc.
+
+Bắt đầu dấn thân vào con đường hoạt động văn học chuyên nghiệp từ những năm đầu của thập niên 1930, Nguyễn Tuân đã nhanh chóng ghi dấu ấn cá nhân khi tích cực tham gia vào phong trào Tự lực văn đoàn, sát cánh cùng với vô số các văn sĩ có tư tưởng tiến bộ và khát vọng cách tân văn chương thời bấy giờ.
+
+Tập truyện _Vang bóng một thời_ ra mắt năm 1940. Trong _Chữ người tử tù,_ Nguyễn Tuân để viên quản ngục cúi đầu trước người tù mà mình có nhiệm vụ canh giữ. Sự đảo ngược vị thế ấy bắt đầu từ một sở thích rất cụ thể của quản ngục là được treo trong nhà một đôi câu đối do Huấn Cao viết.
+
+Đồng thời, các công trình nghệ thuật này cũng đóng vai trò như những bảo tàng ngôn từ, miêu tả vô cùng sinh động không gian văn hóa lịch sử của chốn Hà Nội xưa cũ, lưu giữ lại những giá trị phi vật thể đang đứng trước nguy cơ mai một.
+
+Dù có những quan điểm phản biện cho rằng sự trau chuốt ngôn từ đôi khi làm chậm đi nhịp độ tự sự, nhưng không thể phủ nhận phong cách viết của Nguyễn Tuân luôn mang đậm một dấu ấn cá nhân sắc nét, với một thứ ngôn ngữ tinh tế điêu luyện, hệ thống hình ảnh sinh động đầy sức gợi, và đặc biệt là khả năng kết hợp hài hòa giữa truyền thống cổ điển với tư duy hiện đại của thời cuộc.
+
+Đóng góp vĩ đại và mang tính bước ngoặt lớn nhất của Nguyễn Tuân đối với toàn bộ nền văn học Việt Nam nằm ở việc ông đã thành công nâng tầm nghệ thuật tả cảnh và nghệ thuật tả người lên một trình độ thẩm mỹ hoàn toàn mới.
+
+Ông tuyệt đối không bao giờ bằng lòng với việc đơn thuần miêu tả bề ngoài mang tính chất liệt kê của sự vật, mà thay vào đó, ngòi bút của ông luôn tìm cách gắn kết chặt chẽ những hình ảnh thị giác với những rung động cảm xúc sâu xa, cùng những suy tư triết lý uyên bác về nhân sinh và đời sống con người.
+
+Ở tùy bút _Người lái đò Sông Đà,_ cái tài lại hiện ra trong một nghề mưu sinh. Người lái đò phải nhớ lối đi giữa những luồng nước có thể đổi hướng và nhận mặt từng hòn đá. Nguyễn Tuân dùng vốn từ của trận mạc để kể chuyện vượt thác, rồi chuyển sang nhịp văn thư thả khi những người vừa thoát hiểm ngồi bên lửa nói chuyện cá trên sông.
+
+Phong cách sáng tác mang tính độc đáo, không thể trộn lẫn của Nguyễn Tuân đã tạo ra một tầm ảnh hưởng vô cùng sâu rộng, trực tiếp định hướng thẩm mỹ cho rất nhiều thế hệ [nhà văn Việt Nam](https://nhavan.vn/bai-viet/nha-van-viet-nam) trưởng thành sau này.
+
+Hệ thống ngôn ngữ được sử dụng trong các tác phẩm của ông mang một phổ sắc thái vô cùng rộng lớn, vừa dạt dào, giàu chất thơ trữ tình bay bổng, lại vừa có khả năng bám rễ sâu vào đời sống mộc mạc gần gũi của nhân dân lao động, qua đó tạo nên một sức hấp dẫn nghệ thuật đặc biệt khó cưỡng đối với mọi tầng lớp độc giả.
+
+Ông thể hiện sự uyên bác của mình khi khéo léo sử dụng vốn từ Hán Việt cổ kính, kết hợp nhuần nhuyễn với các câu thành ngữ dân gian đậm đà bản sắc, từ đó kiến tạo nên một thứ giai điệu âm thanh mang tính duy nhất, rất riêng biệt trong thể loại văn xuôi đương đại.
+
+Chính khả năng quan sát vạn vật rất tinh tế, kết hợp với một tâm hồn nghệ sĩ cực kỳ nhạy cảm và tinh tế, đã giúp cho Nguyễn Tuân có khả năng kỳ diệu trong việc chuyển hóa những sự vật, hiện tượng bình thường, nhỏ bé trong đời sống hàng ngày trở thành những hình ảnh nghệ thuật đầy sức sống và mang tính biểu tượng cao.
+
+Cho đến tận ngày nay, khối lượng tác phẩm đồ sộ của Nguyễn Tuân vẫn luôn được giới hàn lâm coi là nguồn tài liệu vô cùng quý giá, đóng vai trò nền tảng trong các công trình nghiên cứu văn học chuyên sâu và hệ thống giáo trình giảng dạy tại các cơ sở giáo dục, trực tiếp góp phần to lớn vào công cuộc giữ gìn và phát huy những tinh hoa văn hóa truyền thống của dân tộc.
+
+Bất chấp sự thay đổi khốc liệt của các trào lưu nghệ thuật qua thời gian, ông thực sự vẫn luôn đứng vững ở vị thế là một trong những nhà văn, nhà thơ nổi tiếng bậc nhất của Việt Nam mà mọi thế hệ độc giả mai sau luôn phải ngưỡng mộ và vinh danh một cách thành kính nhất.
+
+image: https://nhavan.org/anh/van/nha-van-noi-tieng-05.jpg
+
+### Nam Cao và những nhân vật trong Chí Phèo, Lão Hạc, Sống mòn
+
+Nam Cao tên thật là Trần Hữu Tri, quê làng Đại Hoàng. Theo tư liệu của Báo Nhân Dân về hội thảo tại quê hương nhà văn, ông sinh ngày 29 tháng 10 năm 1915. Ông từng dạy học tư ở Hà Nội. Cảnh một thầy giáo phải chật vật mưu sinh trở lại trong tiểu thuyết _Sống mòn._
+
+Trực tiếp sống trong lòng xã hội, ông đã buộc phải chứng kiến tận mắt vô vàn những sự bất công tàn bạo, sự thối nát cùng cực của hệ thống xã hội phong kiến thuộc địa đang bóp nghẹt quyền sống của con người.
+
+Những trải nghiệm thực tế đầy máu và nước mắt này đã không bị lãng quên, mà ngược lại, chúng đã được chuyển hóa và trở thành một nguồn cảm hứng nghệ thuật sâu sắc, tạo nên sức nặng ngàn cân cho toàn bộ các sáng tác văn chương của ông.
+
+Bắt đầu dấn thân vào các hoạt động văn học chuyên nghiệp từ khoảng thời gian cuối những năm của thập niên 1930, Nam Cao đã chứng minh được tài năng xuất chúng và nhanh chóng trở thành một trong các nhà văn nổi tiếng Việt Nam, sở hữu một gia tài những tác phẩm mang sức mạnh phơi bày không khoan nhượng mọi mặt tối tăm, thối nát của chế độ xã hội cũ.
+
+Trước năm 1945, Nam Cao viết về người nông dân trong _Chí Phèo_ và _Lão Hạc,_ về người trí thức nghèo trong _Đời thừa_ và _Sống mòn._ Truyện ngắn _Đôi mắt_ ra đời năm 1948 lại đặt chính cách nhìn của người trí thức đối với nông dân vào trung tâm câu chuyện.
+
+image: https://nhavan.org/anh/van/nha-van-noi-tieng-01.jpg
+
+Nhìn nhận từ góc độ lý luận văn học, đóng góp quan trọng và mang ý nghĩa lịch sử lớn nhất của tác gia Nam Cao chính là năng lực phi phàm trong việc kiến tạo nên một hệ thống những nhân vật điển hình với những thân phận bi thảm tột cùng, qua đó phản ánh một cách chân thực và tàn khốc nhất bản chất bóc lột của xã hội nửa phong kiến nửa thuộc địa.
+
+Trong tiểu thuyết _Sống mòn,_ nhân vật trung tâm là Thứ, một thầy giáo trường tư. Thứ muốn làm việc có ích nhưng cứ phải tính từng khoản tiền ăn, tiền nhà và tiền gửi về quê. Khác với Thứ, Hộ trong truyện ngắn _Đời thừa_ là một nhà văn. Ước muốn viết một tác phẩm có giá trị khiến Hộ càng đau đớn khi phải viết vội để nuôi gia đình.
+
+Tất cả những số phận bi đát này đều hội tụ lại để trở thành những hình ảnh nghệ thuật mang tính biểu tượng tiêu biểu, khắc họa rõ nét thân phận cơ cực, bế tắc của người dân Việt Nam đang rên xiết dưới ách đô hộ của thực dân và tay sai phong kiến.
+
+Xuyên qua những hình tượng nhân vật bất hủ này, Nam Cao đã thiết lập một bản án tố cáo sâu sắc, đanh thép nhằm vào chế độ xã hội bất công đương thời, đồng thời từ trong sâu thẳm, ông bộc lộ trọn vẹn lòng trân trọng, sự xót thương và tình yêu thương vô bờ bến dành cho những con người lao động thấp cổ bé họng.
+
+Phương pháp sáng tác hiện thực phê phán sắc sảo, không khoan nhượng của ông thực sự đã mở ra một hướng đi hoàn toàn mới mẻ cho tiến trình phát triển của văn học Việt Nam, tạo ra một luồng ảnh hưởng tư tưởng sâu rộng đến tư duy sáng tác của rất nhiều thế hệ nhà văn hậu bối sau này.
+
+Bên cạnh giá trị tư tưởng, nghệ thuật viết truyện ngắn và tiểu thuyết của Nam Cao luôn được giới hàn lâm đánh giá ở mức độ đỉnh cao về cả mặt kỹ thuật cấu trúc lẫn chiều sâu tư tưởng triết lý.
+
+Mặc dù có những quan điểm phê bình cho rằng cái nhìn của ông về xã hội quá đỗi bi quan và tăm tối, nhưng việc đối diện với sự thật phũ phàng đó lại là liều thuốc đắng cần thiết để thức tỉnh nhận thức của cả một thời đại.
+
+Ông sở hữu một năng lực xuất chúng trong việc xây dựng những đường dây cốt truyện vô cùng chặt chẽ, mang tính logic cao, kết hợp khéo léo với những tình tiết diễn biến bất ngờ nhưng lại hoàn toàn hợp lý với quy luật tâm lý con người.
+
+Ngôn ngữ được Nam Cao sử dụng trong hệ thống các tác phẩm của mình luôn duy trì ở mức độ giản dị, mộc mạc, gần gũi với [lời ăn tiếng nói hàng ngày](https://nhavan.vn/bai-viet/ngon-ngu-sinh-hoat) nhưng lại chứa đựng sự dồn nén và giàu sức biểu cảm đến kinh ngạc, luôn bám sát và phù hợp tuyệt đối với từng hoàn cảnh sống cũng như diễn biến tâm lý phức tạp của các nhân vật.
+
+Đặc biệt, kỹ thuật miêu tả, phân tích tâm lý nhân vật của ông đạt đến độ sắc sảo và tinh tế hiếm có, bóc tách và thể hiện một cách rõ nét những cuộc đấu tranh mâu thuẫn nội tâm giằng xé, cũng như sự biến đổi khôn lường của tính cách con người khi phải đối diện với sức ép của nghịch cảnh.
+
+Hệ thống tác phẩm đồ sộ của Nam Cao không chỉ đơn thuần mang lại những giá trị văn học thẩm mỹ cao, mà chúng còn đóng vai trò như một kho tư liệu lịch sử vô cùng quý báu, phản ánh trung thực bộ mặt của xã hội Việt Nam trong giai đoạn đầu của thế kỷ XX.
+
+Dù định mệnh nghiệt ngã khiến ông phải anh dũng hy sinh quá sớm ở độ tuổi 36 khi đang tham gia phục vụ trong cuộc kháng chiến chống thực dân Pháp, nhưng Nam Cao đã kịp để lại cho dân tộc một khối di sản văn học mang giá trị vô giá, vĩnh viễn khẳng định vị trí độc tôn của mình là một trong những nhà văn nổi tiếng nhất Việt Nam.
+
+### Tô Hoài và bức tranh sinh động về thiên nhiên cùng phong tục
+
+Tô Hoài tên thật là Nguyễn Sen, sinh năm 1920 và mất năm 2014. Làng Nghĩa Đô ở vùng ven Hà Nội và miền núi Tây Bắc là hai không gian để lại dấu ấn rõ nét trong văn xuôi của ông.
+
+Ông chính thức bắt tay vào con đường sáng tác văn chương chuyên nghiệp từ những năm đầu của thập niên 1940, sau đó trực tiếp tham gia vào cuộc kháng chiến trường kỳ chống thực dân Pháp xâm lược, và từ đó kiên trì tiếp tục cống hiến toàn bộ sức lực, trí tuệ cho nền văn học nước nhà trong suốt phần đời còn lại.
+
+Năm 1941, Tô Hoài cho ra mắt _Con Dế Mèn._ Từ câu chuyện ban đầu ấy, ông viết tiếp hành trình của nhân vật thành _Dế Mèn phiêu lưu ký._ Nếu đọc lại khi đã lớn, bạn có thể chú ý cách Dế Mèn tự kể về lỗi lầm của mình với Dế Choắt.
+
+Trong tập _Truyện Tây Bắc,_ truyện ngắn _Vợ chồng A Phủ_ cho thấy một cách khác để Tô Hoài kể về sự thức tỉnh. Nhìn dòng nước mắt của A Phủ, Mị nhớ lại lần mình bị trói. Từ ký ức về nỗi đau của chính mình, Mị đi đến quyết định cắt dây cứu người.
+
+Đóng góp mang tính cách mạng và to lớn nhất của nhà văn Tô Hoài đối với tiến trình phát triển của văn học Việt Nam chính là việc ông đã một tay trực tiếp xây dựng nên những nền tảng thẩm mỹ vững chắc nhất cho dòng văn học thiếu nhi dân tộc.
+
+Tác phẩm kinh điển _Dế Mèn phiêu lưu ký_ tuyệt đối không chỉ dừng lại ở mức độ là một câu chuyện đồng thoại thú vị, ly kỳ miêu tả về thế giới của loài vật nhỏ bé, mà sâu xa hơn, tác phẩm này chứa đựng và truyền tải vô vàn những bài học nhân sinh vô giá về giá trị của tình bạn chân thành, về lòng dũng cảm bất khuất trước cái ác, và về tinh thần kiên cường vượt khó trong mọi nghịch cảnh.
+
+Thông qua việc dày công khắc họa hình ảnh nhân vật chú Dế Mèn, Tô Hoài đã xuất sắc tạo nên một hình tượng nhân vật mang tính điển hình cao độ trong kho tàng văn học thiếu nhi Việt Nam, một hình ảnh vô cùng gần gũi, thân thuộc với tâm hồn trong sáng của trẻ thơ nhưng đồng thời cũng mang lại những tính giáo dục xã hội cực kỳ cao.
+
+Sức hấp dẫn mang tính phổ quát của tác phẩm này lớn đến mức nó đã được mua bản quyền và dịch ra hàng chục thứ tiếng khác nhau trên thế giới, qua đó trở thành một đại sứ văn hóa xuất sắc giới thiệu tinh hoa văn học Việt Nam đến với cộng đồng bạn bè quốc tế.
+
+Không tự giới hạn bản thân trong khuôn khổ văn học thiếu nhi, Tô Hoài còn liên tục có những đóng góp mang ý nghĩa quan trọng trong công cuộc quan sát, ghi chép và lưu giữ lại bằng ngôn từ những hình ảnh sinh động về làng quê Việt Nam, về số phận và vẻ đẹp tâm hồn của người nông dân trải qua bao thăng trầm của các thời kỳ lịch sử dân tộc.
+
+Trong _Vợ chồng A Phủ,_ Tô Hoài để tiếng sáo ngoài đầu núi đi dần vào trí nhớ của Mị. Đến lúc Mị nhẩm theo bài hát, mùa xuân đã có mặt ngay trong căn buồng kín. Một thay đổi trong cách nhân vật nghe tiếng sáo cho ta biết sức sống ở Mị đang trở lại.
+
+Một điểm nhấn đặc biệt trong bút pháp của ông là khả năng khéo léo, tinh tế trong việc kết hợp đan xen giữa các yếu tố hiện thực khắc nghiệt với trí tưởng tượng lãng mạn bay bổng, qua đó trực tiếp kiến tạo nên một thế giới nghệ thuật mang tính chất vô cùng độc đáo, mới lạ.
+
+Chính nhờ sở hữu một khả năng quan sát vô cùng tỉ mỉ, thấu đáo đối với từng chuyển động của các sự vật hiện tượng trong thế giới tự nhiên và trong thực tiễn đời sống, Tô Hoài đã có thể xây dựng nên những áng văn miêu tả chân thực đến từng chi tiết nhỏ, nhưng vẫn đảm bảo tính nghệ thuật thẩm mỹ cao.
+
+Tổng thể các tác phẩm của ông không chỉ đơn thuần mang lại những giá trị văn học giải trí, mà chúng còn vươn tầm trở thành hệ thống tài liệu nghiên cứu vô cùng quý giá về lịch sử văn hóa, về phong tục tập quán sinh hoạt đa dạng của người dân Việt Nam.
+
+Nhìn lại một hành trình lao động nghệ thuật miệt mài với sự nghiệp sáng tác kéo dài ấn tượng hơn 70 năm, Tô Hoài thực sự xứng đáng được vinh danh là một trong các nhà văn nổi tiếng Việt Nam thời xưa mà những di sản tinh thần ông để lại vẫn còn giữ được nguyên vẹn những giá trị nhân văn sâu sắc cho đến tận ngày nay.
+
+## Các nhà văn nổi tiếng Việt Nam trong khói lửa chiến tranh và bước ngoặt đổi mới
+
+Trong số những nhà văn Việt Nam nổi tiếng viết về chiến tranh, Nguyễn Đình Thi và Bảo Ninh cho thấy hai cách tổ chức thời gian rất khác nhau. Có thể đọc Đất nước bên cạnh Nỗi buồn chiến tranh để đối chiếu dòng hồi tưởng của một tiếng nói trữ tình với ký ức đứt nối của nhân vật Kiên.
+
+Sau khi nền móng của văn xuôi hiện đại được thiết lập vững chắc ở nửa đầu thế kỷ XX, văn học Việt Nam bắt buộc phải đối mặt với một hiện thực khốc liệt mới: Cuộc chiến tranh vệ quốc vĩ đại và sau đó là công cuộc đổi mới toàn diện đất nước.
+
+Bối cảnh lịch sử đầy máu và hoa này đã yêu cầu giới cầm bút phải chuyển dịch từ những cái tôi cá nhân lãng mạn sang một cái ta cộng đồng mang đậm khuynh hướng sử thi, để rồi sau khi hòa bình lập lại, họ lại một lần nữa phải dũng cảm đối diện với những góc khuất của thời hậu chiến.
+
+Trong giai đoạn đầy biến động này, sứ mệnh của nhà văn không chỉ là cổ vũ tinh thần chiến đấu bảo vệ tổ quốc mà còn là việc tự soi chiếu, mổ xẻ những mâu thuẫn nội tại của xã hội trong thời kỳ quá độ.
+
+Những đại diện tiêu biểu của thời kỳ này đã cho thấy một biên độ dao động nghệ thuật cực kỳ to lớn, từ những vần thơ cách mạng hừng hực khí thế, cho đến những mũi dao phẫu thuật sắc lẹm cắt vào những khối u nhọt của xã hội thời bình.
+
+Ba tác gia xuất chúng gồm Nguyễn Đình Thi, Nguyễn Huy Thiệp và Dương Thu Hương đã hoàn thành xuất sắc vai trò lịch sử của mình, trở thành những cột mốc đánh dấu sự chuyển mình vĩ đại của văn chương Việt Nam thời kỳ hiện đại.
+
+### Nguyễn Đình Thi là ai và có những tác phẩm nào
+
+Nguyễn Đình Thi là nhà văn, nhà thơ, nhạc sĩ và tác giả kịch. Có thể lần theo các thể loại ông từng viết qua bài thơ _Đất nước,_ tiểu thuyết _Vỡ bờ_ và vở kịch _Rừng trúc._ Khi tìm bài thơ để học, cần phân biệt _Đất nước_ của Nguyễn Đình Thi với đoạn trích _Đất Nước_ trong trường ca _Mặt đường khát vọng_ của Nguyễn Khoa Điềm.
+
+Nguyễn Đình Thi sinh năm 1924 ở Luang Prabang, Lào và mất năm 2003 tại Hà Nội. Bên cạnh văn chương, ông còn được biết đến qua các ca khúc _Diệt phát xít_ và _Người Hà Nội._
+
+Sự nghiệp hoạt động văn học rực rỡ của Nguyễn Đình Thi chính thức bắt đầu từ những năm 1940 với thể loại thơ ca cách mạng tràn đầy khí thế, để rồi sau đó nhanh chóng mở rộng biên độ sáng tạo sang vô số các thể loại học thuật khác nhau như tiểu thuyết, kịch nói, nghiên cứu viết về [đề tài lịch sử](https://nhavan.vn/bai-viet/van-hoc-lich-su) và các công trình lý luận phê bình văn học.
+
+image: https://nhavan.org/anh/van/nha-van-noi-tieng-04.jpg
+
+Bài thơ _Đất nước_ được viết từ năm 1948 đến năm 1955. Ở phần đầu, cái lạnh của một buổi sáng gợi một mùa thu đã xa ở Hà Nội. Khi lời thơ chuyển từ người ra đi đến những người cùng làm chủ núi rừng, ý nghĩa của hai chữ đất nước cũng mở rộng từ ký ức riêng sang trải nghiệm chung.
+
+Mặc dù có những góc nhìn phê bình cho rằng văn chương thời chiến khó tránh khỏi sự lý tưởng hóa và khuynh hướng tuyên truyền một chiều, nhưng không thể phủ nhận rằng chính âm hưởng sử thi lãng mạn trong tác phẩm của Nguyễn Đình Thi đã trở thành thứ vũ khí tinh thần vô giá, nuôi dưỡng ý chí kiên cường cho cả một thế hệ chiến sĩ nơi tiền tuyến.
+
+Ở tiểu thuyết _Vỡ bờ,_ Nguyễn Đình Thi có thể theo đuổi số phận nhiều nhân vật qua những biến động trước Cách mạng tháng Tám. Đọc hai tác phẩm cạnh nhau, ta thấy thơ cô đọng một chuyển biến lịch sử trong vài hình ảnh, còn tiểu thuyết lần theo tác động của biến chuyển ấy đến từng gia đình.
+
+Về khía cạnh thẩm mỹ học, phong cách sáng tác của Nguyễn Đình Thi mang đậm chất cách mạng lãng mạn vô cùng đặc trưng, một sự kết hợp hài hòa, nhuần nhuyễn giữa việc miêu tả tính hiện thực khốc liệt của chiến tranh và việc hướng tới những lý tưởng sống cao đẹp, xán lạn của con người.
+
+Ngôn ngữ được vận dụng trong các tác phẩm của ông luôn trong trạng thái căng tràn, dồi dào cảm xúc, sở hữu sức mạnh lay động tâm hồn người đọc một cách mãnh liệt, qua đó bộc lộ rõ ràng tinh thần lạc quan và niềm tin sắt đá, vững chắc vào tương lai tươi sáng của cả dân tộc.
+
+Nguyễn Đình Thi còn có nhiều năm làm Tổng thư ký [Hội Nhà văn Việt Nam](https://nhavan.vn/bai-viet/hoi-nha-van). Để tìm hiểu quan niệm của ông về thơ, có thể đọc thêm tiểu luận _Mấy ý nghĩ về thơ_ rồi đối chiếu với cách tác giả chuyển từ cảnh thu Hà Nội sang mùa thu ở chiến khu trong _Đất nước._
+
+Với tất cả những thành tựu to lớn đã cống hiến trong suốt cuộc đời sự nghiệp sáng tác nghệ thuật và các hoạt động xã hội không biết mệt mỏi, ông hoàn toàn xứng đáng được tôn vinh là một trong những nhà văn nổi tiếng nhất Việt Nam trong tiến trình lịch sử của thế kỷ XX.
+
+### Nguyễn Huy Thiệp viết về gia đình trong Tướng về hưu
+
+Bước sang thời kỳ hậu chiến, khi những dư âm sử thi dần lắng xuống, văn học đối mặt với nhu cầu bức thiết phải đổi mới, và Nguyễn Huy Thiệp, 1950 – 2021, đã xuất hiện như một nhà văn mang thiên mệnh lịch sử, đóng vai trò tiên phong tuyệt đối trong phong trào đổi mới văn học Việt Nam diễn ra từ khoảng giữa những năm của thập niên 1980.
+
+Trước khi được biết đến rộng rãi với tư cách nhà văn, Nguyễn Huy Thiệp từng dạy lịch sử ở Tây Bắc. Không gian miền núi trở lại trong chùm truyện _Những ngọn gió Hua Tát._
+
+Truyện ngắn _Tướng về hưu_ gây chú ý khi đăng báo năm 1987. Người kể là con trai vị tướng. Anh thuộc lòng những quy tắc sinh hoạt trong gia đình mình, còn người cha vừa trở về lại thấy nhiều chuyện khó chấp nhận.
+
+Khoảng cách giữa hai cách nhìn khiến những việc tưởng rất bình thường bỗng trở thành câu hỏi đạo đức. Có thể đọc tiếp _Không có vua_ và _Con gái thủy thần_ để thấy sự thay đổi giọng kể của Nguyễn Huy Thiệp.
+
+Chính phong cách viết mang tính chất phá cách, độc đáo và một góc nhìn quan sát xã hội vô cùng sâu sắc, lạnh lùng nhưng thấu cảm của Nguyễn Huy Thiệp đã thành công trong việc kiến tạo nên một dấu ấn cá nhân riêng biệt, không thể sao chép trong bức tranh toàn cảnh của [nền văn học Việt Nam](https://nhavan.vn/bai-viet/xu-huong-van-hoc) đương đại.
+
+Dù từng vấp phải sự phản kháng mãnh liệt từ những nhà phê bình bảo thủ, những người cho rằng văn của ông quá trần trụi và tàn nhẫn, nhưng chính sự trần trụi ấy lại là một cuộc đại phẫu thuật cần thiết để văn chương Việt Nam thoát khỏi lớp vỏ bọc lãng mạn giả tạo.
+
+Đóng góp vĩ đại và mang tầm vóc thay đổi lịch sử lớn nhất của tác gia Nguyễn Huy Thiệp chính là hành động dũng cảm tiến hành phá vỡ mọi khuôn mẫu giáo điều cũ kỹ trong lý luận văn học truyền thống, qua đó góp phần to lớn mở ra một không gian sáng tác tự do, dân chủ hơn rất nhiều cho các thế hệ nhà văn đến sau.
+
+Ông tuyệt đối không bao giờ tỏ ra ngần ngại hay e dè khi liên tục đặt ra những câu hỏi mang tính chất phản biện vô cùng khó nhằn, hóc búa về các chuẩn mực đạo đức xã hội, về sự thật lịch sử ẩn giấu, và về chính bản chất thiện ác đan xen phức tạp bên trong con người, tất cả đều được truyền tải thông qua việc xây dựng những tình huống nghệ thuật đầy tính biểu tượng và mang tính ngụ ngôn cao.
+
+Khác biệt hoàn toàn với trào lưu chung, kết cấu trong các tác phẩm của Nguyễn Huy Thiệp thường xuyên lựa chọn hướng đi không có một kết thúc rõ ràng, có hậu, mà thay vào đó cố tình để ngỏ, để lại cho cộng đồng độc giả một không gian mênh mông bủa vây bởi vô vàn những suy nghĩ, dằn vặt và cảm nhận triết lý hoàn toàn khác nhau.
+
+Phương pháp và cách kể chuyện của ông thoạt nhìn qua tưởng chừng như rất giản dị, dửng dưng nhưng thực chất lại ẩn chứa và chứa đựng rất nhiều những tầng lớp ý nghĩa sâu xa, trực tiếp đưa ra yêu cầu đối với người đọc là phải liên tục suy ngẫm, phản tư và tự đặt ra những câu hỏi chất vấn cho chính bản ngã của mình.
+
+Chính sự uyên thâm này đã khiến cho rất nhiều truyện ngắn kinh điển của ông, tiêu biểu như _Tướng về hưu,_ hay _Không có vua,_ hiển nhiên đã trở thành những nguồn tài liệu nghiên cứu học thuật vô cùng quan trọng, xuất hiện dày đặc trong hệ thống các luận văn, luận án cấp cao nghiên cứu chuyên sâu về đề tài văn học Việt Nam đương đại.
+
+Đi sâu vào mổ xẻ phong cách nghệ thuật, ngòi bút của Nguyễn Huy Thiệp luôn được giới chuyên gia đánh giá là đạt đến độ vô cùng tinh tế, đa nghĩa và chứa đựng tính triết lý nhân sinh sâu sắc.
+
+Ông thể hiện tài năng bậc thầy khi áp dụng nhuần nhuyễn kỹ thuật kể chuyện mang tính chất hậu hiện đại, liên tục đan xen giữa các chiều kích thời gian quá khứ và hiện tại, đập vỡ ranh giới giữa yếu tố hiện thực tàn nhẫn và thế giới huyền thoại mờ ảo, từ đó tạo nên một cấu trúc tự sự độc đáo, đầy ma mị.
+
+Hệ thống ngôn ngữ được triển khai trong toàn bộ các tác phẩm của ông bề ngoài có vẻ rất giản dị, đời thường nhưng tính hàm súc lại đạt mức tối đa, mỗi một câu chữ được viết ra đều là kết quả của quá trình được cân nhắc, gọt giũa vô cùng kỹ lưỡng, đo đếm từng đơn vị cảm xúc.
+
+Khả năng thiên bẩm trong việc sử dụng hệ thống các biểu tượng và các phép ẩn dụ phức tạp đã giúp cho Nguyễn Huy Thiệp có thể dễ dàng tạo nên những chuỗi hình ảnh nghệ thuật mang đậm chất thơ, nhưng lại vô cùng ám ảnh trí óc.
+
+Tầm vóc tư tưởng của ông đã vượt ra khỏi biên giới quốc gia khi khối lượng tác phẩm của ông đã vinh dự được dịch ra rất nhiều thứ tiếng uy tín trên thế giới, điển hình như tiếng Anh, tiếng Pháp, tiếng Đức, và tiếng Nhật, qua đó xuất sắc giới thiệu tinh hoa văn học Việt Nam đương đại đến với cộng đồng độc giả thế giới.
+
+Từ mọi phương diện đánh giá, Nguyễn Huy Thiệp thực sự là một tượng đài, là một trong các nhà văn nổi tiếng Việt Nam nổi bật nhất giai đoạn sau năm 1975, người nghệ sĩ đã đóng góp một vai trò cực kỳ quan trọng, mang tính quyết định vào toàn bộ quá trình thúc đẩy hiện đại hóa nền văn học dân tộc.
+
+### Dương Thu Hương và hành trình xác lập tiếng nói nữ quyền sâu sắc
+
+Với Dương Thu Hương, sinh năm 1947, có thể bắt đầu từ _Những thiên đường mù._ Trên đường đi gặp người cậu, Hằng nhớ lại những ràng buộc giữa mẹ, cậu và cô ruột. Câu chuyện gia đình hiện lên qua những điều người con gái dần hiểu về các lựa chọn của người lớn.
+
+Sinh ra tại vùng quê lúa Thái Bình, bà đã mang trong mình nhiệt huyết cách mạng khi tự nguyện tham gia vào cuộc kháng chiến chống Mỹ cứu nước từ khi mới tròn 17 tuổi, kinh qua một chặng đường dài với 7 năm nếm mật nằm gai tại chiến trường vô cùng ác liệt với tư cách là một chiến sĩ văn công quả cảm.
+
+Ba tiểu thuyết tiêu biểu của Dương Thu Hương là _Bên kia bờ ảo vọng,_ _Những thiên đường mù_ và _Tiểu thuyết vô đề._
+
+Sở hữu một phong cách viết mang đậm tính thẳng thắn, không khoan nhượng và vô cùng can đảm của một người từng trải, ngòi bút của Dương Thu Hương đã tạo ra những cơn địa chấn, khởi nguồn cho hàng loạt những cuộc tranh luận vô cùng sôi nổi, nảy lửa trong nội bộ giới phê bình văn học lúc bấy giờ.
+
+Ghi nhận lớn nhất về mặt tư tưởng chính trị và xã hội trong những đóng góp mang tính quan trọng của nhà văn Dương Thu Hương chính là việc bà đã mạnh dạn, trực tiếp đặt ra những vấn đề cốt lõi về quyền lợi cơ bản của con người, về quyền tự do cá nhân, và đặc biệt là sự trăn trở về vai trò, vị thế của người phụ nữ trong bối cảnh xã hội Việt Nam hiện đại.
+
+Hệ thống tác phẩm của bà đóng vai trò như một tấm gương khổng lồ phản ánh rất chân thực, sắc lạnh những mâu thuẫn dai dẳng đang tồn tại âm ỉ trong đời sống xã hội đương đại, phơi bày những bi kịch tột cùng của con người mỗi khi lý tưởng cao đẹp phải đối đầu trực diện, nghiệt ngã với một hiện thực trần trụi.
+
+Trong _Những thiên đường mù,_ những chuyến đi và ký ức của Hằng nối câu chuyện gia đình với những biến động xã hội. Hằng phải tự tìm cách sống giữa tình thương mẹ và những kỳ vọng mà cô Tâm đặt vào mình.
+
+Kế đến, cuốn _Tiểu thuyết vô đề_ lại thể hiện tài năng khi tiến hành đào sâu vào thế giới nội tâm phức tạp của nhân vật, nhằm mục đích phơi bày và thể hiện rõ ràng những xung đột giằng xé nội tâm mãnh liệt giữa khao khát tình yêu cá nhân và sức ép từ những nghĩa vụ đạo đức xã hội.
+
+Uy tín và giá trị nghệ thuật trong các tác phẩm của Dương Thu Hương đã vươn tầm toàn cầu khi chúng được vinh dự dịch thuật ra hơn 30 thứ tiếng khác nhau, qua đó xuất sắc mang tiếng nói của nền văn học Việt Nam giao lưu, đối thoại trực tiếp với cộng đồng độc giả trên toàn cầu.
+
+Dẫu từng phải đối diện với vô vàn áp lực từ những khác biệt quan điểm chính trị, nhưng sự nghiệp của bà minh chứng cho sức sống kiên cường của một tài năng văn chương đích thực.
+
+Quan sát trên phương diện kỹ thuật, phong cách sáng tác của nhà văn Dương Thu Hương luôn mang đậm một tính hiện thực sâu sắc, thể hiện sự táo bạo hiếm có trong nỗ lực nhằm phơi bày ra ánh sáng những mặt tối tăm, tiêu cực của cơ cấu xã hội cũng như những góc khuất trong sâu thẳm tâm hồn con người.
+
+Bà chứng tỏ năng lực thiên bẩm khi sở hữu khả năng xây dựng thành công những hình mẫu nhân vật nữ mang tính cách mạnh mẽ, có lập trường chính kiến rõ ràng, và đặc biệt là dám đứng lên đấu tranh không khoan nhượng nhằm bảo vệ cho quyền lợi cũng như hạnh phúc thiêng liêng của chính bản thân mình.
+
+Lớp ngôn ngữ được bà nhào nặn trong các tác phẩm luôn trong trạng thái giàu cảm xúc mãnh liệt, chứa đựng một sức lay động tinh thần mạnh mẽ, qua đó thể hiện rất rõ nét và dứt khoát những quan điểm cá nhân sắc sảo của tác giả về hàng loạt những vấn đề nóng bỏng của xã hội.
+
+Bên cạnh đó, hệ thống kỹ thuật phân tích tâm lý phức tạp luôn được tác giả Dương Thu Hương triển khai, sử dụng rất khéo léo, nghệ thuật, đóng vai trò như chiếc chìa khóa giúp người đọc có thể đi sâu khám phá, hiểu thấu đáo về nguồn gốc động cơ cũng như dòng suy nghĩ ẩn giấu của từng nhân vật.
+
+Mặc dù thực tế lịch sử cho thấy bà đã từng gặp phải rất nhiều những khó khăn, trở ngại lớn trong suốt chiều dài sự nghiệp sáng tác của mình, nhưng bằng nghị lực phi thường, Dương Thu Hương vẫn luôn kiên trì vững bước trên con đường văn học đầy chông gai mà mình đã chọn, qua đó vươn lên trở thành một biểu tượng bất diệt của lòng dũng cảm phi thường và khát vọng tự do tư tưởng vô giá trong dòng chảy của [văn học Việt Nam hiện đại](https://nhavan.vn/bai-viet/van-hoc-hien-dai).
+
+## Các nhà văn đương đại và những hướng đổi mới văn xuôi
+
+Khi bước sang thế kỷ XXI, bức tranh văn học Việt Nam trở nên đa sắc thái hơn bao giờ hết, phản ánh sự chuyển dịch mạnh mẽ của cấu trúc xã hội từ nông nghiệp truyền thống sang đô thị hóa và hiện đại hóa nhanh chóng.
+
+Thế hệ các nhà văn đương đại không còn bị trói buộc bởi những đại tự sự về chiến tranh và hệ tư tưởng, mà họ bắt đầu chuyển hướng ngòi bút để đi sâu khám phá những góc khuất tinh tế trong tâm lý cá nhân, những trăn trở của tuổi trẻ, và cả sự va chạm văn hóa giữa các vùng miền.
+
+image: https://nhavan.org/anh/van/nha-van-noi-tieng-02.jpg
+
+Sự xuất hiện của những nhà văn nổi tiếng như Nguyễn Nhật Ánh, Nguyễn Ngọc Tư, Bảo Ninh và Nguyễn Bình Phương đã khẳng định rằng văn học không bao giờ cạn kiệt đề tài.
+
+Họ đã kiến tạo nên một không gian nghệ thuật đa chiều: Từ thế giới tuổi thơ mộng mơ, không gian văn hóa Nam Bộ chân chất, nỗi đau hậu chiến dai dẳng, cho đến sự hoang mang của giới trẻ đô thị.
+
+Những gương mặt tiêu biểu này chính là minh chứng sống động nhất cho sức sống mãnh liệt và khả năng tự làm mới không ngừng của nền văn học dân tộc trong kỷ nguyên toàn cầu hóa.
+
+### Nguyễn Nhật Ánh và tuổi mới lớn trong Mắt biếc
+
+Trong Cho tôi xin một vé đi tuổi thơ, lời kể vừa tái hiện thế giới của một đứa trẻ vừa gợi cái nhìn của người đã trưởng thành. Sự đan xen ấy giúp giải thích vì sao một cuốn sách về trẻ nhỏ có thể giữ chân độc giả lớn tuổi. Đây là một ví dụ thú vị về [nghệ thuật kể chuyện](https://nhavan.vn/bai-viet/ky-nang-ke-chuyen).
+
+Nguyễn Nhật Ánh sinh năm 1955 tại Quảng Nam. Độc giả nhỏ tuổi thường gặp ông qua bộ _Kính vạn hoa,_ còn _Cho tôi xin một vé đi tuổi thơ_ mời cả người lớn nhìn lại những quy tắc họ từng đặt ra cho trẻ em.
+
+Sinh ra tại vùng đất địa linh nhân kiệt tỉnh Quảng Nam, tuổi thơ của ông gắn liền và lớn lên ở khúc ruột miền Trung, một vùng đất tuy nghèo khó về vật chất nhưng lại vô cùng giàu có về các truyền thống văn hóa cũng như bề dày lịch sử đấu tranh.
+
+Trong số các tác phẩm của Nguyễn Nhật Ánh, _Mắt biếc_ kể về tình cảm Ngạn dành cho Hà Lan, còn _Tôi thấy hoa vàng trên cỏ xanh_ đặt hai anh em Thiều và Tường vào những tình huống thử thách tình thân. Bạn đọc thích truyện kể từ góc nhìn loài vật có thể chọn _Có hai con mèo ngồi bên cửa sổ._
+
+Sở hữu một phong cách viết vô cùng nhẹ nhàng, bay bổng, sử dụng ngôn từ gần gũi với lời ăn tiếng nói hàng ngày, ngòi bút của Nguyễn Nhật Ánh đã tạo ra một ma lực hấp dẫn, chinh phục hoàn toàn trái tim của hàng triệu độc giả trải dài ở mọi độ tuổi, từ các em thiếu niên nhi đồng cho đến những người lớn mang tâm hồn hoài niệm.
+
+Mặc dù có một số quan điểm hàn lâm khắt khe đôi khi đánh giá tác phẩm của ông thiên về giải trí thương mại, nhưng những phân tích sâu sắc về tâm lý thanh thiếu niên trong các tác phẩm ấy chứng minh một giá trị nghệ thuật không thể phủ nhận.
+
+Đóng góp mang tính hiện tượng và lớn nhất của nhà văn Nguyễn Nhật Ánh chính là công lao to lớn trong việc định hình và tạo ra một phong cách văn học tuổi trẻ hoàn toàn mới mẻ, một dòng văn chương vô cùng gần gũi, thấu hiểu tường tận tâm lý phức tạp cũng như phản chiếu chân thực cuộc sống thực tế của thế hệ trẻ Việt Nam đương đại.
+
+Hệ thống tác phẩm của ông thường tập trung khai thác và xoay quanh những mảnh ghép câu chuyện êm đềm về tình bạn trong sáng, những rung động tình yêu ngây thơ của tuổi học trò mộng mơ, cùng với những tình cảm thiêng liêng dành cho gia đình và quê hương xứ sở, tất cả đều được tác giả kể lại với một giọng điệu vô cùng chân thành, nồng ấm và chứa chan đầy ắp những cảm xúc nhân văn.
+
+Trong _Mắt biếc,_ Ngạn vừa kể lại tuổi thơ của mình vừa nhìn tuổi thơ ấy từ những năm tháng đã xa. Khi Ngạn nhớ về làng Đo Đo, người đọc khó tách nỗi nhớ Hà Lan khỏi nỗi nhớ nơi hai người đã lớn lên.
+
+Tiếp nối thành công, cuốn truyện _Tôi thấy hoa vàng trên cỏ xanh_ lại đóng vai trò như một cỗ máy thời gian, thành công trong việc gợi nhớ và đánh thức những ký ức tuổi thơ tươi đẹp ở những miền làng quê thanh bình, gợi lên sự trân trọng về tình cảm anh em ruột thịt gắn bó, và tình làng nghĩa xóm đậm đà bản sắc dân tộc.
+
+Sự lan tỏa mạnh mẽ của các tác phẩm này còn được nhân lên gấp bội khi rất nhiều cuốn tiểu thuyết của Nguyễn Nhật Ánh đã được các đạo diễn tài ba mua bản quyền chuyển thể thành các dự án phim điện ảnh vô cùng thành công, qua đó trực tiếp góp phần to lớn vào việc lan tỏa tình yêu văn học dân tộc đến với những đối tượng công chúng rộng lớn hơn nữa.
+
+Phân tích ở khía cạnh nghệ thuật, phong cách của nhà văn Nguyễn Nhật Ánh luôn được giới phê bình nhất trí đánh giá là vô cùng trong sáng, mang đậm nét mộc mạc đời thường nhưng đồng thời cũng rất giàu chất thơ bay bổng.
+
+Ông sở hữu một khả năng thiên phú trong việc kể chuyện vô cùng duyên dáng và hấp dẫn, biết cách tung hứng nhịp độ để có thể giữ chân người đọc say mê theo dõi từ những trang viết đầu tiên cho đến tận những dòng chữ cuối cùng.
+
+Vốn từ vựng và ngôn ngữ được triển khai trong các tác phẩm của Nguyễn Nhật Ánh luôn chú trọng tính giản dị, dễ dàng để người đọc tiếp nhận và thấu hiểu, tuy nhiên lại chứa đựng mật độ hình ảnh cực kỳ cao, có sức gợi mở ra vô vàn những cung bậc cảm xúc tinh tế khác nhau.
+
+Đặc biệt, ông tỏ ra cực kỳ khéo léo và tài tình khi thường xuyên sử dụng các yếu tố hài hước hóm hỉnh xen lẫn một cách tự nhiên với các tình huống bi kịch và hài kịch, qua đó xuất sắc tạo nên một bầu không khí văn chương vừa mang lại tiếng cười vui vẻ sảng khoái, lại vừa có những nốt trầm sâu lắng khiến người đọc phải rơi lệ suy tư.
+
+Khả năng nắm bắt và khắc họa [tâm lý nhân vật](https://nhavan.vn/bai-viet/xay-dung-nhan-vat) của ông, đặc biệt là quá trình phát triển tâm sinh lý phức tạp của đối tượng trẻ em và lứa tuổi thanh thiếu niên, được thể hiện rất tinh tế và bám sát đời sống chân thực.
+
+Từ những nền tảng vững chắc đó, Nguyễn Nhật Ánh thực sự xứng đáng được coi là một hiện tượng văn học mang tính độc đáo, là một trong các nhà văn nổi tiếng Việt Nam mang tầm vóc tiêu biểu nhất trong thế kỷ XXI, người nghệ sĩ đã đóng góp một phần công sức cực kỳ quan trọng vào sự nghiệp khơi dậy và nuôi dưỡng niềm yêu thích văn hóa đọc sách quý giá trong bộ phận giới trẻ hiện đại.
+
+### Nguyễn Ngọc Tư từ Cánh đồng bất tận đến Sông
+
+Nguyễn Ngọc Tư sinh năm 1976 tại Cà Mau. Đọc _Cánh đồng bất tận,_ ta theo chân một gia đình sống bằng nghề nuôi vịt chạy đồng. Nương kể về những nơi cả nhà đi qua, nhưng điều khó hiểu nhất với cô vẫn là người cha ở ngay bên mình.
+
+Sinh ra và lớn lên tại vùng đất tận cùng Tổ quốc thuộc tỉnh Cà Mau, tuổi thơ của bà đã trải qua và thấu hiểu tận cùng cảnh nghèo khó, vất vả của vùng quê ven biển đầy phèn mặn.
+
+Nguyễn Ngọc Tư được nhiều bạn đọc biết đến từ tập truyện _Ngọn đèn không tắt._ Năm 2005, _Cánh đồng bất tận_ ra mắt bạn đọc. Tên này vừa chỉ một truyện vừa, vừa là tên tập sách có in truyện đó.
+
+Ở truyện ngắn _Cánh đồng bất tận,_ Nương kể về những ngày theo cha và em trai đi chăn vịt. Ở tiểu thuyết _Sông,_ cuộc đi dọc sông Di đưa người đọc qua nhiều vùng đất và nhiều lời kể. Trong cả hai tác phẩm của Nguyễn Ngọc Tư, việc rời một nơi chốn mở ra câu hỏi về những người mà nhân vật muốn tìm hoặc muốn quên.
+
+Chính phong cách viết mang đậm đà bản sắc của con người miền Nam chân chất, dẫu bề ngoài mộc mạc giản dị nhưng ẩn sâu bên trong lại sâu sắc, dữ dội của bà đã tạo nên một dấu ấn cá nhân không thể phai mờ trong dòng chảy của văn đàn đương đại.
+
+Những ai từng kỳ vọng vào một miền Tây trù phú lãng mạn đã phải bàng hoàng trước ngòi bút sắc lẹm của bà khi miêu tả cái nghèo và cái ác bám rễ ở nông thôn, nhưng chính sự phá vỡ ảo tưởng này mới là giá trị cốt lõi của nghệ thuật hiện thực.
+
+Đóng góp mang tính định hình về mặt không gian nghệ thuật quan trọng nhất của Nguyễn Ngọc Tư chính là những nỗ lực trong việc khắc họa vô cùng chân thực, sống động toàn cảnh bức tranh cuộc sống sinh hoạt, cũng như tâm hồn của con người khu vực miền Tây Nam Bộ, đi kèm với đó là việc bảo tồn và tái hiện rõ nét những nét đẹp văn hóa đặc trưng, độc đáo của vùng đất này.
+
+Hệ thống các tác phẩm của bà thường tập trung xoáy sâu và xoay quanh cái trục chính là số phận long đong, lận đận của những người phụ nữ sinh sống tại vùng nông thôn hẻo lánh, những con người dẫu mang vẻ bề ngoài bình dị, lam lũ nhưng thẳm sâu bên trong lại tàng trữ một ý chí kiên cường, sức sống mãnh liệt để có thể chống chọi và đứng vững trước mọi nghịch cảnh khắc nghiệt của cuộc đời.
+
+Lấy ví dụ điển hình như kiệt tác _Cánh đồng bất tận,_ bà đã sử dụng giọng văn đầy xót xa để kể về chặng đường đời đầy bi kịch của hai chị em ruột rơi vào cảnh mồ côi, những đứa trẻ tội nghiệp liên tục phải đối mặt với muôn vàn khó khăn từ nghèo đói cùng cực, bệnh tật hiểm nghèo, nhưng kỳ diệu thay, chúng vẫn kiên cường giữ được nghị lực sống phi thường và một niềm tin không bao giờ tắt vào tương lai tươi sáng.
+
+Trong _Sông,_ chuyến đi của Ân cùng hai người bạn bắt đầu từ một công việc cụ thể là viết sách về sông Di. Điều Ân tìm kiếm dần vượt khỏi phạm vi cuốn sách, khi hành trình ấy cũng là dịp anh đối diện với một đổ vỡ tình cảm.
+
+Nhìn chung, ngòi bút của Nguyễn Ngọc Tư tuyệt đối không bao giờ thỏa hiệp để tô hồng cuộc sống một cách giả tạo, mà ngược lại, bà dũng cảm lựa chọn miêu tả trần trụi và chân thực cả về những vẻ đẹp lấp lánh lẫn những mặt tối tăm, đáng sợ của xã hội, qua đó thành công trong việc tạo ra những tác phẩm nghệ thuật sở hữu chiều sâu tư tưởng nhân văn vô cùng đáng nể.
+
+image: https://nhavan.org/anh/van/nha-van-noi-tieng-03.jpg
+
+Về phương pháp luận nghệ thuật, phong cách sáng tác của nhà văn Nguyễn Ngọc Tư luôn mang đậm một chất hiện thực phũ phàng nhưng sâu sắc, gắn bó chặt chẽ, không thể tách rời với không gian văn hóa đặc thù của vùng đất miền Nam.
+
+Hệ thống ngôn ngữ được bà nhào nặn trong các tác phẩm luôn phong phú, dồi dào và giàu bản sắc địa phương, bà dũng cảm đưa vào văn chương chính thống việc sử dụng rất nhiều các từ ngữ đời thường, những thổ ngữ đặc trưng của người dân miền Tây, điều này đã trực tiếp tạo nên sự sinh động tuyệt đối và cảm giác gần gũi, thân thuộc cho người đọc.
+
+Năng lực miêu tả thiên nhiên của bà được giới phê bình ca ngợi ở mức rất xuất sắc, những hình ảnh quen thuộc của vùng sông nước mênh mông, những cánh đồng lúa bát ngát, hay những khu vườn cây trái xum xuê đều được tác giả khéo léo vẽ lên với một nét bút mang tính chất phác họa thô mộc, dang dở nhưng lại chất chứa đầy một thứ âm hưởng thi ca lãng mạn.
+
+Đặc biệt, kỹ thuật xây dựng và phát triển nhân vật của nhà văn Nguyễn Ngọc Tư luôn đạt đến độ chân thực sắc sảo, nơi mỗi một nhân vật hiện lên trong trang sách đều mang trong mình một tiếng nói nội tâm riêng biệt, một nét tính cách không thể trộn lẫn, phản ánh một cách trung thực nhất đúng với bản chất mộc mạc nhưng kiên cường của những con người bám rễ ở vùng đất phương Nam Tổ quốc.
+
+Với tất cả những đóng góp mang tính chiến lược và quan trọng cho sự vận động của nền văn học đương đại, Nguyễn Ngọc Tư hoàn toàn xứng đáng được tôn vinh là một trong các nhà văn lãng mạn có tầm ảnh hưởng lớn nhất của Việt Nam, người phụ nữ tài hoa đã cống hiến sức lực làm phong phú thêm đáng kể cho kho tàng di sản văn học nghệ thuật của dân tộc.
+
+### Bảo Ninh và Nguyễn Bình Phương qua hai cách kể về ký ức
+
+Bảo Ninh tên thật là Hoàng Ấu Phương, sinh năm 1952 tại Nghệ An. Ông nhập ngũ năm 1969 và từng chiến đấu ở Tây Nguyên. Tiểu thuyết _Nỗi buồn chiến tranh_ ban đầu được in với tên _Thân phận của tình yêu._
+
+Nguyễn Bình Phương sinh năm 1965 tại Thái Nguyên. Trong các tiểu thuyết _Những đứa trẻ chết già,_ _Mình và họ_ và _Một ví dụ xoàng,_ ông thường để người đọc tự nối những chi tiết nằm cách xa nhau. Khi đọc _Mình và họ,_ có thể đánh dấu những lần câu chuyện chuyển giữa chuyến xe lên và chuyến xe xuống để lần ra quan hệ giữa các mảnh hồi ức.
+
+Tác phẩm _Nỗi buồn chiến tranh_ thể hiện bản lĩnh của người viết khi kiên quyết không lảng tránh, né tránh việc đề cập đến những mặt tối tăm, cũng như phơi bày chân thực những hậu quả chấn thương tâm lý vô hình mà cuộc chiến tranh khốc liệt đã để lại cho cả những người còn sống sót lẫn những linh hồn đã khuất.
+
+Cuốn tiểu thuyết lấy trung tâm là nhân vật Kiên – một người lính cựu chiến binh đang tuyệt vọng cố gắng vật lộn để vượt qua những nỗi ám ảnh kinh hoàng của chiến tranh hòng mong mỏi được trở về với cuộc sống sinh hoạt bình thường, thế nhưng những bóng ma của quá khứ vẫn không ngừng buông tha, liên tục ám ảnh và kéo giật anh quay trở lại với những ký ức bi thương.
+
+Trong _Nỗi buồn chiến tranh,_ một âm thanh hay một địa điểm có thể đưa Kiên từ hiện tại về quá khứ. Để theo dõi câu chuyện, người đọc có thể ghi lại hai mốc cho mỗi cảnh, lúc sự việc xảy ra và lúc Kiên nhớ lại nó.
+
+Kiệt tác _Nỗi buồn chiến tranh_ ngày nay luôn được giới phê bình hàn lâm xem xét như một kiệt tác văn học chiến tranh bất hủ, có thể tự hào sánh ngang hàng với vô số những tác phẩm văn học nổi tiếng trên thế giới cùng khai thác về chung một đề tài.
+
+Nếu ký ức của Kiên trong _Nỗi buồn chiến tranh_ thường trở về theo từng đợt bất chợt, ở _Mình và họ_ hai chiều của hành trình lại tạo thành một cách sắp xếp thời gian. So sánh hai lối kể này giúp giải thích vì sao thứ tự xuất hiện của sự việc cũng quan trọng như bản thân sự việc.
+
+Cả hai tác gia vĩ đại này, bằng tài năng và sự dấn thân phi thường, đã sử dụng ngòi bút khéo léo kết hợp, giao thoa giữa các yếu tố nghệ thuật truyền thống với tư duy sáng tạo hiện đại, trực tiếp tạo ra vô vàn những tác phẩm nghệ thuật vừa duy trì được [bản sắc văn hóa dân tộc](https://nhavan.vn/bai-viet/van-hoc-van-hoa) lại vừa mang tính đương đại hòa nhập.
+
+Một câu hỏi có thể mang theo khi đọc cả hai cuốn sách là nhân vật đang nhớ lại quá khứ hay đang tìm cách kể nó cho một người khác. Hai việc ấy không phải lúc nào cũng trùng nhau.
+
+## Chọn cuốn tiếp theo từ một chi tiết còn nhớ
+
+Nếu còn nghĩ đến cảnh cho chữ trong _Chữ người tử tù,_ bạn có thể tìm đọc _Người lái đò Sông Đà._ Một người cầm bút, một người cầm lái. Nguyễn Tuân khiến người đọc nhận ra sự thành thạo của họ bằng những động tác nào?
+
+Nếu điều giữ bạn lại ở _Lão Hạc_ là phút ông giáo ngờ mình đã hiểu sai người hàng xóm, hãy thử đọc _Tướng về hưu._ Khoảng cách giữa người kể với người được kể lần này nằm ngay trong quan hệ cha con.
+
+Sau _Nỗi buồn chiến tranh,_ có thể chuyển sang bài thơ _Đất nước_ của Nguyễn Đình Thi. Cùng một việc nhớ lại những năm chiến tranh, lời thơ và dòng hồi ức đứt nối của Kiên cho người đọc những cảm giác khác nhau về thời gian.
+
+Nếu còn phân vân giữa mười tác giả, hãy đọc thử trang đầu của hai cuốn cùng viết về một đề tài. Chọn cuốn khiến bạn muốn nghe tiếp giọng kể ấy. Khi đọc xong, trở lại cuốn kia để xem cùng một cảnh đời đã đổi khác thế nào qua một người kể khác.
+
+image: https://nhavan.org/anh/bia/0001-0081.jpg
