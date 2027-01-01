@@ -23,3 +23,17 @@ Biên tập mới và tiếp tục phiên cũ đều dùng bản skill mới nh�
 Mỗi lần biên tập chỉ được giảm tối đa 20% thân bài so với bản sao nguyên byte đầu phiên. Chỉ khi nội dung gốc lan man, lặp lại hoặc sai thông tin khoa học mới được giảm trên 20% đến tối đa 30%. Ghi rõ từng đoạn, lý do và căn cứ trong hồ sơ bài. Không dùng ngoại lệ chung cho cả nhóm. Không chia nhỏ phiên để cắt tiếp, không thay toàn bài bằng bản tóm tắt, không thêm chữ để bù số. Đối chiếu cả bản đầu đợt, giữ mạch lập luận, giọng tác giả, dẫn chứng, trích dẫn, nguồn và chi tiết riêng. Đạt số chữ chưa đủ nếu mất ý. Mức 20% là giới hạn, không phải chỉ tiêu. Ưu tiên sửa tại chỗ, không bù đoạn bị xóa bằng ví dụ mới. Khi chủ biên yêu cầu hoàn nguyên thân bài, giữ nguyên byte phần đầu tệp và lấy đúng bản gần nhất trước khi cắt. Lưu riêng đối chiếu, nguồn và đính chính để áp dụng khi biên tập lại.
 
 Trước khi ghi, chạy `sessions.check_cut` theo quy chuẩn hiện hành. Phiếu từng bài ghi số chữ gốc, số chữ sau sửa, phần giữ lại và `cut_exception` nếu có.
+
+## Công thức và tài liệu tham khảo
+
+Ưu tiên ký tự Unicode đúng nghĩa. Khi không có ký tự thay thế tương ứng, viết bằng văn bản thuần, giữ nguyên thứ tự, dấu, chỉ số, đơn vị và phạm vi phép toán. Ngay dòng kế tiếp ghi _Cách đọc: … Cách viết: …_ diễn giải bằng lời và chỉ rõ dạng ký hiệu gốc. Không tự diễn giải khi chưa xác định được ký hiệu. Không đổi mã, tên chuẩn, URL, DOI hoặc dữ liệu nguyên bản. Áp dụng cả khi tự kiểm và QA.
+
+Dùng APA 7 cho danh mục Tài liệu tham khảo. Xếp theo tác giả, cùng tác giả theo năm, cùng năm phân biệt a, b; không đánh số. Tác giả. (Năm). _Tên sách hoặc báo cáo_ (Ấn bản hoặc mã báo cáo). Nhà xuất bản. Với bài báo ghi nhan đề, _Tên tạp chí, tập_(số), trang và DOI dạng https://doi.org/… nếu xác minh được. Không lặp nhà xuất bản trùng tác giả. Dùng `n.d.` khi không rõ năm; không suy năm từ số hiệu. Nêu đủ tác giả theo APA, không tự điền dữ kiện thiếu. Bảo toàn nhan đề nguyên gốc, chữ hoa, dấu ngoặc, dấu nối, dấu lược và dấu câu APA trong mục thư mục. Với nguồn trực tuyến lưu URL xác minh trong hồ sơ, không chèn liên kết ngoài vào văn xuôi. Danh sách đọc thêm nội bộ không phải thư mục.
+
+Mốc biên tập: Dùng bản chốt đã được chủ biên xác nhận và SHA từng tệp, đối chiếu bản sao đầu phiên. Khi phát hiện cắt giảm cũ, so riêng phần diễn giải và thay đổi thư mục, không dùng độ dài danh mục để bù nội dung. Giữ giới hạn 20% và 30% trên toàn thân bài, không tự ghi đè khi SHA khác.
+
+## Ba cụm nghiên cứu có phần cuối riêng
+
+Với 2 tuyến văn hóa bản địa của Nguyễn Đan Nguyên, nghiên cứu Do Thái và sổ tay sức khỏe tâm thần gắn thẻ `dsm v`, giữ thứ tự: Nội dung nghiên cứu, `## Tài liệu tham khảo`, cuối cùng là phần giới thiệu dự án, nghiên cứu hoặc sổ tay. Giới thiệu ngắn gọn, ghi đúng chủ thể, phạm vi, giới hạn và đường đọc tiếp. Có thể dùng chung trong cùng dự án. Không gán tư cách tham gia dự án chỉ vì có thẻ chung. Giữ thẻ tuyến và thêm thẻ cụm, cập nhật nhãn liên kết khi đổi tiêu đề. Tiêu đề sổ tay nêu bệnh hoặc biểu hiện và nhu cầu cụ thể, không đồng nhất mã ICD với DSM.
+
+Riêng 3 cụm này, áp dụng ngưỡng 20% và 30% cho phần nội dung nghiên cứu ở cả 2 mốc. Loại trừ danh mục tài liệu, giới thiệu dự án và điều hướng cuối bài. Giữ bảng hỏi, ý kiến khảo sát, trích dẫn trong bài, kết luận và cảnh báo y khoa trong phạm vi kiểm tra. Thư mục APA 7 có thể lặp nếu nguồn phù hợp. Đối chiếu từng bài, lưu cả nguồn đã bỏ và căn cứ chọn nguồn mới trong hồ sơ.

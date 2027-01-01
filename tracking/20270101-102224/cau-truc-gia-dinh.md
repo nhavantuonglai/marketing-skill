@@ -1,0 +1,353 @@
+---
+pubDatetime: 2020-09-21T10:10:00Z
+title: Đô thị hóa và quan hệ giữa các thế hệ
+description: Đô thị hóa làm thay đổi quan hệ giữa các thế hệ ra sao? Khi ông bà và con cháu sống ở 2 nơi, ai chăm trẻ, quyết định việc nhà và có mặt lúc người thân cần?
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-01.jpg
+tags:
+  - viet lach
+  - nghien cuu
+  - nghien cuu van hoa
+  - van hoa
+  - y thuc con nguoi
+  - nhan hoc
+  - tam ly hoc
+  - xa hoi hoc
+  - gia dinh
+  - cau truc gia dinh
+  - tai cau truc gia dinh
+  - the he gia dinh
+  - the he xa hoi
+  - di san song va su bien doi van hoa trong doi song duong dai
+  - do thi hoa
+  - gia dinh nhieu the he
+  - cham soc lien the he
+  - nguyen dan nguyen
+  - di san va ky uc cong dong
+  - gia dinh va di cu
+writing: di san song va su bien doi van hoa trong doi song duong dai
+author: nguyen dan nguyen
+---
+
+_Ông bà ở xa có thể nhìn thấy cháu ăn bữa đầu tiên qua màn hình. Nhưng khi đứa trẻ sốt giữa giờ làm, gia đình vẫn phải tìm một người ở đủ gần để đến đón._
+
+Sống chung, sống gần và có thể nhờ cậy là ba chuyện khác nhau. Sự thay đổi của cấu trúc gia đình ở đô thị hiện rõ nhất vào những ngày kế hoạch thường lệ bị đảo lộn.
+
+## Khi lời dặn của ông bà đi qua màn hình
+
+_Các tình huống và lời kể không kèm bản ghi dưới đây dùng để minh họa. Chúng không cho biết một tập quán phổ biến đến đâu trong cộng đồng._
+
+Trong căn hộ chung cư nhỏ ở quận 7, Thành phố Hồ Chí Minh, chị Nguyễn Thị Minh Hà, 32 tuổi, đang nấu bữa tối khi nhận được cuộc gọi video từ mẹ chồng ở Hải Dương.
+
+Bà gọi để nhắc chị cho con bú đúng giờ và tránh ăn đồ lạnh sau sinh. Chị lắng nghe, gật đầu, cảm ơn, rồi tắt máy và tiếp tục nấu theo cách mình đã tham khảo từ các nhóm nuôi con trên mạng.
+
+Không có xung đột, không có căng thẳng rõ ràng – chỉ là hai phương thức nuôi dạy con từ hai thế hệ đang tồn tại song song trong cùng một gia đình mà không thực sự gặp nhau.
+
+Cách đó khoảng 1.500 kilômet, tại một ngôi làng nhỏ ở Hưng Yên, ông Nguyễn Văn Minh – bố chồng của chị Hà – ngồi một mình trong ngôi nhà bốn phòng rộng rãi mà con trai đã xây tặng. Nhà mới, tiện nghi mới, nhưng ông không che được cảm giác lạc lõng khi nhìn vào những chiếc ghế trống trong bữa cơm tối.
+
+30 năm trước, bữa cơm nhà ông có 12 người ngồi quây quần – ba thế hệ, mỗi người một vai trò rõ ràng. Bây giờ chỉ còn hai ông bà, và đôi khi ngay cả ông bà cũng ăn riêng vì lịch sinh hoạt khác nhau.
+
+Khoảng cách giữa căn hộ chung cư ở Thành phố Hồ Chí Minh và ngôi nhà làng ở Hưng Yên không chỉ là 1.500 kilômet địa lý. Đó là khoảng cách giữa hai mô hình gia đình, hai hệ giá trị và hai cách hiểu về những gì gia đình là và nên là. Và khoảng cách đó đang ngày càng rộng ra với tốc độ chưa từng có trong lịch sử Việt Nam.
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-01.jpg
+
+Bài viết này khảo sát quá trình tái cấu trúc sâu sắc trong quan hệ gia đình liên thế hệ tại Việt Nam đương đại – từ mô hình đa thế hệ truyền thống sang mô hình hạt nhân hiện đại, từ hệ thống thứ bậc cứng nhắc sang những mối quan hệ được thương lượng linh hoạt hơn, và từ những vai trò giới được định sẵn sang những phân công trách nhiệm đang liên tục được tái định nghĩa.
+
+Đây không phải là câu chuyện về sự tốt hơn hay xấu hơn mà là câu chuyện về một sự biến đổi căn bản đang định hình lại cả cấu trúc xã hội lẫn đời sống tinh thần của hàng chục triệu con người.
+
+## Gia đình truyền thống – Một hình mẫu đang bị đặt lại
+
+Trước khi phân tích những biến đổi, cần nhìn rõ điểm xuất phát: Mô hình gia đình truyền thống Việt Nam thực sự là gì, những giá trị nào nó mang và những giới hạn nào nó có. Chỉ khi hiểu rõ điểm xuất phát mới có thể đánh giá đúng đắn những gì đang thay đổi, những gì đang được mất và những gì đang được tìm lại trong hình thức mới.
+
+### Hệ thống thứ bậc, vai trò giới và mô hình sống chung nhiều thế hệ
+
+Hình ảnh gia đình truyền thống Việt Nam hiện lên với mô hình sống chung đa thế hệ dưới một mái nhà, nơi ngôi trưởng thượng được tôn vinh và vai trò của mỗi thành viên được phân định rõ ràng theo thứ bậc. Người cha, người ông thường nắm giữ vị trí đứng đầu, là trụ cột quyết định mọi vấn đề quan trọng trong gia đình.
+
+Câu tục ngữ _nhất nam viết hữu, thập nữ viết vô_ phản ánh rõ nét tư tưởng phụ hệ vốn ăn sâu vào tiềm thức văn hóa – một thực tế không thể phủ nhận khi nhìn lại lịch sử dù ngày nay đã được nhìn nhận lại một cách phê phán.
+
+Người đàn ông được kỳ vọng là người chủ gia đình, gánh vác trách nhiệm kinh tế và đại diện cho gia đình trong mọi hoạt động xã hội.
+
+Trên bàn cơm, vị trí của người cha luôn được đặt ở nơi trang trọng nhất và ý kiến của họ thường được coi là quyết định cuối cùng trong các vấn đề gia đình.
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-02.jpg
+
+Trong khi đó, người phụ nữ đảm nhận vai trò nội tướng, chăm lo việc nhà, nuôi dạy con cái và phụng dưỡng chồng con. Câu _công dung ngôn hạnh_ từng là thước đo giá trị của người phụ nữ trong nhiều gia đình. Họ thường phải chịu đựng, hy sinh và đặt lợi ích của gia đình lên trên cá nhân.
+
+Câu chuyện về bà Lưu Thị Hòa ở Hà Nội, người đã dành trọn 40 năm cuộc đời để chăm sóc gia đình chồng mà không bao giờ than vãn, vẫn được nhiều gia đình truyền tai như tấm gương: _Từ khi về làm dâu, tôi chưa bao giờ được đi chơi xa một ngày. Mẹ chồng tôi nằm liệt 15 năm, tôi phải tắm rửa, thay quần áo, đút từng thìa cơm. Nhưng đó là bổn phận, tôi không thấy khổ._ Câu chuyện của bà Hòa không phải là ngoại lệ trong thế hệ của bà – đó là chuẩn mực.
+
+Và cũng chính vì nó là chuẩn mực, câu hỏi về việc chuẩn mực đó có công bằng hay không thường không được đặt ra.
+
+Mô hình sống chung nhiều thế hệ không chỉ là giải pháp kinh tế mà còn là phương thức duy trì mạng lưới hỗ trợ gia đình, nơi người già chăm cháu và con cái phụng dưỡng cha mẹ. Gia đình ông Nguyễn Văn Minh ở Nam Định là ví dụ điển hình với bốn thế hệ từng cùng sống dưới một mái nhà – từ cụ nội 95 tuổi đến các cháu nhỏ mới lên ba.
+
+Ông Minh tự hào kể: _Mỗi sáng, cả nhà 12 người ngồi quây quần bên mâm cơm, ai cũng có việc của mình nhưng chúng tôi luôn đặt gia đình lên trên hết._ Trong không gian sống chung đó, mọi thành viên đều có vai trò riêng: Người lớn tuổi nhất thường đưa ra những quyết định quan trọng, truyền dạy kinh nghiệm sống và giá trị đạo đức cho con cháu; thế hệ giữa là trụ cột kinh tế; còn con cháu được dạy dỗ để tiếp nối truyền thống gia đình.
+
+Hệ thống đó vận hành hiệu quả trong điều kiện kinh tế nông nghiệp và đời sống cộng đồng làng xã, nơi sự phụ thuộc lẫn nhau là nhu cầu thực sự chứ không phải lựa chọn.
+
+### Những trụ cột giá trị xưa – Hiếu thảo, hy sinh và dưỡng già
+
+Trong hệ giá trị gia đình truyền thống, _hiếu thảo_ luôn được đặt lên hàng đầu và được coi là đức tính quan trọng nhất của con người. _Công cha như núi Thái Sơn, nghĩa mẹ như nước trong nguồn chảy ra_ – câu ca dao này không chỉ là lời răn dạy mà còn là thước đo đạo đức của mỗi người con.
+
+Chữ hiếu được thể hiện qua nhiều hình thức – từ việc vâng lời cha mẹ, phụng dưỡng khi cha mẹ về già, đến việc lo toan hậu sự chu đáo khi cha mẹ qua đời.
+
+Trong nhiều gia đình ở nông thôn, câu chuyện về cụ ông Trần Văn Thục, 85 tuổi ở Hưng Yên, vẫn được kể lại như tấm gương hiếu thảo.
+
+Ông đã băng qua 10 kilômet đường ruộng mỗi ngày để chăm sóc mẹ già 105 tuổi trong suốt 20 năm, cho đến khi bà qua đời: _Mẹ đã chín tháng cưu mang, ba năm bú mớm, cả đời lo lắng cho con, thì việc con chăm sóc mẹ già là lẽ đương nhiên, không có gì phải bàn cãi._ Câu nói của ông Thục không phải là lời tự khen – đó là biểu hiện của một thế giới quan trong đó trách nhiệm với cha mẹ không phải là lựa chọn mà là bổn phận hiển nhiên, không cần lý lẽ hay biện hộ.
+
+_Dưỡng già_ – trách nhiệm chăm sóc người cao tuổi trong gia đình – cũng là một giá trị cốt lõi trong văn hóa gia đình truyền thống. Khác với phương Tây, nơi người già thường sống độc lập hoặc trong các viện dưỡng lão, ở Việt Nam và nhiều nước châu Á khác, việc con cái chăm sóc cha mẹ già là nghĩa vụ đạo đức không thể chối bỏ.
+
+Gia đình bà Trần Thị Mai ở Huế là ví dụ điển hình – dù đã ngoài 60, bà Mai vẫn chăm sóc mẹ 92 tuổi với tất cả sự tận tụy: _Sáng nào tôi cũng dậy từ 5 giờ, chuẩn bị cháo nóng cho mẹ, tắm rửa và mát xa cho mẹ. Chiều tối, tôi đẩy xe lăn đưa mẹ ra vườn hóng mát._
+
+_Mẹ già như cây, con như chim, giờ đến lúc chim phải đáp lại công ơn của cây._ Trong nhiều gia đình Việt Nam, việc đưa cha mẹ già vào viện dưỡng lão vẫn bị coi là bất hiếu và gặp phải sự phản đối mạnh mẽ từ cộng đồng – một quan niệm đang dần thay đổi nhưng chưa hoàn toàn biến mất.
+
+### Nghi thức gia đình và chu kỳ thời gian theo truyền thống
+
+Gia đình truyền thống Việt Nam vận hành theo một hệ thống nghi thức và chu kỳ thời gian đặc trưng, gắn liền với văn hóa nông nghiệp lúa nước và tín ngưỡng thờ cúng tổ tiên.
+
+Những ngày giỗ, Tết Nguyên đán, Tết Đoan Ngọ, Tết Trung thu không chỉ là dịp lễ mà còn là thời điểm quan trọng để củng cố mối quan hệ gia đình, kết nối các thế hệ và truyền tải giá trị văn hóa.
+
+Nghi thức thờ cúng tổ tiên với bàn thờ được đặt ở vị trí trang trọng nhất trong nhà là trung tâm tinh thần của gia đình.
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-03.jpg
+
+Ông Phạm Văn Đức, 72 tuổi, người giữ hương hỏa của một dòng họ lớn ở Bắc Giang, chia sẻ: _Mỗi sáng, việc đầu tiên tôi làm là thắp nhang trên bàn thờ tổ tiên, khấn vái các cụ phù hộ cho con cháu. Trong những ngày giỗ lớn, cả họ hàng gần xa đều về đầy đủ, có khi lên đến hơn trăm người._ Chu kỳ thời gian trong gia đình truyền thống còn gắn liền với mùa vụ nông nghiệp và lịch âm – vụ mùa quyết định nhịp sống của cả gia đình, từ việc lao động nghỉ ngơi đến tổ chức các sự kiện quan trọng như cưới hỏi, xây nhà.
+
+Bà Lê Thị Hường, 65 tuổi ở Nam Định, nhớ lại: _Hồi xưa, cả làng đều biết tháng Giêng là tháng ăn chơi, tháng Hai trồng đậu, tháng Ba trồng cà. Mọi việc trong gia đình đều phải tính theo mùa vụ, không ai dám tổ chức cưới xin vào mùa gặt vì như vậy là làm phiền cả làng._ Hệ thống thời gian đó không chỉ điều phối lịch sinh hoạt – nó còn gắn kết cuộc sống gia đình với nhịp tự nhiên và với cộng đồng, tạo ra một cảm giác thuộc về và có trật tự mà nhiều người trong thế hệ đó vẫn nhớ với nỗi nhớ khó nói thành lời.
+
+## Gia đình hiện đại – Cá nhân hóa và phân tách thế hệ
+
+Cuộc cách mạng công nghiệp và sự đô thị hóa nhanh chóng đã mang đến những biến đổi sâu sắc trong cấu trúc gia đình Việt Nam. Không gian sống thu hẹp trong những căn hộ chung cư, nhịp sống hối hả của đô thị và đặc biệt là sự thay đổi trong quan niệm về hạnh phúc cá nhân đã thúc đẩy sự chuyển dịch từ gia đình đa thế hệ sang gia đình hạt nhân.
+
+Sự chuyển dịch đó không chỉ là về quy mô và không gian sống – đó là sự thay đổi căn bản trong cách người ta hiểu về những gì gia đình là và những gì gia đình nên ưu tiên.
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-10.jpg
+
+### Tăng trưởng mô hình hạt nhân, sống độc lập và xu hướng ít con
+
+Một căn hộ chỉ có cha mẹ và con nhỏ vẫn có thể dựa nhiều vào ông bà sống ở khu nhà bên. Nếu đếm người cùng ở, đó là gia đình hạt nhân. Nếu nhìn vào người đưa đón, nấu ăn và trông trẻ, ta lại thấy công việc được chia giữa ba thế hệ.
+
+Chị Nguyễn Thị Minh Hà, người mà chúng ta đã gặp ở đầu bài viết, chia sẻ quyết định của mình: _Khi mới cưới, chúng tôi đã quyết định thuê một căn hộ riêng thay vì sống chung với bố mẹ chồng. Không phải vì không muốn phụng dưỡng người già, mà vì chúng tôi cần không gian riêng tư để xây dựng cuộc sống mới. Mỗi tuần, chúng tôi vẫn đưa con về thăm ông bà và hỗ trợ tài chính đều đặn._ Quyết định của chị Hà phản ánh một cách hiểu mới về bổn phận con cái: Không nhất thiết là sống chung mà là duy trì kết nối và hỗ trợ theo những cách phù hợp với điều kiện đương đại.
+
+Đây là sự thay đổi không chỉ trong thực hành mà còn trong quan niệm – từ hiếu thảo như sự hiện diện vật lý sang hiếu thảo như sự quan tâm và hỗ trợ có thể diễn ra từ xa.
+
+Không chỉ các cặp vợ chồng trẻ, ngày càng nhiều người trẻ độc thân cũng chọn lối sống tự lập, tách biệt khỏi gia đình gốc.
+
+Anh Trần Quang Minh, 28 tuổi, kỹ sư phần mềm tại Thành phố Hồ Chí Minh, đã quyết định thuê một căn hộ nhỏ ở riêng dù gia đình vẫn ở cùng thành phố: _Ban đầu, bố mẹ tôi không đồng ý vì quan niệm con trai chưa lập gia đình thì không nên ra ở riêng. Nhưng sau một thời gian, họ đã hiểu rằng đây không phải là sự bất hiếu mà là cách để tôi trưởng thành hơn. Tôi vẫn về thăm nhà mỗi cuối tuần và kết nối với gia đình qua video call hàng ngày._ Câu chuyện của anh Minh không phải là câu chuyện của sự từ bỏ gia đình – đó là câu chuyện về một cách hiểu mới về mối quan hệ giữa sự độc lập cá nhân và trách nhiệm gia đình, trong đó hai điều đó không nhất thiết phải mâu thuẫn với nhau.
+
+Trong gia đình chỉ có một con, khi cha mẹ về già, người con ấy không có anh chị em ruột để chia lượt đưa cha mẹ đi khám. Nhưng việc có thêm anh chị em cũng chưa bảo đảm có người thay ca. Còn phải xem từng người ở cách nhà bao xa và ai có thể xin nghỉ vào ngày thường.
+
+### Vai trò đảo ngược – Khi con cái dẫn dắt cha mẹ
+
+Một trong những thay đổi đáng chú ý nhất trong cấu trúc gia đình hiện đại là hiện tượng _vai trò đảo ngược_ – khi con cái không chỉ phụng dưỡng cha mẹ về mặt tài chính mà còn đưa ra quyết định thay cho cha mẹ trong nhiều vấn đề quan trọng.
+
+Hiện tượng này trở nên phổ biến khi khoảng cách học vấn, kiến thức và khả năng thích ứng với công nghệ giữa các thế hệ ngày càng lớn.
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-04.jpg
+
+Ông Nguyễn Văn Tùng, 75 tuổi, cựu giáo viên ở Hải Phòng, tâm sự: _Trước đây, tôi là người quyết định mọi việc trong gia đình, từ việc con đi học trường nào đến mua nhà ở đâu. Giờ đây, khi tuổi cao, tôi phải phụ thuộc vào con cái trong nhiều việc, từ sử dụng điện thoại thông minh, giao dịch ngân hàng trực tuyến đến cả việc ăn uống hàng ngày. Con gái tôi thường xuyên nhắc nhở tôi uống thuốc, kiểm soát chế độ ăn và quyết định cả việc tôi nên đi khám bác sĩ khi nào._ Điều ông Tùng mô tả không phải là sự mất đi tình cảm hay sự kính trọng – đó là sự dịch chuyển thực sự về quyền lực và thẩm quyền quyết định trong gia đình, một sự dịch chuyển có thể khiến người cao tuổi cảm thấy bị bỏ lại phía sau trong chính ngôi nhà của mình.
+
+Hiện tượng vai trò đảo ngược còn thể hiện rõ qua sự thay đổi trong dòng chảy tri thức và kỹ năng giữa các thế hệ. Trong xã hội truyền thống, kiến thức và kỹ năng chủ yếu được truyền từ cha mẹ sang con cái.
+
+Tuy nhiên, trong thời đại công nghệ số và toàn cầu hóa, con cái thường trở thành người hướng dẫn cha mẹ về công nghệ mới, xu hướng xã hội và thậm chí cả cách sống hiện đại.
+
+Chị Phạm Thu Trang, 42 tuổi, nhân viên ngân hàng tại Thành phố Hồ Chí Minh, kể lại: _Mẹ tôi 70 tuổi, trước đây rất e ngại công nghệ. Nhưng từ khi đại dịch Covid – 19 bắt đầu, tôi đã dạy mẹ sử dụng điện thoại thông minh để đặt thực phẩm trực tuyến, video call với cháu và tham gia các lớp học yoga online. Ban đầu rất khó khăn, nhưng giờ đây mẹ tôi đã thành thạo đến mức thường xuyên chia sẻ công thức nấu ăn trên nhóm Facebook của những người cao tuổi._
+
+Câu chuyện của chị Trang và mẹ cho thấy rằng sự đảo ngược vai trò không nhất thiết là bi kịch – nó có thể là cơ hội cho những loại kết nối mới giữa các thế hệ, miễn là cả hai phía đều đủ linh hoạt và cởi mở.
+
+### Không gian sống thay đổi – Nguồn gốc của tái cấu trúc gia đình
+
+Sự tái cấu trúc quan hệ gia đình không thể tách rời khỏi những thay đổi căn bản trong không gian sống. Căn hộ chung cư ở đô thị không chỉ khác về quy mô so với ngôi nhà làng truyền thống – đó là một môi trường không gian định hình những mối quan hệ và thói quen theo những cách sâu sắc mà ít ai ý thức đầy đủ.
+
+Không có sân chung để các thế hệ gặp nhau tự nhiên, không có không gian thờ cúng tổ tiên phù hợp, không có buồng riêng cho ông bà – những thiếu vắng vật chất đó dần dần trở thành những thiếu vắng văn hóa và tình cảm.
+
+Căn hộ đủ chỗ ngủ cho một cặp vợ chồng và con nhỏ chưa chắc có chỗ để ông bà ở lại khi con ốm.
+
+Các phòng ngủ riêng biệt, không gian bếp nhỏ không đủ cho nhiều người cùng nấu, và thiếu không gian thờ cúng phù hợp – tất cả những yếu tố thiết kế đó vô hình trung thúc đẩy mô hình gia đình hạt nhân và làm cho mô hình gia đình đa thế hệ trở nên khó khăn hơn về mặt thực tiễn, không phải vì ai đó chủ đích muốn vậy mà vì không gian vật chất định hình những gì có thể và không thể diễn ra trong đó.
+
+## Những căng thẳng và nghịch lý trong quá trình chuyển đổi
+
+Quá trình tái cấu trúc gia đình không phải là quá trình trơn tru hay không có mâu thuẫn. Đó là quá trình đầy căng thẳng, trong đó những kỳ vọng từ hệ thống cũ va chạm với những thực tế của hệ thống mới, và trong đó những cá nhân phải đàm phán bản sắc và trách nhiệm của mình trong bối cảnh những quy tắc trò chơi đang thay đổi giữa chừng.
+
+### Xung đột giữa kỳ vọng truyền thống và điều kiện hiện đại
+
+Một trong những nguồn căng thẳng lớn nhất trong gia đình Việt Nam đương đại là khoảng cách giữa kỳ vọng truyền thống về nghĩa vụ gia đình và những điều kiện thực tế của cuộc sống hiện đại.
+
+Cha mẹ thường kỳ vọng con cái theo những mô hình hiếu thảo mà họ đã thực hành trong thế hệ của họ – sống gần, thường xuyên thăm viếng, tham gia vào những quyết định gia đình – trong khi con cái đang sống theo những điều kiện hoàn toàn khác: Làm việc ở thành phố khác, có lịch trình không thể linh hoạt và xây dựng cuộc sống theo những giá trị phần nào khác với thế hệ trước.
+
+Bà Trần Thị Liên, 70 tuổi ở Thái Nguyên, bộc bạch nỗi lòng: _Con tôi ngoan lắm, kiếm được nhiều tiền, hàng tháng gửi về đều đặn. Nhưng tôi không cần nhiều tiền, tôi cần con bên cạnh. Mỗi lần gọi điện, nó nói bận. Mỗi lần muốn lên thăm, nó nói căn hộ chật. Tôi hiểu con khó, nhưng tôi không hiểu tại sao bận đến nỗi không về được một lần mỗi tháng._ Con trai bà, anh Nguyễn Văn Thành, 38 tuổi, nhà quản lý tại một công ty công nghệ ở Hà Nội, khi được hỏi, chia sẻ góc nhìn khác: _Tôi yêu mẹ và muốn về thăm hơn, nhưng với lịch làm việc và áp lực công việc hiện tại, mỗi tháng về một lần thực sự không khả thi. Tôi gọi điện mỗi ngày, gửi tiền đều đặn, cố gắng về vào dịp Tết và hè. Tôi nghĩ mình đã làm tốt trách nhiệm con cái theo điều kiện hiện tại của mình._ Cả hai đều đúng và cả hai đều không hoàn toàn thấu hiểu nhau – đó là bản chất của [khoảng cách thế hệ](https://nhavan.vn/bai-viet/doi-thoai-the-he) trong giai đoạn chuyển đổi sâu sắc này.
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-05.jpg
+
+Phụ nữ có lẽ là những người chịu đựng căng thẳng kép lớn nhất trong quá trình chuyển đổi này. Một mặt, xã hội và gia đình vẫn duy trì nhiều kỳ vọng truyền thống về vai trò nội tướng, chăm lo gia đình và phụng dưỡng cha mẹ chồng.
+
+Mặt khác, phụ nữ ngày nay đang tham gia thị trường lao động với tỷ lệ cao hơn, có trình độ học vấn cao hơn và có những kỳ vọng về bình đẳng giới và tự thực hiện cá nhân mà thế hệ trước không có.
+
+Có những việc chăm sóc dễ tính thành giờ, như đưa con đi học hay nấu bữa tối. Cũng có những việc đi theo người mẹ suốt giờ làm ở cơ quan. Chị nhớ lịch tiêm của con, gọi hỏi kết quả xét nghiệm của cha rồi tìm người đón trẻ để kịp đưa cha đi khám.
+
+Khi chia việc trong nhà, hãy ghi cả người phải nhớ lịch, tìm số điện thoại và thu xếp người thay thế. Nếu chỉ đếm lúc một người trực tiếp có mặt bên người bệnh, phần công sức ấy dễ bị bỏ quên.
+
+Con số đó không phải là bằng chứng về sự thất bại mà là bằng chứng về một sự chuyển đổi chưa hoàn thành, trong đó những kỳ vọng mới và kỳ vọng cũ đang cùng tồn tại và tạo ra áp lực cho người phụ nữ phải đáp ứng cả hai.
+
+### Cô đơn tuổi già và thách thức của người cao tuổi trong xã hội hiện đại
+
+Một trong những hệ quả đau đớn nhất của quá trình tái cấu trúc gia đình là tình trạng cô đơn ngày càng phổ biến trong người cao tuổi, kể cả những người sống trong những gia đình có vẻ đầy đủ về mặt vật chất.
+
+Ông Nguyễn Văn Minh ở Nam Định, người mà chúng ta đã gặp ở đầu bài viết, mô tả ngôi nhà bốn phòng rộng rãi mà con trai xây tặng với nỗi buồn không giấu được: _Nhà đẹp, đủ tiện nghi, con cái cũng gọi điện mỗi tuần. Nhưng tôi không quen với cái im lặng này. Ngày xưa nhà lúc nào cũng ồn ào, lúc nào cũng có người. Bây giờ, cả ngày tôi chỉ nghe tiếng tivi._
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-11.jpg
+
+Sống một mình khác với cảm thấy cô đơn. Một người có thể ở riêng mà ngày nào cũng gặp bạn ở chợ, trong khi người sống cùng con cháu lại ít có dịp trò chuyện suốt ngày.
+
+Vì thế, ngoài câu hỏi _Ông bà đang ở với ai,_ hãy hỏi thêm _Khi có chuyện muốn kể, ông bà thường tìm ai trước?_ Câu thứ hai có thể làm hiện ra một người hàng xóm hoặc người bạn cũ mà danh sách thành viên trong nhà không ghi.
+
+Không kém phần quan trọng là vấn đề về chỗ đứng và ý nghĩa. Trong gia đình truyền thống, người cao tuổi là những người nắm giữ tri thức, là những người được hỏi ý kiến và là những người tham gia vào việc nuôi dạy cháu chắt theo những cách có ý nghĩa.
+
+Trong gia đình hạt nhân đương đại, những vai trò đó không còn được thực hiện theo cách cũ, và không phải lúc nào cũng có những vai trò mới để thay thế.
+
+Người cao tuổi có thể cảm thấy mình đang tồn tại ở rìa của cuộc sống gia đình chứ không phải ở trung tâm – không phải vì không được yêu thương mà vì cuộc sống đã thay đổi theo những cách không có chỗ cho họ theo cách cũ và chưa tạo ra chỗ cho họ theo cách mới.
+
+### Khoảng trống giá trị và khủng hoảng bản sắc gia đình
+
+Khi mô hình gia đình truyền thống bị thay thế bởi mô hình gia đình hạt nhân hiện đại mà không có một hệ thống giá trị mới đủ rõ ràng và mạnh mẽ để lấp đầy khoảng trống, nhiều gia đình rơi vào tình trạng mà có thể gọi là _khủng hoảng bản sắc gia đình_ – không còn chắc chắn về những gì gia đình mình đại diện cho, những giá trị nào mình muốn truyền tải cho thế hệ sau và những cam kết nào mình sẵn sàng thực hiện để duy trì gia đình.
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-06.jpg
+
+Nếu cuộc gọi nào cũng chỉ để hỏi ai đón cháu, ai mua thuốc, người trong nhà có thể rất thạo lịch của nhau mà ít biết nhau đang vui buồn chuyện gì.
+
+_Nhiều bậc cha mẹ đầu tư rất nhiều vào giáo dục con cái nhưng ít đầu tư vào việc xây dựng mối quan hệ thực sự với con cái._ Nhận xét của bà Nhung chỉ ra một nghịch lý của gia đình đương đại: Sự đầu tư vật chất và thời gian có thể rất lớn trong khi sự đầu tư vào những chiều kích ít có thể đo lường hơn – sự kết nối cảm xúc, sự chia sẻ ý nghĩa và sự xây dựng bản sắc chung – lại thiếu vắng.
+
+## Những phương thức kết nối mới đang được tìm kiếm
+
+Sự tái cấu trúc gia đình không chỉ là quá trình của sự mất mát. Đó cũng là quá trình của sự tìm kiếm và đổi mới – khi nhiều gia đình đang thử nghiệm những phương thức mới để duy trì kết nối và truyền tải giá trị trong bối cảnh những điều kiện sống đã thay đổi căn bản.
+
+Những thử nghiệm đó không phải lúc nào cũng thành công, nhưng chúng phản ánh một nhu cầu thực sự và sâu sắc – nhu cầu về sự gắn kết không thể thỏa mãn chỉ bằng tiền gửi hàng tháng hay cuộc gọi video cuối tuần.
+
+### Những mô hình liên thế hệ đang được thử nghiệm
+
+Một số gia đình đang tìm ra những mô hình liên thế hệ mới phù hợp với điều kiện đô thị hiện đại mà vẫn duy trì được sự gắn kết. Mô hình _gần nhưng không chung_ – sống trong cùng một tòa nhà hay cùng một khu phố nhưng không trong cùng một căn hộ – đang ngày càng phổ biến ở các đô thị lớn.
+
+Mô hình này cho phép duy trì sự gần gũi về mặt địa lý, tạo điều kiện để ông bà có thể giúp trông cháu và con cái có thể chăm sóc cha mẹ mà không cần phải hy sinh không gian riêng tư của mỗi hộ gia đình.
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-07.jpg
+
+Anh Lê Hoàng Anh, 35 tuổi, kỹ sư xây dựng tại Hà Nội, đã mua hai căn hộ liền nhau trên cùng một tầng của một tòa nhà chung cư – một cho gia đình anh và một cho cha mẹ: _Bố mẹ tôi ban đầu không muốn, vì theo quan niệm của họ thì phải ở chung mới là gia đình. Nhưng sau một thời gian, họ nhận ra rằng sống kiểu này thực ra còn gần gũi hơn nhiều so với việc ở chung mà ai cũng có riêng tư của mình. Buổi sáng chúng tôi hay ăn sáng chung, bố mẹ giúp đón cháu từ trường về, buổi tối mỗi nhà về nhà mình. Tốt hơn nhiều so với cách chúng tôi lo sợ._ Câu chuyện của anh Hoàng Anh gợi ý rằng những giải pháp sáng tạo có thể giúp thu hẹp khoảng cách giữa những gì gia đình truyền thống cung cấp và những gì gia đình hạt nhân hiện đại cần.
+
+Một số gia đình khác đang đầu tư có ý thức vào những _nghi lễ gia đình_ mới – những thói quen và sự kiện định kỳ được thiết kế đặc biệt để tạo ra sự kết nối liên thế hệ không thể xảy ra tự nhiên trong điều kiện đô thị bận rộn.
+
+Chị Phạm Thị Lan, 40 tuổi, giáo viên ở Đà Nẵng, đã thiết lập thói quen _bữa tối gia đình lớn_ vào mỗi chủ nhật đầu tháng, khi toàn bộ gia đình từ ba thế hệ – từ ông bà đến con cháu – tụ họp tại nhà ông bà: _Không phải là bữa cơm hoành tráng, chỉ là bữa cơm bình thường nhưng nhất định phải có mặt. Đó là thời gian ông bà kể chuyện cho cháu nghe, là thời gian chúng tôi nhắc nhau về những ngày giỗ, là thời gian con cái được nhắc nhở rằng chúng thuộc về một gia đình lớn hơn cái gia đình nhỏ hàng ngày của chúng._
+
+Những _nghi lễ gia đình_ như vậy không thể thay thế hoàn toàn cho sự gắn kết liên tục của cuộc sống chung nhiều thế hệ, nhưng chúng có thể tạo ra những điểm neo văn hóa và cảm xúc quan trọng trong đời sống gia đình hiện đại.
+
+### Công nghệ như cầu nối thế hệ – Tiềm năng và giới hạn
+
+Công nghệ số – điện thoại thông minh, mạng xã hội, ứng dụng nhắn tin – đang đóng vai trò ngày càng quan trọng trong việc duy trì kết nối gia đình liên thế hệ qua khoảng cách địa lý.
+
+Những nhóm gia đình trên Zalo hay Facebook Messenger, những cuộc gọi video hàng ngày và những bức ảnh được chia sẻ theo thời gian thực là những phương tiện cho phép ông bà biết từng bữa ăn của cháu dù sống cách xa hàng trăm kilômet.
+
+Bà Nguyễn Thị Hoa, 68 tuổi ở Cần Thơ, từ chỗ ban đầu e ngại công nghệ đến nay đã trở thành người dùng thành thạo nhóm gia đình trên Zalo: _Trước đây tôi không hiểu điện thoại thông minh để làm gì, nhưng con tôi cài đặt và dạy dùng. Bây giờ mỗi ngày tôi thấy ảnh cháu, biết hôm nay nó ăn gì, học bài thế nào. Cảm giác gần hơn nhiều dù không ở cùng._ Tuy nhiên, cùng con trai bà – anh Nguyễn Văn Tâm, 42 tuổi ở Hà Nội – khi được hỏi, anh thừa nhận một mặt trái: _Mẹ tôi chia sẻ nhiều trên nhóm gia đình đến mức đôi khi tôi không kịp đọc hết. Và dù thấy ảnh cháu hàng ngày, bà vẫn nhớ và muốn được bế cháu thật sự. Công nghệ giúp duy trì liên lạc nhưng không thể thay thế cho sự hiện diện._
+
+Nhận xét của anh Tâm chỉ ra một giới hạn quan trọng của công nghệ như cầu nối thế hệ: Nó có thể giảm thiểu nhưng không xóa bỏ được khoảng cách địa lý và cảm xúc. Điện thoại video cho phép ông bà nhìn thấy cháu nhưng không cho phép bế cháu; nhóm gia đình trên mạng xã hội cho phép chia sẻ những khoảnh khắc nhưng không tạo ra những trải nghiệm chung.
+
+Và có những chiều kích của kết nối liên thế hệ – việc ông bà kể chuyện trực tiếp cho cháu nghe trước khi ngủ, việc người già và người trẻ cùng làm bếp, việc học cách ứng xử xã hội qua quan sát những người lớn tuổi trong môi trường sống thực – không thể tái tạo qua màn hình.
+
+### Đối thoại thế hệ như thực hành văn hóa có ý thức
+
+Một số gia đình và cộng đồng đang đi đến nhận thức rằng kết nối liên thế hệ trong thời đại hiện đại không thể là thứ tự nhiên hình thành như trong môi trường sống chung truyền thống – nó cần được xây dựng một cách có ý thức, với nỗ lực từ cả hai phía.
+
+Những sáng kiến về _đối thoại thế hệ_ – những không gian được tạo ra có chủ đích để người già và người trẻ gặp nhau, lắng nghe nhau và hiểu nhau theo những cách không xảy ra tự nhiên trong nhịp sống hàng ngày – đang xuất hiện ở nhiều hình thức khác nhau.
+
+Tại một số trường học ở Hà Nội và Thành phố Hồ Chí Minh, những chương trình _học từ người cao tuổi_ đã được triển khai, mời những người cao tuổi đến kể chuyện về lịch sử và văn hóa địa phương cho học sinh.
+
+Tại một số cộng đồng dân cư, những câu lạc bộ liên thế hệ – nơi người già và người trẻ cùng thực hiện những dự án chung như trồng vườn, nấu ăn truyền thống hay lưu giữ lịch sử địa phương – đang tạo ra những cơ hội gặp gỡ và học hỏi lẫn nhau không thể có trong gia đình hạt nhân cô lập.
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-08.jpg
+
+Một chuyến xe thuận đường hoặc một khoảng sân có ghế ngồi có thể quyết định ông bà có đưa cháu đi chơi thường xuyên được không.
+
+## Tìm kiếm những cân bằng mới
+
+Không có con đường quay trở lại mô hình gia đình truyền thống – và ngay cả nếu có thể, việc có nên hay không cũng là câu hỏi phức tạp đòi hỏi sự cân nhắc thận trọng.
+
+Mô hình gia đình truyền thống có những điểm mạnh không thể phủ nhận – sự gắn kết, sự chia sẻ trách nhiệm, sự truyền tải ký ức và giá trị – nhưng cũng có những giới hạn thực sự, đặc biệt là đối với phụ nữ và những người không phù hợp với các chuẩn mực hành vi được kỳ vọng.
+
+Điều cần tìm kiếm không phải là sự phục hồi của quá khứ mà là những cân bằng mới phù hợp với điều kiện đương đại.
+
+### Những giá trị cần gìn giữ và những thực hành cần thay đổi
+
+Một trong những thách thức trí tuệ và đạo đức quan trọng nhất mà xã hội Việt Nam đang phải đối mặt là việc phân biệt giữa những giá trị cốt lõi của gia đình truyền thống – những điều thực sự quan trọng và cần được gìn giữ theo một hình thức nào đó – và những thực hành cụ thể đã từng thể hiện những giá trị đó nhưng không nhất thiết phải được duy trì trong hình thức cũ.
+
+Chẳng hạn, giá trị hiếu thảo – sự quan tâm và trách nhiệm với cha mẹ già – là điều quan trọng cần gìn giữ.
+
+Nhưng hình thức thể hiện hiếu thảo không nhất thiết phải là sống chung hay thăm viếng hàng tuần như trong thế hệ trước – nó có thể là sự đảm bảo rằng cha mẹ có điều kiện sống tốt, có kết nối cảm xúc thường xuyên và có cảm giác rằng họ vẫn quan trọng và được yêu thương, dù hình thức của sự đảm bảo đó có thể rất khác với truyền thống.
+
+Tương tự, giá trị của sự truyền tải ký ức và bản sắc văn hóa giữa các thế hệ là điều cần gìn giữ – nhưng cách thức truyền tải không nhất thiết phải là thông qua cuộc sống chung hàng ngày mà có thể là thông qua những nỗ lực có ý thức để tạo ra những cơ hội gặp gỡ và chia sẻ.
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-09.jpg
+
+Mỗi nhà có thể bắt đầu từ 3 câu hỏi: Ai đang làm phần việc này? Ai muốn giúp? Điều gì đang ngăn họ làm được?
+
+### Xây dựng hệ thống hỗ trợ xã hội bổ sung cho gia đình
+
+Trong bối cảnh gia đình hạt nhân ngày càng phổ biến và những mạng lưới hỗ trợ gia đình truyền thống ngày càng suy yếu, có nhu cầu ngày càng lớn đối với những hệ thống hỗ trợ xã hội có thể bổ sung – và trong một số trường hợp, bổ sung một phần những gì gia đình đa thế hệ từng cung cấp.
+
+Dịch vụ chăm sóc người cao tuổi chất lượng cao, những trung tâm cộng đồng cho người cao tuổi, những chương trình hỗ trợ cha mẹ đơn thân, những dịch vụ chăm sóc trẻ em cho phép cha mẹ duy trì nghề nghiệp – tất cả những dịch vụ đó không phải là sự thay thế cho gia đình mà là điều kiện để những gia đình hạt nhân có thể vận hành bền vững mà không kiệt sức.
+
+Khi bàn cách chăm người cao tuổi, gia đình có thể lập lịch cho một tuần bình thường và một phương án khi có việc đột xuất. Người đưa đi khám, người giữ giấy tờ và người đến thay khi người chăm chính bị ốm có thể là ba người khác nhau.
+
+Đầu tư vào hệ thống chăm sóc xã hội, vì vậy, không chỉ là vấn đề phúc lợi xã hội – đó còn là một phần của chiến lược duy trì sự lành mạnh của thiết chế gia đình trong dài hạn.
+
+### Gia đình như một dự án liên tục, không phải như một cấu trúc cố định
+
+Có lẽ điều quan trọng nhất cần thay đổi không phải là một cấu trúc hay chính sách cụ thể mà là cách chúng ta hiểu về bản chất của gia đình.
+
+Gia đình không phải là một cấu trúc cố định với những vai trò và quy tắc được định sẵn mà là một dự án liên tục – một cam kết cần được tái khẳng định và tái tạo theo những hình thức phù hợp với từng giai đoạn và điều kiện cụ thể.
+
+Hiểu gia đình như một dự án liên tục có nghĩa là nhận ra rằng không có hình thức nào của gia đình là vĩnh viễn đúng hay vĩnh viễn sai, rằng những gì quan trọng là những cam kết và giá trị đằng sau hình thức chứ không phải hình thức tự nó.
+
+Bà Nguyễn Thị Lan Anh, 58 tuổi, chuyên gia tư vấn tâm lý gia đình tại Hà Nội, kết thúc những buổi tư vấn gia đình của mình bằng một câu hỏi mà bà cho là quan trọng nhất: _Gia đình của bạn muốn trở thành điều gì? Không phải gia đình của bạn đang là gì hay từng là gì – mà là bạn muốn nó trở thành điều gì trong vòng 10 năm tới?_ Câu hỏi đó nghe có vẻ đơn giản nhưng nhiều gia đình chưa bao giờ đặt ra cho mình một cách rõ ràng và có ý thức.
+
+Và khi không có câu trả lời rõ ràng cho câu hỏi đó, gia đình có xu hướng trôi theo những lực lượng bên ngoài – áp lực công việc, kỳ vọng xã hội, những thói quen mặc định – hơn là được định hướng bởi những lựa chọn có ý thức của chính các thành viên.
+
+## Những việc gia đình có thể chia nhau dù ở xa
+
+Quá trình tái cấu trúc quan hệ liên thế hệ trong bối cảnh đô thị hóa tại Việt Nam đương đại là một trong những biến đổi xã hội sâu sắc và toàn diện nhất của thế kỷ này – một biến đổi đang ảnh hưởng đến mọi gia đình, dù ở thành phố hay nông thôn, dù giàu hay nghèo, dù thuộc dân tộc nào.
+
+Đó không phải là biến đổi theo hướng từ xấu sang tốt hay từ tốt sang xấu – đó là biến đổi phức tạp, đa chiều và đầy mâu thuẫn nội tại, trong đó những mất mát thực sự và những tiến bộ thực sự đan xen với nhau theo những cách không thể đơn giản hóa.
+
+Mô hình gia đình đa thế hệ truyền thống đang suy giảm không phải vì người Việt Nam không còn yêu quý gia đình, mà vì những điều kiện kinh tế và xã hội đã thay đổi theo những cách làm cho mô hình đó ngày càng khó duy trì.
+
+Mô hình gia đình hạt nhân hiện đại đang trở nên phổ biến không phải vì nó hoàn hảo hơn mà vì nó phù hợp hơn với điều kiện đô thị và nền kinh tế công nghiệp.
+
+Cả hai mô hình đều có những điểm mạnh và điểm yếu, cả hai đều có những giá trị cần gìn giữ và những giới hạn cần thừa nhận.
+
+Điều mà hàng triệu gia đình Việt Nam đang thực sự làm hàng ngày – đàm phán giữa những kỳ vọng từ truyền thống và những điều kiện của hiện tại, tìm kiếm những cách mới để duy trì những gắn kết quan trọng trong những hoàn cảnh khó khăn, thử nghiệm những hình thức gia đình chưa có tên trong bất kỳ sách giáo khoa nào – là công việc căn bản nhất và ít được ghi nhận nhất của quá trình tái cấu trúc xã hội mà chúng ta đang sống qua.
+
+Công việc đó đòi hỏi không chỉ sự cố gắng của từng cá nhân và từng gia đình mà còn sự hỗ trợ của những chính sách xã hội sáng suốt, sự đầu tư vào những hệ thống chăm sóc xã hội đủ mạnh và sự sẵn sàng của toàn xã hội để đặt câu hỏi về những gì thực sự quan trọng trong một gia đình.
+
+Ông Nguyễn Văn Minh ở Nam Định và chị Nguyễn Thị Minh Hà ở Thành phố Hồ Chí Minh – hai người trong cùng một gia đình nhưng đang sống trong hai thế giới rất khác nhau – đều cần một điều mà không bên nào có thể tự cung cấp cho bên kia: Sự thấu hiểu rằng cả hai đều đang làm hết sức mình trong những điều kiện của mình, và rằng tình yêu và trách nhiệm có thể được thể hiện theo những hình thức khác với những gì chúng ta đã quen.
+
+Xây dựng sự thấu hiểu đó – trong từng gia đình, trong từng cuộc trò chuyện và trong từng quyết định nhỏ hàng ngày – có lẽ là việc quan trọng nhất mà bất kỳ ai trong chúng ta có thể làm để đảm bảo rằng thiết chế gia đình, dù thay đổi hình thức đến đâu, vẫn tiếp tục là nơi con người được yêu thương, được hiểu và được thuộc về.
+
+## Tài liệu tham khảo
+
+Bohanek, J. G., Fivush, R., Zaman, W., Lepore, C. E., Merchant, S., & Duke, M. P. (2009). Narrative interaction in family dinnertime conversations. _Merrill-Palmer Quarterly, 55_(4), 488–515. https://doi.org/10.1353/mpq.0.0031
+
+Putnam, R. D. (2000). _Bowling alone: The collapse and revival of American community_. Simon & Schuster.
+
+Tổng cục Thống kê. (2020). _Kết quả toàn bộ Tổng điều tra dân số và nhà ở năm 2019_. Nhà xuất bản Thống kê.
+
+Trần, Q. V. (Chủ biên). (1998). _Cơ sở văn hóa Việt Nam_. Nhà xuất bản Giáo dục.
+
+## Về nghiên cứu di sản và ký ức cộng đồng
+
+Từ năm 2025, Nguyễn Đan Nguyên và các cộng sự thực hiện dự án _Di sản sống và sự biến đổi văn hóa trong đời sống đương đại._ Các bài trong tuyến này tìm hiểu những thay đổi trong cách các thế hệ cùng sống, kể chuyện và trao truyền ký ức khi gia đình và nơi ở thay đổi.
+
+image: https://nhavan.org/anh/van/tai – thiet – ban – sac – 09.jpg
+
+_Đọc tiếp._
+
+– [Người trẻ Mông gìn giữ ký ức cộng đồng](https://nhavan.vn/bai-viet/tai-thiet-ban-sac)
+
+– [Bữa cơm gia đình dạy trẻ những gì?](https://nhavan.vn/bai-viet/bua-com-vang-nguoi)
+
+– [Người trẻ xa quê và cảm giác thuộc về](https://nhavan.vn/bai-viet/nguoi-tre-khong-que)
+
+image: https://nhavan.org/anh/van/cau-truc-gia-dinh-01.jpg

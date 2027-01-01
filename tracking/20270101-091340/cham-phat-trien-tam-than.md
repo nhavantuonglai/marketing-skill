@@ -1,0 +1,227 @@
+---
+pubDatetime: 2024-08-25T10:10:00Z
+title: Chậm phát triển trí tuệ ở trẻ em
+description: Chậm phát triển trí tuệ ở trẻ biểu hiện ra sao? Tìm hiểu cách đánh giá khả năng học tập, kỹ năng tự chăm sóc và cách gia đình phối hợp với nhà trường.
+image: https://nhavan.org/anh/van/cham-phat-trien-tam-than-01.jpg
+tags:
+  - y hoc
+  - tam ly hoc
+  - tam than hoc
+  - benh tam than
+  - so tay tam than
+  - suc khoe tam than
+  - cham soc suc khoe tam than
+  - chan doan thong ke roi loan tam than
+  - chan doan dieu tri phong benh
+  - chan doan
+  - dieu tri
+  - phong benh
+  - dsm
+  - dsm v
+  - the diagnostic and statistical manual of mental disorders
+  - cham phat trien tam than
+  - ky nang thich ung
+  - giao duc dac biet
+writing: chan doan thong ke roi loan tam than
+author: nguyen dan nguyen
+---
+
+_Trẻ có thể tự mặc áo nhưng chưa biết nhờ giúp đỡ khi đi lạc. Để hiểu trẻ cần hỗ trợ gì, người đánh giá phải xem cả cách trẻ học lẫn cách trẻ vận dụng điều đã học trong sinh hoạt._
+
+## Phát triển trí tuệ và kỹ năng thích ứng
+
+| Mục | Nội dung |
+| --- | --- |
+| Phân nhóm chuyên khoa | Nhóm thứ bảy – Chậm phát triển tâm thần |
+| Mã theo ICD&#8209;10 | F70 đến F79 |
+
+image: https://nhavan.org/anh/van/cham-phat-trien-tam-than-04.jpg
+
+Chậm phát triển tâm thần là một trạng thái phát triển bị ngừng trệ hay không đầy đủ của tâm thần, được đặc trưng chủ yếu bằng tật chứng về kỹ năng trong thời kỳ phát triển.
+
+_Lĩnh vực kỹ năng bị ảnh hưởng._
+
+– Nhận thức.
+
+– Ngôn ngữ.
+
+– Học tập.
+
+– Lao động.
+
+– Xã hội.
+
+– Chăm sóc bản thân.
+
+Tỷ lệ gặp chậm phát triển tâm thần trong dân số chung là 1 – 3%. Chậm phát triển tâm thần có thể kèm hoặc không kèm rối loạn cơ thể hoặc tâm thần khác.
+
+_Nguyên nhân._
+
+Nguyên nhân được chia thành 4 nhóm theo thời gian tác động vào sự phát triển của trẻ trong thời kỳ phôi thai và những năm đầu.
+
+| Nhóm nguyên nhân | Các yếu tố cụ thể |
+| --- | --- |
+| Yếu tố di truyền | Các bất thường về gen và nhiễm sắc thể như hội chứng Down, bệnh não bẩm sinh… |
+| Yếu tố gây hại đến sự phát triển phôi, thai | Nhiễm khuẩn trong thời kỳ mang thai – cúm…; nhiễm độc thai nghén; ngộ độc thuốc, rượu, chất kích thích; bệnh lý cơ thể của mẹ ảnh hưởng đến phôi thai – basedow, suy giáp…; bất đồng nhóm máu mẹ con Rh… |
+| Yếu tố tác động khi sinh | Đẻ thiếu tháng, đẻ ngạt…; can thiệp sản khoa gây tổn thương não trẻ như forcep, giác hút |
+| Yếu tố tác động trong những năm đầu | Nhiễm khuẩn thần kinh – viêm não, viêm não – màng não – và các nhiễm khuẩn khác ảnh hưởng đến phát triển não bộ; suy dinh dưỡng; phát triển bất thường của hộp sọ ảnh hưởng đến não bộ; chấn thương sọ não; môi trường giáo dục, chăm sóc, tâm lý xã hội thiếu hụt hoặc không đúng; các bệnh lý như phenylceton niệu, động kinh, nhược giáp… |
+
+image: https://nhavan.org/anh/van/cham-phat-trien-tam-than-01.jpg
+
+Lưu ý: Có trường hợp không xác định được nguyên nhân rõ ràng, nhất là các trường hợp chậm phát triển tâm thần mức độ nhẹ.
+
+_Khả năng thích ứng và mức hỗ trợ trẻ cần._
+
+| Mã | Mức độ | Chỉ số trí tuệ |
+| --- | --- | --- |
+| F70 | Nhẹ | 50 – 69 |
+| F71 | Trung bình | 35 – 49 |
+| F72 | Nặng | 20 – 34 |
+| F73 | Trầm trọng | Dưới 20 |
+| F78 | Chậm phát triển tâm thần khác | Không áp dụng |
+| F79 | Chậm phát triển tâm thần không biệt định | Không áp dụng |
+
+_Mức độ nhẹ – F70, chỉ số trí tuệ 50 – 69._
+
+| Lĩnh vực | Đặc điểm |
+| --- | --- |
+| Khả năng tư duy | Tư duy mô tả cụ thể, không hiểu được tư duy trừu tượng, thiếu sáng kiến, khả năng phân tích tổng hợp kém. Biết nói chậm, nhưng có khả năng sử dụng ngôn ngữ trong giao tiếp hằng ngày, có thể hình thành ngôn ngữ viết |
+| Học tập | Có khả năng học hết tiểu học, nhưng hay lưu ban, khó khăn trong học lý thuyết |
+| Cảm xúc | Có cảm xúc cấp cao nhưng thiếu tự lập, phụ thuộc vào bố mẹ dù đã trưởng thành, không đủ khả năng giải quyết những mâu thuẫn nội tâm |
+| Hành vi, tác phong | Có khả năng tự chăm sóc cá nhân; làm được các công việc đơn giản, thích nghi được với môi trường xã hội nhưng cần có trợ giúp và kém hiệu quả hơn người khác |
+
+_Mức độ trung bình – F71, chỉ số trí tuệ 35 – 49._
+
+| Lĩnh vực | Đặc điểm |
+| --- | --- |
+| Khả năng tư duy | Có thể có tư duy khái quát thô sơ, không có tư duy trừu tượng, không hiểu được ý chính của vấn đề, khả năng phán đoán nghèo nàn, không có khả năng độc lập trong suy nghĩ. Có thể tính toán đơn giản cụ thể, không tính toán trừu tượng |
+| Ngôn ngữ | Chậm biết nói, chậm nghe hiểu, vốn từ không lớn, ngữ pháp đơn giản, phát âm sai, nói lắp, nói ngọng. Có thể sử dụng ngôn ngữ trong giao tiếp nhưng không hiểu quy tắc xã hội; khó hình thành ngôn ngữ viết |
+| Cảm xúc | Không ổn định, cảm xúc cấp cao hạn chế |
+| Hành vi, tác phong | Làm được công việc đơn giản, không làm được công việc có tính quy trình, máy móc, không thay đổi được theo hoàn cảnh. Ít có khả năng sống tự lập hoàn toàn, cần có sự trợ giúp, hướng dẫn |
+
+_Mức độ nặng – F72, chỉ số trí tuệ 20 – 34._
+
+| Lĩnh vực | Đặc điểm |
+| --- | --- |
+| Tư duy | Tư duy cụ thể, thô sơ, học được một vài kinh nghiệm đơn giản. Không có ngôn ngữ hoặc chỉ phát âm những âm đơn giản mà bản thân không hiểu |
+| Cảm xúc | Chỉ có cảm xúc bản năng, thỏa mãn bản thân; sự bày tỏ cảm xúc đơn sơ, có nhiều hạn chế |
+| Hành vi, tác phong | Thường chỉ có những hoạt động bản năng hay những phản ứng thô sơ với kích thích bên ngoài. Cần có người giúp đỡ trong hoạt động chăm sóc bản thân |
+| Bệnh đi kèm | Thường có bệnh lý cơ thể hoặc tâm thần khác đi kèm |
+
+_Mức độ trầm trọng – F73, chỉ số trí tuệ dưới 20._
+
+| Lĩnh vực | Đặc điểm |
+| --- | --- |
+| Tư duy | Không có khả năng nhận thức, không có khả năng phản ứng với các kích thích đơn giản như nóng lạnh, không có ngôn ngữ |
+| Cảm xúc | Hoàn toàn là cảm xúc bản năng. Có cơn giận dữ, tự cào cấu hay tấn công người khác |
+| Vận động | Vận động kém, có khi không đi được; hành động định hình lặp lại |
+| Bệnh đi kèm | Thường có nhiều bệnh lý cơ thể, thần kinh, tâm thần đi kèm |
+
+## Đánh giá và chẩn đoán phân biệt
+
+Việc chọn xét nghiệm tùy bệnh sử và kết quả khám. Các thăm dò dưới đây phục vụ những câu hỏi khác nhau, không phải danh sách bắt buộc cho mọi người.
+
+_Chẩn đoán cận lâm sàng._
+
+| Nhóm cận lâm sàng | Nội dung |
+| --- | --- |
+| Đánh giá trí tuệ và kỹ năng thích ứng | Chuyên gia chọn trắc nghiệm phù hợp với tuổi và khả năng giao tiếp, kết hợp quan sát và phỏng vấn người chăm sóc, giáo viên. Denver là công cụ sàng lọc phát triển, không phải trắc nghiệm đo chỉ số trí tuệ. |
+| Xét nghiệm thường quy | Tổng phân tích tế bào máu ngoại vi, sinh hóa máu, tổng phân tích nước tiểu, điện tim đồ, siêu âm ổ bụng, chụp phim X quang tim phổi… |
+| Thăm dò thần kinh và hình ảnh | Điện não đồ, chụp cắt lớp vi tính sọ não, chụp cộng hưởng từ sọ não |
+| Xét nghiệm chuyển hóa | Một số xét nghiệm sinh hóa, một số chất chuyển hóa trong chẩn đoán chậm phát triển do nguyên nhân chuyển hóa |
+| Xét nghiệm di truyền | Chẩn đoán chậm phát triển do một số bệnh lý di truyền… |
+| Trắc nghiệm tâm lý hỗ trợ | Chẩn đoán các bệnh lý tâm lý đi kèm như trầm cảm, rối loạn tăng động giảm chú ý, tự kỷ… |
+
+image: https://nhavan.org/anh/van/cham-phat-trien-tam-than-02.jpg
+
+_Chẩn đoán phân biệt._
+
+Cần phân biệt chậm phát triển tâm thần với các rối loạn trí tuệ bị đình trệ do các nguyên nhân khác ở trẻ.
+
+| Tình trạng | Đặc điểm giúp phân biệt |
+| --- | --- |
+| Thiếu hụt môi trường nuôi dưỡng, giáo dục | Nếu được can thiệp sớm sẽ trở lại bình thường |
+| Bệnh lý cơ thể kéo dài, suy dinh dưỡng nặng, suy nhược nặng | Dẫn đến chậm chạp, trí nhớ kém, tiếp thu chậm chạp |
+| Rối loạn giác quan | Mù, câm, điếc |
+| Các bệnh lý tâm thần khác | Tự kỷ, tâm thần phân liệt… |
+
+## Giáo dục và hỗ trợ kỹ năng thích ứng
+
+Mỗi mục tiêu nên gắn với một việc trẻ đang cần làm. Chẳng hạn, khi tập mặc áo, người lớn có thể giúp trẻ tìm mặt trước, để trẻ tự luồn tay rồi mới tập cài cúc. Gia đình và giáo viên cùng theo dõi xem ở bước nào trẻ còn cần nhắc.
+
+– Điều trị dựa vào đánh giá nhu cầu xã hội, giáo dục, tâm thần và môi trường.
+
+– Là điều trị lâu dài, cần có sự tham gia của cả gia đình và cộng đồng.
+
+– Chậm phát triển tâm thần kết hợp với các rối loạn tâm thần cần điều trị phối hợp.
+
+_Sơ đồ và phác đồ điều trị._
+
+| Thành phần | Nội dung |
+| --- | --- |
+| Giáo dục và liệu pháp tâm lý | Sử dụng phương pháp giáo dục và các liệu pháp tâm lý khác |
+| Hóa dược | Chỉ định điều trị những rối loạn cảm xúc, hành vi trong chậm phát triển tâm thần và các rối loạn đi kèm |
+| Theo dõi và hỗ trợ | Cần sự theo dõi và hỗ trợ lâu dài từ gia đình và cộng đồng |
+
+_Phương pháp giáo dục._
+
+| Mức độ | Hình thức chăm sóc và giáo dục |
+| --- | --- |
+| Nặng và trầm trọng | Thường được chăm sóc, điều trị tại các trung tâm y tế giáo dục, trường học đặc biệt |
+| Nhẹ và trung bình | Thiết lập chương trình toàn diện đào tạo kỹ năng thích nghi, kỹ năng xã hội và nghề nghiệp, với mục đích giúp trẻ thích nghi hơn |
+
+_Nội dung giáo dục._
+
+– Hướng dẫn các sinh hoạt hằng ngày như vệ sinh cá nhân, dọn dẹp nhà cửa, chào hỏi người lớn, tuân theo các nội quy trong tập thể, lớp học.
+
+– Học văn hóa như viết, đếm, tính toán đơn giản.
+
+– Học nghề: Những công việc đơn giản giúp tăng sự tự tin vào bản thân, có khả năng sống tự lập.
+
+– Trẻ chậm phát triển tâm thần có thể học qua các trực quan sinh động hoặc thực hành các tình huống giả định.
+
+_Các liệu pháp tâm lý và hành vi._
+
+| Liệu pháp | Nội dung |
+| --- | --- |
+| Liệu pháp hành vi | Hình thành, tăng cường các hành vi xã hội; kiểm soát, giảm các hành vi gây hấn, phá hoại. Cần tiến hành trong thời gian dài |
+| Liệu pháp gia đình | Giáo dục gia đình biết cách nâng cao năng lực và tự tin cho bệnh nhân; cung cấp kiến thức về nguyên nhân, điều trị, nuôi dưỡng trẻ. Giúp các thành viên bộc lộ sự lo lắng, bực bội, thất vọng về bệnh tật của con em họ để có được sự tư vấn thích hợp |
+| Các liệu pháp khác | Liệu pháp âm nhạc, liệu pháp hội họa, liệu pháp thể dục thể thao, liệu pháp lao động, hoạt động trị liệu, vận động trị liệu… |
+
+_Lựa chọn hỗ trợ theo từng người._
+
+Thuốc không thay thế giáo dục và hỗ trợ kỹ năng thích ứng. Nếu trẻ đột ngột kích động, trước hết cần tìm xem trẻ có đau, thiếu ngủ hoặc khó diễn đạt nhu cầu không. Bác sĩ chỉ cân nhắc thuốc cho vấn đề cụ thể sau khi đánh giá.
+
+image: https://nhavan.org/anh/van/cham-phat-trien-tam-than-03.jpg
+
+_Diễn tiến và hỗ trợ gia đình._
+
+| Nội dung | Mô tả |
+| --- | --- |
+| Diễn tiến | Chậm phát triển tâm thần là bệnh lý không tiến triển, vì vậy cần sự điều trị, theo dõi, chăm sóc lâu dài |
+| Bệnh tâm thần đi kèm | Nguy cơ mắc các bệnh tâm thần cao hơn so với dân số chung; theo dõi và điều trị các bệnh lý tâm thần đi kèm sẽ làm giảm nguy cơ biến chứng |
+| Bệnh cơ thể đi kèm | Tỷ lệ mắc các bệnh lý cơ thể cao; theo dõi, chăm sóc, phát hiện và điều trị bệnh lý cơ thể kèm theo sẽ làm giảm nguy cơ biến chứng và tử vong |
+
+Hãy ghi lại điều trẻ tự làm được, điều trẻ làm được khi có người nhắc và việc trẻ vẫn cần trợ giúp. So sánh với chính trẻ sau một thời gian sẽ giúp gia đình điều chỉnh mục tiêu.
+
+_Đọc thêm trong sổ tay._
+
+– [Rối loạn phổ tự kỷ ở trẻ em](https://nhavan.vn/bai-viet/roi-loan-pho-tu-ky)
+
+– [Tăng động giảm chú ý ở trẻ em](https://nhavan.vn/bai-viet/roi-loan-tang-dong-giam-chu-y)
+
+– [Nói lắp ở trẻ và cách hỗ trợ giao tiếp](https://nhavan.vn/bai-viet/roi-loan-noi-lap)
+
+Các tiêu chí và mã bệnh trong bài dùng để tham khảo chuyên môn. Bác sĩ cần thăm khám trước khi xác định chẩn đoán và lựa chọn điều trị.
+
+_Tài liệu tham khảo._
+
+1. Bộ Y tế, 2020. _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp._ Quyết định số 2058/QĐ-BYT ngày 14/5/2020.
+
+2. Tổ chức Y tế Thế giới, 1992. _The ICD&#8209;10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines._
+
+3. NICE, hướng dẫn NG11. Hỗ trợ người khuyết tật trí tuệ có hành vi gây khó khăn.
+
+4. NHS. _Learning disabilities._
+
+image: https://nhavan.org/anh/bia/0001-0809.jpg

@@ -29,7 +29,16 @@ def sha(b):
 
 def body_words(raw):
     text=raw.decode('utf-8-sig').replace('\r\n','\n')
+    head=text.partition('\n---\n')[0]
     text=re.sub(r'\A---\n.*?\n---(?:\n|$)','',text,count=1,flags=re.S)
+    if re.search(r'(?m)^(?:  - |writing: )(?:dsm v|chan doan thong ke roi loan tam than|nghien cuu do thai|ky uc cong dong thieu so va bao ton van hoa ban dia trong thoi dai moi|di san song va su bien doi van hoa trong doi song duong dai)$',head) or '## Về dự án nghiên cứu lịch sử và văn minh Do Thái' in text or '## Đọc tiếp trong dự án\n' in text:
+        # Only exclude terminal back matter; a later research section ends the exclusion.
+        tail=r'(?m)^(?:## Tài liệu (?:tham khảo|đọc thêm)|_Tài liệu (?:tham khảo|đối chiếu)\._|_Về dự án\._|## Về (?:dự án|nghiên cứu|sổ tay)(?: .*)?|## Đọc tiếp trong dự án(?: .*)?)$'
+        for section in re.finditer(tail,text):
+            if not re.search(r'(?m)^## (?!Danh mục nguồn tham khảo |Về (?:dự án|nghiên cứu|sổ tay)\b|Đọc tiếp trong dự án\b|Tài liệu (?:tham khảo|đọc thêm)$)',text[section.end():]):
+                text=text[:section.start()]
+                break
+        text=re.sub(r'(?m)^_Đọc thêm trong sổ tay\._\n(?:\n|– \[.*\]\(.*\)\.?\n|image: .*\n)*','',text)
     text=re.sub(r'(?m)^(?:image:|#{1,6}\s).*$', '', text)
     text=re.sub(r'(?im)^_?Đọc thêm[.:]?_?\s*\n(?:\s*[–-] \[.*?\]\([^)]+\)\s*)+\Z','',text)
     text=re.sub(r'!\[[^\]]*\]\([^)]+\)|https?://[^\s)]+','',text)

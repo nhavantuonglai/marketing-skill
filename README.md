@@ -262,6 +262,22 @@ python marketing.py check
 
 ## Lịch sử phiên bản
 
+### v1.3.19 – 01/01/2027 – apa-dong-tac-gia
+
+Nhận diện mục APA có nhiều tác giả và nhóm nghiên cứu trên 180 ký tự trước năm. Đã kiểm phạm vi thư mục, DOI, URL ngoài, năm sai và đề mục tiếp theo.
+
+### v1.3.18 – 01/01/2027 – ba-cum-noi-dung
+
+Văn hóa bản địa, Do Thái và sổ tay sức khỏe: Chỉ tính nội dung nghiên cứu, tách thư mục APA và giới thiệu, giữ cảnh báo chuyên môn.
+
+### v1.3.17 – 01/01/2027 – apa-khong-nam
+
+Bổ sung kiểm tra ký hiệu APA khi một tác giả có nhiều nguồn cùng thiếu năm. Chỉ áp dụng trong danh mục tài liệu tham khảo.
+
+### v1.3.16 – 01/01/2027 – cong-thuc-apa-moc
+
+Dùng ký hiệu Unicode hoặc text thuần kèm dòng đọc và viết. Tài liệu tham khảo APA 7. Chốt mốc a4293cb000c2 theo bảng 1223 và lưu bản sao nguyên byte trước điều chỉnh.
+
 ### v1.3.15 – 01/01/2027 – bao-toan-toan-van
 
 Giới hạn giảm 20% tổng thân bài. Chỉ được đến 30% với đoạn lan man, lặp lại hoặc sai khoa học có căn cứ. Hoàn nguyên giữ nguyên đầu tệp, lưu đính chính riêng.

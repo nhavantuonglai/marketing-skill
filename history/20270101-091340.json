@@ -1,0 +1,1732 @@
+{
+  "session_id": "20270101-091340",
+  "started": "2027-01-01T09:13:40.061014+07:00",
+  "version": "1.3.17",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "lich-su-do-thai.md": {
+      "before": "2304116dacd15c2a0d34276c98242092a333e8dd6af4bb74008d0d0b004eaf2c",
+      "state": "qa-required",
+      "summary": "Đối chiếu 16 nguồn về lịch sử Do Thái, đổi danh mục sang APA 7. Thư mục APA 7.",
+      "body_review": {
+        "before": 14818,
+        "after": 14800,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261230-184255",
+        "sha256": "e1303d97910be305f0689257a483a0119397056987853b78841bd3d6f031295e",
+        "before": 18168,
+        "after": 14800,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. ",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261230-184255",
+      "sources": [
+        "https://www.pewresearch.org/religion/2021/05/11/jewish-identity-and-belief/",
+        "https://www.loc.gov/exhibits/haventohome/",
+        "https://www.icj-cij.org/case/186",
+        "https://www.un.org/unispal/history/",
+        "https://www.pewresearch.org/religion/2021/05/11/marriage-families-and-children/",
+        "https://www.sefaria.org/texts/Talmud",
+        "https://www.ushmm.org/teach/fundamentals/holocaust-questions",
+        "https://www.auschwitz.org/en/history/",
+        "https://www.nobelprize.org/prizes/peace/1986/wiesel/biographical/",
+        "https://www.un.org/unispal/document/auto-insert-185393/",
+        "https://history.state.gov/milestones/1945-1952/creation-israel",
+        "https://www.ushmm.org/antisemitism/holocaust-denial-and-distortion",
+        "https://www.myjewishlearning.com/article/the-temple/",
+        "https://www.un.org/unispal/about-the-nakba/",
+        "https://www.sefaria.org/texts/Tanakh/Torah",
+        "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/"
+      ],
+      "after": "e89e85b70483717c2ae3ba44208eac79bdd0608f46fb85204b53be0a0ff9aefb",
+      "delta": [
+        [
+          500,
+          0,
+          [
+            "Với các khảo sát về đời sống Do Thái, cần lưu ý phạm vi địa lý và thời điểm khảo sát. Với các văn kiện về Palestine, cần phân biệt một đề xuất với những gì đã được thực hiện.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          502,
+          1,
+          [
+            "Auschwitz-Birkenau State Museum. (n.d.). _History_.\r\n"
+          ]
+        ],
+        [
+          504,
+          1,
+          [
+            "Greenberg, I. (n.d.). _The Temple and its destruction_. My Jewish Learning.\r\n"
+          ]
+        ],
+        [
+          506,
+          1,
+          [
+            "International Court of Justice. (2024, July 19). _Legal consequences arising from the policies and practices of Israel in the Occupied Palestinian Territory, including East Jerusalem_ (Advisory opinion, Case No. 186).\r\n"
+          ]
+        ],
+        [
+          508,
+          1,
+          [
+            "Library of Congress. (n.d.). _From haven to home: 350 years of Jewish life in America_.\r\n"
+          ]
+        ],
+        [
+          510,
+          1,
+          [
+            "Nobel Prize Outreach. (n.d.-a). _Albert Einstein – Facts_.\r\n"
+          ]
+        ],
+        [
+          512,
+          1,
+          [
+            "Nobel Prize Outreach. (n.d.-b). _Elie Wiesel – Biographical_.\r\n"
+          ]
+        ],
+        [
+          514,
+          1,
+          [
+            "Office of the Historian. (n.d.). _The creation of Israel, 1948_. U.S. Department of State.\r\n"
+          ]
+        ],
+        [
+          516,
+          1,
+          [
+            "Pew Research Center. (2021a, May 11). _Jewish identity and belief in the U.S._\r\n"
+          ]
+        ],
+        [
+          518,
+          1,
+          [
+            "Pew Research Center. (2021b, May 11). _Marriage, families and children among U.S. Jews_.\r\n"
+          ]
+        ],
+        [
+          520,
+          1,
+          [
+            "Sefaria. (n.d.-a). _Talmud_.\r\n"
+          ]
+        ],
+        [
+          522,
+          1,
+          [
+            "Sefaria. (n.d.-b). _Torah_.\r\n"
+          ]
+        ],
+        [
+          524,
+          1,
+          [
+            "United Nations. (n.d.-a). _About the Nakba_.\r\n"
+          ]
+        ],
+        [
+          526,
+          1,
+          [
+            "United Nations. (n.d.-b). _History of the question of Palestine_.\r\n"
+          ]
+        ],
+        [
+          528,
+          1,
+          [
+            "United Nations General Assembly. (1947, November 29). _Future government of Palestine_ (Resolution 181 (II)).\r\n"
+          ]
+        ],
+        [
+          530,
+          1,
+          [
+            "United States Holocaust Memorial Museum. (n.d.-a). _Frequently asked questions about the Holocaust for educators_.\r\n"
+          ]
+        ],
+        [
+          532,
+          11,
+          [
+            "United States Holocaust Memorial Museum. (n.d.-b). _Holocaust denial and distortion_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "cham-phat-trien-tam-than.md": {
+      "before": "022a9d4499e2a265cc7b0d06af0012876c7c64ab8d6ca380b09dc439b206370b",
+      "state": "qa-required",
+      "summary": "Khi trẻ có hành vi gây khó khăn\r Thư mục APA 7.",
+      "body_review": {
+        "before": 2110,
+        "after": 2322,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "022a9d4499e2a265cc7b0d06af0012876c7c64ab8d6ca380b09dc439b206370b",
+        "before": 2110,
+        "after": 2322,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 2428 → 2245. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/cham-phat-trien-tam-than.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng11/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/learning-disabilities/"
+      ],
+      "after": "ea154a42e795d9b250d4dfe0231982fbb29a90a94891848beee2ab361c454db3",
+      "delta": [
+        [
+          191,
+          0,
+          [
+            "### Khi trẻ có hành vi gây khó khăn\r\n",
+            "\r\n",
+            "Trước khi chọn biện pháp can thiệp, cần mô tả hành vi bằng việc có thể quan sát. Ghi cả những gì xảy ra ngay trước và sau đó, người có mặt, thời điểm, thời gian kéo dài và điều giúp trẻ bình tĩnh trở lại. Đau răng, táo bón, thiếu ngủ hay một yêu cầu quá khó với khả năng giao tiếp của trẻ đều cần được xem xét. Trẻ không nói được mình đau ở đâu có thể biểu lộ khó chịu bằng một thay đổi hành vi.\r\n",
+            "\r\n",
+            "Gia đình và nhà trường nên thống nhất cách giúp trẻ yêu cầu nghỉ, báo đau hoặc xin trợ giúp. Mục tiêu của giáo dục kỹ năng thích ứng là để trẻ có thể sử dụng kỹ năng ấy trong đời sống, kể cả khi đổi người hướng dẫn hoặc đổi môi trường.\r\n",
+            "\r\n",
+            "Theo NICE NG11, thuốc chống loạn thần chỉ được cân nhắc trong những hoàn cảnh cụ thể như nguy cơ gây hại rất nghiêm trọng hoặc khi các biện pháp phù hợp trước đó chưa đem lại thay đổi cần thiết. Chuyên gia cần xác định hành vi đích, theo dõi lợi ích và tác dụng phụ, đồng thời tiếp tục can thiệp tâm lý và môi trường. Thuốc không có tác dụng thay thế việc dạy kỹ năng.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "Khi có bệnh đi kèm như động kinh hoặc rối loạn giấc ngủ, cần xác định ai sẽ theo dõi từng vấn đề và thông tin nào nên trao đổi với giáo viên khi trẻ đến lớp.\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "National Health Service. (n.d.). _Learning disabilities_.\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2015). _Challenging behaviour and learning disabilities: Prevention and interventions for people with learning disabilities whose behaviour challenges_ (NG11).\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "dai-dam.md": {
+      "before": "557194b8b36a64b776ac259a3b312ba15339be956b135c0a00f98a9e93c63701",
+      "state": "qa-required",
+      "summary": "Khi nào cần xem lại cách điều trị?\r Thư mục APA 7.",
+      "body_review": {
+        "before": 1943,
+        "after": 2136,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "557194b8b36a64b776ac259a3b312ba15339be956b135c0a00f98a9e93c63701",
+        "before": 1943,
+        "after": 2136,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 2182 → 2077. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/dai-dam.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg111/chapter/Recommendations"
+      ],
+      "after": "056f10a60bfed10603ab24f2f711f98938e7a313f21303013c09a2fea0436dfd",
+      "delta": [
+        [
+          165,
+          0,
+          [
+            "### Khi nào cần xem lại cách điều trị?\r\n",
+            "\r\n",
+            "Nếu việc sử dụng chuông khiến cả nhà mất ngủ, cần hỏi ai là người nghe thấy chuông, ai giúp trẻ thức dậy và trẻ có kịp đến nhà vệ sinh hay không. Có gia đình ngừng dùng vì chuông đánh thức anh chị em nhưng trẻ đái dầm lại không nghe thấy. Đó là trở ngại thực tế khi áp dụng, khác với việc trẻ không muốn hợp tác.\r\n",
+            "\r\n",
+            "Khi cần cải thiện nhanh trong một khoảng thời gian ngắn hoặc không phù hợp với chuông báo, bác sĩ có thể cân nhắc desmopressin. Điểm quan trọng trước khi dùng là trẻ và người chăm sóc có thực hiện được yêu cầu hạn chế dịch từ 1 giờ trước đến 8 giờ sau khi dùng thuốc hay không. Đây là yêu cầu an toàn riêng của thuốc, không phải lý do để trẻ uống thiếu nước suốt cả ngày. Nếu trẻ đang nôn, tiêu chảy hoặc cần bù dịch, cần hỏi người kê đơn cách xử trí.\r\n",
+            "\r\n",
+            "Nếu đái dầm tái phát sau khi ngừng thuốc, cần xem lại triệu chứng ban ngày, táo bón và những thay đổi gần đây trong sinh hoạt. Không quy lỗi cho trẻ vì một đêm ướt giường.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Trước một chuyến đi qua đêm, gia đình nên trao đổi với người kê đơn về cách bảo đảm an toàn nếu trẻ vận động nhiều, khát nước hoặc bị ốm. Cần nói rõ việc hạn chế nước quanh lúc dùng desmopressin nhằm giảm nguy cơ hạ natri máu.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2010). _Bedwetting in under 19s_ (CG111).\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "giai-doan-hung-cam.md": {
+      "before": "89be8cff3adc640a11781b0dfc4d6fcf3baec3507c525e24f9032d330b1ab2c7",
+      "state": "qa-required",
+      "summary": "Điều trị giai đoạn cấp và phòng tái phát\r; Liệu pháp điện co giật và đánh giá sau cơn\r Thư mục APA 7.",
+      "body_review": {
+        "before": 1795,
+        "after": 2275,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "89be8cff3adc640a11781b0dfc4d6fcf3baec3507c525e24f9032d330b1ab2c7",
+        "before": 1795,
+        "after": 2275,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 2074 → 2215. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/giai-doan-hung-cam.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain"
+      ],
+      "after": "bfc9ae2ad204b8d009efce0fb2c5e8c146dc614b44d18d97b5dba8d9f761e7fa",
+      "delta": [
+        [
+          159,
+          4,
+          [
+            "| Rối loạn chuyển hóa do thuốc | Cân nặng, đường huyết hoặc HbA1c, lipid máu | Đánh giá ban đầu và theo dõi theo thuốc đang sử dụng |\r\n",
+            "| Nguy cơ giảm bạch cầu | Công thức máu | Theo loại thuốc và quy trình giám sát riêng, đặc biệt với clozapine |\r\n",
+            "| Chức năng gan, thận và tim | Xét nghiệm chức năng gan, thận và điện tâm đồ khi có chỉ định | Tùy thuốc, bệnh đi kèm và kết quả trước đó |\r\n",
+            "| Nguy cơ phản ứng da nặng với carbamazepine | Xét nghiệm HLA B\\*15:02 nếu có chỉ định | Trước khi bắt đầu ở người thuộc nhóm nguy cơ |\r\n"
+          ]
+        ],
+        [
+          173,
+          0,
+          [
+            "\r\n",
+            "### Điều trị giai đoạn cấp và phòng tái phát\r\n",
+            "\r\n",
+            "Ở giai đoạn cấp, điều cần đánh giá trước là người bệnh có thể tự bảo vệ mình, ăn uống và nghỉ ngơi được không. Khí sắc phấn chấn chưa nói hết mức độ nặng. Có người vẫn trò chuyện lưu loát nhưng đã nhiều đêm không ngủ, lái xe bất chấp nguy hiểm, ký những hợp đồng vượt xa khả năng tài chính hoặc tin rằng mình có quyền năng đặc biệt. Khi đó cần đánh giá chuyên khoa khẩn, kể cả khi chính người bệnh thấy mình khỏe hơn thường lệ.\r\n",
+            "\r\n",
+            "Trong lúc thu xếp chăm sóc, nên giảm tiếng ồn và số người cùng nói, trao đổi từng việc bằng câu ngắn, tránh tranh luận kéo dài. Có thể đề nghị người bệnh hoãn những quyết định lớn cho tới khi ổn định. Nếu họ đã lập kế hoạch xử trí khủng hoảng từ trước, cần cho nhóm điều trị biết nguyện vọng đã ghi trong kế hoạch đó.\r\n",
+            "\r\n",
+            "Theo hướng dẫn CG185 của NICE, với người lớn đang hưng cảm chưa dùng thuốc chống loạn thần hoặc thuốc ổn định khí sắc, các lựa chọn bác sĩ có thể cân nhắc gồm haloperidol, olanzapine, quetiapine hoặc risperidone. Việc lựa chọn tùy đáp ứng trước đây, bệnh cơ thể, tác dụng không mong muốn và nguyện vọng của người bệnh. Đây là các phương án để cân nhắc, không phải danh sách thuốc cần dùng đồng thời.\r\n",
+            "\r\n",
+            "Nếu người bệnh đã dùng lithium, bác sĩ cần kiểm tra nồng độ thuốc và xem lại việc dùng thuốc trước khi điều chỉnh. Nếu cơn xuất hiện trong thời gian dùng thuốc chống trầm cảm, cần báo cho bác sĩ kê đơn để xem xét lại chỉ định. Lamotrigine có vai trò trong một số hoàn cảnh khác của rối loạn lưỡng cực nhưng NICE không khuyến nghị dùng để điều trị cơn hưng cảm.\r\n",
+            "\r\n",
+            "### Liệu pháp điện co giật và đánh giá sau cơn\r\n",
+            "\r\n",
+            "Với cơn hưng cảm nặng hoặc kéo dài, chuyên khoa có thể xem xét liệu pháp điện co giật để cải thiện nhanh trong thời gian ngắn khi các biện pháp khác không hiệu quả hoặc tình trạng đe dọa tính mạng. Cần cân nhắc nguy cơ gây mê, tình trạng cơ thể, ảnh hưởng đến trí nhớ và ý kiến của người bệnh.\r\n",
+            "\r\n",
+            "Sau khi cơn giảm, người bệnh và bác sĩ cần bàn riêng về tiếp tục điều trị giai đoạn vừa qua và dự phòng lâu dài. Việc trở lại làm việc, giải quyết khoản tiền đã chi hoặc hàn gắn một mối quan hệ có thể cần nhiều thời gian hơn việc khôi phục giấc ngủ. Người thân có thể giúp ghi lại dấu hiệu báo trước đã thực sự xảy ra ở lần này để cả nhà biết lúc nào cần liên hệ lại.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2014). _Bipolar disorder: Assessment and management_ (CG185).\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "giai-doan-tram-cam.md": {
+      "before": "0c57a644b3c19eb6d2f449ef7d6a998d7bb44b33551b490f54e4a63977b390de",
+      "state": "qa-required",
+      "summary": "Lựa chọn và đánh giá thuốc chống trầm cảm\r; Khi điều trị chưa đem lại kết quả mong muốn\r Thư mục APA 7.",
+      "body_review": {
+        "before": 2222,
+        "after": 2755,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "0c57a644b3c19eb6d2f449ef7d6a998d7bb44b33551b490f54e4a63977b390de",
+        "before": 2222,
+        "after": 2755,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 2725 → 2675. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/giai-doan-tram-cam.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain"
+      ],
+      "after": "ffeebe1290adffa816782db170fb4f373e64ced0145d10c972d602922adc5f9b",
+      "delta": [
+        [
+          169,
+          3,
+          [
+            "| Rối loạn chuyển hóa do thuốc | Cân nặng, đường huyết hoặc HbA1c, lipid máu | Đánh giá ban đầu và theo dõi theo thuốc đang sử dụng |\r\n",
+            "| Nguy cơ giảm bạch cầu | Công thức máu | Theo loại thuốc và quy trình giám sát riêng, đặc biệt với clozapine |\r\n",
+            "| Chức năng gan, thận và tim | Xét nghiệm chức năng gan, thận và điện tâm đồ khi có chỉ định | Tùy thuốc, bệnh đi kèm và kết quả trước đó |\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "| Điều trị giai đoạn cấp | Giảm triệu chứng, phục hồi sinh hoạt và bảo đảm an toàn | Đánh giá định kỳ theo mức độ nặng và đáp ứng |\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "| Phòng ngừa tái diễn | Giảm nguy cơ xuất hiện giai đoạn mới | Thống nhất với người bệnh theo tiền sử tái diễn, triệu chứng còn lại và nguy cơ tác dụng phụ |\r\n"
+          ]
+        ],
+        [
+          228,
+          0,
+          [
+            "### Lựa chọn và đánh giá thuốc chống trầm cảm\r\n",
+            "\r\n",
+            "Trước khi kê đơn, bác sĩ cần biết người bệnh từng trải qua những thời kỳ tăng hoạt động bất thường, giảm nhu cầu ngủ hoặc có hành vi mất kiểm soát hay chưa. Một giai đoạn trầm cảm có thể thuộc diễn tiến của rối loạn lưỡng cực. Câu trả lời có thể làm thay đổi lựa chọn điều trị ngay cả khi biểu hiện nổi bật hiện tại là buồn bã và mất năng lượng.\r\n",
+            "\r\n",
+            "Ở người lớn có trầm cảm mức độ nhẹ hơn, NICE NG222 khuyến nghị thảo luận các lựa chọn phù hợp, trong đó có tự trợ giúp có hướng dẫn và trị liệu tâm lý. Thuốc chống trầm cảm không phải lựa chọn đầu tay thường quy nếu người bệnh không chủ động chọn thuốc sau khi được cung cấp đủ thông tin.\r\n",
+            "\r\n",
+            "| Nhóm thuốc | Nội dung cần trao đổi |\r\n",
+            "| --- | --- |\r\n",
+            "| Thuốc ức chế tái hấp thu chọn lọc serotonin | Thường được cân nhắc trước nếu quyết định dùng thuốc. Hỏi về giấc ngủ, tiêu hóa, chức năng tình dục và những thuốc đang dùng |\r\n",
+            "| Thuốc ức chế tái hấp thu serotonin và noradrenalin | Cân nhắc đáp ứng trước đây, tác dụng phụ, huyết áp và nguy cơ xuất hiện triệu chứng khi ngừng |\r\n",
+            "| Các thuốc có cơ chế khác như mirtazapine | Cần xem người bệnh có buồn ngủ ban ngày, thay đổi khẩu vị hoặc cân nặng hay không |\r\n",
+            "| Thuốc chống trầm cảm 3 vòng | Cần lưu ý độc tính khi dùng quá liều, nhất là khi có nguy cơ tự sát |\r\n",
+            "\r\n",
+            "Khi hẹn tái khám, cần nói rõ ai sẽ liên hệ với người bệnh và cần báo ngay điều gì. Với người lớn mới dùng thuốc chống trầm cảm, lần đánh giá đầu tiên thường trong vòng 2 tuần. Với người từ 18 đến 25 tuổi hoặc có lo ngại về nguy cơ tự sát, hướng dẫn của NICE nêu mốc 1 tuần sau khi bắt đầu dùng thuốc. Nếu nguy cơ tăng lên thì cần hỗ trợ ngay, không chờ đến lịch hẹn.\r\n",
+            "\r\n",
+            "### Khi điều trị chưa đem lại kết quả mong muốn\r\n",
+            "\r\n",
+            "Ngủ được hơn chưa đồng nghĩa với việc đã lấy lại hứng thú, sự tập trung và khả năng làm việc. Ngược lại, người bệnh có thể đi làm trở lại nhưng vẫn phải cố gắng rất nhiều để vượt qua từng ngày. Nên hỏi riêng về ý nghĩ tự sát, mức tự chăm sóc và những hoạt động trước đây người bệnh thấy có ý nghĩa.\r\n",
+            "\r\n",
+            "Nếu đáp ứng ít, cần xem lại chẩn đoán, bệnh đi kèm, thời gian điều trị, việc dùng thuốc thực tế và điều gì khiến người bệnh khó tiếp tục. Với trầm cảm có triệu chứng loạn thần, cần đánh giá chuyên khoa để cân nhắc phối hợp thuốc và hỗ trợ tâm lý. Việc ngừng thuốc cần có kế hoạch giảm dần và theo dõi. Chóng mặt, bồn chồn hoặc mất ngủ sau khi giảm thuốc có thể là triệu chứng khi ngừng, chưa đủ để kết luận bệnh đã tái phát.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2022). _Depression in adults: Treatment and management_ (NG222).\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Trần, H. B. (2016). _Giáo trình bệnh học tâm thần: Giai đoạn trầm cảm_. Nhà xuất bản Y học.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "ia-bay.md": {
+      "before": "c834d5e0a02c6a01480f280b8cb92003c8d83524b1792b433c9e39028adb93eb",
+      "state": "qa-required",
+      "summary": "Phân biệt tháo ứ phân với điều trị duy trì\r Thư mục APA 7.",
+      "body_review": {
+        "before": 1891,
+        "after": 2074,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "c834d5e0a02c6a01480f280b8cb92003c8d83524b1792b433c9e39028adb93eb",
+        "before": 1891,
+        "after": 2074,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 1955 → 2010. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/ia-bay.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg99/chapter/Recommendations"
+      ],
+      "after": "f3dfdfddc621ee9d8f507f79d95cbce00262deb61c9414d7859b50e850bc373b",
+      "delta": [
+        [
+          159,
+          0,
+          [
+            "### Phân biệt tháo ứ phân với điều trị duy trì\r\n",
+            "\r\n",
+            "Khi trực tràng còn một khối phân cứng, phân mềm hơn có thể rỉ quanh khối phân ấy và dây ra quần. Chỉ nhìn thấy phân lỏng, người chăm sóc dễ nghĩ trẻ bị tiêu chảy. Bác sĩ cần hỏi lần đại tiện đủ lượng gần nhất, tình trạng đau, động tác nhịn đi ngoài và khám để xác định có ứ phân hay không.\r\n",
+            "\r\n",
+            "Theo hướng dẫn CG99 của NICE, nếu có ứ phân, bước đầu là xử trí khối phân trước khi chuyển sang điều trị duy trì. Trong thời gian đầu, đau bụng hoặc són phân có thể tăng. Nên hẹn đánh giá lại trong vòng 1 tuần khi đang tháo ứ và báo sớm nếu trẻ nôn, bụng chướng hoặc tình trạng chung xấu đi.\r\n",
+            "\r\n",
+            "Khi trẻ đã đi được phân mềm, việc tiếp theo là giúp trẻ không phải nhịn vì sợ đau. Nếu đang dùng thuốc nhuận tràng theo đơn, bác sĩ sẽ hướng dẫn điều chỉnh dần theo độ mềm và tần suất đi ngoài. Một lần đại tiện tốt chưa phải căn cứ ngừng ngay điều trị.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2010). _Constipation in children and young people: Diagnosis and management_ (CG99).\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "mat-ngu-khong-thuc-ton.md": {
+      "before": "fae1a59c521bfc8a1a41bc8a32695a77bfbe5d006e20735ee0255fe4065d6c79",
+      "state": "qa-required",
+      "summary": "Nhật ký giấc ngủ được dùng như thế nào?\r; Từ vệ sinh giấc ngủ đến trị liệu nhận thức hành vi\r Thư mục APA 7.",
+      "body_review": {
+        "before": 1081,
+        "after": 1437,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "fae1a59c521bfc8a1a41bc8a32695a77bfbe5d006e20735ee0255fe4065d6c79",
+        "before": 1081,
+        "after": 1437,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 1469 → 1386. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/mat-ngu-khong-thuc-ton.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/insomnia/"
+      ],
+      "after": "f9459a6a02dada73c04b87baf5ad3ced314650dac4a44e3ded40b305aa16cc7d",
+      "delta": [
+        [
+          140,
+          0,
+          [
+            "### Nhật ký giấc ngủ được dùng như thế nào?\r\n",
+            "\r\n",
+            "Mỗi sáng, người bệnh có thể ước lượng thời gian đã ngủ, số lần tỉnh và quãng thức giữa đêm. Không cần nhìn đồng hồ liên tục để ghi cho chính xác. Trong ngày, ghi thêm giấc ngủ trưa, thời điểm uống cà phê, rượu hoặc dùng thuốc, mức buồn ngủ khi đi lại và khả năng tập trung khi làm việc.\r\n",
+            "\r\n",
+            "Hai người cùng thức lúc 4 giờ sáng có thể cần những cách đánh giá khác nhau. Một người đã ngủ từ 8 giờ tối và tỉnh dậy khỏe khoắn. Người kia mới ngủ được vài giờ, thức dậy với cảm giác tuyệt vọng và không còn hứng thú với những việc thường ngày. Ở trường hợp sau, cần đánh giá cả khí sắc và nguy cơ tự làm hại mình.\r\n",
+            "\r\n",
+            "### Từ vệ sinh giấc ngủ đến trị liệu nhận thức hành vi\r\n",
+            "\r\n",
+            "Giữ giờ thức ổn định và điều chỉnh môi trường giúp tạo điều kiện cho giấc ngủ. Trị liệu nhận thức hành vi còn xem xét những suy nghĩ và thói quen đang duy trì mất ngủ. Khi một người nằm trên giường nhiều giờ để cố ngủ bù, chiếc giường dần gắn với việc tính nhẩm mình còn được ngủ bao lâu. Nhà trị liệu có thể cùng người bệnh xem nhật ký để điều chỉnh từng thói quen và theo dõi mức tỉnh táo ban ngày.\r\n",
+            "\r\n",
+            "Nếu có tiếng ngáy to kèm những quãng ngừng thở được người nhà nhận thấy, cơn buồn ngủ khó cưỡng trong ngày hoặc cảm giác khó chịu ở chân buộc phải cử động, cần đánh giá nguyên nhân cụ thể. Dùng thêm thuốc an thần có thể che lấp vấn đề cần khám. Không lái xe khi buồn ngủ.\r\n",
+            "\r\n",
+            "Khi mất ngủ nặng ảnh hưởng đến sinh hoạt và các biện pháp khác chưa giúp ích, bác sĩ có thể cân nhắc thuốc ngủ trong thời gian ngắn. Trước khi dùng cần biết thời điểm đánh giá lại, nguy cơ buồn ngủ sáng hôm sau, té ngã và lệ thuộc. Không phối hợp với rượu hoặc tự tăng liều. Người đã dùng thuốc an thần đều đặn cần trao đổi với bác sĩ trước khi giảm hoặc ngừng.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "National Health Service. (n.d.). _Insomnia_.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "nghien-thuoc-phien.md": {
+      "before": "167ad4782df9656d7e6e7b56936d75e69cc5ba64bc69339dbcf924347a175579",
+      "state": "qa-required",
+      "summary": "Chuẩn bị trước khi điều trị hội chứng cai\r; Xử trí triệu chứng trong thời gian cai\r; Điều trị duy trì và dự phòng sử dụng lại\r; Bỏ lỡ buổi điều trị và nguy cơ quá liều\r Thư mục APA 7.",
+      "body_review": {
+        "before": 1727,
+        "after": 3037,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "167ad4782df9656d7e6e7b56936d75e69cc5ba64bc69339dbcf924347a175579",
+        "before": 1727,
+        "after": 3037,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 3218 → 2882. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/nghien-thuoc-phien.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg52/chapter/Recommendations",
+        "https://www.who.int/news-room/fact-sheets/detail/opioid-overdose",
+        "https://www.nice.org.uk/guidance/ta114/chapter/1-Recommendations",
+        "https://www.nice.org.uk/guidance/ta115/chapter/1-Recommendations"
+      ],
+      "after": "97b8b30ea498e1e9a637a7fff8dd305d6901730d1f860f0468e2e0b0ba4a490b",
+      "delta": [
+        [
+          53,
+          3,
+          [
+            "| Tâm lý | Đau kéo dài, căng thẳng, trải nghiệm sang chấn và cách ứng phó có thể ảnh hưởng đến việc sử dụng chất |\r\n",
+            "| Xã hội và gia đình | Khả năng tiếp cận chất, môi trường sống và mức hỗ trợ khi tìm điều trị khác nhau ở từng người |\r\n",
+            "| Sinh học | Tiền sử gia đình, tình trạng dung nạp, bệnh cơ thể và rối loạn tâm thần đi kèm cần được xem xét cùng nhau |\r\n"
+          ]
+        ],
+        [
+          128,
+          0,
+          [
+            "### Chuẩn bị trước khi điều trị hội chứng cai\r\n",
+            "\r\n",
+            "Cùng một lời kể là vừa ngừng dùng opioid, người bệnh có thể đang ở những tình trạng rất khác nhau. Một người tỉnh táo, bồn chồn, đau cơ và chảy nước mắt. Một người khác lơ mơ, thở chậm, khó đánh thức sau khi dùng thêm thuốc an thần. Trường hợp thứ hai cần được xử trí như một cấp cứu có thể liên quan đến quá liều. Không chờ xuất hiện đủ dấu hiệu của hội chứng cai.\r\n",
+            "\r\n",
+            "Khi tiếp nhận, cần hỏi loại chất đã dùng, đường dùng, thời điểm gần nhất, lần điều trị trước, thuốc được kê đơn và những chất dùng kèm. Đặc biệt cần hỏi về rượu, thuốc nhóm benzodiazepine và tiền sử quá liều. Nếu người bệnh cũng lệ thuộc rượu hoặc thuốc an thần, kế hoạch xử trí phải tính đến nguy cơ cai những chất ấy. Không thể chỉ nhìn vào điểm đánh giá cai opioid để quyết định nơi điều trị.\r\n",
+            "\r\n",
+            "| Nội dung | Ý nghĩa khi lập kế hoạch |\r\n",
+            "| --- | --- |\r\n",
+            "| Khám lâm sàng | Đánh giá mức tỉnh táo, nhịp thở, mạch, huyết áp, tình trạng mất nước, đau và các dấu hiệu nhiễm trùng |\r\n",
+            "| Sức khỏe tâm thần | Hỏi về ý nghĩ tự sát, lo âu, mất ngủ, bệnh đang điều trị và khả năng giữ an toàn |\r\n",
+            "| Xét nghiệm | Lựa chọn theo bệnh cảnh, chức năng gan thận và thuốc dự kiến dùng. Tư vấn xét nghiệm HIV, viêm gan B và C khi có nguy cơ |\r\n",
+            "| Hoàn cảnh sống | Xem người bệnh có chỗ ở an toàn, phương tiện đến cơ sở, người hỗ trợ và cách liên hệ khi triệu chứng tăng hay không |\r\n",
+            "| Thai kỳ | Báo sớm cho cơ sở điều trị để phối hợp với chuyên khoa sản, không tự ngừng thuốc đang dùng |\r\n",
+            "\r\n",
+            "Kết quả xét nghiệm nước tiểu là một phần của đánh giá. Một kết quả dương tính không cho biết chính xác lượng chất đã dùng, mức dung nạp hiện tại hay khả năng chịu được liều thuốc trước đây. Kết quả âm tính cũng cần được đọc theo loại xét nghiệm, chất có thể phát hiện và thời gian từ lần sử dụng gần nhất.\r\n",
+            "\r\n",
+            "### Xử trí triệu chứng trong thời gian cai\r\n",
+            "\r\n",
+            "Theo NICE CG52, methadone hoặc buprenorphine là những lựa chọn đầu tay khi điều trị cai opioid bằng thuốc. Nếu người bệnh đã được điều trị duy trì, bác sĩ cần biết thuốc họ đang nhận và lần nhận thuốc gần nhất. Thời điểm bắt đầu buprenorphine đặc biệt quan trọng vì dùng không đúng lúc có thể làm các biểu hiện cai xuất hiện đột ngột và dữ dội.\r\n",
+            "\r\n",
+            "Đau cơ, đau quặn bụng, tiêu chảy, nôn, vã mồ hôi và mất ngủ có thể cùng xuất hiện. Trước khi bổ sung một thuốc điều trị triệu chứng, cần xem người bệnh đã dùng gì, còn uống được nước hay không và triệu chứng có phù hợp với tiến trình cai dự kiến hay không. Nôn kéo dài, tiểu ít, choáng khi đứng hoặc không giữ được nước uống là lý do cần đánh giá lại sớm.\r\n",
+            "\r\n",
+            "Clonidine có thể gây hạ huyết áp và làm chậm nhịp tim. NICE không khuyến nghị sử dụng thường quy trong điều trị cai opioid. Thuốc an thần dùng thêm để ngủ cũng có thể làm tăng nguy cơ ức chế hô hấp khi trong cơ thể còn opioid. Người nhà không nên lấy thuốc của một đợt điều trị cũ để xử trí một đợt mới.\r\n",
+            "\r\n",
+            "Việc ăn, uống và nghỉ ngơi cần được đánh giá cùng diễn biến mạch, huyết áp và khả năng tự chăm sóc. Người có bệnh gan, thận, nhiễm trùng hoặc tình trạng mất nước đáng kể cần được khám để chọn cách bù dịch và xử trí bệnh kèm theo. Không phải mọi triệu chứng khó chịu trong thời gian cai đều do cai.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          130,
+          0,
+          [
+            "### Điều trị duy trì và dự phòng sử dụng lại\r\n",
+            "\r\n",
+            "Người bệnh có thể hết tiêu chảy và đau cơ nhưng vẫn thèm chất, mất ngủ hoặc tiếp tục gặp những hoàn cảnh trước đây gắn với việc sử dụng. Vì vậy, kế hoạch cho những tuần tiếp theo cần được bàn từ trước khi kết thúc giai đoạn xử trí triệu chứng. Một ngày ra viện chỉ có ý nghĩa khi người bệnh biết hôm sau mình đến đâu, gặp ai và cần báo điều gì.\r\n",
+            "\r\n",
+            "Methadone và buprenorphine có thể được dùng trong điều trị duy trì. Theo hướng dẫn TA114 của NICE, việc lựa chọn cần đặt trong kế hoạch chăm sóc có hỗ trợ tâm lý và xã hội. Mục tiêu là giảm sử dụng opioid ngoài điều trị, hạn chế nguy cơ quá liều và giúp người bệnh ổn định sinh hoạt. Thời gian điều trị được cân nhắc theo đáp ứng và hoàn cảnh của từng người.\r\n",
+            "\r\n",
+            "| Giai đoạn | Việc cần đánh giá |\r\n",
+            "| --- | --- |\r\n",
+            "| Bắt đầu | Xác nhận tình trạng lệ thuộc, mức dung nạp, những thuốc đang dùng và nguy cơ an thần quá mức |\r\n",
+            "| Điều chỉnh | Hỏi thời điểm xuất hiện cơn thèm, dấu hiệu cai giữa các lần dùng thuốc, buồn ngủ và những lần dùng thêm chất |\r\n",
+            "| Duy trì | Đánh giá sức khỏe, sinh hoạt, khả năng làm việc, bệnh đi kèm và những khó khăn khiến người bệnh bỏ hẹn |\r\n",
+            "| Muốn ngừng | Thảo luận lý do, lợi ích và nguy cơ, khả năng giảm dần dưới giám sát và kế hoạch hỗ trợ sau khi ngừng |\r\n",
+            "\r\n",
+            "Naltrexone có vai trò khác. Đây là thuốc đối kháng opioid. Theo NICE TA115, thuốc có thể được cân nhắc cho người đã hoàn tất cai, mong muốn duy trì không sử dụng opioid và có thể tham gia chương trình hỗ trợ. Nếu cơ thể vẫn lệ thuộc opioid, khởi đầu naltrexone có thể gây hội chứng cai cấp. Bác sĩ phải xác nhận điều kiện bắt đầu và xem xét chức năng gan, thuốc đang dùng, nhu cầu giảm đau cũng như khả năng tái khám.\r\n",
+            "\r\n",
+            "Người đang điều trị bằng naltrexone cần báo cho nhân viên y tế khi phải phẫu thuật hoặc điều trị đau. Không tự tìm cách vượt qua tác dụng đối kháng bằng việc dùng nhiều opioid hơn. Naltrexone dùng trong kế hoạch dự phòng sử dụng lại cũng khác với naloxone dùng để đảo ngược tình trạng quá liều opioid trong cấp cứu.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          131,
+          0,
+          [
+            "\r\n",
+            "### Bỏ lỡ buổi điều trị và nguy cơ quá liều\r\n",
+            "\r\n",
+            "Khi một người quay lại sau nhiều ngày bỏ hẹn, điều cần biết trước tiên là đã dùng thuốc lần cuối vào lúc nào và trong những ngày qua có dùng thêm opioid, rượu hay thuốc an thần hay không. Dung nạp có thể đã giảm. Liều trước đây từng dung nạp được có thể trở nên nguy hiểm. Cần liên hệ cơ sở để được đánh giá trước khi dùng lại, không uống gộp các liều đã bỏ.\r\n",
+            "\r\n",
+            "Một lần sử dụng lại là dịp xem xét điều gì đã thay đổi. Có người làm ca mới nên không đến kịp giờ cấp thuốc. Có người bắt đầu dùng thuốc giảm đau sau chấn thương. Có người sợ bị trách khi báo rằng cơn thèm vẫn còn. Nếu chỉ ghi nhận một lần vắng mặt, cơ sở điều trị có thể bỏ qua lý do khiến người bệnh tiếp tục vắng những lần sau.\r\n",
+            "\r\n",
+            "Trước khi về nhà, nên thống nhất ai sẽ gọi cấp cứu nếu người bệnh đột ngột khó đánh thức, thở bất thường hoặc tím tái. Nếu có sẵn naloxone và được hướng dẫn sử dụng, người bên cạnh có thể dùng theo hướng dẫn trong khi chờ cấp cứu. Cần tiếp tục theo dõi ngay cả khi người bệnh đã tỉnh lại vì tác dụng của opioid có thể kéo dài hơn tác dụng của naloxone.\r\n",
+            "\r\n",
+            "Việc dự phòng còn bao gồm tư vấn không dùng chung dụng cụ tiêm, chăm sóc vết thương, tiếp cận xét nghiệm bệnh lây qua đường máu và tiêm phòng viêm gan B khi phù hợp. Người thân có thể giúp giữ thông tin liên hệ của cơ sở, hỗ trợ đi lại và nhận biết dấu hiệu cấp cứu. Những việc ấy cần được thống nhất với người bệnh, không biến gia đình thành nơi giám sát và quy lỗi.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2007a). _Drug misuse in over 16s: Opioid detoxification_ (CG52).\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2007b). _Methadone and buprenorphine for the management of opioid dependence_ (TA114).\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2007c). _Naltrexone for the management of opioid dependence_ (TA115).\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Nguyễn, M. T. (2004a). _Chẩn đoán và điều trị trạng thái lệ thuộc (nghiện)_. Nhà xuất bản Y học.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Nguyễn, M. T. (2004b). _Nghiện heroin: Các phương pháp điều trị_. Nhà xuất bản Y học.\r\n",
+            "\r\n",
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n",
+            "\r\n",
+            "World Health Organization. (1993). _The ICD-10 classification of mental and behavioural disorders: Diagnostic criteria for research_.\r\n",
+            "\r\n",
+            "World Health Organization. (2025, August 29). _Opioid overdose_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "roi-loan-cam-xuc-luong-cuc.md": {
+      "before": "38b012a3536c7f4ba0a67539beb45d9accf158fddefe7a3317f2df1f140e03db",
+      "state": "qa-required",
+      "summary": "Chọn điều trị theo giai đoạn bệnh\r; Theo dõi khi dùng lithium\r; Kế hoạch phòng tái phát\r Thư mục APA 7.",
+      "body_review": {
+        "before": 1926,
+        "after": 2551,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "38b012a3536c7f4ba0a67539beb45d9accf158fddefe7a3317f2df1f140e03db",
+        "before": 1926,
+        "after": 2551,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 2628 → 2474. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/roi-loan-cam-xuc-luong-cuc.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain"
+      ],
+      "after": "f260ec07db7f2d36bf954a3cf0fc736ec3686fb3cc1f5d5ac7b0fc8c2c602103",
+      "delta": [
+        [
+          137,
+          4,
+          [
+            "| Rối loạn chuyển hóa do thuốc | Cân nặng, đường huyết hoặc HbA1c, lipid máu | Đánh giá ban đầu và theo dõi theo thuốc đang sử dụng |\r\n",
+            "| Nguy cơ giảm bạch cầu | Công thức máu | Theo loại thuốc và quy trình giám sát riêng, đặc biệt với clozapine |\r\n",
+            "| Chức năng gan, thận và tim | Xét nghiệm chức năng gan, thận và điện tâm đồ khi có chỉ định | Tùy thuốc, bệnh đi kèm và kết quả trước đó |\r\n",
+            "| Nguy cơ phản ứng da nặng với carbamazepine | Xét nghiệm HLA B\\*15:02 nếu có chỉ định | Trước khi bắt đầu ở người thuộc nhóm nguy cơ |\r\n"
+          ]
+        ],
+        [
+          151,
+          0,
+          [
+            "\r\n",
+            "### Chọn điều trị theo giai đoạn bệnh\r\n",
+            "\r\n",
+            "Trong một đợt hưng cảm, trước hết phải đánh giá nguy cơ do mất ngủ, kích động, hành vi bột phát hoặc triệu chứng loạn thần. Khi người bệnh chuyển sang giai đoạn trầm cảm, mối lo có thể là tình trạng tuyệt vọng, không ăn uống hoặc có ý định tự sát. Một loại thuốc đã giúp người bệnh ở giai đoạn trước chưa chắc đáp ứng được mục tiêu của giai đoạn sau.\r\n",
+            "\r\n",
+            "| Tình trạng | Câu hỏi cần làm rõ |\r\n",
+            "| --- | --- |\r\n",
+            "| Hưng cảm hoặc hưng cảm nhẹ | Người bệnh có đang dùng thuốc chống trầm cảm không? Nếu dùng lithium, nồng độ thuốc gần nhất là bao nhiêu và có lần nào bỏ thuốc không? |\r\n",
+            "| Trầm cảm lưỡng cực | Trước đây đã từng chuyển sang hưng cảm khi điều trị chưa? Có đồng thời tăng hoạt động, kích động hoặc giảm nhu cầu ngủ không? |\r\n",
+            "| Sau khi triệu chứng cấp đã giảm | Thuốc nào đã giúp ích, thuốc nào gây tác dụng phụ và dấu hiệu nào thường xuất hiện đầu tiên khi bệnh tái phát? |\r\n",
+            "\r\n",
+            "Theo NICE CG185, ở người lớn bị trầm cảm lưỡng cực vừa hoặc nặng chưa dùng thuốc điều trị rối loạn lưỡng cực, bác sĩ có thể cân nhắc quetiapine hoặc phối hợp fluoxetine với olanzapine. Chọn phương án nào còn tùy bệnh đi kèm, nguyện vọng và đáp ứng trước đây. Không dùng đơn thuốc của người bị trầm cảm đơn cực thay cho kế hoạch điều trị trầm cảm lưỡng cực.\r\n",
+            "\r\n",
+            "### Theo dõi khi dùng lithium\r\n",
+            "\r\n",
+            "Trước khi điều trị cần xem xét chức năng thận, tuyến giáp, calci máu, cân nặng, những thuốc đang sử dụng và các yếu tố nguy cơ tim mạch. Sau khi bắt đầu hoặc thay đổi liều, bác sĩ hẹn xét nghiệm nồng độ lithium cho tới khi ổn định. Người bệnh cần hỏi rõ giờ lấy máu so với lần uống thuốc gần nhất để các lần xét nghiệm có thể so sánh được.\r\n",
+            "\r\n",
+            "NICE nêu lịch đo nồng độ lithium mỗi 3 tháng trong năm đầu. Sau năm đầu, khoảng cách thường là 6 tháng, nhưng vẫn có thể là 3 tháng ở người cao tuổi, người dùng thuốc có tương tác hoặc có nguy cơ biến chứng. Chức năng thận, tuyến giáp và calci máu cũng cần được theo dõi định kỳ. Lịch đo nồng độ lithium không áp dụng cho mọi thuốc điều chỉnh khí sắc.\r\n",
+            "\r\n",
+            "Tiêu chảy, nôn, sốt hoặc mất nước có thể làm thay đổi nồng độ thuốc. Khi có biểu hiện run tăng, đi không vững, nói khó, lú lẫn hoặc buồn ngủ bất thường, cần được đánh giá y tế khẩn. Trước khi dùng thêm thuốc giảm đau mua không cần đơn, nên hỏi người kê đơn về nguy cơ tương tác.\r\n",
+            "\r\n",
+            "### Kế hoạch phòng tái phát\r\n",
+            "\r\n",
+            "Khi người bệnh đang ổn định, gia đình có thể cùng họ ghi lại những thay đổi từng báo trước mỗi cực của bệnh. Dậy sớm sau một đêm ngủ ít mà vẫn tràn đầy năng lượng khác với thức giấc sớm và kiệt sức. Một cuốn lịch có cả giờ ngủ, mức hoạt động, tâm trạng và các lần thay đổi thuốc giúp bác sĩ nhận ra trình tự ấy tốt hơn một nhận xét chung là gần đây ngủ kém.\r\n",
+            "\r\n",
+            "Người bệnh nên quyết định trước ai có thể cùng dự buổi khám, sẽ liên hệ với ai ngoài giờ và muốn được giúp thế nào nếu khả năng phán đoán giảm. Khi dự định có con, cần trao đổi sớm với bác sĩ chuyên khoa vì một số thuốc, đặc biệt là valproate, có những hạn chế nghiêm ngặt liên quan đến sinh sản và thai kỳ.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2014). _Bipolar disorder: Assessment and management_ (CG185).\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "Vieta, E. (2009). _Rối loạn lưỡng cực trong thực hành lâm sàng_. Nhà xuất bản Y học.\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "roi-loan-co-the-hoa.md": {
+      "before": "e02431a64839ca59a24707efe5d0a2efe215db5ce453598457253e4fa88691ae",
+      "state": "qa-required",
+      "summary": "Hẹn khám lại để theo dõi điều gì?\r; Tâm lý trị liệu và phục hồi sinh hoạt\r Thư mục APA 7.",
+      "body_review": {
+        "before": 1076,
+        "after": 1424,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "e02431a64839ca59a24707efe5d0a2efe215db5ce453598457253e4fa88691ae",
+        "before": 1076,
+        "after": 1424,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 1453 → 1371. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/roi-loan-co-the-hoa.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/medically-unexplained-symptoms/"
+      ],
+      "after": "802704a3023f1d5683f9d0a284e0f9ad477dee4e4a3e513220d25240f272ed91",
+      "delta": [
+        [
+          116,
+          0,
+          [
+            "### Hẹn khám lại để theo dõi điều gì?\r\n",
+            "\r\n",
+            "Tình trạng đau bụng đã được khảo sát nhiều lần và một cơn đau mới có thể cùng xảy ra ở một người. Hồ sơ những lần khám trước giúp bác sĩ tránh lặp lại xét nghiệm không cần thiết, nhưng không thay được việc khám lại nếu vị trí đau, tính chất hoặc triệu chứng đi kèm thay đổi. Chảy máu tiêu hóa, ngất hay khó thở mới xuất hiện cần được đánh giá theo tình trạng cấp, không mặc nhiên quy về rối loạn cơ thể hóa.\r\n",
+            "\r\n",
+            "Khi thống nhất một đầu mối theo dõi, người bệnh nên mang theo đơn thuốc của các chuyên khoa, cả thuốc giảm đau và thuốc ngủ tự mua. Mỗi thuốc cần được đối chiếu với triệu chứng mà nó được kê để điều trị. Có trường hợp tác dụng phụ của thuốc dùng cho triệu chứng này lại khiến người bệnh đi khám vì một triệu chứng khác.\r\n",
+            "\r\n",
+            "### Tâm lý trị liệu và phục hồi sinh hoạt\r\n",
+            "\r\n",
+            "Trong trị liệu nhận thức hành vi, người bệnh có thể cùng nhà trị liệu lần lại điều đã xảy ra từ lúc cảm thấy khó chịu đến lúc phải bỏ dở một công việc. Cảm giác nào xuất hiện trước? Họ nghĩ điều gì có thể xảy ra? Việc nằm nghỉ, kiểm tra mạch hoặc nhờ người thân trấn an giúp được trong bao lâu? Những câu hỏi này không phủ nhận cảm giác đau. Chúng giúp tìm chỗ có thể can thiệp để người bệnh bớt bị triệu chứng chi phối.\r\n",
+            "\r\n",
+            "Nếu lo âu, trầm cảm hoặc mất ngủ đi kèm, bác sĩ cần đánh giá riêng và giải thích mục tiêu của từng can thiệp. Thuốc chống trầm cảm đôi khi được cân nhắc trong điều trị một số triệu chứng kéo dài, kể cả khi không có trầm cảm. Cần hẹn ngày xem lại lợi ích và tác dụng phụ thay vì cứ thêm thuốc khi còn đau. Có thể theo dõi tiến bộ qua việc người bệnh ăn được cùng gia đình, trở lại công việc hoặc tự đi một quãng đường trước đây phải nhờ người đưa đón.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "National Health Service. (n.d.). _Medically unexplained symptoms_.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "roi-loan-hoang-tuong.md": {
+      "before": "db1d7104585df7b2ffe41a6fa0e9ad6cd6dd636a5444afee7130adc1c32867ec",
+      "state": "qa-required",
+      "summary": "Phân biệt mức độ tin chắc với nguy cơ trước mắt\r; Khi cân nhắc thuốc chống loạn thần\r Thư mục APA 7.",
+      "body_review": {
+        "before": 1344,
+        "after": 1851,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "db1d7104585df7b2ffe41a6fa0e9ad6cd6dd636a5444afee7130adc1c32867ec",
+        "before": 1344,
+        "after": 1851,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 2136 → 1748. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/roi-loan-hoang-tuong.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/psychosis/",
+        "https://doi.org/10.1177/0706743717719899"
+      ],
+      "after": "6a55900a852feebeb60581249d931d867f4c286fcdba912e4ae8c9fce8175336",
+      "delta": [
+        [
+          124,
+          0,
+          [
+            "### Phân biệt mức độ tin chắc với nguy cơ trước mắt\r\n",
+            "\r\n",
+            "Một người có thể tin chắc có người theo dõi mình nhưng vẫn đi làm, ăn ngủ và tránh xung đột. Một người khác vì quá sợ hãi đã không dám uống nước, bỏ nhà đi hoặc chuẩn bị đối đầu với người mà họ cho là đang đe dọa mình. Khi đánh giá, bác sĩ cần hỏi người bệnh đã làm gì để tự vệ, có dự định làm gì tiếp theo và còn ai họ tin tưởng có thể ở bên hay không.\r\n",
+            "\r\n",
+            "Không nên dành toàn bộ buổi gặp để buộc người bệnh thừa nhận mình sai. Có thể ghi nhận rằng họ đang rất sợ mà không khẳng định việc bị theo dõi là có thật. Khi được người bệnh đồng ý, thông tin từ gia đình giúp xác định thời điểm thay đổi, những thuốc hay chất mới dùng và ảnh hưởng đến sinh hoạt. Nếu người bệnh lú lẫn đột ngột, sốt hoặc thay đổi mức tỉnh táo, cần đánh giá nguyên nhân cơ thể khẩn cấp.\r\n",
+            "\r\n",
+            "### Khi cân nhắc thuốc chống loạn thần\r\n",
+            "\r\n",
+            "Mục tiêu có thể là giảm sự bận tâm liên tục về mối đe dọa, giảm sợ hãi và giúp người bệnh trở lại sinh hoạt. Cần ghi rõ mục tiêu nào được người bệnh đồng ý, mức độ ban đầu và thời điểm xem lại. Một người ngủ nhiều hơn do thuốc nhưng vẫn sợ đến mức không dám ăn chưa thể được xem là đã đáp ứng tốt.\r\n",
+            "\r\n",
+            "Những lưu ý sau dựa trên hướng dẫn NICE CG178 về sử dụng thuốc chống loạn thần ở người lớn có loạn thần. Chúng giúp theo dõi an toàn thuốc, không đồng nghĩa mọi trường hợp rối loạn hoang tưởng đều có cùng chỉ định điều trị với tâm thần phân liệt.\r\n",
+            "\r\n",
+            "| Thời điểm | Nội dung cần theo dõi |\r\n",
+            "| --- | --- |\r\n",
+            "| Trước khi bắt đầu | Cân nặng, vòng eo, mạch, huyết áp, đường huyết hoặc HbA1c, lipid máu, prolactin, tình trạng vận động và dinh dưỡng |\r\n",
+            "| Trong thời gian điều chỉnh | Mức tỉnh táo, bồn chồn, run, cứng cơ, chóng mặt khi đứng dậy và khả năng tiếp tục sinh hoạt |\r\n",
+            "| Khi đánh giá đáp ứng | Mức lo sợ, hành vi tự vệ, giấc ngủ, khả năng làm việc, quan hệ gia đình và thay đổi chuyển hóa |\r\n",
+            "\r\n",
+            "Tùy bệnh tim mạch, thuốc dự kiến dùng và hoàn cảnh điều trị, bác sĩ có thể chỉ định điện tâm đồ. Khi một người mới dùng thuốc đi đi lại lại, không ngồi yên được, cần hỏi cảm giác bứt rứt xuất hiện lúc nào. Đó có thể là tác dụng không mong muốn của thuốc, dễ bị nhầm với tình trạng kích động do bệnh.\r\n",
+            "\r\n",
+            "Gia đình nên được hướng dẫn nhận biết những thay đổi cần gọi cấp cứu như sốt cao kèm cứng cơ, lú lẫn hoặc giảm ý thức. Với những tác dụng phụ không cấp tính, nên ghi thời điểm, mức ảnh hưởng và báo người kê đơn. Việc đổi thuốc hay phối hợp thuốc cần căn cứ vào đánh giá lại, không tự thêm thuốc an thần để che lấp một triệu chứng mới.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Addington, D., Abidi, S., Garcia-Ortega, I., Honer, W. G., & Ismail, Z. (2017). Canadian guidelines for the assessment and diagnosis of patients with schizophrenia spectrum and other psychotic disorders. _The Canadian Journal of Psychiatry, 62_(9), 594–603. https://doi.org/10.1177/0706743717719899\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "National Health Service. (n.d.). _Psychosis_.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2014). _Psychosis and schizophrenia in adults: Prevention and management_ (CG178).\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "roi-loan-hon-hop-lo-au.md": {
+      "before": "3c4f3e1501f95640255f6fb47cb80c903348c72ab7521fc8615becff609d6d30",
+      "state": "qa-required",
+      "summary": "Xác định vấn đề cần điều trị trước\r; Lựa chọn thuốc và thời gian theo dõi\r Thư mục APA 7.",
+      "body_review": {
+        "before": 1358,
+        "after": 1699,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "3c4f3e1501f95640255f6fb47cb80c903348c72ab7521fc8615becff609d6d30",
+        "before": 1358,
+        "after": 1699,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 1774 → 1620. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/roi-loan-hon-hop-lo-au.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+        "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+        "https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain"
+      ],
+      "after": "d1b2e9a8f436da6b796156825c38e4ec6944e8d52c0a31266612b7332275b56e",
+      "delta": [
+        [
+          144,
+          0,
+          [
+            "### Xác định vấn đề cần điều trị trước\r\n",
+            "\r\n",
+            "Người bệnh có thể đến khám vì hồi hộp và mất ngủ nhưng điều làm họ khó trở lại công việc lại là mất hứng thú, mặc cảm và cảm giác vô dụng. Ở một người khác, khí sắc giảm bắt đầu sau nhiều tháng tránh đi lại vì lo sẽ có chuyện xảy ra. Cần hỏi từng nhóm triệu chứng đã có từ bao giờ, diễn biến cùng nhau hay nối tiếp nhau và đã có thời kỳ nào một nhóm xuất hiện riêng hay chưa.\r\n",
+            "\r\n",
+            "Nếu cả 2 nhóm triệu chứng cùng đủ tiêu chuẩn của những rối loạn riêng, cần đánh giá đầy đủ từng rối loạn. Khi có ý nghĩ tự sát, bỏ ăn hoặc suy giảm khả năng tự chăm sóc, việc bảo đảm an toàn được ưu tiên trước câu hỏi nên gọi tên tình trạng này là gì.\r\n",
+            "\r\n",
+            "### Lựa chọn thuốc và thời gian theo dõi\r\n",
+            "\r\n",
+            "Hướng dẫn CG113 của NICE dành cho lo âu lan tỏa và rối loạn hoảng sợ, còn NG222 dành cho trầm cảm ở người lớn. Không thể cộng các danh sách thuốc trong 2 hướng dẫn thành phác đồ cho mọi trường hợp có cả lo âu và trầm cảm. Bác sĩ cần xác định triệu chứng mục tiêu, bệnh đi kèm, tiền sử đáp ứng và ưu tiên của người bệnh.\r\n",
+            "\r\n",
+            "Nếu cân nhắc thuốc chống trầm cảm, cần giải thích khả năng lo âu, bồn chồn hoặc khó ngủ tăng trong những ngày đầu. Thuốc giúp dịu ngay cảm giác căng thẳng chưa chắc đã giúp phục hồi hứng thú và hoạt động về lâu dài. Không tự dùng kéo dài thuốc an thần hoặc tăng liều khi chưa thấy hiệu quả.\r\n",
+            "\r\n",
+            "Khi tái khám, nên đối chiếu từng mục tiêu. Việc quay lại một cuộc gặp từng né tránh, hoàn thành một buổi làm và thấy vui trở lại trong bữa ăn gia đình phản ánh những mặt khác nhau của hồi phục. Nếu một nhóm triệu chứng giảm trong khi nhóm kia tiếp tục nặng lên, cần xem lại chẩn đoán và kế hoạch theo dõi.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2011). _Generalised anxiety disorder and panic disorder in adults: Management_ (CG113).\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2022). _Depression in adults: Treatment and management_ (NG222).\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "roi-loan-lo-au-lan-toa.md": {
+      "before": "a5e701897f9bdb907e8412610de5bafd70c8664a61be84520b8c8943c16a2e0d",
+      "state": "qa-required",
+      "summary": "Điều trị theo mức độ ảnh hưởng đến sinh hoạt\r; Theo dõi đáp ứng và tác dụng không mong muốn\r Thư mục APA 7.",
+      "body_review": {
+        "before": 1165,
+        "after": 1633,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "a5e701897f9bdb907e8412610de5bafd70c8664a61be84520b8c8943c16a2e0d",
+        "before": 1165,
+        "after": 1633,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 1800 → 1569. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/roi-loan-lo-au-lan-toa.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations"
+      ],
+      "after": "1cf2d118e803d2641dee766745a2aa756dd4b1a8f7a9c83282d69e36aaf2fb73",
+      "delta": [
+        [
+          107,
+          1,
+          [
+            "Nên mang tới buổi khám danh sách các thuốc và thực phẩm bổ sung đang dùng. Đừng bỏ qua thuốc mua để dễ ngủ, bởi việc dùng đồng thời nhiều chế phẩm có thể làm tăng tình trạng buồn ngủ ban ngày.\r\n"
+          ]
+        ],
+        [
+          110,
+          0,
+          [
+            "\r\n",
+            "### Điều trị theo mức độ ảnh hưởng đến sinh hoạt\r\n",
+            "\r\n",
+            "Với người còn duy trì được sinh hoạt, việc hiểu cơ chế lo âu và theo dõi chủ động có thể là bước đầu. Nếu lo âu không cải thiện, có thể lựa chọn tài liệu tự trợ giúp có hướng dẫn hoặc chương trình giáo dục tâm lý. Khi chức năng suy giảm rõ hoặc các bước trước chưa giúp ích, người bệnh và bác sĩ bàn về trị liệu tâm lý chuyên sâu hoặc điều trị bằng thuốc.\r\n",
+            "\r\n",
+            "Trị liệu nhận thức hành vi giúp người bệnh nhận ra những dự đoán khó kiểm chứng đang khiến họ phải chuẩn bị hoặc kiểm tra lặp đi lặp lại. Trong thư giãn ứng dụng, người bệnh tập nhận ra căng cơ sớm và sử dụng kỹ năng thư giãn ngay trong hoàn cảnh thường gây lo. Việc thực hành giữa các buổi gặp là một phần của điều trị.\r\n",
+            "\r\n",
+            "### Theo dõi đáp ứng và tác dụng không mong muốn\r\n",
+            "\r\n",
+            "Nếu người lớn chọn điều trị bằng thuốc, NICE CG113 đề nghị cân nhắc trước một thuốc ức chế tái hấp thu chọn lọc serotonin. Khi đáp ứng không đầy đủ, cần xem xét việc dùng thuốc, thời gian điều trị, tác dụng phụ và tương tác trước khi đổi sang thuốc khác cùng nhóm hoặc thuốc ức chế tái hấp thu serotonin và noradrenalin.\r\n",
+            "\r\n",
+            "Một số người thấy bồn chồn, khó ngủ hoặc lo âu hơn lúc mới bắt đầu. Cần biết trước cách liên hệ với người kê đơn nếu tình trạng này xảy ra. Với người dưới 30 tuổi được kê một trong 2 nhóm thuốc trên, NICE lưu ý đánh giá trong vòng 1 tuần và theo dõi hằng tuần về ý nghĩ tự sát hoặc tự làm hại mình trong tháng đầu.\r\n",
+            "\r\n",
+            "Thuốc nhóm benzodiazepine chỉ được cân nhắc như biện pháp ngắn hạn trong khủng hoảng theo hướng dẫn này. Thuốc chống loạn thần không được khuyến nghị để điều trị lo âu lan tỏa tại tuyến chăm sóc ban đầu. Cần phân biệt giữa dùng một thuốc cho bệnh đi kèm và coi thuốc ấy là lựa chọn thường quy cho lo âu.\r\n",
+            "\r\n",
+            "Trong 3 tháng đầu dùng thuốc, NICE đề nghị xem xét hiệu quả và tác dụng phụ mỗi 2 đến 4 tuần, sau đó mỗi 3 tháng. Nếu thuốc có hiệu quả, người bệnh được tư vấn tiếp tục ít nhất 1 năm vì nguy cơ tái phát. Đây là khuyến nghị cho lo âu lan tỏa ở người lớn. Thời điểm và cách giảm thuốc vẫn cần được trao đổi riêng.\r\n",
+            "\r\n",
+            "Nếu điều trị chưa hiệu quả, xem lại cả những việc người bệnh đang phải tránh để có cảm giác ít lo hơn. Số lần lo có thể giảm vì họ không còn ra khỏi nhà. Khi ấy, chỉ dựa vào số lần lo sẽ bỏ qua sự thu hẹp đáng kể trong đời sống.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2011). _Generalised anxiety disorder and panic disorder in adults: Management_ (CG113).\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "roi-loan-loai-phan-liet.md": {
+      "before": "4f6452d1eef8a23621f4203257234a05ae0452b46907a456cd9debc723429dfb",
+      "state": "qa-required",
+      "summary": "Khi nào cần đánh giá lại chẩn đoán?\r; Phân biệt theo dõi nguy cơ với điều trị loạn thần\r Thư mục APA 7.",
+      "body_review": {
+        "before": 1629,
+        "after": 2165,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270101-091340",
+        "sha256": "4f6452d1eef8a23621f4203257234a05ae0452b46907a456cd9debc723429dfb",
+        "before": 1629,
+        "after": 2165,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. Đối chiếu diễn giải trước thư mục 2349 → 2062. Bảng liều cũ và danh mục chung 43 nguồn lưu nguyên bản tại tracking/20261231-030003/roi-loan-loai-phan-liet.md; đối chiếu chỉ định và theo dõi theo hướng dẫn riêng, không coi tổng dung lượng đã trở về bản cũ.",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-030003",
+      "sources": [
+        "https://kcb.vn/phac-do/quyet-dinh-so-2058-qd-byt-ngay-14-thang-5-nam-2020-ve-viec-v.html",
+        "https://www.who.int/publications/i/item/9241544228",
+        "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+        "https://doi.org/10.1007/s11920-014-0452-1"
+      ],
+      "after": "61cd1b771f205ef345d5eba41c61c8001362b3958f14e42b15b0923b8af7b1e6",
+      "delta": [
+        [
+          135,
+          0,
+          [
+            "### Khi nào cần đánh giá lại chẩn đoán?\r\n",
+            "\r\n",
+            "Điểm có ích khi theo dõi lâu dài là biết một người thường sống và giao tiếp như thế nào trước lần thay đổi này. Một người vốn ít bạn, quen làm việc một mình và có cách diễn đạt khác thường có thể vẫn tự chăm sóc, học tập và làm việc đều đặn. Việc đột ngột bỏ học, không ngủ, không ăn hoặc bắt đầu nghe tiếng nói ra lệnh là thông tin mới, cần được đánh giá riêng.\r\n",
+            "\r\n",
+            "Nên hỏi trải nghiệm khác lạ kéo dài bao lâu, xuất hiện trong hoàn cảnh nào, người bệnh tin chắc đến mức nào và đã làm gì sau đó. Cần đối chiếu với giấc ngủ, việc sử dụng chất, thuốc đang dùng và tình trạng khí sắc. Những niềm tin được chia sẻ trong cộng đồng văn hóa hoặc tôn giáo của người bệnh cần được hiểu trong bối cảnh của họ.\r\n",
+            "\r\n",
+            "Thuật ngữ trong tài liệu nghiên cứu về nhân cách loại phân liệt không phải lúc nào cũng tương ứng hoàn toàn với cách sử dụng mã F21 trong ICD&#8209;10. Khi đọc một công trình, cần kiểm tra hệ thống phân loại, điều kiện nhận người tham gia và triệu chứng mà nghiên cứu thực sự đánh giá.\r\n",
+            "\r\n",
+            "### Phân biệt theo dõi nguy cơ với điều trị loạn thần\r\n",
+            "\r\n",
+            "Nếu người bệnh có những trải nghiệm bất thường thoáng qua, thấy khổ sở và giảm khả năng sinh hoạt, cần được đánh giá chuyên khoa. Với người được xác định có nguy cơ cao nhưng chưa có loạn thần rõ, NICE CG178 khuyến nghị trị liệu nhận thức hành vi, có thể kết hợp can thiệp gia đình, đồng thời điều trị lo âu, trầm cảm hoặc vấn đề sử dụng chất nếu có.\r\n",
+            "\r\n",
+            "Hướng dẫn này không khuyến nghị dùng thuốc chống loạn thần chỉ để ngăn một người có nguy cơ chuyển sang loạn thần. Nếu đã xuất hiện một đợt loạn thần kéo dài, cần đánh giá lại theo bệnh cảnh mới. Việc chuyển từ theo dõi sang điều trị chuyên biệt dựa vào những thay đổi ghi nhận được, không chỉ dựa vào tên gọi trên hồ sơ cũ.\r\n",
+            "\r\n",
+            "Khi có chỉ định dùng thuốc cho một tình trạng đã được đánh giá, bác sĩ cần ghi rõ triệu chứng đích, mốc xem lại và tác dụng phụ nào người bệnh khó chấp nhận. Trước khi bắt đầu, thường cần xem xét cân nặng, vòng eo, huyết áp, đường huyết, lipid máu, prolactin và các bất thường vận động sẵn có. Theo dõi sau đó giúp phân biệt biểu hiện của bệnh với tình trạng buồn ngủ, chậm chạp hoặc bứt rứt mới xuất hiện do thuốc.\r\n",
+            "\r\n",
+            "Đánh giá phục hồi cũng cần bám vào điều người bệnh mong muốn. Một người có thể không muốn tham gia sinh hoạt nhóm đông người nhưng cần đủ tự tin để trao đổi với đồng nghiệp, đi xe buýt hoặc đến khám một mình. Có thể chọn một việc cụ thể, thống nhất mức hỗ trợ ban đầu rồi giảm dần khi người bệnh đã quen. Mục tiêu không phải biến một người hướng nội thành một người thích đám đông.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "## Tài liệu tham khảo\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Bộ Y tế. (2020). _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp_ (Quyết định số 2058/QĐ-BYT ngày 14 tháng 5 năm 2020).\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "National Institute for Health and Care Excellence. (2014). _Psychosis and schizophrenia in adults: Prevention and management_ (CG178).\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Rosell, D. R., Futterman, S. E., McMaster, A., & Siever, L. J. (2014). Schizotypal personality disorder: A current review. _Current Psychiatry Reports, 16_(7), Article 452. https://doi.org/10.1007/s11920-014-0452-1\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "World Health Organization. (1992). _The ICD-10 classification of mental and behavioural disorders: Clinical descriptions and diagnostic guidelines_.\r\n",
+            "\r\n",
+            "World Health Organization. (1993). _The ICD-10 classification of mental and behavioural disorders: Diagnostic criteria for research_.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    },
+    "lua-chon-cai-chet.md": {
+      "before": "9597872b3b982bd2d85cb0b5500c856842d5f2a0268187098ed99aea14d0d3a7",
+      "state": "qa-required",
+      "summary": "Phục hồi mạch lập luận, Rachel, Walter và Mitzy theo McFadden, cập nhật bằng chứng về thính giác và ngày mất. Cần QA mới cho SHA này. Thư mục APA 7.",
+      "body_review": {
+        "before": 1057,
+        "after": 5795,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-055912",
+        "sha256": "097f9417a28c441bc0951e1c377c1ed97b03259dcd30b2696d3d117f2cbed538",
+        "before": 7041,
+        "after": 5795,
+        "exception": null
+      },
+      "reason": "Rà xung đột QA. Chốt theo mốc hiện hành a4293cb000c2, giữ nguyên đầu tệp. ",
+      "checks": "Kiểm SHA, đầu YAML, ảnh, URL nội bộ, trình bày, EOF; đối chiếu nguyên bản 20261231-055912",
+      "sources": [
+        "https://www.nhs.uk/conditions/end-of-life-care/changes-in-the-last-hours-and-days/",
+        "https://bigthink.com/thinking/the-3-ways-people-choose-to-die/",
+        "https://doi.org/10.1038/s41598-020-67234-9",
+        "https://doi.org/10.1001/jama.292.24.3012"
+      ],
+      "after": "c672eba8e221e030d27b472916da8f7fb7b25869531fc43af06361eeec5ac8ab",
+      "delta": [
+        [
+          26,
+          0,
+          [
+            "Khi nói _cha đợi con về,_ người con thường biết rất rõ mình đã về lúc nào. Có thể anh còn giữ vé chuyến bay, tin nhắn của người em ra đón, cuộc gọi cuối cùng từ nhà. Anh biết mình đã ngồi bên cha bao lâu. Chỉ có một điều mà anh không thể biết cũng chắc chắn như thế. Nếu anh lỡ chuyến bay ấy, liệu cha có đợi thêm một đêm?\r\n",
+            "\r\n",
+            "Câu hỏi nghe chừng lạnh lùng khi đặt bên một nỗi mất mát. Nhưng chính câu hỏi ấy lại trở nên cần thiết khi ta sang căn nhà bên cạnh. Ở đấy, một người con cũng tìm mọi cách trở về, cũng chỉ chậm có một chuyến xe, vậy mà không kịp. Nếu sự có mặt của người thứ nhất là lý do để cha anh còn sống, người thứ hai sẽ phải hiểu sự vắng mặt của mình như thế nào?\r\n",
+            "\r\n",
+            "Trong cuốn _Nothing to Fear: Demystifying Death to Live More Fully,_ điều dưỡng chăm sóc cuối đời Julie McFadden kể 3 chuyện khiến bà nghĩ đến khả năng con người lựa chọn lúc ra đi. Có người dường như đợi cho đến khi tất cả người thân đến đông đủ. Có người lại mất ngay khi người cuối cùng vừa rời khỏi phòng. Có người sống đến một cột mốc mà gia đình đã ngỡ họ sẽ không bao giờ được chứng kiến.\r\n",
+            "\r\n",
+            "Chữ _lựa chọn_ trong những câu chuyện này có nhiều nghĩa. Lúc còn tỉnh, một người có thể nói muốn gặp ai, có muốn về nhà hay không, muốn người thân làm gì khi mình không còn đủ sức trả lời. Đó là những nguyện vọng có thể hỏi lại, ghi nhận và tìm cách thực hiện. Cũng có khi mãi sau đám tang, những người ngồi nhớ lại buổi chiều hôm ấy mới nhận ra mọi việc đã diễn ra đúng như ý nguyện của người mất.\r\n",
+            "\r\n",
+            "Giữa điều người ấy từng nói và ý nghĩa người nhà tìm thấy về sau còn có diễn biến của một căn bệnh. Chúng ta có thể hiểu thêm về cả 3 mà không nhất thiết phải chọn lấy một cách giải thích duy nhất.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Ở ngày thường, câu hỏi còn bao lâu nữa thì về thường được trả lời bằng số cây số còn lại, chặng đường đang tắc hay giờ máy bay hạ cánh. Đến một lúc, người hỏi chỉ còn muốn biết có kịp không. Người đang đi không trả lời được. Người đang đứng ngay bên giường, có khi cả người thầy thuốc đã chăm sóc bệnh nhân nhiều tháng, cũng không trả lời được.\r\n",
+            "\r\n",
+            "### Nhu cầu được ở bên một người quen\r\n",
+            "\r\n",
+            "Trong những cách lý giải về nhu cầu quây quần, lý thuyết gắn bó gợi ra một điều gần gũi. Khi sợ hãi, đau đớn hay đứng trước một thay đổi quá lớn, ta thường tìm đến một người mà trước đây ta từng cảm thấy yên ổn khi ở cạnh. Có khi người ấy không biết phải làm gì. Sự quen thuộc của tiếng bước chân, giọng nói, cách họ kéo chiếc ghế đến gần đã có ý nghĩa riêng.\r\n",
+            "\r\n",
+            "Người đi xa trở về cũng có nhu cầu ấy. Một người con đã có gia đình, đã quen đứng ra thu xếp việc lớn nhỏ, bước qua cửa phòng bệnh vẫn có thể chờ nghe mẹ hỏi ăn cơm chưa. Trong dự định anh về để mẹ yên lòng, đôi khi có cả mong muốn được chính mẹ làm cho mình yên lòng thêm một lần nữa.\r\n",
+            "\r\n",
+            "Nhìn từ 2 phía, ta sẽ hiểu vì sao những người cùng yêu thương một người bệnh lại có thể bất đồng về việc nên đón thêm người hay để phòng yên tĩnh. Một người sợ mẹ thức dậy mà không thấy con cháu. Người kia đã ngồi suốt buổi và nhận ra cứ mỗi lượt khách đến, mẹ lại cố mở mắt, cố hỏi han, rồi rất lâu sau mới nằm yên trở lại.\r\n"
+          ]
+        ],
+        [
+          34,
+          0,
+          [
+            "Nếu người bệnh muốn gặp một người cụ thể, việc đầu tiên có thể là gọi đúng người ấy. Ta hay nghĩ đến thứ tự trong gia đình, nhưng người được mong nhất có thể là người chị sống cùng từ nhỏ, người bạn đã lâu không gặp hoặc một người trong cộng đồng tôn giáo. Cũng có người không muốn tiếp một vị khách mà cả nhà nghĩ rằng họ nên gặp để giảng hòa.\r\n",
+            "\r\n",
+            "Sự gắn bó giải thích được phần nào nỗi mong ngóng của con người lúc chia xa. Từ đó đến nhận định một người có thể duy trì các chức năng sống bằng ý muốn gặp người thân còn một khoảng cách. Một điều thuộc về kinh nghiệm mà chính ta có thể kể lại. Điều kia đòi hỏi bằng chứng về một quá trình sinh lý và về điều sẽ xảy ra nếu cuộc gặp không diễn ra.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "### Lời từ biệt trong gia đình và trong tín ngưỡng\r\n"
+          ]
+        ],
+        [
+          39,
+          0,
+          [
+            "\r\n",
+            "Có những gia đình mà sự có mặt đông đủ đã là một nghi thức. Mỗi người lần lượt đến gần giường, chào theo vai vế, nói tên mình, nhắc tên những đứa trẻ đã lớn lên từ lần gặp trước. Với người lạ, nghe qua có vẻ như ai cũng kể lại một chuyện. Với người trong nhà, mỗi cách xưng hô lại gọi về một phần đời khác nhau của người đang nằm đó.\r\n",
+            "\r\n",
+            "Một bà cụ có thể là chị của một người đã ngoài 90 tuổi, là mẹ của người đang lo việc thuốc men, là bà của người vừa xuống máy bay và là cụ của đứa trẻ được bế đến gần. Chỉ trong một buổi chiều, căn phòng nhỏ đã chứa nhiều thế hệ. Có lẽ vì vậy mà khi nhớ đến lúc từ biệt, người ta thường kể cả chuyện những người đã gặp lại nhau quanh giường bệnh.\r\n"
+          ]
+        ],
+        [
+          44,
+          0,
+          [
+            "Trong một số truyền thống, đọc kinh, cầu nguyện hoặc nhắc lại những lời người sắp mất vẫn thường đọc là cách cùng họ đi qua một việc không ai có thể trải qua thay. Trong một gia đình không có nghi thức tôn giáo, việc mở một bản ghi giọng nói, đọc một lá thư hay cùng ngồi im cũng có thể giữ một vị trí tương tự.\r\n",
+            "\r\n",
+            "Nhìn từ triết học hiện sinh, cái chết đặt mỗi người trước một giới hạn rất riêng. Dù được vây quanh bởi bao nhiêu người, không ai có thể nhờ một người khác chết thay mình theo nghĩa nhận lấy chính kinh nghiệm ấy. Vậy mà phần lớn những gì một người còn muốn làm trước khi chết lại liên quan đến người khác. Một việc cần giao lại, một điều muốn đính chính, một lời muốn nói với người mà ngày mai vẫn còn sống.\r\n",
+            "\r\n",
+            "Có người muốn nghe con cháu hứa sẽ chăm sóc nhau. Có người muốn được thôi lo cho gia đình, không phải nghe nhắc thêm rằng cả nhà rồi đây sẽ thiếu mình đến mức nào. Hai mong muốn ấy rất gần nhau, nhưng nếu ta cứ nói thật nhiều để người thân hiểu mình quan trọng, có khi ta lại làm họ khó nghỉ ngơi.\r\n",
+            "\r\n",
+            "Nghi thức từ biệt vì thế không bảo đảm rằng những chuyện còn vướng mắc sẽ được tháo gỡ hết. Một đời sống chung có những việc đã kéo dài hàng chục năm. Nếu người bệnh không muốn nói nữa, sự tôn trọng có thể nằm ở chỗ thôi hỏi. Nếu họ muốn nói, điều khó hơn cả đôi khi là ngồi nghe hết mà chưa vội thanh minh.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Rachel vừa qua sinh nhật lần thứ 100 được 5 tháng khi McFadden gặp bà. Lần mừng thọ ấy có cả con, cháu, chắt và những đứa trẻ thuộc thế hệ sau nữa. Đến khi Rachel được tiếp nhận vào chương trình chăm sóc cuối đời, 2 người con gái có mặt ở nhà cũng đã ngoài 70 tuổi.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Điều khiến McFadden nghĩ thời gian còn lại rất ngắn là màu da của Rachel, cách bà thở và việc bà không còn thiết ăn hoặc không còn ăn được. Chị nói với 2 người con gái rằng nếu còn ai muốn gặp mẹ thì nên thu xếp về ngay. Theo nhận định lúc ấy, có lẽ Rachel chỉ còn sống được vài ngày.\r\n",
+            "\r\n",
+            "Trong 2 đến 3 ngày tiếp theo, người nhà lần lượt trở về. Rachel không đáp lời. Một người con gái báo còn cô cháu ở New Jersey phải đến tuần sau mới về được. McFadden nghĩ cô có thể kịp dự tang lễ, còn cơ hội gặp bà khi bà vẫn sống thì có lẽ đã qua.\r\n",
+            "\r\n",
+            "Một tuần sau, chính McFadden gặp cô cháu ấy ở nhà Rachel. Lại thêm một tuần, một người cháu khác ở xa, trước đó không định về, được nghỉ liền 3 ngày và cũng về thăm bà. Mỗi lần ghé qua, McFadden vẫn nghe 2 người con gái bên giường nói cho mẹ biết còn ai muốn đến.\r\n",
+            "\r\n",
+            "McFadden kể Rachel đã ở trong giai đoạn hấp hối suốt 17 ngày. Chỉ vài giờ sau khi người thân cuối cùng đến chào bà, Rachel qua đời. Người điều dưỡng tin rằng Rachel đã chọn thời điểm ra đi. Đó là cách chị hiểu một trường hợp khiến chính chị kinh ngạc, chứ không phải một mốc thời gian có thể dùng để tiên lượng cho người bệnh khác.\r\n",
+            "\r\n",
+            "Trong cách kể của McFadden có một chi tiết rất đáng giữ lại. Chị thuật cả điều mình đã nghĩ sai về cô cháu ở New Jersey. Nếu chỉ biết đoạn kết, ta dễ hình dung 17 ngày ấy như một lịch hẹn đã được xếp sẵn. Nhưng khi sống qua từng ngày, không ai trong nhà, kể cả người điều dưỡng, biết người đang bước vào có phải là người khách cuối cùng hay không.\r\n",
+            "\r\n",
+            "### Khi người bệnh không còn đáp lời\r\n",
+            "\r\n",
+            "Trong lời kể của McFadden, điều khiến chị ngạc nhiên còn là chuyện Rachel đã không ăn uống trong thời gian ấy. Chi tiết này rất dễ được đọc thành câu hỏi một người còn sống được bao lâu nếu không ăn, không uống. Nhưng lời kể về một người không phải là bảng tiên lượng và cũng không cho biết một người bệnh khác cần được hỗ trợ thế nào.\r\n",
+            "\r\n",
+            "Theo Dịch vụ Y tế Quốc gia Anh, vào cuối đời, có người không còn muốn ăn uống, có người khó nuốt. Với người nhà, rất khó ngồi yên khi suốt một đời cách mình chăm người ốm là nấu cho họ một bát cháo, mang đến một cốc nước. Lúc này có thể hỏi người phụ trách chăm sóc xem người bệnh còn nuốt an toàn không, làm thế nào để giữ môi và miệng dễ chịu, khi nào cần gọi nhân viên y tế. Những việc ấy vẫn cần được làm trong lúc chờ con cháu về.\r\n",
+            "\r\n",
+            "Gia đình Rachel vẫn nói cho bà nghe tin tức của con cháu. Câu hỏi tự nhiên là lúc ấy bà có nghe được không. Năm 2020, Elizabeth Blundon, Romayne Gallagher và Lawrence Ward công bố một nghiên cứu trên _Scientific Reports_ về đáp ứng của hệ thính giác ở những người được chăm sóc cuối đời.\r\n",
+            "\r\n",
+            "Nhóm nghiên cứu dùng những chuỗi âm thanh, trong đó có lúc một âm hoặc trật tự các âm thay đổi. Họ ghi hoạt động điện của não để xem hệ thần kinh còn đáp ứng với sự thay đổi ấy hay không. Ở phần lớn những người bệnh đã không còn đáp ứng ra bên ngoài trong nhóm được khảo sát, họ vẫn ghi nhận được một dạng đáp ứng với thay đổi của âm thanh. Một số đáp ứng có thể diễn ra tự động.\r\n",
+            "\r\n",
+            "Phát hiện ấy giúp phân biệt những việc mà ta vẫn gộp chung trong chữ _nghe._ Hệ thính giác có phản ứng trước một âm khác thường là một việc. Nhận ra giọng con gái, hiểu câu báo tin một người cháu sắp về và có ý định chờ người cháu ấy lại là những việc khác. Nghiên cứu không cho phép chúng ta đi ngược từ một tín hiệu điện đến từng ý nghĩ của Rachel.\r\n",
+            "\r\n",
+            "Ta vẫn có lý do để nói với người bệnh bằng giọng thân thuộc, xưng tên khi vào phòng và báo trước khi cần thay đổi tư thế hoặc làm một việc chăm sóc. Khi chưa biết họ còn nghe được đến đâu, cũng nên nghĩ đến điều họ có thể phải nghe nếu mọi người tranh cãi ngay bên giường về bệnh tình, chi phí hay những việc sẽ làm sau đám tang.\r\n",
+            "\r\n",
+            "Với 2 người con gái Rachel, việc kể cho mẹ nghe còn ai đang trên đường về cũng là một cách tiếp tục làm điều họ vẫn làm khi mẹ còn đáp lời. Trong suốt thời gian ấy, họ vẫn là những người mang tin về nhà.\r\n"
+          ]
+        ],
+        [
+          54,
+          0,
+          [
+            "Ở câu chuyện của Rachel, mỗi lần cửa phòng mở ra lại có thêm một người về bên bà. Ở câu chuyện tiếp theo, điều gia đình nhớ mãi là có một lần cánh cửa khép lại và tất cả mọi người đều ở bên kia. Hai gia đình cùng mong người thân có người bên cạnh cho đến phút cuối. Chỉ một gia đình được thấy điều mình mong.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          58,
+          0,
+          [
+            "Biết người thân từng thích ở một mình có thể giúp ta sắp xếp những lần thăm lúc họ còn tỉnh. Sở thích ấy vẫn chưa đủ để kết luận họ đã đợi lúc không có ai trong phòng mới ra đi.\r\n",
+            "\r\n",
+            "McFadden liên hệ một số lần ra đi trong căn phòng vắng với tính kín đáo của người bệnh lúc sinh thời. Có người vốn thích tự xoay xở khi gặp khó khăn, không quen để con cái thấy lúc mình yếu. Người thân có thể nhận ra ngay nét tính cách ấy trong câu chuyện chị kể.\r\n",
+            "\r\n",
+            "Điều khó là một người thích yên tĩnh chưa chắc đã muốn ở một mình. Có người không muốn cả nhà đứng quanh giường nhưng lại thấy dễ chịu nếu người bạn đời ngồi đọc báo ở góc phòng. Họ không cần trò chuyện, cũng không phải cố giữ cho người kia vui. Chỉ cần ngẩng lên là biết vẫn có người ở đấy.\r\n",
+            "\r\n",
+            "Sự riêng tư còn có một nghĩa rất cụ thể trong những ngày một người phải nhờ người khác giúp mình ăn uống, thay quần áo hay vệ sinh. Người từng chăm sóc con từ thuở nhỏ có thể ngại để chính đứa con ấy làm những việc này cho mình. Xin phép trước khi giúp, khép cửa khi cần, hỏi họ muốn ai ở lại là những cách trao lại cho họ một phần quyền quyết định trong ngày.\r\n",
+            "\r\n",
+            "### Mong muốn che chở cho người ở lại\r\n",
+            "\r\n",
+            "Cũng có gia đình hiểu sự vắng mặt của mình theo một cách khác. Họ nhớ người cha suốt đời không bao giờ kể cho con nghe những chuyện khiến con lo. Đến phút cuối, các con nghĩ có lẽ ông vẫn muốn tránh cho chúng phải chứng kiến cảnh ông chết. Ý nghĩ ấy có thể đem lại cho họ sự an ủi vì trong đó họ nhận ra người cha mình đã biết.\r\n",
+            "\r\n",
+            "Nhưng nếu đem câu chuyện ấy sang một gia đình khác, ta có thể vô tình làm tổn thương người đã ở lại. Chẳng lẽ một người cha mất trong vòng tay con lại ít nghĩ đến con hơn? Tình thương của một người dành cho gia đình được biết đến qua bao nhiêu năm họ sống với nhau. Ta khó dùng một khoảnh khắc mà họ không còn khả năng giải thích để xét lại tất cả những năm ấy.\r\n",
+            "\r\n",
+            "Điều tương tự cũng xảy ra với cách nói _buông tay._ Khi một người còn tỉnh bảo rằng mình đã mệt và muốn nghỉ, ta có thể hỏi xem họ đang đau ở đâu, có khó thở không, có muốn bớt khách đến thăm hay muốn nói chuyện với bác sĩ về những can thiệp sắp tới. Mỗi câu trả lời dẫn đến một việc chăm sóc khác nhau. Nếu chỉ nghe thấy ý muốn chia tay, ta có thể bỏ sót một nhu cầu còn giải quyết được.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          59,
+          2,
+          []
+        ],
+        [
+          66,
+          0,
+          [
+            "Chuyện xảy ra trong vài phút thường được nhớ lại rất nhiều lần. Nếu mình không đi lấy nước. Nếu mình để cuộc điện thoại ấy sau. Nếu lúc ấy người em đến sớm hơn một chút. Điều day dứt là mỗi lần nghĩ lại, ta đều có thể tìm ra một cách sắp xếp khác để mình có mặt trong căn phòng.\r\n",
+            "\r\n",
+            "Ta đang sắp xếp lại quá khứ bằng một thông tin mà lúc đó mình chưa có. Bây giờ ta biết chính xác đó là những phút cuối cùng. Lúc đứng lên đi lấy nước, ta chỉ biết người thân vừa nằm yên được một lúc, đêm qua cũng từng có những quãng yên như thế và mình đã ngồi trên chiếc ghế ấy từ sáng.\r\n",
+            "\r\n",
+            "Nếu có điều gì chưa hiểu về cách người thân đã mất, người chăm có thể đề nghị gặp lại điều dưỡng hoặc bác sĩ. Trước lúc mình đi, những thay đổi nào đã xuất hiện? Có ai vào phòng trong quãng thời gian ấy không? Khi trở lại, người đầu tiên trông thấy gì? Có câu hỏi sẽ được giải đáp. Có câu hỏi, kể cả người có mặt từ đầu đến cuối cũng không thể trả lời.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          68,
+          0,
+          [
+            "Trong lúc an ủi, ta thường muốn thay câu _mình đã bỏ mẹ một mình_ bằng câu _mẹ đợi mình đi mới mất._ Câu sau có thể gần với cách một gia đình hiểu về mẹ. Nhưng người vẫn chưa tin điều đó không cần ép mình phải tin mới có thể thôi tự trách. Việc đi ăn sau một đêm thức trắng vẫn là một nhu cầu bình thường, dù ta có biết mẹ muốn gì trong những phút ấy hay không.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          69,
+          0,
+          [
+            "\r\n",
+            "Walter đã được chăm sóc cuối đời nhiều tháng. Mấy ngày liền ông ăn uống ít dần, sau đó không còn tỉnh để đáp lời. Hơi thở trở nên thất thường, có tiếng khò khè, da nhợt và loang màu ở vài nơi, thân nhiệt thay đổi. Khi nghĩ chồng có lẽ chỉ còn 1 đến 2 ngày, vợ ông gọi điện cho cả 4 người con.\r\n",
+            "\r\n",
+            "Các con tìm vé máy bay vào phút chót và đều về được. Trong cách thu xếp của 5 người, ai cũng có phần việc và ai cũng có lúc được nghỉ. Họ đã tính đến cả việc một người phải rời ghế thì sẽ có người khác ngồi vào. Một ngày qua đi, rồi ngày thứ hai, ngày thứ ba.\r\n"
+          ]
+        ],
+        [
+          74,
+          0,
+          [
+            "Đọc đến đây, ta dễ dừng lại ở sự trùng hợp giữa bữa ăn và lúc Walter mất. Nhưng câu nói khiến cả nhà đứng dậy đi tìm ông mới thật lạ. Giữa bữa, họ vẫn nghĩ đến việc ông thích ăn gì. Một thói quen của những năm sống cùng nhau trở lại trước cả khi họ nhớ đến lịch phân công bên giường bệnh.\r\n",
+            "\r\n",
+            "Những chiếc ghế từ phòng ăn được kéo vào phòng ngủ để Walter không phải ở một mình. Đến khi người hàng xóm đem thức ăn sang, bữa cơm lại kéo mọi người về với nhau. Cả 2 việc đều xuất phát từ sự chăm nom. Một việc dành cho người sắp mất, việc kia dành cho những người đã mấy ngày liền thay nhau thức.\r\n",
+            "\r\n",
+            "Nếu chỉ tính từ lúc người cuối cùng ra khỏi phòng đến lúc một người con quay vào, ta có thể nói Walter đã mất một mình. Nếu tính từ 4 cuộc điện thoại của vợ ông, những chuyến bay về nhà, những ngày thay nhau ngồi trên ghế, ta sẽ thấy một điều khác về những ngày cuối đời của ông. Hai cách tính thời gian đều đúng, nhưng chúng trả lời 2 câu hỏi khác nhau.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "### Sức mạnh và giới hạn của một lời hẹn\r\n",
+            "\r\n",
+            "Ngày thường, khi hẹn nhau đến một đám cưới vào cuối năm, ta ít khi nghĩ đến những điều phải còn nguyên vẹn để có thể giữ lời. Với người đang bệnh nặng, lời hẹn đôi khi chỉ còn cách vài ngày mà đã phải kèm theo nhiều dự tính. Hôm ấy có đủ sức ngồi dậy không? Nếu không đi được, có ai mang điện thoại tới để nhìn thấy cô dâu không?\r\n",
+            "\r\n",
+            "Trong cách McFadden kể về những người muốn sống đến sinh nhật hoặc chờ một đứa cháu ra đời, chị đặc biệt nhớ đến tính độc lập và sự kiên quyết của một số người. Đấy là cách người chăm nhận ra một nét quen thuộc ở bệnh nhân của mình. Cũng cần nhớ đến những người từng kiên quyết chẳng kém mà bệnh tiến triển quá nhanh, khiến họ không đến được ngày đã hẹn.\r\n",
+            "\r\n",
+            "Một sinh nhật có thể quan trọng vì đó là ngày cả nhà tề tựu. Một lễ cưới có thể quan trọng vì người sắp mất từng lo đứa con ấy rồi đây sẽ sống với ai. Một đứa bé chào đời có thể trả lời câu hỏi ai sẽ tiếp tục mang cái tên thân thuộc trong gia đình. Nếu chỉ ghi lên lịch một ngày cần chờ, ta chưa biết điều người ấy thật sự mong được thấy ở ngày đó.\r\n"
+          ]
+        ],
+        [
+          82,
+          0,
+          [
+            "Với một người muốn có mặt trong lễ cưới của con, điều họ mong nhất có khi là được tự tay trao một món đồ đã giữ từ lâu. Cuộc gặp để trao món đồ ấy có thể diễn ra sớm hơn. Nhưng cũng có người không muốn làm sớm bất cứ việc gì, vì chính việc còn một ngày để trông đợi đã giúp họ hình dung những ngày trước mắt. Điều này chỉ có thể biết khi hỏi họ.\r\n",
+            "\r\n",
+            "### Những ngày đặc biệt có làm thay đổi thời điểm qua đời?\r\n",
+            "\r\n",
+            "Năm 2004, Young và Hade công bố trên _JAMA_ một nghiên cứu về những trường hợp tử vong do ung thư. Họ đặt câu hỏi theo một cách có thể kiểm tra bằng số liệu. Nếu nhiều người có khả năng trì hoãn cái chết để qua một dịp đặc biệt, liệu số người mất trong tuần sau dịp ấy có cao hơn số người mất trong tuần trước hay không?\r\n",
+            "\r\n",
+            "Nhóm tác giả so sánh các tuần trước và sau lễ Giáng sinh, lễ Tạ ơn và sinh nhật của từng người. Khi xét chung, họ không thấy khác biệt có ý nghĩa thống kê giữa 2 tuần quanh mỗi dịp. Trong các nhóm nhỏ được phân tích, họ cũng không tìm thấy nhóm nào có số người mất tăng lên có ý nghĩa thống kê vào tuần sau sự kiện.\r\n",
+            "\r\n",
+            "Một nghiên cứu dựa trên ngày mất không thể cho biết lễ Giáng sinh quan trọng đến đâu đối với từng gia đình. Sinh nhật có thể là điều người này rất mong, còn người khác chỉ mong con gái đi xa về kịp. Ngày người con mua được vé máy bay không nằm trong những mốc mà nhóm nghiên cứu đã xét. Và kết quả ở người mất vì ung thư không đại diện cho tất cả những hoàn cảnh cuối đời.\r\n",
+            "\r\n",
+            "Mặt khác, một người điều dưỡng nhớ rất rõ một bệnh nhân mất đúng sau lúc nghe tin vui cũng không biết có bao nhiêu người khác cùng mong một tin như vậy mà không kịp nghe. Câu chuyện cho ta biết điều gì có ý nghĩa với một gia đình. Số liệu giúp ta dè dặt hơn khi muốn nói rằng điều ấy thường làm thay đổi ngày mất.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Khi mẹ Mitzy được chăm sóc cuối đời, con gái Mitzy đã có thai 9 tháng. Một hôm, bên giường bệnh, Mitzy nhận được điện thoại báo con gái bắt đầu có những cơn gò.\r\n",
+            "\r\n",
+            "Mitzy kể câu chuyện này với McFadden qua mạng xã hội. Chi tiết ấy giúp ta biết mình đang nghe lời của người con gái ngồi bên giường mẹ, khác với 2 câu chuyện trước, nơi chính người điều dưỡng thuật lại điều chị đã quan sát khi đến chăm sóc bệnh nhân.\r\n",
+            "\r\n",
+            "Lúc đó, Mitzy đang ngồi đọc sách. Con gái cô mang thai tháng cuối và sống ở một bang khác. Từ chiếc ghế bên giường mẹ đến nơi con gái chuẩn bị sinh là mấy giờ lái xe. Nếu lên đường ngay, cô có thể vắng mặt lúc mẹ mất. Nếu ở lại, cô có thể không kịp có mặt lúc con mình cần mẹ.\r\n",
+            "\r\n",
+            "Trong tình cảnh ấy, người giúp cô quyết định lại chính là người mà cô sợ phải rời xa. Mẹ Mitzy còn tỉnh táo. Bà nghĩ con gái sẽ ân hận nếu không đi. Bà nói bà sẽ ở lại cho đến khi cháu của Mitzy ra đời.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Đi được vài giờ, Mitzy gọi về hỏi anh em ở nhà và được biết gần như ngay sau khi cô đi, mẹ đã chìm vào một giấc ngủ sâu. Đêm đó, khi cô tới nơi, gia đình mới biết những cơn co của con gái là cơn co Braxton Hicks. Đứa bé chưa chào đời.\r\n",
+            "\r\n",
+            "Sáng hôm sau, Mitzy trở về bên mẹ. Bà không còn đáp lời. Mitzy kể cho mẹ nghe chuyến đi rồi nói rằng mẹ có thể yên lòng ra đi, dù em bé chưa chào đời.\r\n",
+            "\r\n",
+            "### Khi người hứa và người nghe đổi vai cho nhau\r\n",
+            "\r\n",
+            "Lúc Mitzy còn ngồi bên giường, lời hứa của mẹ giúp cô đứng lên đi. Sáng hôm sau trở về, cô lại nghĩ đến điều mẹ đã hứa. Bây giờ chính cô muốn mẹ biết rằng bà không phải cố giữ lời bằng mọi giá. Một lời hứa về tương lai đã làm thay đổi cách 2 mẹ con đối xử với nhau ngay trong hiện tại.\r\n",
+            "\r\n",
+            "Có một điều ta biết khá rõ trong câu chuyện này. Người mẹ đã nhìn thấy nỗi phân vân của con gái và tìm cách giúp con. Ta không cần chứng minh lời hứa ấy đã làm thay đổi hoạt động của tim, phổi hay hệ thần kinh mới nhận ra tác dụng của nó đối với Mitzy. Nhờ nghe mẹ nói, cô đã có thể lên đường với sự đồng tình của người mà mình lo nhất.\r\n",
+            "\r\n",
+            "Sáng hôm sau, khi mẹ đã không còn đáp lời, Mitzy vẫn kể lại chuyến đi. Câu chuyện có phần giống với cách 2 con gái của Rachel báo cho bà biết những ai đang về. Khi không còn hỏi được người thân có muốn nghe tiếp không, người ở cạnh vẫn giữ cho họ một chỗ trong câu chuyện đang xảy ra ngoài căn phòng.\r\n"
+          ]
+        ],
+        [
+          93,
+          0,
+          [
+            "\r\n",
+            "Về sau, gia đình vẫn đùa rằng bà và đứa trẻ đã kịp đập tay nhau, một người bước vào cuộc đời và một người đi ra. Trong hình ảnh ấy có cả nỗi buồn lẫn sự hóm hỉnh. Đứa bé sau này sẽ được nghe kể về một người mà em chưa gặp, và điều đầu tiên em biết về bà có lẽ là bà đã mong được nghe tin em đến thế nào.\r\n",
+            "\r\n",
+            "Đấy cũng là một cách sự tiếp nối giữa các thế hệ diễn ra. Một người không còn sống để tự kể chuyện mình, nhưng cách bà giải quyết nỗi khó xử cho con gái vẫn được nhớ. Khi Mitzy kể lại chuyện cho cháu, bà có thể nói về mẹ mình như một người biết rõ phải làm gì giữa lúc những người khác đều đang lúng túng.\r\n",
+            "\r\n",
+            "### Khi người bệnh không thể đợi đến ngày đã hẹn\r\n",
+            "\r\n",
+            "Trong 3 câu chuyện, ta đều biết một sự việc xảy ra sát lúc một người qua đời. Còn ở nhiều gia đình, khoảng cách giữa 2 việc ấy dài hơn rất nhiều. Đứa trẻ có thể đến vào tháng sau. Đám cưới vẫn sẽ diễn ra vào mùa hè. Người đang ở xa cũng có thể chỉ về đến nhà khi mọi việc đã xong.\r\n",
+            "\r\n",
+            "Thật khó cho người ở lại nếu lời hẹn trước đó bỗng biến thành một thước đo ý chí của người bệnh. Người mẹ từng hứa sẽ đợi có thể không làm được điều ấy. Lời hứa vẫn nói rất rõ rằng vào lúc còn có thể trò chuyện, bà đã muốn được cùng con chia sẻ một ngày quan trọng. Căn bệnh đi theo một diễn biến khác không làm lời hứa khi ấy kém chân thành.\r\n"
+          ]
+        ],
+        [
+          99,
+          0,
+          [
+            "\r\n",
+            "Trong chuyện của Rachel, ta nhớ đến những người con vẫn đều đặn báo tin cho mẹ. Trong chuyện của Walter, ta nhớ có người giữa bữa ăn chợt nghĩ đến món cha thích. Trong chuyện của Mitzy, ta nhớ một người mẹ đang nằm trên giường bệnh vẫn lo con gái mình rồi sẽ ân hận vì không đi. Mỗi chi tiết ấy đều xảy ra khi người thân còn sống, trước lúc ta bắt đầu tìm lời giải thích cho cái chết của họ.\r\n",
+            "\r\n",
+            "Nếu cần nói về quyền tự quyết trong những ngày cuối đời, có lẽ ta nên bắt đầu từ lúc còn có thể nghe người bệnh trả lời. Họ muốn gặp ai, muốn được chăm sóc ở đâu, điều gì đang khiến họ khó chịu, chuyện nào họ còn muốn tự thu xếp? Đôi khi ta tìm cách đoán một điều thật xa, người ấy sẽ chọn ra đi lúc nào, trong khi điều họ đang muốn là được ngồi với một người nào đó ngay chiều nay.\r\n",
+            "\r\n",
+            "## Tài liệu tham khảo\r\n",
+            "\r\n",
+            "Blundon, E. G., Gallagher, R. E., & Ward, L. M. (2020). Electrophysiological evidence of preserved hearing at the end of life. _Scientific Reports, 10_, Article 10336. https://doi.org/10.1038/s41598-020-67234-9\r\n",
+            "\r\n",
+            "McFadden, J. (2024). _Nothing to fear: Demystifying death to live more fully_. TarcherPerigee.\r\n",
+            "\r\n",
+            "National Health Service. (n.d.). _Changes in the last hours and days_.\r\n",
+            "\r\n",
+            "Young, D. C., & Hade, E. M. (2004). Holidays, birthdays, and postponement of cancer death. _JAMA, 292_(24), 3012–3016. https://doi.org/10.1001/jama.292.24.3012\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T09:31:06.307553+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "Review 20 | G17, G09, G21 | APA 7 | 20270101",
+  "next": "QA độc lập các tệp đã sửa",
+  "alignments": [
+    {
+      "previous": "1.3.16",
+      "current": "1.3.17",
+      "at": "2027-01-01T09:30:56.344347+07:00",
+      "comparison": "Đã đối chiếu SHA 15 tệp với mốc a4293cb000c2. 1.3.16 → 1.3.17 chỉ bổ sung mẫu APA cho nhiều tài liệu cùng thiếu năm. Tự kiểm lại trước chốt.",
+      "reviewed": {
+        "lich-su-do-thai.md": "2304116dacd15c2a0d34276c98242092a333e8dd6af4bb74008d0d0b004eaf2c",
+        "cham-phat-trien-tam-than.md": "022a9d4499e2a265cc7b0d06af0012876c7c64ab8d6ca380b09dc439b206370b",
+        "dai-dam.md": "557194b8b36a64b776ac259a3b312ba15339be956b135c0a00f98a9e93c63701",
+        "giai-doan-hung-cam.md": "89be8cff3adc640a11781b0dfc4d6fcf3baec3507c525e24f9032d330b1ab2c7",
+        "giai-doan-tram-cam.md": "0c57a644b3c19eb6d2f449ef7d6a998d7bb44b33551b490f54e4a63977b390de",
+        "ia-bay.md": "c834d5e0a02c6a01480f280b8cb92003c8d83524b1792b433c9e39028adb93eb",
+        "mat-ngu-khong-thuc-ton.md": "fae1a59c521bfc8a1a41bc8a32695a77bfbe5d006e20735ee0255fe4065d6c79",
+        "nghien-thuoc-phien.md": "167ad4782df9656d7e6e7b56936d75e69cc5ba64bc69339dbcf924347a175579",
+        "roi-loan-cam-xuc-luong-cuc.md": "38b012a3536c7f4ba0a67539beb45d9accf158fddefe7a3317f2df1f140e03db",
+        "roi-loan-co-the-hoa.md": "e02431a64839ca59a24707efe5d0a2efe215db5ce453598457253e4fa88691ae",
+        "roi-loan-hoang-tuong.md": "db1d7104585df7b2ffe41a6fa0e9ad6cd6dd636a5444afee7130adc1c32867ec",
+        "roi-loan-hon-hop-lo-au.md": "3c4f3e1501f95640255f6fb47cb80c903348c72ab7521fc8615becff609d6d30",
+        "roi-loan-lo-au-lan-toa.md": "a5e701897f9bdb907e8412610de5bafd70c8664a61be84520b8c8943c16a2e0d",
+        "roi-loan-loai-phan-liet.md": "4f6452d1eef8a23621f4203257234a05ae0452b46907a456cd9debc723429dfb",
+        "lua-chon-cai-chet.md": "9597872b3b982bd2d85cb0b5500c856842d5f2a0268187098ed99aea14d0d3a7"
+      }
+    }
+  ],
+  "closed": "2027-01-01T09:31:06.307553+07:00"
+}

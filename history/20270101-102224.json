@@ -1,0 +1,486 @@
+{
+  "session_id": "20270101-102224",
+  "started": "2027-01-01T10:22:24.624353+07:00",
+  "version": "1.3.19",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "am-thanh-bien-mat.md": {
+      "before": "cd4a933a8e39c1e95278a9d0a4c196143ea2b78ef956cb13a463936174f452ad",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "doi-thoai-the-he.md": {
+      "before": "60d1b78e342371f91ec5b47f7dd9b42e2be6f4e066a6f248c08d7c146fd16f1a",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "dong-hoa-ban-sac.md": {
+      "before": "bf1699b2dbd8b4a9624ca7577acebb067fdc3e30c534991161d7a9ab14c9f397",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ky-uc-cong-dong.md": {
+      "before": "a661c52b5b086afac7d77b8005f41edaaefb36ac2d61caec30a116d5a7035616",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ky-uc-lang-quen.md": {
+      "before": "f9a9d8233c0b41f45382ad948deeabe03733f5c0ef283cbd56dcf97ba25309c3",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nghi-le-cong-dong.md": {
+      "before": "254ed1e97e1c66fd52df1a13ceef38baa1e0278be96a27d63808cd13e6add35e",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ngon-ngu-mai-mot.md": {
+      "before": "bb749f1c7bc7e6e228f3bb15a05db9105b66d5ba170d0de35b18cf16548ca0a8",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nguoi-di-xe-dap.md": {
+      "before": "c177b73a4a44cf6f7e3fcefe1acb960e4f0b5af301990b894ea8209b3ca9b1b5",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "rung-thieng-on-ao.md": {
+      "before": "da95e0466b8f8b926590135ef4bb1f0f703ad5800bb2789aab10c00792f83b26",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoa-di-san.md": {
+      "before": "5733835ca66c2e037fe77de05d3b0ddf9fd8d4676f70cdc7cf842cd524528134",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ban-sac-tan-phai.md": {
+      "before": "046e84b5457911833a83c4e4376f1dd1a4c6d192a45d17a7e8c9197c5bab3a7a",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "bua-com-vang-nguoi.md": {
+      "before": "8cbb64b228702032e09ee01da04628a9e20c180a575075bb6db6a9de36772ebf",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "cau-truc-gia-dinh.md": {
+      "before": "1806a9c84b0efe7737c99c860dfc199376b495f70496af995a1a67a51b05afac",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "dam-ma-voi-vang.md": {
+      "before": "215146bc73ed96c8c027e29ed1ac62f8863265565b9055cc128bb84c309fa683",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "di-cu-van-hoa.md": {
+      "before": "a73578859d974293fedcf99752f621631128beb7fe31e877389574c6db1792c4",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ky-uc-tap-the.md": {
+      "before": "81052009f699d039ef726797b5e7ff0acf701e08bf9b7551a74aaeb295b0251c",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nguoi-gia-tram-lang.md": {
+      "before": "decef5c853634160fc3d2a70029d42d9ac8b684fab60fcf2f3faf3d6e86d4a2b",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nguoi-tre-khong-que.md": {
+      "before": "93ca9f2baff5892c3370b8a86fa8a311276e687bc219a9ae5109c4fe24b16cba",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "tai-thiet-ban-sac.md": {
+      "before": "23c66b09d3029844748f236bc257f461508b7a92660c9ad07a4a9bb98a6eceff",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "tieu-chuan-hinh-the.md": {
+      "before": "abad6ab1d7cbcc47f59229e10e7c0258038ed508c5fc77dfdaef7247f08b7382",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ban-sac-do-thai.md": {
+      "before": "5f3ed213fc1766b479759c65797c38c8c1cecfe5eafe9867fa9e3d4698de1367",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "cai-cach-do-thai.md": {
+      "before": "f0de5f93cf4425bb8e0ecf1c97cc7f931bc94c734a8e430852a83982b91f1911",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "chiem-dong-palestine.md": {
+      "before": "fb1ae027251a83f64a51a079bb725a337ddeed8c64a25d81d2c16ce2547dc83e",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "chien-tranh-israel.md": {
+      "before": "892932eb6396fa581ba07a924f3b591272b2ac7f39d4a3b869ce6f26f31091df",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "di-san-diaspora.md": {
+      "before": "6130303a8e2d90052d0fe7aa9190208d64ad89b8814b6807b010e39fd346cea1",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "do-thai-trung-co.md": {
+      "before": "10d0a8102337ec48440586217b656c67d5974659eb1cbc32b831421e2a7c7314",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "hau-zionist.md": {
+      "before": "c99fc6db1821aa7a672f457bb782b3029f062b49e82dc0f336901603aedb8d7d",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "hon-nhan-do-thai.md": {
+      "before": "c276427e0701c142510ce71e8b050e9417223e04023016db8d3edaeeae304dbb",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "lich-su-do-thai.md": {
+      "before": "be546a444cede73f091187dd37ff64af28703c506b98dd6bd502104993ab24ca",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "luat-phap-do-thai.md": {
+      "before": "bf5c81a8aa7d81028fca25ea0b2ac22389b5bc2cc77aec0c5e7f8a87e60f6b09",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nghien-cuu-holocaust.md": {
+      "before": "0b68e604343a92116ef09823c30e9c1247339ab746e8ebe6f41f529965e518d1",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ngon-tu-auschwitz.md": {
+      "before": "1025d3b231b8986631b0cfa4d6bb3a78f5a62d5edc72d969339ba88b8dc40b43",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "phan-chia-palestine.md": {
+      "before": "0a01084f6b028582ae0acb9a0af8ff26682eb038882a983d4d962b544f19fc42",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "phu-nhan-holocaust.md": {
+      "before": "182e99f615589054a5c8488ec54c5dd70bd1270ad6dd618ac0cee8a4d88a29ab",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "thanh-dien-jerusalem.md": {
+      "before": "decbf40cfffbaa6f005a63e57e1a693ab9ffe6647d651570303fc70dcc8871a0",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ti-nan-palestine.md": {
+      "before": "f3c045536858b64c569b74a09e99481164f1adc5006fb00a3cf9c5ca3787614b",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ton-giao-portable.md": {
+      "before": "fc50024e6e1589ac9fc304a9a78202bb36bdf1260f13eedef776a3de7119c3b6",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "xung-dot-israel.md": {
+      "before": "31224e5efd7af1061b750601f46241dbbb912868f644b7ca8c452687068bd78d",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "thanh-nhan-pham-tran.md": {
+      "before": "209c48e5d43c5f07f60593e993191a273901f37aca2d8382c436c712d4c70ee4",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ban-sac-luu-day.md": {
+      "before": "be60251bd2a8aefb85f0fcb17bcf30781fec0742a2cc79203825571d4097f23e",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "chinh-tri-messiah.md": {
+      "before": "cc9fd36fa2273072abba6f82002f53cebeca5deaebc9e32ba6b63b5484a3e2d6",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "dan-toc-do-thai.md": {
+      "before": "e0ddd9719337175e22caee9231efb16041c67fec691489c4e797925cc3fba88e",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "do-thai-kito.md": {
+      "before": "3bb6b1ecc5082183687da56f4000971fcbc44b7d937ade6769a8e2fc36d4156a",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "do-thai-mizrahi.md": {
+      "before": "dbed47ba58c6217694271f602ce9e13a26031ad63fafa9fa9d2f2d0f47bfb97b",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "dut-gay-do-thai.md": {
+      "before": "cdeadad9daf27637a6ce5046bbc0336a088309e5c195f848f7c28e759c434b6e",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "hanh-trinh-kinh-thanh.md": {
+      "before": "7ce62081d850965e3fa3d6c362e4a458e60eb8c5c329e65114fcc70dcd170c24",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "haskalah-ke-mon.md": {
+      "before": "25e2d509f2c446b92bdade60df4bea7ae9f859e857c44ec09a8c63fbdac0247b",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "kabbalah-huyen-hoc.md": {
+      "before": "9ab1ab53c69f5106a14df643373d3557bc022dd0eb16b66fe0825b479fb6e6c0",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ky-uc-do-thai.md": {
+      "before": "efab17dc29b7127d0110872a73f9333e0291978642d1e12124369a1fc989225d",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ranh-gioi-antisemitism.md": {
+      "before": "f9a653cfe3913cbe540beb3d840075739e32b2a31534cffc5af4415e5ba50473",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "than-hoc-holocaust.md": {
+      "before": "e48934dce60c1f606b9fea7e27ef70cb470f82091c0ab5dba18655f4bf56beee",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "phong-trao-zionism.md": {
+      "before": "23c512e503b88c04eeb4e210453f29707a7420eb10a62d8500251874f5362726",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "tri-thuc-do-thai.md": {
+      "before": "18239ecff4e1c113c3e8d8e79fc3f9f5902698cad20f3191c12f6ee83feb2d19",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "phuc-sinh-hebrew.md": {
+      "before": "6ecefae8122a308716eac02428b4c54762c087d0c097fef3929fae59f15d5e94",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "van-hoa-do-thai.md": {
+      "before": "728cb6343323f2ca5ba6dc6ca9e5ca3b6043a36af0a2e361ecb6697a5026e884",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "cham-phat-trien-tam-than.md": {
+      "before": "f61d3669af49d216d7f163303896ffd440483a530089d01594fa2f389f733824",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "chan-an-tam-than.md": {
+      "before": "5652277d9a00d45a6e984f1f2f9ae7b08db61ae70313a280b938f75a2cda9567",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "dai-dam.md": {
+      "before": "dd956352a304f6853b6d4438f318812f87c3183a76d4bbf2106f13009086607f",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "dong-kinh.md": {
+      "before": "55b202d05cec39bf5db83db4f57c09b9439f78fd74cec38ac7837250c98ee08d",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "giai-doan-hung-cam.md": {
+      "before": "94211cae1d9c6bbaf6a6d5bef81153f5d6d1aba74453b9cd91c514256234444a",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "giai-doan-tram-cam.md": {
+      "before": "aae9a8c39e58231d58b084ea07c7df6ed6e8cd727df714b67aed1ebd565ad66d",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "ia-bay.md": {
+      "before": "0e21c0fa043c21769db04f9466bed42b872b142be662830ec8026f2a78255e2f",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "mat-ngu-khong-thuc-ton.md": {
+      "before": "d7b60c35a7bf018511a3cb3809d0763ee14a4299881479bd6a185e97cc0c8153",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "nghien-thuoc-phien.md": {
+      "before": "c61ca1fc383d2db1f5cb5b4ef8f2239b825de7bf0de9f9eeaa3f55af9bf39e08",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-cam-xuc-luong-cuc.md": {
+      "before": "3e4be1e89aa70bcfaa15d4cbaeb62e035e554ec67d7caf92cfd9f81901990a06",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-co-the-hoa.md": {
+      "before": "debe873a9b441d8a01cbaafcf51525487219ef72d805f7150353f740ed71cea5",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-dong-tac-dinh-hinh.md": {
+      "before": "6192d5d5628fd85b5b4347967ddaf5b1dbc390a419f0bb25672fffce15d13a32",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-hoang-tuong.md": {
+      "before": "2ea16298dba2acda5297512698587a7100c9c493a554ed14609f77014ef96ba1",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-hon-hop-lo-au.md": {
+      "before": "ef052a4651e049dce9ae8ceb05dc900b1a332d3db8725c1bc66633b212236582",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-lo-au-lan-toa.md": {
+      "before": "e6569d5361a196cf172ffdfa167a3eb985843657f57a03a34bc9788dab798f33",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-loai-phan-liet.md": {
+      "before": "5643358d0b5119871ff17007418dda1d0c8f3199e803dbd4dfc3faf75bf05f63",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-loan-than-cap.md": {
+      "before": "0d72a515ea1af1f81577fcaaa6d8dcfd223f60b632c1375b7a80305e8aa8142a",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-nhan-cach-nao.md": {
+      "before": "81464ee3588ac3ad21b953741d00b3e75edf53c3c395b2f79364d32122d0d675",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-noi-lap.md": {
+      "before": "f3765467b9e4aaa629b2073aa9b4ae09633b3e4b02e094997938e3a5895cbab8",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-phan-liet-cam-xuc.md": {
+      "before": "83171955f1b4d8b4d8cdc83bbf64c875ac2faacfe792fead4a029b5a25f7027b",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-phan-ly.md": {
+      "before": "e9edbca015919957a3520461ae72626d5524f76dcac91fda5d902c7770d8eddc",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-pho-tu-ky.md": {
+      "before": "20419863629f5f87816c975de28bc7e67c220e5327a2a9642c56ddb53a5dbedf",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-tam-than-ao-giac.md": {
+      "before": "b00d018e3b909dccea0c0f34dc38a2dab38244d3d699f62b48ea92b4bf5ccb8b",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-tam-than-can-sa.md": {
+      "before": "201c5debae867b330f2824363699c29f2a00ff8fa1ed5d2e8f49037ea0e90aaf",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-tam-than-cocain.md": {
+      "before": "b49e125ae09ae14bd776f031e3db5d56c029664c79d9635136baa9b3714de164",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-tam-than-do-ruou.md": {
+      "before": "335f6ae7379fa8d9689ba64691c8ac2ed9512eb80857132311452b6280115749",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-tam-than-khac.md": {
+      "before": "fb9ecf9201095eeb3f1a3e36976827574ef285ede90b14d32f8a92c341403022",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-tam-than-ma-tuy.md": {
+      "before": "88afc542cb9b698f059d635dabca808289a02a632e5611aac39adc1c91806cf5",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-tang-dong-giam-chu-y.md": {
+      "before": "c234bdb5c80078840e61d551d0a644fa1d1959ddfd1851cc61183cea3229846c",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "roi-loan-tram-cam-tai-dien.md": {
+      "before": "b3ecb46c3c1170eceed372e96f0e6864e1ed09a34783191e92e014b85a2d15f4",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "sa-sut-tri-tue-alzheimer.md": {
+      "before": "21efd662ac5dd2ec8a50b93a3cea9207825b6191b0cc815df100e21881594119",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "sa-sut-tri-tue-benh-pick.md": {
+      "before": "44ea428a71c489dd8482917bf2c2658d4efdce1aeff02988b4a978a2200778de",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "sa-sut-tri-tue-creutzfeldt-jakob.md": {
+      "before": "0b177f75a144590641cdd3517426e12b3cc46dbf2998aef3c17baa2630ac81fe",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "sa-sut-tri-tue-huntington.md": {
+      "before": "45c6e695afa69c0e7f18405fc04953d60407218419e1d35075e3bf3b130b88c7",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "sa-sut-tri-tue-khac.md": {
+      "before": "ddb4c2e310c439b78e8203bebd489e6f9f5a07bb9a2795cf16edc3f4262bff9a",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "sa-sut-tri-tue-mach-mau.md": {
+      "before": "b215ae27269fa2d5910f0bae65f7e4e2595eeeb9fb1f2c406c933837ddb0194f",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "sa-sut-tri-tue-parkinson.md": {
+      "before": "9bac5dd992e4ea53976b22f60d616021e7163606b23a85b696ed2c26d19553b0",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "sa-sut-tri-tue-virus.md": {
+      "before": "9a7501a5bd840e616234cb048a66c43d88ce9314f4fc8c279209491ffcd045d8",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "sang-khong-do-ruou-khac.md": {
+      "before": "ecaedff4b54499f1a2ace4bed2a29d5525d21a0f956dbe1886e5d23e781f4279",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    },
+    "tam-than-phan-liet.md": {
+      "before": "e2a24a6c678a70aa03c86c72ad73b02e427537ade47c119a1a98a62912dd0454",
+      "state": "editing",
+      "summary": "Đang biên tập"
+    }
+  },
+  "kind": "edit",
+  "task": "Rà 95 bài | Thư mục, đọc tiếp, văn hóa, sổ tay 40 | 20270101",
+  "next": "Hoàn tất biên tập và tự kiểm"
+}

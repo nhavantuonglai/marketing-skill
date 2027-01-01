@@ -1,0 +1,220 @@
+---
+pubDatetime: 2026-09-03T10:10:00Z
+title: Đại tiện không tự chủ ở trẻ em
+description: Trẻ thường xuyên són phân có phải do táo bón kéo dài? Tìm hiểu nguyên nhân đại tiện không tự chủ, khi nào cần khám và cách tập thói quen đi vệ sinh cho trẻ.
+image: https://nhavan.org/anh/van/ia-bay-01.jpg
+tags:
+  - y hoc
+  - tam ly hoc
+  - tam than hoc
+  - benh tam than
+  - so tay tam than
+  - suc khoe tam than
+  - cham soc suc khoe tam than
+  - chan doan thong ke roi loan tam than
+  - chan doan dieu tri phong benh
+  - chan doan
+  - dieu tri
+  - phong benh
+  - dsm
+  - dsm v
+  - the diagnostic and statistical manual of mental disorders
+  - ia bay
+  - son phan o tre
+  - tao bon o tre
+writing: chan doan thong ke roi loan tam than
+author: nguyen dan nguyen
+---
+
+_Khi quần trẻ thường xuyên dính một ít phân lỏng, cha mẹ có thể nghĩ trẻ bị tiêu chảy. Đôi khi phân lỏng lại rỉ qua một khối phân cứng bị ứ lâu ngày. Trẻ có thể không nhận ra lúc phân thoát ra._
+
+## Són phân và vai trò của táo bón
+
+| Mục | Nội dung |
+| --- | --- |
+| Phân nhóm chuyên khoa | Nhóm thứ chín – Các rối loạn hành vi và cảm xúc thường khởi phát ở tuổi trẻ em và thanh thiếu niên |
+| Mã theo ICD&#8209;10 | F98.1 |
+| Độ tuổi chẩn đoán | Từ 4 tuổi trở lên |
+
+Đại tiện không tự chủ ở trẻ là tình trạng phân thoát ra quần áo hoặc ở nơi không phù hợp khi trẻ đã đến tuổi có thể kiểm soát đại tiện. Trong các tài liệu cũ, tình trạng này còn được gọi là đại tiện không đúng chỗ.
+
+| Điều kiện | Nội dung |
+| --- | --- |
+| Tần suất và thời gian | Diễn ra ít nhất 1 lần trong 1 tháng và trong 3 tháng liên tục |
+| Độ tuổi | Trẻ phải ở độ tuổi ít nhất 4 tuổi |
+| Nguyên nhân | Không phải do nguyên nhân thực tổn |
+| Biểu hiện thường gặp | Rối loạn chức năng của ruột: Đại tiện không đều, táo bón, đau bụng tái phát và đôi khi đau khi đi ngoài |
+
+_Nguyên nhân._
+
+Rối loạn đại tiện không tự chủ có liên quan giữa các yếu tố sinh lý và tâm lý.
+
+_Đại tiện không tự chủ nguyên phát._
+
+| Nhóm yếu tố | Nội dung |
+| --- | --- |
+| Táo bón mạn tính – 75% | Trẻ có thể tránh sự đau đớn của việc đại tiện bằng cách kìm nén, và cuối cùng xảy ra đại tiện không tự chủ |
+| Bị lạm dụng tình dục | Là một nguyên nhân cần được khai thác và đánh giá thận trọng |
+| Hoàn cảnh đi vệ sinh | Thiếu chỗ riêng tư hoặc lo bị trách phạt có thể khiến trẻ ngại đi vệ sinh và nhịn lâu hơn |
+| Rối loạn tâm thần khác | Tăng động giảm chú ý; ám ảnh sợ đặc hiệu – sợ nhà vệ sinh; rối loạn học tập; rối loạn hành vi; rối loạn bướng bỉnh chống đối |
+
+_Đại tiện không tự chủ thứ phát._
+
+Rối loạn xảy ra sau khi trẻ đã có một thời gian thực hành thói quen đi vệ sinh đúng đắn, thường kết hợp với một sự kiện có ảnh hưởng lớn tới trẻ:
+
+– Bố mẹ chia tay.
+
+– Sự ra đời của một đứa em ruột.
+
+– Thất bại trong học tập.
+
+– Chuyển nhà…
+
+image: https://nhavan.org/anh/van/ia-bay-04.jpg
+
+_Són phân do táo bón và các biểu hiện khác._
+
+Rối loạn đại tiện không tự chủ được chẩn đoán khi trẻ đại tiện ở những nơi không phù hợp, và việc này diễn ra thường xuyên – ít nhất 1 lần mỗi tháng – trong 3 tháng.
+
+image: https://nhavan.org/anh/van/ia-bay-01.jpg
+
+| Yêu cầu | Nội dung |
+| --- | --- |
+| Mức độ phát triển | Trẻ phải có mức độ phát triển tâm thần nhất định, ít nhất là 4 tuổi |
+| Loại trừ | Nếu rối loạn bài tiết phân liên quan đến một bệnh lý nội khoa nào đó thì không được phép chẩn đoán rối loạn đại tiện không tự chủ |
+
+Cẩm nang chẩn đoán và thống kê các rối loạn tâm thần ấn bản thứ tư hiệu đính chia rối loạn đại tiện không tự chủ thành hai loại:
+
+– Có táo bón kèm đại tiện không kiểm soát.
+
+– Không có táo bón kèm đại tiện không kiểm soát.
+
+_Các tình huống lâm sàng thường gặp._
+
+| Tình huống | Đặc điểm |
+| --- | --- |
+| Trẻ có bất thường về cơ thắt hậu môn | Chiếm một tỷ lệ khá lớn. Thường ở nhóm có táo bón kèm đại tiện không kiểm soát, là những trẻ khó giãn mềm cơ hậu môn khi đi ngoài. Thuốc nhuận tràng thường kém đáp ứng |
+| Trẻ không có bất thường về cơ thắt | Thường có cải thiện trong thời gian ngắn |
+| Trẻ không có bất thường về sinh lý | Trẻ không kiểm soát tốt cơ thắt do tập trung vào việc khác, hoặc không biết cách thực hiện việc đại tiện. Phân có thể bình thường, gần bình thường hoặc lỏng |
+| Trẻ điều khiển tốt chức năng ruột | Vì nhiều lý do cảm xúc, trẻ vẫn có thể đại tiện ra quần áo hoặc nơi khác. Các hành vi thường mang tính chất thoáng qua và không đủ tiêu chuẩn chẩn đoán |
+
+## Đánh giá và chẩn đoán phân biệt
+
+Bác sĩ đối chiếu các biểu hiện với diễn tiến và mức ảnh hưởng đến sinh hoạt. Một kết quả trắc nghiệm riêng lẻ không đủ để kết luận.
+
+_Tiêu chuẩn chẩn đoán theo Phân loại bệnh quốc tế lần thứ mười._
+
+| Mục | Tiêu chuẩn |
+| --- | --- |
+| A | Trẻ bài tiết phân tái diễn vào những nơi không phù hợp – quần áo, sàn nhà, không tự chủ hoặc có chủ ý |
+| B | Tuổi đời và tuổi tâm thần của trẻ ít nhất là 4 tuổi |
+| C | Có ít nhất 1 lần đại tiện không tự chủ mỗi tháng |
+| D | Thời gian tồn tại của rối loạn ít nhất 6 tháng |
+| E | Không có các bệnh lý thực thể tạo thành nguyên nhân đầy đủ của việc đại tiện không tự chủ |
+
+_Biệt định theo mã._
+
+| Mã | Thể bệnh |
+| --- | --- |
+| F98.10 | Không thể đạt được khả năng kiểm soát sinh lý ruột |
+| F98.11 | Khả năng kiểm soát ruột hợp lý với việc đi ngoài bình thường |
+
+_Chẩn đoán cận lâm sàng._
+
+Không có xét nghiệm đặc hiệu giúp chẩn đoán rối loạn đại tiện không tự chủ. Tuy nhiên, cần loại trừ các bệnh khác trước khi chẩn đoán, ví dụ bệnh Hirschsprung – giãn đại tràng bẩm sinh.
+
+| Nhóm cận lâm sàng | Nội dung |
+| --- | --- |
+| Đánh giá chức năng ruột | Theo hướng dẫn CG99 của Anh, không dùng phim X quang bụng hoặc nội soi tiêu hóa để chẩn đoán táo bón vô căn ở trẻ. Khi có dấu hiệu cảnh báo hoặc điều trị không hiệu quả, bác sĩ chuyên khoa sẽ xem xét nguyên nhân cần khảo sát, chẳng hạn bệnh Hirschsprung, còn gọi là phình đại tràng bẩm sinh. |
+| Đánh giá tâm lý | Các thang đánh giá trầm cảm Beck, Hamilton; thang đánh giá lo âu Zung, Hamilton; thang đánh giá trầm cảm ở trẻ em; thang đánh giá trầm cảm, lo âu và căng thẳng tâm lý; thang sàng lọc phát triển trẻ em Denver phiên bản thứ hai; bảng kiểm đánh giá hành vi trẻ em |
+| Xét nghiệm bổ sung | Lựa chọn theo bệnh sử, kết quả khám và dấu hiệu gợi ý nguyên nhân cụ thể. Không cần thực hiện cùng một danh sách xét nghiệm cho mọi trẻ |
+
+_Chẩn đoán phân biệt._
+
+| Nhóm nguyên nhân | Nội dung |
+| --- | --- |
+| Dinh dưỡng | Dinh dưỡng không đúng |
+| Bệnh cơ quan tiêu hóa | Bệnh của hậu môn, trực tràng, đại tràng – bệnh Hirschsprung |
+| Thuốc | Tác dụng không mong muốn của thuốc |
+| Nội tiết và thần kinh | Rối loạn về nội tiết hoặc thần kinh |
+
+## Xử trí táo bón và tập thói quen đi vệ sinh
+
+Nếu trẻ bị ứ phân, chỉ nhắc đi vệ sinh đúng giờ thường chưa đủ. Bác sĩ đánh giá mức độ ứ và lập kế hoạch giải quyết táo bón, sau đó duy trì phân mềm để trẻ bớt sợ đau khi đi ngoài.
+
+– Đánh giá đầy đủ về các chức năng ruột và đánh giá về mặt tâm lý.
+
+– Loại trừ căn nguyên thực tổn.
+
+– Điều trị phối hợp: Can thiệp y tế, can thiệp hành vi của trẻ, can thiệp gia đình và trường học, chế độ dinh dưỡng và luyện tập.
+
+– Điều trị rối loạn tâm thần phối hợp.
+
+_Lựa chọn hỗ trợ theo từng người._
+
+Nên cho trẻ có thời gian ngồi vệ sinh sau bữa ăn, có chỗ kê chân chắc chắn và được thay quần áo kín đáo ở trường. Ghi lại lần đi ngoài, độ cứng của phân và các lần són giúp bác sĩ điều chỉnh kế hoạch.
+
+image: https://nhavan.org/anh/van/ia-bay-02.jpg
+
+_Can thiệp hành vi của trẻ._
+
+| Nội dung | Mô tả |
+| --- | --- |
+| Nhận thức | Giúp trẻ nhận thức về rối loạn |
+| Củng cố thói quen | Củng cố hành vi đi vệ sinh hằng ngày |
+| Lối sống | Cải thiện chế độ ăn và luyện tập |
+| Khen thưởng | Củng cố các hành vi tốt của trẻ bằng khen thưởng; khen thưởng khi trẻ đại tiện được khi ngồi đúng vị trí |
+| Rèn luyện kiểm soát chức năng đường ruột | Thực hành ngồi trên bệ vệ sinh hằng ngày, ví dụ ngồi trong nhà vệ sinh 10 phút, sau khoảng 20 phút sau mỗi bữa ăn |
+
+_Can thiệp gia đình và trường học._
+
+| Đối tượng | Nội dung |
+| --- | --- |
+| Gia đình | Giáo dục và thay đổi nhận thức rằng gia đình có thể bị vấy bẩn vì hành vi không đúng của trẻ; giải quyết các căng thẳng trong gia đình; thiết lập một môi trường không có hình phạt |
+| Trường học | Giáo dục ở trường học để làm giảm bớt sự xấu hổ của trẻ |
+
+_Chế độ ăn và tập luyện._
+
+– Nhiều chất xơ hằng ngày – cám gạo, tinh bột, hoa quả tươi, rau xanh.
+
+– Giảm thức ăn nhiều chất béo và đường.
+
+– Uống đủ nước.
+
+_Diễn tiến và hỗ trợ gia đình._
+
+| Nội dung | Mô tả |
+| --- | --- |
+| Yếu tố quyết định | Phụ thuộc vào nguyên nhân, tính chất mạn tính của triệu chứng và các rối loạn hành vi đi kèm |
+| Diễn tiến | Trong nhiều trường hợp, rối loạn đại tiện không tự chủ tự khỏi dần; ít trường hợp tiếp tục kéo dài đến giữa tuổi vị thành niên |
+| Trường hợp khó điều trị | Trẻ có các yếu tố sinh lý như kém nhu động dạ dày, không có khả năng co giãn cơ hậu môn, khó điều trị hơn so với trường hợp có táo bón nhưng cơ hậu môn bình thường |
+| Vai trò của gia đình | Rối loạn có thể gây khó chịu với hầu hết mọi người, kể cả các thành viên trong gia đình. Kết quả phụ thuộc vào sự sẵn sàng của gia đình và khả năng tham gia điều trị mà không có sự đối xử hà khắc với trẻ |
+
+image: https://nhavan.org/anh/van/ia-bay-03.jpg
+
+_Biến chứng._
+
+| Loại biến chứng | Mô tả |
+| --- | --- |
+| Thực thể | Ở rối loạn đại tiện không tự chủ có táo bón kèm đại tiện không kiểm soát: Phân bít chặt trong trực tràng, chứng to đại tràng, nứt hậu môn |
+| Tâm lý | Trẻ thường là đối tượng trêu chọc và sự xa lánh của bạn bè hoặc người lớn; nhiều trẻ biểu lộ lòng tự trọng rất thấp hoặc cô lập xã hội, rối loạn lo âu hoặc các rối loạn cảm xúc hành vi khác |
+
+Són phân có thể còn tái diễn trong quá trình xử trí táo bón. Cần tiếp tục theo dõi ngay cả khi trẻ đã có vài ngày đi ngoài đều. Không chê trách hay bắt trẻ giải thích trước lớp.
+
+_Đọc thêm trong sổ tay._
+
+– [Đái dầm ở trẻ em khi nào cần đi khám?](https://nhavan.vn/bai-viet/dai-dam)
+
+– [Tăng động giảm chú ý ở trẻ em](https://nhavan.vn/bai-viet/roi-loan-tang-dong-giam-chu-y)
+
+Các tiêu chí và mã bệnh trong bài dùng để tham khảo chuyên môn. Bác sĩ cần thăm khám trước khi xác định chẩn đoán và lựa chọn điều trị.
+
+_Tài liệu tham khảo._
+
+1. Bộ Y tế, 2020. _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp._ Quyết định số 2058/QĐ-BYT ngày 14/5/2020.
+
+2. Tổ chức Y tế Thế giới, 1992. _The ICD&#8209;10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines._
+
+3. NICE, hướng dẫn CG99. Chẩn đoán và điều trị táo bón ở trẻ em.
+
+image: https://nhavan.org/anh/bia/0001-0819.jpg

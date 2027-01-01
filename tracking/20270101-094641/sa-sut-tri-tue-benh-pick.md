@@ -1,0 +1,181 @@
+---
+pubDatetime: 2025-01-30T10:10:00Z
+title: Bệnh Pick và sa sút trí tuệ trán thái dương
+description: Bệnh Pick liên quan thế nào đến sa sút trí tuệ trán thái dương? Nhận biết thay đổi sớm về hành vi, ngôn ngữ và cách gia đình hỗ trợ người bệnh trong sinh hoạt.
+image: https://nhavan.org/anh/van/sa-sut-tri-tue-benh-pick-01.jpg
+tags:
+  - y hoc
+  - tam ly hoc
+  - tam than hoc
+  - benh tam than
+  - so tay tam than
+  - suc khoe tam than
+  - cham soc suc khoe tam than
+  - chan doan thong ke roi loan tam than
+  - chan doan dieu tri phong benh
+  - chan doan
+  - dieu tri
+  - phong benh
+  - dsm
+  - dsm v
+  - the diagnostic and statistical manual of mental disorders
+  - sa sut tri tue benh pick
+  - benh pick
+  - sa sut tri tue tran thai duong
+writing: chan doan thong ke roi loan tam than
+author: nguyen dan nguyen
+---
+
+_Nhiều gia đình nhận ra người thân thay đổi cách ứng xử hoặc khó tìm từ khi nói trước khi thấy họ hay quên. Những thay đổi này có thể gặp trong sa sút trí tuệ trán thái dương._
+
+## Thay đổi hành vi và ngôn ngữ
+
+| Mục | Nội dung |
+| --- | --- |
+| Phân nhóm chuyên khoa | Nhóm thứ nhất – Các rối loạn tâm thần thực tổn, bao gồm cả các rối loạn tâm thần triệu chứng |
+| Mã theo ICD&#8209;10 | F02.0 |
+
+Bệnh Pick là một thể bệnh lý trong nhóm thoái hóa thùy trán và thái dương. Không phải mọi trường hợp sa sút trí tuệ trán thái dương đều là bệnh Pick.
+
+Sa sút trí tuệ trong bệnh Pick – mã F02.0 – thuộc nhóm sa sút trí tuệ do các nguyên nhân khác không phải bệnh Alzheimer hay bệnh lý mạch máu não. Đó là những trường hợp sa sút trí tuệ do, hoặc coi như là do, những nguyên nhân khác không phải là bệnh Alzheimer hoặc bệnh lý mạch máu não.
+
+image: https://nhavan.org/anh/van/sa-sut-tri-tue-benh-pick-01.jpg
+
+Khởi phát có thể ở bất kỳ lứa tuổi nào, ít khi ở tuổi già.
+
+_Nguyên nhân._
+
+| Nội dung | Mô tả |
+| --- | --- |
+| Tổn thương giải phẫu | Teo hai bên và nặng, giới hạn ở vùng trán – thái dương, thường tổn thương trong một phần ba sau của hồi thái dương thứ nhất – vùng ngôn ngữ. Tổn thương mô khu trú ở mức độ vỏ não |
+| Yếu tố di truyền | Một số trường hợp do đột biến ở gen protein Tau trên nhiễm sắc thể số 14 |
+
+image: https://nhavan.org/anh/van/sa-sut-tri-tue-benh-pick-05.jpg
+
+_Thay đổi hành vi và ngôn ngữ ở giai đoạn đầu._
+
+| Đặc điểm | Nội dung |
+| --- | --- |
+| Diễn tiến và tuổi khởi phát | Sa sút trí tuệ tiến triển, khởi phát từ tuổi trung niên – 45 – 60 tuổi |
+| Biểu hiện đặc trưng | Biến đổi tính cách tiến triển chậm và sự giảm sút các quan hệ xã hội, dẫn tới tật chứng các chức năng trí tuệ, trí nhớ và ngôn ngữ, với vô cảm, khoái cảm và – đôi khi – hiện tượng ngoại tháp |
+| Bệnh lý thần kinh | Teo não có tính chọn lọc ở thùy trán và thùy thái dương, nhưng không có tăng các mảng thần kinh và đám tơ thần kinh như gặp trong lão suy thông thường |
+| Thể khởi phát sớm | Có khuynh hướng biểu hiện một quá trình tiến triển ác tính hơn; các biểu hiện xã hội và hành vi thường đi trước tật chứng trí nhớ thực sự |
+| Phân biệt với Alzheimer | Các biểu hiện thùy trán rõ rệt hơn thùy thái dương và thùy đỉnh, không giống trong bệnh Alzheimer |
+
+## Đánh giá và chẩn đoán phân biệt
+
+Việc chọn xét nghiệm tùy bệnh sử và kết quả khám. Các thăm dò dưới đây phục vụ những câu hỏi khác nhau, không phải danh sách bắt buộc cho mọi người.
+
+_Chẩn đoán xác định cận lâm sàng._
+
+Có thể chỉ định các xét nghiệm sau, tùy từng trường hợp cụ thể.
+
+_Các trắc nghiệm tâm lý._
+
+| Lĩnh vực đánh giá | Công cụ |
+| --- | --- |
+| Nhận thức | Thang đánh giá trạng thái tâm thần tối thiểu, thang đánh giá nhận thức dành cho bác sĩ đa khoa, thang đánh giá nhận thức ngắn Mini Cog, thang đánh giá bệnh Alzheimer phần nhận thức, Wechsler… |
+| Trầm cảm | Thang đánh giá trầm cảm Hamilton, Beck, thang đánh giá trầm cảm người cao tuổi |
+| Lo âu | Thang đánh giá lo âu Hamilton, Zung… |
+| Rối loạn giấc ngủ kèm theo | Chỉ số chất lượng giấc ngủ Pittsburgh… |
+| Nhân cách | Bảng kiểm kê nhân cách Eysenck, bảng kiểm kê nhân cách đa pha Minnesota… |
+
+image: https://nhavan.org/anh/van/sa-sut-tri-tue-benh-pick-04.jpg
+
+_Các xét nghiệm và thăm dò._
+
+| Nhóm cận lâm sàng | Nội dung |
+| --- | --- |
+| Huyết học | Tổng phân tích tế bào máu ngoại vi; máu lắng |
+| Sinh hóa | Chức năng gan, thận, điện giải đồ, glucose, huyết sắc tố gắn đường, canxi, phosphate máu, vitamin B12, folate, nội tiết tố tuyến giáp, mỡ máu |
+| Nước tiểu | Xét nghiệm nước tiểu |
+| Chẩn đoán hình ảnh thần kinh | Chụp cắt lớp vi tính sọ não, cộng hưởng từ sọ não, chụp cắt lớp phát xạ đơn photon, chụp cắt lớp phát xạ positron, chụp cộng hưởng từ chức năng… đánh giá tổn thương |
+| Chẩn đoán hình ảnh khác | Siêu âm ổ bụng, chụp phim X quang tim phổi, phát hiện các bệnh đồng diễn hoặc biến chứng |
+| Thăm dò chức năng | Điện não đồ, lưu huyết não, điện tâm đồ, siêu âm doppler xuyên sọ… |
+| Xét nghiệm chuyên biệt | Huyết thanh chẩn đoán giang mai; xét nghiệm tự kháng thể – kháng thể kháng phospholipid, kháng thể kháng đông lupus, kháng thể kháng nhân…; virus gây suy giảm miễn dịch ở người; xét nghiệm di truyền; chụp cắt lớp phát xạ positron đánh giá mảng amyloid; chụp cắt lớp phát xạ positron sử dụng fluorodeoxyglucose; sinh thiết não… |
+
+_Chẩn đoán phân biệt._
+
+| Tình trạng | Ghi chú |
+| --- | --- |
+| Sa sút trí tuệ trong bệnh Alzheimer | Biểu hiện thùy thái dương và thùy đỉnh nổi bật hơn thùy trán |
+| Sa sút trí tuệ do mạch máu | Cần đối chiếu bệnh sử mạch máu và hình ảnh học thần kinh |
+| Sa sút trí tuệ thứ phát do các bệnh khác | Giang mai thần kinh; não úng thủy áp lực bình thường; những rối loạn chuyển hóa và thần kinh khác |
+
+## Điều trị và chăm sóc lâu dài
+
+Với sa sút trí tuệ trán thái dương, NICE khuyến nghị không dùng thuốc ức chế cholinesterase hoặc memantine để điều trị tình trạng này. Không nên áp dụng đơn thuốc Alzheimer chỉ vì cả 2 bệnh đều gây sa sút trí tuệ.
+
+_Vai trò của thuốc và cách theo dõi._
+
+Nếu khó khăn chính là ngôn ngữ, chuyên viên có thể giúp gia đình chuẩn bị bảng hình hoặc thẻ từ. Khi hành vi thay đổi, một lịch sinh hoạt dễ dự đoán thường hữu ích hơn việc liên tục nhắc người bệnh về lỗi vừa mắc.
+
+image: https://nhavan.org/anh/van/sa-sut-tri-tue-benh-pick-02.jpg
+
+_Hỗ trợ sinh hoạt và phục hồi chức năng._
+
+| Nhóm | Nội dung |
+| --- | --- |
+| Liệu pháp tâm lý trực tiếp | Liệu pháp gia đình, liệu pháp tâm lý cá nhân… |
+| Liệu pháp tâm lý gián tiếp | Bảo đảm môi trường an toàn với bệnh nhân và mọi người xung quanh; môi trường yên tĩnh, tránh các kích thích xung quanh; vệ sinh giấc ngủ; giáo dục gia đình về chăm sóc, nuôi dưỡng bệnh nhân… |
+
+_Phục hồi vận động và giao tiếp._
+
+– Phục hồi vận động.
+
+– Phục hồi ngôn ngữ: Ngôn ngữ trị liệu.
+
+_Hỗ trợ tại cộng đồng._
+
+– Giới thiệu đến một hội sa sút trí tuệ địa phương để được giáo dục và tư vấn cho tất cả các bệnh nhân và người chăm sóc họ.
+
+– Đánh giá khả năng lái xe nếu họ tiếp tục muốn lái xe.
+
+– Thảo luận với bệnh nhân và gia đình về các hình thức và các dịch vụ chăm sóc như tắm rửa, hỗ trợ ăn uống tại nhà hoặc tại nhà lưu trú có nhân viên được đào tạo đầy đủ.
+
+_Hỗ trợ người chăm sóc._
+
+– Người chăm sóc trong gia đình bệnh nhân sa sút trí tuệ trải nghiệm căng thẳng, đau khổ cao hơn so với những người cùng tuổi.
+
+– Việc chăm sóc bệnh nhân sa sút trí tuệ chính là chăm sóc người bị sa sút và người chăm sóc chính của họ.
+
+– Cần có các chương trình hỗ trợ y tế, tâm lý và thực hành phù hợp với nhu cầu của bệnh nhân và người chăm sóc.
+
+_Điều trị các bệnh lý cơ thể kèm theo._
+
+| Bệnh lý | Hướng điều trị |
+| --- | --- |
+| Bệnh lý xơ vữa mạch máu | Thuốc chống ngưng tập tiểu cầu |
+| Hẹp mạch cảnh | Đặt stent, phẫu thuật |
+| Tăng huyết áp | Hạ huyết áp |
+| Tăng lipid máu | Nhóm statin, fibrat, acid nicotinic, nhóm ức chế hấp thu cholesterol |
+| Tiểu đường | Thuốc điều chỉnh đường máu… |
+| Hỗ trợ sinh hoạt | Hỗ trợ các hoạt động hằng ngày, kể cả tắm rửa, vệ sinh cá nhân… nhằm tránh các biến chứng do nằm lâu và nâng cao chất lượng sống người bệnh |
+
+image: https://nhavan.org/anh/van/sa-sut-tri-tue-benh-pick-03.jpg
+
+_Diễn tiến và hỗ trợ gia đình._
+
+Khi hành vi thay đổi, hãy xem lại những tình huống liên quan đến tiền bạc, đi lại và an toàn trong bếp. Hỗ trợ những việc có nguy cơ nhưng vẫn để người bệnh tự quyết khi có thể.
+
+_Đọc thêm trong sổ tay._
+
+– [Thay đổi nhân cách sau tổn thương não](https://nhavan.vn/bai-viet/roi-loan-nhan-cach-nao)
+
+– [Bệnh Alzheimer và cách chăm sóc người bệnh](https://nhavan.vn/bai-viet/sa-sut-tri-tue-alzheimer)
+
+Các tiêu chí và mã bệnh trong bài dùng để tham khảo chuyên môn. Bác sĩ cần thăm khám trước khi xác định chẩn đoán và lựa chọn điều trị.
+
+_Tài liệu tham khảo._
+
+1. Bộ Y tế, 2020. _Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp._ Quyết định số 2058/QĐ-BYT ngày 14/5/2020.
+
+2. Tổ chức Y tế Thế giới, 1992. _The ICD&#8209;10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines._
+
+3. NICE, hướng dẫn NG97. Đánh giá và hỗ trợ người sa sút trí tuệ cùng người chăm sóc.
+
+4. NHS. _Frontotemporal dementia._
+
+5. Tổ chức Y tế Thế giới. _Dementia._
+
+image: https://nhavan.org/anh/bia/0001-0806.jpg

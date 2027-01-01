@@ -174,7 +174,23 @@ def prose(lines, start, image, issue):
             issue(start+1+text.count('\n',0,match.start()),"Liên kết ngoài trong HTML hoặc autolink")
     text = TAG.sub(mask, text)
     text = re.sub(r"\{[^{}]*\}", mask, text)
+    references = False
     for n, line in enumerate(text.split("\n"), start + 1):
+        if re.match(r"^#{1,6} |^_.*\._$", line):
+            references = bool(re.fullmatch(r"(?:#{1,6} |_)Tài liệu tham khảo(?:\._)?", line))
+        # Multiple authors plus a research consortium can exceed 180 characters.
+        apa = references and re.match(r"^[^#|\n]{2,1024}?\. \((?:\d{4}[a-z]?|n\.d\.(?:-[a-z])?)(?:, [^()]+)?\)\. \S", line)
+        if apa:
+            if not re.search(r"\S\s+\S",line[apa.end()-1:]):
+                issue(n, "Kiểm tra nhan đề và xuất xứ APA", True)
+            if re.search(r"\bet al\.",line):
+                issue(n, "Đối chiếu danh sách tác giả APA", True)
+            if FLAG in line or re.search(r"\*\*|__|\[(?:QA|PASS|BLOCKED)|qa-required|qa-passed", line):
+                issue(n, "Kiểm tra dấu nhấn và cờ nội bộ trong thư mục")
+            if not re.search(r"\]\(|<[^>]+>|https?://(?!doi\.org/)",line):
+                continue
+        elif references and line.strip() and not line.startswith(('image:', '#')):
+            issue(n, "Kiểm tra mẫu APA: Tác giả. (Năm). Nhan đề. Nguồn.", True)
         line = re.sub(r"!\[[^]]*\](?:\([^)]*\)|\[[^]]*\])", " ", line)
         if re.match(r'^\s*\[[^]]+\]:',line):
             continue

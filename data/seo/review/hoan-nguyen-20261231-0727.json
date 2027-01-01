@@ -3,7 +3,7 @@
  "phien": "20270101-073321",
  "git_dau": "8b2ad54948072f30ac5c34ba5d1a53086dff51fd",
  "git_cuoi": "44deef5bec90b69353e63f25345d690a3259f6b7",
- "chi_dan": "Dòng gốc là vị trí gợi ý theo từ chung trong bản hoàn nguyên, không phải bằng chứng. Dòng bản sửa tra tracking theo phiên. Nguồn cấp bài không chứng minh từng câu. Không tự ghép nội dung.",
+ "chi_dan": "Dòng gốc là vị trí gợi ý theo từ chung trong bản hoàn nguyên, không phải bằng chứng. Dòng bản sửa tra tracking theo phiên. Nguồn cấp bài không chứng minh từng câu. Không tự ghép nội dung. Ưu tiên chi_dan_bien_tap và dong_trong_tam. Chỉ da_doi_chieu kèm nguon_truc_tiep xác nhận phạm vi kiểm tra. Đã giữ nguyên URL có ngoặc trong danh mục, ưu tiên danh mục này thay cho 3 địa chỉ bị ngắt khi trích trong lịch sử phiên ở bat-dau-moi-thu.md và huyen-thoai-ngan-ha.md.",
  "bai": {
   "7000-buoc-chan.md": {
    "bien_dong_git": [
@@ -2550,6 +2550,12 @@
     69,
     133,
     191
+   ],
+   "chi_dan_bien_tap": "Tách tín hiệu sinh học của thực vật khỏi trải nghiệm đau. Đặt cạnh phần tác ý và lời kinh, không đồng nhất cảm ứng với cảm giác.",
+   "dong_trong_tam": 73,
+   "da_doi_chieu": "Bài tổng quan của Draguhn, Mallatt và Robinson phân biệt tín hiệu thích nghi và trải nghiệm đau.",
+   "nguon_truc_tiep": [
+    "https://doi.org/10.1007/s00709-020-01550-9"
    ]
   },
   "an-nhien-con-mua.md": {
@@ -3988,6 +3994,12 @@
     211,
     243,
     241
+   ],
+   "chi_dan_bien_tap": "Tách độ bao phủ lịch sử hình thành sao của phép đo Fermi khỏi tỷ lệ ánh sáng đo được. Không gộp ánh sao với nền vi sóng.",
+   "dong_trong_tam": 191,
+   "da_doi_chieu": "NASA nói thời kỳ khảo sát bao phủ 90% lịch sử vũ trụ.",
+   "nguon_truc_tiep": [
+    "https://www.nasa.gov/universe/nasas-fermi-traces-the-history-of-starlight-across-the-cosmos/"
    ]
   },
   "ao-giac-thoi-gian.md": {
@@ -4936,7 +4948,11 @@
     69,
     67,
     83
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt dời mốc thời gian với đảo chiều thời gian. Giữ ví dụ người quan sát quán tính ở dòng 95.",
+   "dong_trong_tam": 129,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "bai-hoc-ban-da.md": {
    "bien_dong_git": [
@@ -8028,7 +8044,11 @@
     305,
     47,
     111
-   ]
+   ],
+   "chi_dan_bien_tap": "Ghi rõ bản kể trên Diễn đàn Doanh nghiệp ngày 2/4/2018, giữ 3 nơi hỏi giá và ranh giới giữa lời kể với lời bình. Cần URL bài báo.",
+   "dong_trong_tam": 27,
+   "da_doi_chieu": "Chưa có URL chuyên môn trong hồ sơ.",
+   "nguon_truc_tiep": []
   },
   "ban-chat-thien-tong.md": {
    "bien_dong_git": [
@@ -10084,7 +10104,11 @@
     250,
     54,
     80
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt phả hệ truyền thừa với chứng cứ về cuộc đời Bồ Đề Đạt Ma. Giữ cả ý nghĩa tu tập và lịch sử văn bản.",
+   "dong_trong_tam": 100,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "ban-sao-so-hoa.md": {
    "bien_dong_git": [
@@ -10815,6 +10839,12 @@
     152,
     32,
     48
+   ],
+   "chi_dan_bien_tap": "Giữ đơn vị điểm phần trăm HbA1c, mức ban đầu và mẫu số ở dòng 132. DOI trong hồ sơ là tóm tắt, chưa đủ kiểm tra toàn bộ số liệu.",
+   "dong_trong_tam": 116,
+   "da_doi_chieu": "Crossref định danh tài liệu là tóm tắt hội nghị về phân tích sau 1 năm; chưa xác nhận riêng trị số 2,6.",
+   "nguon_truc_tiep": [
+    "https://doi.org/10.1016/j.eprac.2023.03.067"
    ]
   },
   "bat-chanh-dao.md": {
@@ -11762,6 +11792,12 @@
     111,
     119,
     61
+   ],
+   "chi_dan_bien_tap": "Đặt 4 việc trong chánh tinh tấn đúng SN 45.8, tách lời kinh khỏi ví dụ nghề nghiệp ở phần chánh mạng.",
+   "dong_trong_tam": 149,
+   "da_doi_chieu": "Đoạn SN 45.8:8 trình bày chánh tinh tấn.",
+   "nguon_truc_tiep": [
+    "https://suttacentral.net/sn45.8/en/sujato"
    ]
   },
   "cach-song-hanh-phuc.md": {
@@ -11835,6 +11871,12 @@
    ],
    "uu_tien": [
     208
+   ],
+   "chi_dan_bien_tap": "Bảo lưu nghi vấn về quan hệ thầy trò Antisthenes và Diogenes. Nguồn Epicurus trong hồ sơ không thay mục từ Antisthenes.",
+   "dong_trong_tam": 208,
+   "da_doi_chieu": "Mục từ IEP bàn nguồn tư liệu và phả hệ của trường phái Khuyển nho.",
+   "nguon_truc_tiep": [
+    "https://iep.utm.edu/antisthenes/"
    ]
   },
   "cau-nguyen-vi-ky.md": {
@@ -12061,6 +12103,12 @@
    "uu_tien": [
     68,
     70
+   ],
+   "chi_dan_bien_tap": "Giữ cảnh báo khám khẩn và mất nước nặng. Không dùng riêng một ngưỡng cân nặng để loại nguy cơ. Rà lại tiêu chí theo đúng phiên bản hướng dẫn.",
+   "dong_trong_tam": 33,
+   "da_doi_chieu": "NICE NG69, mục 1.10.3 nêu mất nước nặng trong các trường hợp cần chăm sóc y tế cấp tính; không phải nguồn xác nhận số 115.",
+   "nguon_truc_tiep": [
+    "https://www.nice.org.uk/guidance/ng69/chapter/Recommendations"
    ]
   },
   "chu-nghia-hien-sinh.md": {
@@ -12244,6 +12292,12 @@
    ],
    "uu_tien": [
     39
+   ],
+   "chi_dan_bien_tap": "Giữ liên hệ khu vườn, thư viện, thời gian hư cấu trong diễn từ Paz; phân biệt lời bình và lời dịch.",
+   "dong_trong_tam": 39,
+   "da_doi_chieu": "Diễn từ có khu vườn, phòng sách và thời gian tuổi thơ.",
+   "nguon_truc_tiep": [
+    "https://www.nobelprize.org/prizes/literature/1990/paz/lecture/"
    ]
   },
   "dien-tu-van-hoc-1991.md": {
@@ -12330,7 +12384,11 @@
    ],
    "uu_tien": [
     201
-   ]
+   ],
+   "chi_dan_bien_tap": "Soát ngôi kể thứ nhất của Gordimer với diễn từ. Giữ cách đảo câu nếu không đổi sắc thái.",
+   "dong_trong_tam": 201,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "dien-tu-van-hoc-1995.md": {
    "bien_dong_git": [
@@ -12409,6 +12467,12 @@
    ],
    "uu_tien": [
     31
+   ],
+   "chi_dan_bien_tap": "Giữ chi tiết Heaney nghe tên Stockholm qua mặt số máy thu thanh, không biến ký ức ấy thành một chuyến đi.",
+   "dong_trong_tam": 31,
+   "da_doi_chieu": "Tên Stockholm trên mặt số máy thu thanh trong hồi ức của Heaney.",
+   "nguon_truc_tiep": [
+    "https://www.nobelprize.org/prizes/literature/1995/heaney/lecture/"
    ]
   },
   "dien-tu-van-hoc-1996.md": {
@@ -12590,6 +12654,12 @@
     43,
     51,
     235
+   ],
+   "chi_dan_bien_tap": "Phân biệt quá trình học tại Brera và các lớp kiến trúc của Dario Fo với bằng cấp. Dùng tiểu sử, không chỉ diễn từ.",
+   "dong_trong_tam": 41,
+   "da_doi_chieu": "Tiểu sử ghi Brera và việc học kiến trúc tại Polytechnic.",
+   "nguon_truc_tiep": [
+    "https://www.nobelprize.org/prizes/literature/1997/fo/biographical/"
    ]
   },
   "dien-tu-van-hoc-2003.md": {
@@ -12778,6 +12848,12 @@
     67,
     41,
     83
+   ],
+   "chi_dan_bien_tap": "Soát lại Cape Town, Worcester, mốc học tập và trở về của Coetzee từ tiểu sử; đối chiếu tên tác phẩm với dòng 53.",
+   "dong_trong_tam": 37,
+   "da_doi_chieu": "Tiểu sử ghi Cape Town và Worcester.",
+   "nguon_truc_tiep": [
+    "https://www.nobelprize.org/prizes/literature/2003/coetzee/biographical/"
    ]
   },
   "dien-tu-van-hoc-2004.md": {
@@ -12896,6 +12972,12 @@
    "uu_tien": [
     43,
     59
+   ],
+   "chi_dan_bien_tap": "Giữ mốc 1964 và 2 ngành học của Jelinek. Thành tích phim ở dòng 59 cần nguồn điện ảnh riêng.",
+   "dong_trong_tam": 43,
+   "da_doi_chieu": "Năm 1964 học sân khấu và lịch sử nghệ thuật tại Đại học Vienna.",
+   "nguon_truc_tiep": [
+    "https://www.nobelprize.org/prizes/literature/2004/bio-bibliography/"
    ]
   },
   "dien-tu-van-hoc-2006.md": {
@@ -13022,6 +13104,12 @@
    "uu_tien": [
     87,
     39
+   ],
+   "chi_dan_bien_tap": "Giữ chi tiết Lessing tự kết thúc việc học chính quy lúc 14 tuổi; không suy thành bà ngừng tự học.",
+   "dong_trong_tam": 39,
+   "da_doi_chieu": "Tiểu sử ghi Lessing tự kết thúc học chính quy khi 14 tuổi.",
+   "nguon_truc_tiep": [
+    "https://www.nobelprize.org/prizes/literature/2007/bio-bibliography/"
    ]
   },
   "dong-kinh.md": {
@@ -13162,6 +13250,13 @@
     35,
     101,
     177
+   ],
+   "chi_dan_bien_tap": "Giữ hướng dẫn cấp cứu và mốc 5 phút cho cơn co giật kéo dài. Tách chỉ định của NICE khỏi số cấp cứu địa phương.",
+   "dong_trong_tam": 35,
+   "da_doi_chieu": "NICE NG217 mục 7.1 dùng từ 5 phút cho trạng thái động kinh co giật. NHS nêu cơn đầu tiên, bất thường về thời lượng và hồi phục. Không lấy số cấp cứu của Anh cho Việt Nam.",
+   "nguon_truc_tiep": [
+    "https://www.nice.org.uk/guidance/ng217/chapter/7-Treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures",
+    "https://www.nhs.uk/conditions/what-to-do-if-someone-has-a-seizure-fit/"
    ]
   },
   "giai-doan-hung-cam.md": {
@@ -13517,7 +13612,11 @@
     71,
     37,
     83
-   ]
+   ],
+   "chi_dan_bien_tap": "Đối chiếu việc loại cắn móng tay khỏi F98.4. Tách hướng dẫn lâm sàng và tiêu chí nghiên cứu về thời gian ở dòng 37, 83.",
+   "dong_trong_tam": 71,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "roi-loan-hoang-tuong.md": {
    "bien_dong_git": [
@@ -14809,6 +14908,12 @@
     119,
     157,
     35
+   ],
+   "chi_dan_bien_tap": "Giữ mẫu số và địa bàn của Pew. 27% ở người Do Thái trưởng thành tại Mỹ, 40% trong nhóm dưới 30 tuổi, không suy rộng toàn cầu.",
+   "dong_trong_tam": 41,
+   "da_doi_chieu": "Pew, Jewish Americans in 2020, phần tổng quan nêu 27% và 4 trong 10 ở nhóm dưới 30.",
+   "nguon_truc_tiep": [
+    "https://www.pewresearch.org/religion/2021/05/11/jewish-americans-in-2020/"
    ]
   },
   "bao-ve-du-lieu.md": {
@@ -15745,7 +15850,11 @@
     77,
     97,
     103
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ hướng dẫn tự kiểm tra các phiên đăng nhập và bật xác thực nhiều yếu tố, tránh hứa an toàn tuyệt đối.",
+   "dong_trong_tam": 163,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "bat-dau-moi-thu.md": {
    "bien_dong_git": [
@@ -15759,7 +15868,7 @@
    "xu_ly": "Hoàn nguyên",
    "ban_nguon": "Git 86b15e3ca10ba948f7e3ea068480c425071a36a5",
    "nguon_ho_so": [
-    "https://doi.org/10.1016/S0065-2601(06"
+    "https://doi.org/10.1016/S0065-2601(06)38002-1"
    ],
    "doi_chieu": [
     {
@@ -16506,6 +16615,13 @@
     88,
     116,
     118
+   ],
+   "chi_dan_bien_tap": "Tách nghiên cứu năm 2009 về công khai dự định liên quan bản sắc khỏi phân tích tổng hợp về kế hoạch thực hiện. Không khuyên giữ bí mật mọi mục tiêu.",
+   "dong_trong_tam": 46,
+   "da_doi_chieu": "When Intentions Go Public nghiên cứu các dự định liên quan bản sắc. Phân tích tổng hợp Implementation Intentions là công trình khác.",
+   "nguon_truc_tiep": [
+    "https://doi.org/10.1111/j.1467-9280.2009.02336.x",
+    "https://doi.org/10.1016/S0065-2601(06)38002-1"
    ]
   },
   "bai-hoc-dao-giao.md": {
@@ -16611,7 +16727,11 @@
    "uu_tien": [
     23,
     157
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ 4 cách vận dụng như diễn giải của tác giả, không biến thành danh mục nguyên văn của Lão Tử và Trang Tử.",
+   "dong_trong_tam": 23,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "buc-tuong-qua-khu.md": {
    "bien_dong_git": [
@@ -16728,7 +16848,11 @@
     234,
     20,
     256
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt phương án dự thi của Hali Weiss và công trình thực tế tại Boston. Giữ chú thích đúng khi so sánh hình ảnh.",
+   "dong_trong_tam": 234,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "cai-thien-tinh-yeu.md": {
    "bien_dong_git": [
@@ -16971,7 +17095,11 @@
     19,
     23,
     33
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ trình tự xuất bản năm 1878 và lần gặp Salomé sau đó. Loại suy luận nguyên nhân đi ngược thời gian.",
+   "dong_trong_tam": 41,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "chap-nhan-rui-ro.md": {
    "bien_dong_git": [
@@ -17189,7 +17317,11 @@
     55,
     165,
     167
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ ví dụ rủi ro trí tuệ và khả năng bác bỏ tiền đề, phân biệt với cổ vũ mạo hiểm bất chấp hậu quả.",
+   "dong_trong_tam": 91,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "choi-dua-ton-giao.md": {
    "bien_dong_git": [
@@ -17355,7 +17487,11 @@
     19,
     17,
     211
-   ]
+   ],
+   "chi_dan_bien_tap": "Chỉ so sánh trò chơi với nghi lễ theo khía cạnh tham gia, không đồng nhất ý nghĩa tôn giáo và giải trí.",
+   "dong_trong_tam": 19,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "chu-nghia-hu-vo.md": {
    "bien_dong_git": [
@@ -17549,7 +17685,11 @@
     22,
     32,
     36
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt tác động của niềm tin lên phối hợp xã hội trong nghiên cứu Nunn và Sánchez de la Sierra với tính đúng của niềm tin.",
+   "dong_trong_tam": 110,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "chu-nghia-tam-linh.md": {
    "bien_dong_git": [
@@ -18010,7 +18150,11 @@
     20,
     86,
     88
-   ]
+   ],
+   "chi_dan_bien_tap": "Ghi rõ lịch sử Parapsychology Foundation là nguồn tự thuật của tổ chức, không dùng làm xác nhận hiện tượng ngoại cảm.",
+   "dong_trong_tam": 110,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "chua-troi-hoan-hao.md": {
    "bien_dong_git": [
@@ -18185,7 +18329,11 @@
     128,
     122,
     120
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ tình huống khóa cửa để tách trách nhiệm gây hại khỏi trách nhiệm ngăn hại trong tranh luận về sự hoàn hảo.",
+   "dong_trong_tam": 26,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "chua-troi-kinh-thanh.md": {
    "bien_dong_git": [
@@ -18436,7 +18584,11 @@
     91,
     207,
     23
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ chỉ dẫn Tổng luận thần học, phần thứ nhất, vấn đề thứ nhất, mục 10. Phân biệt nghĩa văn tự và lối đọc biểu tượng.",
+   "dong_trong_tam": 115,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "chua-troi-ton-tai.md": {
    "bien_dong_git": [
@@ -18718,7 +18870,11 @@
     166,
     28,
     190
-   ]
+   ],
+   "chi_dan_bien_tap": "Nêu đúng Hildebrand và Metcalf, tách sự đều đặn quan sát được khỏi suy luận về lời giải thích tối hậu.",
+   "dong_trong_tam": 22,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "chua-troi-tra-loi.md": {
    "bien_dong_git": [
@@ -18927,7 +19083,11 @@
     144,
     150,
     172
-   ]
+   ],
+   "chi_dan_bien_tap": "Ghi rõ cuộc đối thoại Kierkegaard và Nietzsche là giả định, giữ mốc 1855 để tránh ngộ nhận họ đã tranh luận trực tiếp.",
+   "dong_trong_tam": 24,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "co-doc-khong-co-don.md": {
    "bien_dong_git": [
@@ -19146,7 +19306,11 @@
     178,
     182,
     20
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ dấu hiệu muốn kết nối nhưng khó mở lời, tách cô độc tự chọn khỏi cô đơn ngoài ý muốn.",
+   "dong_trong_tam": 178,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "coi-trong-sinh-mang.md": {
    "bien_dong_git": [
@@ -19532,7 +19696,11 @@
     230,
     206,
     234
-   ]
+   ],
+   "chi_dan_bien_tap": "Ghi vô thức tập thể là cách lý giải của Jung, không trình bày như cơ chế thực nghiệm đã chứng minh.",
+   "dong_trong_tam": 218,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "cong-san-trung-quoc.md": {
    "bien_dong_git": [
@@ -19952,7 +20120,11 @@
     55,
     95,
     45
-   ]
+   ],
+   "chi_dan_bien_tap": "Tách ví dụ mượn Rawls để bàn công lý khỏi mô tả trực tiếp chính sách hay lịch sử Trung Quốc.",
+   "dong_trong_tam": 41,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "danh-cap-giang-sinh.md": {
    "bien_dong_git": [
@@ -20378,7 +20550,11 @@
     110,
     84,
     64
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ các cách tính ngày lễ ở Đông và Tây như giả thuyết lịch sử, không suy ra chỉ một nguồn gốc.",
+   "dong_trong_tam": 66,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "dau-hieu-vo-than.md": {
    "bien_dong_git": [
@@ -20894,7 +21070,11 @@
     41,
     53,
     49
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ cấu trúc tranh luận của Hendricks và chủ thể phát biểu; không lấy một nghịch lý làm tiêu chí nhận diện người vô thần.",
+   "dong_trong_tam": 35,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "duc-tinh-rieng-tu.md": {
    "bien_dong_git": [
@@ -21133,7 +21313,11 @@
     27,
     107,
     19
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ nghiên cứu của Vitak về những bối cảnh khán giả chồng lấn, giải thích vì sao công khai không đồng nghĩa từ bỏ riêng tư.",
+   "dong_trong_tam": 103,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "giai-ma-nghich-ly.md": {
    "bien_dong_git": [
@@ -21481,7 +21665,11 @@
     50,
     76,
     86
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ thế giới ARN ở mức giả thuyết. Phân biệt mô hình tiền sinh học với lịch sử thực đã quan sát.",
+   "dong_trong_tam": 68,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "hanh-phuc-ton-giao.md": {
    "bien_dong_git": [
@@ -21672,7 +21860,11 @@
     208,
     120,
     108
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ cách Pew năm 2019 chia nhóm theo nhận diện và tham gia tôn giáo, không gán quan hệ nhân quả cho tương quan hạnh phúc.",
+   "dong_trong_tam": 106,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "haskalah-ke-mon.md": {
    "bien_dong_git": [
@@ -21913,7 +22105,11 @@
     28,
     30,
     304
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ trường hợp Mendelssohn dịch Torah sang tiếng Đức in bằng chữ Hebrew, tách ngôn ngữ khỏi hệ chữ viết.",
+   "dong_trong_tam": 30,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "hoc-tap-hieu-qua.md": {
    "bien_dong_git": [
@@ -22242,7 +22438,11 @@
     121,
     153,
     155
-   ]
+   ],
+   "chi_dan_bien_tap": "Gắn nghiên cứu tải nhận thức với mức thành thạo và loại nhiệm vụ; tránh biến gợi ý học tập thành quy luật chung.",
+   "dong_trong_tam": 129,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "hoi-giao-suy-tan.md": {
    "bien_dong_git": [
@@ -22455,7 +22655,11 @@
     180,
     218,
     20
-   ]
+   ],
+   "chi_dan_bien_tap": "Đối chiếu 20 luận điểm al Ghazali khảo sát, tránh quy suy tàn khoa học cho một tác giả.",
+   "dong_trong_tam": 158,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "hoi-hoa-thien-mon.md": {
    "bien_dong_git": [
@@ -22856,7 +23060,11 @@
     49,
     97,
     105
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ quan sát bút pháp của tranh Muqi riêng với diễn giải Thiền; tra hiện vật theo hồ sơ triển lãm.",
+   "dong_trong_tam": 45,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "kabbalah-huyen-hoc.md": {
    "bien_dong_git": [
@@ -23145,7 +23353,11 @@
     25,
     35,
     365
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt bối cảnh lưu truyền Zohar và trường phái ở Safed. Không ghép các biểu tượng qua nhiều thời thành một hệ nhất quán.",
+   "dong_trong_tam": 27,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "khac-ky-doc-hai.md": {
    "bien_dong_git": [
@@ -23375,7 +23587,11 @@
     94,
     98,
     216
-   ]
+   ],
+   "chi_dan_bien_tap": "Ghi rõ vai trò người ghi chép lời Epictetus; tách lời dạy lịch sử và lời khuyên chịu đựng trong cách dùng hiện đại.",
+   "dong_trong_tam": 40,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "ky-uc-do-thai.md": {
    "bien_dong_git": [
@@ -23778,7 +23994,11 @@
     83,
     345,
     35
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ Helen Epstein, năm 1979 và khái niệm ký ức hậu thế. Không đánh đồng lời kể gia đình với di truyền ký ức cá nhân.",
+   "dong_trong_tam": 115,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "lap-luan-chua-troi.md": {
    "bien_dong_git": [
@@ -24239,7 +24459,11 @@
     50,
     32,
     52
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ Craig là người bảo vệ hiện đại của lập luận kalam; tách các tiền đề triết học khỏi quan sát vũ trụ học.",
+   "dong_trong_tam": 38,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "phuc-sinh-hebrew.md": {
    "bien_dong_git": [
@@ -24524,7 +24748,11 @@
     436,
     210,
     104
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt ngôn ngữ cầu nguyện và tiếng mẹ đẻ, giữ phần gia đình và vai trò của cộng đồng phục hưng tiếng Hebrew.",
+   "dong_trong_tam": 26,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "ranh-gioi-antisemitism.md": {
    "bien_dong_git": [
@@ -24671,7 +24899,11 @@
     30,
     28,
     218
-   ]
+   ],
+   "chi_dan_bien_tap": "Tách chính phủ Israel, công dân Israel, Zion và người Do Thái; ghi đúng phạm vi bản tuyên bố và từng quyết định của tòa.",
+   "dong_trong_tam": 30,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "than-hoc-holocaust.md": {
    "bien_dong_git": [
@@ -25048,7 +25280,11 @@
     454,
     28,
     306
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ giới hạn một số bản Haggadah, không khái quát nghi thức tưởng niệm cho mọi cộng đồng.",
+   "dong_trong_tam": 318,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "van-hoa-do-thai.md": {
    "bien_dong_git": [
@@ -25346,7 +25582,11 @@
     26,
     268,
     250
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt truyền thống Sephardic với nơi cư trú hiện nay và ngôn ngữ của từng cộng đồng.",
+   "dong_trong_tam": 28,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "bai-hoc-cuoi-nam-2016.md": {
    "bien_dong_git": [
@@ -25496,7 +25736,11 @@
     147,
     157,
     181
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ giọng mình và số giờ theo lời kể cá nhân; đánh dấu đoạn dẫn lặp, không tự đổi trải nghiệm thành kết luận chung.",
+   "dong_trong_tam": 61,
+   "da_doi_chieu": "Chưa có URL chuyên môn trong hồ sơ.",
+   "nguon_truc_tiep": []
   },
   "bai-hoc-cuoi-nam-2020.md": {
    "bien_dong_git": [
@@ -25568,7 +25812,11 @@
    "uu_tien": [
     55,
     81
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ lời chuyển về Đà Nẵng và mạch hồi tưởng năm 2020. Chỉ xử lý phần mở bị lặp khi biên tập lại.",
+   "dong_trong_tam": 55,
+   "da_doi_chieu": "Chưa có URL chuyên môn trong hồ sơ.",
+   "nguon_truc_tiep": []
   },
   "bong-bong-nft.md": {
    "bien_dong_git": [
@@ -25889,7 +26137,11 @@
     52,
     88,
     36
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ phép tính tiền bản quyền là ví dụ giả định. Tách chuẩn thông báo khoản phí khỏi khả năng buộc thanh toán và quyền tác giả.",
+   "dong_trong_tam": 56,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "cam-nang-seo.md": {
    "bien_dong_git": [
@@ -26841,7 +27093,11 @@
     134,
     54,
     22
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt dữ liệu Planner với lượt truy cập thực tế. Đối chiếu riêng Search Console, tiêu đề và đoạn mô tả theo Google.",
+   "dong_trong_tam": 60,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "can-bang-cuoi-tuan.md": {
    "bien_dong_git": [
@@ -27318,7 +27574,11 @@
     48,
     58,
     44
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ các chiều phục hồi của Sonnentag và Fritz; không quy kết mọi người đều phải nghỉ theo cùng một lịch.",
+   "dong_trong_tam": 28,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "chua-hieu-phu-nu.md": {
    "bien_dong_git": [
@@ -27671,7 +27931,11 @@
     63,
     77,
     71
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ ví dụ về thói quen giao tiếp, tránh quy phẩm chất cố định cho giới. Trích dẫn cần đối chiếu tác phẩm gốc.",
+   "dong_trong_tam": 33,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "cuu-tro-bao-lu.md": {
    "bien_dong_git": [
@@ -28253,7 +28517,11 @@
     157,
     39,
     63
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ vai trò cơ quan chuyên môn về nước sạch và khử khuẩn, không coi khuyến nghị chung là liều lượng áp dụng tại chỗ.",
+   "dong_trong_tam": 93,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "danh-tinh-ky-thuat.md": {
    "bien_dong_git": [
@@ -28532,7 +28800,11 @@
     53,
     41,
     67
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ ví dụ thử vòng đời danh tính bằng dữ liệu mẫu, bao gồm khả năng thu hồi và sửa sai.",
+   "dong_trong_tam": 87,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "di-san-trung-hoa.md": {
    "bien_dong_git": [
@@ -28861,7 +29133,11 @@
     29,
     67,
     91
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt năm 1484 khởi dựng bia với niên đại khoa thi được khắc, giữ tên Lê Thánh Tông.",
+   "dong_trong_tam": 57,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "dieu-chinh-phap-luat.md": {
    "bien_dong_git": [
@@ -29215,7 +29491,11 @@
     64,
     80,
     84
-   ]
+   ],
+   "chi_dan_bien_tap": "Đặt phán quyết Brown năm 1954 trong phạm vi trường công tại Mỹ, tách kết luận pháp lý khỏi tiến trình thực thi.",
+   "dong_trong_tam": 66,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "giam-rac-thai-nhua.md": {
    "bien_dong_git": [
@@ -29472,7 +29752,11 @@
     69,
     67,
     101
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ phương pháp khảo sát rác biển năm 2018, phân biệt diện tích phân bố, số mảnh và khối lượng.",
+   "dong_trong_tam": 33,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "hoc-cach-that-bai.md": {
    "bien_dong_git": [
@@ -29788,7 +30072,11 @@
     39,
     41,
     65
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ quy trình ghi dự đoán, kết quả và lý do đổi ý. Phục hồi đầy đủ ví dụ gốc thay vì dùng quy trình thay cả bài.",
+   "dong_trong_tam": 59,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "im-lang-dung-nguoi.md": {
    "bien_dong_git": [
@@ -29935,7 +30223,11 @@
     24,
     190,
     184
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt im lặng để lắng nghe với im lặng để gây áp lực. Giữ giọng tự sự, không gán chẩn đoán.",
+   "dong_trong_tam": 24,
+   "da_doi_chieu": "Chưa có URL chuyên môn trong hồ sơ.",
+   "nguon_truc_tiep": []
   },
   "kim-ham-khoa-hoc.md": {
    "bien_dong_git": [
@@ -30226,7 +30518,11 @@
     48,
     36,
     58
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ bối cảnh đạo đức của tri hành hợp nhất, tránh gán cho Vương Dương Minh luận điểm hiện đại về thực nghiệm.",
+   "dong_trong_tam": 40,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "ky-thi-tuoi-gia.md": {
    "bien_dong_git": [
@@ -31068,7 +31364,11 @@
     47,
     79,
     137
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ ví dụ đánh giá theo năng lực thực tế và đối chiếu định nghĩa WHO. Bảo toàn 104 mục thư mục khi sửa lại.",
+   "dong_trong_tam": 67,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "lich-su-dia-nguc.md": {
    "bien_dong_git": [
@@ -31312,7 +31612,11 @@
     35,
     109,
     33
-   ]
+   ],
+   "chi_dan_bien_tap": "Đặt cách đọc của Bart Ehrman trong bối cảnh từng bản văn, không quy thành quan điểm chung của mọi nhánh Kitô giáo.",
+   "dong_trong_tam": 103,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "luan-hoi-co-that.md": {
    "bien_dong_git": [
@@ -31701,7 +32005,11 @@
     33,
     57,
     77
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ đúng đối tượng giun tròn, ARN nhỏ và hành vi thế hệ sau. Không suy thành bằng chứng luân hồi hoặc di truyền ký ức cá nhân.",
+   "dong_trong_tam": 27,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "mua-xuan-den-muon.md": {
    "bien_dong_git": [
@@ -32018,7 +32326,11 @@
     40,
     102,
     116
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ các cách giải thích tên Imbolc là giả thuyết từ nguyên, không khẳng định nguồn gốc duy nhất.",
+   "dong_trong_tam": 42,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "nghe-thuat-mo-ho.md": {
    "bien_dong_git": [
@@ -32352,7 +32664,11 @@
     53,
     87,
     43
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ ví dụ ranh giới giữa chấp nhận điều chưa biết và trách nhiệm với điều đã hẹn.",
+   "dong_trong_tam": 53,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "nghi-qua-chon-cua.md": {
    "bien_dong_git": [
@@ -32649,7 +32965,11 @@
     81,
     85,
     99
-   ]
+   ],
+   "chi_dan_bien_tap": "Ghi rõ ý của Peter Godfrey Smith trong cuộc trò chuyện, phân biệt ví dụ nhận thức với khẳng định về mọi sinh vật.",
+   "dong_trong_tam": 25,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "nghi-thuc-hang-ngay.md": {
    "bien_dong_git": [
@@ -32879,7 +33199,11 @@
     52,
     148,
     18
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ ví dụ nhịp vỗ tay để giải thích đồng bộ, không coi đồng bộ hành vi là bằng chứng cùng tín ngưỡng.",
+   "dong_trong_tam": 152,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "nguy-khoa-hoc.md": {
    "bien_dong_git": [
@@ -33154,7 +33478,11 @@
     76,
     147,
     18
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ phân biệt dự đoán sai với phương pháp ngụy khoa học. Xem khả năng sửa sai thay vì chỉ xét một kết quả.",
+   "dong_trong_tam": 22,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "nguy-trang-ton-giao.md": {
    "bien_dong_git": [
@@ -33435,7 +33763,11 @@
     33,
     95,
     135
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt các cách quan niệm đấng sáng tạo trước khi quy một lập luận khoa học cho động cơ tôn giáo.",
+   "dong_trong_tam": 35,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "nha-hat-descartes.md": {
    "bien_dong_git": [
@@ -33955,7 +34287,11 @@
     45,
     115,
     35
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ Dennett và năm 1991. Nhà hát Descartes là ẩn dụ bị phê bình, không phải mô hình giải phẫu. Giữ 38 mục thư mục.",
+   "dong_trong_tam": 29,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "niem-tin-bien-minh.md": {
    "bien_dong_git": [
@@ -34204,7 +34540,11 @@
     210,
     108,
     22
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt phim Arrival với truyện của Ted Chiang khi phân tích ví dụ; tách tình tiết chuyển thể.",
+   "dong_trong_tam": 98,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "niem-tin-vo-than.md": {
    "bien_dong_git": [
@@ -34370,7 +34710,11 @@
    "uu_tien": [
     61,
     59
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ ngôi mình và chi tiết ngày rằm, mùng một, không suy niềm tin từ một thói quen sinh hoạt.",
+   "dong_trong_tam": 61,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "noi-so-quyet-dinh.md": {
    "bien_dong_git": [
@@ -34707,7 +35051,11 @@
     60,
     34,
     56
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ điều kiện phần thưởng trong thí nghiệm đổi lựa chọn, ghi rõ nguồn kể lại của Engelstein.",
+   "dong_trong_tam": 66,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "noi-so-tri-tue.md": {
    "bien_dong_git": [
@@ -34981,7 +35329,11 @@
     56,
     90,
     160
-   ]
+   ],
+   "chi_dan_bien_tap": "Dùng Way of the Future như trường hợp riêng, không suy rằng xã hội nói chung đang tôn sùng AI.",
+   "dong_trong_tam": 28,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "phu-dinh-hu-vo.md": {
    "bien_dong_git": [
@@ -35192,7 +35544,11 @@
     140,
     236,
     238
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt nghĩa hiện đại của cynicism với trường phái Khuyển nho và chủ nghĩa hư vô.",
+   "dong_trong_tam": 124,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "sau-luy-tre-lang.md": {
    "bien_dong_git": [
@@ -35454,7 +35810,11 @@
     36,
     62,
     28
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ vai trò giấy phép dấu son và bối cảnh các đoàn buôn, tránh suy từ một tuyến thương mại cho toàn bộ đời sống làng xã.",
+   "dong_trong_tam": 40,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "so-hai-duc-tin.md": {
    "bien_dong_git": [
@@ -35765,7 +36125,11 @@
     71,
     35,
     255
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt tỷ lệ tự nhận tôn giáo ở Mỹ và mức độ thực hành trước khi so hai thời kỳ.",
+   "dong_trong_tam": 27,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "suy-nghi-cua-chua.md": {
    "bien_dong_git": [
@@ -36083,7 +36447,11 @@
     19,
     77,
     81
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ 631 người Mỹ theo Kitô giáo và giới hạn khảo sát hồi tưởng, đối chiếu khoảng theo dõi ở dòng 101.",
+   "dong_trong_tam": 87,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "tam-linh-truc-tuyen.md": {
    "bien_dong_git": [
@@ -36475,7 +36843,11 @@
     88,
     98,
     32
-   ]
+   ],
+   "chi_dan_bien_tap": "Nêu rõ các tình huống sinh hoạt trực tuyến là đề xuất của người viết, không phải kết quả khảo sát.",
+   "dong_trong_tam": 92,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "tam-ly-ngoai-cam.md": {
    "bien_dong_git": [
@@ -36923,7 +37295,11 @@
     58,
     94,
     50
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ mẫu khán giả ở buổi nói chuyện của French, không suy tỷ lệ đó thành tỷ lệ dân số.",
+   "dong_trong_tam": 38,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "tham-vong-dao-duc.md": {
    "bien_dong_git": [
@@ -37202,7 +37578,11 @@
     56,
     78,
     18
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt tự đánh giá tính hữu ích công việc trong nghiên cứu của Dur và van Lent với tác động xã hội đo độc lập.",
+   "dong_trong_tam": 52,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "than-kinh-ton-giao.md": {
    "bien_dong_git": [
@@ -37612,7 +37992,11 @@
     52,
     58,
     32
-   ]
+   ],
+   "chi_dan_bien_tap": "Không dùng trải nghiệm ở một số bệnh nhân động kinh thùy thái dương để chẩn đoán người có niềm tin tôn giáo.",
+   "dong_trong_tam": 66,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "thi-nghiem-tu-tuong.md": {
    "bien_dong_git": [
@@ -37933,7 +38317,11 @@
     81,
     23,
     21
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ 2 cách đọc giả định và hệ quả suy ra, tách thí nghiệm tư tưởng khỏi thí nghiệm thực tế.",
+   "dong_trong_tam": 49,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "thien-kien-sac-dep.md": {
    "bien_dong_git": [
@@ -38255,7 +38643,11 @@
     46,
     48,
     70
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt thiện cảm ban đầu với suy đoán đạo đức từ vẻ ngoài, tránh đảo chiều quan hệ.",
+   "dong_trong_tam": 22,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "thuc-pham-lanh-manh.md": {
    "bien_dong_git": [
@@ -38714,7 +39106,11 @@
     101,
     123,
     59
-   ]
+   ],
+   "chi_dan_bien_tap": "Đối chiếu niên đại cộng đồng và cái chết của Baker; không suy nguyên nhân y khoa từ trình tự sự kiện.",
+   "dong_trong_tam": 117,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "thuc-tai-khach-quan.md": {
    "bien_dong_git": [
@@ -39014,7 +39410,11 @@
     55,
     77,
     79
-   ]
+   ],
+   "chi_dan_bien_tap": "Ghi cách trả lời của Robert Merrihew Adams như một lập trường trong tranh luận, không phải kết luận thực nghiệm.",
+   "dong_trong_tam": 71,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "thuong-yeu-dong-vat.md": {
    "bien_dong_git": [
@@ -39277,7 +39677,11 @@
     45,
     49,
     55
-   ]
+   ],
+   "chi_dan_bien_tap": "Tách thích tiếp xúc với động vật và hành vi nuôi, chăm sóc; tránh lấy một biểu hiện làm thước đo duy nhất.",
+   "dong_trong_tam": 23,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "tien-bo-triet-hoc.md": {
    "bien_dong_git": [
@@ -39604,7 +40008,11 @@
     57,
     61,
     69
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ ví dụ bảng mức độ và nhiệt do ma sát trong diễn giải phương pháp Bacon, không trình bày như thí nghiệm hiện đại của tác giả.",
+   "dong_trong_tam": 45,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "trich-dan-dau-kho.md": {
    "bien_dong_git": [
@@ -40147,7 +40555,11 @@
     42,
     72,
     84
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ danh tính Derek Beres là người tuyển chọn, đủ 10 đoạn cùng tác giả và xuất xứ, tránh gán toàn bộ cho Đức Phật.",
+   "dong_trong_tam": 22,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "triet-gia-dao-duc.md": {
    "bien_dong_git": [
@@ -40488,7 +40900,11 @@
     54,
     72,
     84
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ xuất xứ thiên Vi chính, phân biệt nuôi dưỡng và kính trọng trong lời bàn về đạo hiếu.",
+   "dong_trong_tam": 34,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "triet-hoc-nhat-ban.md": {
    "bien_dong_git": [
@@ -40759,7 +41175,11 @@
     60,
     50,
     54
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt mốc dùng từ tetsugaku năm 1874 với mốc tác phẩm năm 1911, không đồng nhất với khởi đầu tư tưởng Nhật Bản.",
+   "dong_trong_tam": 78,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "triet-hoc-phuong-dong.md": {
    "bien_dong_git": [
@@ -41012,7 +41432,11 @@
     72,
     44,
     54
-   ]
+   ],
+   "chi_dan_bien_tap": "Nêu rõ tiêu chí gọi một văn bản là triết học, tránh đối lập tuyệt đối Đông và Tây.",
+   "dong_trong_tam": 36,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "triet-hoc-tien-bo.md": {
    "bien_dong_git": [
@@ -41282,7 +41706,11 @@
     35,
     75,
     53
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ phân biệt tăng độ tin cậy thực hành và chứng minh quy nạp về logic.",
+   "dong_trong_tam": 37,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "tro-chuyen-cuoi-doi.md": {
    "bien_dong_git": [
@@ -41580,7 +42008,11 @@
    ],
    "uu_tien": [
     29
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ cách xin phép trước cuộc nói chuyện về cuối đời, không biến câu gợi ý thành quyết định điều trị thay người bệnh.",
+   "dong_trong_tam": 29,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "tu-bo-triet-hoc.md": {
    "bien_dong_git": [
@@ -41953,7 +42385,11 @@
     60,
     20,
     26
-   ]
+   ],
+   "chi_dan_bien_tap": "Đối chiếu các khái niệm của Arendt trong The Human Condition, tách thuật ngữ riêng khỏi nghĩa phổ thông.",
+   "dong_trong_tam": 40,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "tuong-lai-ton-giao.md": {
    "bien_dong_git": [
@@ -42206,7 +42642,11 @@
     58,
     28,
     46
-   ]
+   ],
+   "chi_dan_bien_tap": "Gắn tỷ lệ lịch sử với năm và địa bàn trong nguồn Zurlo, tách số quan sát với dự báo và tổng dân số.",
+   "dong_trong_tam": 44,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "van-de-tranh-cai.md": {
    "bien_dong_git": [
@@ -42497,7 +42937,11 @@
     47,
     59,
     69
-   ]
+   ],
+   "chi_dan_bien_tap": "Tách hướng giải quyết khi thiếu dữ liệu khỏi kết luận ai thắng trong tranh cãi.",
+   "dong_trong_tam": 61,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "vo-than-dao-duc.md": {
    "bien_dong_git": [
@@ -42781,7 +43225,11 @@
     32,
     48,
     38
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt tự khai, tiền quyên góp và giúp người lạ. Giữ nghiên cứu tương ứng với từng cách đo.",
+   "dong_trong_tam": 64,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "vo-than-hanh-vi.md": {
    "bien_dong_git": [
@@ -43090,7 +43538,11 @@
     21,
     35,
     49
-   ]
+   ],
+   "chi_dan_bien_tap": "Không suy thay đổi niềm tin sẽ làm thay đổi điểm đo nhận thức từ một tương quan.",
+   "dong_trong_tam": 37,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "xoa-diu-tram-cam.md": {
    "bien_dong_git": [
@@ -43378,7 +43830,11 @@
     82,
     34,
     22
-   ]
+   ],
+   "chi_dan_bien_tap": "Ghi nhận vai trò trung gian của ý nghĩa cuộc sống là giả thuyết giải thích, không biến thành cam kết điều trị trầm cảm.",
+   "dong_trong_tam": 44,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "y-chi-co-dien.md": {
    "bien_dong_git": [
@@ -43657,7 +44113,11 @@
     74,
     40,
     42
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt tính tất định và khả năng dự đoán thực tế khi bàn về ý chí tự do.",
+   "dong_trong_tam": 30,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "y-nghia-vu-tru.md": {
    "bien_dong_git": [
@@ -43944,7 +44404,11 @@
    "uu_tien": [
     62,
     46
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ chuyển tiếp giữa thời gian trải nghiệm và thời gian vũ trụ, tách ẩn dụ khỏi phép đo.",
+   "dong_trong_tam": 62,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "thoi-gian-triet-hoc.md": {
    "bien_dong_git": [
@@ -44215,7 +44679,11 @@
     53,
     61,
     29
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ trục tuyến tính và tính chu kỳ của lịch như 2 cách biểu diễn thời gian.",
+   "dong_trong_tam": 25,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "tinh-yeu-trao-em.md": {
    "bien_dong_git": [
@@ -44516,7 +44984,11 @@
     25,
     71,
     79
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ tên 3 tác giả, năm 1992 và giới hạn thang đo cảm nhận gần gũi, không đánh đồng với độ bền của quan hệ.",
+   "dong_trong_tam": 61,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "toi-uu-aio.md": {
    "bien_dong_git": [
@@ -44851,6 +45323,14 @@
     74,
     84,
     56
+   ],
+   "chi_dan_bien_tap": "Tách báo cáo hiệu suất AI tạo sinh và điều khiển tham gia. Dòng 74 nói rõ llms.txt không phải điều kiện riêng của Google.",
+   "dong_trong_tam": 96,
+   "da_doi_chieu": "Google có 2 tài liệu riêng về báo cáo và quyền hiển thị. Hướng dẫn Search Central không yêu cầu LLMS.txt. Kiểm tra phiên bản chính sách khi xuất bản.",
+   "nguon_truc_tiep": [
+    "https://support.google.com/webmasters/answer/16984139",
+    "https://support.google.com/webmasters/answer/16908024",
+    "https://developers.google.com/search/docs/appearance/ai-features"
    ]
   },
   "toi-uu-seo.md": {
@@ -45293,7 +45773,11 @@
     39,
     53,
     73
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt ý định đọc tập thơ và phân tích một bài riêng. Chỉ kết luận cạnh tranh khi có truy vấn và URL phù hợp.",
+   "dong_trong_tam": 71,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "bac-thang-nang-luong.md": {
    "bien_dong_git": [
@@ -45725,7 +46209,11 @@
     35,
     43,
     113
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ mẫu số photon nền khi mô tả bất đối xứng vật chất, không nhầm với tỷ phần khối lượng vũ trụ.",
+   "dong_trong_tam": 67,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "ban-the-song-song.md": {
    "bien_dong_git": [
@@ -46066,7 +46554,11 @@
     30,
     62,
     36
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt giới hạn quan sát với kích thước toàn thể, không lấy phần ngoài chân trời làm bằng chứng có bản sao.",
+   "dong_trong_tam": 54,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "bat-dinh-luong-tu.md": {
    "bien_dong_git": [
@@ -46396,7 +46888,11 @@
     64,
     34,
     48
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ thứ tự các trục đo spin, điều kiện chọn đầu ra và xác suất 50%. Không gán mọi phép đo cùng xác suất.",
+   "dong_trong_tam": 76,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "be-mat-mat-trang.md": {
    "bien_dong_git": [
@@ -46763,7 +47259,11 @@
     70,
     44,
     92
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ niên đại bazan Hằng Nga 6 ở nơi lấy mẫu khoảng 2,8 tỷ năm, không phải tuổi toàn bộ Mặt Trăng.",
+   "dong_trong_tam": 100,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "cam-nhan-gian-no.md": {
    "bien_dong_git": [
@@ -47192,7 +47692,11 @@
     37,
     41,
     77
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ phạm vi hệ liên kết cục bộ theo Carrera và cộng sự khi giải thích giãn nở, tránh áp định luật vũ trụ ở mọi thang.",
+   "dong_trong_tam": 65,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "cau-hoi-su-song.md": {
    "bien_dong_git": [
@@ -47557,7 +48061,11 @@
     107,
     41,
     117
-   ]
+   ],
+   "chi_dan_bien_tap": "Tách nơi hình thành nguyên liệu hóa học với nơi xuất hiện sự sống, không suy phát hiện chất hữu cơ thành phát hiện sinh vật.",
+   "dong_trong_tam": 37,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "cay-su-song-thien-ha.md": {
    "bien_dong_git": [
@@ -47910,7 +48418,11 @@
     42,
     86,
     48
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ mốc Miller công bố năm 1953, vai trò hướng dẫn của Urey và giới hạn của hỗn hợp khí giả định.",
+   "dong_trong_tam": 34,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "cum-dan-sup-do.md": {
    "bien_dong_git": [
@@ -48221,7 +48733,11 @@
     29,
     39,
     53
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ chú thích màu quy ước ảnh Chandra, tách bản đồ khí nóng khỏi bản đồ khối lượng suy từ thấu kính.",
+   "dong_trong_tam": 41,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "cuoc-song-vu-tru.md": {
    "bien_dong_git": [
@@ -48538,7 +49054,11 @@
     68,
     26,
     52
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ các ví dụ sinh vật trên Trái Đất như cách mở rộng giả định, không dùng làm chứng cứ trực tiếp cho trí tuệ ngoài Trái Đất.",
+   "dong_trong_tam": 82,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "da-vu-tru-ton-tai.md": {
    "bien_dong_git": [
@@ -48884,7 +49404,11 @@
     79,
     77,
     65
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt diễn giải Everett với vũ trụ học đa vũ trụ. Không gộp mức độ kiểm chứng của 2 khái niệm.",
+   "dong_trong_tam": 83,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "danh-sap-lo-den.md": {
    "bien_dong_git": [
@@ -49256,7 +49780,11 @@
     71,
     33,
     73
-   ]
+   ],
+   "chi_dan_bien_tap": "Nêu điều kiện phát sóng hấp dẫn của hệ, không quy mọi gia tốc thành bức xạ theo cùng cơ chế.",
+   "dong_trong_tam": 47,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "dat-do-sao-hoa.md": {
    "bien_dong_git": [
@@ -49520,7 +50048,11 @@
     66,
     50,
     56
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ so sánh quang phổ các mẫu khoáng vật Sao Hỏa thay vì kết luận thành phần từ màu nhìn thấy.",
+   "dong_trong_tam": 78,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "du-hanh-hanh-phuc.md": {
    "bien_dong_git": [
@@ -49862,7 +50394,11 @@
     44,
     48,
     82
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ ví dụ so sánh khoảng cách 15 năm và 150 năm, phân biệt thí nghiệm tưởng tượng với du hành vật lý.",
+   "dong_trong_tam": 92,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "du-hanh-thoi-gian.md": {
    "bien_dong_git": [
@@ -50218,7 +50754,11 @@
     30,
     40,
     70
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ tachyon ở mức giả thuyết, phân biệt với giãn thời gian quan sát được.",
+   "dong_trong_tam": 42,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "dua-rac-vao-mat-troi.md": {
    "bien_dong_git": [
@@ -50513,7 +51053,11 @@
     24,
     46,
     50
-   ]
+   ],
+   "chi_dan_bien_tap": "Đánh dấu giả định lượng rác, quy mô vận chuyển và yêu cầu quỹ đạo khi tính khả năng đưa rác vào Mặt Trời.",
+   "dong_trong_tam": 30,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "electron-su-song.md": {
    "bien_dong_git": [
@@ -50859,7 +51403,11 @@
     23,
     57,
     53
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ năm 2010, hydro muon và bán kính điện tích proton. Tách kết quả phép đo khỏi giả định thay đổi electron.",
+   "dong_trong_tam": 73,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "hanh-tinh-hinh-tron.md": {
    "bien_dong_git": [
@@ -51178,7 +51726,11 @@
     91,
     67,
     61
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ phạm vi định nghĩa IAU dành cho Hệ Mặt Trời, không dùng hình tròn làm điều kiện duy nhất.",
+   "dong_trong_tam": 95,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "hanh-tinh-mo-coi.md": {
    "bien_dong_git": [
@@ -51489,6 +52041,12 @@
     73,
     81,
     87
+   ],
+   "chi_dan_bien_tap": "Phân biệt năm sự kiện 2016 và công bố 2020. 41,5 phút là thời gian Einstein, không phải độ dài toàn tín hiệu.",
+   "dong_trong_tam": 79,
+   "da_doi_chieu": "Tóm tắt bài báo ghi tE xấp xỉ 0,0288 ngày, tương đương 41,5 phút.",
+   "nguon_truc_tiep": [
+    "https://arxiv.org/abs/2009.12377"
    ]
   },
   "hanh-tinh-su-song.md": {
@@ -51803,7 +52361,11 @@
     46,
     18,
     52
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ tập đối tượng khảo sát năm 2020 và các tiêu chí chọn ứng viên, không coi môi trường khả dĩ là sự sống đã phát hiện.",
+   "dong_trong_tam": 28,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "hap-dan-lo-den.md": {
    "bien_dong_git": [
@@ -52119,7 +52681,11 @@
     23,
     65,
     73
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt hướng phân bố năng lượng với khuếch đại nhờ chuyển động quay. Nêu giới hạn mô hình.",
+   "dong_trong_tam": 103,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "hieu-biet-sau-sac.md": {
    "bien_dong_git": [
@@ -52393,7 +52959,11 @@
     59,
     69,
     87
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ tên David Hinton và chương thứ bảy mươi mốt. Không trình bày lựa chọn của bản dịch như nguyên văn duy nhất.",
+   "dong_trong_tam": 45,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "hinh-dang-su-song.md": {
    "bien_dong_git": [
@@ -52736,7 +53306,11 @@
     52,
     28,
     46
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ giả định chịu đựng khí của sinh vật hiếu khí phức tạp trong mô hình năm 2019, không áp cho mọi dạng sống.",
+   "dong_trong_tam": 72,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "hinh-dang-vu-no-lon.md": {
    "bien_dong_git": [
@@ -53081,7 +53655,11 @@
     102,
     58,
     68
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt hình minh họa lạm phát với hình dạng không gian. Biểu đồ không mô tả vụ nổ vào khoảng trống ngoài vũ trụ.",
+   "dong_trong_tam": 46,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "huyen-thoai-ngan-ha.md": {
    "bien_dong_git": [
@@ -53096,11 +53674,11 @@
    "ban_nguon": "Git 5c7a2405605fd2e2ca9ff423ae4d72aeb2a053c0 / tracking 20270101-054715",
    "nguon_ho_so": [
     "https://www.nationalgallery.org.uk/paintings/jacopo-tintoretto-the-origin-of-the-milky-way",
-    "https://en.wikipedia.org/wiki/Milky_Way_(mythology",
+    "https://en.wikipedia.org/wiki/Milky_Way_(mythology)",
     "https://en.wikipedia.org/wiki/The_Cowherd_and_the_Weaver_Girl",
     "https://en.wikipedia.org/wiki/Coricancha",
     "https://arxiv.org/abs/1403.0304",
-    "https://en.wikipedia.org/wiki/Nut_(goddess"
+    "https://en.wikipedia.org/wiki/Nut_(goddess)"
    ],
    "doi_chieu": [
     {
@@ -53471,7 +54049,11 @@
     77,
     95,
     101
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ tên Linnunrata trong tiếng Phần Lan, tách truyền thuyết và bản dịch khỏi giải thích thiên văn.",
+   "dong_trong_tam": 47,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "ket-cau-cheshire.md": {
    "bien_dong_git": [
@@ -53793,7 +54375,11 @@
     50,
     72,
     42
-   ]
+   ],
+   "chi_dan_bien_tap": "Nêu đại lượng thực sự được đo năm 1887 và kết quả âm tính, tránh diễn giải là bác bỏ mọi mô hình có thể có.",
+   "dong_trong_tam": 60,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "ket-cau-thoi-gian.md": {
    "bien_dong_git": [
@@ -54221,7 +54807,11 @@
     49,
     99,
     25
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ loại khoảng không thời gian và điều kiện các hệ quy chiếu cùng nhất trí thứ tự sự kiện.",
+   "dong_trong_tam": 59,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "ket-cuc-vat-ly-hat.md": {
    "bien_dong_git": [
@@ -54626,7 +55216,11 @@
     136,
     102,
     36
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ ví dụ 100 và 400 sự kiện với điều kiện chỉ có sai số đếm, không áp cho sai số hệ thống.",
+   "dong_trong_tam": 78,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "khoi-dau-vu-tru.md": {
    "bien_dong_git": [
@@ -55035,6 +55629,12 @@
     22,
     42,
     40
+   ],
+   "chi_dan_bien_tap": "Ghi giới hạn trên r tại thang 0,05 là 0,036 ở mức tin cậy 95% của BICEP và Keck, không phải phát hiện.",
+   "dong_trong_tam": 106,
+   "da_doi_chieu": "BICEP và Keck ghi r ở thang 0,05 nhỏ hơn 0,036 với độ tin cậy 95%.",
+   "nguon_truc_tiep": [
+    "https://arxiv.org/abs/2110.00483"
    ]
   },
   "khong-gian-sau-tham.md": {
@@ -55399,6 +55999,12 @@
     67,
     99,
     53
+   ],
+   "chi_dan_bien_tap": "Giữ dải bước sóng, cường độ 11,16 và độ bất định 1,65 cùng đơn vị trên steradian. Đối chiếu đúng công bố New Horizons.",
+   "dong_trong_tam": 85,
+   "da_doi_chieu": "Tóm tắt công bố nêu 11,16 ± 1,65 nW/m²/sr tại bước sóng quy chiếu 0,608 micromét của LORRI.",
+   "nguon_truc_tiep": [
+    "https://doi.org/10.3847/1538-4357/ad5ffc"
    ]
   },
   "kiem-tra-nhan-loai.md": {
@@ -55755,7 +56361,11 @@
     78,
     36,
     54
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ ví dụ kiểm tra trên 2 bản in và tiêu chí đánh giá, tách kết quả nhiệm vụ riêng khỏi kết luận chung về trí tuệ.",
+   "dong_trong_tam": 96,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "ky-nguyen-vu-tru.md": {
    "bien_dong_git": [
@@ -56151,7 +56761,11 @@
     53,
     93,
     23
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ 6 bước chuyển như cách tổ chức của bài, không tuyên bố là phân kỳ bắt buộc trong vũ trụ học.",
+   "dong_trong_tam": 25,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "lao-hoa-dau-chan.md": {
    "bien_dong_git": [
@@ -56489,7 +57103,11 @@
     102,
     92,
     96
-   ]
+   ],
+   "chi_dan_bien_tap": "Tách thời gian riêng đo ở 2 độ cao khỏi quá trình lão hóa sinh học của cơ quan.",
+   "dong_trong_tam": 44,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "lien-lac-vu-tru.md": {
    "bien_dong_git": [
@@ -56931,7 +57549,11 @@
     64,
     56,
     96
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt xác suất tương tác, xác suất phát hiện và việc bên phát có tồn tại, giữ điều kiện máy thu.",
+   "dong_trong_tam": 62,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "loai-nguoi-co-don.md": {
    "bien_dong_git": [
@@ -57310,7 +57932,11 @@
     21,
     77,
     53
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ giả định vận tốc bằng một phần 10 tốc độ ánh sáng và các phần thời gian bỏ qua, không biến ví dụ thành dự báo.",
+   "dong_trong_tam": 81,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "luat-hap-dan-co-ban.md": {
    "bien_dong_git": [
@@ -57690,7 +58316,11 @@
     52,
     38,
     80
-   ]
+   ],
+   "chi_dan_bien_tap": "Tách tính lực theo Newton với sự lan truyền biến đổi trường trong thuyết tương đối.",
+   "dong_trong_tam": 56,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "luong-tu-song-song.md": {
    "bien_dong_git": [
@@ -58091,7 +58721,11 @@
     35,
     95,
     101
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ điều kiện đo theo từng cơ sở. Phân biệt chồng chập với hỗn hợp có thống kê giống nhau trên một trục.",
+   "dong_trong_tam": 41,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "mat-troi-giam-luong.md": {
    "bien_dong_git": [
@@ -58468,7 +59102,11 @@
     88,
     22,
     106
-   ]
+   ],
+   "chi_dan_bien_tap": "Giữ phép đổi công suất bức xạ thành khoảng 4,2 triệu tấn mỗi giây, phân biệt với khối lượng mất qua gió Mặt Trời.",
+   "dong_trong_tam": 82,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "mat-xich-lo-den.md": {
    "bien_dong_git": [
@@ -58845,6 +59483,14 @@
     78,
     102,
     96
+   ],
+   "chi_dan_bien_tap": "Ghi 8.200 khối lượng Mặt Trời là cận dưới có điều kiện, đọc cả đính chính. Tách GW190521 ở dòng 46 khỏi Omega Centauri.",
+   "dong_trong_tam": 96,
+   "da_doi_chieu": "Đính chính sửa trình bày phương trình và tọa độ, giữ cận dưới khoảng 8.200 nếu 5 sao đo chắc chắn bị liên kết. GW190521 là tàn dư khác, 142 với sai số +28 và −16.",
+   "nguon_truc_tiep": [
+    "https://www.nature.com/articles/s41586-024-07511-z",
+    "https://www.nature.com/articles/s41586-024-08017-4",
+    "https://arxiv.org/abs/2009.01075"
    ]
   },
   "mon-qua-neutron.md": {
@@ -59213,6 +59859,12 @@
     80,
     88,
     64
+   ],
+   "chi_dan_bien_tap": "Giữ GW170817 ngày 17/8/2017 và khoảng trễ gamma 1,7 giây. Tách quan sát trực tiếp khỏi suy luận nguồn gốc nguyên tố.",
+   "dong_trong_tam": 74,
+   "da_doi_chieu": "Tóm tắt LIGO và Virgo nêu độ trễ 1,7 giây.",
+   "nguon_truc_tiep": [
+    "https://arxiv.org/abs/1710.05832"
    ]
   },
   "mua-dong-toi-nhanh.md": {
@@ -59549,7 +60201,11 @@
     92,
     74,
     96
-   ]
+   ],
+   "chi_dan_bien_tap": "Tách thời điểm lặn, độ dài chạng vạng và giờ địa phương. Giữ giả định khi dùng Hà Nội làm ví dụ.",
+   "dong_trong_tam": 50,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "mui-ten-thoi-gian.md": {
    "bien_dong_git": [
@@ -59931,7 +60587,11 @@
     88,
     42,
     46
-   ]
+   ],
+   "chi_dan_bien_tap": "Gắn chi phí nhiệt với thao tác xóa thông tin không thuận nghịch về logic, không gán chi phí đó cho mọi phép đo.",
+   "dong_trong_tam": 92,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "nang-luong-vat-chat-toi.md": {
    "bien_dong_git": [
@@ -60305,6 +60965,13 @@
     32,
     38,
     40
+   ],
+   "chi_dan_bien_tap": "Tách Planck 2018 ở dòng 72 khỏi DESI 2025. Ưu thế mô hình năng lượng tối biến đổi phụ thuộc mẫu siêu tân tinh.",
+   "dong_trong_tam": 96,
+   "da_doi_chieu": "Planck nêu tổng tỷ phần vật chất 0,315 ± 0,007 trong mô hình cơ sở. DESI khi ghép các mẫu siêu tân tinh cho mức ưu tiên 2,8–4,2 sigma tùy mẫu.",
+   "nguon_truc_tiep": [
+    "https://arxiv.org/abs/1807.06209",
+    "https://arxiv.org/abs/2503.14738"
    ]
   },
   "nghich-ly-lo-den.md": {
@@ -60702,7 +61369,11 @@
     77,
     23,
     37
-   ]
+   ],
+   "chi_dan_bien_tap": "Phân biệt thông tin còn được bảo toàn và khả năng khôi phục nó bằng phép đo khả thi, không tuyên bố nghịch lý đã được giải quyết hoàn toàn.",
+   "dong_trong_tam": 109,
+   "da_doi_chieu": "Chưa xác nhận riêng mệnh đề bằng nguồn trực tiếp.",
+   "nguon_truc_tiep": []
   },
   "nguon-goc-sieu-tan-tinh.md": {
    "bien_dong_git": [
@@ -61105,6 +61776,12 @@
     30,
     42,
     74
+   ],
+   "chi_dan_bien_tap": "Giữ 2 lớp canxi ở SNR 0509-67.5 như bằng chứng về kích nổ kép cho tàn dư này, không suy tỷ lệ toàn bộ loại Ia.",
+   "dong_trong_tam": 96,
+   "da_doi_chieu": "ESO ghi nhận hai lớp canxi trong tàn dư SNR 0509-67.5 bằng MUSE trên VLT.",
+   "nguon_truc_tiep": [
+    "https://www.eso.org/public/news/eso2511/"
    ]
   },
   "chong-lai-cai-chet.md": {
