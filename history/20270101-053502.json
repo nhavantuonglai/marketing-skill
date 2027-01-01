@@ -1,0 +1,1134 @@
+{
+  "session_id": "20270101-053502",
+  "started": "2027-01-01T05:35:02.768156+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "cuoc-song-vu-tru.md": {
+      "before": "5d167eb17d92449c588e30bbceb469d3cd6caf2c00482df68124aba7f8134a29",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: su song ngoai trai dat, tien hoa hoi tu.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Sự sống ngoài Trái Đất có thể giống ta không?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · sự sống ngoài trái đất = Chưa gửi được truy vấn · 20270101-053530.csv · Sự sống ngoài Trái Đất có thể giống ta không?",
+        "Bổ sung tags: su song ngoai trai dat, tien hoa hoi tu."
+      ],
+      "sources": [
+        "https://science.nasa.gov/exoplanets/search-for-life/",
+        "https://science.nasa.gov/mission/europa-clipper/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "9051b4e60f5c18d42822a0d1e5f3899754859270686b3bb3efff5d2d23a00025",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Sự sống ngoài Trái Đất có thể giống ta không?\r\n",
+            "description: Vì sao người ta tìm nước và carbon khi tìm sự sống ngoài Trái Đất? Từ hóa học đến chọn lọc tự nhiên, xem điều gì có thể lặp lại trên một hành tinh khác.\r\n"
+          ]
+        ],
+        [
+          12,
+          0,
+          [
+            "  - su song ngoai trai dat\r\n",
+            "  - tien hoa hoi tu\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Một sinh vật bơi nhanh trong đại dương xa xôi có thể mang dáng thuôn dài quen thuộc của cá. Nhưng liệu nó có xương sống, có mắt, có thở bằng mang? Càng hỏi đến từng chi tiết, ta càng khó đoán chỉ từ việc nó sống dưới nước._\r\n"
+          ]
+        ],
+        [
+          18,
+          19,
+          [
+            "Khi hình dung sự sống ngoài Trái Đất, ta có 2 chỗ dựa rất khác nhau. Những định luật vật lý đã được kiểm tra ở nhiều nơi trong vũ trụ. Còn mọi sinh vật ta từng nghiên cứu, từ vi khuẩn tới cá voi, đều thuộc về lịch sử của một hành tinh.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "## Điều gì có thể giống nhau giữa các hành tinh?\r\n"
+          ]
+        ],
+        [
+          42,
+          13,
+          [
+            "Khi ánh sáng của một ngôi sao đi qua một lớp khí, các nguyên tử trong khí hấp thụ ánh sáng ở những bước sóng đặc trưng. Những nhóm vạch quen thuộc trong phòng thí nghiệm cũng hiện ra trong quang phổ sao. Nhờ vậy, dù chưa tới một ngôi sao, ta vẫn nhận ra ở đó có hydro hay heli.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Từ sự tương đồng ấy, ta có lý do để đem kiến thức hóa học ở đây đi hỏi về những hành tinh khác. Nhưng có cùng bảng tuần hoàn không có nghĩa chúng cùng trải qua một lịch sử.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "### Hai hành tinh cùng nhận một lượng ánh sáng\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Giả sử mỗi mét vuông ở rìa trên khí quyển của 2 hành tinh nhận cùng một lượng năng lượng từ sao chủ. Một hành tinh có mây phản xạ mạnh, hành tinh kia hấp thụ phần lớn ánh sáng. Lượng nhiệt giữ lại trên bề mặt đã có thể khác nhau.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Ngay cả khi nhiệt độ trung bình bằng nhau, một nơi có thể ít thay đổi giữa ngày và đêm, nơi kia ban ngày nóng dữ dội còn ban đêm lạnh đến mức nhiều chất đông lại. Với sinh vật, khoảng thời gian môi trường giữ được điều kiện thích hợp có thể quan trọng hơn con số trung bình.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "### Nhiều cơ hội chưa cho biết xác suất thành công\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Biết có rất nhiều hành tinh giúp ta tìm thêm nơi để quan sát. Muốn tính xác suất gặp sự sống, ta còn phải biết một hành tinh có điều kiện phù hợp thường giữ được điều kiện ấy bao lâu và trong hoàn cảnh đó sự sống hình thành thường xuyên đến mức nào. Cả 2 đều khó suy ra chỉ từ số hành tinh đã phát hiện.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "## Vì sao tìm carbon, nước và nguồn năng lượng?\r\n"
+          ]
+        ],
+        [
+          72,
+          49,
+          [
+            "Ba điều này mô tả một hướng tìm kiếm có thể kiểm tra được. Chúng xuất phát từ trường hợp duy nhất ta biết chắc, nên cũng cho thấy giới hạn của điều ta đang tìm.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "### Carbon cho phép nhiều cách sắp xếp\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Một nguyên tử carbon có thể tạo 4 liên kết cộng hóa trị. Các nguyên tử carbon liên kết với nhau thành chuỗi, nhánh và vòng, lại có thể kết hợp với hydro, oxy, nitơ cùng nhiều nguyên tố khác. Chỉ cần thay vị trí một nhóm nguyên tử, tính chất của cả phân tử có thể đổi.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Với sự sống đã biết, tính đa dạng ấy cho phép cùng một nguyên tố góp mặt trong những phân tử đảm nhiệm các việc rất khác nhau. Ta có thể tìm các hợp chất chứa carbon trong vật chất liên sao. Nhưng sự hiện diện của chúng chưa cho ta bằng chứng về sinh vật.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "### Nước không chỉ là chỗ để bơi\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Trong tế bào, nước là môi trường để nhiều chất hòa tan và tiếp xúc với nhau. Có chất tương tác thuận lợi với nước, có phần của phân tử lại tránh tiếp xúc với nước. Sự khác biệt này góp phần vào cách màng tế bào hình thành và protein cuộn lại.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Khi các nhà thiên văn nói đến vùng có thể ở được quanh một ngôi sao, họ thường xét khả năng có nước lỏng trên bề mặt trong những điều kiện khí quyển nhất định. Một thế giới có đại dương dưới băng có thể nằm ngoài vùng đó. Một hành tinh ở bên trong lại có thể đã mất hầu hết nước.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "### Năng lượng phải ở dạng dùng được\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Một bể nước ấm đều có rất nhiều nhiệt năng, nhưng muốn vận hành một động cơ nhiệt, ta còn cần chênh lệch nhiệt độ. Với sinh vật cũng cần hỏi có nguồn năng lượng nào cho phép chúng duy trì hoạt động giữa những biến đổi của môi trường.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Cây xanh tiếp nhận ánh sáng. Nhiều vi sinh vật dưới sâu lại dựa vào năng lượng từ các phản ứng hóa học. Bởi thế, ở nơi thiếu ánh sáng, câu hỏi tiếp theo là những chất nào có thể gặp nhau và quá trình địa chất nào tiếp tục cung cấp chúng.\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "## Nếu tiến hóa bắt đầu lại, con người có xuất hiện?\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Chọn lọc tự nhiên theo cách Charles Darwin mô tả không cần biết trước đích đến. Một đặc điểm di truyền giúp cá thể để lại nhiều hậu duệ hơn trong môi trường hiện tại có thể trở nên phổ biến. Sang một môi trường khác, chính đặc điểm ấy có thể bất lợi.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "### Dáng cá ở những con vật không phải cá\r\n"
+          ]
+        ],
+        [
+          148,
+          63,
+          [
+            "Cá mập và cá heo có tổ tiên rất xa nhau nhưng đều có đầu thuôn và thân thích hợp với chuyển động trong nước. Sức cản của nước đặt ra những ràng buộc tương tự. Cách chúng thở lại cho biết những câu chuyện khác nhau. Cá heo vẫn phải lên mặt nước để hít không khí.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Nếu tìm thấy sinh vật bơi nhanh trong đại dương của một hành tinh khác, hình dáng giúp giảm sức cản là một dự đoán có lý do. Việc nó phải ngoi lên thở hay không lại tùy cả môi trường và lịch sử tổ tiên. Không thể suy diễn từ nét giống thứ nhất sang nét giống thứ hai.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "### Điều gì xảy ra nếu lịch sử đổi hướng?\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Một vụ va chạm lớn có thể làm biến mất nhiều dòng sinh vật, đồng thời để lại những khoảng sinh thái cho các nhóm khác phát triển. Hai hành tinh ban đầu gần giống nhau cũng có thể rẽ sang những hướng khác nhau chỉ vì thời điểm một biến cố xảy đến.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Ngay ở đây, nhiều loài giải quyết những vấn đề khó mà không cần một bộ não giống người. Bạch tuộc điều khiển các cánh tay linh hoạt. Chim có thể định hướng qua những quãng đường dài. Năng lực tìm đường, thao tác vật thể và học từ đồng loại không nhất thiết cùng phát triển theo một trật tự.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Một dạng trí thông minh có thể rất thích hợp với môi trường của nó mà không dẫn tới luyện kim hay chế tạo máy phát vô tuyến. Một cuộc tìm kiếm chỉ lắng nghe tín hiệu công nghệ vì thế đang tìm một phần rất hẹp trong những khả năng ta vừa hình dung.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "## Có thể nhận ra sự sống từ xa đến đâu?\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Kính thiên văn James Webb có thể đo cách khí quyển một số ngoại hành tinh làm thay đổi ánh sáng sao. Từ đó đến việc xác định một chất khí có do sinh vật tạo ra hay không, còn phải xét thành phần khí quyển, hoạt động của ngôi sao và những quá trình địa chất có thể tạo ra cùng dấu hiệu.\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Ta có thể biết một thế giới có những phân tử nào rất lâu trước khi biết có thứ gì đang bơi ở đó. Còn để đoán hình dáng của nó, có lẽ nên bắt đầu bằng câu hỏi nó phải làm gì để sống.\r\n"
+          ]
+        ],
+        [
+          230,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "– [5 câu hỏi về nguồn gốc sự sống trong vũ trụ](https://nhavan.vn/bai-viet/cau-hoi-su-song)\r\n"
+          ]
+        ],
+        [
+          234,
+          31,
+          [
+            "– [24 hành tinh phù hợp sự sống hơn Trái Đất](https://nhavan.vn/bai-viet/hanh-tinh-su-song)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:38:39.316875+07:00"
+    },
+    "da-vu-tru-ton-tai.md": {
+      "before": "a97f372d2410a89c761cfae65e825941d016cf71e3259359466912b2072d4269",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: da vu tru lam phat, buc xa nen vi song.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao có giả thuyết đa vũ trụ?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · đa vũ trụ có tồn tại không = Chưa gửi được truy vấn · 20270101-053530.csv · Vì sao có giả thuyết đa vũ trụ?",
+        "Bổ sung tags: da vu tru lam phat, buc xa nen vi song."
+      ],
+      "sources": [
+        "https://science.nasa.gov/universe/overview/",
+        "https://plato.stanford.edu/entries/cosmology/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ad08748752df182d7c31ed9530057385bdf436d0b228205790546f0146793bd4",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao có giả thuyết đa vũ trụ?\r\n",
+            "description: Từ bức xạ nền vi sóng tới giả thuyết lạm phát vĩnh cửu, lần theo các bước suy luận dẫn đến đa vũ trụ và nhận ra đâu là giới hạn của những gì ta quan sát được.\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - da vu tru lam phat\r\n",
+            "  - buc xa nen vi song\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Nếu Big Bang xảy ra ở khắp nơi, bên ngoài vùng vũ trụ ta nhìn thấy còn có gì? Có thể vẫn là những thiên hà thuộc cùng một lịch sử vũ trụ. Một số mô hình đi xa hơn, cho phép tồn tại những vùng có cả một lịch sử nóng và đặc riêng._\r\n"
+          ]
+        ],
+        [
+          21,
+          23,
+          [
+            "Giả thuyết đa vũ trụ trong câu chuyện này nảy sinh từ một câu hỏi về lạm phát vũ trụ. Nếu giai đoạn giãn nở cực nhanh đã kết thúc ở vùng sinh ra các thiên hà quanh ta, điều gì bảo đảm nó cũng kết thúc ở mọi nơi khác?\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "## Big Bang giải thích điều gì?\r\n"
+          ]
+        ],
+        [
+          49,
+          3,
+          [
+            "Khi vẽ một vụ nổ, ta thường đặt dấu chấm ở giữa rồi vẽ các mảnh bay ra chung quanh. Hình ấy dễ làm ta hỏi phải hướng kính thiên văn về phía nào để thấy tâm Big Bang.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Trong mô hình vũ trụ đồng nhất ở quy mô lớn, lần ngược sự giãn nở khiến khoảng cách giữa các miền cùng trôi theo nền vũ trụ nhỏ lại. Vùng vật chất sau này tạo nên thiên hà của ta cũng từng nóng và đặc. Không cần chọn một thiên hà làm tâm rồi bảo mọi thiên hà khác văng khỏi đó.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "### Ba dấu vết của một quá khứ nóng\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Thứ nhất, quan sát nhiều thiên hà cho thấy quan hệ giữa khoảng cách và độ dịch đỏ phù hợp với một vũ trụ đang giãn nở. Ánh sáng đi qua một vũ trụ có hệ số tỷ lệ tăng sẽ đến nơi với bước sóng dài hơn.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Thứ hai, từ mọi phía ta nhận được bức xạ vi sóng có phổ rất gần phổ của một vật đen ở nhiệt độ khoảng 2,7 kelvin. Trong mô hình Big Bang nóng, đó là ánh sáng từ thời vũ trụ trở nên trong suốt, bị kéo dài bước sóng trong suốt hành trình tới nay.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "Thứ ba, lượng deuteri và heli nguyên thủy có thể đem đối chiếu với tính toán về các phản ứng hạt nhân trong những phút đầu. Cùng một lịch sử nhiệt phải giải thích được những dấu vết thuộc các thời kỳ rất xa nhau.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "### Những vùng chưa kịp trao đổi tín hiệu\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Bức xạ nền ở 2 phía đối diện trên trời có nhiệt độ rất gần nhau. Nếu chỉ lần ngược giai đoạn giãn nở thông thường do vật chất và bức xạ chi phối, những miền ấy dường như không có đủ thời gian trao đổi tín hiệu để đi tới cùng nhiệt độ.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Ta có thể đặt sự đồng đều ấy vào điều kiện ban đầu. Nhưng còn một cách hỏi khác. Liệu có một giai đoạn trước thời kỳ nóng khiến những vùng hôm nay rất xa nhau từng có chung một quá khứ đủ gần?\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "## Vì sao các nhà vật lý đề xuất lạm phát?\r\n"
+          ]
+        ],
+        [
+          73,
+          43,
+          [
+            "Trong một kịch bản lạm phát, một miền nhỏ có thể giãn ra nhanh đến mức bao trùm toàn bộ vùng về sau ta quan sát được. Những phần xa nhau của vùng ấy vì vậy có thể bắt nguồn từ một miền từng liên hệ nhân quả.\r\n"
+          ]
+        ],
+        [
+          119,
+          1,
+          [
+            "Sự giãn nở ấy còn có thể làm độ cong không gian trở nên khó nhận ra trên phần ta nhìn thấy. Một mảnh rất nhỏ của mặt cầu lớn trông gần phẳng, dù đo trên toàn mặt cầu sẽ cho câu trả lời khác.\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "Những dao động nhỏ ban đầu cũng có thể được kéo ra các thang rất lớn và để lại dấu trong bức xạ nền. Đo phổ của các dao động giúp loại bớt mô hình. Điều ấy khác với việc đã xác định được duy nhất trường nào gây lạm phát hay nó kéo dài bao lâu ở nơi ta không quan sát được.\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "## Khi lạm phát kết thúc ở một vùng\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "Trong một lớp mô hình, người ta dùng một trường vô hướng và mô tả thế năng của nó bằng hình ảnh sườn đồi. Chiều ngang trên đồ thị biểu diễn giá trị của trường. Chiều cao cho biết thế năng tương ứng. Không có quả đồi vật chất nào nằm ngoài vũ trụ.\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "Khi giá trị trường biến đổi chậm ở đoạn đủ thoải, thế năng có thể chi phối và sự giãn nở có gia tốc tiếp diễn. Khi trường đi tới đoạn mà điều kiện ấy không còn thỏa mãn, lạm phát kết thúc tại miền đang xét.\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Trong quá trình thường gọi là tái nung nóng, năng lượng của trường có thể chuyển sang các hạt và bức xạ. Từ đây bắt đầu giai đoạn nóng mà ta dùng để tính sự hình thành hạt nhân nhẹ. Cách gọi Big Bang đôi khi chỉ chính giai đoạn nóng này, đôi khi được dùng rộng hơn cho toàn bộ câu chuyện nguồn gốc vũ trụ.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "## Từ dao động lượng tử đến lạm phát vĩnh cửu\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Nếu trường ở mọi nơi đều thay đổi theo đúng một cách, ta chưa có lý do để nói tới nhiều miền có thời điểm kết thúc khác xa nhau. Câu chuyện thay đổi khi đưa dao động lượng tử của trường vào.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "### Một cuộc đua giữa 2 quá trình\r\n"
+          ]
+        ],
+        [
+          137,
+          37,
+          [
+            "Trên sườn đồi vừa hình dung, xu hướng trung bình của trường là đi xuống. Nhưng khi xét nhiều miền, dao động có thể khiến giá trị trường ở một số nơi còn ở cao lâu hơn. Trong thời gian ấy, thể tích phần không gian còn lạm phát tăng rất nhanh.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Giả sử sau một khoảng thời gian, thể tích ban đầu đã lớn gấp 10 lần. Nếu 2 phần 10 thể tích mới vẫn đang lạm phát, tổng thể tích còn lạm phát đã gấp đôi lúc đầu, dù phần lớn thể tích mới vừa kết thúc giai đoạn ấy. Đây là ví dụ số học, không phải tỷ lệ đo được trong vũ trụ.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Nếu cơ chế tự duy trì như vậy tiếp tục, lạm phát có thể chấm dứt dọc theo rất nhiều hành trình riêng mà vẫn không có thời điểm kết thúc chung. Ý nghĩa của chữ vĩnh cửu ở đây gắn với diễn biến về tương lai của toàn bộ mô hình. Nó không chứng minh quá khứ kéo dài vô tận.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "### Những miền ấy có phải các nhánh của Hugh Everett?\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "Cách diễn giải nhiều thế giới của Everett nói về trạng thái lượng tử và những bản ghi kết quả khác nhau. Các miền trong kịch bản lạm phát đang xét được phân biệt bằng lịch sử giãn nở của những vùng không gian. Dù cả 2 câu chuyện đều dùng cơ học lượng tử, không thể lấy tên gọi chung làm bằng chứng chúng là cùng một mô hình.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Có những kịch bản trong đó tín hiệu từ miền khác không bao giờ đến được chỗ chúng ta. Muốn dùng quan sát để kiểm tra, phải chỉ ra hệ quả nào của cơ chế tạo miền có thể để lại dấu trong phần vũ trụ ta tiếp cận được.\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "## Đa vũ trụ có phải kết luận bắt buộc?\r\n"
+          ]
+        ],
+        [
+          189,
+          43,
+          [
+            "Không. Quan sát ủng hộ một giai đoạn nóng và đặc không tự nó chứng minh lạm phát. Ngay cả khi một mô hình lạm phát phù hợp với phổ dao động ta đo được, muốn kết luận lạm phát vĩnh cửu còn phải biết trường cư xử ra sao ngoài khoảng giá trị mà dữ liệu ràng buộc.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Giả sử 2 đồ thị thế năng trùng nhau ở đoạn sườn đồi ta khảo sát được, nhưng chỉ một đồ thị có vùng đủ thoải ở xa để lạm phát tự duy trì. Chúng có thể cho cùng dự đoán trong phần ta quan sát mà khác nhau về sự tồn tại của những miền khác.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Vì thế, câu hỏi hữu ích đối với từng đề xuất là có quan sát nào cho phép phân biệt 2 đồ thị ấy không. Khi chưa có, đa vũ trụ vẫn là một hệ quả có điều kiện của mô hình.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "– [Có một bản sao của bạn trong đa vũ trụ?](https://nhavan.vn/bai-viet/ban-the-song-song)\r\n"
+          ]
+        ],
+        [
+          243,
+          5,
+          [
+            "– [Vũ trụ nguội dần qua các bậc thang năng lượng](https://nhavan.vn/bai-viet/bac-thang-nang-luong)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:38:39.316875+07:00"
+    },
+    "danh-sap-lo-den.md": {
+      "before": "5fac578ba71c5896a2609271a75c0a3c259468c86ff0cdf707796756c5328f3f",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: hop nhat lo den.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Sóng hấp dẫn có thể tạo ra lỗ đen không?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · sóng hấp dẫn tạo lỗ đen = Chưa gửi được truy vấn · 20270101-053530.csv · Sóng hấp dẫn có thể tạo ra lỗ đen không?",
+        "  W L23: kiểm tra thuật ngữ có thông dụng: LIGO",
+        "  W L57: kiểm tra thuật ngữ có thông dụng: LIGO",
+        "  W L69: kiểm tra thuật ngữ có thông dụng: LIGO",
+        "  W L97: kiểm tra thuật ngữ có thông dụng: LIGO",
+        "Bổ sung tags: hop nhat lo den."
+      ],
+      "sources": [
+        "https://arxiv.org/abs/0805.3880",
+        "https://arxiv.org/abs/1602.03837",
+        "https://www.ligo.caltech.edu/page/what-are-gw",
+        "https://www.nobelprize.org/prizes/physics/1993/summary/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a96370e01122d8a5c01b238f56dee90c688a2bef753e30694cb08733a4ac68d5",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Sóng hấp dẫn có thể tạo ra lỗ đen không?\r\n",
+            "description: Sóng hấp dẫn mang năng lượng đi xa sau một vụ hợp nhất lỗ đen. Nếu sóng truyền theo chiều ngược lại và hội tụ, điều gì có thể xảy ra với không thời gian?\r\n"
+          ]
+        ],
+        [
+          18,
+          0,
+          [
+            "  - hop nhat lo den\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Trong một phần nhỏ của giây, vụ hợp nhất lỗ đen đầu tiên mà LIGO ghi được đã phát đi năng lượng tương đương khoảng 3 lần khối lượng Mặt Trời. Nếu chừng ấy năng lượng có thể đi ra dưới dạng sóng hấp dẫn, liệu sóng đi vào có thể tạo thêm một lỗ đen?_\r\n"
+          ]
+        ],
+        [
+          24,
+          11,
+          [
+            "Thuyết tương đối rộng cho phép điều đó trong những điều kiện hội tụ thích hợp. Nhưng một xung sóng đang lan ra từ vụ hợp nhất và một hệ sóng đang dồn năng lượng vào vùng ngày càng nhỏ là 2 tình huống rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Chính chiều chuyển động của sóng giúp tháo gỡ nghịch lý. Trong vụ hợp nhất, phần năng lượng đi ra làm khối lượng của lỗ đen cuối cùng nhỏ hơn tổng khối lượng 2 lỗ đen ban đầu khi còn xa nhau.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "## Vì sao quỹ đạo của hệ sao đôi co lại?\r\n"
+          ]
+        ],
+        [
+          42,
+          9,
+          [
+            "Trong bài toán Newton lý tưởng chỉ có 2 chất điểm hút nhau, một quỹ đạo tròn có thể được duy trì mãi. Lực hấp dẫn làm đổi hướng vận tốc, không cần có một lực đẩy liên tục theo chiều chuyển động.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "### Một phép so sánh với nguyên tử\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Khi Ernest Rutherford đề xuất mô hình nguyên tử có hạt nhân nhỏ mang điện dương, hình ảnh electron đi quanh hạt nhân như hành tinh quanh Mặt Trời rất dễ hình dung. Nhưng nếu xem electron như một điện tích cổ điển quay tròn, nó có gia tốc và phải phát bức xạ. Mất năng lượng, nó không thể giữ mãi quỹ đạo ấy.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Cơ học lượng tử đã thay đổi cách mô tả nguyên tử. Electron trong trạng thái cơ bản không phải một viên bi nhỏ chạy quanh hạt nhân rồi mất dần năng lượng. Tuy vậy, câu hỏi bức xạ mang năng lượng đi đâu lại xuất hiện thật sự khi ta xét một hệ sao đôi.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "### Điều gì thay đổi khi 2 khối lượng quay quanh nhau?\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Trong thuyết tương đối rộng, một hệ có phân bố khối lượng biến đổi theo cách thích hợp có thể phát sóng hấp dẫn. Với cặp sao quay quanh nhau, hình dạng phân bố khối lượng nhìn theo những phương cố định liên tục đổi. Thành phần quan trọng ở bậc thấp nhất là mômen tứ cực biến thiên.\r\n"
+          ]
+        ],
+        [
+          64,
+          53,
+          [
+            "Không nên suy rộng rằng bất cứ vật có gia tốc nào cũng tự phát ra sóng hấp dẫn theo đúng công thức của điện tích. Một khối cầu co lại mà vẫn đối xứng cầu hoàn hảo là phản ví dụ. Nó không phát sóng hấp dẫn ra ngoài trong quá trình ấy.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "### Mất năng lượng mà lại quay nhanh hơn\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Xét gần đúng quỹ đạo tròn khi 2 thiên thể còn khá xa nhau. Ở quỹ đạo nhỏ hơn, động năng tăng nhưng thế năng hấp dẫn giảm một lượng lớn hơn. Tổng năng lượng quỹ đạo vì vậy thấp hơn.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "Sóng hấp dẫn mang đi cả năng lượng và mômen động lượng. Hai vật tiến lại gần, quay quanh nhau nhanh hơn và tần số sóng tăng. Đến sát lúc hợp nhất, gần đúng Newton không còn đủ để tính chính xác dạng sóng.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "## Từ sao đôi Hulse và Taylor đến tín hiệu LIGO\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Năm 1974, Russell Hulse và Joseph Taylor tìm thấy một sao xung trong hệ sao đôi. Các xung vô tuyến đều đặn cho phép theo dõi chuyển động quỹ đạo qua những thay đổi nhỏ về thời điểm xung tới Trái Đất.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Sau nhiều năm, các nhà thiên văn nhận ra chu kỳ quỹ đạo ngắn dần. Khi tính đến chuyển động của hệ và của chúng ta trong thiên hà, mức suy giảm phù hợp với dự đoán về năng lượng bị sóng hấp dẫn mang đi. Đây là cách cân phần năng lượng mất đi mà chưa cần trực tiếp ghi sóng.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "### Trực tiếp đo sự thay đổi độ dài\r\n"
+          ]
+        ],
+        [
+          134,
+          55,
+          [
+            "Một giao thoa kế laser so sánh quãng đường ánh sáng đi dọc 2 cánh tay vuông góc. Khi sóng đi qua với hướng và phân cực thích hợp, khoảng cách tương đối giữa các gương ở 2 cánh tay thay đổi khác nhau. Sự chênh lệch thể hiện trong tín hiệu giao thoa.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Ngày 14/9/2015, 2 trạm LIGO ghi nhận tín hiệu được đặt tên GW150914. Tần số tăng từ khoảng 35 lên 250 hertz. Dạng sóng phù hợp với một cặp lỗ đen xoắn vào nhau, hợp nhất rồi dao động tắt dần thành một lỗ đen ổn định hơn.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Ước tính ban đầu cho khối lượng 2 lỗ đen lần lượt khoảng 36 và 29 lần khối lượng Mặt Trời. Lỗ đen sau hợp nhất có khối lượng khoảng 62 lần khối lượng Mặt Trời. Các con số đã làm tròn này cho ta hình dung phần chênh lệch cỡ 3 lần khối lượng Mặt Trời.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Phần chênh lệch ấy là tổng năng lượng bức xạ quy đổi theo hệ thức giữa năng lượng và khối lượng. Nó không nằm gọn trong một khối vật chất nặng bằng 3 Mặt Trời bay ngang qua máy đo. Năng lượng đã lan ra trên một mặt sóng rất lớn từ trước khi đến Trái Đất.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "## Khi nào sóng hấp dẫn có thể tạo lỗ đen?\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Muốn xét khả năng sụp đổ, điều cần biết là năng lượng tập trung trong vùng nào, trong bao lâu và đang đi theo hướng nào. Một lượng năng lượng lớn phân tán trên hàng triệu năm ánh sáng không tạo cùng hình học không thời gian với lượng ấy đang hội tụ trong một vùng nhỏ.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "### Hai chùm sáng thử đường đi\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Hãy tưởng tượng một mặt cầu phát các tia sáng vuông góc với mặt cầu, một nhóm hướng ra và một nhóm hướng vào. Trong không gian gần phẳng, diện tích mặt do chùm tia đi ra vạch nên tăng dần. Chùm đi vào thì co lại.\r\n"
+          ]
+        ],
+        [
+          206,
+          71,
+          [
+            "Ở một vùng hấp dẫn đủ mạnh, có thể có một mặt kín mà cả 2 họ tia sáng hướng về tương lai đều hội tụ ngay khi rời mặt. Các nhà vật lý gọi đó là một mặt bị bẫy. Đây là tiêu chí hình học sâu hơn nhiều so với việc cộng năng lượng rồi so với khối lượng một ngôi sao.\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "### Sóng hấp dẫn làm hội tụ chính các tia sáng ra sao?\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "Sóng có thể làm một bó tia sáng bị biến dạng, kéo dài theo một phương và ép theo phương khác. Trong các phương trình mô tả bó tia, biến dạng trượt này góp phần làm giảm độ nở của bó. Tác dụng tích lũy đủ mạnh có thể dẫn đến sự hình thành mặt bị bẫy.\r\n"
+          ]
+        ],
+        [
+          284,
+          1,
+          [
+            "Trong chuyên khảo _The Formation of Black Holes in General Relativity,_ Demetrios Christodoulou chứng minh rằng với những dữ kiện ban đầu thích hợp, sóng hấp dẫn truyền vào có thể tạo mặt bị bẫy ngay trong chân không của thuyết tương đối rộng. Chứng minh không đòi hỏi sẵn một ngôi sao vật chất ở giữa hay một cấu hình đối xứng hoàn hảo.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "Mặt bị bẫy và chân trời sự kiện không phải 2 tên gọi của cùng một mặt. Chân trời sự kiện liên quan đến việc tín hiệu nào còn có thể thoát tới rất xa trong toàn bộ diễn biến tương lai. Mặt bị bẫy cho phép nhận ra một dấu hiệu sụp đổ từ hình học của các tia sáng ngay tại vùng đang xét.\r\n"
+          ]
+        ],
+        [
+          288,
+          1,
+          [
+            "## Có thể nhận ra một vụ sụp đổ như vậy không?\r\n"
+          ]
+        ],
+        [
+          290,
+          1,
+          [
+            "LIGO đã ghi được sóng đi ra từ những hệ có lỗ đen. Điều đó khác với việc quan sát một lỗ đen mới sinh chỉ do các sóng truyền đến hội tụ. Muốn nhận diện kịch bản sau, phải giải thích nguồn của các sóng đi vào và tìm được dấu hiệu phân biệt nó với những quá trình sụp đổ khác.\r\n"
+          ]
+        ],
+        [
+          292,
+          1,
+          [
+            "Vì vậy, câu trả lời về nguyên tắc là có. Còn một sự kiện như thế có xảy ra đủ thường xuyên trong thiên nhiên để chúng ta nhận ra hay không vẫn là câu hỏi riêng.\r\n"
+          ]
+        ],
+        [
+          294,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          296,
+          1,
+          [
+            "– [Điều gì xảy ra khi sóng hấp dẫn gặp lỗ đen?](https://nhavan.vn/bai-viet/hap-dan-lo-den)\r\n"
+          ]
+        ],
+        [
+          298,
+          51,
+          [
+            "– [Nghịch lý thông tin lỗ đen chưa được giải quyết](https://nhavan.vn/bai-viet/nghich-ly-lo-den)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:38:39.316875+07:00"
+    },
+    "dat-do-sao-hoa.md": {
+      "before": "488cb0fb002e2d22dd0a31a04dc2fc9a88d9de5684b91c26af89aedcf1604802",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung. Màu của bụi khác màu của đá thế nào? Phần lớn sắc đỏ quen thuộc đến từ những hạt bụi mịn chứa khoáng vật sắt đã bị oxy hóa Bổ sung tags: bui sao hoa, ferrihydrit.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao đất trên Sao Hỏa có màu đỏ?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · vì sao sao hỏa có màu đỏ = Chưa gửi được truy vấn · 20270101-053530.csv · Vì sao đất trên Sao Hỏa có màu đỏ?",
+        "Bổ sung tags: bui sao hoa, ferrihydrit."
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s41467-025-56970-z",
+        "https://science.nasa.gov/mars/facts/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "937c03f54ec79dfaece6c33ba2d1a8446d1beea2cb55490ec559c7e563bcfe4a",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Bụi mịn giàu sắt khiến Sao Hỏa trông đỏ từ xa. Phổ ánh sáng của bụi gợi ý gì về ferrihydrit, hematit và vai trò của nước trong quá khứ của hành tinh này?\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - bui sao hoa\r\n",
+            "  - ferrihydrit\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Từ Trái Đất, ta có thể nhận ra sắc đỏ của Sao Hỏa ngay cả bằng mắt thường. Nhưng ở nhiều nơi trên hành tinh ấy, bánh xe thám hiểm chỉ cần xới lớp bụi trên mặt là để lộ vật liệu sẫm màu bên dưới._\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "## Màu của bụi khác màu của đá thế nào?\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Phần lớn sắc đỏ quen thuộc đến từ những hạt bụi mịn chứa khoáng vật sắt đã bị oxy hóa. Gió đưa bụi đi xa và phủ nó lên nhiều loại đá khác màu. Còn thứ khoáng vật cụ thể nào làm bụi đỏ lại là đầu mối để lần về lịch sử nước trên Sao Hỏa.\r\n"
+          ]
+        ],
+        [
+          42,
+          5,
+          [
+            "Một lớp bụi có thể che gần hết màu nền mà chẳng chiếm bao nhiêu khối lượng của tảng đá. Từ quỹ đạo, máy ảnh chủ yếu nhận phần ánh sáng bị tán xạ và phản xạ ở phía ngoài. Nó không cho ta một lát cắt xuyên qua lớp vỏ hành tinh.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "### Những vùng tối từng khiến người ta nghĩ đến cây cỏ\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Qua kính thiên văn, người quan sát từ Trái Đất nhận ra những miền sáng tối trên đĩa Sao Hỏa. Có thời, sự thay đổi của các vùng tối theo mùa gợi ý rằng thảm thực vật có thể đang lan ra rồi thu lại.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Ảnh chụp gần cho thấy không cần đến thực vật để giải thích nhiều thay đổi như vậy. Gió cuốn lớp bụi sáng khỏi một bề mặt sẫm làm vùng ấy tối đi. Khi bụi lắng trở lại, cùng bề mặt đó lại sáng hơn.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "### Vì sao có những vệt đen ngoằn ngoèo?\r\n"
+          ]
+        ],
+        [
+          58,
+          29,
+          [
+            "Một xoáy bụi đi qua có thể quét sạch một phần lớp phủ mỏng trên đường đi. Nhìn từ trên cao, thứ còn lại là một vệt sẫm, có khi cắt ngang vệt của một xoáy khác. Vệt đánh dấu nơi bụi đã bị dời đi chứ không nhất thiết là vật màu đen vừa được đổ xuống.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Ở một số vị trí, chỉ cần xáo trộn lớp mặt rất mỏng đã thấy màu khác. Nơi khác lại có những lớp vật liệu do gió bồi tụ dày hơn nhiều. Không thể gán cùng một độ dày vài milimét cho lớp bụi trên toàn hành tinh.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "### Bên dưới màu đỏ\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Đá núi lửa bazan rất phổ biến trên Sao Hỏa. Nhiều bề mặt bazan ít bụi có màu xám sẫm. Ở những nơi khác, các lớp trầm tích, khoáng vật sét và muối tạo nên nhiều sắc độ khác nhau. Bản thân sắt cũng có trong các khoáng vật tối màu.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Vậy câu trả lời Sao Hỏa đỏ vì có sắt vẫn còn thiếu. Phải biết sắt liên kết với những nguyên tố nào, trạng thái oxy hóa ra sao và các hạt mang sắt lớn đến mức nào. Các yếu tố ấy cùng ảnh hưởng đến phần ánh sáng quay về máy quan sát.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "## Hematit hay ferrihydrit tạo nên màu đỏ?\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Hematit là oxit sắt có thể cho bột màu đỏ đặc trưng. Trên Sao Hỏa có hematit. Tuy nhiên, tìm thấy khoáng vật ấy trong một vùng đá không tự chứng minh nó là thành phần chính tạo màu của lớp bụi mịn phân tán khắp hành tinh.\r\n"
+          ]
+        ],
+        [
+          102,
+          43,
+          [
+            "Trong thời gian dài, một cách giải thích được cân nhắc là hematit khan hình thành do phong hóa trong điều kiện khô. Một ứng viên khác là ferrihydrit, khoáng vật chứa sắt có cấu trúc tinh thể kém trật tự, gắn với nước trong quá trình hình thành.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "### Từ màu mắt thấy đến phổ ánh sáng\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Hai mẫu bột có thể cùng đỏ khi nhìn bằng mắt nhưng hấp thụ ánh sáng khác nhau ở một số bước sóng. Đo lượng ánh sáng phản xạ theo bước sóng trong vùng khả kiến và cận hồng ngoại giúp phân biệt những hỗn hợp khó tách bằng một bức ảnh màu.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Trong nghiên cứu công bố năm 2025 trên _Nature Communications,_ nhóm tác giả đối chiếu phổ đo từ quỹ đạo, phổ đo tại bề mặt Sao Hỏa và phổ thu trong phòng thí nghiệm. Hỗn hợp hạt rất mịn gồm ferrihydrit, bazan và muối sulfat phù hợp nhất với các quan sát về bụi trong phân tích của họ.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Nhóm nghiên cứu nhận định ferrihydrit là thành phần mang oxit sắt chiếm ưu thế trong bụi được khảo sát. Điều này không loại trừ hematit ở những địa điểm khác. Câu hỏi về thành phần lớp bụi và câu hỏi về một vỉa đá cụ thể cần những mẫu đối chứng khác nhau.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "### Gió làm được việc gì?\r\n"
+          ]
+        ],
+        [
+          158,
+          31,
+          [
+            "Khi những hạt cát va vào nhau và vào đá, chúng có thể làm bong những hạt nhỏ hơn. Bụi mịn dễ bị cuốn lên, ở lại trong khí quyển rồi lắng xuống cách xa nơi nó hình thành. Quá trình nghiền và vận chuyển ấy giúp giải thích vì sao nhiều vùng địa chất khác nhau lại có chung một màu phủ.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Trong một trận bão bụi lớn, ánh sáng từ mặt đất còn phải đi qua lớp không khí chứa nhiều hạt lơ lửng. Đường nét những vùng tối có thể mờ đi ngay cả trước khi bụi kịp phủ kín mặt đá. Khi so ảnh chụp ở 2 thời điểm, cần xét cả độ trong của khí quyển và góc chiếu sáng.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "## Màu đỏ kể được gì về nước trên Sao Hỏa?\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Nếu phần lớn khoáng vật sắt làm nên sắc đỏ của bụi là ferrihydrit, quá trình tạo màu có thể đã bắt đầu từ một thời kỳ lạnh và ẩm ướt hơn. Nước tham gia tạo khoáng vật từ trước, còn gió có thể tiếp tục phát tán những hạt ấy rất lâu sau khi bề mặt trở nên khô hạn.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Sắc đỏ không cho ta ngày một dòng sông cạn nước, cũng không cho biết bên dưới mỗi vệt bánh xe có loại đá nào. Nhưng khi đặt cạnh phổ ánh sáng, nó gợi ra một điều thú vị. Thứ bụi khô đang bay hôm nay có thể giữ dấu vết của nước từ rất lâu trước đó.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "– [Vì sao 2 mặt của Mặt Trăng khác nhau?](https://nhavan.vn/bai-viet/be-mat-mat-trang)\r\n"
+          ]
+        ],
+        [
+          204,
+          15,
+          [
+            "– [24 hành tinh phù hợp sự sống hơn Trái Đất](https://nhavan.vn/bai-viet/hanh-tinh-su-song)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:38:39.316875+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G25 – Biên tập bài 9 đến 12 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T05:38:39.316875+07:00"
+}

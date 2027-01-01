@@ -1,0 +1,1266 @@
+{
+  "session_id": "20270101-055216",
+  "started": "2027-01-01T05:52:16.429048+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "ket-cau-cheshire.md": {
+      "before": "c399ba6e98d77460e0eecdaf131c7de6d9bcb5e5fd278b832c820dad2bc0ef39",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: song dien tu.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao không gian giống mèo Cheshire?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · ánh sáng truyền trong chân không = 10 – 100 · 20270101-055254.csv · Vì sao không gian giống mèo Cheshire?",
+        "Bổ sung tags: song dien tu."
+      ],
+      "sources": [
+        "https://www.gutenberg.org/files/11/11-h/11-h.htm",
+        "https://science.nasa.gov/ems/02_anatomy/",
+        "https://www.gutenberg.org/files/5001/5001-h/5001-h.htm",
+        "https://www.ligo.caltech.edu/page/what-are-gw",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "4187b802ac760011a7c549bd16aa32f25c493ce0b6c2968c2921d24eedb3abd5",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Âm thanh cần vật chất, còn ánh sáng truyền trong chân không nhờ đâu? Từ nụ cười của mèo Cheshire đến thí nghiệm tìm ê te và câu hỏi về bản chất của sóng.\r\n"
+          ]
+        ],
+        [
+          22,
+          0,
+          [
+            "  - song dien tu\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "_Trong truyện của Lewis Carroll, mèo Cheshire có thể biến mất dần cho tới khi chỉ còn nụ cười. Với Alice, mèo không cười thì đã gặp nhiều, còn nụ cười không có mèo mới thật lạ._\r\n"
+          ]
+        ],
+        [
+          27,
+          21,
+          [
+            "Một đợt sóng đi qua mặt hồ còn để ta thấy nước đang nhấp nhô. Vậy khi ánh sáng đi qua khoảng chân không giữa Mặt Trời và Trái Đất, cái gì đang dao động? Phải chăng đây cũng là một nụ cười còn lại sau khi con mèo đã biến mất?\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "## Sóng có luôn cần một môi trường vật chất?\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Đặt một chiếc phao trên mặt nước rồi cho một đợt sóng nhỏ đi qua. Phao nhô lên, hạ xuống và có thể xê dịch đôi chút. Nó không nhất thiết chạy theo đỉnh sóng tới tận bờ. Điều truyền đi khác với chuyển động của từng phần tử nước.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Với âm thanh, chỗ không khí bị nén và chỗ không khí thưa lần lượt truyền tới tai. Nếu lấy dần khí ra khỏi bình có chuông đang rung, âm truyền qua khí yếu dần. Những gì còn nghe được có thể đến qua giá đỡ và thành bình.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "### Ánh sáng giống sóng nước ở điểm nào?\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Khi ánh sáng đi qua 2 khe hẹp trong điều kiện thích hợp, phía sau xuất hiện những vạch sáng tối xen nhau. Có chỗ mở cả 2 khe lại tối hơn khi chỉ mở một khe. Hai đóng góp đến đó lệch pha và triệt tiêu nhau.\r\n"
+          ]
+        ],
+        [
+          61,
+          41,
+          [
+            "Thí nghiệm gắn với tên Thomas Young khiến cách nhìn ánh sáng như sóng trở nên thuyết phục. Nhưng nó chỉ ra ánh sáng có thể giao thoa, chưa chỉ ra một thứ vật chất nào đang làm công việc của nước trong hồ.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "### Một đốm sáng giữa bóng tối\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Khi xét lý thuyết nhiễu xạ của Augustin Fresnel, Siméon Poisson chỉ ra một hệ quả có vẻ khó tin. Đặt một đĩa tròn chắn chùm sáng thích hợp, ngay chính giữa bóng của đĩa lại có thể xuất hiện một điểm sáng.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Ở điểm nằm trên trục đối xứng, các đóng góp từ những phần khác nhau quanh mép đĩa đi những quãng đường bằng nhau. Chúng đến cùng pha. Đốm sáng thường được gọi theo tên Poisson hoặc François Arago, người đã kiểm tra dự đoán ấy.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "### Nếu Trái Đất đi qua một biển ê te\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Với những người đã quen sóng là chuyển động của một môi trường, giả thuyết có một chất mang sóng ánh sáng là một bước đi dễ hiểu. Nếu ê te đứng yên và Trái Đất chuyển động qua đó, liệu có thể nhận ra một thứ gió ê te trong phòng thí nghiệm?\r\n"
+          ]
+        ],
+        [
+          115,
+          35,
+          [
+            "Albert Michelson và Edward Morley dùng một giao thoa kế chia chùm sáng theo 2 hướng vuông góc, cho chúng phản xạ rồi gặp lại. Với mô hình ê te đứng yên đơn giản, xoay thiết bị có thể làm thay đổi chênh lệch thời gian đi về giữa 2 đường và dịch chuyển hệ vân.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Kết quả năm 1887 không cho thấy độ dịch như dự kiến. Cần nói đúng phần thí nghiệm đã đo. Đó là phép so sánh đường đi khứ hồi theo 2 phương. Nó đặt một giới hạn nghiêm ngặt cho mô hình đang xét, chứ không một mình suy ra mọi định đề của thuyết tương đối.\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "Vấn đề còn lại rất cụ thể. Nếu không còn cần dòng ê te làm mốc đứng yên, làm sao mô tả cùng một chùm sáng từ những hệ đang chuyển động đối với nhau?\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "## Điều gì dao động trong chân không?\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Trong lý thuyết điện từ của James Clerk Maxwell, điện trường và từ trường có thể biến thiên và lan truyền qua vùng không có điện tích hay dòng điện tại chỗ. Với một sóng phẳng trong chân không, điện trường và từ trường vuông góc với nhau và cùng vuông góc với hướng truyền.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Đặt một điện tích thử vào vùng có sóng, ta có thể khảo sát tác dụng của trường lên nó. Điện tích thử giúp nhận ra sóng. Nó không cần có mặt dọc đường từ ngôi sao đến người quan sát để chuyển tiếp tín hiệu.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "### Một tốc độ, nhiều cách đo thời gian\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Trong thuyết tương đối hẹp, người quan sát quán tính dùng thước và đồng hồ của mình đều đo được cùng tốc độ ánh sáng trong chân không. Điều phải xét lại là cách những người chuyển động tương đối với nhau so độ dài, khoảng thời gian và sự đồng thời của 2 biến cố ở xa nhau.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Nói không cần ê te không có nghĩa không có gì để mô tả. Tại mỗi nơi, mỗi lúc, ta vẫn có thể hỏi về điện trường, từ trường và năng lượng sóng mang qua một diện tích.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "### Với sóng hấp dẫn thì sao?\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Hãy thay điện tích thử bằng những vật nhỏ đang rơi tự do. Khi sóng hấp dẫn đi qua, khoảng cách tương đối giữa các vật có thể thay đổi. Một vòng hạt tròn có thể lần lượt dãn theo phương này và co theo phương vuông góc.\r\n"
+          ]
+        ],
+        [
+          173,
+          71,
+          [
+            "Ở đây, sự biến thiên liên quan đến chính hình học không thời gian. Ta không cần hình dung một tấm cao su thật căng giữa các vì sao. Tấm cao su trong hình minh họa có mép, có bề dày và nằm trong một căn phòng. Mô hình không thời gian không đòi hỏi những thứ đó.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "### Chân không trong lý thuyết trường\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Trong vật lý lượng tử, chân không thường được nói đến như trạng thái năng lượng thấp nhất của hệ trường đang xét. Vắng hạt theo cách mô tả ấy không có nghĩa xóa luôn các trường và quy luật tương tác của chúng.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Mô tả ánh sáng bằng photon không làm các vân giao thoa biến mất. Khi cho từng photon qua một bố trí giao thoa, mỗi lần ghi nhận có thể chỉ cho một điểm. Sau nhiều lần, phân bố các điểm mới làm lộ hệ vân.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Phép so sánh với sóng nước đã giúp người ta đặt ra những thí nghiệm rất hay. Nó chỉ dẫn ta đi quá xa khi buộc mọi thứ có giao thoa đều phải có một mặt hồ bên dưới.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "## Còn lại gì sau khi con mèo biến mất?\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Nụ cười của mèo Cheshire lạ vì ta đã quen phải có một khuôn mặt mới có nụ cười. Với ánh sáng, thứ biến mất khỏi lời giải là môi trường cơ học ta từng nghĩ bắt buộc phải có. Điện trường và từ trường vẫn ở đó, đủ để một máy dò đặt cách nguồn hàng triệu năm ánh sáng ghi được tín hiệu.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "– [Vì sao vũ trụ cần đến các trường lượng tử?](https://nhavan.vn/bai-viet/truong-luong-tu)\r\n"
+          ]
+        ],
+        [
+          263,
+          19,
+          [
+            "– [Điều gì xảy ra khi sóng hấp dẫn gặp lỗ đen?](https://nhavan.vn/bai-viet/hap-dan-lo-den)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:56:18.163471+07:00"
+    },
+    "ket-cau-thoi-gian.md": {
+      "before": "2446de574f6c21e3ce9742a83a4986644acd3e87d268ee998bfc546aed73514b",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: khong thoi gian minkowski, non anh sang.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Chiều thời gian khác chiều không gian ở đâu?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · chiều thời gian và không gian = 0 – 10 · 20270101-055254.csv · Chiều thời gian khác chiều không gian ở đâu?",
+        "Bổ sung tags: khong thoi gian minkowski, non anh sang."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/spacetime-iframes/",
+        "https://www.gutenberg.org/files/5001/5001-h/5001-h.htm",
+        "https://plato.stanford.edu/entries/time-travel-phys/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "9dc90c5e046c9af7d5390be17ae672362425a85ba345289ac5fc3906f0219006",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Chiều thời gian khác chiều không gian ở đâu?\r\n",
+            "description: Vì sao thời gian đổi được ra đơn vị độ dài mà vẫn khác 3 chiều không gian? Dùng đồng hồ ánh sáng và hình học Minkowski để tìm hiểu khoảng không thời gian.\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - khong thoi gian minkowski\r\n",
+            "  - non anh sang\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Một tia sáng đi gần 300.000 kilômét trong 1 giây. Nếu dùng quãng đường ấy để ghi thời gian trên cùng bản vẽ với chiều dài và chiều rộng, ta có thể quay trục thời gian sang bên như quay một tấm bản đồ không?_\r\n"
+          ]
+        ],
+        [
+          23,
+          23,
+          [
+            "Có thể dùng cùng đơn vị đo mà vẫn không thể đổi vai tùy ý. Trong hình học không thời gian của Hermann Minkowski, phần thời gian và phần không gian đi vào phép tính khoảng giữa 2 sự kiện với dấu trái nhau. Chỉ một dấu trừ ấy đã phân biệt những sự kiện có thể ảnh hưởng tới nhau với những sự kiện ở quá xa để kịp nhận tin.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "## Điều gì còn nguyên khi ta đổi trục tọa độ?\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Trên một mặt phẳng, đi 3 mét về phía đông rồi 4 mét về phía bắc, ta đến chỗ cách điểm đầu 5 mét theo đường thẳng. Bình phương khoảng cách bằng 3 bình phương cộng 4 bình phương.\r\n"
+          ]
+        ],
+        [
+          53,
+          17,
+          [
+            "Xoay tấm bản đồ để một trục nằm dọc đường nối 2 điểm. Bây giờ độ dời theo trục ấy là 5 mét, theo trục kia là 0. Các thành phần đổi nhưng tổng bình phương vẫn là 25 mét vuông.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "### Từ một địa chỉ tới một sự kiện\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Ghi tên một ga tàu chưa xác định được một lần tàu đến. Cần ghi thêm ngày giờ. Để mô tả một sự kiện, ta có thể dùng 3 tọa độ không gian và 1 tọa độ thời gian.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "Nếu tàu đang chạy đều, một người ngồi trên tàu và người đứng ở sân ga sẽ gán những tọa độ khác nhau cho cùng một cặp sự kiện. Chẳng hạn, 2 lần đèn nháy cách nhau 1 giây trên bàn ăn của toa tàu xảy ra cùng một chỗ đối với hành khách. Với người dưới ga, chiếc bàn đã đi được một đoạn.\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Họ có thể thống nhất với nhau về một đại lượng nào, như 2 người cầm bản đồ cùng thống nhất về đoạn đường 5 mét?\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "## Dấu trừ làm thay đổi hình học ra sao?\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Để dễ tính, dùng giây cho thời gian và giây ánh sáng cho độ dài. Một giây ánh sáng là quãng đường ánh sáng đi trong chân không trong 1 giây. Như vậy, thời gian 5 giây ứng với độ dài 5 giây ánh sáng.\r\n"
+          ]
+        ],
+        [
+          85,
+          53,
+          [
+            "Theo một quy ước dấu thường dùng, bình phương khoảng không thời gian bằng bình phương quãng đường ánh sáng có thể đi trong khoảng thời gian ấy trừ bình phương khoảng cách không gian giữa 2 sự kiện.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "### Khi một chiếc đồng hồ có thể đi qua cả 2 nơi\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Giả sử 2 lần phát tín hiệu cách nhau 5 giây và 2 địa điểm cách nhau 3 giây ánh sáng trong hệ quy chiếu đang dùng. Ta lấy 25 trừ 9, được 16. Một đồng hồ đi đều từ sự kiện đầu tới sự kiện sau đo được 4 giây.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "Vận tốc của đồng hồ bằng 3 phần 5 tốc độ ánh sáng. Trong hệ đi cùng đồng hồ, cả 2 sự kiện diễn ra ngay cạnh nó. Khoảng cách không gian lúc này là 0, thời gian là 4 giây. Lấy 16 trừ 0 vẫn được 16.\r\n"
+          ]
+        ],
+        [
+          147,
+          35,
+          [
+            "Đây là một khoảng kiểu thời gian. Mọi người quan sát quán tính đều đồng ý sự kiện nào xảy ra trước, dù không nhất thiết đồng ý 2 sự kiện cách nhau bao nhiêu giây theo đồng hồ của từng hệ.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "### Khi ánh sáng cũng chỉ vừa kịp tới\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Giữ 5 giây nhưng đưa địa điểm thứ hai ra xa 5 giây ánh sáng. Lần này 25 trừ 25 bằng 0. Một tín hiệu sáng phát đúng lúc xảy ra sự kiện đầu có thể tới đúng lúc xảy ra sự kiện sau.\r\n"
+          ]
+        ],
+        [
+          189,
+          25,
+          [
+            "Khoảng không thời gian bằng 0 không có nghĩa 2 sự kiện trùng nhau. Trong hình học Euclid, tổng các bình phương chỉ bằng 0 khi từng số hạng bằng 0. Hiệu các bình phương thì có thể triệt tiêu ngay cả khi cả 2 đều rất lớn.\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "### Khi thứ tự trước sau còn tùy người quan sát\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "Đổi lại thành 3 giây và 5 giây ánh sáng. Hiệu là âm 16. Không một tín hiệu nào truyền với tốc độ bằng hoặc thấp hơn tốc độ ánh sáng kịp nối 2 sự kiện. Có hệ quy chiếu thấy chúng đồng thời và có những hệ sắp thứ tự chúng ngược nhau.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Việc đảo thứ tự ở đây không biến kết quả thành nguyên nhân của chính nó. Ta đang xét đúng những cặp sự kiện không thể gửi tin cho nhau trong thời gian cho phép.\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "## Đo thời gian bằng một tia sáng\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Hình dung 2 tấm gương song song, một ở dưới và một ở trên. Một xung sáng chạy từ gương dưới lên gương trên rồi trở về. Mỗi chuyến khứ hồi đánh dấu một nhịp đồng hồ.\r\n"
+          ]
+        ],
+        [
+          227,
+          21,
+          [
+            "Với người ngồi cạnh đồng hồ, tia sáng đi theo phương thẳng đứng. Với người đứng ở ga nhìn đoàn tàu chạy ngang, gương trên đã đi thêm một đoạn trong lúc tia sáng tiến lên. Tia sáng phải đi theo đường chéo mới gặp gương.\r\n"
+          ]
+        ],
+        [
+          251,
+          7,
+          [
+            "Đường chéo dài hơn cạnh đứng. Cả 2 người vẫn đo cùng tốc độ ánh sáng trong chân không. Người dưới ga vì thế tính được một nhịp của đồng hồ đang chạy qua trước mặt mất nhiều thời gian hơn một nhịp của đồng hồ cùng loại đặt yên ở ga.\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "### Định lý Pythagoras vẫn có chỗ dùng\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "Ngay trên hình nửa nhịp đồng hồ, bình phương đoạn đường chéo bằng bình phương khoảng cách giữa 2 gương cộng bình phương quãng đường tàu đã tiến. Chuyển số hạng chỉ quãng đường tàu sang vế bên kia, dấu trừ quen thuộc xuất hiện.\r\n"
+          ]
+        ],
+        [
+          265,
+          21,
+          [
+            "Phép tính bằng tam giác thực hiện trong không gian của người đứng ở ga. Còn mối liên hệ giữa thời gian của người ấy và thời gian trên đồng hồ tàu là kết quả của việc cả 2 cùng đo một tốc độ ánh sáng.\r\n"
+          ]
+        ],
+        [
+          289,
+          1,
+          [
+            "### Một hình học cho nhiều người quan sát\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "Năm 1908, Hermann Minkowski trình bày cách nhìn không gian và thời gian trong một cấu trúc hình học chung. Đổi hệ quy chiếu quán tính làm các thành phần không gian và thời gian thay đổi cùng nhau, theo phép biến đổi Lorentz.\r\n"
+          ]
+        ],
+        [
+          293,
+          21,
+          [
+            "Trên sơ đồ chỉ có một chiều không gian và một trục thời gian quy đổi ra độ dài, các tia sáng vạch 2 đường chéo qua sự kiện ta chọn. Thêm các chiều không gian sẽ cho hình ảnh nón ánh sáng.\r\n"
+          ]
+        ],
+        [
+          317,
+          1,
+          [
+            "Phần bên trong nón tương lai gồm những nơi và lúc một tín hiệu chậm hơn ánh sáng có thể tới. Bề mặt nón dành cho ánh sáng trong chân không. Phần ngoài nón gồm những sự kiện quá xa để nhận tin từ đỉnh nón vào lúc ấy.\r\n"
+          ]
+        ],
+        [
+          319,
+          1,
+          [
+            "## Vì sao không thể đi về hôm qua như đi về nhà?\r\n"
+          ]
+        ],
+        [
+          321,
+          1,
+          [
+            "Quay người trên sân ga, ta có thể đổi chiều bước chân mà đường đi vẫn nằm trong nón tương lai của mình. Đi ngược chiều thời gian là một yêu cầu khác hẳn. Phép đổi hệ quy chiếu giữa những người quan sát chuyển động thông thường không xoay một hành trình hướng về tương lai thành hành trình trở về quá khứ.\r\n"
+          ]
+        ],
+        [
+          323,
+          1,
+          [
+            "Còn vì sao ta nhớ hôm qua mà không nhớ ngày mai là câu hỏi về mũi tên thời gian. Dấu trừ trong hình học không thời gian tự nó chưa trả lời câu hỏi ấy.\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          327,
+          1,
+          [
+            "– [Liệu có thể du hành ngược thời gian?](https://nhavan.vn/bai-viet/du-hanh-thoi-gian)\r\n"
+          ]
+        ],
+        [
+          329,
+          17,
+          [
+            "– [Mâu thuẫn lạ lùng của mũi tên thời gian](https://nhavan.vn/bai-viet/mui-ten-thoi-gian)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:56:18.163471+07:00"
+    },
+    "ket-cuc-vat-ly-hat.md": {
+      "before": "f7dbb8268cec52365536f26a79f89c6d5dbe209274bd8d2fc948faab2002c2d4",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: may va cham hat.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vật lý hạt sẽ đi đâu sau máy gia tốc LHC?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · máy gia tốc sau lhc = 0 – 10 · 20270101-055254.csv · Vật lý hạt sẽ đi đâu sau máy gia tốc LHC?",
+        "  W L66: kiểm tra thuật ngữ có thông dụng: CERN",
+        "  W L66: kiểm tra thuật ngữ có thông dụng: LHC",
+        "  W L74: kiểm tra thuật ngữ có thông dụng: LHC",
+        "  W L98: kiểm tra thuật ngữ có thông dụng: CERN",
+        "  W L106: kiểm tra thuật ngữ có thông dụng: LHC",
+        "  W L136: kiểm tra thuật ngữ có thông dụng: LHC",
+        "Bổ sung tags: may va cham hat."
+      ],
+      "sources": [
+        "https://home.cern/science/accelerators/large-hadron-collider",
+        "https://home.cern/science/accelerators/future-circular-collider",
+        "https://home.cern/science/physics/cosmic-rays-particles-outer-space",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "099a1266ca47984ab44b9745e33f855af8cbd378d4c56fa12b799f90075abd33",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Máy va chạm mới có thể tìm gì sau hạt Higgs? So sánh cách tăng số va chạm, tăng năng lượng và khai thác tia vũ trụ để trả lời những câu hỏi khác nhau.\r\n"
+          ]
+        ],
+        [
+          25,
+          0,
+          [
+            "  - may va cham hat\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "_Giả sử một quá trình chỉ xảy ra một lần trong 1 triệu va chạm. Muốn thấy nó rõ hơn, ta có thể cho nhiều hạt gặp nhau hơn. Nhưng nếu mỗi lần gặp đều thiếu năng lượng để tạo ra hạt đang tìm, thêm bao nhiêu lần thử cũng không giải quyết được._\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Đó là 2 hướng đi khác nhau của vật lý hạt sau khi tìm thấy boson Higgs. Một hướng đo những quá trình rất hiếm hoặc những sai khác rất nhỏ. Hướng kia tìm cách đưa nhiều năng lượng hơn vào từng va chạm. Không có loại máy nào đồng thời tốt nhất cho mọi câu hỏi.\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "## Từ lá vàng đến máy va chạm proton\r\n"
+          ]
+        ],
+        [
+          35,
+          25,
+          [
+            "Khi các hạt alpha được bắn vào một lá vàng mỏng trong những thí nghiệm của Hans Geiger và Ernest Marsden, phần lớn đi gần như thẳng qua. Số rất ít bị lệch một góc lớn lại là phần khiến Ernest Rutherford phải nghĩ lại về cấu trúc nguyên tử.\r\n"
+          ]
+        ],
+        [
+          63,
+          11,
+          [
+            "Nếu điện tích dương trải rộng khắp nguyên tử, rất khó giải thích những cú đổi hướng mạnh ấy. Một hạt nhân nhỏ mang điện dương tập trung cho lời giải khác. Điều người nghiên cứu thấy trên màn là vị trí hạt tới. Hạt nhân là thứ họ suy ra từ cách các vị trí ấy phân bố.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "### Khi nguồn hạt nằm trên trời\r\n"
+          ]
+        ],
+        [
+          79,
+          7,
+          [
+            "Năm 1912, Victor Hess mang dụng cụ đo ion hóa lên khí cầu. Ở độ cao lớn, mức ion hóa tăng lên thay vì tiếp tục giảm như ta có thể chờ đợi nếu nguồn bức xạ chủ yếu ở mặt đất.\r\n"
+          ]
+        ],
+        [
+          89,
+          7,
+          [
+            "Tia vũ trụ đi vào khí quyển tạo nên những trận mưa hạt thứ cấp. Nghiên cứu các vệt hạt ấy đã góp phần vào việc nhận diện positron và muon. Có thời, muốn tìm một hạt mới, người ta mang buồng quan sát lên núi cao.\r\n"
+          ]
+        ],
+        [
+          99,
+          15,
+          [
+            "Nhưng không ai hẹn được đúng giờ một hạt mang năng lượng cần thiết sẽ tới từ hướng thuận tiện. Máy gia tốc cho nhà vật lý quyền chọn chùm hạt và lặp lại phép thử trong điều kiện biết trước.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "### Vì sao cho 2 chùm hạt lao vào nhau?\r\n"
+          ]
+        ],
+        [
+          119,
+          1,
+          [
+            "Nếu bắn một proton vào bia đứng yên, tổng động lượng ban đầu khác 0. Sau va chạm, các sản phẩm vẫn phải mang tổng động lượng đó. Một phần năng lượng vì thế gắn với chuyển động chung của cả hệ.\r\n"
+          ]
+        ],
+        [
+          121,
+          7,
+          [
+            "Cho 2 chùm cùng năng lượng chạy ngược chiều, tổng động lượng trong một va chạm đối đầu có thể gần bằng 0. Nhiều năng lượng hơn sẵn dùng để tạo hạt mới trong hệ khối tâm.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "Tại CERN, Máy va chạm Hadron Lớn, thường gọi là LHC, đạt năng lượng va chạm proton 13,6 teraelectronvolt vào năm 2022. Nhưng proton có cấu trúc bên trong. Trong một sự kiện cụ thể, những quark hay gluon trực tiếp tham gia chỉ mang một phần năng lượng proton.\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "## Chọn một cỗ máy theo câu hỏi vật lý\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Sau phát hiện hạt Higgs năm 2012, một câu hỏi là hạt này tương tác với các hạt khác đúng đến mức nào so với dự đoán của mô hình chuẩn. Muốn tìm một chênh lệch nhỏ, cần đủ nhiều sự kiện và kiểm soát được những sai số có thể giả làm chênh lệch ấy.\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "### Tăng độ sáng của chùm hạt\r\n"
+          ]
+        ],
+        [
+          139,
+          23,
+          [
+            "Độ sáng trong máy va chạm cho biết với một quá trình có tiết diện nhất định, ta có thể kỳ vọng bao nhiêu sự kiện trong một đơn vị thời gian. Nâng cấp độ sáng cao của LHC nhằm thu được nhiều dữ liệu hơn, nhất là với các quá trình hiếm.\r\n"
+          ]
+        ],
+        [
+          165,
+          7,
+          [
+            "Nếu chỉ có dao động thống kê do số đếm, tăng từ 100 lên 400 sự kiện làm độ bất định tương đối điển hình giảm từ khoảng 10% xuống 5%. Nhưng nếu máy dò đo năng lượng lệch có hệ thống, ghi thêm sự kiện không tự sửa được độ lệch.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "### Electron và positron hay proton?\r\n"
+          ]
+        ],
+        [
+          177,
+          15,
+          [
+            "Electron và phản hạt của nó, positron, không có cấu trúc thành phần đã biết như proton. Trạng thái ban đầu của va chạm dễ xác định hơn. Điều này phù hợp với nhiều phép đo chính xác về Higgs và các hạt truyền tương tác yếu.\r\n"
+          ]
+        ],
+        [
+          195,
+          5,
+          [
+            "Đổi lại, hạt nhẹ mất nhiều năng lượng do bức xạ khi bị bẻ hướng ở tốc độ rất cao. Một máy thẳng tránh việc bắt chùm electron chạy hàng nghìn vòng, nhưng cần đạt đủ năng lượng trong một lượt đi qua hệ gia tốc.\r\n"
+          ]
+        ],
+        [
+          203,
+          15,
+          [
+            "Máy tròn có thể dùng lại chùm hạt qua nhiều vòng. Tăng bán kính giúp giảm mức bẻ cong ở cùng năng lượng. Với proton nặng hơn, khả năng tạo từ trường đủ mạnh để giữ hạt trong đường vòng là một giới hạn kỹ thuật quan trọng.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "### Đường hầm kế tiếp đã được quyết định chưa?\r\n"
+          ]
+        ],
+        [
+          223,
+          3,
+          [
+            "Phương án Future Circular Collider mà CERN công bố nghiên cứu có chu vi khoảng 90,7 kilômét. Kịch bản theo giai đoạn dành thời kỳ đầu cho va chạm electron và positron, sau đó có thể dùng đường hầm cho máy va chạm hadron năng lượng cao hơn.\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Đây là phương án đang được xem xét. Lịch dự kiến trên trang dự án đặt quyết định của các nước thành viên vào năm 2028. Một thiết kế khả thi, một quyết định cấp kinh phí và một cỗ máy đang chạy là 3 mốc khác nhau.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "## Vì sao không dùng tia vũ trụ thay máy gia tốc?\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "Có hạt vũ trụ tới khí quyển với năng lượng lớn hơn rất nhiều năng lượng một proton trong LHC. Song hạt nhân khí quyển gần như đứng yên trong hệ quy chiếu của chúng ta. Ta lại gặp bài toán bia cố định.\r\n"
+          ]
+        ],
+        [
+          235,
+          23,
+          [
+            "Một cách so sánh công bằng là quy cả 2 trường hợp về năng lượng khối tâm. Sau đó vẫn còn phải hỏi biết gì về hạt ban đầu, vị trí xảy ra va chạm và những sản phẩm không đến được máy đo.\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "### Dấu vết ở mặt đất\r\n"
+          ]
+        ],
+        [
+          263,
+          3,
+          [
+            "Một dãy máy dò trải trên vùng đất rộng ghi lại thời điểm các hạt thứ cấp đến những trạm khác nhau. Dựa vào đó, ta có thể ước tính hướng của trận mưa hạt.\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "Kính quan sát ánh sáng huỳnh quang do các phân tử khí phát ra còn cho phép theo dõi cách trận mưa phát triển theo độ sâu khí quyển. Từ dấu vết ấy tới năng lượng và loại hạt ban đầu cần một mô hình về những va chạm đã bỏ lỡ.\r\n"
+          ]
+        ],
+        [
+          271,
+          19,
+          [
+            "Ở đây, dữ liệu từ máy gia tốc và dữ liệu từ bầu trời bổ sung cho nhau. Một bên giúp kiểm tra mô hình tạo hạt trong điều kiện đã biết. Bên kia cho thấy điều gì xảy ra ở những năng lượng khó tạo trong phòng thí nghiệm.\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "### Một giới hạn khác là thời gian chờ\r\n"
+          ]
+        ],
+        [
+          295,
+          17,
+          [
+            "Hạt càng giàu năng lượng thường càng hiếm. Muốn thu nhiều sự kiện ở phần cao nhất của phổ, cần theo dõi một diện tích lớn trong thời gian dài. Ta có thể mở rộng đài quan sát nhưng không thể yêu cầu nguồn trên trời tăng cường độ theo lịch làm việc.\r\n"
+          ]
+        ],
+        [
+          315,
+          1,
+          [
+            "Ngoài các máy va chạm, người ta còn tìm dấu hiệu vật lý mới qua phân rã hiếm, tính chất neutrino hoặc những phép đo chính xác mômen từ. Mỗi hướng nhạy với một kiểu sai khác.\r\n"
+          ]
+        ],
+        [
+          317,
+          1,
+          [
+            "## Một phép đo có thể quan trọng hơn một hạt mới\r\n"
+          ]
+        ],
+        [
+          319,
+          1,
+          [
+            "Nếu một quá trình hiếm xảy ra đúng như dự đoán trong một tập dữ liệu lớn, nhiều mô hình từng cho phép nó xảy ra thường xuyên hơn sẽ mất chỗ đứng. Nếu xuất hiện sai khác, việc quan trọng tiếp theo là tìm một phép đo chịu những sai số khác để kiểm tra lại.\r\n"
+          ]
+        ],
+        [
+          321,
+          1,
+          [
+            "Bởi thế, hỏi cỗ máy nào thay LHC cần đi kèm câu hỏi ta muốn phân biệt những lời giải thích nào. Có khi cần một đường hầm dài hơn. Có khi cần hiểu rõ hơn vài sự kiện đã nằm trong dữ liệu.\r\n"
+          ]
+        ],
+        [
+          323,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "– [Vì sao vũ trụ cần đến các trường lượng tử?](https://nhavan.vn/bai-viet/truong-luong-tu)\r\n"
+          ]
+        ],
+        [
+          327,
+          7,
+          [
+            "– [Khối lượng electron ảnh hưởng gì đến sự sống?](https://nhavan.vn/bai-viet/electron-su-song)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:56:18.163471+07:00"
+    },
+    "khoi-dau-vu-tru.md": {
+      "before": "c744b0816e6a5c23bfba962cde4050bef101d6d6b50c54b50123497e292b1917",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: lam phat vu tru, song hap dan nguyen thuy.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Big Bang có phải khởi đầu của vũ trụ?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · big bang có phải khởi đầu vũ trụ = 0 – 10 · 20270101-055254.csv · Big Bang có phải khởi đầu của vũ trụ?",
+        "  W L106: kiểm tra thuật ngữ có thông dụng: BICEP",
+        "Bổ sung tags: lam phat vu tru, song hap dan nguyen thuy."
+      ],
+      "sources": [
+        "https://science.nasa.gov/universe/overview/",
+        "https://arxiv.org/abs/1807.06211",
+        "https://arxiv.org/abs/1502.00612",
+        "https://arxiv.org/abs/2110.00483",
+        "https://arxiv.org/abs/gr-qc/0110012",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "65ba65b726d85f9d14b911fa54a3d7bbdf22fc3b463e7c4fed6281692678682b",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Big Bang có phải khởi đầu của vũ trụ?\r\n",
+            "description: Bức xạ nền cho biết gì về vũ trụ nóng và giai đoạn lạm phát? Phân biệt những điều đã đo, dự đoán của mô hình và câu hỏi thời gian có điểm bắt đầu hay không.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - lam phat vu tru\r\n",
+            "  - song hap dan nguyen thuy\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Ta có thể lần theo lịch sử vũ trụ tới một thời kỳ nóng và đặc. Nhưng biết vũ trụ từng nóng đến mức nào và biết có hay không một khoảnh khắc đầu tiên của thời gian là 2 việc khác nhau._\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Nếu Big Bang chỉ giai đoạn nóng mở đầu lịch sử quen thuộc của hạt và bức xạ, nhiều mô hình đặt trước đó một giai đoạn lạm phát. Nếu Big Bang được dùng để chỉ khởi đầu tuyệt đối của mọi thứ, dữ liệu hiện có chưa cho phép khẳng định như vậy.\r\n"
+          ]
+        ],
+        [
+          24,
+          35,
+          [
+            "Tranh luận dễ đi chệch từ lúc ta dùng chung một cái tên cho cả điều đã quan sát, lịch sử suy ra từ các quan sát ấy và điểm tận cùng của phép tính khi kéo nó về quá khứ.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "## Vũ trụ nóng để lại những dấu vết nào?\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Khi ánh sáng từ những thiên hà xa đến kính thiên văn, các vạch phổ thường đã dịch về bước sóng dài hơn. Quan hệ giữa độ dịch đỏ và khoảng cách là một trong những căn cứ để dựng lại lịch sử giãn nở.\r\n"
+          ]
+        ],
+        [
+          66,
+          23,
+          [
+            "Bản thân sự giãn nở chưa đủ nói vũ trụ từng trải qua một thời kỳ nóng như thế nào. Hai đầu mối khác cho phép kiểm tra nhiệt độ và mật độ của vật chất ở những thời điểm rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "### Ánh sáng và hạt nhân nhẹ\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Bức xạ nền vi sóng có phổ nhiệt gần như hoàn hảo. Nó mang thông tin từ thời kỳ các electron tự do đã thưa đi đủ để ánh sáng truyền qua những khoảng cách rất lớn. Khi ấy vũ trụ đã khoảng 380.000 năm tuổi theo lịch sử giãn nở chuẩn.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Còn lượng deuteri và heli nguyên thủy giúp ta kiểm tra phản ứng giữa các hạt trong những phút đầu. Dùng mật độ vật chất thông thường suy ra từ bức xạ nền để tính lượng deuteri rồi so với quan sát là cách nối 2 giai đoạn ấy.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "### Điều gì xảy ra nếu kéo phương trình xa hơn?\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Các phương trình Friedmann liên hệ tốc độ giãn nở với mật độ năng lượng và độ cong không gian trong mô hình đồng nhất, đẳng hướng. Nếu chỉ xét những thành phần quen thuộc như vật chất và bức xạ rồi lần ngược, ta tới vùng mật độ và nhiệt độ ngày càng lớn.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Đến khi phép ngoại suy cho một kỳ dị, ta đã chạm giới hạn của cách mô tả đang dùng. Kỳ dị không phải một vật nóng vô hạn mà kính thiên văn vừa chụp được. Ta còn phải hỏi trong miền ấy những giả thiết của phép tính có còn áp dụng được không.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "## Lạm phát giải thích được điều gì?\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Các đề xuất về lạm phát do Alan Guth, Andrei Linde và nhiều nhà vật lý khác phát triển không chỉ nhằm đẩy câu hỏi khởi đầu lùi thêm một đoạn. Chúng xuất phát từ những điều khó giải thích trong bức tranh chỉ có giai đoạn nóng.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "### Chân trời và độ phẳng\r\n"
+          ]
+        ],
+        [
+          110,
+          55,
+          [
+            "Tại sao 2 vùng ở gần 2 phía đối diện trên bầu trời lại có nhiệt độ nền gần bằng nhau? Nếu chỉ xét lịch sử giãn nở thông thường của giai đoạn nóng, dường như tín hiệu không có đủ thời gian nối chúng trước lúc bức xạ nền truyền đi.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Trong mô hình lạm phát, một miền từng có liên hệ nhân quả có thể giãn ra thành vùng lớn hơn cả phần vũ trụ nay quan sát được. Cùng quá trình ấy có thể làm đóng góp tương đối của độ cong không gian trở nên rất nhỏ.\r\n"
+          ]
+        ],
+        [
+          170,
+          19,
+          [
+            "Một số mô hình còn pha loãng những tàn dư nặng mà các lý thuyết hạt năng lượng cao dự đoán có thể sinh ra rất sớm. Lời giải này tùy vào việc tàn dư được tạo khi nào và liệu chúng có được tạo lại sau lạm phát hay không.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "### Làm sao trở lại một vũ trụ nóng?\r\n"
+          ]
+        ],
+        [
+          194,
+          3,
+          [
+            "Một mô hình chỉ làm cho không gian giãn nhanh rồi để lại một vùng lạnh và thưa sẽ chưa tái hiện được lịch sử của chúng ta.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Khi lạm phát kết thúc, năng lượng từng chi phối giai đoạn ấy cần chuyển sang các hạt và bức xạ. Quá trình thường được gọi là tái nung nóng. Nhiệt độ đạt tới và thời gian chuyển tiếp khác nhau giữa các mô hình.\r\n"
+          ]
+        ],
+        [
+          202,
+          13,
+          [
+            "Muốn kiểm tra một đề xuất, cần lần theo nó đến tận những giai đoạn đã có dữ liệu. Liệu nó có để lại một môi trường thích hợp cho các phản ứng hạt nhân nhẹ và một phân bố dao động phù hợp với bức xạ nền không?\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "### Dấu vết của những dao động nhỏ\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Nếu mọi nơi hoàn toàn đồng đều, khó có chỗ nào để vật chất tập trung trước rồi lớn dần thành thiên hà. Lạm phát cung cấp một cơ chế đưa các dao động lượng tử ở thang nhỏ ra những khoảng cách rất lớn. Dấu vết thống kê của chúng có thể còn trong bản đồ nhiệt độ và phân cực của bức xạ nền.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "## Đo dự đoán của mô hình trên bầu trời\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Không cần biết vị trí từng thiên hà tương lai để đưa ra một dự đoán có thể kiểm tra. Người ta có thể hỏi biên độ dao động ban đầu phân bố ra sao giữa những thang độ dài khác nhau.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "### Một con số gần 1 nhưng không bằng 1\r\n"
+          ]
+        ],
+        [
+          228,
+          21,
+          [
+            "Chỉ số phổ vô hướng bằng 1 tương ứng với trường hợp phổ nguyên thủy bất biến theo thang theo quy ước thường dùng. Nhiều mô hình lạm phát đơn giản dự đoán một độ lệch nhỏ khỏi giá trị ấy.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "Trong phân tích dữ liệu Planck 2018 về ràng buộc đối với lạm phát, nhóm nghiên cứu báo cáo chỉ số phổ khoảng 0,9649 với độ bất định 0,0042 ở mức tin cậy 68% trong mô hình họ xét. Điều quan trọng là độ lệch so với 1 đủ lớn so với sai số để phân biệt những dự đoán gần nhau.\r\n"
+          ]
+        ],
+        [
+          254,
+          19,
+          [
+            "Đây là thành công của một nhóm dự đoán, chưa phải bằng chứng duy nhất cho một dạng thế năng cụ thể của trường lạm phát.\r\n"
+          ]
+        ],
+        [
+          276,
+          1,
+          [
+            "### Tìm sóng hấp dẫn nguyên thủy giữa bụi Ngân Hà\r\n"
+          ]
+        ],
+        [
+          278,
+          7,
+          [
+            "Một số mô hình còn dự đoán nền sóng hấp dẫn có thể để lại kiểu phân cực gọi là mode B. Nhưng bụi trong chính thiên hà của chúng ta cũng phát bức xạ phân cực. Một hình xoáy trên bản đồ chưa nói ngay được nó đến từ đâu.\r\n"
+          ]
+        ],
+        [
+          288,
+          1,
+          [
+            "Năm 2014, tín hiệu do nhóm BICEP2 công bố gây chú ý vì khả năng liên quan đến lạm phát. Phân tích chung sau đó với Keck Array và Planck cho thấy cần tính đầy đủ đóng góp của bụi. Khi đối chiếu nhiều tần số, chưa có bằng chứng thuyết phục để nhận phần tín hiệu ấy là sóng hấp dẫn nguyên thủy.\r\n"
+          ]
+        ],
+        [
+          290,
+          17,
+          [
+            "Trong công bố năm 2021 dùng dữ liệu BICEP và Keck đến mùa quan sát 2018, nhóm nghiên cứu đặt giới hạn trên 0,036 cho tỷ số tensor trên vô hướng tại thang chuẩn họ chọn, với mức tin cậy 95%. Đây là giới hạn của phân tích ấy, không phải số đo một tín hiệu khác 0.\r\n"
+          ]
+        ],
+        [
+          310,
+          1,
+          [
+            "Một mô hình dự đoán sóng mạnh hơn giới hạn cho phép sẽ gặp khó khăn. Một mô hình dự đoán tín hiệu yếu hơn có thể còn phù hợp. Vì thế, không tìm thấy sóng ở một độ nhạy cụ thể vẫn cho ta thông tin mà không loại bỏ đồng loạt mọi mô hình lạm phát.\r\n"
+          ]
+        ],
+        [
+          312,
+          1,
+          [
+            "## Có thể lần ngược thời gian đến đâu?\r\n"
+          ]
+        ],
+        [
+          314,
+          29,
+          [
+            "Có lạm phát trước giai đoạn nóng cũng chưa trả lời lạm phát bắt đầu bằng cách nào. Định lý của Arvind Borde, Alan Guth và Alexander Vilenkin cho thấy dưới điều kiện giãn nở trung bình dương thích hợp, những đường trắc địa được xét không thể kéo dài tùy ý về quá khứ trong không thời gian đó.\r\n"
+          ]
+        ],
+        [
+          346,
+          1,
+          [
+            "Kết quả về tính không đầy đủ của đường trắc địa không mô tả thứ gì nằm ở biên quá khứ, cũng không chứng minh vũ trụ sinh ra từ hư vô. Nó nói rằng để kể tiếp, phần mô tả lạm phát đang xét chưa đủ.\r\n"
+          ]
+        ],
+        [
+          348,
+          1,
+          [
+            "Ta biết khá nhiều về thời kỳ nóng nhờ những dấu vết còn đo được. Còn câu hỏi thời gian có một ngày đầu tiên hay không vẫn mở, ngay cả nếu một ngày ta đo được rõ ràng tín hiệu của lạm phát.\r\n"
+          ]
+        ],
+        [
+          350,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          352,
+          1,
+          [
+            "– [Vì sao Big Bang thường được vẽ như một ống?](https://nhavan.vn/bai-viet/hinh-dang-vu-no-lon)\r\n"
+          ]
+        ],
+        [
+          354,
+          3,
+          [
+            "– [Vì sao có giả thuyết đa vũ trụ?](https://nhavan.vn/bai-viet/da-vu-tru-ton-tai)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:56:18.163471+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G25 – Biên tập bài 25 đến 28 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T05:56:18.163471+07:00"
+}

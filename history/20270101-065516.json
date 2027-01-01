@@ -1,0 +1,275 @@
+{
+  "session_id": "20270101-065516",
+  "started": "2027-01-01T06:55:16.412540+07:00",
+  "version": "1.3.14",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "bai-hoc-ban-da.md": {
+      "before": "693806c0f96d4ae6dcb914164fd37fee53ed62d5866698899016d30be931d53c",
+      "state": "qa-required",
+      "summary": "Khôi phục đối chiếu công dụng, khả năng, danh tiếng ở dòng 46–136, lời bình và ví dụ về tự ti, đổi việc, người chủ, tình yêu, gia đình, học hỏi và một niệm ở dòng 148–306. Phân biệt bản kể với suy ngẫm và giữ các đoạn hiện hành.",
+      "body_review": {
+        "before": 5039,
+        "after": 8796,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-054442",
+        "sha256": "199f741481b8dc910ed0e374fa51a769f7d2e81d97ee9fa766168d4f9cc37b94",
+        "before": 10923,
+        "after": 8796,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 10923, trước khôi phục 5039, sau 8796"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "00026352051402fc5ad0a192e35c4208c0d3a0c0c0180c9ee8b7f6f352b15909",
+      "delta": [
+        [
+          53,
+          0,
+          [
+            "Tôi còn muốn biết nếu chú tiểu đi chợ muộn hơn một chút, lúc bà đã tìm được một vật vừa miệng vại, liệu bà có dừng chân không. Có lẽ bà vẫn nhận ra hòn đá này nén dưa được đấy. Nhưng để mua thêm một hòn nữa, mang cả 2 về nhà thì bà không có lý do gì.\r\n",
+            "\r\n",
+            "Thế là chẳng cần đem đá đi đâu xa. Cứ ngồi nguyên một chỗ ở chợ, gặp đúng người ấy, trước và sau một vòng bà đi qua các hàng, chú tiểu cũng có thể nhận được 2 câu trả lời. Một lần bà bằng lòng trả 20 đồng. Lần kia, dẫu chú chịu bớt cho một nửa, có khi bà vẫn lắc đầu.\r\n",
+            "\r\n",
+            "Chỗ này rất dễ bị quên khi ta nhận được thư từ chối. Nhà in vừa nhận đủ việc tới cuối năm. Tờ báo vừa có một bài cùng đề tài. Đoàn hát đã tìm được người vào vai ấy từ tuần trước. Đến muộn quả có làm ta lỡ một dịp. Nhưng nếu về nhà cứ ngồi sửa giọng hát cho đến khi được nhận vào vai đã có người đóng, có lẽ ta đã hiểu sai điều người ta vừa nói với mình.\r\n",
+            "\r\n",
+            "Dĩ nhiên, ta cũng chẳng nên tự an ủi rằng hễ ai không nhận mình đều vì họ đã có người. Có điều gì chưa biết, cứ tạm để là chưa biết. Chừng nào chưa hỏi lại bà đi chợ, ta còn chưa biết bà đã mua được vật nén dưa hay vừa trông thấy một vết nứt trên hòn đá mà chính mình bỏ sót.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          72,
+          0,
+          [
+            "\r\n",
+            "### Công người đục đá\r\n",
+            "\r\n",
+            "Có một quãng dài giữa lúc người khách trông thấy dáng một pho tượng trong tảng đá và lúc khách thập phương thực sự đứng trước pho tượng. Người thợ còn phải xem từng thớ đá, chọn mặt nào quay ra trước, chỗ nào nên giữ, chỗ nào có thể bỏ đi. Một nét phác trên giấy có thể tẩy được. Một nhát đục đã ăn sâu thì không dễ lấy lại.\r\n",
+            "\r\n",
+            "Giả sử đục được một nửa, bên trong lộ ra một đường nứt chạy qua đúng chỗ định để bàn tay. Người thợ có thể phải thu nhỏ cả pho tượng, đổi tư thế bàn tay, cũng có thể phải tìm một tảng đá khác. Người trả 2.000 đồng hôm ấy đã nhận lấy cả phần chưa biết nằm dưới mặt đá.\r\n",
+            "\r\n",
+            "Nếu may mắn được nhìn thấy pho tượng hoàn thành, ta sẽ còn phân vân một việc. Trong cái đẹp của pho tượng, bao nhiêu phần đã nằm sẵn trong vườn chùa, bao nhiêu phần đến từ những năm người thợ học cầm đục? Kể chuyện viên đá quý mà quên công người thợ, có khi ta lại làm một việc giống hệt điều mình trách bà ở chợ. Ta chỉ nhìn thấy phần có ích cho câu chuyện của mình.\r\n",
+            "\r\n",
+            "Với một người được mời về làm việc ở nơi mới, chỗ khác còn rõ hơn. Người nhận lời vừa là người được nhìn ra sở trường, vừa là người phải học cách dùng sở trường ấy. Nếu người mời bảo họ trông thấy ở ta một khả năng lớn, ta cũng có thể hỏi trong những tháng đầu ai có thì giờ cùng mình làm thử, việc nào được làm lại và điều gì xảy ra nếu lần thử đầu không thành.\r\n"
+          ]
+        ],
+        [
+          99,
+          0,
+          [
+            "### Nếu đổi thứ tự 3 chuyến đi\r\n",
+            "\r\n",
+            "Thử cho chú đến tiệm đồ cổ vào ngày đầu tiên. Chú chạy về với cái giá 200.000 đồng. Sáng hôm sau, ở bảo tàng chỉ còn 2.000 đồng. Đến ngày thứ ba, sau khi đã nghe cả 2 giá kia, chú có còn vui khi bà đi chợ bằng lòng mua với giá 20 đồng?\r\n",
+            "\r\n",
+            "Ta không thay một lời trả giá nào, chỉ thay thứ tự các buổi sáng. Từ chỗ đọc một câu chuyện vui về ngày một có giá, ta vừa có được câu chuyện buồn về một người tưởng mình ngày một mất giá. Hòn đá vẫn thế. Cả 3 người mua cũng chưa ai đổi ý.\r\n",
+            "\r\n",
+            "Ở tiệm đồ cổ còn có một điều mà nếu được hỏi tôi muốn hỏi người khách. Giả sử hôm sau gặp chú tiểu ôm đúng tảng đá ấy ngồi giữa chợ, ông có nhận ra không? Nếu nhận ra, ông có còn trả chừng ấy tiền không? Ta khó biết trong cái giá hôm qua có bao nhiêu phần dành cho tảng đá, bao nhiêu phần dành cho lòng tin rằng người ta hẳn đã lựa chọn kỹ mới đem một vật vào bày ở nơi này.\r\n",
+            "\r\n",
+            "Điều đó cũng xảy ra với tên người viết in dưới một bài thơ. Có cái tên khiến ta đang vội cũng chịu khó ngồi đọc thêm một lượt. Được người đọc tin đến thế hẳn là quý. Nhưng nếu chỉ sau khi nhìn tên ta mới cho phép mình khen câu thơ mà lần đầu đọc không hiểu, có lẽ nên gấp trang giấy lại sao cho chỉ còn thấy câu thơ, thử đọc thêm một lần.\r\n",
+            "\r\n",
+            "Danh tiếng có thể đem đến cho một bài thơ lần đọc thứ hai. Còn đọc đến lần thứ ba vì cứ nhớ mãi một câu trong ấy, người đọc đã có lý do riêng của họ.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          105,
+          0,
+          [
+            "Trong một bản kể khác, lời thầy được nhắc lại rất gọn.\r\n",
+            "\r\n",
+            "_Con à, giá trị lớn nhất của cuộc đời con giống như hòn đá này._\r\n",
+            "\r\n",
+            "_Nếu con đặt nó ở chợ, con chỉ có giá trị 20 đồng._\r\n",
+            "\r\n",
+            "_Nếu con đặt nó vào bảo tàng, con sẽ có giá trị 2.000 đồng._\r\n",
+            "\r\n",
+            "_Nếu con đặt mình vào một cửa hàng đồ cổ, con trị giá 200.000 đồng._\r\n",
+            "\r\n",
+            "Có lẽ nhờ đặt 3 câu gần giống hệt nhau liền một chỗ mà ta nhớ được ngay cả những con số. Cũng vì thế, đọc thật nhanh, mắt mình dễ đi thẳng từ 20 đến 200.000 mà lướt qua mấy chữ ở đầu mỗi câu. Lúc đầu là con đặt nó, đến cuối lại là con đặt mình.\r\n",
+            "\r\n",
+            "Đặt một vật vào chỗ nào thì người mang vật ấy quyết định. Còn đến lượt phải đặt mình vào đâu, người học trò sẽ phải nói. Cử chỉ giơ 2 ngón tay rất đắc dụng suốt mấy ngày đi chợ bây giờ không còn giúp chú trả lời thầy được nữa.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          110,
+          0,
+          [
+            "\r\n",
+            "Lời dặn ấy còn cho chú một thứ mà nhiều người đem hàng ra chợ không có. Chiều nay chú có thể về chùa tay không, ngày mai vẫn còn cơm ăn, vẫn được thầy cho đi hỏi tiếp. Nếu phải bán được đá mới có tiền mua gạo cho bữa chiều, chú có thể đã nhận 20 đồng ngay từ sáng đầu tiên. Lúc ấy, điều đáng hỏi có lẽ là ai có thể giúp chú đợi thêm một ngày.\r\n"
+          ]
+        ],
+        [
+          121,
+          0,
+          [
+            "### Phần việc chưa có trong bảng lương\r\n",
+            "\r\n",
+            "Nghĩ đến người kỹ sư, tôi muốn thử thêm một trường hợp. Một người đang được 2 nơi mời về làm. Nơi thứ nhất trả công cao hơn vì cần ngay một người đã quen với loại máy họ vừa nhập. Nơi kia trả ít hơn, nhưng dành một phần thời gian cho anh hướng dẫn mấy người thợ trẻ. Anh vốn rất thích công việc chỉ nghề.\r\n",
+            "\r\n",
+            "Nếu chỉ hỏi bên nào đánh giá anh cao hơn, ta dễ nghiêng về nơi trả nhiều tiền hơn. Nhưng có thể nơi ấy chỉ cần đúng 6 tháng, đến lúc dây chuyền chạy ổn định. Cũng có thể nơi hứa cho anh kèm thợ trẻ đã mấy năm chưa tuyển được người học nghề. Những điều chưa biết ấy, cả 2 con số ghi ở cuối thư đều không nói hộ được.\r\n",
+            "\r\n",
+            "Lại còn việc anh muốn học. Anh đã biết cách khởi động một chiếc máy mới, nhưng chưa từng được theo dõi nó suốt từ ngày mở thùng đến lần đại tu đầu tiên. Nếu muốn biết sau vài năm những bộ phận nào sẽ mòn trước, những lỗi nào chỉ xuất hiện khi chạy qua một mùa nóng, anh phải tìm một nơi cho phép mình ở lại với chiếc máy đủ lâu.\r\n",
+            "\r\n",
+            "Bởi vậy, ngoài việc hỏi người ta cần gì ở mình, có lẽ nên hỏi cả người đã từng ngồi vào chỗ ấy bây giờ làm gì. Có người đã chuyển sang phụ trách một xưởng khác. Có người sau mấy năm vẫn phải đi từ công trường này sang công trường kia, vừa lắp xong đã lên đường. Có khi chính công việc mà người trước xin thôi vì đi nhiều quá lại là công việc mình đang mong được thử.\r\n",
+            "\r\n",
+            "Nếu trong nhà đang có người đau cần thay nhau chăm, khoảng cách từ xưởng về nhà cũng có thể đáng kể hơn hẳn phần chênh trong tiền công. Và khi người thân đã khỏe, ta lại có thể nghĩ khác. Một lời mời không chỉ đến với một người có tay nghề chừng ấy năm. Nó đến với người ấy vào một năm cụ thể trong đời.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          130,
+          0,
+          [
+            "\r\n",
+            "_Không sợ người khác coi thường con, chỉ sợ con coi thường chính mình._\r\n",
+            "\r\n",
+            "Người khác coi thường mình, có lúc ta còn nhận ra ngay trong giọng nói của họ. Đến lượt mình coi thường mình thì giọng ấy nghe quen lắm, có khi nghe còn giống một lời khuyên thận trọng. Đừng gửi làm gì cho tốn công người ta đọc. Đừng nhận việc ấy, để người nào giỏi hơn làm. Chỗ đó có bao nhiêu người muốn vào, đến lượt mình sao được.\r\n",
+            "\r\n",
+            "Nói xong những câu ấy, ta khỏi phải chờ một lời từ chối. Nhưng cũng vì thế chẳng có ai kịp đọc để bảo mình sửa chỗ nào, chẳng có người nào kịp hỏi lại là việc ấy thì đã làm bao giờ chưa. Trong câu chuyện viên đá, nếu chú tiểu tự nói hộ bà đi chợ ngay từ lúc còn ở sau vườn, đến cái giá 20 đồng chú cũng chẳng bao giờ được nghe.\r\n",
+            "\r\n",
+            "Có khi điều giúp người vừa nản lòng chẳng phải một lời khẳng định họ đáng giá gấp trăm lần người ta tưởng. Chỉ cần ai đó bảo mang bản thảo lại đây, cho tôi đọc từ đầu đến cuối đã. Khoảng từ lúc đưa những trang giấy ra đến khi người đọc lật trang cuối cùng là quãng mà ta thường tự cắt mất của mình.\r\n"
+          ]
+        ],
+        [
+          147,
+          0,
+          [
+            "Câu chuyện còn có một hình ảnh khắc nghiệt, hòn đá vỡ nằm trong bùn. Gặp một người đang tự ví mình như thế, tôi ngại nhắc ngay đến cửa hàng đồ cổ. Ở tận đâu đó có một người sẵn sàng trả giá cao, điều ấy xa quá. Hôm nay, có thể họ chỉ cần có người cùng ngồi xuống, rửa sạch chỗ đất bám vào để xem viên đá đã vỡ ra sao.\r\n",
+            "\r\n",
+            "Có những lần ta đã làm hỏng việc thật. Bản dịch sai tên một nhân vật từ đầu đến cuối. Người cùng làm phải thức thêm một đêm sửa lại. Nếu lúc ấy ai cũng bảo đừng buồn, chẳng có gì đâu, người thức đêm hẳn phải buồn thêm. Nhận mình đã làm sai chỗ nào, xin lỗi người đã chịu vạ và tìm cách để lần sau phát hiện sớm hơn cũng là một cách thôi coi thường chính mình. Ta còn tin mình có thể làm lại việc ấy cho tử tế.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          159,
+          0,
+          [
+            "Nhìn từ bên ngoài, ta chỉ thấy hôm người ấy nộp đơn xin nghỉ. Còn có một ngày sớm hơn nhiều, ngày họ bắt đầu chép lại những khoản phải trả vào đầu tháng. Tiền nhà, tiền học của con, tiền thuốc, món nợ còn mấy kỳ nữa mới xong. Viết được đến cuối trang, họ mới biết nếu nghỉ hôm nay thì trong bao lâu nữa phải có việc làm.\r\n",
+            "\r\n",
+            "Có khi cũng chính tờ giấy ấy giúp họ nhận ra còn một cách khác. Một người bạn đang cần người phụ việc vào cuối tuần. Việc ít, làm thử được, hết một tháng cả 2 bên đều có thể nói thật với nhau xem có nên làm tiếp không. Trước kia cứ nghĩ phải nghỉ hẳn chỗ cũ mới biết mình có hợp nghề mới hay không, bây giờ đã có dịp cầm thử đồ nghề.\r\n",
+            "\r\n",
+            "Câu chuyện của chú tiểu kéo dài 3 buổi sáng. Một người đi làm có thể mất cả năm để thu xếp cho mình một buổi sáng như thế. Nếu chỉ nhìn vào ngày họ bước ra cửa, ta sẽ tưởng điều họ thiếu suốt năm qua là một phút can đảm.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          164,
+          0,
+          [
+            "\r\n",
+            "### Khi chỗ từng vừa vặn trở nên chật\r\n",
+            "\r\n",
+            "_Con đường con chọn sẽ quyết định cuộc sống của con._\r\n",
+            "\r\n",
+            "Nghe câu này lúc sắp nhận một công việc mới, người ta thường nghĩ đến ngã rẽ trước mặt. Nhưng lúc đã làm ở một nơi 10 năm, ngã rẽ có khi nằm ngay trong căn phòng ngày nào mình cũng mở cửa bước vào.\r\n",
+            "\r\n",
+            "Hồi mới học nghề, được giao đúng một việc để làm đi làm lại là may. Hôm qua còn phải chờ người bên cạnh nhắc, hôm nay tự tay làm trọn được một lượt. Qua tháng sau, đã nhìn ra chỗ người mới đến dễ nhầm. Một ngày kia người phụ trách mang tới một xấp giấy, dặn từ nay hễ có việc này cứ để anh ấy làm cho chắc.\r\n",
+            "\r\n",
+            "Đó là lời khen mình từng mong được nghe. Cũng từ hôm ấy, mỗi khi có việc mới, người khác được cử đi học vì mình còn bận làm việc cũ. Nếu chỉ nhìn vào chỗ ngồi và tiền công, có thể chẳng có gì tệ hơn trước. Phần mất đi là những buổi được ngồi cạnh một người thạo việc hơn mình, thắc mắc đủ điều và nhìn họ làm một việc mình chưa biết.\r\n",
+            "\r\n",
+            "Liệu có thể chỉ lại cho một người khác công việc mình đã thuộc, rồi xin theo nhóm mới một buổi mỗi tuần? Người quản lý có thể rất mừng vì bấy lâu vẫn lo chỉ có một người làm được việc ấy. Cũng có thể lúc đề nghị, ta mới hay nơi này chưa từng có ý định cho mình làm gì khác.\r\n",
+            "\r\n",
+            "Cùng là một buổi thưa chuyện, có khi nhờ đó mình ở lại được thêm nhiều năm, có khi nhờ đó mình thôi chờ đợi. Chọn đường đôi lúc bắt đầu bằng việc hỏi thử một lối đi tưởng như từ lâu đã bị bịt kín.\r\n"
+          ]
+        ],
+        [
+          183,
+          0,
+          [
+            "Lời bình có một câu cũng nhắm về phía người đứng đầu.\r\n",
+            "\r\n",
+            "_Một ông chủ không học hỏi sẽ không bao giờ thành công._\r\n",
+            "\r\n",
+            "Chữ không bao giờ trong câu ấy có lẽ khiến nhiều người muốn cãi. Hẳn ai cũng có thể kể tên một người vẫn ăn nên làm ra dù chẳng chịu nghe ai. Điều tôi muốn giữ lại ở đây là câu hỏi người chủ học được gì khi một người làm công xin nghỉ.\r\n",
+            "\r\n",
+            "Một người đi, ta có thể cho rằng họ không hợp việc. Người thứ hai đi, ta lại mất công chỉ dẫn người mới từ đầu. Đến người thứ ba, nếu mở lại mấy tờ giấy bàn giao, có khi thấy cả 3 cùng ghi một dòng rất nhỏ. Chờ xác nhận bản cuối. Chờ xác nhận bản cuối. Lại chờ xác nhận bản cuối.\r\n",
+            "\r\n",
+            "Đọc đến lần thứ ba, người chủ mới sực nhớ chỉ mình có quyền xác nhận, mà cứ đến cuối tháng mình lại đi vắng. Có những điều thuộc về cách điều hành hiện ra rõ nhất trong một mẩu giấy người sắp đi để lại cho người chưa tới. Học ở đây có thể là ngồi xuống đọc hết mẩu giấy đó trước khi viết thông báo tuyển thêm người.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          186,
+          0,
+          [
+            "\r\n",
+            "### Đem câu chuyện bể bơi về nhà\r\n",
+            "\r\n",
+            "_Một người không hiểu về tình yêu, dù có đổi bao nhiêu người yêu cũng vẫn vậy._\r\n",
+            "\r\n",
+            "Câu này dễ được người vừa bị bỏ lại đem gửi cho người vừa đi. Nhưng nếu chịu thử đọc về phía mình, có lẽ ta sẽ nhớ ra vài chuyện cụ thể hơn là chuyện ai trong 2 người hiểu thế nào là tình yêu.\r\n",
+            "\r\n",
+            "Lúc đang giận, một người muốn ngồi lại nói cho xong, một người muốn ra ngoài đi bộ một vòng. Người ở lại càng gọi, người đi càng vội bước. Đến lúc trở về, người đi tưởng đã cho cả 2 một khoảng yên để nguôi giận, còn người đợi vừa trải qua một buổi tối không biết cuộc nói chuyện có bao giờ được tiếp tục nữa không.\r\n",
+            "\r\n",
+            "Nếu đổi người cùng sống mà hễ có chuyện khó nói mình vẫn bỏ đi không hẹn lúc về, có thể rồi mình sẽ gặp lại ở một căn nhà khác đúng câu hỏi đã nghe trong căn nhà cũ. Trước khi bước ra cửa, mình có thể tập nói cần yên tĩnh một lát và hẹn giờ quay lại. Khó hơn một chút là đến giờ ấy thì quay lại thật, ngay cả khi người kia đã thôi gọi.\r\n",
+            "\r\n",
+            "Người muốn nói cho xong cũng có điều để học. Khi đã nhận lời đợi, mình có thể để cho người kia đi hết một vòng mà không gửi theo cả chục tin nhắn. Khoảng nghỉ chỉ có được nếu cả 2 cùng dành nó cho nhau.\r\n",
+            "\r\n",
+            "Nhưng ví người bạn đời như một cái bể bơi đến đây đã thấy không ổn. Nước trong bể chẳng có điều gì muốn nói lại với người xuống tập. Người cùng sống với ta có thể bảo rằng họ không muốn tiếp tục cuộc trò chuyện ấy, có thể muốn một cách sống khác, có thể đã quyết định ra đi. Học được một điều về mình không cho ta quyền yêu cầu họ ở lại để chứng kiến mình thay đổi.\r\n",
+            "\r\n",
+            "Có khi rất lâu sau khi chia tay, người ta mới làm được điều ngày trước đã hứa. Không còn dịp trở về đúng buổi tối hôm ấy, họ vẫn có thể thôi để một người khác phải ngồi chờ trong nỗi thấp thỏm tương tự. Đó cũng là một phần của việc học, dù nó không đem lại cái kết đoàn tụ mà người kể chuyện có thể mong muốn.\r\n"
+          ]
+        ],
+        [
+          209,
+          0,
+          [
+            "### Học ở lần làm lại\r\n",
+            "\r\n",
+            "_Học hỏi là nền tảng để thay đổi bản thân._\r\n",
+            "\r\n",
+            "Chẳng hạn, sau khi được chỉ cho thấy trong truyện có 2 người cùng được gọi là anh khiến người đọc lẫn lộn, ta thay một chữ anh bằng tên riêng. Người biên tập gật đầu. Bản in ra không còn ai thắc mắc. Việc sửa một câu đến đấy là xong.\r\n",
+            "\r\n",
+            "Lần sau viết một truyện khác, trong phòng có 3 chị em đang nói chuyện, đến giữa trang mình tự dừng lại. Đọc từ đầu, nếu không biết trước ai là người vừa đứng dậy đi ra cửa, liệu có đoán đúng không? Câu hỏi người khác đặt cho mình lần trước giờ mình đã tự hỏi được trước khi đưa bản thảo cho ai đọc.\r\n",
+            "\r\n",
+            "Cũng có khi lần này ta cố tình không nói rõ ai đã ra khỏi phòng. Điều cần giữ là sự ngờ vực của người đang kể. Lúc ấy, biết người đọc sẽ dừng lại ở đâu giúp mình quyết định để nguyên câu văn. Nếu lần nào cũng thay hết đại từ bằng tên riêng vì sợ bị chê như lần trước, ta mới chỉ học được cách tránh một lời chê.\r\n",
+            "\r\n",
+            "Có lẽ vì thế mà chuyện học hỏi không kết thúc ở chỗ biết nghe. Cùng một lời chỉ dẫn, lần đầu ta cần người khác cầm bút đánh dấu hộ, lần sau tự nhìn ra chỗ ấy, đến lần khác nữa có thể nói được vì sao lần này mình chọn làm khác đi.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          219,
+          0,
+          [
+            "_Một niệm lên thiên đàng, một niệm xuống địa ngục. Tốt hay xấu, tất cả ở một niệm ấy._\r\n",
+            "\r\n",
+            "Trong một đoạn khác, lời bình còn nhắc đến sự phàn nàn và oán giận. Thử nhớ lại lúc đọc thư, có khi ta chỉ vướng một chữ. Người viết thư bảo đoạn cuối _lại_ dài. Mình đọc đi đọc lại chữ ấy, nhớ lần trước cũng người này đã chê mình dài, rồi lục tìm những lần khác họ tỏ vẻ không bằng lòng. Vài phút sau, trên bàn không còn một đoạn văn cần sửa mà có cả một người lâu nay vẫn thành kiến với mình.\r\n",
+            "\r\n",
+            "Biết đâu người ấy có thành kiến thật. Nhưng nếu đã để chữ lại che hết những chữ còn lại, ta sẽ không đọc thấy chỗ họ nói rằng truyện đã có thể kết thúc ở cảnh người cha quay về. Ta có thể thử đặt dấu chấm hết ở đó, gấp trang sau lại rồi đọc từ đầu. Việc thử ấy không buộc mình phải thích người đã gửi thư.\r\n",
+            "\r\n",
+            "Ở chiều ngược lại, nếu thư mở đầu bằng một lời khen mình chờ đã lâu, ta cũng dễ đọc lướt qua cả đoạn sau. Vui quá, muốn đem khoe ngay với một người bạn. Đến khi bạn hỏi thế họ có nhận đăng không, ta mới quay về đọc kỹ. Trong một niệm rất vui ấy cũng có những chữ vừa bị bỏ sót.\r\n",
+            "\r\n",
+            "Vì thế, tôi muốn hiểu lời nhắc về một niệm cả vào lúc phấn khởi. Nghe tới 200.000 đồng, chú tiểu lập tức nghĩ mình phát tài. Còn một quãng từ lời trả giá đến khi người khách thật sự đưa tiền, rồi một quãng nữa từ lúc có tiền đến lúc biết đem làm gì. Chỉ trong một thoáng mừng, chú đã đi qua cả mấy quãng ấy.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          224,
+          0,
+          [
+            "\r\n",
+            "_Tâm con ở đâu thì con sẽ ở đó._\r\n",
+            "\r\n",
+            "Có thể ngồi ở tiệm đồ cổ mà lòng vẫn còn ở ngoài chợ, bận nghĩ xem ngày mai phải làm sao cho bà mua đá biết hôm nay có người trả mình bao nhiêu. Lúc ấy, người ta mong được gặp nhất lại là người đã trả giá thấp nhất. Đi xa đến thế, rốt cuộc ta vẫn đợi một cái gật đầu của bà.\r\n",
+            "\r\n",
+            "Nếu được gặp bà lần nữa, biết đâu chú có thể hỏi một chuyện khác. Hôm ấy bà đã tìm được hòn đá nào vừa vại dưa chưa? Từ lúc muốn hỏi câu ấy, chú mới có dịp biết thêm về người đàn bà ngoài chợ, ngoài mỗi một điều là bà đã từng trả mình 20 đồng.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:57:26.103951+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G21 – Khôi phục lời bình và phạm vi ứng dụng của chuyện bán đá, bảo toàn những đoạn đã được sửa sau phiên đầu",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T06:57:26.103951+07:00"
+}

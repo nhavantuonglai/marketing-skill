@@ -1,0 +1,1323 @@
+{
+  "session_id": "20270101-060112",
+  "started": "2027-01-01T06:01:12.737965+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "lien-lac-vu-tru.md": {
+      "before": "14ec29b6a27450cfd92823f5a0a8d1c173fd712e5c571ab622e57f98eba71ebf",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: lien lac bang neutrino, qua cau dyson.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Có thể liên lạc giữa các sao bằng neutrino?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · liên lạc bằng neutrino = 0 – 10 · 20270101-060151.csv · Có thể liên lạc giữa các sao bằng neutrino?",
+        "  W L124: kiểm tra thuật ngữ có thông dụng: LHC",
+        "Bổ sung tags: lien lac bang neutrino, qua cau dyson."
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1203.2847",
+        "https://arxiv.org/abs/0805.2429",
+        "https://arxiv.org/abs/2006.16734",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "803acb31def5bbb6daffe692aa809e8d825bd9d09bdcc4d98a5dcd8f3db20558",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Có thể liên lạc giữa các sao bằng neutrino?\r\n",
+            "description: Một thông điệp đã đi xuyên qua 240 mét đất nhờ neutrino. Vì sao chính đặc tính giúp hạt đi xa lại khiến người ở đầu kia khó nhận ra lời chào từ một ngôi sao?\r\n"
+          ]
+        ],
+        [
+          18,
+          0,
+          [
+            "  - lien lac bang neutrino\r\n",
+            "  - qua cau dyson\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Năm 2012, một nhóm nghiên cứu công bố đã truyền được một từ bằng chùm neutrino. Từ ấy là neutrino. Phía phát và phía thu cách nhau hơn 1 kilômét, giữa đường có 240 mét đất._\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Nếu hạt đã mang được tin xuyên qua lòng đất, sao ta không thử dùng nó để gửi lời chào tới một ngôi sao? Trở ngại lớn nhất nằm ngay trong thành công của thí nghiệm. Một hạt có thể đi xuyên qua cả ngọn đồi cũng có thể đi thẳng qua máy thu mà không để lại dấu vết.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "## Nếu có ai gọi, ta nên nghe ở đâu?\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Thử hình dung ta có một đài thu hoàn hảo nhưng không biết phải hướng về đâu, mở máy lúc nào và dò ở tần số nào. Dù người gửi ở bên kia có thật, 2 bên vẫn rất dễ lỡ nhau.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Khi Frank Drake hướng kính vô tuyến về 2 ngôi sao gần trong dự án Ozma năm 1960, ông đã phải đưa ra những lựa chọn như thế. Một trong những lý do để nghe gần bước sóng 21 xentimét là vạch phổ của hydro trung hòa có thể quen thuộc với bất kỳ ai từng khảo sát khí giữa các sao.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "### Một cuộc hẹn không có người hẹn\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Chọn một đặc điểm của tự nhiên làm mốc là cách giải một phần bài toán. Nếu cả 2 bên đều biết vạch phổ hydro, ít nhất họ có một tần số để nghĩ tới. Nhưng người phát có thể chọn ánh sáng laser, còn người nghe lại dành hết thời gian cho sóng vô tuyến.\r\n"
+          ]
+        ],
+        [
+          36,
+          43,
+          [
+            "Phương trình Drake tách câu hỏi có ai ở đó thành nhiều câu nhỏ hơn. Bao nhiêu sao có hành tinh? Trên bao nhiêu hành tinh có sự sống? Một nền văn minh để lộ những tín hiệu ta nhận biết được trong bao lâu?\r\n"
+          ]
+        ],
+        [
+          82,
+          11,
+          [
+            "Ngay cả khi biết số nền văn minh đang phát tín hiệu, muốn tính cơ hội nhận được một lời chào ta còn phải biết tín hiệu tỏa đi mọi hướng hay chỉ rọi vào một góc rất hẹp.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "### Khi nào đáng đổi sóng vô tuyến lấy hạt?\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Sóng vô tuyến đi được qua nhiều vùng bụi che khuất ánh sáng nhìn thấy. Ta đã có những máy phát và máy thu rất nhạy ở dải này. Muốn thay chúng bằng một phương tiện khác, cần chỉ ra hoàn cảnh cụ thể trong đó lợi thế truyền tin đủ lớn để bù cho công sức dựng máy.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Chẳng hạn, nếu giữa nơi gửi và nơi nhận có cả một hành tinh, đường truyền thẳng bằng ánh sáng sẽ bị chắn. Một chùm neutrino có thể đi qua. Nhưng nếu 2 bên chỉ cách nhau một khoảng không gần như trong suốt với sóng vô tuyến, lợi thế ấy bớt quan trọng.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Không có lý do gì để mặc định mọi nền văn minh sẽ chọn cùng một cách. Chính vì thế, có người đề nghị tìm thêm ở một nơi vốn được xây để làm việc khác, các đài quan sát neutrino.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "## Cách gửi một từ xuyên qua lòng đất\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Trong thí nghiệm do nhóm Daniel Stancil công bố, nguồn phát là chùm neutrino NuMI tại Fermilab và bên nhận là máy dò MINERvA. Khoảng cách giữa 2 đầu là 1.035 mét.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Hãy hình dung chia thời gian thành những ô nhỏ đã định trước. Ở một ô, bên gửi cho phát chùm hạt. Ở ô khác, họ để trống. Bên nhận đếm số tương tác ghi được trong mỗi ô để suy xem lúc nào nguồn bật, lúc nào nguồn tắt.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "### Một khoảng im lặng có 2 nghĩa\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Dù bên phát đã bật, vẫn có thể không một hạt nào tương tác theo cách máy ghi nhận được. Bên thu phải phân biệt khoảng trống có chủ ý với khoảng trống do tình cờ. Phát lặp giúp người nghe có thêm căn cứ, đổi lại cần nhiều thời gian hơn cho mỗi bit.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Tốc độ dữ liệu sau giải mã trong thí nghiệm là 0,1 bit mỗi giây, với tỷ lệ lỗi bit khoảng 1%. Ở tốc độ ấy, chỉ riêng 8 bit đã mất khoảng 80 giây. Các hạt đi rất nhanh, còn bản tin đến rất chậm.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "### Lời đề nghị của Anthony Zee\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "John Learned, Sandip Pakvasa và Anthony Zee từng khảo sát khả năng liên lạc bằng neutrino trong Ngân Hà. Họ nêu một mốc năng lượng mà cả bên phát lẫn bên thu có thể cùng nghĩ tới, tương tự cách người tìm tín hiệu vô tuyến chú ý đến vạch hydro.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "_Nó có những ưu điểm rõ ràng. Nó di chuyển gần như với tốc độ ánh sáng, không bị suy giảm, nó đi xuyên qua mọi thứ. Cá nhân tôi nghĩ rằng thay vì chi hàng tỷ tỷ cho những ăng – ten khổng lồ này_ – công cụ chính trong việc tìm kiếm dấu hiệu của trí thông minh ngoài trái đất – _những người này nên tài trợ cho một số máy dò neutrino. Thậm chí không cần phải là một máy dò lớn; nó chỉ cần thu thập dữ liệu và xem liệu bạn có nghe thấy gì không._\r\n"
+          ]
+        ],
+        [
+          122,
+          97,
+          [
+            "Lời gợi ý của Zee nhấn vào khả năng xuyên vật chất. Cụm từ đi xuyên qua mọi thứ cần hiểu theo nghĩa tương đối. Xác suất tương tác phụ thuộc năng lượng và lượng vật chất phải đi qua. Nếu xác suất ấy luôn bằng 0, không một máy thu nào hoạt động được.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Ở năng lượng gần 6,3 petaelectronvolt, một phản neutrino electron gặp electron có thể tạo ra hạt W mang điện âm qua cộng hưởng Glashow. Xác suất tương tác tăng mạnh quanh mốc ấy. Đó là lý do nhóm Learned chú ý đến vùng năng lượng này.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Đây là đề xuất về một kênh liên lạc giả định. Thí nghiệm truyền từ neutrino ở Fermilab không sử dụng chùm hạt ở mức năng lượng đó.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "## Từ máy gia tốc đến khoảng cách giữa các sao\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Nếu góc mở của chùm hạt giữ nguyên, đưa máy thu ra xa gấp 10 lần làm diện tích vệt chiếu lớn lên khoảng 100 lần. Một máy thu cùng kích thước đặt trong vùng được chiếu đều chỉ còn đón được khoảng một phần 100 số hạt trước kia.\r\n"
+          ]
+        ],
+        [
+          230,
+          1,
+          [
+            "### Cái giá của một chùm hạt hẹp\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "Thu hẹp chùm giúp đưa nhiều hạt hơn về một hướng. Bây giờ người gửi phải biết nhắm về đâu. Ngôi sao trên bản đồ nằm ở vị trí nó phát ra thứ ánh sáng ta vừa nhận. Đến lúc lời chào của ta tới nơi, nó đã đi tiếp thêm một quãng nữa.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Một nguồn đủ mạnh còn phải trả giá năng lượng cho cả những hạt không đến đích. Trong máy gia tốc, năng lượng ban đầu phân bố vào nhiều sản phẩm. Chỉ một phần đi vào những neutrino đúng hướng và đúng dải năng lượng mà người nhận đang chờ.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "### Khi máy thu cũng phải rất lớn\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "Đài quan sát như IceCube dùng một thể tích băng khổng lồ để tìm ánh sáng do những hạt mang điện thứ cấp tạo ra. Các hạt ấy có thể sinh ra khi neutrino tương tác trong băng hoặc vùng vật chất lân cận.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Ngay cả một sự kiện giàu năng lượng đến từ hướng một ngôi sao đáng chú ý cũng chưa thành một thông điệp. Các nguồn tự nhiên có thể tạo neutrino. Một chuỗi lặp có cấu trúc sẽ cho người quan sát nhiều điều để kiểm tra hơn một lần lóe sáng.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Nếu chuỗi ấy cứ 100 năm mới được phát một lần, cả đời một đài quan sát có thể nằm gọn trong quãng giữa 2 lần phát. Khó khăn về thời gian lại trở về như lúc ta còn dò sóng vô tuyến.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "## Có thể nhận ra người gửi qua nhiệt thải không?\r\n"
+          ]
+        ],
+        [
+          246,
+          87,
+          [
+            "Giả sử việc gửi tin đòi hỏi năng lượng lớn đến mức người phát phải thu một phần đáng kể ánh sáng sao chủ. Liệu ta có thể nhìn ra hệ thống cung cấp năng lượng ấy trước khi đọc được bản tin?\r\n"
+          ]
+        ],
+        [
+          336,
+          1,
+          [
+            "Freeman Dyson từng đề nghị tìm dấu hiệu của những hoạt động tiêu thụ năng lượng quy mô lớn qua bức xạ hồng ngoại. Hình ảnh quả cầu dễ khiến ta nghĩ tới một cái vỏ cứng bao kín ngôi sao. Một tập hợp thiết bị đi trên nhiều quỹ đạo cũng có thể đón một phần ánh sáng mà không cần đến lớp vỏ ấy.\r\n"
+          ]
+        ],
+        [
+          338,
+          1,
+          [
+            "### Năng lượng sau khi được sử dụng\r\n"
+          ]
+        ],
+        [
+          340,
+          1,
+          [
+            "Nếu hệ thống hoạt động ổn định và không tích trữ năng lượng mãi, năng lượng thu vào phải đi ra theo một cách nào đó. Phần biến thành nhiệt có thể được phát lại ở bước sóng dài hơn ánh sáng sao, tùy nhiệt độ bộ phận tỏa nhiệt.\r\n"
+          ]
+        ],
+        [
+          342,
+          1,
+          [
+            "Khó khăn là bụi quanh sao cũng hấp thụ ánh sáng rồi phát hồng ngoại. Trước một ngôi sao có lượng hồng ngoại dư, cần kiểm tra xem một đĩa bụi có giải thích được phổ và sự biến thiên độ sáng của nó hay không.\r\n"
+          ]
+        ],
+        [
+          344,
+          1,
+          [
+            "### Hai cuộc tìm kiếm khác nhau\r\n"
+          ]
+        ],
+        [
+          346,
+          1,
+          [
+            "Một máy dò neutrino có thể tìm thời điểm và hướng của một chuỗi hạt. Một kính hồng ngoại có thể tìm một nguồn nhiệt tồn tại lâu. Không có gì buộc một nơi phát neutrino phải có cấu trúc Dyson, cũng không có gì buộc một nơi thu năng lượng sao phải gửi tin cho ta.\r\n"
+          ]
+        ],
+        [
+          348,
+          1,
+          [
+            "## Một tín hiệu thế nào mới đáng để nghe lại?\r\n"
+          ]
+        ],
+        [
+          350,
+          1,
+          [
+            "Một mẫu tín hiệu đáng theo dõi là mẫu giúp ta đoán trước được lần xuất hiện kế tiếp, để một đài quan sát khác có thể kiểm tra. Trong thí nghiệm ở Fermilab, người nhận đã biết nguồn ở đâu và lúc nào nên nghe. Với một lời chào từ các vì sao, ngay cả 2 dữ kiện tưởng như đơn giản ấy cũng là một phần của thông điệp cần tìm.\r\n"
+          ]
+        ],
+        [
+          352,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          354,
+          1,
+          [
+            "– [Vì sao loài người có thể cô đơn trong vũ trụ?](https://nhavan.vn/bai-viet/loai-nguoi-co-don)\r\n"
+          ]
+        ],
+        [
+          356,
+          77,
+          [
+            "– [Vật lý hạt sẽ đi đâu sau máy gia tốc LHC?](https://nhavan.vn/bai-viet/ket-cuc-vat-ly-hat)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:06:16.978388+07:00"
+    },
+    "loai-nguoi-co-don.md": {
+      "before": "33592b4233678d17477340ddf4675282bece37c2dbc16840c4de6620e7f6e2dc",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: nghich ly fermi, van minh ngoai trai dat.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao loài người có thể cô đơn trong vũ trụ?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · loài người có cô đơn trong vũ trụ = 0 – 10 · 20270101-060151.csv · Vì sao loài người có thể cô đơn trong vũ trụ?",
+        "Bổ sung tags: nghich ly fermi, van minh ngoai trai dat."
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1806.02404",
+        "https://science.nasa.gov/exoplanets/search-for-life/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "dd0d86d1fe72df5e820114452dc5ba32490ea7a69e7014859a6ae1207c1c5c3f",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Từ sự sống đầu tiên đến một nền văn minh có thể trả lời tín hiệu từ Trái Đất là cả một quãng đường. Sự im lặng của bầu trời cho ta biết gì về từng chặng?\r\n"
+          ]
+        ],
+        [
+          11,
+          0,
+          [
+            "  - nghich ly fermi\r\n",
+            "  - van minh ngoai trai dat\r\n"
+          ]
+        ],
+        [
+          15,
+          1,
+          [
+            "_Giả sử ngày mai ta tìm thấy một quần thể vi sinh vật ngoài Trái Đất. Từ hôm ấy, loài người đã có thể nói mình không còn cô đơn trong vũ trụ chưa?_\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "Với người tìm một nơi thứ hai có sự sống, có lẽ câu trả lời là có. Với người vẫn chờ một giọng nói đáp lại từ bên kia khoảng không, sự im lặng chưa hề thay đổi.\r\n"
+          ]
+        ],
+        [
+          19,
+          13,
+          [
+            "Có 2 giả định dễ đi cùng nhau trong những câu chuyện về cuộc gặp đầu tiên. Một là ở đâu có điều kiện thuận lợi, ở đó sớm muộn cũng có sinh vật biết chế tạo máy móc. Hai là một khi đã có máy móc, họ sẽ tìm được cách đến thăm nhau. Mỗi giả định cần những bằng chứng riêng.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "## Từ một hành tinh đến một người có thể trả lời\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Tìm được một hành tinh quanh sao khác từng là việc khó. Ngày nay ta có thể hỏi những câu chi tiết hơn. Hành tinh ấy lớn bao nhiêu, nhận bao nhiêu ánh sáng, một năm của nó dài mấy ngày và liệu có cách nào đo được khí quyển của nó?\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "Khi số thế giới được biết tăng lên, cơ hội tìm một nơi có điều kiện giống quê nhà cũng tăng. Nhưng danh sách hành tinh không tự biến thành danh sách thế giới có người ở.\r\n"
+          ]
+        ],
+        [
+          41,
+          1,
+          [
+            "### Một phép nhân còn nhiều thừa số bỏ ngỏ\r\n"
+          ]
+        ],
+        [
+          43,
+          25,
+          [
+            "Thử bắt đầu bằng số hành tinh có thể duy trì nước lỏng trên bề mặt. Trong số ấy, bao nhiêu nơi từng có sự sống? Bao nhiêu nơi có sinh vật đa bào? Bao nhiêu nơi có loài để lại dấu vết mà kính của chúng ta đủ sức nhận ra?\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Nếu mỗi bước đều dễ, một thiên hà có nhiều sao có thể có rất nhiều hàng xóm. Nếu chỉ một bước cực hiếm, kết quả có thể khác hẳn. Chưa biết một xác suất nhỏ tới đâu thì việc lấy một con số ở giữa cho tiện có thể khiến ta quá tin vào kết quả cuối.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Trong nghiên cứu về nghịch lý Fermi, Anders Sandberg, Eric Drexler và Toby Ord đã xem xét hệ quả của việc đưa cả khoảng bất định rộng vào những ước tính như thế. Có những giả định theo đó sự vắng mặt của dấu hiệu rõ ràng quanh ta không còn quá khó hiểu.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "### Sợ một cuộc gặp cũng là giả định đã có người đến\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "Stephen Hawking từng nêu mối lo về cuộc tiếp xúc với một nền văn minh có khả năng vượt khoảng cách giữa các sao. Lịch sử những cuộc gặp giữa các cộng đồng chênh lệch sức mạnh trên Trái Đất cho ta lý do để nghĩ về hậu quả.\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Nhưng một hình dung sống động về hậu quả không cho biết xác suất có khách đến thăm. Muốn ước tính xác suất ấy, ta còn phải lùi về một thời điểm rất lâu trước khi có bất cứ con tàu nào.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "## Sự sống đã khởi đầu bao nhiêu lần trên Trái Đất?\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Một mẫu nước biển có thể chứa vô số sinh vật khác nhau. Song đem so những sinh vật ấy, ta gặp những nét chung sâu xa về vật liệu di truyền và bộ máy tạo protein. Có rất nhiều loài không có nghĩa ta có trong tay từng ấy lần sự sống khởi đầu độc lập.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "### Từ hóa học đến một dòng dõi\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Một phản ứng tạo được phân tử hữu cơ là điều đáng chú ý. Khó khăn tiếp theo là làm thế nào có một hệ duy trì được bản thân, truyền lại một số đặc điểm và tạo ra biến đổi có thể được chọn lọc qua nhiều thế hệ.\r\n"
+          ]
+        ],
+        [
+          89,
+          53,
+          [
+            "Hồ sơ rất sớm của Trái Đất đã bị biến đổi qua nhiều lần đá nóng chảy, bị chôn vùi hoặc bị xói mòn. Từ họ hàng chung của sự sống còn tồn tại, ta không thể đếm chắc có bao nhiêu khởi đầu khác rồi mất dấu.\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "### Một thế giới có sự sống mà không ai nghe thấy\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "Suốt một phần rất dài trong lịch sử Trái Đất, sinh vật đã có mặt nhưng không có rừng, chim hay người. Nếu một đài quan sát đã quay về phía chúng ta vào lúc ấy để dò sóng vô tuyến nhân tạo, họ có thể đã ghi vào sổ một lần tìm kiếm không kết quả.\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "Quang hợp giải phóng oxy đã làm thay đổi môi trường sống. Nhưng oxy còn phản ứng với nhiều chất trong đá và nước. Từ lúc sinh vật bắt đầu tạo oxy đến lúc khí quyển tích lũy nhiều oxy có thể là cả một quãng dài.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Hơn nữa, một hành tinh có khí quyển giàu oxy vẫn chưa hứa hẹn có người nghe đài. Ngay trên Trái Đất, rất nhiều loài có giác quan tinh tế, biết hợp tác và học hỏi mà không làm ra máy phát sóng.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "### Có đủ thời gian cho lần chuyển tiếp sau không?\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "Một ngôi sao có thể còn sáng rất lâu trong khi bề mặt hành tinh quanh nó đã mất phần lớn nước. Khoảng thời gian môi trường thích hợp cho một kiểu sinh vật có thể ngắn hơn nhiều tuổi thọ sao chủ.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Nhìn lại lịch sử của chính mình, ta biết ít nhất một con đường đã đi tới đây. Ta không biết nếu cho Trái Đất bắt đầu lại, những lần chuyển tiếp nào sẽ lặp lại và lần nào sẽ không.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "## Một cuộc gặp phải vượt qua bao nhiêu năm?\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Proxima Centauri cách chúng ta khoảng 4,24 năm ánh sáng. Nếu ngay hôm nay gửi một câu hỏi và có người ở đó trả lời lập tức, cũng phải gần 8 năm rưỡi mới có hồi âm.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Với một ngôi sao cách 1.000 năm ánh sáng, ánh sáng ta đang xem rời nơi ấy khoảng 1.000 năm trước. Người nào nhìn về Trái Đất từ đó hôm nay cũng chưa thể thấy buổi đầu của thời đại phát thanh.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "### Con tàu đến sau lời chào\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Giả sử có một con tàu duy trì được vận tốc bằng một phần 10 tốc độ ánh sáng. Bỏ qua thời gian tăng tốc và hãm, chuyến đi tới Proxima Centauri đã mất hơn 42 năm theo đồng hồ ở Trái Đất. Tàu còn cần năng lượng để giảm tốc nếu muốn ở lại thay vì lướt qua.\r\n"
+          ]
+        ],
+        [
+          169,
+          79,
+          [
+            "Điều quan trọng là ta có thể trao đổi tín hiệu mà không cần giải xong bài toán con tàu. Một nền văn minh không bao giờ rời hệ sao của mình vẫn có thể để lộ sự hiện diện.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "### Liệu có đường tắt?\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Trong thuyết tương đối rộng, có thể nghiên cứu những hình học nối các miền không thời gian theo cách rất khác đường đi thông thường. Từ việc viết được một hình học như thế đến việc tạo ra và giữ được một lối đi an toàn là những câu hỏi vật lý riêng.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "Một lỗ đen quan sát được không mặc nhiên là cửa vào một nơi khác. Nếu đã qua chân trời sự kiện, ngay cả việc gửi một bản tin về cho người chờ ở bên ngoài cũng không còn khả thi trong mô tả cổ điển.\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Bởi vậy, nếu chưa thấy khách đến, ta chưa biết là không có khách, họ không đi, hay đơn giản là quãng đường quá dài. Muốn bớt đi một khả năng, phải nghĩ ra phép quan sát phân biệt được nó với những khả năng còn lại.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "## Sự im lặng cho ta biết điều gì?\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "Một cuộc khảo sát không tìm thấy gì vẫn có thể cho ta biết trong số các sao đã quan sát, ở dải tần đã nghe và trong khoảng thời gian đã nghe, không có tín hiệu nào vượt ngưỡng phát hiện theo tiêu chí đã đặt. Đó là điều cụ thể hơn nhiều so với câu cả vũ trụ im lặng.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "Có thể một ngày ta biết chắc sự sống khá phổ biến nhưng vẫn không có ai để chuyện trò. Bằng chứng trả lời câu hỏi đầu tiên chưa chắc đã làm thời gian chờ câu trả lời thứ hai ngắn đi.\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "– [Sự sống ngoài hành tinh sẽ trông thế nào?](https://nhavan.vn/bai-viet/hinh-dang-su-song)\r\n"
+          ]
+        ],
+        [
+          269,
+          29,
+          [
+            "– [Có thể liên lạc giữa các sao bằng neutrino?](https://nhavan.vn/bai-viet/lien-lac-vu-tru)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:06:16.978388+07:00"
+    },
+    "luat-hap-dan-co-ban.md": {
+      "before": "a71bf61d13151f24cf7b6bc1302604a4ff7814f5a5fcafdc8ad5dc89af7320ec",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: hap dan newton, diem can nhat.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Einstein giải thích lực hấp dẫn Newton ra sao?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · định luật hấp dẫn newton và einstein = 0 – 10 · 20270101-060151.csv · Einstein giải thích lực hấp dẫn Newton ra sao?",
+        "Bổ sung tags: hap dan newton, diem can nhat."
+      ],
+      "sources": [
+        "https://www.gutenberg.org/files/5001/5001-h/5001-h.htm",
+        "https://arxiv.org/abs/1403.7377",
+        "https://www.ligo.caltech.edu/page/what-are-gw",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "6ebe3f505454518c69e9f4e194a89eec0cb5d09dbc8ffd20c6848001c810f1b3",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Einstein giải thích lực hấp dẫn Newton ra sao?\r\n",
+            "description: Vì sao vẫn dùng định luật Newton để tính quỹ đạo nếu Einstein đã mô tả hấp dẫn bằng hình học? Từ quy luật nghịch đảo bình phương đến phần lệch của Sao Thủy.\r\n"
+          ]
+        ],
+        [
+          18,
+          0,
+          [
+            "  - hap dan newton\r\n",
+            "  - diem can nhat\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Nếu lý thuyết hấp dẫn của Einstein đúng, vì sao tính một quỹ đạo bằng định luật Newton vẫn cho kết quả tốt đến thế? Câu trả lời nằm trong chính những phương trình Einstein viết ra._\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Khi trường hấp dẫn yếu, nguồn thay đổi chậm và vật chuyển động chậm so với ánh sáng, thuyết tương đối rộng cho lại gần đúng phương trình hấp dẫn Newton. Muốn biết phần nào bị bỏ qua, hãy nhìn vào quỹ đạo của Sao Thủy.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "## Vì sao xa gấp đôi thì sức hút còn một phần tư?\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Theo định luật vạn vật hấp dẫn, 2 chất điểm hút nhau với lực tỷ lệ thuận với tích khối lượng của chúng và tỷ lệ nghịch với bình phương khoảng cách. Với một quả cầu có mật độ chỉ thay đổi theo bán kính, ở bên ngoài ta có thể tính sức hút như thể toàn bộ khối lượng tập trung tại tâm.\r\n"
+          ]
+        ],
+        [
+          30,
+          27,
+          [
+            "Lấy một vật ở cách tâm Trái Đất một khoảng bằng 2 lần bán kính Trái Đất. Bỏ qua chuyển động quay và độ dẹt, gia tốc rơi ở đó chỉ bằng một phần tư gia tốc ngay trên mặt đất.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "### Mặt Trăng cũng đang rơi\r\n"
+          ]
+        ],
+        [
+          62,
+          9,
+          [
+            "Mặt Trăng cách tâm Trái Đất khoảng 60 bán kính Trái Đất. Theo quy luật trên, gia tốc do Trái Đất gây ra ở đó chỉ xấp xỉ một phần 3.600 gia tốc ở mặt đất.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Lấy 9,8 chia cho 3.600, ta được khoảng 0,0027 mét trên giây bình phương. Có thể kiểm tra con số này theo một đường khác. Từ bán kính quỹ đạo gần 384.000 kilômét và chu kỳ khoảng 27,3 ngày, tính gia tốc hướng tâm trong gần đúng quỹ đạo tròn. Kết quả cũng gần 0,0027 mét trên giây bình phương.\r\n"
+          ]
+        ],
+        [
+          76,
+          15,
+          [
+            "Mặt Trăng có vận tốc ngang nên trong lúc rơi về phía Trái Đất, nó cũng đi đủ xa sang bên để tiếp tục ở trên quỹ đạo. Điều khiến viên đá tuột tay rơi xuống đất cũng giải thích được vì sao Mặt Trăng đổi hướng.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "### Một mặt cầu lớn gấp 4\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Vẽ quanh một nguồn đối xứng cầu 2 mặt cầu đồng tâm, mặt ngoài có bán kính gấp đôi mặt trong. Diện tích mặt ngoài lớn gấp 4. Trong lý thuyết Newton, nếu giữa chúng không có thêm khối lượng, thông lượng của trường hấp dẫn qua 2 mặt bằng nhau.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Vì độ lớn trường như nhau khắp mỗi mặt và trường hướng về tâm, độ lớn ở mặt ngoài phải nhỏ đi 4 lần. Hình học giúp ta hiểu số mũ 2 khi đã biết định luật về thông lượng. Chỉ riêng việc không gian có 3 chiều chưa buộc mọi lực phải giảm theo quy luật ấy.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "## Điều gì còn thiếu trong bức tranh của Newton?\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Trong cách tính Newton, ta lấy vị trí các vật tại cùng một thời điểm rồi tính lực giữa chúng. Nhưng người quan sát chuyển động tương đối với nhau không phải lúc nào cũng nhất trí thế nào là cùng lúc ở 2 nơi xa nhau.\r\n"
+          ]
+        ],
+        [
+          104,
+          41,
+          [
+            "Thuyết tương đối hẹp đặt ra thêm một yêu cầu. Một thay đổi ở nguồn không thể lập tức truyền tin đến mọi nơi. Một lý thuyết hấp dẫn phù hợp phải giải thích sự biến đổi của trường từ nơi này tới nơi khác.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "### Nếu Mặt Trời bỗng biến mất\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Thí nghiệm tưởng tượng quen thuộc hỏi Trái Đất sẽ đổi đường đi ngay hay phải chờ hơn 8 phút. Có một chỗ vướng trong đề bài. Không thể xóa khối lượng Mặt Trời trong chớp mắt mà không nói năng lượng và động lượng đi đâu.\r\n"
+          ]
+        ],
+        [
+          152,
+          15,
+          [
+            "Tốt hơn, hãy xét một hệ sao đôi đổi cấu hình trong lúc quay quanh nhau. Những biến đổi thích hợp của trường có thể truyền ra xa dưới dạng sóng hấp dẫn. Trong thuyết tương đối rộng, sóng ấy truyền với tốc độ ánh sáng trong chân không.\r\n"
+          ]
+        ],
+        [
+          170,
+          21,
+          [
+            "Cũng không thể sửa định luật Newton chỉ bằng cách hướng mũi tên lực về vị trí ta nhìn thấy của Mặt Trời hơn 8 phút trước. Trường do nguồn chuyển động còn phụ thuộc vào chuyển động của nguồn. Bỏ các thành phần ấy sẽ cho một quy luật quỹ đạo khác.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Điều Einstein cần làm khó hơn việc thêm một độ trễ. Ông phải xây dựng cách mô tả trong đó quỹ đạo, đồng hồ và đường đi của ánh sáng đều phù hợp với nhau.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "## Từ hình học không thời gian trở về lực hấp dẫn\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Một người trong cabin rơi tự do thả chiếc bút ra sẽ thấy nó lơ lửng gần tay. Theo cách nhìn của Einstein, người và bút đều đang đi theo những đường tự nhiên của vật tự do trong không thời gian, gọi là đường trắc địa.\r\n"
+          ]
+        ],
+        [
+          200,
+          21,
+          [
+            "Nếu cabin đủ rộng, 2 vật thả cách nhau theo phương ngang có thể tiến lại gần nhau vì cả 2 cùng rơi về phía tâm Trái Đất. Hiệu ứng thủy triều này cho thấy việc chọn một cabin rơi tự do không loại được mọi dấu vết của hấp dẫn trên một vùng rộng.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "### Dấu vết trong nhịp đồng hồ\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Ở gần một vật có khối lượng, đồng hồ đặt thấp chạy chậm hơn đồng hồ đặt cao khi so trong điều kiện đứng yên thích hợp. Trong giới hạn trường yếu và tĩnh, độ chênh nhịp tương đối cho ta chênh lệch thế hấp dẫn chia cho bình phương tốc độ ánh sáng.\r\n"
+          ]
+        ],
+        [
+          228,
+          15,
+          [
+            "Chính đại lượng mô tả sự thay đổi nhịp đồng hồ theo vị trí cũng xuất hiện trong phương trình chuyển động của một vật chậm. Ở bậc gần đúng đầu tiên, gia tốc của vật hướng về phía thế giảm và có độ lớn bằng mức biến thiên của thế trên mỗi đơn vị độ dài theo hướng ấy.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "### Quy luật cũ xuất hiện trở lại\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Với nguồn gần như đứng yên, áp suất nhỏ so với mật độ năng lượng nghỉ và trường yếu, phương trình trường Einstein rút về phương trình Poisson cho thế hấp dẫn. Đó là phương trình nối thế với mật độ khối lượng trong lý thuyết Newton.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Ở ngoài một khối cầu cô lập, chọn thế bằng 0 ở vô cùng, thế có giá trị âm và độ lớn giảm tỷ lệ nghịch với khoảng cách. Lấy mức thay đổi của thế theo bán kính cho ta gia tốc giảm theo bình phương khoảng cách.\r\n"
+          ]
+        ],
+        [
+          252,
+          21,
+          [
+            "Như vậy, có 2 bước cần đi cùng nhau. Phương trình trường cho biết nguồn tạo hình học nào. Phương trình trắc địa cho biết trong hình học ấy vật chuyển động ra sao.\r\n"
+          ]
+        ],
+        [
+          276,
+          1,
+          [
+            "Nếu có thêm chiều không gian mà trường hấp dẫn lan vào được ở một thang độ dài nào đó, cách thông lượng phân bố có thể khác. Đó là một lý do người ta kiểm tra quy luật nghịch đảo bình phương ở cự ly nhỏ. Một sai lệch nếu có vẫn cần được phân biệt với những lực khác trong thiết bị.\r\n"
+          ]
+        ],
+        [
+          278,
+          1,
+          [
+            "## Sao Thủy cho thấy giới hạn ấy ở đâu?\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "Điểm trên quỹ đạo Sao Thủy gần Mặt Trời nhất gọi là điểm cận nhật. Sau mỗi vòng, hướng tới điểm ấy hơi xoay đi. Sức hút của các hành tinh khác giải thích phần lớn chuyển động này trong cơ học Newton. Phần dư nổi tiếng vào khoảng 43 giây cung mỗi thế kỷ.\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "Giữ lại hiệu chỉnh tương đối tính đầu tiên cho chuyển động quanh Mặt Trời, Einstein tính được phần tiến thêm ấy. Ở đây có thể thấy lý do cả 2 lý thuyết vẫn cùng xuất hiện trong sách. Phần lớn quỹ đạo cho thấy gần đúng Newton tốt đến đâu. Góc xoay rất nhỏ còn lại cho biết khi nào phải tính xa hơn.\r\n"
+          ]
+        ],
+        [
+          284,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "– [Chiều thời gian khác chiều không gian ở đâu?](https://nhavan.vn/bai-viet/ket-cau-thoi-gian)\r\n"
+          ]
+        ],
+        [
+          288,
+          13,
+          [
+            "– [Vì sao đồng hồ ở đầu chạy nhanh hơn ở chân?](https://nhavan.vn/bai-viet/lao-hoa-dau-chan)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:06:16.978388+07:00"
+    },
+    "luong-tu-song-song.md": {
+      "before": "41d4194c467882e2048cafde3f19f84d058e35bee671a52d0ca1f3b70a4492c4",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: chip willow, dien giai nhieu the gioi.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Máy tính lượng tử có dùng vũ trụ song song?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · máy tính lượng tử và vũ trụ song song = 0 – 10 · 20270101-060151.csv · Máy tính lượng tử có dùng vũ trụ song song?",
+        "  W L65: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "Bổ sung tags: chip willow, dien giai nhieu the gioi."
+      ],
+      "sources": [
+        "https://blog.google/technology/research/google-willow-quantum-chip/",
+        "https://www.nature.com/articles/s41586-024-08449-y",
+        "https://plato.stanford.edu/entries/qm-manyworlds/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "25ffe2a50f0a3448306de93de64de2fdb493cc8562e9a2a62d97721c0edbf843",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Máy tính lượng tử có dùng vũ trụ song song?\r\n",
+            "description: Chip Willow của Google đã làm được gì trong chưa đầy 5 phút? Phân biệt kết quả lấy mẫu, phép thử sửa lỗi và cách diễn giải về nhiều thế giới song song.\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - chip willow\r\n",
+            "  - dien giai nhieu the gioi\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Google cho biết chip Willow hoàn thành một phép thử trong chưa đầy 5 phút. Nếu máy tính cổ điển cần lâu hơn cả tuổi vũ trụ để làm việc tương đương, phải chăng Willow đã nhờ đến những vũ trụ khác?_\r\n"
+          ]
+        ],
+        [
+          23,
+          9,
+          [
+            "Không có máy dò nào trong thí nghiệm ghi nhận một vũ trụ khác. Điều nhóm nghiên cứu thu được là những chuỗi bit. Muốn biết vì sao từ những chuỗi ấy lại nảy ra một tranh luận về thực tại, cần xem Willow được giao làm gì.\r\n"
+          ]
+        ],
+        [
+          35,
+          7,
+          [
+            "Có 2 kết quả dễ bị nhập vào nhau trong thông báo về Willow cuối năm 2024. Một kết quả liên quan đến tốc độ lấy mẫu từ mạch lượng tử. Kết quả kia liên quan đến thời gian giữ thông tin trước những nhiễu loạn trong thiết bị.\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "## Máy tính lượng tử cho ta đọc được gì?\r\n"
+          ]
+        ],
+        [
+          47,
+          5,
+          [
+            "Một bit cổ điển có thể nhận giá trị 0 hoặc 1. Với một qubit, ngoài xác suất đo được 0 và 1 còn có quan hệ pha giữa các thành phần của trạng thái. Chính quan hệ này cho phép những thao tác tiếp theo tạo ra các kết quả rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "### Hai đồng xu trông giống nhau khi chỉ đo một lần\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Hãy hình dung 2 cách chuẩn bị một qubit đều cho 0 và 1 với xác suất ngang nhau khi đo theo cách quen thuộc. Nếu chỉ nhìn bản ghi của phép đo đó, ta không phân biệt được 2 cách chuẩn bị.\r\n"
+          ]
+        ],
+        [
+          59,
+          9,
+          [
+            "Nhưng nếu 2 trạng thái chồng chập có pha tương đối trái nhau, một thao tác thích hợp trước lúc đo có thể đưa trạng thái này về 0 và trạng thái kia về 1 một cách chắc chắn. Đây là điều hình ảnh tung đồng xu thông thường bỏ sót.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Với nhiều qubit, số biên độ cần dùng để viết một trạng thái tổng quát tăng rất nhanh. Dù vậy, mỗi lần đo toàn bộ thanh ghi theo cơ sở tính toán, ta chỉ nhận một chuỗi bit. Không có nút nào cho phép đọc một lượt tất cả các biên độ.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "## 5 phút của Willow được so với điều gì?\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Trong phép thử lấy mẫu mạch ngẫu nhiên, người ta chọn một mạch gồm nhiều thao tác trên các qubit. Mạch ấy xác định một phân bố xác suất trên các chuỗi đầu ra. Chạy lại cùng mạch nhiều lần, ta thu được một tập mẫu.\r\n"
+          ]
+        ],
+        [
+          77,
+          11,
+          [
+            "Nếu chỉ cần viết những hàng số 0 và 1 trông lộn xộn, máy tính thường làm rất nhanh. Việc khó là tạo các chuỗi với đúng thiên hướng mà mạch cụ thể kia tạo ra. Có những chuỗi xuất hiện thường xuyên hơn những chuỗi khác.\r\n"
+          ]
+        ],
+        [
+          91,
+          3,
+          [
+            "Muốn so tốc độ, phải quy định cả số mẫu cần lấy lẫn mức độ sát với phân bố mục tiêu. Một cách mô phỏng chấp nhận sai khác lớn hơn có thể tốn ít công hơn rất nhiều.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "### Một bên bấm giờ, một bên ước tính\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Theo thông báo của Google, Willow thực hiện phép thử trong chưa đầy 5 phút. Con số 10 triệu tỷ tỷ năm cho siêu máy tính cổ điển là ước tính của nhóm dựa trên cách mô phỏng và tài nguyên họ giả định, không phải thời gian một máy thật đã chạy.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Nếu sau đó có một cách mô phỏng tốt hơn, ước tính cho phía cổ điển có thể thay đổi mà không cần sửa bất cứ dữ liệu nào đã ghi trên Willow. Đó là lý do khi dẫn một tỷ lệ tăng tốc cần kèm tên phép thử và thời điểm so sánh.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Từ kết quả ấy cũng chưa thể suy ra Willow sẽ dự báo thời tiết hay mô phỏng một phân tử nhanh hơn theo cùng tỷ lệ. Những công việc này đòi hỏi cách chuẩn bị dữ liệu, thuật toán và cách đọc kết quả riêng.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "## Sửa lỗi lượng tử là một phép thử khác\r\n"
+          ]
+        ],
+        [
+          107,
+          13,
+          [
+            "Một qubit có thể mất thông tin trong lúc chờ hoặc chịu sai lệch mỗi lần thực hiện thao tác. Thêm nhiều qubit vào thiết bị vì vậy cũng có nghĩa thêm nhiều nơi có thể xảy ra lỗi.\r\n"
+          ]
+        ],
+        [
+          123,
+          9,
+          [
+            "Trong công trình đăng trên _Nature,_ nhóm Google mô tả bộ xử lý Willow với 105 qubit vật lý. Họ dùng nhiều qubit vật lý để cùng lưu một đơn vị thông tin gọi là qubit logic. Các phép đo phụ giúp phát hiện dấu hiệu lỗi mà không cần đọc trực tiếp giá trị đang lưu.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "### Vì sao thêm linh kiện có thể làm giảm lỗi?\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "Nếu thao tác trên từng linh kiện đủ tin cậy, lợi ích từ những dấu hiệu lỗi thu thêm có thể lớn hơn tác hại do chính các thao tác bổ sung gây ra. Khi tăng kích thước mã trong thí nghiệm, nhóm quan sát thấy tỷ lệ lỗi logic giảm.\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "Đây là kết quả về bộ nhớ lượng tử dưới ngưỡng sửa lỗi. Từ việc bảo vệ một qubit logic tới việc thực hiện một chương trình dài với nhiều qubit logic tương tác còn có khoảng cách lớn.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "## Vì sao Hartmut Neven nhắc đến nhiều thế giới?\r\n"
+          ]
+        ],
+        [
+          143,
+          5,
+          [
+            "Trong bài giới thiệu Willow của Google, Hartmut Neven viết về ước tính thời gian mô phỏng cổ điển như sau.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Cần đọc kỹ chữ hợp lý trong lời nhận xét ấy. Neven đang nói về cách ông hiểu kết quả. Ông không công bố thêm một phép đo số lượng vũ trụ.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "### Những thế giới nào?\r\n"
+          ]
+        ],
+        [
+          155,
+          11,
+          [
+            "Cách diễn giải nhiều thế giới có nguồn gốc từ công trình của Hugh Everett vào năm 1957. David Deutsch là người nổi bật trong việc liên hệ cách nhìn ấy với tính toán lượng tử. Lịch sử của ý tưởng nhiều thế giới vì vậy bắt đầu trước những lập luận của Deutsch về máy tính.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Nhiều thế giới trong cách diễn giải cơ học lượng tử cũng không đồng nghĩa với nhiều vùng vũ trụ sinh ra trong một số mô hình lạm phát. Có thể thảo luận một ý tưởng mà không cần nhận luôn ý tưởng kia.\r\n"
+          ]
+        ],
+        [
+          171,
+          11,
+          [
+            "Trong cách nhìn của Everett, trạng thái lượng tử chung tiến triển theo quy luật lượng tử ngay cả khi có phép đo. Khi các thành phần của trạng thái gắn với những bản ghi khác nhau trong môi trường và hầu như không còn giao thoa, người ta có thể nói tới những nhánh có lịch sử khác nhau.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "### Không gian toán học có phải nơi đặt máy tính?\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Để mô tả một hệ nhiều qubit, nhà vật lý dùng không gian Hilbert. Số chiều lớn của không gian này cho biết cần bao nhiêu thành phần trong một cách biểu diễn trạng thái. Nó không phải số căn phòng vật lý, mỗi phòng đặt một bản sao của bộ xử lý.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "Điều làm phép tính hữu ích là khả năng điều khiển giao thoa trước lúc đọc kết quả. Hình ảnh nhiều máy độc lập mỗi máy tính một phần dễ làm ta quên mất việc các biên độ còn phải kết hợp với nhau thế nào.\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "Người ủng hộ cách diễn giải nhiều thế giới và người chỉ muốn dùng quy tắc tính xác suất đều có thể dự đoán cùng một phân bố cho phép đo trên Willow.\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "## Phép đo nào phân biệt được 2 cách hiểu?\r\n"
+          ]
+        ],
+        [
+          195,
+          13,
+          [
+            "Hãy đưa cho mỗi bên cùng một mạch rồi hỏi chuỗi nào sẽ xuất hiện thường hơn. Nếu ở mọi mạch họ đều cho cùng xác suất, lấy thêm 1 tỷ mẫu cũng không giúp chọn bên nào đúng về bản chất của thực tại.\r\n"
+          ]
+        ],
+        [
+          211,
+          1,
+          [
+            "Willow cho phép kiểm tra cách một thiết bị lượng tử hoạt động và cách bảo vệ thông tin trong đó. Muốn dùng nó để quyết định giữa 2 cách hiểu về vũ trụ, trước hết cần chỉ ra kết quả nào một bên chờ đợi mà bên kia không chờ đợi.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "– [Nguồn gốc của sự bất định lượng tử là gì?](https://nhavan.vn/bai-viet/bat-dinh-luong-tu)\r\n"
+          ]
+        ],
+        [
+          217,
+          3,
+          [
+            "– [Vì sao có giả thuyết đa vũ trụ?](https://nhavan.vn/bai-viet/da-vu-tru-ton-tai)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:06:16.978388+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G25 – Biên tập bài 33 đến 36 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T06:06:16.978388+07:00"
+}

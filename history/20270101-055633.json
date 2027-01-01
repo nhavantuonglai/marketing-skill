@@ -1,0 +1,1219 @@
+{
+  "session_id": "20270101-055633",
+  "started": "2027-01-01T05:56:33.764225+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "khong-gian-sau-tham.md": {
+      "before": "5688a39e68f0bb3b1dc88697456cc1abfcc0a7a642d54f0aeb20767875649ea3",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: nen quang hoc vu tru, anh sang hoang dao.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. New Horizons đo bóng tối vũ trụ thế nào?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · vũ trụ tối đến mức nào = 0 – 10 · 20270101-055714.csv · New Horizons đo bóng tối vũ trụ thế nào?",
+        "  W L37: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "  W L59: kiểm tra thuật ngữ có thông dụng: LORRI",
+        "Bổ sung tags: nen quang hoc vu tru, anh sang hoang dao."
+      ],
+      "sources": [
+        "https://doi.org/10.3847/1538-4357/abc881",
+        "https://doi.org/10.3847/1538-4357/ad5ffc",
+        "https://science.nasa.gov/mission/new-horizons/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2ea066d1c97b4bb1161dfa31bcced34a1765b913f6204e0f133e7ebe660d3c9d",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: New Horizons đo bóng tối vũ trụ thế nào?\r\n",
+            "description: Sau khi trừ ánh sáng từ sao và bụi Ngân Hà, bầu trời còn sáng bao nhiêu? Phép đo từ tàu New Horizons giúp kiểm tra phần ánh sáng mà các thiên hà có thể tạo ra.\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - nen quang hoc vu tru\r\n",
+            "  - anh sang hoang dao\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Nếu che hết những ngôi sao và thiên hà hiện rõ trong một bức ảnh, phần trời giữa chúng vẫn chưa đen hẳn. Bao nhiêu ánh sáng còn lại đến từ những thiên hà quá mờ để nhận ra từng cái một?_\r\n"
+          ]
+        ],
+        [
+          21,
+          19,
+          [
+            "Để đo phần sáng rất yếu ấy, các nhà thiên văn dùng một chiếc máy ảnh đã đi qua Sao Diêm Vương. Lợi thế của tàu New Horizons nằm ở chỗ từ nơi nó quan sát, một nguồn sáng gây nhiễu ở gần Trái Đất đã mờ đi rất nhiều.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "## Vì sao một khoảng trời trống vẫn sáng?\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "Ra khỏi thành phố, ta tránh được phần lớn ánh sáng đèn đường. Đưa kính lên quỹ đạo, ta tránh thêm ánh sáng tán xạ và phát xạ trong khí quyển. Nhưng kính vẫn ở giữa một đám bụi thưa trải trong Hệ Mặt Trời.\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "### Ánh sáng hoàng đạo\r\n"
+          ]
+        ],
+        [
+          49,
+          17,
+          [
+            "Những hạt bụi nhỏ tán xạ ánh nắng về phía người quan sát. Ở một nơi thật tối vào lúc thích hợp trước bình minh hay sau hoàng hôn, ta có thể thấy một vệt sáng hình nón nghiêng từ chân trời lên dọc đường hoàng đạo.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Ngay cả ở nơi mắt không phân biệt được vệt sáng ấy, máy ảnh nhạy vẫn ghi nhận ánh sáng từ bụi. Nếu phần đang tìm chỉ chiếm một tỷ lệ nhỏ của tổng ánh sáng, sai số nhỏ trong ước tính phần bụi cũng có thể làm thay đổi nhiều kết quả cuối cùng.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Hãy hình dung cân một lá thư đặt trên chiếc khay nặng. Có thể đọc khối lượng cả khay lẫn thư rất chính xác, nhưng nếu chỉ đoán khay nặng bao nhiêu thì khối lượng lá thư vẫn chưa chắc chắn.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "### Ánh sáng nào được tính vào nền quang học?\r\n"
+          ]
+        ],
+        [
+          75,
+          23,
+          [
+            "Qua nhiều thế hệ sao, các thiên hà đã phát ánh sáng ra không gian. Những thiên hà sáng có thể được đếm riêng trong ảnh sâu. Những thiên hà mờ hơn, khi cộng lại, cũng có thể góp thành một nền sáng mà ta không tách được hết từng nguồn.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Nền quang học vũ trụ khác với bức xạ nền vi sóng. Một bên chủ yếu gắn với ánh sáng tích lũy từ các thiên hà. Bên kia là bức xạ nhiệt từ giai đoạn trước khi có những ngôi sao đầu tiên.\r\n"
+          ]
+        ],
+        [
+          103,
+          19,
+          [
+            "Trong nghiên cứu công bố năm 2021, dữ liệu New Horizons gợi ý sau khi tính phần đóng góp của thiên hà vẫn còn một lượng sáng dư. Kết quả thay đổi đáng kể tùy cách ước tính ánh sáng tán xạ của bụi trong Ngân Hà.\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "Có thể các cuộc khảo sát đã bỏ sót nhiều thiên hà mờ hơn dự tính. Cũng có thể thứ phải xem lại nằm gần hơn, ngay trong thiên hà của chúng ta. Muốn phân biệt, cần quan sát những vùng trời có lượng bụi khác nhau.\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "## Cách New Horizons tách ánh sáng ngoài Ngân Hà\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Bay xa Mặt Trời, New Horizons đi tới nơi cường độ ánh nắng yếu hơn và tác động của bụi liên hành tinh nhỏ hơn nhiều. Nhưng quãng đường xuyên qua Hệ Mặt Trời vẫn quá ngắn để đưa con tàu ra khỏi lớp bụi của Ngân Hà.\r\n"
+          ]
+        ],
+        [
+          131,
+          21,
+          [
+            "Trong khảo sát công bố năm 2024, nhóm nghiên cứu dùng máy ảnh LORRI trên tàu để đo 16 vùng trời ở vĩ độ thiên hà cao. Họ chọn những hướng ít ánh sáng tán xạ từ sao sáng và ít ánh sáng khuếch tán trong Ngân Hà.\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "### Che nguồn sáng chưa xong việc\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Một ngôi sao sáng có thể góp ánh sáng tản vào vùng đang đo dù ảnh của chính ngôi sao không nằm trong vùng ấy. Một quần thể sao rất mờ trong Ngân Hà lại có thể nằm ngay trong khung hình mà không sao nào đủ sáng để được nhận diện riêng.\r\n"
+          ]
+        ],
+        [
+          159,
+          23,
+          [
+            "Nhóm nghiên cứu phải ước tính cả 2 phần. Họ còn tính ánh sáng tản từ các thiên hà sáng và kiểm tra mức tín hiệu của máy ảnh. Tất cả đều góp vào sai số của con số cuối.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "### Dùng bản đồ hồng ngoại để ước tính bụi\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Một phần ánh sáng sao gặp bụi bị tán xạ. Một phần khác bị hấp thụ, làm hạt bụi ấm lên và phát bức xạ ở bước sóng dài hơn. Nhờ vậy, bản đồ phát xạ của bụi có thể cung cấp thông tin độc lập về lượng ánh sáng quang học bị tán xạ.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "Nhóm dùng dữ liệu Planck ở các bước sóng 350 và 550 micromét. Ngoài 16 trường quan sát chính còn có 8 trường dùng thêm cho việc hiệu chuẩn quan hệ giữa tín hiệu bụi và ánh sáng khuếch tán.\r\n"
+          ]
+        ],
+        [
+          191,
+          25,
+          [
+            "Điều cần kiểm tra là sau khi trừ phần dự đoán do bụi, những hướng có nhiều bụi hơn còn sáng hơn một cách có hệ thống hay không. Nếu còn, mô hình hiệu chỉnh có thể đang bỏ sót một phần ánh sáng gần.\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "Lợi ích của nhiều trường quan sát vì thế không chỉ là có thêm nhiều tấm ảnh để lấy trung bình. Sự khác biệt giữa các vùng trời còn giúp nhận ra một nguồn sai lệch chung.\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "## Phần ánh sáng còn dư có đáng kể không?\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "Trong dải bước sóng khoảng 0,4 đến 0,9 micromét, nhóm công bố cường độ nền quang học là 11,16 với độ bất định 1,65 nanowatt trên mét vuông trên steradian. Steradian là đơn vị góc khối, giúp ta so độ sáng trên những phần bầu trời có độ mở xác định.\r\n"
+          ]
+        ],
+        [
+          225,
+          21,
+          [
+            "Cũng theo đơn vị ấy, ánh sáng tích lũy từ các thiên hà được ước tính là 8,17 với độ bất định 1,18. Lấy 11,16 trừ 8,17 còn 2,99.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "### Vì sao 2,99 chưa phải một phát hiện mới?\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Phần dư có độ bất định 2,03. Chênh lệch so với 0 chỉ vào khoảng 1,5 lần độ bất định. Trong khi đó, bản thân tín hiệu nền quang học được đo với mức ý nghĩa 6,8 lần độ lệch chuẩn.\r\n"
+          ]
+        ],
+        [
+          253,
+          13,
+          [
+            "Hai câu hỏi có câu trả lời rất khác nhau. Có đo được nền quang học không? Có. Có cần một nguồn sáng mới ngoài các thiên hà để giải thích số đo không? Dữ liệu này chưa cho thấy cần.\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "Nếu lần đo sau làm độ bất định nhỏ đi mà phần dư vẫn giữ gần nguyên, ta sẽ có lý do mạnh hơn để tìm nguồn bổ sung. Nếu phần dư tiếp tục giảm sau mỗi lần hiểu rõ hơn về bụi, câu chuyện lại khác. Đó là cách kiểm tra một cách giải thích đơn giản thay vì chỉ viện đến dao cạo Ockham để kết thúc tranh luận.\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "## Ta đã đo được bóng tối đến đâu?\r\n"
+          ]
+        ],
+        [
+          273,
+          1,
+          [
+            "Một bức ảnh trông đen không cho biết bầu trời có phát sáng hay không. Với New Horizons, điều đáng kể là ta có thể đặt con số cạnh từng nguồn sáng và cạnh cả phần chưa biết chắc. Trong phạm vi ánh sáng đã đo, các thiên hà có thể giải thích toàn bộ nền mà chưa cần gọi thêm một nguồn bí ẩn.\r\n"
+          ]
+        ],
+        [
+          275,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "– [Ánh sáng sao hay bức xạ nền nhiều hơn?](https://nhavan.vn/bai-viet/anh-sang-vu-tru)\r\n"
+          ]
+        ],
+        [
+          279,
+          11,
+          [
+            "– [Huyền thoại về dải Ngân Hà trên bầu trời](https://nhavan.vn/bai-viet/huyen-thoai-ngan-ha)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:00:58.655370+07:00"
+    },
+    "kiem-tra-nhan-loai.md": {
+      "before": "f942537a39e9cfe37f992e4a24a42525e93796fe2703c34cdea72ff0dbb22c28",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung. Bài kiểm tra cuối cùng của nhân loại là gì? Bình phương cần tìm có thể là 16 hoặc 25 Bổ sung tags: danh gia mo hinh ai, mo hinh ngon ngu lon.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Bài kiểm tra cuối cùng của nhân loại đo gì?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · bài kiểm tra cuối cùng của nhân loại = 0 – 10 · 20270101-055714.csv · Bài kiểm tra cuối cùng của nhân loại đo gì?",
+        "Bổ sung tags: danh gia mo hinh ai, mo hinh ngon ngu lon."
+      ],
+      "sources": [
+        "https://lastexam.ai/",
+        "https://arxiv.org/abs/2501.14249",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "4cdbe341576472a0d4d457e44d33330612dd2323d35c3ed41cdc70a1706aac68",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Bài kiểm tra cuối cùng của nhân loại đo gì?\r\n",
+            "description: Một bộ đề gồm 2.500 câu hỏi khó cho ta biết gì về mô hình AI? Từ bài toán số nguyên đến đọc hình, phân biệt điểm đúng, mức tự tin và khả năng làm việc mới.\r\n"
+          ]
+        ],
+        [
+          18,
+          0,
+          [
+            "  - danh gia mo hinh ai\r\n",
+            "  - mo hinh ngon ngu lon\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Số nguyên nhỏ nhất có bình phương nằm giữa 15 và 26 là bao nhiêu? Nếu một mô hình trả lời 4, ta có trong tay một đáp án sai. Nhưng ta đã biết nó sai ở đâu chưa?_\r\n"
+          ]
+        ],
+        [
+          24,
+          15,
+          [
+            "Đây là ví dụ minh họa cho việc đọc đề, không phải kết quả chạy thử một mô hình cụ thể. Muốn biết một hệ thống có thực sự bỏ quên số âm, cần kiểm tra nó với nhiều cách hỏi và lưu lại cả những lần trả lời đúng.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "## Bài kiểm tra cuối cùng của nhân loại là gì?\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Bình phương cần tìm có thể là 16 hoặc 25. Có 4 số nguyên thỏa mãn là âm 5, âm 4, 4 và 5. Số nhỏ nhất là âm 5. Chỉ thêm chữ dương vào sau chữ nguyên, đáp án 4 lại đúng.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Khi nhiều mô hình cùng đạt điểm cao ở những bộ câu hỏi quen thuộc, người dùng khó biết mô hình nào tiến bộ ở những bài toán khó hơn. Nhóm xây dựng _Humanity’s Last Exam,_ trong đó có Dan Hendrycks, mời người có chuyên môn ở nhiều ngành đóng góp những câu hỏi khó nhưng có thể chấm theo đáp án xác định.\r\n"
+          ]
+        ],
+        [
+          48,
+          9,
+          [
+            "Theo trang dự án, bộ đề công khai đã hoàn thiện có 2.500 câu thuộc hơn 100 lĩnh vực. Một số câu đòi hỏi đọc hình ảnh. Có câu cho sẵn phương án, có câu yêu cầu người làm tự đưa ra một đáp án ngắn.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "### Chữ cuối cùng có nghĩa gì?\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Tên gọi bày tỏ tham vọng đẩy độ khó của dạng bài học thuật có đáp án xác định tới một giới hạn. Nó không có nghĩa hễ làm hết bộ đề thì một hệ thống đã giải quyết được mọi việc mà con người còn chưa biết cách làm.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Một nhà nghiên cứu có thể mất nhiều tháng mới nhận ra câu hỏi ban đầu đặt chưa đúng. Trong bài thi, người ra đề thường đã làm phần việc ấy. Họ chọn dữ kiện, xác định điều cần tìm và kiểm tra xem có thể phân xử các câu trả lời hay không.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "### Mô hình đang dùng những gì khi làm bài?\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Một mô hình ngôn ngữ học những quan hệ thống kê từ dữ liệu và tạo văn bản theo ngữ cảnh. Nhưng sản phẩm ta dùng còn có thể được nối với máy tính, công cụ tìm tài liệu hoặc một hệ thống xử lý ảnh. Kết quả của cả hệ thống không đương nhiên là kết quả của riêng mô hình khi thiếu các công cụ ấy.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Cho phép tra cứu có thể rất hợp với công việc của một biên tập viên. Muốn so điểm giữa 2 lần thử, vẫn phải ghi rõ lần nào có tra cứu, phiên bản nào được dùng, có bao nhiêu lần trả lời và ai chọn câu cuối.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "### Đọc đúng một tín hiệu và hiểu nó\r\n"
+          ]
+        ],
+        [
+          74,
+          47,
+          [
+            "Một hệ thống tìm kiếm ngoại hành tinh có thể nhận ra những lần độ sáng một ngôi sao giảm lặp lại trong dữ liệu Kepler. Việc khác là xác định tín hiệu có thể do 2 sao che nhau hay do một hành tinh đi qua. Thêm một việc nữa là quyết định cần đặt lịch kính để đo đại lượng nào tiếp theo.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "Chấm chính xác việc đầu không bảo đảm ta đã đo được 2 việc sau. Đây là lý do nên đọc vài câu cụ thể trong lĩnh vực mình quan tâm trước khi nhìn thứ hạng tổng hợp.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "## Khi nào một câu trả lời đúng chưa đủ?\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Trở về bài toán số nguyên. Nếu câu trả lời là âm 5, ta có thể thay khoảng 15 đến 26 bằng khoảng 24 đến 36, quy định không lấy 2 đầu mút. Lúc này chỉ còn 25 là số chính phương phù hợp. Nếu lại cho lấy cả 2 đầu mút, âm 6 mới là số nhỏ nhất.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Thay đổi có chủ ý từng điều kiện giúp phân biệt vài kiểu lỗi. Có hệ thống bỏ qua số âm, có hệ thống đọc không kỹ biên của khoảng, có hệ thống tính đúng nhưng đưa sai dấu trong dòng kết. Điểm của câu đầu không nói được điều nào trong số ấy.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "### Một câu hỏi có tiền đề đáng ngờ\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Hỏi một hiện tượng vật lý vi phạm định lý nào khác với hỏi nó có vi phạm định lý ấy không. Cách thứ nhất đã gợi rằng vi phạm là có thật. Một câu trả lời hữu ích có thể phải dừng lại để kiểm tra các giả thiết của định lý trước khi chiều theo cách đặt câu.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "### Nhìn thấy hay chỉ nhớ tên?\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Giả sử người hỏi muốn xác định ai đang thực hiện một động tác trong một đoạn phim có Michael Jackson. Nếu chỉ có tên video, hệ thống có thể dựa vào danh sách người tham gia. Danh sách ấy chưa cho biết ai hiện diện trong vài giây cụ thể.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Để kiểm tra khả năng đọc hình, phải cho biết mô hình được xem toàn đoạn, một khung hình hay chỉ một lời mô tả. Nếu muốn chấm nhận định về chuyển động, một ảnh tĩnh có khi còn thiếu dữ kiện ngay cả với người biết rõ tác phẩm.\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "### Đáp án và mức tự tin\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "Giả sử trong 100 câu mà hệ thống tự báo xác suất đúng 90%, nó chỉ đúng 60 câu. Với nhóm câu ấy, lời tự đánh giá cao hơn tỷ lệ đúng quan sát được 30 điểm phần trăm. Cần xem thêm những nhóm mức tin cậy khác mới có bức tranh đầy đủ.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Trang dự án công bố cả kết quả về độ chính xác lẫn độ hiệu chuẩn. Hai hệ thống có thể đúng cùng số câu nhưng khác xa ở chỗ một hệ thống thường tỏ ra rất chắc khi sai.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "## Từ điểm thi đến khả năng giải quyết việc mới\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Một câu đã được công bố rộng rãi có thể xuất hiện trong tài liệu mà một mô hình đời sau được tiếp xúc. Khi điểm tăng, cần xem nhóm đánh giá đã kiểm soát khả năng ấy như thế nào. Bản thân điểm cao không chứng minh mô hình đã ghi nhớ đề, cũng không đủ bác bỏ khả năng này.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "### Từ một câu hỏi đến một họ bài toán\r\n"
+          ]
+        ],
+        [
+          154,
+          83,
+          [
+            "Có thể giữ nguyên kỹ năng cần đánh giá nhưng thay số liệu, đổi hình vẽ hoặc đặt thêm một điều kiện làm lời giải quen thuộc không còn dùng được. Từng biến thể cần có đáp án được kiểm tra độc lập. Nếu vô tình tạo một câu có 2 đáp án đúng rồi chấm theo một đáp án, ta đang đo cả lỗi của người ra đề.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "### Nếu công việc là tìm điều chưa ai biết\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Với một giả thuyết khoa học mới, người đánh giá chưa có sẵn dòng đáp án để so. Họ phải hỏi giả thuyết có giải thích dữ liệu đã biết, dự đoán được điều gì chưa đo và có thể sai trong hoàn cảnh nào. Một bài thi đóng không theo dõi được hết quá trình ấy.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Với công việc biên tập, có thể thử một nhiệm vụ nhỏ hơn. Giao cho hệ thống 2 bản in có một câu khác nhau, yêu cầu chỉ ra chỗ khác, ghi đúng nguồn và nói rõ điều gì chưa đủ chứng cứ để kết luận. Chấm riêng việc nhận ra sai khác, độ chính xác khi dẫn văn bản và cách xử lý chỗ còn ngờ.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Muốn biết có thể giao việc đến đâu, nên tính thêm thời gian người biên tập bỏ ra để kiểm tra và sửa. Một bản trả lời nhanh nhưng có nhiều tên sách không tồn tại có thể làm cả công việc lâu hơn.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "## Một câu nên hỏi sau khi xem bảng điểm\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Hãy tìm một câu mô hình đã làm sai thuộc lĩnh vực bạn định dùng nó. Bạn có nhận ra lỗi ấy trước khi dùng câu trả lời không? Nếu cần chuyên gia mới phát hiện được, chi phí mời người kiểm tra vẫn là một phần của quyết định, dù điểm trung bình cao đến đâu.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "– [Vì sao AI hay đồng tình với người dùng?](https://nhavan.vn/bai-viet/ninh-hot-ai)\r\n"
+          ]
+        ],
+        [
+          256,
+          47,
+          [
+            "– [Nếu trí tuệ nhân tạo có ý thức, con người sẽ đối xử với nó như thế nào?](https://nhavan.vn/bai-viet/y-thuc-ai)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:00:58.655370+07:00"
+    },
+    "ky-nguyen-vu-tru.md": {
+      "before": "ada6a57d02314cc583903fc88eca243fee391f3b79d478683f626498b69a79c4",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung. Từ lạm phát đến những nguyên tử đầu tiên Câu trả lời tùy vào điều ta chọn làm đồng hồ cho lịch sử vũ trụ Bổ sung tags: lich su vu tru, nang luong toi.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vũ trụ đang ở kỷ nguyên thứ mấy?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · các kỷ nguyên vũ trụ = 0 – 10 · 20270101-055714.csv · Vũ trụ đang ở kỷ nguyên thứ mấy?",
+        "Bổ sung tags: lich su vu tru, nang luong toi."
+      ],
+      "sources": [
+        "https://science.nasa.gov/universe/overview/",
+        "https://science.nasa.gov/dark-energy/",
+        "https://arxiv.org/abs/astro-ph/9701131",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "fb5ce4ec8e8ceda45e114b99f86f977642b5444b4d143a375ccc0e81e14637db",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vũ trụ đang ở kỷ nguyên thứ mấy?\r\n",
+            "description: Vì sao có cách chia lịch sử vũ trụ thành 6 kỷ nguyên? Từ hạt nhân đầu tiên tới lúc năng lượng tối chi phối, tìm hiểu dấu mốc và giới hạn của cách chia này.\r\n"
+          ]
+        ],
+        [
+          13,
+          0,
+          [
+            "  - lich su vu tru\r\n",
+            "  - nang luong toi\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "_Sao vẫn đang ra đời, các thiên hà vẫn va vào nhau. Vậy vì sao có cách kể cho rằng kỷ nguyên của các ngôi sao đã nhường chỗ cho kỷ nguyên năng lượng tối?_\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "## Từ lạm phát đến những nguyên tử đầu tiên\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Câu trả lời tùy vào điều ta chọn làm đồng hồ cho lịch sử vũ trụ. Nếu theo dõi thành phần chi phối sự giãn nở, năng lượng tối đã vượt vật chất. Nếu theo dõi nơi ánh sáng nhìn thấy được phát ra, các ngôi sao vẫn giữ vai trò chính.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Cách chia dưới đây lấy 6 bước chuyển làm mốc. Có bước liên quan đến nhiệt độ, có bước liên quan đến nguồn sáng và có bước liên quan đến mật độ năng lượng. Đó là cách kể để dễ theo dõi, không phải một bộ niên đại duy nhất được mọi nhà vũ trụ học sử dụng.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "### Kỷ nguyên thứ nhất, lạm phát\r\n"
+          ]
+        ],
+        [
+          27,
+          35,
+          [
+            "Trong nhiều mô hình, trước giai đoạn nóng có một khoảng giãn nở gia tốc rất nhanh. Một miền nhỏ được kéo rộng đến mức các phần ngày nay ở rất xa nhau vẫn có thể từng chia sẻ những điều kiện ban đầu gần giống nhau.\r\n"
+          ]
+        ],
+        [
+          65,
+          11,
+          [
+            "Dấu vết cần tìm của giai đoạn này nằm trong cách các dao động mật độ ban đầu phân bố theo thang kích thước. Dữ liệu về bức xạ nền giúp kiểm tra các dự đoán ấy. Ta chưa có một bức ảnh chụp trực tiếp lúc lạm phát diễn ra.\r\n"
+          ]
+        ],
+        [
+          79,
+          11,
+          [
+            "Khi lạm phát chấm dứt trong vùng của chúng ta, năng lượng từng chi phối giai đoạn đó phải được chuyển sang các hạt và bức xạ để mở ra lịch sử nóng quen thuộc. Chi tiết của quá trình chuyển đổi còn tùy mô hình.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "### Kỷ nguyên thứ hai, các hạt và hạt nhân nhẹ\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Trong môi trường rất nóng, những vụ va chạm có thể liên tục tạo ra các cặp hạt và phản hạt. Khi nhiệt độ giảm, việc tạo mới những cặp nặng dần không theo kịp sự mất đi của chúng.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Quark và gluon bị giam trong các hạt tổ hợp như proton và neutron. Qua những phút đầu, khi deuteri không còn bị các photon năng lượng cao phá vỡ quá nhanh, các phản ứng tạo được nhiều hạt nhân heli 4.\r\n"
+          ]
+        ],
+        [
+          99,
+          27,
+          [
+            "Điều chưa có lúc này là một bầu trời trong suốt. Một hạt nhân đã bền không nhất thiết giữ được electron giữa môi trường đầy bức xạ năng lượng cao.\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "### Kỷ nguyên thứ ba, plasma nóng\r\n"
+          ]
+        ],
+        [
+          131,
+          23,
+          [
+            "Trong plasma, ánh sáng gặp electron tự do và bị tán xạ liên tiếp. Một photon có thể đi rất nhanh giữa 2 lần tán xạ nhưng sau nhiều lần đổi hướng, nó không đi xa theo đường thẳng được bao nhiêu.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Trong khi ấy, sự giãn nở làm mật độ vật chất và bức xạ giảm theo 2 nhịp khác nhau. Nếu khoảng cách cùng tăng gấp đôi, một thể tích đi theo dòng giãn nở lớn gấp 8. Mật độ vật chất không tương đối tính còn khoảng một phần 8.\r\n"
+          ]
+        ],
+        [
+          159,
+          25,
+          [
+            "Photon còn mất năng lượng do bước sóng bị kéo dài. Mật độ năng lượng bức xạ vì vậy còn một phần 16. Hệ quả là vật chất có thể vượt bức xạ về mật độ năng lượng từ trước khi vũ trụ trở nên trong suốt.\r\n"
+          ]
+        ],
+        [
+          187,
+          23,
+          [
+            "Đến khoảng 380.000 năm sau Big Bang, nhiệt độ đã giảm đủ để phần lớn proton giữ được electron. Số electron tự do giảm mạnh. Ánh sáng ít bị cản trở và từ đó có thể truyền qua những quãng đường rất dài.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "Ta vẫn thu được ánh sáng cổ ấy dưới dạng nền vi sóng. Điều tưởng như nghịch lý là sau lúc vũ trụ trở nên trong suốt lại đến thời kỳ thường được gọi là kỷ nguyên tối.\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "## Từ đêm tối tới kỷ nguyên thứ sáu\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "Từ đây, ta có thể theo dõi lịch sử vũ trụ qua một câu hỏi khác. Ánh sáng chiếu lên vật chất giữa các thiên hà đến từ đâu?\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "### Kỷ nguyên thứ tư, bầu trời chưa có sao\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Độ trong cho biết ánh sáng có đi được xa hay không. Độ sáng còn tùy có nguồn nào đang phát. Khi bức xạ ban đầu đã dịch dần về những bước sóng mắt không thấy mà các sao đầu tiên chưa ra đời, bầu trời thiếu những nguồn sáng điểm như ta biết ngày nay.\r\n"
+          ]
+        ],
+        [
+          223,
+          15,
+          [
+            "Ở các vùng đặc hơn trung bình, hấp dẫn tiếp tục kéo vật chất về. Khí tụ lại, nguội đi và ở một số nơi có thể co đủ sâu để bắt đầu phản ứng tổng hợp hạt nhân.\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "### Kỷ nguyên thứ năm, sao và thiên hà\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "Các ngôi sao đầu tiên không bật sáng cùng lúc. Bức xạ năng lượng cao từ những nguồn sáng sớm ion hóa hydro chung quanh. Theo thời gian, những vùng ion hóa rộng thêm, gặp nhau và làm thay đổi môi trường giữa các thiên hà.\r\n"
+          ]
+        ],
+        [
+          245,
+          15,
+          [
+            "Các thế hệ sao còn làm giàu môi trường bằng những nguyên tố nặng hơn heli. Những đám mây sinh ra về sau có vật liệu để tạo hành tinh đá rất khác với đám khí gần như chỉ có hydro và heli thuở đầu.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "### Kỷ nguyên thứ sáu, năng lượng tối chi phối\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "Trong mô hình có hằng số vũ trụ, mật độ năng lượng của thành phần này gần như giữ nguyên trong khi mật độ vật chất giảm. Đến một thời điểm, năng lượng tối chiếm phần lớn tổng mật độ năng lượng.\r\n"
+          ]
+        ],
+        [
+          267,
+          21,
+          [
+            "Thời điểm giãn nở bắt đầu tăng tốc và thời điểm 2 mật độ bằng nhau không trùng nhau. Theo phương trình gia tốc của thuyết tương đối rộng, áp suất cũng tham gia. Nếu bỏ qua bức xạ, sự tăng tốc đã có thể bắt đầu khi mật độ năng lượng của hằng số vũ trụ vượt một nửa mật độ năng lượng vật chất.\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "Vì vậy, nói đang ở kỷ nguyên thứ sáu không có nghĩa những việc thuộc kỷ nguyên thứ năm đã dừng lại. Ngay trong Ngân Hà, những đám mây phân tử vẫn đang sinh sao.\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "## Điều gì có thể xảy ra trong tương lai xa?\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "Giả sử hằng số vũ trụ tiếp tục giữ nguyên và sự giãn nở tăng tốc kéo dài. Những thiên hà xa không liên kết hấp dẫn với chúng ta sẽ ngày càng khó quan sát. Ánh sáng của chúng dịch về bước sóng dài hơn và tới ngày càng thưa.\r\n"
+          ]
+        ],
+        [
+          297,
+          19,
+          [
+            "Điều đó không kéo giãn từng hệ hành tinh theo cùng tỷ lệ. Một hành tinh và sao chủ có thể tiếp tục chuyển động quanh khối tâm rất lâu sau khi tín hiệu từ nhiều thiên hà xa đã mờ hẳn.\r\n"
+          ]
+        ],
+        [
+          319,
+          1,
+          [
+            "### Khi những sao sống lâu nhất cũng tắt\r\n"
+          ]
+        ],
+        [
+          321,
+          1,
+          [
+            "Khí lạnh dùng để tạo sao dần cạn hoặc trở nên khó tập hợp. Những sao nhẹ nhất tiêu thụ nhiên liệu rất chậm nên còn tỏa sáng lâu sau các sao lớn. Nếu tiếp tục chia lịch sử theo nguồn sáng, sau thời kỳ sao còn có thể nói tới thời kỳ các tàn dư sao.\r\n"
+          ]
+        ],
+        [
+          323,
+          1,
+          [
+            "Trong tính toán bán cổ điển của Stephen Hawking, lỗ đen có nhiệt độ và có thể mất khối lượng qua bức xạ. Chỉ khi lượng năng lượng phát ra vượt phần nhận vào, lỗ đen mới nhỏ dần. Với những lỗ đen thiên văn lớn, quá trình ấy nếu diễn ra sẽ kéo dài vượt xa tuổi vũ trụ hiện nay.\r\n"
+          ]
+        ],
+        [
+          325,
+          1,
+          [
+            "Những dự báo xa hơn còn tùy độ bền của vật chất, tính chất năng lượng tối và cách mô tả giai đoạn cuối của sự bay hơi lỗ đen. Phần này của niên biểu là ngoại suy, không có mức chắc chắn như phép đo nhiệt độ nền vi sóng.\r\n"
+          ]
+        ],
+        [
+          327,
+          1,
+          [
+            "## Chữ cuối cùng phụ thuộc vào giả thiết nào?\r\n"
+          ]
+        ],
+        [
+          329,
+          1,
+          [
+            "Nếu năng lượng tối là một hằng số thực sự, có thể không còn lần đổi ngôi nào nữa về thành phần chi phối sự giãn nở. Nhưng nếu lịch được đánh theo sự xuất hiện và tàn lụi của các nguồn sáng, vẫn còn nhiều mốc phía trước. Cùng một vũ trụ có thể đã ở kỷ nguyên cuối theo chiếc đồng hồ này và còn rất sớm theo chiếc đồng hồ khác.\r\n"
+          ]
+        ],
+        [
+          331,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          333,
+          1,
+          [
+            "– [Big Bang có phải khởi đầu của vũ trụ?](https://nhavan.vn/bai-viet/khoi-dau-vu-tru)\r\n"
+          ]
+        ],
+        [
+          335,
+          31,
+          [
+            "– [Vũ trụ nguội dần qua các bậc thang năng lượng](https://nhavan.vn/bai-viet/bac-thang-nang-luong)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:00:58.655370+07:00"
+    },
+    "lao-hoa-dau-chan.md": {
+      "before": "f40a86ef96777fcfe5af0ec9c599fe5c13eefee52163f0e02a9b80990226f4b5",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: dich chuyen do hap dan, dong ho nguyen tu.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao đồng hồ ở đầu chạy nhanh hơn ở chân?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · đầu già nhanh hơn chân = 0 – 10 · 20270101-055714.csv · Vì sao đồng hồ ở đầu chạy nhanh hơn ở chân?",
+        "  W L92: kiểm tra thuật ngữ có thông dụng: JILA",
+        "Bổ sung tags: dich chuyen do hap dan, dong ho nguyen tu."
+      ],
+      "sources": [
+        "https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale",
+        "https://www.nature.com/articles/s41586-021-04349-7",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "5c7a24483ef4a5c3a03e1e228eb2ae8c89d9e62ce784418af9dc556c8454dcff",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao đồng hồ ở đầu chạy nhanh hơn ở chân?\r\n",
+            "description: Một chiếc đồng hồ ở gần đầu chạy nhanh hơn đồng hồ dưới chân bao nhiêu sau 1 năm? Từ độ cao đến dịch chuyển đỏ hấp dẫn và phép đo với đồng hồ nguyên tử.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - dich chuyen do hap dan\r\n",
+            "  - dong ho nguyen tu\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Nếu đặt một đồng hồ ở ngang đầu và một đồng hồ dưới chân, chiếc ở trên sẽ tích lũy thêm khoảng 5 nano giây sau 1 năm, khi 2 chiếc đứng yên và chênh nhau 1,5 mét gần mặt đất._\r\n"
+          ]
+        ],
+        [
+          42,
+          7,
+          [
+            "Khi nói đầu già nhanh hơn chân, điều vật lý cho phép so sánh là thời gian riêng dọc theo 2 vị trí ấy. Con số vài phần tỷ giây không phải dự báo da mặt lão hóa nhanh hơn da chân bao nhiêu.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "## Càng cao, đồng hồ chạy nhanh hơn bao nhiêu?\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Gần mặt đất, với 2 đồng hồ đứng yên so với phòng thí nghiệm và chênh nhau một độ cao nhỏ, có thể ước tính chênh lệch tốc độ chạy bằng cách lấy gia tốc trọng trường nhân với độ cao rồi chia cho bình phương tốc độ ánh sáng.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Lấy gia tốc trọng trường khoảng 9,8 mét trên giây bình phương, độ cao 1,5 mét và tốc độ ánh sáng gần 300 triệu mét mỗi giây. Tỷ lệ chênh lệch vào khoảng 1,6 phần 10 triệu tỷ. Muốn biết sau 1 năm 2 đồng hồ lệch nhau bao nhiêu, nhân tỷ lệ ấy với khoảng 31,6 triệu giây.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Kết quả xấp xỉ 5 phần tỷ giây. Với 80 năm liên tục ở đúng 2 độ cao ấy, độ lệch mới vào khoảng 0,4 phần triệu giây. Đó là phép tính cho 2 chiếc đồng hồ đặt cố định, chưa phải lịch sử chuyển động của một người thật.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "## Vì sao người ở mỗi nơi vẫn thấy đồng hồ chạy đúng?\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Nếu người trên tầng cao mang theo một đồng hồ tốt và mọi dụng cụ để kiểm tra nó, họ vẫn thấy một giây kéo dài đúng một giây. Người ở dưới cũng vậy. Khác biệt chỉ lộ ra khi họ tìm cách đối chiếu tín hiệu giữa 2 nơi hoặc đưa đồng hồ về so sau những hành trình đã biết.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "### Một chiếc đồng hồ dùng nguyên tử\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Nguyên tử có những mức năng lượng xác định. Muốn làm nguyên tử chuyển giữa 2 mức, ta có thể dùng ánh sáng với tần số thích hợp. Đồng hồ nguyên tử dùng một chuyển mức như vậy làm chuẩn để giữ nhịp cho bộ dao động.\r\n"
+          ]
+        ],
+        [
+          68,
+          41,
+          [
+            "Trong cùng điều kiện tại chỗ, nguyên tử cùng loại ở cả 2 phòng vẫn cho người làm thí nghiệm cùng một chuẩn. Không phải cứ đem nguyên tử lên cao là cấu trúc của nó bị đổi thành một loại đồng hồ khác.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Vậy vì sao người trên lại có thể nhận ra đồng hồ dưới chân chạy chậm? Bí quyết nằm ở việc gửi tín hiệu từ nơi này đến nơi kia và so tần số nhận được với chuẩn tại nơi nhận.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "## Từ ánh sáng đổi tần số đến thí nghiệm trong tháp\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Chiếu một chùm sáng từ chân tháp lên đỉnh. Ở trên, khi so với nguồn cùng loại đặt cạnh mình, người quan sát nhận được tần số thấp hơn. Ánh sáng đi lên bị dịch đỏ hấp dẫn. Nếu gửi ánh sáng xuống dưới, dấu của hiệu ứng đảo lại.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "### Đừng nhầm với tiếng còi tàu\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Khi đoàn tàu chạy ra xa, người đứng ở ga nghe tiếng còi trầm hơn do chuyển động tương đối. Trong thí nghiệm với tháp, nguồn và máy thu có thể cùng đứng yên so với tòa nhà mà vẫn có chênh lệch tần số.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Chính vì chuyển động cũng gây dịch tần số, ta có thể dùng một chuyển động nhỏ được kiểm soát để bù độ dịch do hấp dẫn. Đó là ý tưởng giúp đo một hiệu ứng tưởng như quá bé để nhận ra.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "### Thí nghiệm Pound và Rebka\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Robert Pound và Glen Rebka dùng bức xạ gamma gắn với chuyển mức của hạt nhân sắt 57 trong một tháp tại Đại học Harvard. Hiệu ứng Mössbauer cho phép phát và hấp thụ bức xạ với độ rộng vạch rất nhỏ trong vật rắn.\r\n"
+          ]
+        ],
+        [
+          128,
+          41,
+          [
+            "Đặt nguồn và bộ hấp thụ ở độ cao khác nhau khiến tần số tới bị lệch khỏi điều kiện cộng hưởng. Khi điều chỉnh chuyển động tương đối để bù lại, người nghiên cứu có thể suy ra độ dịch hấp dẫn từ mức bù cần thiết.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Trong phép đo này, tần số đóng vai trò cầu nối giữa 2 vị trí. Chênh lệch thế hấp dẫn làm thay đổi cách 2 nơi so nhịp với nhau. Không cần một người đứng ngoài vũ trụ cầm đồng hồ tuyệt đối làm trọng tài.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "## Đồng hồ nguyên tử phân biệt được độ cao nào?\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Năm 2022, nhóm nghiên cứu tại JILA công bố phép đo dịch chuyển đỏ hấp dẫn ngay trong một mẫu nguyên tử stronti có kích thước theo chiều cao cỡ milimét. Họ có thể so những phần nằm ở độ cao khác nhau của cùng mẫu.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "### Vì sao không dùng đồng hồ đeo tay?\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Với chênh cao 1 milimét, tỷ lệ chênh nhịp chỉ cỡ một phần 10 tỷ tỷ. Biến đổi nhiệt độ, từ trường, chuyển động và ảnh hưởng của ánh sáng dùng để giữ nguyên tử đều có thể che lấp nó. Muốn nhận ra tín hiệu nhỏ, cần theo dõi cả những yếu tố có thể làm lệch tần số chuẩn.\r\n"
+          ]
+        ],
+        [
+          182,
+          35,
+          [
+            "Đồng hồ đủ chính xác còn gợi ra một cách làm trắc địa. Nếu biết 2 đồng hồ giống nhau chạy lệch bao nhiêu sau khi đã hiệu chỉnh các ảnh hưởng khác, có thể suy ra chênh lệch thế trọng trường giữa 2 nơi.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Độ cao hình học không phải lúc nào cũng cho trọn câu trả lời. Trái Đất quay, có địa hình và phân bố khối lượng không đều. Khi so 2 phòng thí nghiệm ở rất xa nhau, cần xác định thế trọng trường tại từng nơi và tính cả cách truyền tín hiệu.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "## Nếu nằm xuống thì sao?\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Nằm ngang trên mặt phẳng gần như cùng thế trọng trường, ta làm phần chênh do độ cao giữa đầu và chân nhỏ đi rất nhiều. Đứng dậy, chênh lệch ấy lại xuất hiện. Điều đã tích lũy trước đó không tự mất đi.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Còn nếu muốn biết vì sao các mô trong cơ thể lão hóa khác nhau, ta phải trở về với sinh học. Đồng hồ nguyên tử đo được một khoảng thời gian có thật, nhưng khoảng ấy quá nhỏ để giải thích những khác biệt ta nhìn thấy trong gương.\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          230,
+          1,
+          [
+            "– [Chiều thời gian khác chiều không gian ở đâu?](https://nhavan.vn/bai-viet/ket-cau-thoi-gian)\r\n"
+          ]
+        ],
+        [
+          232,
+          11,
+          [
+            "– [Liệu có thể du hành ngược thời gian?](https://nhavan.vn/bai-viet/du-hanh-thoi-gian)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:00:58.655370+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G25 – Biên tập bài 29 đến 32 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T06:00:58.655370+07:00"
+}

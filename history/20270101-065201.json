@@ -1,0 +1,265 @@
+{
+  "session_id": "20270101-065201",
+  "started": "2027-01-01T06:52:01.153669+07:00",
+  "version": "1.3.14",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "an-nhien-con-mua.md": {
+      "before": "4ba951457a4d309ac527e3f2d0da986857ed103f10d6dfee8c11a3650849baa5",
+      "state": "qa-required",
+      "summary": "Phục hồi mạch từ âm thanh đột ngột đến cảm giác trú ẩn, giới hạn của giả thuyết tiến hóa, sự gần gũi giữa phố, giấc ngủ, thời gian chờ đợi, vô thường và đường đi của nước. Giữ nguyên các câu ở dòng 46, 102, 152, 166, 214 và 252 một lần trong ngữ cảnh, không gán tác dụng chữa bệnh cho bản thu.",
+      "body_review": {
+        "before": 4318,
+        "after": 8102,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-054442",
+        "sha256": "07acb886dcbbdded9a58a0a4d06b83478d56c29e1bbe978d5da3a453ee3ae940",
+        "before": 10094,
+        "after": 8102,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 10094, trước khôi phục 4318, sau 8102"
+      ],
+      "sources": [
+        "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+        "https://ads.google.com/aw/keywordplanner/home",
+        "https://doi.org/10.1073/pnas.2013097118",
+        "https://doi.org/10.1016/j.smrv.2020.101385",
+        "https://www.epa.gov/soakuptherain/soak-rain-rain-gardens"
+      ],
+      "after": "7476ca1009e9cc69e18d8ef71bc6b6c7f02aa0d39d4c6050eda0801d8e31efc4",
+      "delta": [
+        [
+          35,
+          0,
+          [
+            "Hãy thử gõ nhẹ đầu ngón tay lên mặt bàn, rồi vẫn ngón tay ấy, gõ vào thành một chiếc cốc rỗng. Cốc ngân lên một tiếng khác. Nếu trong cốc đã có nước, tiếng ngân lại đổi. Giọt mưa cũng gặp trên đường xuống biết bao nhiêu thứ có thể lên tiếng theo cách riêng của mình.\r\n",
+            "\r\n",
+            "Dưới một gốc cây, lúc mới mưa ta nghe những tiếng chạm rất khẽ, cách quãng. Một lát sau ở ngay chỗ ấy, những giọt lớn bắt đầu rơi từ đầu lá. Có giọt chưa kịp rơi đã bị một cơn gió hất sang lá khác. Người đứng dưới gốc cây nghe được cả trận mưa từ trên cao xuống lẫn trận mưa nhỏ vừa thành hình trên những tầng lá thấp hơn.\r\n",
+            "\r\n",
+            "Bởi vậy, nếu muốn biết trong tiếng mưa có nhiều âm trầm hay âm cao, trước hết phải hỏi người cầm máy đã đứng ở đâu. Đặt máy ngoài hiên, ta có thể thu cả tiếng nước chảy ồ ồ trong ống. Mang máy vào phòng, khép cánh cửa kính lại, một số tiếng nhỏ đã khó nghe. Dời đi chưa được mấy bước, ta có 2 bản thu rất khác về cùng một buổi chiều.\r\n",
+            "\r\n",
+            "Có người tìm tiếng mưa trong mục tiếng ồn trắng của một ứng dụng. Cái tên ở đấy giúp họ tìm được thứ thường dùng để nghe lúc đọc hoặc nghỉ. Nếu muốn biết âm thanh ấy có đúng là tiếng ồn trắng theo nghĩa vừa nói hay không, ta phải xem năng lượng của bản thu phân bố theo tần số thế nào. Chỉ nhìn bức ảnh ô cửa đọng nước trên màn hình thì chưa biết được.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          38,
+          0,
+          [
+            "\r\n",
+            "### Một tiếng động đột ngột\r\n",
+            "\r\n",
+            "_chiến đấu hoặc bỏ chạy_\r\n",
+            "\r\n",
+            "Thử nghĩ đến một tiếng cửa đóng mạnh ở gian ngoài. Nếu vừa trông thấy người nhà tất tả chạy ra đóng cửa cho khỏi tạt, mình có thể đọc tiếp trang sách. Cũng tiếng ấy, vào lúc biết trong nhà chỉ có mình, hẳn mình sẽ đứng dậy xem. Cánh cửa đã khép rồi, tiếng động cũng đã dứt. Cái khiến mình chưa ngồi xuống được là còn chưa biết ai vừa đóng cửa.\r\n",
+            "\r\n",
+            "Khi mưa nổi lên, có những tiếng như thế chìm đi giữa rất nhiều tiếng khác. Có tiếng vẫn nghe rõ nhưng mình đoán được nó từ đâu tới. Gió vừa thốc qua, tàu lá chuối đập vào vách, lát nữa gió tới nó sẽ lại đập vào vách. Hai cái dễ chịu ấy hơi khác nhau. Một đằng mình khỏi nghe. Một đằng nghe mà khỏi phải đi tìm cho ra chuyện gì vừa xảy đến.\r\n",
+            "\r\n",
+            "Còn tiếng nước rơi vào thau, dù nhỏ, có thể là lời nhắc chỗ dột năm ngoái vẫn chưa sửa xong. Bao giờ thì đầy thau? Đã kê đúng chỗ chưa? Dưới chỗ dột có ổ điện nào không? Lúc ấy việc giúp mình ngủ lại có lẽ là tìm được một cái chậu lớn hơn và chuyển mấy món đồ đi chỗ khác.\r\n"
+          ]
+        ],
+        [
+          57,
+          0,
+          [
+            "Cũng có một thứ yên lặng rất lạ khi mưa vừa tạnh hẳn. Chiếc quạt vẫn quay, xe vẫn qua đầu ngõ. Đáng lẽ bớt đi cả một trận mưa thì phải nghe rõ những tiếng còn lại ngay. Vậy mà trong chốc lát, điều mình nhận ra trước nhất lại là căn nhà vừa mất đi một tiếng gì.\r\n",
+            "\r\n",
+            "Nếu có người hỏi mưa tạnh từ giây nào, chắc khó trả lời. Mới đây thôi còn phải nói lớn cho người ngồi bên nghe. Bây giờ nghe rõ cả tiếng họ đặt tách trà xuống đĩa. Mình nhận ra mưa đã dứt nhờ nghe lại một tiếng khác, nhỏ đến nỗi ngày thường chẳng mấy khi để ý.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          67,
+          0,
+          [
+            "### Một mái nhà nhìn từ 2 phía\r\n",
+            "\r\n",
+            "Có một cách kể rất gợi hình về niềm vui được trú mưa. Người xưa đi kiếm ăn gặp mưa, tìm được một hốc đá khô ráo, lùi vào trong, ngồi nhìn nước đổ thành màn trước cửa hang. Ngày nay, mỗi khi kéo ghế lại gần cửa sổ, phải chăng ta còn tìm lại cảm giác của người đã ngồi trong hốc đá ấy?\r\n",
+            "\r\n",
+            "Câu chuyện làm mình muốn tìm một chỗ đủ gần để nghe mưa mà vẫn đủ xa để những hạt nước không bắn vào trang sách. Nhưng từ chỗ có thể hình dung ra niềm vui của người xưa đến chỗ biết họ thật sự trải qua một trận mưa như thế nào còn xa. Hốc đá có thể là chỗ trú. Cũng có thể nước trên sườn núi sắp theo đúng lối ấy mà tràn xuống.\r\n",
+            "\r\n",
+            "Ngay với một đứa trẻ trong nhà hôm nay, ta còn có thể kể sai. Thấy nó đang ngồi im bên cửa sổ, ta đoán nó thích mưa giống mình. Hỏi ra mới biết nó đang nhìn xem sân đã khô chưa để xuống đá bóng. Người lớn trong nhà có khi còn nhớ mãi buổi chiều yên tĩnh ấy. Đứa trẻ chỉ nhớ một trận bóng hụt.\r\n",
+            "\r\n",
+            "Muốn biết có bao nhiêu phần trong cảm giác an toàn của mình đến từ những lần được người khác chăm sóc, ta còn có thể lần về những việc nhỏ hơn. Ai đã đem áo quần vào trước khi ướt? Ai bắc cái ghế cho mình ngồi xa chỗ gió lùa? Ai cầm ô đứng đợi ở cổng trường để lúc chạy ra mình đã thấy có chỗ mà chạy tới?\r\n",
+            "\r\n",
+            "Qua nhiều năm, những việc ấy có thể lùi xa đến nỗi trong trí nhớ chỉ còn một mái hiên và tiếng nước đổ. Mãi đến hôm mình cầm ô đi đón một đứa trẻ khác, đứng ngóng từ lúc cổng trường còn đóng, mới hiểu buổi chiều năm ấy dưới mái hiên đã có người phải đợi bao lâu.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          72,
+          0,
+          [
+            "\r\n",
+            "_Cho nên, một cơn mưa bụi, hay một cơn mưa rào dù ít hay nhiều cũng khơi lên sự gần gũi, thân thuộc với thiên nhiên mà nhiều người đang tìm kiếm…_\r\n",
+            "\r\n",
+            "Nếu nhắm mắt lại, nghe mưa trên lá, ta còn có thể đoán ngoài kia gió vừa đổi chiều. Cành cây ở cửa sổ bên này đã thôi quệt vào tường, tiếng lá bên cửa sổ kia bỗng rộ lên. Mở mắt ra, cây nghiêng thật. Niềm vui đôi khi chỉ là đoán trúng một chuyện nhỏ đang xảy ra ngay cạnh chỗ mình ngồi.\r\n",
+            "\r\n",
+            "Những ngày nắng, chiếc cây ấy vẫn đứng đấy. Qua ô cửa đóng kín, nhìn nó lâu ngày thành quen, mình dễ coi nó như một phần của khung cảnh đã có sẵn. Mưa xuống mới thấy cây làm biết bao nhiêu việc. Tàu lá nặng trĩu rồi bật lên, cành thấp đổ nước xuống lối đi, con chim dưới tán nhảy từ nhánh này sang nhánh khác tìm chỗ ráo.\r\n",
+            "\r\n",
+            "Có lẽ cũng nên hỏi khi nói gần thiên nhiên, ta muốn gần đến đâu. Ta thích thấy mấy con chim rúc vào tán cây, chưa chắc đã vui nếu chúng tìm vào trong bếp. Ta thích gió đưa hơi nước đến gần, rồi khép ngay cửa khi mưa bắt đầu tạt vào nhà. Chính cái then cửa trong tầm tay cho phép ta ngồi sát cơn mưa đến thế.\r\n"
+          ]
+        ],
+        [
+          79,
+          0,
+          [
+            "Có một khác biệt nữa giữa nghe một bản thu trong phòng và ngồi ngoài trời. Trong phòng, ta có thể giữ nguyên chỗ ngồi, ánh sáng, nhiệt độ, chỉ đổi thứ phát ra từ loa. Ngoài trời, lúc mưa đến, gió cũng có thể vừa nổi lên. Người ngồi cùng vừa thôi nói chuyện. Gánh hàng bên đường vừa được dọn vào trong. Nếu sau đó thấy mình bớt mệt, thật khó chia phần công lao cho riêng từng việc.\r\n",
+            "\r\n",
+            "Hãy thử đổi câu hỏi. Ta muốn biết tiếng nước dễ chịu hơn tiếng xe hay muốn biết mở thêm tiếng nước trong khi xe vẫn chạy có giúp mình bớt mệt không? Lần đầu, ta nghe riêng từng bản thu. Lần sau, bản tiếng xe phải được giữ lại. Nếu không để ý xem người làm thí nghiệm đã cho nhóm kia nghe gì, ta rất dễ đem câu trả lời của việc trước dùng cho việc sau.\r\n",
+            "\r\n",
+            "Một điều nữa đáng nhớ khi đọc những con số trong nghiên cứu là người tham gia có thể được hỏi họ thấy khó chịu đến đâu, hoặc được giao làm một việc cụ thể để xem họ làm tốt đến đâu. Có lúc ta rất thích ngồi nghe nước chảy đến nỗi quên cả việc đang làm. Đem buổi chiều ấy cho điểm, người đi nghỉ và người cần hoàn tất công việc trước khi về hẳn sẽ cho 2 điểm khác nhau.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          80,
+          0,
+          [
+            "\r\n",
+            "### Những tiếng còn nghe được giữa phố\r\n",
+            "\r\n",
+            "_Sự an toàn này trong môi trường thành thị dường như khó kiếm một cách trọn vẹn bởi nhà cửa, xe cộ và cả sự ồn ào nữa…_\r\n",
+            "\r\n",
+            "Có những con đường ta đi qua mỗi ngày mà chỉ biết âm thanh của chúng vào một giờ duy nhất. Giờ người lớn đi làm, trẻ con đi học, hàng quán vừa dọn ra, dưới lòng đường tiếng xe nối nhau. Một hôm ghé lại vào buổi trưa mưa, mình mới có dịp nghe nước từ trên cao rơi xuống tấm bạt của hàng sửa xe, rồi từ chỗ tấm bạt võng xuống đổ từng đợt vào cái xô đặt bên chân cột.\r\n",
+            "\r\n",
+            "Chiếc xô ấy có thể đã được đặt ở đấy từ đầu mùa mưa. Người bán hàng biết lúc nào nên nhấc một góc bạt cho nước thoát. Khách qua đường biết chỗ nào dưới mái che không nên đứng. Mỗi người thuộc một ít về cơn mưa ở góc phố của mình. Gộp lại, có lẽ ta sẽ được một tấm bản đồ khác hẳn tấm bản đồ chỉ ghi tên đường.\r\n",
+            "\r\n",
+            "Nếu một ngày cửa hàng dọn đi, mái bạt cũng được tháo xuống, tiếng nước quen ấy mất theo. Trận mưa sau vẫn đủ nước, đủ gió, có khi còn lớn hơn. Chỉ người hay đứng chờ dưới tấm bạt mới nhận ra góc đường vừa thiếu một tiếng rất riêng.\r\n",
+            "\r\n",
+            "Trong phần khảo sát âm thanh ngoài trời, nhóm Buxton xem xét 221 địa điểm thuộc 68 công viên quốc gia ở Mỹ. Chỉ 11,3% số điểm khảo sát vừa có nhiều âm thanh tự nhiên vừa ít tiếng động do con người tạo ra. Đó là tỷ lệ địa điểm trong cuộc khảo sát ấy, không phải phần thời gian ta còn nghe được thiên nhiên trong một ngày.\r\n",
+            "\r\n",
+            "Chẳng hạn, ở một bờ suối cạnh đường đi, tiếng nước có thể còn nghe được suốt lúc một đoàn người đi qua. Nếu ngồi ghi vào sổ những lúc nghe tiếng người và những lúc nghe tiếng nước, ta sẽ có những quãng giờ nằm trong cả 2 cột. Đếm hết số phút ở cột này rồi trừ khỏi thời gian ngồi nghe chưa chắc ra số phút ở cột kia.\r\n",
+            "\r\n",
+            "Thử mang 2 cột ấy về một góc phố trong mưa. Khi chiếc xe buýt dừng ở trạm, ta nghe tiếng phanh, tiếng cửa mở, tiếng người gọi nhau xuống xe. Đến khi xe đi, những tiếng kia cũng đi theo. Còn nước từ mép mái nhà chờ vẫn rỏ xuống đúng chỗ cũ. Có khi suốt lúc xe dừng, tai ta vẫn nghe cả tiếng nước mà trí nhớ chỉ giữ lại câu người đứng cạnh vừa nói.\r\n"
+          ]
+        ],
+        [
+          97,
+          0,
+          [
+            "Có lời gợi ý dễ thương thế này.\r\n",
+            "\r\n",
+            "_Cho nên, những khi bạn mệt mỏi hay quá sức chịu đựng một chuyện nào đó. Nhưng xung quanh chẳng có lấy một cơn mưa để có được sự bình yên, hãy tự bật một bản nhạc, một giai điệu có kèm tiếng mưa…_\r\n",
+            "\r\n",
+            "Thử nghe một lần với cả phần nhạc. Tiếng đàn vừa chậm lại, mình đã chờ câu hát sắp tới. Có lúc câu hát kéo theo một kỷ niệm, hết cả bản rồi mà không nhớ mưa có ngớt đoạn nào không. Tắt nhạc, chỉ để tiếng nước, căn phòng bỗng rộng ra. Cái mình muốn nghe tối nay có lẽ là tiếng mưa. Cũng có thể hôm khác lại phải có đúng giọng hát ấy.\r\n",
+            "\r\n",
+            "Một bản thu còn cho mình làm được việc mà ngồi bên hiên không làm được. Đang nghe mưa trên mái lá, mình có thể đổi sang tiếng mưa rơi xuống mặt hồ. Đang giữa một trận mưa rào có thể lui về lúc nước còn nhỏ từng giọt. Thử đổi vài lần, biết đâu ta hiểu rõ hơn điều mình vẫn gọi gọn là thích nghe mưa.\r\n",
+            "\r\n",
+            "Người này thích tiếng nước rải đều trên một khoảng rộng. Người kia muốn thỉnh thoảng có một tiếng chim, một tiếng xe lướt qua, một giọng ai đó gọi nhau từ xa. Nếu lấy hết những tiếng xen vào ấy đi cho bản thu được sạch, có khi ta cũng lấy mất cái làm cho người nghe nhận ra đấy là một buổi chiều ở quê nhà.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          100,
+          0,
+          [
+            "\r\n",
+            "### Dễ chịu khi nằm xuống và ngủ được cả đêm\r\n",
+            "\r\n",
+            "Có một khoảng ngắn lúc vừa tắt đèn mà tiếng xe ngoài phố bỗng nghe rõ khác thường. Ban nãy còn có tiếng mình lật sách, tiếng người bên cạnh nói chuyện, tiếng ghế kéo trên sàn. Bây giờ từng chiếc xe đi từ đầu đường đến cuối đường như thể lần lượt chạy qua phòng ngủ.\r\n",
+            "\r\n",
+            "Nếu mở một bản tiếng mưa, ta có thể bớt chú ý tới từng chiếc xe. Sáng hôm sau, điều ta nhớ rõ là lúc nằm xuống đã thấy dễ chịu hơn. Nhưng đêm qua mình thiếp đi lúc nào, có tỉnh giấc mấy lần và sáng dậy có tỉnh táo hơn thường ngày không lại là những chuyện khác, có chuyện tự mình rất khó biết.\r\n",
+            "\r\n",
+            "Bài tổng quan _Noise as a sleep aid_ trên tạp chí _Sleep Medicine Reviews_ đối chiếu các nghiên cứu dùng tiếng ồn liên tục trong lúc ngủ. Có nghiên cứu ghi nhận giấc ngủ tốt hơn, có nghiên cứu lại thấy giấc ngủ bị gián đoạn. Cách tạo âm thanh, cách đo giấc ngủ và điều kiện đem ra so sánh khác nhau đáng kể. Nhóm tác giả đánh giá chất lượng chứng cứ ủng hộ tác dụng cải thiện giấc ngủ là rất thấp.\r\n",
+            "\r\n",
+            "Những công trình ấy không dành riêng cho tiếng mưa. Cũng vì vậy, từ một đêm ngủ ngon bên tiếng nước, mình có thể kể với bạn rằng tối qua nghe như thế rất dễ chịu. Đến câu bạn cứ mở suốt đêm rồi sẽ ngủ ngon như mình thì có lẽ nên dừng lại.\r\n",
+            "\r\n",
+            "Nếu còn có người ngủ cùng phòng, lại có thêm một người để hỏi. Tiếng mưa vừa đủ che tiếng xe cho mình có thể là thứ duy nhất họ còn nghe thấy sau khi đường phố đã vắng. Có khi 2 người cùng thích nghe mưa, chỉ khác ở chỗ một người muốn nghe đến lúc buồn ngủ, người kia muốn nghe đến sáng.\r\n"
+          ]
+        ],
+        [
+          125,
+          0,
+          [
+            "### Khi được phép trễ hẹn\r\n",
+            "\r\n",
+            "Thử đem 10 phút ấy đặt vào một ngày khô ráo. Mình đã mặc áo, đã cầm chìa khóa. Nếu bây giờ ngồi xuống uống trà để rồi đến trễ, bạn có thể hỏi sao lúc nãy không đi ngay. Bản thân mình có khi còn hỏi trước cả bạn. Vậy mà trời vừa đổ mưa, có khi chính người đang đợi lại gọi sang dặn cứ ngồi thêm một lát, đường còn trơn lắm.\r\n",
+            "\r\n",
+            "Cùng được ngồi yên, một lần mình cứ liếc nhìn đồng hồ, một lần lại có thể để ý nước trà đã thôi bốc khói. Lời dặn của người ở đầu dây bên kia góp bao nhiêu phần vào sự thong thả ấy? Nếu thay lời dặn bằng một câu giục, có lẽ cũng từng giọt nước trên mái hiên sẽ khiến mình thêm sốt ruột.\r\n",
+            "\r\n",
+            "Có những khoảng nghỉ cần đến sự đồng tình của người khác như vậy. Một buổi tập ngoài trời phải hoãn, cả nhóm đành đứng dưới mái che. Bình thường cứ tới sân là mỗi người chạy một hướng. Hôm nay nhìn nhau một lúc, có người hỏi thăm chân đau hôm trước đã khỏi chưa. Có người sực nhớ mình đã hẹn đem trả một cuốn sách từ lâu.\r\n",
+            "\r\n",
+            "Đến lúc mưa ngớt, có câu chuyện vẫn chưa kể xong. Người đã ra tới bậc thềm còn quay lại nghe nốt. Nếu ngay từ đầu có ai đề nghị bớt 10 phút tập để đứng nói chuyện, chắc gì mọi người đã chịu. Cái cớ bất đắc dĩ ấy đôi khi lại dành cho nhau đúng quãng thời gian mình vẫn tiếc không dám lấy ra.\r\n",
+            "\r\n",
+            "Nhưng cùng lúc cả nhóm được nghỉ, người trông sân có thể đang chạy cất đồ, tìm chỗ che những thứ không kịp mang vào. Có lẽ muốn biết một khoảng nghỉ đã đến từ đâu, thỉnh thoảng mình cũng nên nhìn xem trong lúc mình dừng lại, ai vừa phải chạy nhanh hơn.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          147,
+          0,
+          [
+            "_đang làm một việc gì đó hữu ích,_\r\n",
+            "\r\n",
+            "Chữ có lẽ trong câu ấy đáng để giữ lại. Một bản nhạc nghe vào lúc vừa hay tin buồn có thể khó nghe đến mức nhiều năm sau, chỉ cần dạo lên mấy nốt đầu là mình đã muốn tắt. Tiếng mưa cũng có thể đi cùng một ngày như thế. Bảo người khác cứ ngồi yên mà nghe cho lòng nhẹ đi, ta đâu biết họ đang phải nghe lại buổi chiều nào.\r\n",
+            "\r\n",
+            "Có lúc cách ngồi với một người đang buồn chỉ là để họ tự chọn. Họ muốn khép cửa, mình khép cửa. Họ muốn ra hiên nhìn đường, mình đem thêm một chiếc ghế. Nếu họ nhắc chuyện ngày xưa, ta có thể hỏi ngày ấy ở căn nhà nào, trước sân có trồng cây gì. Một điều rất nhỏ như màu hoa trên giàn có khi là điều họ muốn kể nhất, trong khi mình bận nghĩ cách làm sao để họ đừng buồn nữa.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          157,
+          0,
+          [
+            "### Lúc nào thì hết một cơn mưa?\r\n",
+            "\r\n",
+            "Người phơi quần áo bảo tạnh rồi, đem đồ ra được rồi. Người đang đứng dưới gốc cây bảo chưa, vẫn còn ướt vai. Người cầm lái đi qua chỗ đường trũng lại thấy nước đang dâng lên. Cả 3 cùng ở trong một con ngõ, cùng nhìn một khoảng trời đã sáng dần.\r\n",
+            "\r\n",
+            "Cái cây giữ cơn mưa lại thêm một lát. Con đường dẫn về chỗ thấp còn nhận nước từ những ngõ bên. Mảnh áo treo ngoài dây sẽ giữ hơi ẩm đến khi có nắng, có gió. Chọn một trong những dấu hiệu ấy để báo cho bạn rằng mưa đã hết, mình phải nhớ xem bạn đang định làm gì.\r\n",
+            "\r\n",
+            "Với một nỗi buồn cũng có khi như vậy. Ta đã đi làm lại, tự nấu được bữa cơm, nhấc máy lên có thể nói cười với bạn. Rồi trong một ngăn kéo còn sót tờ giấy ghi mấy thứ cần mua, nhận ra nét chữ quen thuộc, ta lại phải ngồi xuống. Những ngày vừa qua vẫn là những ngày ta đã thật lòng vui. Giọt nước từ trên cành rơi xuống vai không làm khoảng trời vừa hửng sáng trở thành điều mình nhìn lầm.\r\n",
+            "\r\n",
+            "Có lẽ vì thế, khi nhắc nhau mọi thứ rồi sẽ đổi, cũng nên để cho từng thứ được đổi theo nhịp riêng. Mưa ở ngoài đường đã hết một lúc lâu, mưa dưới tán cây có thể vừa mới bắt đầu.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          164,
+          0,
+          [
+            "\r\n",
+            "Chữ gột rửa mà ta hay dành cho cơn mưa có lẽ đẹp nhất khi còn được dùng như một hình ảnh. Mặt đường vừa sẫm lại, bức tường bên kia ngõ lên màu, những chiếc lá ngoài ban công bỗng hiện rõ từng đường gân. Vẫn là những thứ sáng nay đã đi ngang, bây giờ mình muốn nhìn lại từng thứ một.\r\n",
+            "\r\n",
+            "Có khi phần được làm mới là cái nhìn của người vừa chịu dừng chân. Từ lúc sơn lại cánh cổng đến giờ, có lẽ đây là lần đầu mình đứng đủ lâu để biết nước đọng ở đường gờ bên dưới. Có một khe hở trên mái hiên, trời nắng không ai thấy. Cơn mưa làm hiện ra cả những việc ngày mai, lúc trời khô, mình còn phải trở lại sửa.\r\n"
+          ]
+        ],
+        [
+          185,
+          0,
+          [
+            "Có thể bắt đầu bằng một việc vừa sức với người sống trong ngõ. Hôm trời ráo, đi từ đầu ngõ về nhà, thử nhớ xem chỗ nào hôm qua nước rút cuối cùng. Đến đó nhìn sang 2 bên, ta có thể gặp một bậc cửa thấp hơn mặt đường vừa nâng, một miệng thu nước ở bên kia dốc hay một bức tường mới xây chắn ngang lối nước từng đi.\r\n",
+            "\r\n",
+            "Người ở lâu năm có thể chỉ một đường rãnh bây giờ không còn trông thấy. Người mới đến lại nhớ rất rõ trận mưa đầu tiên sau khi sửa nhà, nước từ mái đã đổ sang bên nào. Có những thay đổi chỉ nhận ra khi đem chuyện của mấy căn nhà đặt cạnh nhau. Từng nhà đều có thể đã làm rất cẩn thận để nước không đọng trong sân mình.\r\n",
+            "\r\n",
+            "Nếu muốn dành lại một khoảng đất cho cây, ngoài câu hỏi trồng cây gì còn có chuyện ai sẽ chăm. Những ngày khô kéo dài, ai xách nước ra tưới? Sau một trận gió, lá và túi nylon dạt vào lối nước xuống, ai là người trông thấy trước? Nếu vạt cây nằm trước cửa một người đã lớn tuổi, liệu cả ngõ có mặc nhiên coi những việc ấy là của riêng người ấy?\r\n",
+            "\r\n",
+            "Rồi cũng phải đợi một trận mưa khác để cùng ra xem. Nước có vào được khoảng đất đã dành cho nó không, hay chảy tuột qua vì mép bồn cây cao hơn mặt sân? Đứng nhìn một lát dưới ô, đôi khi ta biết được điều mà cả buổi sáng ngồi bên bản vẽ chưa ai nghĩ tới.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          192,
+          0,
+          [
+            "\r\n",
+            "_Chính vì thế, khi ta mưu cầu sự an nhiên trong cơn mưa, thì tự bản thân nó đã có trọn vẹn điều ta muốn. Bởi vừa là giai điệu thân thuộc, vừa là bản năng để ta có được cảm giác thuộc về…_\r\n",
+            "\r\n",
+            "Chữ thuộc về có thể bắt đầu từ việc nghe ra mái nhà mình giữa bao nhiêu mái nhà cùng đổ nước. Cũng có thể bắt đầu muộn hơn một chút, lúc thấy bên kia đường có người đang loay hoay, mình biết họ cần mượn chiếc thang vẫn dựng ở góc sân. Đến khi xách thang về, trời đã ngớt, mình mới nhận ra hôm nay chưa kịp ngồi bên cửa sổ lấy một phút nào.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:54:36.802358+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G21 – Khôi phục các lớp âm thanh, ký ức, thực hành lắng nghe và không gian sống trong bài an nhiên cơn mưa",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T06:54:36.802358+07:00"
+}

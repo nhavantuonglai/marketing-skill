@@ -1,0 +1,94 @@
+{
+  "session_id": "20270101-062323",
+  "started": "2027-01-01T06:23:23.261292+07:00",
+  "version": "1.3.14",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "chua-lanh-nguoi-khac.md": {
+      "before": "6edc03e684927e9299b7fa7d7f212de84fe5c7e34e019d777b97f02b814dba48",
+      "state": "qa-required",
+      "summary": "Khôi phục chiều sâu phần ngôn ngữ không lời, giới hạn của tiếp xúc và phản hồi từ người bạn ở dòng 176–228, 304–320. Giữ nguyên 4 dòng sửa bên ngoài. Không phục hồi khẳng định một cái ôm chắc chắn gây đáp ứng sinh lý cụ thể.",
+      "body_review": {
+        "before": 7113,
+        "after": 7912,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-054442",
+        "sha256": "40706de8dd8c877bbe5fcaaf6c47091522b8ca1f833581ad1ea32cea61183c06",
+        "before": 9864,
+        "after": 7912,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 9864, trước khôi phục 7113, sau 7912"
+      ],
+      "sources": [
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "b1d287175e51db7cfd6f033be59c1e1df04b4802d90cc1755e261b1835f21847",
+      "delta": [
+        [
+          175,
+          0,
+          [
+            "Hãy thử nhớ lại một lần mình ngồi bên người đang khóc. Có khi điều khiến ta luống cuống nhất là đôi bàn tay. Đặt tay lên vai bạn thì sợ làm bạn khó chịu. Cứ ngồi yên, ta lại sợ bạn nghĩ mình hờ hững. Trong mấy giây bối rối ấy, rất dễ quên rằng người có thể chỉ cho ta nên làm gì đang ngồi ngay trước mặt.\r\n",
+            "\r\n",
+            "Một câu hỏi ngắn như _mình ngồi đây với bạn một lát nhé?_ cũng là một cách ngỏ lời. Nếu bạn gật đầu và kéo ghế lại, ta đã biết thêm được một điều. Bạn muốn có người ở cạnh. Còn muốn được nắm tay hay ôm lại là chuyện khác.\r\n",
+            "\r\n",
+            "Có những gia đình, hễ gặp nhau sau một chuyến đi xa là mọi người dang tay ôm nhau. Ở một nhà khác, người mẹ chỉ lặng lẽ dọn thêm bát cơm, người cha xách hành lý vào trong. Người lớn lên trong nếp nhà thứ hai có khi phải mất khá lâu mới thấy tự nhiên khi được một người khác ôm. Ta khó đo được tình cảm giữa họ bằng cách đếm những lần họ chạm vào nhau.\r\n",
+            "\r\n",
+            "Với người từng bị ai đó xâm phạm thân thể, một bàn tay bất ngờ đặt lên vai có thể khiến họ giật mình, kể cả khi nhận ra đó là bàn tay của người thân. Cũng có khi họ chỉ đang đau ở vai. Ta không cần biết chuyện riêng nào nằm sau cái lắc đầu mới có thể tôn trọng nó.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          176,
+          0,
+          [
+            "\r\n",
+            "Sự đồng ý còn có thể thay đổi ngay trong một lần gặp. Lúc vừa nhận tin buồn, người ấy có thể níu tay ta thật chặt. Một lúc sau, họ buông ra và quay mặt về phía cửa sổ. Nếu ta vẫn giữ bàn tay ấy vì nghĩ rằng vừa rồi bạn cần mình biết bao, có lẽ ta đã bỏ lỡ lời đáp mới nhất.\r\n",
+            "\r\n",
+            "### Ở bên nhau mà không phải kể thêm\r\n",
+            "\r\n",
+            "Có một việc khó hơn hỏi bạn cần gì. Đó là nghe bạn nói muốn ở một mình rồi đứng dậy ra về mà không khiến bạn phải mất công dỗ dành mình. Ta có thể hỏi lúc nào tiện gọi lại, đặt cốc nước trong tầm tay, khép cửa theo ý bạn. Phần còn lại của buổi chiều ấy thuộc về họ.\r\n",
+            "\r\n",
+            "Nếu người ấy muốn có bạn ngồi cùng nhưng chưa muốn kể, cả 2 có thể làm tiếp một việc dở dang. Gấp nốt quần áo vừa lấy vào trước cơn mưa, nhặt rau cho bữa tối, ngồi đợi nồi cơm chín. Đôi khi một câu chuyện khó lại mở ra khi 2 người cùng nhìn xuống rổ rau, không ai phải nhìn thẳng vào mắt ai để chờ câu trả lời.\r\n"
+          ]
+        ],
+        [
+          186,
+          0,
+          [
+            "\r\n",
+            "Bạn có thể lo phải nói với con rằng tháng này không đóng được tiền học. Còn điều làm ta khổ sở nhất trong những tháng thất nghiệp trước kia lại là mỗi sáng thức dậy không biết đi đâu. Cùng một chữ mất việc, 2 người có thể đang nghĩ đến 2 buổi sáng khác hẳn nhau.\r\n",
+            "\r\n",
+            "Nhưng cũng có lúc, nghe bạn nói cứ đến đầu ngõ là phải dừng xe một lát mới dám vào nhà, ta chợt nhớ mình từng làm đúng như vậy. Ngày ấy ta đã xấu hổ vì nghĩ chỉ có mình mới sợ một cánh cửa quen đến thế. Giờ nghe chuyện bạn, ta lại chẳng thấy bạn có điều gì đáng xấu hổ.\r\n",
+            "\r\n",
+            "Nếu có thể dành cho bạn sự rộng lượng ấy, vì sao bao năm qua ta vẫn khắt khe với người đã đứng đầu ngõ ngày nào? Có lẽ đây là lúc câu chuyện của bạn soi sáng một điều trong đời ta. Bạn không hề định an ủi ta, cũng không cần biết mình vừa giúp ta nhìn lại một kỷ niệm cũ.\r\n",
+            "\r\n",
+            "Từ đây nảy ra một băn khoăn. Nếu sau khi ngồi với bạn, lòng ta cũng nhẹ đi, liệu điều mình làm lúc đầu có còn là vì bạn?\r\n"
+          ]
+        ],
+        [
+          251,
+          0,
+          [
+            "Có một phép thử rất nhỏ cho câu hỏi ta đến vì ai. Hôm sau bạn bảo đã tìm được người thích hợp hơn để trao đổi chuyện tiền học của con. Ta có còn mừng cho bạn được như khi chính mình là người tìm ra cách giải quyết hay không?\r\n",
+            "\r\n",
+            "Một thoáng hụt hẫng nếu có cũng đáng để mình nhận ra. Ta từng cần ai đó tin mình, từng quý cảm giác được người khác tìm đến. Nhận ra nhu cầu ấy giúp ta tìm một nơi khác để nói về nó, thay vì đòi người bạn vừa qua một ngày vất vả phải cho ta thêm một lý do để thấy mình hữu ích.\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:23:59.387777+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G21 – Bổ khuyết phần ngôn ngữ không lời, sự đồng ý và phản hồi giữa 2 người, giữ 4 thay đổi ngoài phiên",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T06:23:59.387777+07:00"
+}

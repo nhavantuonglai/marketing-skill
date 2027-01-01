@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `d8707bf14717` · 2026-12-31T14:48:05+00:00 · 175 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `e7519637783c` · 2027-01-01T00:36:04+00:00 · 225 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: G25 – Biên tập bài 1 đến 4 theo hàng đợi 20261231 → Hoàn tất biên tập và tự kiểm
+Lần ghi cuối: Hoàn nguyên toàn văn theo bản ngay trước lần cắt còn hiệu lực từ 07:27 ngày 31/12/2026, bảo toàn đầu tệp và nguồn kiểm chứng → QA độc lập các tệp đã sửa
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -12,7 +12,57 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đang làm, chờ duyệt và bị chặn
 
-– `van-20261231-214805` · Đang làm · G25 – Biên tập bài 1 đến 4 theo hàng đợi 20261231 → Hoàn tất biên tập và tự kiểm
+– `van-20270101-073321` · Chờ duyệt · Hoàn nguyên toàn văn theo bản ngay trước lần cắt còn hiệu lực từ 07:27 ngày 31/12/2026, bảo toàn đầu tệp và nguồn kiểm chứng → QA độc lập các tệp đã sửa
+
+– `phuc-hoi-g21-070742` · Đang làm · Đã khôi phục 14 bài G21. Đối chiếu nguyên byte lua-chon-cai-chet.md theo delta của QA 20261231 – 095842, SHA nghiệm thu c8724fb6dfcdf64ecd12e20567d5bee72462c46b6332f74f81b36c9c2bde4817, hiện hành chỉ đổi đề mục dòng 82 và 90. Giữ qa-passed và nội dung đã đính chính, chờ chủ biên quyết định mở lại. → G21 tiếp tục mua-rung-tam-hon.md, sai-lam-an-chay.md và than-kinh-tam-tri.md. Còn 140 bài vượt 20% bao gồm bài có kết luận QA.
+
+– `van-20270101-070742` · Chờ duyệt · G21 – Khuôn mặt chân thành, phục hồi bối cảnh biểu cảm và lao động cảm xúc → QA độc lập các tệp đã sửa
+
+– `phuc-hoi-g21-070341` · Đang làm · Xác minh SHA 213 bài, đã khôi phục 13 bài G21, 6 bài mới qua các phiên 064937 – 070341. Còn 141 bài giảm quá 20% và 59 bài cần rà ý. → Tiếp tục khuon-mat-chan-thanh.md, đối chiếu riêng lua-chon-cai-chet.md theo hồ sơ QA, tiếp đến mua-rung-tam-hon.md.
+
+– `van-20270101-070341` · Chờ duyệt · G21 – Khôi phục thư Violette, đối chiếu nguồn Thomson, kinh văn và phân tâm học → QA độc lập các tệp đã sửa
+
+– `van-20270101-070007` · Chờ duyệt · G21 – Khôi phục phân tích giới hạn tuổi thọ, cái chết và khả năng lựa chọn trong bài chống lại cái chết → QA độc lập các tệp đã sửa
+
+– `van-20270101-065808` · Chờ duyệt · G21 – Khôi phục bối cảnh truyền dạy, giáo lý, vô niệm và thiền tập ngoài tôn giáo, giữ toàn văn hiện hành → QA độc lập các tệp đã sửa
+
+– `van-20270101-065516` · Chờ duyệt · G21 – Khôi phục lời bình và phạm vi ứng dụng của chuyện bán đá, bảo toàn những đoạn đã được sửa sau phiên đầu → QA độc lập các tệp đã sửa
+
+– `van-20270101-065201` · Chờ duyệt · G21 – Khôi phục các lớp âm thanh, ký ức, thực hành lắng nghe và không gian sống trong bài an nhiên cơn mưa → QA độc lập các tệp đã sửa
+
+– `van-20270101-064937` · Chờ duyệt · G21 – Phục hồi chiều sâu bài ăn chay và sát sinh, bảo toàn toàn văn hiện hành ngoài phiên → QA độc lập các tệp đã sửa
+
+– `phuc-hoi-g21-g25` · Đang làm · Đã đối chiếu 213 bài theo mốc đầu đợt và từng mục. Cột cuối ghi số đoạn từ 8 đơn vị không còn chuỗi 8 đơn vị liên tiếp trùng bản hiện tại trên tổng số đoạn đủ dài của mục, chỉ để dò, không kết luận mất ý. Đã khôi phục 7 bài G21, còn 147 bài giảm quá 20% và 59 bài cần rà ý. → Ưu tiên khôi phục G21 đến G25.44 trước khi tiếp tục G25.45 đến G38. Lấy bản hiện hành làm chuẩn và so tracking đầu đợt, giữ chỉnh sửa ngoài phiên và QA, dùng baseline_session theo v1.3.14. Helper TEMP/opencode/retain.py, restore21.py. Phải đọc từng đoạn, không bù chữ, không chép đè nguyên bản.
+
+– `van-20270101-062426` · Chờ duyệt · G21 – Khôi phục ví dụ và trải nghiệm bị lược trong 3 bài về tự quyết và thiền tập → QA độc lập các tệp đã sửa
+
+– `van-20270101-062323` · Chờ duyệt · G21 – Bổ khuyết phần ngôn ngữ không lời, sự đồng ý và phản hồi giữa 2 người, giữ 4 thay đổi ngoài phiên → QA độc lập các tệp đã sửa
+
+– `van-20270101-062145` · Chờ duyệt · G21 – Khôi phục các đoạn về tự chủ, đồng cảm và nghịch cảnh từ bản đầu đợt → QA độc lập các tệp đã sửa
+
+– `ra-soat-cat-g21-g25` · Đang làm · Đối chiếu 213 bản gốc G21 đến G25.44 theo SHA và thân bài. 138 bài giảm trên 30%, 16 bài giảm trên 20% đến 30%, 59 bài trong mức 20%. Có 9 SHA cần đối chiếu riêng. → Khôi phục nội dung bị mất trước khi biên tập G25.45, giữ nguyên chỉnh sửa của chủ biên và QA.
+
+– `van-20270101-061108` · Chờ duyệt · G25 – Biên tập bài 41 đến 44 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20270101-060630` · Chờ duyệt · G25 – Biên tập bài 37 đến 40 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20270101-060112` · Chờ duyệt · G25 – Biên tập bài 33 đến 36 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20270101-055633` · Chờ duyệt · G25 – Biên tập bài 29 đến 32 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20270101-055216` · Chờ duyệt · G25 – Biên tập bài 25 đến 28 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20270101-054715` · Chờ duyệt · G25 – Biên tập bài 21 đến 24 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20270101-054259` · Chờ duyệt · G25 – Biên tập bài 17 đến 20 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20270101-053854` · Chờ duyệt · G25 – Biên tập bài 13 đến 16 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20270101-053502` · Chờ duyệt · G25 – Biên tập bài 9 đến 12 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20270101-053019` · Chờ duyệt · G25 – Biên tập bài 5 đến 8 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
+
+– `van-20261231-214805` · Chờ duyệt · G25 – Biên tập bài 1 đến 4 theo hàng đợi 20261231 → QA độc lập các tệp đã sửa
 
 – `van-20261231-214743` · Chờ duyệt · G24 – Đồng bộ 3 nhãn đọc thêm sau khi chốt 24 bài → QA độc lập các tệp đã sửa
 
@@ -150,6 +200,12 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
+– `bao-toan-toan-van` · Đã xong · Giới hạn giảm 20% tổng thân bài. Chỉ được đến 30% với đoạn lan man, lặp lại hoặc sai khoa học có căn cứ. Hoàn nguyên giữ nguyên đầu tệp, lưu đính chính riêng. → Đối chiếu bản trước khi cắt và giữ nguồn kiểm chứng cho lần sửa sau.
+
+– `doi-chieu-ban-dau-dot` · Đã xong · Kiểm tra thêm SHA và mức cắt so với bản đầu đợt khi khôi phục, ghi cả 2 mốc đo và đồng bộ tiêu đề quy chuẩn. → Khai báo baseline_session khi khôi phục từng bài.
+
+– `bao-toan-than-bai` · Đã xong · Giới hạn mức cắt thân bài từng phiên, yêu cầu căn cứ từng bài và chặn vượt ngưỡng tại checkpoint và finish. → Ưu tiên rà và khôi phục G21 đến G25 bài 44 trước khi đi tiếp hàng đợi G38.
+
 – `qa-hai-vong` · Đã xong · Khép kín QA hai vòng trong cùng phiên, ưu tiên bản trong /van, chỉ ghi khi đã giải quyết toàn bài và chỉ QA lại theo yêu cầu chủ biên. Dùng chuẩn mới nhất khi biên tập, nhận diện khác biệt tên README và xuống dòng khi kiểm tra trên Windows. → Dùng session queue trong phiên QA sạch. Đối chiếu phiên biên tập đang mở bằng session align trước khi sửa tiếp.
 
 – `viet-du-y-khong-gioi-han` · Đã xong · Bỏ khung dung lượng cố định cho chuyên khảo. Viết đủ ý và chứng cứ, không cắt theo trần chữ. → Áp dụng cho bài mới khi được giao.
@@ -163,12 +219,6 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 – `lexical-hyphens` · Đã xong · Chuyển dấu nối nội từ sang cảnh báo đối chiếu chính tả. Vẫn báo lỗi dấu gạch ngang ASCII dùng trong văn xuôi. → Đối chiếu nguyên ngữ trước khi chốt.
 
 – `apostrophe-in-title` · Đã xong · Validator phân biệt dấu lược âm giữa hai chữ cái với dấu nháy bao lời dẫn. → Kiểm lại tên tác phẩm nước ngoài và lời trích.
-
-– `markdown-table-check` · Đã xong · Sửa lỗi nhận dạng dòng phân cột Markdown trong validator để thực thi ngoại lệ cú pháp kỹ thuật. → Kiểm tra bảng cùng văn xuôi.
-
-– `g02-planner` · Đã xong · G02 – Tra 40 cụm qua Google Keyword Planner trên Edge. 31 có khoảng, 9 chưa có hàng. Không gán số từ biến thể. → Đọc theo đúng cụm và kỳ, tra bổ sung nếu cần.
-
-– `content-eof-google-planner` · Đã xong · Bỏ CR và LF cuối content trước khi xác minh. Bắt buộc truy vấn Google Keyword Planner qua Edge ngoài khi nghiên cứu hoặc thiếu căn cứ biên tập, ghi đúng số đo, không suy đoán. → Áp dụng cho phiên G02 đang mở và các phiên sau.
 
 ## Bàn giao theo việc đang mở
 

@@ -1,0 +1,265 @@
+{
+  "session_id": "20270101-070007",
+  "started": "2027-01-01T07:00:07.193106+07:00",
+  "version": "1.3.14",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "chong-lai-cai-chet.md": {
+      "before": "01cc2a799279c28bff40a7ca00cbf0c7fc068552d22fbbba1acf5ab35c103990",
+      "state": "qa-required",
+      "summary": "Phục hồi ngữ cảnh khảo sát, lớp học và phản biện của Ingemar Patrick Linden. Phân biệt diễn giải của Linden với văn bản Lucretius quyển thứ ba, bổ sung tranh luận Nagel và Williams. Giữ 2 chiều của câu hỏi về đời sống hữu hạn.",
+      "body_review": {
+        "before": 8786,
+        "after": 10348,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-054442",
+        "sha256": "44d809c6d7bd37dc571288edae44fb43127038925e32cc9c716ff1275c3d2ce4",
+        "before": 12926,
+        "after": 10348,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 12926, trước khôi phục 8786, sau 10348"
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/death/",
+        "https://www.pewresearch.org/religion/2013/08/06/living-to-120-and-beyond-americans-views-on-aging-medical-advances-and-radical-life-extension/",
+        "https://ads.google.com/aw/keywordplanner/home",
+        "https://bigthink.com/thinking/a-philosophers-case-against-death/",
+        "https://www.gutenberg.org/files/785/785-h/785-h.htm"
+      ],
+      "after": "81073620e0e494102a672bffc2593b1b9d1b03fc42a3382dc3f623b0f96be8eb",
+      "delta": [
+        [
+          29,
+          0,
+          [
+            "Người nói muốn sống đến 90 tuổi có thể đang nghĩ đến ông ngoại mình. Ông còn đi bộ ra chợ, còn nhớ tên lũ cháu, cuối tuần vẫn ngồi sửa từng cái nan cho chiếc lồng chim đã cũ. Khi được hỏi có muốn sống đến 120 tuổi không, người ấy có thể hình dung ra 30 năm nằm một chỗ sau ngày ông không còn tự đi chợ được nữa.\r\n",
+            "\r\n",
+            "Bây giờ thử đến thăm người vừa mừng thọ 90 tuổi. Ông đang lựa mấy thanh tre, định sang năm chỉ đứa cháu út vót nan. Hỏi ông có muốn sống thêm đến sang năm không, có khi ông sẽ lấy làm lạ. Sao lại hỏi điều ấy vào đúng lúc 2 ông cháu vừa hẹn nhau?\r\n",
+            "\r\n",
+            "Nếu cứ mỗi năm ta lại có một việc muốn làm vào năm sau, ta có thể nhiều lần xin thêm một năm mà chưa có lần nào ngồi xuống quyết định mình muốn sống mãi. Khoảng cách giữa 2 lời ước ấy là nơi một cuộc tranh luận về cái chết có thể bắt đầu.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          40,
+          0,
+          [
+            "\r\n",
+            "### Ai sẽ được sống lâu hơn?\r\n",
+            "\r\n",
+            "Pew còn hỏi nếu có phương pháp kéo dài tuổi thọ như vậy, ai nên được sử dụng và ai có lẽ sẽ thực sự được dùng. Có 79% cho rằng mọi người muốn dùng đều nên có cơ hội. Nhưng khoảng 2 phần 3 dự đoán trên thực tế chỉ người giàu mới tiếp cận được.\r\n",
+            "\r\n",
+            "Nếu một người vừa muốn mọi người được hưởng lợi vừa ngại viễn cảnh chỉ một số ít người được hưởng, 2 ý kiến ấy rất dễ hiểu khi đặt cạnh nhau. Bây giờ giả sử người ấy được hỏi việc kéo dài tuổi thọ có tốt cho xã hội không. Họ đang trả lời về một tiến bộ y học hay về cách họ nghĩ xã hội sẽ chia phần tiến bộ ấy?\r\n",
+            "\r\n",
+            "Lấy một thí dụ quen thuộc hơn. Trong một gia đình có 2 người cùng cần điều trị, số tiền dành dụm chỉ đủ cho một người. Người lớn tuổi có thể nói thôi cứ để dành cho đứa trẻ. Ta sẽ hiểu sai ý họ đến đâu nếu ghi vào sổ rằng người lớn tuổi không thiết được chữa bệnh nữa?\r\n",
+            "\r\n",
+            "Thí dụ ấy không cho biết những người tham gia khảo sát đã nghĩ gì. Nó chỉ cho thấy vì sao lúc đọc câu trả lời, ta cần giữ nguyên cả câu hỏi và những điều kiện đi kèm. Cũng đừng lấy tỷ lệ của 2 câu trả lời riêng rẽ mà đoán chắc chính những ai đã chọn cả 2. Muốn biết điều ấy phải xem câu trả lời của từng người được ghép với nhau ra sao.\r\n",
+            "\r\n",
+            "Có một cách hỏi nữa, khó hơn chuyện mong được sống đến bao nhiêu tuổi. Nếu chỉ có thể đổi một điều trong những năm cuối đời, người được hỏi muốn có thêm thời gian, muốn bớt đau hay muốn tự làm lại một việc lâu nay phải nhờ con cháu? Chỉ sau khi nghe họ giải thích, ta mới biết chữ sống trong câu trả lời của họ bao gồm những gì.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Trong bài viết chuyển soạn từ cuốn _The Case Against Death,_ Ingemar Patrick Linden kể lại một thói quen khi dạy triết học về cái chết cho sinh viên đại học. Ông đặt một câu hỏi ngay đầu học kỳ, trước khi cả lớp dành nhiều tuần đọc những gì các triết gia nói về đời sống hữu hạn.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "Trong điều kiện lý tưởng, mỗi người muốn sống bao lâu?\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Theo lời Linden, phần đông sinh viên của ông bằng lòng với độ dài thông thường của một đời người. Điều gây ngạc nhiên cho người thầy là họ có vẻ ít bận tâm đến cái chết hơn ông tưởng.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Khoảng một nửa lớp nói trước đó họ chưa từng thật sự nghĩ đến cái chết. Linden có lưu ý đến tuổi trẻ của người trả lời. Điều ông kể là một kinh nghiệm đứng lớp. Ta không có ở đây một mẫu đại diện cho những người trẻ cùng tuổi trên khắp thế giới.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Ngẫm lại, câu trả lời chưa từng nghĩ đến còn khác khá xa câu tôi đã nghĩ kỹ và không còn sợ nữa. Một người sắp thi cuối kỳ, lo tìm chỗ trọ và đợi tin tuyển dụng có thể chưa có lúc nào hình dung đến tuổi 90. Vậy mà chỉ cần người nhà vừa báo một tin không lành, câu hỏi về thời gian còn lại bỗng trở nên gần gũi lạ thường.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "Linden đã kể cả phần của mình trong sự ngạc nhiên ấy. Với ông, viễn cảnh phải chết thật đáng sợ. Lúc đầu ông ngờ rằng người khác nói đã chấp nhận cái chết chẳng qua để tự an ủi và an ủi lẫn nhau.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Nếu cứ giữ cách giải thích ấy, ông rất khó gặp được một người thật sự khác mình. Người ta nói sợ, ông có bằng chứng họ sợ. Người ta nói không sợ, ông cũng có bằng chứng họ sợ đến nỗi phải giấu. Có câu trả lời nào khi ấy còn có thể khiến người hỏi đổi ý?\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Ông đem chuyện này hỏi thêm những người chung quanh. Có người bảo đã làm hòa với ý nghĩ một ngày nào đó mình sẽ chết. Trong số những người ông trò chuyện còn có những người không quả quyết có đời sau. Không thể cứ lấy niềm tin sẽ gặp lại người thân ở một thế giới khác để giải thích sự bình thản của tất cả họ.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "### Đến lượt người thầy bị hỏi lại\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Từ chỗ thắc mắc vì sao người khác có thể bình thản, Linden quay lại xét một niềm tin của chính mình. Biết đâu điều ông vẫn tưởng ai cũng thấy hiển nhiên, rằng già đi và chết là chuyện chẳng lành, lại là một ý nghĩ đi ngược một truyền thống văn hóa lâu đời?\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Câu hỏi ấy cho biết vì sao một người viết sách phản đối cái chết lại dành nhiều trang cho những người dạy ta chấp nhận nó. Ông muốn tìm xem họ có lý lẽ nào đủ sức làm ông thôi phản đối. Nếu chỉ nhặt những lời khuyên bình thản trong cuốn sách rồi coi đó là kết luận của tác giả, ta sẽ kể ngược mất câu chuyện ông định kể.\r\n"
+          ]
+        ],
+        [
+          103,
+          0,
+          [
+            "Thử giữ nguyên hoàn cảnh thuận lợi ấy nhưng thay cách lựa chọn. Lần thứ nhất, người được hỏi có thể nhận thêm 10 năm rồi đến cuối 10 năm ấy lại được hỏi. Lần thứ hai, họ phải nhận ngay một đời sống không bao giờ chấm dứt, về sau dù có chuyện gì xảy ra cũng không thể đổi ý.\r\n",
+            "\r\n",
+            "Một người có lý do để vui mừng trước lời mời đầu tiên và từ chối lời mời thứ hai. Ở lần đầu, họ còn giữ được quyền xét lại điều mình muốn. Ở lần sau, họ phải quyết định hộ cả con người mình sẽ trở thành vào một ngày xa đến nỗi chưa thể hình dung ra.\r\n",
+            "\r\n",
+            "Còn một nghĩa khác của chữ chấp nhận. Một người biết căn bệnh của mình chưa có cách chữa khỏi có thể thôi đi tìm một phương thuốc được đồn đại, về nhà thu xếp công việc, mời bạn cũ đến chơi. Nếu ngày mai có một cách chữa đáng tin cậy, họ vẫn có thể muốn thử. Việc thu xếp hôm qua không vì thế mà hóa ra giả dối. Hôm qua họ đã làm điều có thể làm với những gì mình biết lúc ấy.\r\n",
+            "\r\n",
+            "Ta thường phải sống với cả 2 thái độ ấy cùng lúc. Nhìn nhận thời gian có hạn để khỏi khất lần việc cần làm với người bên cạnh. Đồng thời tìm cách đẩy lùi một nguyên nhân có thể lấy mất những năm tháng 2 người còn có thể ở bên nhau. Chỉ khi gọi cả 2 việc bằng cùng một chữ chống lại, ta mới thấy dường như phải chọn bỏ một bên.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Linden dùng chữ _apologism_ cho khuynh hướng bênh vực sự chấp nhận cái chết, đặt bên cạnh khuynh hướng chủ trương kéo dài đời sống. Khi đọc từng tác giả ông dẫn, cần tách 2 việc. Khuyên ta đừng để nỗi sợ chết làm hỏng những ngày đang sống là một việc. Chứng minh rằng chính cái chết đem lại điều tốt cho người phải chết là một việc khác.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "Có thể đi đến lời khuyên gần nhau từ những quan niệm rất khác về điều xảy ra sau khi chết. Nhưng lời khuyên ấy không buộc ta phải coi người còn sợ là người chưa biết suy xét. Người ấy có thể đã suy xét rất kỹ và đang sợ một điều khác với điều nhà triết học vừa bác bỏ.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Trong quyển thứ ba của _Về bản chất của sự vật,_ Lucretius đổi cách nói nhiều lần. Có đoạn ông lý luận về cảm giác. Có đoạn ông để chính tự nhiên lên tiếng chất vấn người đang tiếc đời. Hãy giữ sự thay đổi giọng ấy khi đọc, bởi một câu hỏi trong cuộc đối đáp không có cùng chức năng với một mệnh đề cần chứng minh.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Nếu sau khi chết không còn một chủ thể cảm nhận, ta không thể vừa không còn tồn tại vừa đứng nhìn cảnh mình vắng mặt mà đau khổ. Muốn thử sức nặng của lý lẽ ấy, hãy hình dung đám tang của chính mình. Trong hình dung ấy, ai đang nhìn thấy những người đến viếng, ai đang nghe lời từ biệt? Ta đã lặng lẽ dành cho mình một chỗ trong cảnh mà mình tưởng đang hình dung sự vắng mặt hoàn toàn của mình.\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Đến đoạn tự nhiên cất lời, hình ảnh được dùng là một người khách rời bàn tiệc. Nếu những điều tốt lành trong đời đã được đón nhận trọn vẹn, vì sao người khách không thể đứng dậy như người đã ăn no? Còn nếu mọi niềm vui cứ trôi tuột đi như nước rót vào một chiếc bình thủng, rót thêm nước có sửa được chiếc bình không?\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Hình ảnh chiếc bình đưa ta tới một câu hỏi về cách sống. Nếu cứ để điều mình mong mỏi trôi qua mà chẳng kịp biết mình đã có, thêm nhiều năm chưa chắc đã làm ta mãn nguyện. Nhưng cũng có người vừa ngồi xuống thì bữa tiệc đã bị dọn đi. Với người ấy, lời khuyên dành cho vị khách đã no nghe thật lạc chỗ.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Một hình ảnh khác của Lucretius là tấm gương. Ta nhìn về khoảng thời gian rất dài trước khi mình ra đời mà thường chẳng thấy kinh hoàng. Nếu khoảng sau khi ta mất cũng vắng mặt ta như thế, vì sao chỉ nhìn về một phía ta mới sợ?\r\n",
+            "\r\n",
+            "Lucretius còn đặt từng đời người trong sự tiếp nối của các thế hệ. Vật chất làm nên những sinh vật đang sống sẽ góp vào sự hình thành những sinh vật khác. Trong một cách ví von của ông, sự sống được trao cho ta quyền hưởng dụng chứ không trao quyền sở hữu vĩnh viễn. Đây là một lập luận trong quan niệm của ông về tự nhiên. Từ đó suy thẳng ra một dự báo về dân số của xã hội hiện đại là đi xa hơn điều đoạn thơ cho biết.\r\n"
+          ]
+        ],
+        [
+          168,
+          0,
+          [
+            "\r\n",
+            "### Một lời hẹn còn ở phía trước\r\n",
+            "\r\n",
+            "Hãy thử lấy trường hợp một người đã hẹn sang năm dự lễ tốt nghiệp của con. Họ đã dành dụm tiền mua vé, đã hỏi đường từ bến xe đến trường và còn dặn con đừng kể cho ai vì muốn làm cả nhà ngạc nhiên. Nếu người ấy mất trước ngày đi, có điều gì đáng tiếc ngoài nỗi buồn của những người còn sống không?\r\n",
+            "\r\n",
+            "Đi theo hướng của Nagel, ta có thể đặt cạnh nhau 2 diễn biến. Trong một diễn biến, người ấy sống đến mùa hè và có mặt ở sân trường. Trong diễn biến kia, cuộc đời dừng trước mùa hè ấy. Điều người ấy mất nằm ở sự chênh lệch giữa 2 cuộc đời có thể có. Ta không cần tưởng tượng thêm một người đã chết đang buồn bã đứng ngoài cổng trường.\r\n",
+            "\r\n",
+            "Đem lời hẹn ấy soi vào tấm gương của Lucretius, ta thấy một chỗ 2 phía không hoàn toàn giống nhau đối với người đang sống. Họ đã mua vé cho mùa hè năm sau. Không có tấm vé nào họ đang giữ để đi dự một ngày hội từ trước khi mình ra đời. Dự định, lời hứa và những mối thân tình hiện có khiến ta quan tâm đặc biệt đến phía thời gian còn ở trước mặt.\r\n",
+            "\r\n",
+            "Lý lẽ ấy giúp ta hiểu vì sao một cái chết đến sớm có thể là một mất mát. Nó chưa chứng minh rằng cứ thêm thời gian thì cuộc đời sẽ tốt hơn mãi. Để đi từ chuyến xe mùa hè năm sau đến một đời không có mùa hè cuối cùng, ta còn phải trả lời câu hỏi người lên xe sau rất nhiều năm nữa sẽ là ai.\r\n"
+          ]
+        ],
+        [
+          216,
+          0,
+          [
+            "\r\n",
+            "Triết gia Bernard Williams đặt câu hỏi về một đời sống không có điểm dừng qua nhân vật Elina Makropulos của Karel Čapek. Điều khiến trường hợp này khác với một lời than tuổi già là ta có thể giả sử cơ thể vẫn đủ khỏe. Vấn đề còn lại là điều gì khiến người ấy muốn thức dậy vào sáng mai.\r\n",
+            "\r\n",
+            "Có những mong muốn ta có vì đã biết mình sẽ còn sống. Đã ở lại thành phố qua mùa đông thì cần có áo ấm. Lại có những mong muốn đi theo chiều ngược lại. Vì đang viết dở một cuốn sách, vì muốn biết đứa trẻ mình nuôi lớn rồi sẽ thành người thế nào, ta muốn còn sống để đi tiếp đến đó. Chính những mối bận lòng theo nghĩa sau giúp ta hiểu vì sao có những ngày mệt mỏi mà người ta vẫn tha thiết đợi ngày mai.\r\n",
+            "\r\n",
+            "Nếu giữ nguyên mãi tính tình và những điều người ấy thiết tha, Williams lo rằng sẽ đến lúc những việc từng khiến họ muốn sống tiếp đều đã cạn sức hấp dẫn. Còn nếu cứ thay dần sở thích, tính tình, ký ức đến mức chẳng còn nhận ra người đã xin sống mãi, lời hứa bất tử ban đầu đã được thực hiện cho ai?\r\n",
+            "\r\n",
+            "Có thể phản bác rằng một tình bạn đâu phải một việc làm xong rồi đánh dấu vào sổ. Biết người bạn 30 năm có khi càng muốn biết ngày mai người ấy nghĩ thế nào về chuyện hôm nay. Chơi lại một bản nhạc cũng khác nghe chiếc máy phát lại một bản thu y hệt. Người chơi đã học thêm, người cùng chơi đã đổi, chính tai mình cũng nghe ra những điều lần trước chưa nghe.\r\n",
+            "\r\n",
+            "Giữa một người giữ nguyên từng ý thích và một người thay đổi đến đứt hẳn với quá khứ còn có trường hợp gần gũi nhất với ta. Người lớn có thể không còn muốn làm nghề mình từng mơ lúc nhỏ nhưng vẫn nhận ra đứa trẻ ấy trong cách mình bây giờ cứ thấy một món đồ hỏng là muốn mở ra xem. Không dễ chỉ ra sự tiếp nối như vậy có thể kéo dài bao lâu. Cũng vì thế, câu hỏi của Williams đáng để mang theo khi đọc những truyện kể về người không thể chết.\r\n"
+          ]
+        ],
+        [
+          281,
+          0,
+          [
+            "Đến cuối cuộc tranh luận, Ingemar Patrick Linden muốn người đọc để ý một sự bất nhất giữa điều ta thường nói và điều ta vẫn làm. Ta khuyên nhau thuận theo tự nhiên. Vậy mà khi có cách phòng một căn bệnh nguy hiểm, ta lại bỏ nhiều công sức để cách ấy đến được với càng nhiều người càng tốt. Ta vui khi biết một căn bệnh từng cướp đi nhiều sinh mạng nay đã có thể chữa được. Điều gì thay đổi khi nguyên nhân làm ta suy yếu mang tên tuổi già?\r\n",
+            "\r\n",
+            "Linden cho rằng những lý lẽ từng khiến người ta coi cái chết là điều tốt đang mất dần sức thuyết phục. Với ông, chỉ riêng việc một điều xảy ra trong tự nhiên không đủ làm cho điều ấy trở nên đáng mong muốn. Đó là chỗ ông muốn đi xa hơn việc giúp người đang sợ chết được an lòng. Ông muốn người ta được công khai bày tỏ ước muốn chống lại sự già yếu và cái chết.\r\n",
+            "\r\n",
+            "Nhưng ngay cả khi đồng ý với ông về giá trị của những năm có thể giành lại được, ta vẫn cần nghe người đang phải lựa chọn. Một phương pháp có thể kéo dài đời sống thêm vài tháng, trong đó người bệnh phải đi xa điều trị liên tục. Có người sẵn lòng đi vì mấy tháng ấy đủ để chờ đứa con ở xa trở về. Có người muốn dành đúng quãng ấy ở nhà với những người đã về đông đủ.\r\n",
+            "\r\n",
+            "Người chọn ở nhà không nhất thiết quý sự sống ít hơn. Họ có thể vừa tính rất kỹ từng ngày trên đường, từng buổi chờ ở bệnh viện, từng bữa cơm còn có thể ngồi cùng nhau. Người chọn đi cũng chưa chắc không hiểu rằng đời mình hữu hạn. Chính vì hiểu, họ mới muốn có mặt vào đúng ngày đã đợi.\r\n",
+            "\r\n",
+            "Phản đối một cái chết có thể ngăn được và tôn trọng cách một người muốn sống những ngày còn lại có thể cùng bắt đầu từ một điều. Ta tin rằng trong quãng thời gian ấy còn có những việc rất đáng để người ấy tự quyết định. Câu hỏi về độ dài cuộc đời vì thế phải dành chỗ cho lời kể của người đang sống cuộc đời đó.\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T07:02:42.279024+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G21 – Khôi phục phân tích giới hạn tuổi thọ, cái chết và khả năng lựa chọn trong bài chống lại cái chết",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T07:02:42.279024+07:00"
+}

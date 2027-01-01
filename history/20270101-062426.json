@@ -1,0 +1,229 @@
+{
+  "session_id": "20270101-062426",
+  "started": "2027-01-01T06:24:26.922738+07:00",
+  "version": "1.3.14",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "nguoi-tre-truong-thanh.md": {
+      "before": "cc90ccf1cb6b6f766ccc3262dd803f5cd8277ab9ac772e56786f4aeb1625897e",
+      "state": "qa-required",
+      "summary": "Khôi phục mạch từ mốc 18 tuổi đến trách nhiệm với người khác, chiếc vô lăng, chuyện đi làm và lập gia đình ở dòng 40–96, không gộp các điều kiện pháp lý thành một mốc.",
+      "body_review": {
+        "before": 8209,
+        "after": 8883,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-055912",
+        "sha256": "04f67d8393910f4c7c62c133e991a21908bc4a06826b475daf88412f56dfbad1",
+        "before": 11035,
+        "after": 8883,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 11035, trước khôi phục 8209, sau 8883"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "8d73a7395f800d6023d0c12d9f5780beb40ebc4aac3915f2d49609d2f93c61b7",
+      "delta": [
+        [
+          30,
+          0,
+          [
+            "Một ngày trước sinh nhật, bạn vẫn phải xin chữ ký của cha mẹ cho một việc ở trường. Một ngày sau sinh nhật, có thể chính bạn là người phải đọc và ký vào tờ giấy đặt trước mặt. Giữa 2 ngày ấy, khả năng nhận ra một điều khoản bất lợi của bạn có lẽ chưa thay đổi được bao nhiêu.\r\n",
+            "\r\n",
+            "Cái khó của tuổi 18 nằm một phần ở độ chênh ấy. Có những việc người khác đã thôi quyết định thay mình từ lâu. Cũng có những việc lần đầu tiên mình được quyết định lại là lần đầu tiên mình biết có bao nhiêu điều phải hỏi.\r\n",
+            "\r\n",
+            "### Người ngồi bên cạnh tay lái\r\n",
+            "\r\n",
+            "Khi tập lái xe, ta bận nhìn vạch đường, nhìn gương, nhớ thứ tự từng động tác. Người ngồi bên nhắc ta giảm tốc từ khi ta còn chưa thấy có gì đáng lo. Đến gần hơn mới nhận ra giữa 2 chiếc xe đỗ sát lề vừa có một đứa trẻ bước ra.\r\n",
+            "\r\n",
+            "Một ngày kia, chiếc ghế bên cạnh để trống. Con đường vẫn vậy, chỉ thiếu tiếng người nhắc. Có hôm chính ta lại phải nói với mấy người bạn đang giục đi nhanh rằng mình sẽ dừng lại nghỉ vì đã buồn ngủ. Biết điều khiển chiếc xe và dám làm những người cùng xe mất vui để đưa họ về an toàn là 2 phần khác nhau của việc cầm lái.\r\n",
+            "\r\n",
+            "Ra khỏi trường, những lần phải tự quyết thường đến trong hình hài ít rõ rệt hơn. Một người quen giới thiệu chỗ làm, dặn cứ đến thử ít hôm, ngại gì mà hỏi tiền công. Ta có thể biết ơn người đã giới thiệu và vẫn muốn hỏi trước ai sẽ chỉ việc, ca làm kéo dài đến mấy giờ, thời gian làm thử được thỏa thuận thế nào. Lần sau, nếu giới thiệu bạn mình đến đấy, có lẽ ta cũng sẽ tìm hiểu giúp bạn từng điều ấy.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          33,
+          0,
+          [
+            "\r\n",
+            "Có một điều rất dễ bỏ qua khi chọn việc làm đầu tiên. Nếu nhận ca tối để có tiền học ban ngày, ai sẽ làm thay những việc lâu nay ta vẫn làm ở nhà vào buổi tối? Có thể chỉ là đón em, nấu cơm hay ở cạnh bà lúc mọi người đi vắng. Trên tờ lịch của riêng mình, buổi tối còn trống. Trên tờ lịch của cả nhà, nó chưa bao giờ trống cả.\r\n",
+            "\r\n",
+            "Chuyện ra ở riêng hay lập gia đình cũng vậy. Đủ điều kiện để tự quyết một việc chưa trả lời được câu hỏi những người cùng sống sẽ thu xếp ra sao. Ai đổi chỗ làm nếu 2 nơi quá xa nhau? Nếu một người còn đang đi học, khoản chi nào phải dựa vào thu nhập của người kia? Nếu dự tính ban đầu thay đổi, ai có thể tạm dừng và ai sẽ phải gánh phần còn lại?\r\n",
+            "\r\n",
+            "Những câu hỏi ấy nghe kém phần hào hứng so với buổi đầu bàn về một căn nhà nhỏ. Nhưng nếu có thể ngồi lại nói cho hết với nhau, 2 người đã thử làm một việc sẽ phải làm đi làm lại trong những năm sống chung.\r\n",
+            "\r\n",
+            "### Khi cần được chỉ đường\r\n",
+            "\r\n",
+            "Có bạn sợ rằng đã tuyên bố tự chọn thì quay về hỏi cha mẹ sẽ chẳng khác nào thừa nhận mình chưa trưởng thành. Thật ra, xin một người đã từng thuê trọ đọc giúp bản hợp đồng khác hẳn với đưa cho họ chọn luôn nơi mình sẽ sống. Sau khi nghe, vẫn còn việc của mình là cân nhắc xem lời khuyên ấy có hợp với hoàn cảnh hôm nay không.\r\n",
+            "\r\n",
+            "Một người từng chọn chỗ trọ gần trường cho đỡ tốn tiền xe có thể chưa biết bạn phải tới xưởng thực hành ở cơ sở khác từ rất sớm. Ngược lại, bạn dễ bỏ qua khoản tiền đặt cọc mà họ đã từng vất vả mới đòi lại được. Chính những điều mỗi bên chưa biết làm cho cuộc trao đổi đáng có.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:25:48.103329+07:00"
+    },
+    "thien-khi-lam-viec.md": {
+      "before": "4a747ab266bb307f8fc3f5cf979210bd259af92ab59480d54b6c04b0d0bb7503",
+      "state": "qa-required",
+      "summary": "Đưa trở lại ví dụ lấy nét thủ công và tráng phim ở dòng 128–138, nối với chi phí chuyển việc ở dòng 54–66, phân biệt nhịp làm với tốc độ thao tác.",
+      "body_review": {
+        "before": 6381,
+        "after": 6935,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-060641",
+        "sha256": "54d544b1b83b659a9fac9f5e49196beaeda210a37acc2224bf5da58a10c2b752",
+        "before": 8594,
+        "after": 6935,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 8594, trước khôi phục 6381, sau 6935"
+      ],
+      "sources": [
+        "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "53b4f2c16bcf5747cbc129a811c98054d07921b3ca16863f971bbee958429dde",
+      "delta": [
+        [
+          44,
+          0,
+          [
+            "\r\n",
+            "Có khi mất một lúc mới nhớ ra trước khi mở thư ta còn đang phân vân có nên giữ một chữ hay không. Con trỏ vẫn nhấp nháy đúng chỗ cũ. Ý nghĩ khiến ta dừng ở chữ ấy thì đã đi đâu mất. Chính phần việc phải làm lại này ít khi hiện lên trong bản kê thời gian ta dành cho thư từ.\r\n"
+          ]
+        ],
+        [
+          99,
+          0,
+          [
+            "### Khoảnh khắc đưa máy ảnh lên mắt\r\n",
+            "\r\n",
+            "Người chụp một bức chân dung lấy nét bằng tay sẽ nhận ra điều này rất rõ. Trên màn ngắm, thoạt tiên cả khuôn mặt đều có vẻ rõ. Xoay vòng lấy nét thêm một chút, hàng mi hiện lên. Xoay quá tay, hàng mi lại mờ đi, những sợi tóc gần tai bỗng rõ hơn.\r\n",
+            "\r\n",
+            "Trong một khuôn hình có khoảng rõ rất mỏng, đặt nét vào mắt hay vào vành tai là 2 lựa chọn cho 2 bức ảnh khác nhau. Chẳng cần phải mất nhiều phút cho lựa chọn ấy. Người đã quen tay có thể làm rất nhanh. Nhưng nếu trong lúc xoay vòng lấy nét ta đã nghĩ đến việc đăng bức ảnh ở đâu, rất có thể lúc về mở ảnh lớn ra mới biết mình vừa chụp rõ cái gì.\r\n",
+            "\r\n",
+            "Rồi người ngồi trước ống kính chợt cười. Mải ngắm hàng mi thêm một chút, ta lại bỏ mất nụ cười. Sự thong thả của người chụp ảnh có lẽ nằm ở chỗ biết lúc nào còn phải chỉnh, lúc nào nên thôi chỉnh và bấm máy. Có những khoảnh khắc, việc cần làm trong hiện tại là làm ngay.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          100,
+          0,
+          [
+            "\r\n",
+            "### Trong phòng tráng phim\r\n",
+            "\r\n",
+            "Với người chụp phim, còn có một lần thử lòng kiên nhẫn khác. Đã chụp hết cuộn phim, muốn nhìn thấy ảnh biết bao, vậy mà khi vào phòng tối lại phải làm lần lượt những việc chẳng cho thấy ngay một tấm hình nào.\r\n",
+            "\r\n",
+            "Trước khi rót thuốc hiện, người tráng phim xem nhiệt độ dung dịch, kiểm tra thời gian cần dùng cho loại phim và thuốc đang có, đặt đồng hồ ở chỗ dễ nhìn. Nếu vừa rót xong mới chạy đi tìm chiếc đồng hồ, thật khó nhớ dung dịch đã tiếp xúc với phim được bao lâu.\r\n",
+            "\r\n",
+            "Trong thời gian chờ, vẫn có những động tác phải làm đúng lúc. Đảo bình theo nhịp đã chọn, để bình xuống, đợi tới lượt sau. Sốt ruột mà liên tục cầm lên lắc không phải là cách khiến bức ảnh hiện ra đúng ý mình sớm hơn. Mải trả lời một cuộc điện thoại rồi quên bình phim trên bàn cũng chẳng phải thong thả.\r\n",
+            "\r\n",
+            "Cái hay của việc tráng phim là mỗi công đoạn đều có dấu hiệu cho mình biết đã đến lúc làm việc khác. Trên bàn viết, những dấu hiệu ấy thường do mình tự đặt ra. Đọc hết đoạn này mới tra một từ còn ngờ. Đối chiếu xong câu trích mới quay lại sửa lời bình. Khi buộc phải rời bàn, ghi rõ bản nào đã xem, bản nào chưa.\r\n",
+            "\r\n",
+            "Lúc trở lại, nhìn thấy một dấu bút chì đúng chỗ đang đối chiếu, ta có thể tiếp tục từ đó. Nếu chỉ nhớ mang máng rằng sáng nay mình đã đọc khá nhiều, có khi phải lật lại cả chục trang để tìm cho ra câu đang khiến mình băn khoăn.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:25:48.103329+07:00"
+    },
+    "thuc-hanh-thien-tap.md": {
+      "before": "f60bbdd4e0d281976f2d2ef5fc80fcbf4880047edcbfaaec14e60dbc3b953531",
+      "state": "qa-required",
+      "summary": "Khôi phục nhịp ăn ngủ, tín hiệu cơ thể ở dòng 46–74 và ví dụ nhận biết cơn giận ở dòng 226–252; giữ hướng dẫn dừng khi khó chịu.",
+      "body_review": {
+        "before": 7563,
+        "after": 8385,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-060641",
+        "sha256": "953806c8d23d69a0a0b4dc654a75e4f7e7e7e537ec46c763402ff4b0c5b8993f",
+        "before": 10462,
+        "after": 8385,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 10462, trước khôi phục 7563, sau 8385"
+      ],
+      "sources": [
+        "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a92bcfb9e2fed92ba9e5e400348a11a8cf5dee850efdebabe2844d49e1ed73a9",
+      "delta": [
+        [
+          37,
+          0,
+          [
+            "\r\n",
+            "Nhịp sinh hoạt hằng ngày có những dấu mốc ta ít khi để ý. Buổi sáng vừa nghe nhà bên kéo cửa là biết sắp đến giờ gọi con dậy. Buổi trưa nghe tiếng bát đũa ở phòng ngoài mới chợt nhận ra mình đã đói. Buổi tối, có khi chỉ cần đặt lưng xuống chiếc ghế quen thuộc sau bữa cơm là mắt đã díp lại.\r\n",
+            "\r\n",
+            "Nếu muốn dành một khoảng cho thiền tập, trước hết thử nhớ lại một ngày của mình theo những dấu mốc như thế. Giữa lúc đun nước và lúc cả nhà thức dậy có thật là một khoảng yên không? Hay đó cũng là lúc phải chuẩn bị bữa sáng, tìm chìa khóa, soạn đồ mang đi làm? Một khoảng trống trên mặt đồng hồ chưa hẳn là một khoảng thảnh thơi trong ngày.\r\n",
+            "\r\n",
+            "Có người định bụng sẽ ngồi ngay sau khi đi làm về. Đến khi ngồi xuống mới thấy lưng áo còn ướt, bụng đói, trong đầu cứ nghĩ đến nồi cơm chưa cắm. Hôm sau thử thay áo, rửa mặt, lo xong bữa ăn rồi mới tìm chỗ ngồi. Giờ tập muộn hơn một chút nhưng việc ngồi lại đỡ nhọc nhằn hơn.\r\n",
+            "\r\n",
+            "### Lúc cơ thể lên tiếng\r\n",
+            "\r\n",
+            "Trong một ngày bận, ta vẫn thường hẹn cơ thể chờ một lát. Khát thì đọc nốt lá thư rồi sẽ đi lấy nước. Mỏi chân thì làm xong bảng tính rồi sẽ đứng dậy. Đến cả lúc cần đi vệ sinh cũng có thể nấn ná vì cuộc họp chưa xong. Nếu khi ngồi thiền ta lại bảo mình phải đợi đến hết giờ mới được cử động, thói quen cũ đã theo ta đến tận chỗ ngồi.\r\n",
+            "\r\n",
+            "Thử nhận ra mình đang siết 2 hàm răng, đôi vai nhô lên, bàn chân tì mạnh xuống sàn. Có chỗ chỉ cần nhận ra là ta đã tự nới lỏng. Có chỗ cần đổi cách ngồi, kê lại chiếc gối hoặc đứng lên đi vài bước. Và có khi việc nên làm trước khi trở lại với hơi thở chỉ là đi uống một cốc nước.\r\n"
+          ]
+        ],
+        [
+          192,
+          0,
+          [
+            "Hãy lấy một chuyện vừa xảy ra trong ngày. Một người nói ngang lúc ta đang trình bày dở. Đến tối ngồi xuống, câu nói ấy lại vang lên rất rõ. Ta nhớ cả vẻ mặt của người ngồi đối diện, rồi bắt đầu nghĩ ra một câu đáp sắc sảo hơn câu mình đã nói lúc chiều.\r\n",
+            "\r\n",
+            "Chẳng mấy chốc, trong căn phòng chỉ có một người ngồi mà cuộc tranh luận đã đi thêm mấy lượt. Ta nói thay cả phần người kia, bác lại điều họ vừa nói, rồi bực mình vì họ vẫn không chịu hiểu. Câu đầu là câu mình nghe thật. Những câu sau do mình vừa đặt vào miệng họ.\r\n",
+            "\r\n",
+            "Có thể ngay khi nhận ra điều ấy, ta vẫn còn giận. Hơi thở ngắn, bàn tay đặt trên đầu gối đang nắm lại. Nếu thấy dễ chịu, thử mở bàn tay, để ý chỗ lòng bàn tay tiếp xúc với vải quần. Tiếng động ngoài phố vẫn còn đó. Chiếc quạt vẫn đang quay. Cả căn phòng vừa khuất đi trong lúc ta bận đối đáp cũng dần trở lại.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          195,
+          0,
+          [
+            "\r\n",
+            "### Điều còn phải làm sau buổi tập\r\n",
+            "\r\n",
+            "Sáng hôm sau, có khi ta vẫn cần tìm người ấy để nói cho hết điều còn dang dở. Nếu bị ngắt lời đúng lúc nêu một sai sót trong bản báo cáo, việc trở lại với hơi thở tối qua không làm con số trên giấy tự sửa được. Ta cần mở lại tài liệu, tìm đúng dòng ấy và hẹn người có liên quan cùng xem.\r\n",
+            "\r\n",
+            "Có điều, bây giờ ta có thể phân biệt điều muốn nói với người thật đang ngồi trước mặt và điều đã nói đi nói lại với người trong tưởng tượng. Người thật có thể trả lời theo cách ta chưa hề nghĩ tới. Muốn nghe được câu trả lời ấy, ta cũng cần dừng lại một lúc như khi nhận ra mình đang tập dượt cuộc tranh luận đêm qua.\r\n",
+            "\r\n",
+            "Có những buổi tập không đem lại được khoảng dừng nào như thế. Từ lúc ngồi xuống đến lúc đứng dậy vẫn chỉ một chuyện chạy đi chạy lại trong đầu. Ghi nhận hôm nay mình đang bận lòng đến mức nào cũng là một cách hiểu thêm về ngày vừa qua. Không nhất thiết phải chấm cho buổi ngồi ấy một điểm tốt hay xấu.\r\n"
+          ]
+        ],
+        [
+          256,
+          0,
+          [
+            "Nếu thường xuyên bỏ buổi tập vì giờ ấy trùng lúc cả nhà cần đến mình, hãy thử đổi mốc. Thay vì nhất định ngồi vào một giờ ghi trên lịch, thử ngồi sau khi người cuối cùng đã ra khỏi nhà. Hôm người ấy đi sớm ta ngồi sớm, hôm họ đi muộn ta ngồi muộn. Điều lặp lại vẫn đủ rõ để mình nhớ mà không phải giục ai rời nhà cho kịp giờ mình ngồi yên.\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:25:48.103329+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G21 – Khôi phục ví dụ và trải nghiệm bị lược trong 3 bài về tự quyết và thiền tập",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T06:25:48.103329+07:00"
+}

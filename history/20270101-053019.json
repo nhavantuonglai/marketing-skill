@@ -1,0 +1,1215 @@
+{
+  "session_id": "20270101-053019",
+  "started": "2027-01-01T05:30:19.956629+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "cam-nhan-gian-no.md": {
+      "before": "3699e23ef16fb4a866cd05b4a6aec52b58110fbfe69975a6e16f75b25a68fd88",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: hang so hubble.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao ta không cảm thấy vũ trụ giãn nở?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · vì sao không cảm nhận vũ trụ giãn nở = Chưa gửi được truy vấn · 20270101-053118.csv · Vì sao ta không cảm thấy vũ trụ giãn nở?",
+        "Bổ sung tags: hang so hubble."
+      ],
+      "sources": [
+        "https://arxiv.org/abs/0810.2712",
+        "https://science.nasa.gov/dark-energy/",
+        "https://science.nasa.gov/moon/facts/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "a3d578d615cd82b1875b56f8484a440bc3ffaaa19ca524927738fd6f975183f6",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao ta không cảm thấy vũ trụ giãn nở?\r\n",
+            "description: Nếu các thiên hà xa đang rời nhau, vì sao chiếc thước, Trái Đất và quỹ đạo Mặt Trăng không lớn lên theo? Phân biệt sự giãn nở vũ trụ với lực mà ta cảm thấy.\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - hang so hubble\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Nếu không gian đang giãn nở, liệu chiếc thước trên bàn cũng dài ra, chỉ vì bàn tay ta và mọi vật quanh nó cùng lớn lên nên ta không nhận thấy?_\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Có thể kiểm tra ý nghĩ ấy bằng một chiếc thước rất dài, từ Trái Đất đến Mặt Trăng. Khoảng cách này quả có tăng, nhưng tốc độ thay đổi và nguyên nhân của nó khác hẳn điều ta dự đoán nếu đem quy luật giãn nở giữa các thiên hà áp thẳng vào Hệ Mặt Trời.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "## Đem định luật Hubble vào Hệ Mặt Trời\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Ở quy mô đủ lớn, nếu chọn những thiên hà cùng trôi theo dòng giãn nở chung, khoảng cách giữa chúng tăng theo cùng một hệ số. Trong cùng khoảng thời gian ngắn, cặp cách nhau xa gấp đôi sẽ tăng khoảng cách nhiều gấp đôi.\r\n"
+          ]
+        ],
+        [
+          28,
+          33,
+          [
+            "Quan hệ giữa tốc độ lùi xa và khoảng cách ở thời điểm hiện nay thường được viết bằng một phép nhân. Lấy khoảng cách nhân với hằng số Hubble, ta được phần vận tốc do giãn nở theo mô hình. Điều dễ quên là cặp vật phải thuộc dòng giãn nở ấy.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "### Một phép tính cố ý đặt sai chỗ\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Để dễ tính, lấy giá trị minh họa 70 kilômét mỗi giây trên mỗi megaparsec. Một megaparsec dài khoảng 3,09 × 10 mũ 19 kilômét. Chia 70 cho con số này, ta được tỷ lệ khoảng 2,3 phần tỷ tỷ mỗi giây.\r\n"
+          ]
+        ],
+        [
+          68,
+          11,
+          [
+            "Khoảng cách trung bình từ Trái Đất đến Mặt Trăng xấp xỉ 384.400 kilômét. Nếu cặp này giãn cách theo đúng tỷ lệ trên, khoảng cách sẽ tăng gần 2,8 centimét mỗi năm. Kết quả khá gần một con số mà những người quan tâm đến Mặt Trăng có thể đã nghe.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Các phép đo thời gian xung laser đi và về từ những gương phản xạ trên Mặt Trăng cho thấy khoảng cách trung bình tăng khoảng 3,8 centimét mỗi năm. Hai kết quả cùng cỡ chưa phải bằng chứng chúng cùng nguyên nhân.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "### Vì sao Mặt Trăng thật sự lùi xa?\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Trái Đất tự quay nhanh hơn tốc độ Mặt Trăng đi quanh nó. Do chuyển động quay và sự tiêu tán năng lượng trong hệ thủy triều, phần phình thủy triều trên Trái Đất lệch khỏi đường nối tâm 2 thiên thể. Lực hấp dẫn của phần khối lượng lệch ấy tác dụng lên Mặt Trăng.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Một phần mômen động lượng từ chuyển động tự quay của Trái Đất chuyển sang chuyển động quỹ đạo của Mặt Trăng. Trái Đất quay chậm dần, còn bán trục lớn của quỹ đạo Mặt Trăng tăng lên. Cơ chế này cho phép đối chiếu nhiều đại lượng ngoài khoảng cách.\r\n"
+          ]
+        ],
+        [
+          90,
+          45,
+          [
+            "Nếu chỉ lấy tỷ lệ Hubble nhân với một độ dài bất kỳ, ta không giải thích được vì sao tốc độ lùi xa lại phụ thuộc vào hình dạng các đại dương và cách thủy triều tiêu tán năng lượng.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "### Điều giữ các đầu thước ở đúng chỗ\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Khoảng cách giữa các nguyên tử trong chiếc thước phụ thuộc vào tương tác điện từ và cấu trúc lượng tử của vật liệu. Khi ta kéo 2 đầu, khoảng cách ấy lệch khỏi giá trị cân bằng và xuất hiện lực đàn hồi. Thay đổi nhiệt độ cũng có thể làm thước dài ra.\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "Muốn biết một tác động rất nhỏ từ môi trường có làm thước biến dạng không, cần biết thước làm bằng gì, các đầu được giữ thế nào và tác động thay đổi ra sao từ đầu này sang đầu kia. Không thể chỉ đọc tốc độ lùi của một thiên hà rồi kết luận mọi nguyên tử cũng lùi xa nhau theo cùng tỷ lệ.\r\n"
+          ]
+        ],
+        [
+          144,
+          43,
+          [
+            "Trong một thiên hà, vai trò giữ quỹ đạo của sao thuộc về hấp dẫn. Ngay cả 2 thiên hà cũng có thể đến gần nhau. Thiên hà Tiên Nữ đang tiến về phía Ngân Hà. Chuyển động riêng trong Nhóm Địa phương đủ lớn để ta không thể dùng một đường thẳng biểu diễn dòng Hubble mà dự đoán vận tốc của từng thành viên.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Một chiếc xe thám hiểm nằm trên Mặt Trăng không rộng dần theo hệ số giãn nở của vũ trụ. Nếu muốn biết kích thước của nó thay đổi ra sao giữa ban ngày và ban đêm, thông tin hữu ích trước hết là nhiệt độ và hệ số giãn nở nhiệt của từng vật liệu.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Trong bài tổng quan về ảnh hưởng của giãn nở vũ trụ đối với các hệ cục bộ, Matteo Carrera và Domenico Giulini phân biệt 2 việc. Một là tính chuyển động thật của các vật. Hai là tính cách người quan sát dùng tín hiệu để suy ra khoảng cách và vận tốc. Thay đổi cách mô tả không được làm thay đổi kết quả đo cuối cùng.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "## Cơ thể cảm nhận được những lực nào?\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Khi ô tô tăng tốc, lưng ghế đẩy ta về phía trước. Khi phanh gấp, dây an toàn giữ người lại. Ta nhận ra sức ép tại những chỗ cơ thể tiếp xúc với ghế và dây đai. Vận tốc lớn tự nó không gây cảm giác đó.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "### Đứng trên sàn và rơi tự do\r\n"
+          ]
+        ],
+        [
+          200,
+          33,
+          [
+            "Đứng yên trên mặt đất, ta cảm thấy sức ép ở lòng bàn chân. Sàn đang ngăn ta rơi. Một phi hành gia trên quỹ đạo vẫn chịu hấp dẫn của Trái Đất nhưng rơi cùng con tàu nên có thể lơ lửng so với sàn.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "Trong cơ học Newton, ta có thể tính chuyển động của con tàu bằng lực hấp dẫn. Trong thuyết tương đối rộng của Albert Einstein, một vật nhỏ rơi tự do, nếu bỏ qua các tác động khác, đi theo đường tự nhiên của không thời gian. Một gia tốc kế gắn trên tàu khi ấy chỉ gần 0.\r\n"
+          ]
+        ],
+        [
+          238,
+          21,
+          [
+            "Đặt cùng gia tốc kế trên mặt bàn, nó lại ghi được gia tốc do mặt bàn đỡ. Phép so sánh làm rõ điều một người đang cầm dụng cụ thật sự đo được.\r\n"
+          ]
+        ],
+        [
+          262,
+          1,
+          [
+            "### Hai vật cùng rơi vẫn có thể đến gần nhau\r\n"
+          ]
+        ],
+        [
+          264,
+          1,
+          [
+            "Thả 2 vật từ cùng độ cao ở 2 vị trí cách nhau theo phương ngang. Nếu bỏ qua không khí, cả 2 cùng rơi về phía tâm Trái Đất. Hai hướng rơi không hoàn toàn song song, nên khoảng cách giữa chúng có thể giảm dù gia tốc kế trên mỗi vật đều chỉ 0.\r\n"
+          ]
+        ],
+        [
+          266,
+          19,
+          [
+            "Đó là một ví dụ về tác động thủy triều. Để nhận ra nó, cần so chuyển động của những vật khác vị trí hoặc đo biến dạng của một vật có kích thước đủ lớn.\r\n"
+          ]
+        ],
+        [
+          288,
+          1,
+          [
+            "Đối với ảnh hưởng của nền vũ trụ cũng vậy, câu hỏi phù hợp là khoảng cách tương đối giữa các vật sẽ thay đổi thế nào sau khi đã tính đến lực liên kết của chúng. Trong các điều kiện hiện nay, tác động do gia tốc giãn nở trên chiều dài cơ thể nhỏ hơn rất nhiều so với những tác động cơ học thường ngày.\r\n"
+          ]
+        ],
+        [
+          290,
+          1,
+          [
+            "## Giãn nở nhanh dần có nghĩa gì?\r\n"
+          ]
+        ],
+        [
+          292,
+          29,
+          [
+            "Giả sử hôm qua một đại lượng tăng từ 100 lên 110, hôm nay từ 110 lên 121. Mức tăng tuyệt đối lớn hơn, từ 10 lên 11, dù tỷ lệ tăng trong mỗi ngày đều là 10%. Thậm chí nếu hôm nay chỉ lên 120,5 thì mức tăng vẫn lớn hơn hôm qua trong khi tỷ lệ tăng đã giảm.\r\n"
+          ]
+        ],
+        [
+          324,
+          1,
+          [
+            "### Hệ số tỷ lệ và tốc độ tăng tương đối\r\n"
+          ]
+        ],
+        [
+          326,
+          1,
+          [
+            "Các nhà vũ trụ học dùng một hệ số tỷ lệ để mô tả sự thay đổi khoảng cách giữa các điểm cùng trôi theo nền vũ trụ. Giãn nở tăng tốc nghĩa là tốc độ tăng của hệ số ấy đang lớn dần. Tham số Hubble lại là tốc độ tăng chia cho giá trị hiện thời của hệ số.\r\n"
+          ]
+        ],
+        [
+          328,
+          27,
+          [
+            "Vì có phép chia này, tham số Hubble có thể giảm ngay trong giai đoạn giãn nở tăng tốc. Chữ hằng số trong hằng số Hubble thường chỉ giá trị của tham số vào ngày nay, không hàm ý nó luôn bằng từng ấy trong quá khứ.\r\n"
+          ]
+        ],
+        [
+          358,
+          15,
+          [
+            "Trong mô hình vũ trụ học tiêu chuẩn, mật độ vật chất giảm khi thể tích tăng. Mật độ năng lượng gắn với hằng số vũ trụ lại không đổi. Vai trò tương đối của 2 thành phần vì thế thay đổi theo thời gian.\r\n"
+          ]
+        ],
+        [
+          376,
+          1,
+          [
+            "Các quan sát siêu tân tinh loại Ia ở xa là một trong những đầu mối dẫn đến kết luận vũ trụ đang giãn nở tăng tốc. Người ta đối chiếu độ sáng biểu kiến sau khi chuẩn hóa với độ dịch đỏ. Đó là phép so sánh ánh sáng đã đi qua những quãng đường rất dài, không phải phép đo sức đẩy lên một người đứng trên mặt đất.\r\n"
+          ]
+        ],
+        [
+          378,
+          1,
+          [
+            "## Chiếc thước nào cho biết vũ trụ đang giãn nở?\r\n"
+          ]
+        ],
+        [
+          380,
+          1,
+          [
+            "Vạch phổ của một nguyên tố trong phòng thí nghiệm cho ta bước sóng để so với ánh sáng từ thiên hà xa. Trong lúc ánh sáng đi về phía ta, sự giãn nở làm bước sóng dài thêm. Sau khi xét cả chuyển động riêng và các ảnh hưởng khác, ta có thể dùng nhiều phép đo như vậy để tìm hiểu lịch sử giãn nở.\r\n"
+          ]
+        ],
+        [
+          382,
+          1,
+          [
+            "Chính vì chiếc thước và các chuẩn nguyên tử tại chỗ không cùng lớn lên theo tỷ lệ ấy, ta mới nhận ra được sự khác biệt.\r\n"
+          ]
+        ],
+        [
+          384,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          386,
+          1,
+          [
+            "– [Từ siêu tân tinh đến vũ trụ giãn nở gia tốc](https://nhavan.vn/bai-viet/vu-tru-gian-no)\r\n"
+          ]
+        ],
+        [
+          388,
+          17,
+          [
+            "– [Liệu vật chất tối có phải là năng lượng tối?](https://nhavan.vn/bai-viet/nang-luong-vat-chat-toi)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:34:49.394892+07:00"
+    },
+    "cau-hoi-su-song.md": {
+      "before": "652433b82060bd2de1e7f08c726c5a5c1f9a525193c8a16702061a08de0878e4",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: sinh hoc vu tru.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. 5 câu hỏi về nguồn gốc sự sống trong vũ trụ",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · 5 câu hỏi về nguồn gốc sự sống = Chưa gửi được truy vấn · 20270101-053118.csv · 5 câu hỏi về nguồn gốc sự sống trong vũ trụ",
+        "  W L41: kiểm tra thuật ngữ có thông dụng: ARN",
+        "  W L41: kiểm tra thuật ngữ có thông dụng: NASA",
+        "  W L41: kiểm tra thuật ngữ có thông dụng: OSIRIS",
+        "  W L103: kiểm tra thuật ngữ có thông dụng: NASA",
+        "Bổ sung tags: sinh hoc vu tru."
+      ],
+      "sources": [
+        "https://www.nasa.gov/news-release/nasas-asteroid-bennu-sample-reveals-mix-of-lifes-ingredients/",
+        "https://science.nasa.gov/mission/europa-clipper/",
+        "https://science.nasa.gov/exoplanets/search-for-life/",
+        "https://science.nasa.gov/mission/roman-space-telescope/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "38167c9a6495345ab970591b59d28ed2370c97a083f3c6eddc0e90d1426fd174",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: 5 câu hỏi về nguồn gốc sự sống trong vũ trụ\r\n",
+            "description: Sự sống bắt đầu ở đâu, từ bao giờ và bằng cách nào? Từ mẫu vật trên tiểu hành tinh Bennu tới đại dương Europa, tìm hiểu ta có thể kiểm tra những gì hiện nay.\r\n"
+          ]
+        ],
+        [
+          26,
+          0,
+          [
+            "  - sinh hoc vu tru\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "_Một mẫu đá có thể chứa nhiều thành phần của tế bào mà chưa từng có tế bào nào sống trong đó. Từ chỗ nhận ra nguyên liệu đến chỗ nhận ra sự sống, chúng ta còn thiếu những bằng chứng gì?_\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Trái Đất cho ta một trường hợp chắc chắn có sự sống. Để biết câu chuyện ở đây có thể lặp lại ở nơi khác hay không, cần tách 5 câu hỏi. Mỗi câu đòi hỏi một loại bằng chứng khác nhau, từ tuổi của một lớp đá đến ánh sáng đi qua khí quyển một hành tinh xa.\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "## Sự sống bắt đầu ở đâu?\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "Có thể hiểu chữ ở đâu theo 2 nghĩa. Nơi hình thành những phân tử cần cho sự sống có thể không phải nơi những phân tử ấy lần đầu tham gia vào một hệ sống.\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "### Những nguyên liệu đến từ ngoài Trái Đất\r\n"
+          ]
+        ],
+        [
+          40,
+          33,
+          [
+            "Mẫu vật từ tiểu hành tinh Bennu do tàu OSIRIS-REx mang về chứa nhiều hợp chất hữu cơ. Theo công bố của NASA, nhóm nghiên cứu nhận diện được 14 trong số 20 axit amin thường dùng để tạo protein trong sinh vật trên Trái Đất, cùng 5 loại bazơ có mặt trong ADN hoặc ARN.\r\n"
+          ]
+        ],
+        [
+          76,
+          11,
+          [
+            "Điểm quý của mẫu Bennu nằm cả ở hành trình đã được ghi chép của nó. Với một thiên thạch nhặt trên mặt đất, người nghiên cứu phải xem xét những chất có thể đã ngấm vào mẫu sau khi rơi. Mẫu lấy trực tiếp từ tiểu hành tinh cho phép kiểm soát tốt hơn nguồn nhiễm bẩn ấy.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "### Nơi có nguyên liệu và nơi có sự sống\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Trên Trái Đất non trẻ, các vùng nước nông có chu kỳ khô rồi ướt và những môi trường dưới đáy biển đều được nghiên cứu. Mỗi nơi đem lại một số điều kiện thuận lợi và đặt ra khó khăn riêng. Chẳng hạn, một vùng có nguồn năng lượng dồi dào chưa chắc giữ được những phân tử dễ phân hủy.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Giả thuyết panspermia còn đặt ra khả năng sự sống đã có từ nơi khác rồi tới Trái Đất. Nếu vậy, địa chỉ của lần khởi đầu sẽ thay đổi. Câu hỏi đầu tiên một hệ sống đã hình thành ra sao vẫn còn nguyên.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "## Sự sống xuất hiện trên Trái Đất từ bao giờ?\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Các nhà địa chất tìm dấu vết trong đá cổ, từ những cấu trúc phân lớp có thể do quần xã vi sinh vật tạo ra đến tỷ lệ các đồng vị carbon. Với mỗi dấu vết, họ phải hỏi có quá trình địa chất nào tạo được hình dạng hoặc thành phần tương tự hay không.\r\n"
+          ]
+        ],
+        [
+          100,
+          61,
+          [
+            "Một cấu trúc tròn nhỏ có thể giống tế bào khi nhìn dưới kính hiển vi. Nhưng nếu nó nằm trong một vết nứt trẻ hơn khối đá, tuổi của khối đá không thể dùng làm tuổi của cấu trúc. Quan hệ giữa các lớp đá quan trọng chẳng kém hình ảnh phóng lớn.\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "### Dấu vết sớm nhất không phải ngày khai sinh\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Ngay cả khi xác nhận một quần xã sinh vật đã tồn tại cách đây khoảng 3,5 tỷ năm, ta mới biết sự sống xuất hiện muộn nhất vào thời điểm ấy. Những thế hệ trước có thể không để lại dấu tích hoặc đá chứa dấu tích đã bị biến đổi.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Tương tự, tổ tiên chung gần nhất của các dòng sinh vật còn tồn tại không nhất thiết là sinh vật đầu tiên. Nhiều nhánh có thể đã biến mất mà không để lại hậu duệ cho ta lấy mẫu hôm nay.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "## Sự sống có thể bắt đầu nhiều lần không?\r\n"
+          ]
+        ],
+        [
+          172,
+          31,
+          [
+            "Những đợt tuyệt chủng lớn từng làm biến mất rất nhiều loài. Sau mỗi đợt, những nhóm còn sống tiếp tục phân hóa. Sự xuất hiện của loài mới trong trường hợp này không phải một lần sự sống hình thành lại từ vật chất không sống.\r\n"
+          ]
+        ],
+        [
+          206,
+          5,
+          [
+            "Để nhận ra một nguồn gốc độc lập, cần tìm những khác biệt sâu hơn hình dáng hay môi trường cư trú. Một vi sinh vật sống trong suối nóng có thể vẫn dùng cùng nền tảng di truyền với sinh vật trong vườn nhà.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Nếu từng có những hệ sống rất khác rồi mất hẳn, sự giống nhau của các loài còn lại khó cho biết chúng đã xuất hiện bao nhiêu lần. Ta đang dựng lịch sử từ những nhánh còn để lại dấu vết.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "## Điều gì khiến một hệ hóa học trở thành hệ sống?\r\n"
+          ]
+        ],
+        [
+          218,
+          19,
+          [
+            "Ngọn lửa dùng nhiên liệu và có thể lan rộng. Tinh thể có thể lớn dần trong môi trường thích hợp. Chỉ chọn khả năng tiêu thụ năng lượng hay tăng kích thước sẽ khiến ranh giới giữa vật sống và vật không sống trở nên khó dùng.\r\n"
+          ]
+        ],
+        [
+          240,
+          7,
+          [
+            "Có định nghĩa làm việc chú trọng khả năng một hệ hóa học tự duy trì và tiến hóa theo cơ chế Darwin. Khi dùng tiêu chí này, cần nhìn cả dòng thế hệ. Một cá thể không sinh sản vẫn có thể là thành viên của một quần thể đang tiến hóa.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "### Vấn đề nằm ở chỗ các khả năng gặp nhau\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "Trong tế bào ngày nay, màng phân biệt bên trong với bên ngoài, các quá trình trao đổi chất cung cấp năng lượng và thông tin di truyền được chuyển qua thế hệ sau. Quan sát chúng phối hợp không tự cho biết trong lịch sử điều gì có trước.\r\n"
+          ]
+        ],
+        [
+          254,
+          17,
+          [
+            "Một giả thuyết về nguồn gốc sự sống cần giải thích vì sao những thay đổi có ích cho việc duy trì một hệ lại có thể được giữ qua nhiều thế hệ. Đó là khoảng cách giữa một danh sách thành phần và một lịch sử tiến hóa.\r\n"
+          ]
+        ],
+        [
+          274,
+          1,
+          [
+            "## Sự sống có phổ biến trong vũ trụ không?\r\n"
+          ]
+        ],
+        [
+          276,
+          1,
+          [
+            "Một cách thu hẹp câu hỏi là tìm những nơi có điều kiện phù hợp, sau đó đánh giá ở bao nhiêu nơi ta có khả năng nhận ra dấu vết sinh vật nếu chúng hiện diện.\r\n"
+          ]
+        ],
+        [
+          278,
+          3,
+          [
+            "Tàu Europa Clipper của NASA được thiết kế để khảo sát khả năng có những điều kiện phù hợp cho sự sống trên Europa, vệ tinh của Sao Mộc. Dữ liệu về lớp băng, thành phần bề mặt và đại dương bên dưới sẽ giúp trả lời câu hỏi về môi trường.\r\n"
+          ]
+        ],
+        [
+          284,
+          1,
+          [
+            "Xác nhận có một đại dương không đồng nghĩa đã tìm thấy sinh vật trong đó. Cũng như vậy, với một ngoại hành tinh, ánh sáng cho thấy có một chất khí đáng chú ý mới là điểm khởi đầu. Phải đối chiếu với bức xạ từ sao chủ, các khí khác và những nguồn gốc địa chất có thể có.\r\n"
+          ]
+        ],
+        [
+          286,
+          19,
+          [
+            "Một hướng tìm kiếm khác là dấu hiệu công nghệ. Một tín hiệu lạ cần được kiểm tra xem có lặp lại, có đúng đến từ hướng thiên thể đang xét và có thể do thiết bị hoặc hoạt động của con người gây ra không.\r\n"
+          ]
+        ],
+        [
+          308,
+          1,
+          [
+            "Kính thiên văn Nancy Grace Roman có thể góp phần thống kê các hệ hành tinh qua vi thấu kính hấp dẫn. Những khảo sát như vậy cho ta mẫu số tốt hơn về số hành tinh thuộc từng loại. Chúng chưa cho biết bao nhiêu hành tinh trong số ấy thực sự có sinh vật.\r\n"
+          ]
+        ],
+        [
+          310,
+          1,
+          [
+            "## Giới hạn của phép đếm hành tinh\r\n"
+          ]
+        ],
+        [
+          312,
+          1,
+          [
+            "Nếu quan sát 100 hành tinh mà không phát hiện dấu hiệu nào, cần biết trên bao nhiêu hành tinh thiết bị đủ nhạy để phát hiện một sinh quyển giống Trái Đất. Nếu chỉ có vài hành tinh đạt điều kiện ấy, con số 100 dễ khiến ta quá tự tin.\r\n"
+          ]
+        ],
+        [
+          314,
+          1,
+          [
+            "Một phát hiện dương tính cũng cần được đọc cẩn thận. Tìm thấy sự sống ở nơi thứ hai sẽ rất quan trọng. Biết nó có chung tổ tiên với sự sống ở đây hay đã khởi đầu độc lập còn cho ta một thông tin khác, có lẽ gần hơn với điều ta muốn biết về xác suất sự sống xuất hiện.\r\n"
+          ]
+        ],
+        [
+          316,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          318,
+          1,
+          [
+            "– [Cây sự sống có thể vươn khắp thiên hà?](https://nhavan.vn/bai-viet/cay-su-song-thien-ha)\r\n"
+          ]
+        ],
+        [
+          320,
+          5,
+          [
+            "– [24 hành tinh phù hợp sự sống hơn Trái Đất](https://nhavan.vn/bai-viet/hanh-tinh-su-song)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:34:49.394892+07:00"
+    },
+    "cay-su-song-thien-ha.md": {
+      "before": "84a17cfb335cab817235b66488b1d74a3c4e533a60190e9f68e03723d738744e",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: vat the lien sao.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Cây sự sống có thể vươn khắp thiên hà?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · cây sự sống thiên hà = Chưa gửi được truy vấn · 20270101-053118.csv · Cây sự sống có thể vươn khắp thiên hà?",
+        "Bổ sung tags: vat the lien sao."
+      ],
+      "sources": [
+        "https://science.nasa.gov/solar-system/comets/oumuamua/",
+        "https://arxiv.org/abs/1801.10254",
+        "https://arxiv.org/abs/2001.02235",
+        "https://arxiv.org/abs/1810.04307",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "676a14343da2faa0b1ba759682d3e2ea01e78c646e65c24397c2350d44f766af",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Cây sự sống có thể vươn khắp thiên hà?\r\n",
+            "description: Đá từ một hệ sao có thể đến một hệ khác. Liệu sự sống cũng đi được như vậy? Xem giả thuyết panspermia giải thích được gì về họ hàng giữa các hành tinh.\r\n"
+          ]
+        ],
+        [
+          13,
+          0,
+          [
+            "  - vat the lien sao\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "_Giả sử một ngày người ta tìm thấy sự sống trên 2 hành tinh quay quanh 2 ngôi sao khác nhau. Phải chăng sự sống đã khởi đầu ít nhất 2 lần? Còn một khả năng nữa. Những cư dân ở 2 nơi ấy có thể là họ hàng._\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "Cây sự sống thiên hà là hình ảnh dành cho khả năng một dòng sinh vật có hậu duệ ở nhiều hệ sao. Muốn nối các hành tinh bằng một cành trên cây ấy, cần nhiều bằng chứng hơn việc tìm thấy một vật thể đã đi qua khoảng không giữa các sao.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "## Nguyên liệu của sự sống và tổ tiên của sự sống\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Trên Trái Đất, khi nói 2 loài có chung một tổ tiên, ta không chỉ nói cơ thể chúng chứa cùng những nguyên tố. Ta muốn nói có một dòng truyền thừa nối chúng với một quần thể từng sống trong quá khứ.\r\n"
+          ]
+        ],
+        [
+          25,
+          39,
+          [
+            "Sự phân biệt này đặc biệt quan trọng khi nhìn ra ngoài Trái Đất. Carbon có mặt ở nhiều nơi trong thiên hà. Hai hành tinh có cùng những loại hợp chất carbon có thể đã trải qua những quá trình hóa học tương tự mà chưa từng trao đổi sinh vật.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "### Điều các thí nghiệm về hóa học sơ khai cho thấy\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Từ những suy tư của Charles Darwin về một vùng nước ấm đến các công trình của Aleksandr Oparin, một câu hỏi dần có hình thức cho phép kiểm tra. Những chất có trong sinh vật có thể hình thành khi chưa có sinh vật hay không?\r\n"
+          ]
+        ],
+        [
+          71,
+          15,
+          [
+            "Năm 1953, Stanley Miller công bố kết quả nghiên cứu dưới sự hướng dẫn của Harold Urey. Một số axit amin đã hình thành trong thí nghiệm mô phỏng một giả thuyết về môi trường Trái Đất sơ khai.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Kết quả ấy không xác định chính xác thành phần khí quyển Trái Đất thuở đầu và cũng không tạo ra một sinh vật. Nó cho thấy sự hiện diện của axit amin tự nó chưa đủ để suy ra ở đó từng có tế bào.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "### Ba câu chuyện có thể để lại cùng một dấu vết\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Nếu một ngày ta thấy cùng một hợp chất hữu cơ trên 2 hành tinh, hợp chất ấy có thể hình thành riêng ở mỗi nơi. Cũng có thể các hành tinh nhận nguyên liệu từ một đám mây chung. Khả năng cả 2 có họ hàng sinh học còn đòi hỏi bằng chứng về di truyền.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Giả thuyết panspermia liên quan đến câu chuyện sau cùng. Nó tìm cách giải thích vì sao sự sống có thể phân bố ở những nơi cách xa nhau. Tự nó chưa giải thích sự sống xuất hiện lần đầu bằng cách nào.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "## Một hòn đá có thể đi từ sao này tới sao khác không?\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Năm 2017, các nhà thiên văn phát hiện Oumuamua trên quỹ đạo không bị Mặt Trời giữ lại. Khi lần theo đường đi, họ xác định vật thể này đến từ ngoài Hệ Mặt Trời. Lần đầu tiên một vị khách liên sao như thế được nhận diện trong lúc đi qua vùng lân cận chúng ta.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "### Đi ngang qua và ở lại\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Một vật thể đến gần Mặt Trời sẽ tăng tốc. Khi đi ra xa, nó lại chậm dần. Nếu chỉ có lực hút của Mặt Trời trong một bài toán lý tưởng với 2 vật, thứ đã đến từ rất xa với vận tốc dư dương sẽ lại đi mất.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Thêm một thiên thể thứ ba, năng lượng có thể được trao đổi. Manasvi Lingam và Abraham Loeb đã khảo sát khả năng bắt giữ vật thể liên sao trong hệ Mặt Trời và Sao Mộc, rồi đối chiếu với hệ sao đôi Alpha Centauri. Kết quả phụ thuộc vào đặc điểm của hệ và quần thể vật thể bay tới.\r\n"
+          ]
+        ],
+        [
+          107,
+          65,
+          [
+            "Trong một công trình khác, Amir Siraj và Abraham Loeb xem xét khả năng vật thể sượt qua khí quyển Trái Đất rồi đi tiếp ra ngoài. Đây là kịch bản tính toán. Không có mẫu từ Oumuamua chứng minh vật thể ấy từng mang sinh vật.\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "### Có chuyến đi chưa chắc có hậu duệ\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Một vật thể có thể thoát khỏi hệ sao ban đầu rồi đi ngang nhiều hệ khác mà không bị giữ lại. Được giữ trong một hệ cũng chưa đồng nghĩa nó sẽ gặp một hành tinh có điều kiện phù hợp. Và một hành tinh có môi trường thích hợp ở thời điểm này có thể rất khác vào thời điểm vật thể tới.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Trong nghiên cứu _Galactic Panspermia,_ Idan Ginsburg, Manasvi Lingam và Abraham Loeb xây dựng mô hình về số vật thể đá hoặc băng mà các hệ hành tinh trong Ngân Hà có thể bắt giữ. Khả năng vận chuyển sự sống là một điều kiện đặt vào mô hình, không phải kết quả quan sát thấy sinh vật đang di chuyển.\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Điểm dễ gây ngộ nhận là tổng số chuyến đi có thể rất lớn. Nhưng nếu chưa biết tỷ lệ những chuyến có sinh vật và để lại hậu duệ, một con số lớn về đá vẫn có thể đi cùng một con số rất nhỏ về dòng họ.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "## Làm sao nhận ra họ hàng ở một hành tinh khác?\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Một chiếc xương có hình dạng tương tự ở nhiều loài có thể gợi ý về nguồn gốc chung. Nhưng hình dạng thuôn dài của cá và cá heo lại cho thấy cùng môi trường có thể dẫn tới những nét giống nhau ở những dòng tiến hóa xa nhau.\r\n"
+          ]
+        ],
+        [
+          187,
+          49,
+          [
+            "Muốn nhận ra họ hàng ngoài Trái Đất, ta cũng phải phân biệt những đặc điểm có thể xuất hiện vì cùng chịu các ràng buộc vật lý với những chi tiết tình cờ được truyền lại từ một tổ tiên.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "### Một phép so sánh từ lịch sử văn bản\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "Hai bản chép đều có câu mở đầu hợp lý chưa cho ta biết người chép có nhìn vào cùng một bản gốc không. Nhưng nếu cả 2 đều bỏ sót cùng một dòng ở chỗ xuống trang và cùng viết nhầm một địa danh hiếm, giả thuyết về một nguồn chung trở nên đáng xem xét.\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "Với sinh vật, một tập hợp những chi tiết di truyền tương ứng có thể mang nhiều thông tin về lịch sử hơn một nét giống nhau có lợi rõ rệt. Trước một kết quả giống sinh vật Trái Đất đến bất ngờ, lời giải thích đầu tiên cần loại trừ lại là mẫu bị lẫn vật chất từ chính Trái Đất.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "### Địa chỉ hiện nay không phải địa chỉ thuở trước\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Các sao chuyển động trong Ngân Hà. Hai ngôi sao đang ở gần nhau hôm nay không nhất thiết từng là láng giềng khi những hành tinh của chúng mới hình thành. Một giả thuyết về quan hệ họ hàng phải phù hợp với cả tuổi và lịch sử chuyển động của các hệ đang so sánh.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Ngay cả khi có chung tổ tiên, chưa chắc sự sống đã đi thẳng từ hành tinh thứ nhất sang hành tinh thứ hai. Cả 2 có thể nhận từ một nguồn thứ ba. Trên cây phả hệ, 2 đầu cành có thể rất gần nhau mà không đầu nào là tổ tiên của đầu kia.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "### Giới hạn của hình ảnh cái cây\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Một cây phân nhánh diễn tả tốt những dòng hậu duệ dần tách ra. Khi các dòng còn trao đổi vật chất di truyền, người nghiên cứu có thể cần một mạng lưới để biểu diễn những quan hệ chồng chéo ấy. Điều này đã xảy ra ngay trong việc dựng lại lịch sử vi sinh vật trên Trái Đất.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "## Một cái cây hay nhiều khu rừng?\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Nếu những thế giới có sự sống từng liên hệ với nhau, đếm số hành tinh có sinh vật sẽ không cho ta số lần sự sống tự khởi đầu. Còn nếu có nhiều nguồn gốc độc lập, hình ảnh thích hợp có thể là một khu rừng. Hiện ta mới biết chắc có một cây, và vẫn đang lần tìm những nhánh sớm nhất của chính cây ấy.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "– [5 câu hỏi về nguồn gốc sự sống trong vũ trụ](https://nhavan.vn/bai-viet/cau-hoi-su-song)\r\n"
+          ]
+        ],
+        [
+          263,
+          57,
+          [
+            "– [Nguồn gốc sự sống, khởi đầu của vạn vật](https://nhavan.vn/bai-viet/nguon-goc-su-song)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:34:49.394892+07:00"
+    },
+    "cum-dan-sup-do.md": {
+      "before": "261138e3bc925bf8f7f40101833a12080e2bb33f0c2f6b8df9f24a787183f588",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: cum thien ha bullet, thau kinh hap dan.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Cụm thiên hà Bullet và dấu vết vật chất tối",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · cụm thiên hà bullet = Chưa gửi được truy vấn · 20270101-053118.csv · Cụm thiên hà Bullet và dấu vết vật chất tối",
+        "Bổ sung tags: cum thien ha bullet, thau kinh hap dan."
+      ],
+      "sources": [
+        "https://chandra.harvard.edu/photo/2006/1e0657/",
+        "https://arxiv.org/abs/astro-ph/0608407",
+        "https://arxiv.org/abs/astro-ph/0703232",
+        "https://science.nasa.gov/universe/dark-energy-dark-matter/dark-matter/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "6fa6dde679d4ffc76395ae9ac21ff99f5686ad7d51909ceb3e97fb8101299120",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Cụm thiên hà Bullet và dấu vết vật chất tối\r\n",
+            "description: Vì sao khí nóng và phần lớn khối lượng ở cụm thiên hà Bullet lại lệch nhau? Đọc bản đồ tia X, thấu kính hấp dẫn và tranh luận về tốc độ của vụ va chạm.\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - cum thien ha bullet\r\n",
+            "  - thau kinh hap dan\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Trên ảnh cụm thiên hà Bullet, vùng sáng nhất ở tia X lại không trùng với nơi bản đồ thấu kính hấp dẫn cho thấy khối lượng tập trung mạnh nhất. Vì sao sự lệch nhau ấy quan trọng hơn cả hình dáng viên đạn?_\r\n"
+          ]
+        ],
+        [
+          23,
+          11,
+          [
+            "Có thể đọc ảnh tổng hợp do Đài quan sát Chandra công bố bằng cách lần lượt tách 3 lớp dữ liệu dưới đây.\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Trong một cụm thiên hà, phần lớn vật chất thông thường nằm trong khí nóng giữa các thiên hà. Khi 2 cụm va chạm, khí bị hãm lại. Nếu chỉ có những gì ta đã kiểm kê được bằng ánh sáng, phần lớn tác dụng hấp dẫn cũng phải đi theo đám khí ấy. Ở Bullet, các đỉnh trên bản đồ khối lượng lại nằm gần những nhóm thiên hà đã vượt lên trước.\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "## Ba cách quan sát cùng một vụ va chạm\r\n"
+          ]
+        ],
+        [
+          41,
+          21,
+          [
+            "Ánh sáng nhìn thấy cho ta vị trí của các thiên hà. Khoảng cách giữa các sao lớn đến mức trong một vụ va chạm giữa 2 cụm, phần lớn các sao không đâm trực tiếp vào nhau. Những thiên hà thành viên có thể đi xuyên qua vùng giao nhau dù chuyển động vẫn bị hấp dẫn làm thay đổi.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "### Khí nóng hiện lên ở tia X\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Khí giữa các thiên hà có nhiệt độ cao đến mức phát bức xạ tia X. Đài quan sát Chandra ghi được hình dạng và độ sáng của vùng khí này. Khi khí của 2 cụm gặp nhau, áp suất và sóng xung kích làm chuyển động của nó khác với chuyển động của các thiên hà.\r\n"
+          ]
+        ],
+        [
+          69,
+          15,
+          [
+            "Trên bản ảnh tổng hợp do Chandra công bố, khí được tô màu hồng. Màu ấy là cách trình bày dữ liệu chứ không phải màu mắt ta sẽ thấy nếu nhìn qua kính thiên văn quang học.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "### Những thiên hà phía sau cho biết gì?\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Ánh sáng từ các thiên hà ở xa hơn bị bẻ cong khi đi qua vùng hấp dẫn của cụm Bullet. Ta không biết từng thiên hà nền vốn có hình dạng chính xác ra sao. Nhưng khi xét nhiều thiên hà, những biến dạng có hướng liên quan đến nhau giúp suy ra tác dụng thấu kính.\r\n"
+          ]
+        ],
+        [
+          91,
+          21,
+          [
+            "Từ đó, các nhà nghiên cứu dựng lại phân bố khối lượng chiếu lên mặt phẳng bầu trời theo mô hình hấp dẫn đang dùng. Màu xanh trên bức ảnh tổng hợp biểu diễn kết quả suy ra này. Máy ảnh không trực tiếp chụp được những hạt vật chất tối màu xanh.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Trong công trình năm 2006, Douglas Clowe và cộng sự chỉ ra sự tách biệt giữa phần lớn vật chất thông thường quan sát được và các đỉnh khối lượng suy ra từ thấu kính. Một thành phần có hấp dẫn nhưng ít va chạm với khí sẽ tự nhiên đi cùng các thiên hà hơn là ở lại trong vùng khí bị hãm.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "## Tốc độ, thấu kính và các cách giải thích khác\r\n"
+          ]
+        ],
+        [
+          119,
+          11,
+          [
+            "Điều gì sẽ xảy ra nếu quy luật hấp dẫn dùng để đổi độ méo ảnh thành khối lượng cần sửa? Và nếu chính tốc độ va chạm quá lớn so với dự đoán của mô hình vũ trụ có vật chất tối, liệu có thể lấy Bullet làm bằng chứng cho mô hình ấy? Đây là 2 câu hỏi khác nhau.\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "### Tín hiệu thấu kính có nhất thiết là vật chất tối?\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Một phản biện được nêu trong tranh luận với Xavier Hernandez là thấu kính hấp dẫn cho ta biết ánh sáng đã đi thế nào chứ không trực tiếp nhận diện loại hạt gây ra độ lệch. Điểm này đúng. Ngay cả vật chất thông thường cũng làm cong đường đi của ánh sáng.\r\n"
+          ]
+        ],
+        [
+          137,
+          15,
+          [
+            "Nhưng bài toán ở Bullet không dừng ở việc có thấu kính. Cần giải thích vì sao độ lệch đo được lại có phân bố như vậy khi phần lớn khí nóng nằm ở chỗ khác. Một mô hình thay đổi hấp dẫn phải tính được cả vị trí và độ mạnh của tín hiệu quanh 2 cụm.\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "Bản đồ thấu kính là hình chiếu. Vật chất nằm ở những khoảng cách khác nhau dọc đường ngắm cũng có thể đóng góp. Bởi thế, khi so mô hình với quan sát, phải xét cách chọn các thiên hà nền, độ bất định của vị trí đỉnh và cấu trúc có thể chồng lên nhau.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "### Sóng xung kích chạy nhanh hơn vật gây sóng\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "Ở phía trước khối khí có một mặt sóng xung kích. Từ độ nhảy của các đại lượng vật lý qua mặt sóng và nhiệt độ khí, người ta có thể ước tính tốc độ sóng đối với khí phía trước. Đây chưa phải tốc độ tương đối giữa 2 tâm khối lượng.\r\n"
+          ]
+        ],
+        [
+          161,
+          19,
+          [
+            "Trong mô phỏng của Volker Springel và Glennys Farrar, khí phía trước đã chuyển động về phía vùng va chạm. Bản thân sóng cũng có thể đi lên trước vật gây sóng. Vì vậy không thể lấy nguyên tốc độ sóng làm vận tốc của cụm nhỏ trong một mô phỏng vũ trụ rồi đếm xem bao nhiêu cặp đạt tới tốc độ đó.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "### Hiếm đến mức nào mới là vấn đề?\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Muốn đánh giá xác suất gặp một vụ tương tự, cần quy định thế nào là tương tự. Ta chọn theo khối lượng, tỷ lệ khối lượng giữa 2 cụm, khoảng cách khi đo vận tốc hay hình dáng sau va chạm? Đổi điều kiện có thể làm thay đổi số trường hợp được tính.\r\n"
+          ]
+        ],
+        [
+          187,
+          17,
+          [
+            "Cũng cần biết đã khảo sát một thể tích lớn đến đâu và trong bao lâu sau va chạm thì cấu trúc dễ nhận ra trên ảnh. Một vật thể hiếm trong một vùng nhỏ vẫn có thể xuất hiện trong một cuộc khảo sát rất rộng.\r\n"
+          ]
+        ],
+        [
+          207,
+          1,
+          [
+            "Cụm thường gọi là Musket Ball cho phép đặt thêm câu hỏi về những giai đoạn muộn hơn của va chạm. Khi so sánh nhiều cụm, ta phải tính đến hướng nhìn và thời gian kể từ lúc 2 lõi đi qua nhau. Không có lý do để mọi ảnh đều cho đúng khoảng lệch như ở Bullet.\r\n"
+          ]
+        ],
+        [
+          209,
+          1,
+          [
+            "## Bullet cho biết gì về vật chất tối?\r\n"
+          ]
+        ],
+        [
+          211,
+          1,
+          [
+            "Điều Bullet làm đặc biệt tốt là tách những thành phần thường nằm gần nhau trong một cụm yên tĩnh. Khí sáng ở tia X bị hãm, các thiên hà đi tiếp, còn tác dụng thấu kính mạnh nhất lại theo sát các thiên hà hơn. Đây là bằng chứng mạnh cho vật chất tối ít va chạm trong khuôn khổ hấp dẫn tiêu chuẩn.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "Muốn biết thành phần ấy là loại hạt nào, nó tương tác với chính nó mạnh đến đâu và những va chạm như vậy phổ biến ra sao, cần thêm các phép đo khác. Một bức ảnh tổng hợp dù rõ đến mấy cũng chưa trả lời thay cả 3 câu hỏi.\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "– [Có thể phát hiện vật chất tối nếu nó không va chạm?](https://nhavan.vn/bai-viet/phat-hien-vat-chat-toi)\r\n"
+          ]
+        ],
+        [
+          219,
+          5,
+          [
+            "– [Vũ trụ sẽ ra sao nếu không có vật chất tối?](https://nhavan.vn/bai-viet/thieu-vat-chat-toi)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:34:49.394892+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G25 – Biên tập bài 5 đến 8 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T05:34:49.394892+07:00"
+}

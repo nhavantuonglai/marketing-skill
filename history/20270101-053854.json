@@ -1,0 +1,1140 @@
+{
+  "session_id": "20270101-053854",
+  "started": "2027-01-01T05:38:54.105858+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "du-hanh-hanh-phuc.md": {
+      "before": "f9acfdc4afe23a13533f083644fd18c88a4bdfe9f9eafcce93654de4ca422663",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: hal hershfield, tu duy dai han.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Du hành thời gian trong tâm trí để làm gì?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · du hành thời gian trong tâm trí = Chưa gửi được truy vấn · 20270101-053934.csv · Du hành thời gian trong tâm trí để làm gì?",
+        "  W L20: kiểm tra thuật ngữ có thông dụng: NY",
+        "Bổ sung tags: hal hershfield, tu duy dai han."
+      ],
+      "sources": [
+        "https://bigthink.com/thinking/key-feel-happier-future-mental-time-travel/",
+        "https://www.who.int/news/item/02-03-2022-covid-19-pandemic-triggers-25-increase-in-prevalence-of-anxiety-and-depression-worldwide",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "b3774b5ee0a77d345763a4b2b86049d0383729c80d770deafce28f94117a42fa",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Du hành thời gian trong tâm trí để làm gì?\r\n",
+            "description: Khi ngày mai quá khó đoán, vì sao ta vẫn nên nghĩ tới mình của nhiều năm sau? Hal Hershfield gợi một lối đi vòng qua ký ức và những người từng sống trước ta.\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - hal hershfield\r\n",
+            "  - tu duy dai han\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Thế giới gần đây đã trải qua hàng loạt sự kiện thảm khốc. Một danh sách nghe giống như từ một bộ phim bom tấn tệ hại vào mùa hè: Các quốc gia chiến tranh, một loại virus biến đổi hình dạng, lạm phát gia tăng, biến động chính trị xã hội, thảm họa khí hậu, và còn nhiều nữa.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Điều duy nhất còn thiếu có lẽ là một tiểu hành tinh đang đến gần.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Đó là cách Hal Hershfield mở đầu đoạn trích đăng trên _Big Think._ Giữa một danh sách dài những điều có thể đảo lộn cuộc sống, ông đặt ra một câu hỏi rất đời thường. Nếu ngày mai có thể khác hẳn những gì ta dự tính, có đáng từ bỏ một niềm vui hôm nay vì nó không?\r\n"
+          ]
+        ],
+        [
+          26,
+          15,
+          [
+            "Trong năm đầu của đại dịch, theo Tổ chức Y tế Thế giới, tỷ lệ hiện mắc lo âu và trầm cảm trên toàn cầu tăng khoảng 25%. Đó là bối cảnh của câu chuyện Hershfield kể. Với nhiều người, việc lên kế hoạch trở nên khó khăn ngay từ câu hỏi tháng sau mình còn làm ở đâu.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "## Khi tương lai không còn đáng để dành dụm\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Có một kiểu khuyên nhủ rất dễ đưa ra khi nhìn vào bảng chi tiêu của người khác. Bỏ bớt những món không cần thiết hôm nay, rồi nhiều năm sau sẽ có một khoản để sống dễ chịu hơn. Lời khuyên nghe hợp lý chừng nào người nghe còn tin mình sẽ đi tới cái ngày nhiều năm sau ấy.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Hershfield kể đến Hannah Jones, một diễn viên hài độc thoại, khi ấy 27 tuổi. Cô giải thích lựa chọn của mình như sau: _Tôi sẽ không tước đi những tiện nghi của cuộc sống hiện tại cho một tương lai có cảm giác như có thể bị tước đi khỏi tôi bất cứ lúc nào…_\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Điều đáng để ý trong câu của Jones là cảm giác tương lai có thể bị lấy mất. Nếu không tính đến cảm giác đó, ta dễ tưởng chỉ cần cho cô xem một phép tính lãi kép chính xác hơn là đủ.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "### Khi kế hoạch cũ bỗng dưng phải dừng\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Adam Galinsky và Laura Kray, 2 cộng sự của Hershfield, ví trải nghiệm trong đại dịch với một cuộc khủng hoảng tuổi trung niên xảy ra trên diện rộng. Người ở nhiều lứa tuổi cùng có dịp tự hỏi liệu con đường đang đi có đưa mình đến nơi mình muốn không.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Một người trước kia phải đi làm xa mỗi ngày có thể lần đầu được ăn tối với con suốt nhiều tuần liền. Điều họ muốn giữ về sau chưa chắc là ở nhà làm việc. Có khi chỉ là được về trước bữa cơm. Khoảng thời gian bị xáo trộn đã giúp họ gọi đúng tên điều mình quý.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "## Những việc không thể đợi đến lúc yên ổn\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Tương lai trong câu chuyện này không nhất thiết là ngày nghỉ hưu. Đôi khi nó chỉ xa bằng một kỳ học. Nếu muốn đổi ca làm để kịp đón con vào học kỳ tới, hôm nay ta đã phải hỏi lịch của người làm cùng.\r\n"
+          ]
+        ],
+        [
+          62,
+          43,
+          [
+            "Có những việc chỉ cần đợi cho rõ hơn rồi mới quyết. Nhưng cũng có việc, một khi đã rõ thì không còn kịp chuẩn bị.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "### Những điều ta đang thừa hưởng\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Zander Rose, khi ấy là giám đốc điều hành của Long Now Foundation, nói với Hershfield: _Nhiều vấn đề hiện tại của chúng ta, là do sự thiếu hụt trầm trọng của những suy nghĩ, những tầm nhìn dài hạn trong quá khứ._\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Hãy nghĩ đến một khu phố cứ mưa lớn là ngập. Lúc nước vào nhà, việc trước mắt là kê đồ lên cao và giúp người mắc kẹt đi ra. Để mùa mưa sau không lặp lại cảnh ấy, có người phải bắt đầu xem xét hệ thống thoát nước từ lúc đường còn khô.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Khó ở chỗ công việc thứ hai có thể phải làm qua nhiều năm. Nếu làm tốt, kết quả lại là một chuyện không xảy ra. Ít ai nhớ để cảm ơn người đã giữ cho căn nhà mình không bị ngập vào một đêm mưa.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "## Nghĩ đến người chưa có mặt\r\n"
+          ]
+        ],
+        [
+          118,
+          39,
+          [
+            "Với biến đổi khí hậu, khoảng cách giữa lúc ra quyết định và lúc nhìn thấy đầy đủ hậu quả có thể dài hơn cả một đời người. Người chịu ảnh hưởng của một công trình ven biển hôm nay có thể chưa ra đời lúc bản vẽ được duyệt.\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Ta thường biết khá rõ những người sẽ phải góp tiền sửa một con đường năm nay. Còn những người sẽ dùng nó vài chục năm nữa, ta không biết tên, không biết mặt, thậm chí không biết họ có phải con cháu mình hay không.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "### Khi nghĩ quá xa khiến ta muốn bỏ cuộc\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Hình dung một thành phố sau 100 năm có thể làm ta nhận ra tầm quan trọng của quyết định hiện tại. Cũng có thể nó khiến ta thấy việc mình làm nhỏ đến mức chẳng đáng kể. Không có gì bảo đảm cứ nhìn xa hơn là con người sẽ thấy nhẹ lòng hơn.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Một cách thu hẹp khoảng cách ấy là hỏi trong suốt thời gian công trình còn được sử dụng, ai chịu trách nhiệm bảo trì và người đến sau có thể sửa quyết định của ta không. Khi ấy, tương lai có chỗ ngay trong một bản dự toán hôm nay.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "## Đi vòng qua quá khứ để hình dung ngày mai\r\n"
+          ]
+        ],
+        [
+          170,
+          45,
+          [
+            "Hershfield gợi ý một lối đi có vẻ ngược chiều. Nếu những người sống sau ta còn quá xa lạ, thử nghĩ trước đến những người sống trước ta, những người cũng không thể biết mặt chúng ta.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Một hàng cây đã đủ cao để che nắng trên đường đi học hẳn có thời chỉ là những thân cây nhỏ phải chống cọc. Người trồng cây có thể đã chuyển đi từ lâu. Họ không cần biết đứa trẻ nào sẽ đi qua vào trưa nay mới có lý do trồng.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "### Mình cũng từng là một người của tương lai\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Có thể bắt đầu gần hơn nữa, từ một lần chính mình đã lo trước cho hôm nay. Hồ sơ đã cất đúng chỗ, một khoản tiền nhỏ để riêng hoặc một lời xin lỗi kịp gửi trước khi một người bạn đi xa. Người hưởng phần nhẹ nhõm bây giờ từng là một người mà ta chỉ có thể tưởng tượng.\r\n"
+          ]
+        ],
+        [
+          224,
+          53,
+          [
+            "Nhìn lại còn giúp ta thấy mình đã đổi khác. Một kế hoạch ngày trước có thể không thành, nhưng điều đã học trong lúc chuẩn bị cho nó vẫn còn dùng được. Chăm lo cho mình về sau đôi khi là chừa cho người ấy quyền lựa chọn khác đi.\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "Có lẽ vì vậy mà khoảng cách 15 năm với chính mình và 150 năm với một thế hệ khác vẫn có một điểm chung. Cả 2 đều đòi ta quan tâm tới người chưa thể ngồi đây để trực tiếp nói mình cần gì.\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "## Gặp lại mình trong một ngày bình thường\r\n"
+          ]
+        ],
+        [
+          284,
+          1,
+          [
+            "Thử hình dung một ngày đi làm bình thường của mình vài năm nữa. Buổi sáng người ấy thức dậy ở đâu, bữa tối có những ai và điều gì khiến họ phải thức khuya? Nếu có một việc nhỏ làm được hôm nay để buổi tối ấy đỡ nhọc, ta đã có một lý do cụ thể để nghĩ xa.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "Đôi khi việc ấy lại chính là nghỉ cho đủ tối nay.\r\n"
+          ]
+        ],
+        [
+          288,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          290,
+          1,
+          [
+            "– [Triết học phương Tây dạy gì về thời gian?](https://nhavan.vn/bai-viet/thoi-gian-triet-hoc)\r\n"
+          ]
+        ],
+        [
+          292,
+          11,
+          [
+            "– [Vì sao ta khó nhận ra mình đang hạnh phúc?](https://nhavan.vn/bai-viet/cam-nhan-hanh-phuc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:42:45.568418+07:00"
+    },
+    "du-hanh-thoi-gian.md": {
+      "before": "00246296e740fee0deb50bef6b5e5a69284289d28691e71c782a731e1ec35ffd",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: du hanh nguoc thoi gian, nghich ly ong noi.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Liệu có thể du hành ngược thời gian?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · du hành ngược thời gian = Chưa gửi được truy vấn · 20270101-053934.csv · Liệu có thể du hành ngược thời gian?",
+        "Bổ sung tags: du hanh nguoc thoi gian, nghich ly ong noi."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/time-travel-phys/",
+        "https://plato.stanford.edu/entries/time-travel/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "3dfb0ae906af51fd1e92fb0141f6352ec26cd112a8930d365e19bc41e3c562a7",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Liệu có thể du hành ngược thời gian?\r\n",
+            "description: Hai người có thể già đi với tốc độ khác nhau. Nhưng từ đó đến chuyện trở về hôm qua còn bao xa? Tìm hiểu đồng hồ, lỗ sâu và nghịch lý nhân quả trong vật lý.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - du hanh nguoc thoi gian\r\n",
+            "  - nghich ly ong noi\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Một người lên tàu vũ trụ rồi trở về, thấy em sinh đôi đã già hơn mình. Đó là cách đi tới tương lai mà vật lý cho phép. Nhưng nếu người ấy muốn về trước ngày con tàu khởi hành thì sao?_\r\n"
+          ]
+        ],
+        [
+          22,
+          17,
+          [
+            "Trong thuyết tương đối, 2 chiếc đồng hồ xuất phát cùng lúc và gặp lại nhau có thể đã đo được những khoảng thời gian khác nhau. Để trở về quá khứ của chính mình, ta cần nhiều hơn một chiếc đồng hồ chạy chậm.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "## Hai hành trình giữa cùng 2 lần gặp\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Giả sử theo đồng hồ ở Trái Đất, chuyến đi và về mất 10 năm. Trong phần lớn thời gian, tàu bay với tốc độ bằng 80% tốc độ ánh sáng so với Trái Đất. Bỏ qua thời gian quay đầu và ảnh hưởng của hấp dẫn, đồng hồ trên tàu chỉ tích lũy khoảng 6 năm.\r\n"
+          ]
+        ],
+        [
+          46,
+          13,
+          [
+            "Người trên tàu có thấy từng giây dài ra không? Không. Đối với họ, chiếc đồng hồ đeo tay, nhịp chuyển động của kim giây và các quá trình trong cơ thể vẫn ăn khớp với nhau như trước.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "### Vì sao không thể đổi vai cho nhau?\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Trong mỗi chặng bay đều, người trên tàu cũng có thể coi mình đứng yên và Trái Đất đang chuyển động. Nhưng muốn gặp lại Trái Đất, tàu phải chuyển từ hành trình đi sang hành trình về. Không có một hệ quy chiếu quán tính duy nhất đi cùng tàu suốt cả 2 chặng.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Khi đặt 2 đồng hồ cạnh nhau lúc gặp lại, ta đang so thời gian riêng dọc theo 2 đường khác nhau trong không thời gian. Con số 6 vẫn lớn hơn 0. Phi hành gia có thể dự lễ kỷ niệm 10 năm ngày khởi hành sau khi chỉ già thêm 6 tuổi, nhưng chưa quay lại được buổi sáng lên tàu.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Giả thuyết về tachyon, những hạt luôn đi nhanh hơn ánh sáng, thường được viện tới ở đây. Chưa có bằng chứng thực nghiệm xác lập những hạt ấy. Cũng không thể liên tục tăng tốc một con tàu có khối lượng nghỉ khác 0 qua ngưỡng ánh sáng bằng cách cung cấp thêm một lượng năng lượng hữu hạn.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "## Khi đường đi trong không thời gian khép kín\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Thuyết tương đối rộng của Albert Einstein cho phép hình học không thời gian thay đổi tùy sự phân bố vật chất và năng lượng. Hai đồng hồ đứng yên ở những độ cao khác nhau trong trường hấp dẫn của Trái Đất cũng có thể tích lũy thời gian khác nhau.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Một lần nữa, chạy chậm hơn không phải chạy lùi. Một đồng hồ đặt thấp hơn có thể mất ít thời gian riêng hơn giữa 2 lần đối chiếu. Kim của nó vẫn quay theo chiều thường lệ.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "### Đường cong thời gian khép kín\r\n"
+          ]
+        ],
+        [
+          78,
+          23,
+          [
+            "Có những nghiệm của phương trình Einstein chứa đường đi mà tại mỗi điểm người du hành đều tiến về tương lai theo đồng hồ của mình, nhưng toàn bộ đường lại dẫn về chính một sự kiện đã qua. Người ta gọi đó là đường cong kín kiểu thời gian.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Có thể hình dung trên bản đồ, cứ đi thẳng về phía đông dọc xích đạo rồi sẽ trở lại nơi khởi hành. Điều khác biệt nằm ở chỗ người đi quanh Trái Đất chỉ trở về cùng địa điểm vào một ngày khác. Đường khép kín đang bàn phải trở lại cả địa điểm lẫn thời điểm.\r\n"
+          ]
+        ],
+        [
+          106,
+          19,
+          [
+            "Viết ra một hình học có tính chất đó là một việc. Chỉ ra cách nó hình thành từ những điều kiện có thể có trong vũ trụ của chúng ta là việc khác.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Cầu Einstein – Rosen thường được vẽ như một lối tắt nối 2 miền xa nhau. Nhưng trong nghiệm lỗ đen Schwarzschild mở rộng, chiếc cầu ấy không cho phép người du hành đi xuyên từ miền ngoài này sang miền ngoài kia. Hình vẽ một đường hầm dễ làm ta bỏ qua điều kiện sống còn này.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "## Có thể biến lỗ sâu thành cỗ máy thời gian?\r\n"
+          ]
+        ],
+        [
+          132,
+          19,
+          [
+            "Thử giả sử có một lỗ sâu đi qua được với 2 cửa ban đầu nằm gần nhau. Đồng hồ đặt ở 2 cửa được chỉnh cùng giờ. Người du hành có thể bước qua đường hầm ngắn hoặc đi đường vòng bên ngoài để tới cửa kia.\r\n"
+          ]
+        ],
+        [
+          154,
+          11,
+          [
+            "Trong một thí nghiệm tưởng tượng, một cửa được đưa đi rất nhanh rồi mang về, cửa còn lại ở nhà. Nhìn từ bên ngoài, 2 cửa đã tích lũy những khoảng thời gian riêng khác nhau, giống cặp sinh đôi ở đầu bài.\r\n"
+          ]
+        ],
+        [
+          168,
+          15,
+          [
+            "Nếu quan hệ thời gian qua lòng lỗ sâu vẫn được duy trì như giả thiết, đi qua cửa này có thể đưa ta ra cửa kia vào một thời điểm sớm hơn theo đồng hồ bên ngoài. Muốn hoàn tất một vòng về quá khứ, độ lệch ấy còn phải đủ lớn để bù thời gian đi đường ngoài trở lại cửa xuất phát.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "### Phần khó nằm ngay trong giả thiết đầu tiên\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Trong nhiều mô hình lỗ sâu đi qua được của thuyết tương đối rộng, để cổ họng không khép lại, người ta cần sự phân bố năng lượng vi phạm những điều kiện mà vật chất thông thường thỏa mãn. Một số hiệu ứng lượng tử cho phép mật độ năng lượng âm trong những hoàn cảnh hạn chế. Điều đó chưa cung cấp cách duy trì một đường hầm đủ lớn và đủ lâu cho con tàu.\r\n"
+          ]
+        ],
+        [
+          190,
+          21,
+          [
+            "Ngay cả khi cho trước đường hầm, còn phải xét phản ứng của các trường lượng tử và hình học không thời gian khi hệ sắp cho phép một vòng nhân quả khép kín.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "### Liệu tự nhiên có bảo vệ thứ tự trước sau?\r\n"
+          ]
+        ],
+        [
+          216,
+          23,
+          [
+            "Stephen Hawking đề xuất giả thuyết bảo vệ niên đại. Theo ý tưởng này, các hiệu ứng vật lý có thể ngăn sự hình thành những đường cong kín kiểu thời gian trong những tình huống ta định dùng làm máy thời gian. Đây chưa phải một định lý loại trừ mọi khả năng trong một lý thuyết hấp dẫn lượng tử hoàn chỉnh.\r\n"
+          ]
+        ],
+        [
+          242,
+          7,
+          [
+            "Ta còn một giới hạn ít được nhắc trong truyện viễn tưởng. Trong cách xây dựng vừa kể, quá trình tạo độ lệch giữa 2 cửa là một phần lịch sử của cỗ máy. Không có bước nào tự cho phép chọn một ngày tùy ý từ hàng nghìn năm trước khi có đường hầm.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "Nhưng giả sử một ngày trong tầm với đã đủ để người du hành quay về ngăn chính chuyến đi của mình. Lúc đó câu chuyện gặp một khó khăn về logic.\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "## Nghịch lý ông nội nói được điều gì?\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Trong phiên bản quen thuộc, người du hành định ngăn ông bà mình gặp nhau. Nếu thành công, người ấy không ra đời. Vậy ai đã trở về để ngăn cuộc gặp?\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "Một cách giữ cho lịch sử duy nhất không mâu thuẫn là đòi hỏi mọi sự kiện trên vòng đều nhất quán. Người du hành có thể có mặt trong quá khứ, nhưng những gì người ấy làm đã là một phần của quá khứ đó. Nếu đổi sang câu chuyện về nhánh lịch sử khác, ta lại phải giải thích vì sao có thể đi từ nhánh này sang nhánh kia.\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "Nghịch lý cho biết một câu chuyện cần thỏa những điều kiện nào để không tự mâu thuẫn. Nó không cho ta vật liệu làm lỗ sâu. Cho đến nay, chênh lệch thời gian giữa những chiếc đồng hồ đã được đo, còn một chuyến trở về hôm qua thì chưa.\r\n"
+          ]
+        ],
+        [
+          262,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          264,
+          1,
+          [
+            "– [Có một bản sao của bạn trong đa vũ trụ?](https://nhavan.vn/bai-viet/ban-the-song-song)\r\n"
+          ]
+        ],
+        [
+          266,
+          1,
+          [
+            "– [Điều gì xảy ra khi sóng hấp dẫn gặp lỗ đen?](https://nhavan.vn/bai-viet/hap-dan-lo-den)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:42:45.568418+07:00"
+    },
+    "dua-rac-vao-mat-troi.md": {
+      "before": "091aa6e4245ec998c9a559424ad5f0ab02c86feee53e4e83db452b9d9173746b",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: co hoc quy dao, parker solar probe.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao không phóng rác vào Mặt Trời?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · phóng rác vào mặt trời = Chưa gửi được truy vấn · 20270101-053934.csv · Vì sao không phóng rác vào Mặt Trời?",
+        "  W L74: kiểm tra thuật ngữ có thông dụng: NASA",
+        "Bổ sung tags: co hoc quy dao, parker solar probe."
+      ],
+      "sources": [
+        "https://www.nasa.gov/solar-system/its-surprisingly-hard-to-go-to-the-sun/",
+        "https://science.nasa.gov/mission/parker-solar-probe/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "62ec675c1b30a57099cbce7ffeebfd59e67ec53369c43de8629d4ef2c5212c2e",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao không phóng rác vào Mặt Trời?\r\n",
+            "description: Muốn rác rơi vào Mặt Trời, tên lửa phải làm gì với vận tốc quỹ đạo của Trái Đất? Bài học từ tàu Parker và những trở ngại về chi phí, tải trọng và an toàn.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - co hoc quy dao\r\n",
+            "  - parker solar probe\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Nếu một con tàu vừa thoát khỏi sức hút của Trái Đất rồi tắt máy, rác trên tàu có rơi thẳng vào Mặt Trời không? Nó vẫn đang lao ngang quanh Mặt Trời với tốc độ gần 30 kilômét mỗi giây._\r\n"
+          ]
+        ],
+        [
+          22,
+          17,
+          [
+            "Đó là phần chuyển động Trái Đất đã cho cả tên lửa lẫn kiện hàng từ trước lúc rời bệ phóng. Muốn đưa rác vào Mặt Trời, việc khó nhất sau khi rời Trái Đất là làm mất đủ vận tốc theo phương ngang để đường bay thực sự cắt qua bề mặt Mặt Trời.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "## Loại rác nào đáng đưa ra ngoài Trái Đất?\r\n"
+          ]
+        ],
+        [
+          44,
+          13,
+          [
+            "Với rác sinh hoạt, chỉ riêng quy mô đã cho thấy sự chênh lệch. Giả sử một thành phố cần xử lý 1.000 tấn mỗi ngày và mỗi chuyến chở được 10 tấn tới đúng đích. Thành phố ấy cần 100 lần phóng mỗi ngày, chưa tính khối lượng bao chứa. Đây là phép tính minh họa, không phải thông số của một tên lửa đang hoạt động.\r\n"
+          ]
+        ],
+        [
+          60,
+          15,
+          [
+            "Người ta có thể thu hẹp đề nghị. Thay vì chở cả núi rác, sao không chọn một lượng nhỏ chất thải khó xử lý nhất, chẳng hạn một số chất thải phóng xạ có thời gian tồn tại dài?\r\n"
+          ]
+        ],
+        [
+          78,
+          11,
+          [
+            "Với loại hàng ấy, điều đáng lo nhất lại có thể xảy ra trong những phút đầu. Trước khi kiện hàng tới được khoảng không giữa các hành tinh, tên lửa còn phải đi qua khí quyển. Nếu có sự cố, vỏ chứa phải bảo vệ vật liệu bên trong trước va đập và nhiệt độ cao.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Tăng độ bền của vỏ thường làm tăng khối lượng phải đưa đi. Một tên lửa chở được một tải trọng nhất định lên quỹ đạo thấp quanh Trái Đất chưa chắc đưa được cùng tải trọng ấy lên đường bay gần Mặt Trời.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "## Vì sao hướng mũi tàu vào Mặt Trời chưa đủ?\r\n"
+          ]
+        ],
+        [
+          96,
+          17,
+          [
+            "Hãy hình dung thả một quả bóng từ toa tàu đang chạy đều. Người trên tàu thấy bóng rơi xuống chân mình. Người ở sân ga còn thấy bóng tiến theo chiều đoàn tàu chạy. Việc mở tay không xóa vận tốc bóng đã có cùng toa tàu.\r\n"
+          ]
+        ],
+        [
+          116,
+          7,
+          [
+            "Trái Đất cũng vậy. Đứng trên bệ phóng, ta đã cùng hành tinh chuyển động quanh Mặt Trời. Nếu sau khi rời vùng ảnh hưởng mạnh của Trái Đất, con tàu có vận tốc quanh Mặt Trời gần như cũ, nó sẽ đi theo một quỹ đạo gần quỹ đạo Trái Đất.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "### Rơi mãi mà vẫn trượt qua\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Trái Đất đang rơi về phía Mặt Trời theo nghĩa lực hấp dẫn liên tục bẻ cong đường đi của nó. Nhưng trong lúc rơi, nó cũng đã tiến rất xa theo phương ngang. Quỹ đạo là kết quả của cả 2 chuyển động ấy.\r\n"
+          ]
+        ],
+        [
+          130,
+          13,
+          [
+            "Muốn hạ điểm gần Mặt Trời nhất, một cách là cho động cơ tạo gia tốc ngược chiều chuyển động quỹ đạo. Tốc độ giảm ở chỗ đốt động cơ. Khi tàu rơi sâu hơn vào trường hấp dẫn, tốc độ lại tăng.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "### Bài toán đi vào và đi ra\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Trong mô hình đơn giản chỉ xét lực hút Mặt Trời, ở khoảng cách quỹ đạo Trái Đất, tốc độ quỹ đạo tròn gần 30 kilômét mỗi giây, còn tốc độ thoát gần 42 kilômét mỗi giây. Tăng tốc đúng hướng thêm khoảng 12 kilômét mỗi giây từ quỹ đạo tròn lý tưởng đã đủ để thoát.\r\n"
+          ]
+        ],
+        [
+          150,
+          17,
+          [
+            "Muốn rơi thẳng vào tâm Mặt Trời thì phải triệt gần hết 30 kilômét mỗi giây theo phương ngang. Để chạm lớp ngoài của Mặt Trời, tàu có thể giữ lại một phần vận tốc ấy vì Mặt Trời có kích thước hữu hạn.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Các con số này được tính trong hệ quy chiếu gắn với Mặt Trời. Chúng không phải tốc độ tên lửa bắt buộc đạt ngay trên bệ phóng. Để tính một chuyến bay thật còn phải kể sức hút Trái Đất, vị trí phóng, hướng bay và các lần đổi quỹ đạo.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "## Tàu Parker đã làm gì để đến gần Mặt Trời?\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Tàu Parker Solar Probe của NASA dùng nhiều lần bay sượt qua Sao Kim để thay đổi quỹ đạo quanh Mặt Trời. Trong hệ quy chiếu của Sao Kim, đường đi bị bẻ cong. Khi đổi về hệ quy chiếu của Mặt Trời, sự đổi hướng ấy có thể làm tàu mất một phần năng lượng quỹ đạo.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "### Vì sao hãm lại mà cuối cùng tàu bay rất nhanh?\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Sau những lần gặp Sao Kim, điểm cận nhật của tàu hạ thấp dần. Càng xuống sâu trong trường hấp dẫn của Mặt Trời, tàu càng tăng tốc. Không có gì mâu thuẫn giữa việc phải bớt chuyển động ngang ban đầu và việc đạt tốc độ rất cao lúc qua cận nhật.\r\n"
+          ]
+        ],
+        [
+          180,
+          25,
+          [
+            "Parker được thiết kế để bay qua vùng vành nhật hoa, thu dữ liệu rồi lại đi ra. Đi vào khí quyển ngoài của Mặt Trời và bảo đảm một kiện hàng kết thúc hành trình trong Mặt Trời là những mục tiêu khác nhau.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "### Một lần bay sượt không phải tuyến chở hàng\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Muốn gặp Sao Kim, tàu và hành tinh phải tới đúng chỗ vào đúng lúc. Sau lần gặp ấy, quỹ đạo mới phải dẫn được tới lần gặp tiếp theo nếu hành trình cần nhiều lần hỗ trợ. Thời gian chờ và yêu cầu dẫn đường đều trở thành chi phí.\r\n"
+          ]
+        ],
+        [
+          212,
+          19,
+          [
+            "Với hàng nguy hiểm, còn phải tính khả năng một lần điều chỉnh không diễn ra như dự kiến. Đường đi của kiện hàng sau sự cố có quay lại gần Trái Đất không? Ai sẽ theo dõi và trong bao lâu?\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Một phương án xử lý chất thải cần được đánh giá trên cả chuỗi thu gom, vận chuyển và lưu giữ cho tới khi rủi ro được kiểm soát. Việc ở đích đến có một nguồn nhiệt khổng lồ mới trả lời được phần cuối của chuỗi ấy.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "## Chi phí của một chuyến đi chỉ có chiều đi\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "Cùng một khoản kinh phí, câu hỏi thực tế là có thể giảm được bao nhiêu chất thải, thu hồi được gì và cô lập an toàn phần còn lại trong bao lâu. Mặt Trời hút mọi kiện hàng từ lúc chúng còn trên mặt đất. Chính vận tốc quỹ đạo mà ta được thừa hưởng miễn phí lại là thứ phải trả rất đắt để thay đổi.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "– [Giảm rác thải nhựa từ đâu cho hiệu quả?](https://nhavan.vn/bai-viet/giam-rac-thai-nhua)\r\n"
+          ]
+        ],
+        [
+          244,
+          5,
+          [
+            "– [Vì sao ta không cảm thấy vũ trụ giãn nở?](https://nhavan.vn/bai-viet/cam-nhan-gian-no)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:42:45.568418+07:00"
+    },
+    "electron-su-song.md": {
+      "before": "46a654249e46d68d0b36f725638b699e29fdbd61fdd99e533d8ffd7d8fd56847",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: khoi luong electron, hydro muon.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Khối lượng electron ảnh hưởng gì đến sự sống?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Chưa xác minh bộ lọc và kỳ đo · khối lượng electron = Chưa gửi được truy vấn · 20270101-053934.csv · Khối lượng electron ảnh hưởng gì đến sự sống?",
+        "  W L57: kiểm tra thuật ngữ có thông dụng: CODATA",
+        "Bổ sung tags: khoi luong electron, hydro muon."
+      ],
+      "sources": [
+        "https://physics.nist.gov/cgi-bin/cuu/Value?mmusme",
+        "https://www.nature.com/articles/nature09250",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ebf518a4966350c7eb142284736386b5bfa1fe49cff66f342deb2c65cb8028e0",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Khối lượng electron ảnh hưởng gì đến sự sống?\r\n",
+            "description: Từ kích thước nguyên tử hydro đến năng lượng ánh sáng lá cây hấp thụ, điều gì sẽ thay đổi nếu electron nặng hơn và ta giữ nguyên các hằng số vật lý khác?\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - khoi luong electron\r\n",
+            "  - hydro muon\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Nếu thay electron trong nguyên tử hydro bằng một hạt có cùng điện tích nhưng nặng hơn khoảng 207 lần, nguyên tử mới sẽ nhỏ đi bao nhiêu? Câu hỏi tưởng tượng ấy có một phiên bản thật trong phòng thí nghiệm._\r\n"
+          ]
+        ],
+        [
+          23,
+          19,
+          [
+            "Hạt thay thế là muon âm. Nguyên tử hydro chứa muon giúp ta thấy khối lượng của hạt mang điện ảnh hưởng thế nào tới kích thước nguyên tử và năng lượng ánh sáng nó hấp thụ. Từ đó đến kết luận sự sống có thể tồn tại trong một vũ trụ khác hay không còn một quãng xa.\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "## Khối lượng electron đặt thang độ dài cho nguyên tử\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Trong nguyên tử hydro thông thường, proton mang điện dương hút electron mang điện âm. Nếu chỉ nghĩ đến lực hút, có thể ta sẽ hỏi vì sao electron không rơi thẳng vào proton.\r\n"
+          ]
+        ],
+        [
+          49,
+          15,
+          [
+            "Muốn giữ electron trong một vùng rất nhỏ, trạng thái của nó phải có độ phân tán động lượng lớn. Điều đó làm tăng động năng trung bình. Trạng thái có năng lượng thấp nhất là kết quả cân bằng giữa phần động năng ấy và thế năng hút điện.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "### Kích thước nào khi nguyên tử không có mép?\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Đám mây xác suất của electron không kết thúc đột ngột ở một mặt cầu. Với hydro ở trạng thái cơ bản, người ta thường dùng bán kính Bohr làm thước đo. Giá trị này xấp xỉ 0,053 nanomét khi coi hạt nhân đứng yên.\r\n"
+          ]
+        ],
+        [
+          71,
+          25,
+          [
+            "Giữ nguyên điện tích và các hằng số khác, nếu tăng khối lượng electron, cùng một mức phân tán động lượng sẽ ứng với động năng nhỏ hơn trong gần đúng phi tương đối tính. Trạng thái có năng lượng thấp nhất vì thế có thể tập trung gần hạt nhân hơn.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "### Mức năng lượng thay đổi theo chiều ngược lại\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Trong mô hình hydro với proton nặng đến mức có thể coi là đứng yên, tăng gấp đôi khối lượng electron làm thang chiều dài giảm một nửa và thang năng lượng liên kết tăng gấp đôi. Phải cung cấp nhiều năng lượng hơn để tách hạt mang điện âm khỏi hạt nhân.\r\n"
+          ]
+        ],
+        [
+          103,
+          29,
+          [
+            "Khi nói thay đổi khối lượng electron, cần chỉ rõ cái gì được giữ cố định. Một cách nói không phụ thuộc đơn vị cân đo là thay đổi tỷ số khối lượng electron trên khối lượng proton trong khi giữ nguyên độ mạnh tương tác điện từ.\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "Gần đúng hạt nhân đứng yên rất tốt cho nhiều ước tính với electron. Nhưng đem nó áp cho một hạt nặng hơn nhiều, ta sẽ thấy kết quả bắt đầu lệch đáng kể.\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "## Vì sao hydro muon nhỏ hơn gần 186 lần?\r\n"
+          ]
+        ],
+        [
+          139,
+          21,
+          [
+            "Muon âm có điện tích bằng electron nhưng khối lượng gấp khoảng 206,77 lần theo dữ liệu CODATA. Nếu cứ lấy bán kính nguyên tử chia cho 206,77, ta đã bỏ qua chuyển động của proton.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "### Cả proton cũng chuyển động\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "Trong bài toán 2 hạt, chuyển động tương đối được mô tả bằng khối lượng rút gọn. Lấy tích khối lượng 2 hạt chia cho tổng của chúng. Khi một hạt rất nặng, kết quả gần bằng khối lượng hạt nhẹ.\r\n"
+          ]
+        ],
+        [
+          167,
+          21,
+          [
+            "Lấy khối lượng electron làm đơn vị, proton nặng khoảng 1.836. Với electron, phép tính cho gần 1. Với muon, ta lấy 206,77 nhân 1.836 rồi chia cho tổng của chúng, được khoảng 186. Vì bán kính đặc trưng tỷ lệ nghịch với khối lượng rút gọn, hydro muon nhỏ hơn hydro thông thường gần 186 lần.\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "### Dùng nguyên tử nhỏ để đo proton\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "Muon ở trạng thái thích hợp có xác suất hiện diện trong vùng kích thước proton lớn hơn electron rất nhiều. Bởi vậy, sự phân bố điện tích bên trong proton để lại ảnh hưởng dễ đo hơn lên một số mức năng lượng.\r\n"
+          ]
+        ],
+        [
+          195,
+          19,
+          [
+            "Năm 2010, một nhóm nghiên cứu công bố trên _Nature_ kết quả đo một chuyển mức trong hydro muon để suy ra bán kính điện tích proton. Chính sai khác với những ước tính khi ấy từ các phương pháp khác đã làm nảy sinh bài toán bán kính proton.\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "Cũng cần nhớ muon là hạt không bền. Một muon tự do đứng yên có thời gian sống trung bình khoảng 2,2 phần triệu giây. Nguyên tử dùng trong thí nghiệm không phải một mẫu vật chất bền để ta có thể trồng cây và nhìn xem lá đổi màu ra sao.\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "## Từ mức năng lượng đến ánh sáng lá cây hấp thụ\r\n"
+          ]
+        ],
+        [
+          221,
+          27,
+          [
+            "Năng lượng một photon tỷ lệ thuận với tần số và tỷ lệ nghịch với bước sóng. Nếu khoảng cách giữa 2 mức năng lượng tăng lên, photon được hấp thụ trong chuyển mức trực tiếp tương ứng phải có bước sóng ngắn hơn.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "### Hấp thụ ánh sáng không nhất thiết làm bật electron\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Để ion hóa nguyên tử hydro từ trạng thái cơ bản cần khoảng 13,6 electronvolt. Một photon ánh sáng đỏ có bước sóng 680 nanomét chỉ mang khoảng 1,8 electronvolt. Nó không đủ để tách electron khỏi nguyên tử hydro ở trạng thái cơ bản.\r\n"
+          ]
+        ],
+        [
+          255,
+          19,
+          [
+            "Nhưng phân tử diệp lục có các mức năng lượng khác nguyên tử hydro. Ánh sáng đỏ có thể kích thích một trạng thái điện tử trong hệ sắc tố. Sau đó, tại trung tâm phản ứng quang hợp, sự chuyển electron giữa các phân tử góp phần tạo phân ly điện tích. Electron không cần phải bay ra khỏi lá như trong hình minh họa hiệu ứng quang điện ngoài.\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "### Nếu electron nặng hơn, lá cây sẽ cần ánh sáng nào?\r\n"
+          ]
+        ],
+        [
+          279,
+          1,
+          [
+            "Trong bài toán hydro, ta vừa tính được mức thay đổi gần đúng chỉ bằng tỷ số khối lượng. Một phân tử chứa nhiều hạt nhân và electron có thêm chuyển động quay, dao động và tương tác với môi trường chung quanh. Không thể thay mọi bước sóng lá cây hấp thụ bằng cách chia cho 186.\r\n"
+          ]
+        ],
+        [
+          281,
+          23,
+          [
+            "Muốn biết một hành tinh còn nhận đủ photon phù hợp không, phải tính lại cả phổ phát xạ của sao chủ và phần ánh sáng truyền được qua khí quyển. Thay một hằng số trong hóa học mà giữ nguyên mọi tính chất của ngôi sao là thêm một giả thiết cần nói rõ.\r\n"
+          ]
+        ],
+        [
+          307,
+          1,
+          [
+            "Nếu thay đổi đủ lớn, ngay cả điều kiện bền của nguyên tử cũng phải được xét lại. Khi ấy, câu hỏi về màu lá đã đi trước câu hỏi liệu có còn những phân tử làm nên chiếc lá hay không.\r\n"
+          ]
+        ],
+        [
+          309,
+          1,
+          [
+            "## Có thể suy ra giới hạn của sự sống không?\r\n"
+          ]
+        ],
+        [
+          311,
+          1,
+          [
+            "Khối lượng electron giúp đặt ra kích thước của các nguyên tử và thang năng lượng của liên kết hóa học quen thuộc. Hydro muon là trường hợp có thể kiểm tra tác dụng đó bằng phép đo.\r\n"
+          ]
+        ],
+        [
+          313,
+          1,
+          [
+            "Còn để kết luận mọi dạng sống đều bất khả thi khi tỷ số khối lượng thay đổi, ta phải biết nhiều hơn về những cấu trúc hóa học và nguồn năng lượng có thể có. Việc lá cây trên Trái Đất cần một khoảng ánh sáng nhất định không tự đặt ra giới hạn cho mọi sinh quyển có thể tưởng tượng.\r\n"
+          ]
+        ],
+        [
+          315,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          317,
+          1,
+          [
+            "– [Nguồn gốc của sự bất định lượng tử là gì?](https://nhavan.vn/bai-viet/bat-dinh-luong-tu)\r\n"
+          ]
+        ],
+        [
+          319,
+          17,
+          [
+            "– [Sự sống ngoài Trái Đất có thể giống ta không?](https://nhavan.vn/bai-viet/cuoc-song-vu-tru)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:42:45.568418+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G25 – Biên tập bài 13 đến 16 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T05:42:45.568418+07:00"
+}

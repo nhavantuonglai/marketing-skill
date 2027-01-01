@@ -1,0 +1,188 @@
+{
+  "session_id": "20270101-064937",
+  "started": "2027-01-01T06:49:37.307038+07:00",
+  "version": "1.3.14",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "an-chay-an-lanh.md": {
+      "before": "97398aa46a9d20698b91ab04e23a67a7a26e6ba0b37e6d9cb9941d5b62a1f2df",
+      "state": "qa-required",
+      "summary": "Khôi phục cách hiểu ăn chay ở dòng 28–44, giá trị của cây và quan hệ sinh thái ở dòng 104–132, giới hạn lựa chọn, khất thực và tác ý ở dòng 158–208, phán xét, sinh kế và chuỗi cung ứng ở dòng 220–286. Giữ các đoạn hiện hành, không phục hồi suy diễn về đau ở thực vật hay kết luận nghiệp báo thay người khác.",
+      "body_review": {
+        "before": 5271,
+        "after": 8035,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-054442",
+        "sha256": "8c41631dfd396659abd252bc5e310a0747ccd8b14c99c70eff8d498f99c943e7",
+        "before": 9970,
+        "after": 8035,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 9970, trước khôi phục 5271, sau 8035"
+      ],
+      "sources": [
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://suttacentral.net/an8.39/en/sujato",
+        "https://ads.google.com/aw/keywordplanner/home",
+        "https://suttacentral.net/mn55/en/sujato",
+        "https://suttacentral.net/an6.63/en/sujato",
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegetarian-diet/"
+      ],
+      "after": "67eaecacd53018877838d1e3840f615386c336a4b11e77766302a8c52676c769",
+      "delta": [
+        [
+          32,
+          0,
+          [
+            "\r\n",
+            "Chữ ăn chay ở mỗi nhà lại có thể được hiểu khác nhau một chút. Có nhà đến ngày rằm thì mua thêm bìa đậu, thay nước mắm bằng nước tương, nấu riêng một nồi canh rau. Qua ngày ấy, mọi người lại ăn như thường. Có người giữ nếp ăn này suốt năm. Có người không ăn thịt cá nhưng vẫn dùng sữa hoặc trứng. Người ăn thuần chay còn tránh cả những thức ăn có nguồn gốc động vật ấy.\r\n",
+            "\r\n",
+            "Một đĩa rau muống luộc, nhìn qua ai cũng biết trong đĩa có gì. Đến bát canh bí, chỉ người nấu mới biết bí được thả vào nước lã hay nước hầm xương. Bởi vậy, khi có khách báo sẽ ăn chay, hỏi thêm một câu khách dùng được những thứ gì nhiều khi dễ thu xếp hơn cả nhà ngồi cãi nhau xem thế nào mới thật là chay.\r\n",
+            "\r\n",
+            "Còn chữ mặn trong câu ăn chay hay ăn mặn lại chẳng cho biết nồi canh đã nêm bao nhiêu muối. Trái cà muối mặn đến nhăn mặt vẫn có thể ở trong mâm chay. Miếng cá hấp không nêm một hạt muối vẫn thuộc về mâm mặn. Ta đang nói đến nguồn thức ăn, rồi từ nguồn thức ăn mới bàn đến cách người ta có được nó.\r\n"
+          ]
+        ],
+        [
+          77,
+          0,
+          [
+            "### Một cái cây có thể cho đi những gì?\r\n",
+            "\r\n",
+            "Hãy trở lại bờ ao vào một buổi trưa hè. Cây đã có mặt ở đó từ trước khi người trồng kịp nghĩ đến chuyện làm một chiếc ghế dưới bóng nó. Một nhánh chìa ra mặt nước làm chỗ cho con chim đậu rình cá. Mấy rễ cây lộ ra ở mép bờ thành nơi cá con lẩn vào. Phía dưới chiếc ghế, lớp lá rụng năm ngoái đã lẫn vào đất.\r\n",
+            "\r\n",
+            "Nếu đem cân số củi có thể lấy được từ cái cây, ta có một con số khá rõ ràng. Còn khoảng râm mỗi trưa, chỗ đậu của con chim, chỗ nấp của đàn cá thì tính vào đâu? Đến khi cây không còn, người ta mới phải đi tìm riêng từng thứ mà khi còn cây vẫn tưởng tự nhiên có sẵn.\r\n",
+            "\r\n",
+            "Có lẽ vì thế mà trong lời ăn tiếng nói hằng ngày, ta dễ nghe chữ vô tình như một lời chê. Một người vô tình là người đã đi qua mà chẳng đoái hoài. Dùng cùng chữ ấy để nói về cỏ cây trong sự phân biệt hữu tình và vô tình, ta lại dễ đem theo cả ý chê trách vốn dành cho con người. Cây không cần có ý định che nắng cho ta mới cho được bóng mát.\r\n",
+            "\r\n",
+            "Người trồng cây ăn quả hiểu một cách khác nữa về chuyện giữ cây. Có năm phải tỉa bớt cành, có lúc phải bỏ một cành đã sâu bệnh. Giữ cho cành nào cũng còn nguyên, bất kể chuyện gì xảy ra với cả cây, chưa chắc đã là cách chăm cây chu đáo. Muốn biết cành nào cần cắt, người làm vườn phải đến gần, lật lá lên xem, nhớ mùa trước chỗ nào đã từng ra quả.\r\n",
+            "\r\n",
+            "Đến lượt mình đứng trước một luống rau, ta cũng có thể tập nhìn kỹ như vậy. Cùng hái được một rổ rau cho bữa chiều, có cách hái để những hôm sau còn có rau, có cách khiến ngay ngày mai người trồng phải bắt tay làm lại từ đầu.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          90,
+          0,
+          [
+            "\r\n",
+            "### Từ bếp trở về mảnh vườn\r\n",
+            "\r\n",
+            "Theo chiều từ ngoài vào, ta dễ nhận ra những gì đã lấy ở vườn. Cải, hành, mấy quả cà, một nắm lá thơm. Theo chiều ngược lại, những gì đi ra khỏi bếp thường được gom vào một chữ rác. Từ lúc đã gọi thế, ta ít để ý trong ấy có những gì.\r\n",
+            "\r\n",
+            "Có nhà đặt sẵn một cái rổ nhỏ bên cạnh thớt. Đầu cuống, vỏ củ và lá già bỏ riêng, đem ra chỗ ủ cùng lá khô. Sau một thời gian phân hủy, một phần những thứ đã mang từ vườn vào lại theo chân người ra vườn. Bao nhiêu sinh vật nhỏ đã dự phần vào quãng giữa mà ta chỉ thấy đầu này là lá, đầu kia là đất mùn?\r\n",
+            "\r\n",
+            "Cũng có nhà ở trên một tầng gác cao, dưới sân không có lấy một khoảng đất dành cho mình. Nếu rổ rau đã mua về quá nhiều, điều họ làm được có thể là chia ngay một nửa cho nhà bên khi rau còn tươi. Có những lời khuyên nghe rất phải trong một khu vườn mà lên tới căn gác ấy lại không biết đặt vào đâu.\r\n",
+            "\r\n",
+            "Ngay trong một thửa ruộng, việc người trồng muốn giữ lại cho mình và việc những con vật khác đến tìm thức ăn cũng có lúc chạm nhau. Mấy con sâu ăn vài chiếc lá ngoài cùng, người trồng có thể tước bỏ chỗ ấy lúc nhặt rau. Nhưng nếu cả luống rau non vừa lên đã bị ăn trụi, người có tiền dành dụm và người vừa vay tiền mua giống có còn thong thả chọn cách xử trí như nhau không?\r\n",
+            "\r\n",
+            "Khi mua rau, ta thường được quyền lựa phần lá đẹp. Người trồng đã làm gì để không còn một vết sâu nào trên lá là việc ít khi ta hỏi. Nếu mình sẵn lòng mua cả những bó có đôi lá sứt, ít nhất người bán đã biết có một người khách không đòi từng chiếc lá phải lành lặn mới chịu mang về.\r\n"
+          ]
+        ],
+        [
+          127,
+          0,
+          [
+            "### Có gì để chọn trong một ngày thiếu thốn?\r\n",
+            "\r\n",
+            "Hình dung một gia đình ở nơi con đường độc đạo ra chợ vừa bị sạt. Trong bếp còn gạo, một hũ đậu phộng rang, mấy quả trứng và ít cá khô. Ngày đầu, có người bảo cứ để phần đậu cho mình, còn trứng với cá cả nhà chia nhau. Sang ngày sau, hũ đậu đã vơi mà đường chưa thông. Lúc ấy người đứng bếp tính từng bữa cho cả nhà, không riêng bữa của mình.\r\n",
+            "\r\n",
+            "Nếu có một nhà bên cạnh mang sang rá khoai và túi đậu, câu hỏi ăn gì hôm nay đã khác. Người mang khoai đến không tranh luận một lời nào về chuyện sát sinh. Họ chỉ làm cho một lựa chọn hôm qua còn khó trở thành việc có thể làm ngay chiều nay.\r\n",
+            "\r\n",
+            "Cũng nên nhìn theo chiều ngược lại. Có gia đình quanh năm ăn cơm với rau và tương vì ở chợ thứ gì khác cũng đắt. Đến ngày có khách, họ mới dành tiền mua cá. Nếu ta khen những bữa cơm đạm bạc là dấu hiệu tu hành rồi trách bữa đãi khách là lúc lòng từ sa sút, e rằng điều ta hiểu ít nhất trong câu chuyện lại là đời sống của gia đình ấy.\r\n",
+            "\r\n",
+            "Một người có thể vui lòng giữ nếp ăn rất giản dị. Một người khác cũng ngồi trước chừng ấy món lại đang lo ngày mai thiếu gạo. Muốn chia sẻ bữa cơm với họ, có lẽ phải nghe được cả niềm vui của người trước lẫn nỗi lo của người sau.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          134,
+          0,
+          [
+            "\r\n",
+            "Đọc chậm lại, ta còn gặp trong kinh một việc rất gần với tâm lý người đi ăn ở nhà khác. Vị khất sĩ được mời đến, được dọn thức ăn ngon. Khi ăn, vị ấy có nghĩ giá lần sau người này lại dọn cho mình những món ngon như vậy không? Câu chuyện đi từ chỗ món ăn đã được sửa soạn ra sao đến chỗ một mong đợi vừa có thể nảy ra ngay nơi người nhận.\r\n",
+            "\r\n",
+            "Thử đặt mình vào chỗ người đãi khách. Hôm trước khách khen món canh, hôm nay ta bỏ thêm công đi chợ từ sớm. Nếu khách là người ta hết lòng kính trọng, ta còn muốn tìm thứ quý hơn lần trước. Khách có thể chẳng hề yêu cầu gì. Chỉ một lời nhắc lại món cũ cũng đã đủ khiến người nghe nghĩ mình nên làm lại.\r\n",
+            "\r\n",
+            "Sự tế nhị nằm ở đây. Ta có thể cảm ơn người nấu vì buổi sáng họ đã dành cho mình, vì họ nhớ mình không ăn được cay, vì họ đã ngồi lại cho mình cùng ăn. Lời cảm ơn ấy cũng thật lòng như lời khen món ngon. Chỉ có điều người nhận nghe ra rằng lần sau chẳng cần lặn lội đi tìm đúng con cá hay đúng thứ nấm đắt tiền kia thì ta mới vui lòng đến.\r\n",
+            "\r\n",
+            "Và nếu chính ta là người muốn làm một bữa cơm cúng dường, chưa chắc việc cần tìm hiểu đầu tiên là món nào sang. Có khi cần biết hôm ấy đã có ai nhận lo bữa ăn chưa, bao nhiêu người cùng dùng và giờ nào mang đến thì kịp. Cũng là lòng quý kính, nhưng một bên bắt người khác thu xếp theo thứ ta muốn cho, một bên bắt đầu bằng việc lắng nghe.\r\n"
+          ]
+        ],
+        [
+          156,
+          0,
+          [
+            "\r\n",
+            "### Lúc nào ta còn có thể đổi ý?\r\n",
+            "\r\n",
+            "Trong chuyện mua cá ở đầu bài, có một khoảng rất ngắn từ lúc người bán hỏi đến lúc ta gật đầu. Nhưng ý định mua cá có thể đã có từ tối hôm trước, khi cả nhà bàn xem ngày mai nấu món gì. Cũng có khi nó chỉ nảy ra sau khi ta đi ngang qua hàng cá và nhớ mùi canh chua mẹ vẫn nấu.\r\n",
+            "\r\n",
+            "Nếu muốn hiểu điều đã khiến mình gật đầu, thử lần về buổi tối hôm trước. Có phải con vừa đi xa về nên ta muốn làm món nó thích? Có phải khách đã mấy lần khen nồi canh ấy và lần này ta ngại dọn món khác? Hay mấy hôm nay cứ đứng trước rổ rau là ta không nghĩ được món gì cho lạ miệng?\r\n",
+            "\r\n",
+            "Biết mình muốn chiều con, ta còn có thể hỏi nó muốn ăn gì. Biết mình ngại khách chê, ta có thể tập đãi khách bằng món vẫn ăn thường ngày. Còn nếu chỉ vì quanh đi quẩn lại có mỗi một cách xào rau, có lẽ điều giúp ta đổi bữa dễ nhất là sang hỏi người hàng xóm cách họ kho nấm.\r\n",
+            "\r\n",
+            "Có lần đến khi nồi canh đã nấu xong ta mới nghĩ ra lẽ ấy. Bấy giờ, cứ ngồi trước bát canh mà trách mình suốt bữa cũng không đưa được con cá trở về ao. Nhưng sáng mai đi chợ, ta có thể ghé hàng rau trước, mang theo một mảnh giấy đã ghi những thứ cần mua. Điều vừa nhận ra hôm qua có dịp đi vào một việc làm hôm nay.\r\n",
+            "\r\n",
+            "Đôi khi ta chỉ xét tác ý vào lúc bắt đầu. Mua thức ăn đem biếu vì thấy người khác đang túng thiếu, ấy là một ý tốt. Đến nơi, thấy họ đem chia bớt cho hàng xóm, ta lại bực vì họ không làm đúng điều mình đã tính cho họ. Cũng trong quãng từ lúc mua đến lúc trao tay, lòng mình đã thay đổi mấy lần. Nếu chỉ nhớ tâm ý ban đầu, ta sẽ bỏ qua chỗ vừa đáng để nhìn lại nhất.\r\n"
+          ]
+        ],
+        [
+          181,
+          0,
+          [
+            "Có khi người lên tiếng trước lại là người ăn mặn. Thấy bạn chỉ gắp rau, ta cười rằng rau ngoài ruộng cũng phải phun thuốc, đã ăn thì làm sao tránh sát sinh cho hết. Bạn còn chưa kịp nói vì sao hôm nay không ăn cá, ta đã tìm được một chỗ chưa trọn vẹn trong việc bạn làm.\r\n",
+            "\r\n",
+            "Thử đem lối nói ấy về những việc khác trong nhà. Người quét sân không quét được hết lá vì cây còn rụng. Ta vẫn để cho họ quét, có khi còn ra giữ hộ cái hót rác. Vậy mà trước một người muốn bớt đi một phần tổn hại trong bữa ăn, sao ta lại đòi họ phải làm cho hết mọi tổn hại rồi mới chịu nhìn nhận phần họ đã làm được?\r\n",
+            "\r\n",
+            "Có lẽ điều khiến ta khó chịu không nằm trong đĩa rau. Ngồi bên người vừa từ chối món mình vẫn thích, ta chợt thấy như có ai đang hỏi về phần thức ăn trong bát mình. Chưa chắc người ấy đã có ý hỏi. Nếu đủ bình tĩnh để nhận ra câu hỏi ấy do chính mình đặt ra, ta có thể để dành nó cho mình, khỏi bắt người bên cạnh phải biện hộ suốt bữa.\r\n",
+            "\r\n",
+            "Ở chiều kia, có người đang ăn chay một thời gian rồi phải thay đổi cách ăn. Họ có thể đã nghĩ rất lâu mới đi đến quyết định ấy. Hỏi ngay trước bàn đông người rằng sao mới tu được có mấy tháng đã bỏ, ta biến một chuyện riêng thành việc phải trình bày cho cả bàn nghe. Muốn biết bạn có đang gặp khó khăn gì để còn giúp, ta có thể đợi đến lúc chỉ còn 2 người.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          196,
+          0,
+          [
+            "\r\n",
+            "### Bữa cơm của người làm ra thức ăn\r\n",
+            "\r\n",
+            "Có những hôm người bán rau ngồi chờ đến cuối chợ mới gom đủ tiền hàng. Ta có thể mua cả bó rau về nấu một nồi canh chay, nhưng trước đó đã đứng mặc cả rất lâu chỉ vì biết trời sắp mưa, người bán sẽ phải về. Điều khiến ta băn khoăn ở đây đâu phải cứ trả giá là thiếu lòng thương. Người cầm tiền đi chợ cũng có khi phải liệu từng đồng mới đủ cho cả nhà.\r\n",
+            "\r\n",
+            "Chỉ người mua mới biết hôm ấy mình cố bớt thêm vì túi tiền đã cạn hay vì thấy thích thú khi dồn được người kia đến chỗ phải chịu thua. Người đứng ngoài nhìn 2 người trao bó rau và mấy tờ bạc có lẽ cũng khó biết như khi nhìn vào 2 bát cơm.\r\n",
+            "\r\n",
+            "Nếu đặt một người nấu giúp mấy mâm cơm, ta còn có thể biết rõ hơn phần việc của mình. Hôm qua đã hẹn 10 người, sáng nay có thêm 5 người mà tiền chợ vẫn đưa chừng ấy. Tới giờ, ta lại giục sao dọn chậm. Bữa cơm làm để mọi người được gần nhau mà từ sáng đến trưa người trong bếp chưa có lấy một lúc ngồi nghỉ.\r\n",
+            "\r\n",
+            "Một người khách xuống nhặt giúp rổ rau có thể nhận ra ngay chỗ thiếu ấy. Giá người đứng ra mời cũng xuống bếp từ đầu, có lẽ thực đơn đã bớt đi một món, người nấu đã có thêm một đôi tay và lúc dọn cơm ai cũng có chỗ ngồi. Có những điều nói về lòng thiện nghe rất xa, đến lúc xếp ghế quanh mâm mới thấy còn thiếu đúng một chiếc.\r\n"
+          ]
+        ],
+        [
+          215,
+          0,
+          [
+            "### Điều ta có thể biết về một bó rau\r\n",
+            "\r\n",
+            "Ta cầm bó rau ở chợ lên, nhìn được lá còn tươi không, ngửi được mùi rau và có thể hỏi người bán rau vừa cắt sáng nay hay từ chiều qua. Còn nước tưới lấy ở đâu, người trồng đã dùng thứ gì để trừ sâu, sau mỗi vụ đất được chăm lại ra sao, có khi người bán cũng không biết. Bó rau có thể đã qua tay mấy người trước khi đến sạp này.\r\n",
+            "\r\n",
+            "Nếu có dịp mua trực tiếp ở một vườn quen, ta có thể hỏi từng việc. Mùa này trồng thứ gì ít bị sâu? Sao đợt trước có cải mà đợt này lại không? Có lần câu trả lời khiến mình phải đổi luôn món định nấu. Muốn người trồng đợi đến đúng lúc thu hái mà mình lại nhất định đòi hôm nào cũng có một thứ rau như nhau thì phần khó vẫn dồn về phía họ.\r\n",
+            "\r\n",
+            "Ở thành phố, có người chỉ kịp mua đồ sau khi tan việc. Họ không có điều kiện đi thăm từng mảnh vườn. Một thông tin có thể kiểm tra được như tên nơi sản xuất và cách liên hệ đã hữu ích hơn một lời quả quyết rằng thứ gì ở đây cũng sạch. Và nếu chưa biết một điều, cứ để ngỏ điều ấy. Chiếc lá có lỗ sâu không đủ làm chứng cho cả quá trình canh tác, cũng như chiếc lá nguyên vẹn không tự kể được người trồng đã dùng thuốc gì.\r\n",
+            "\r\n",
+            "Đi xa một vòng rồi trở về căn bếp, có lẽ ta sẽ nhận ra người mua cũng dự phần vào việc quyết định thứ gì sẽ được trồng tiếp. Người bán nhớ hôm nào ta đến, thường mua bao nhiêu, có lấy phần rau hơi già về nấu canh hay chỉ nhặt những ngọn non. Chính những lần đi chợ tưởng như chẳng có gì đáng kể ấy lại cho ta nhiều dịp để thay đổi hơn một bữa tiệc lớn mỗi năm mới có một lần.\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:51:10.300864+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G21 – Phục hồi chiều sâu bài ăn chay và sát sinh, bảo toàn toàn văn hiện hành ngoài phiên",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T06:51:10.300864+07:00"
+}

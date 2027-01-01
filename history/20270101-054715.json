@@ -1,0 +1,1228 @@
+{
+  "session_id": "20270101-054715",
+  "started": "2027-01-01T05:47:15.425338+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "hieu-biet-sau-sac.md": {
+      "before": "b89f8f464429024f7f364893319ee37e131ea65cf938bacdd1f0e36af83e3aed",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung. Khi tên gọi đến trước điều ta nhìn thấy Giả sử ta đi cùng một người biết tên tất cả các cây ven đường Bổ sung tags: tam tri nguoi moi bat dau, henry david thoreau.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Quên đi điều đã học để hiểu biết sâu hơn",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · tâm trí người mới bắt đầu = 0 – 10 · 20270101-054745.csv · Quên đi điều đã học để hiểu biết sâu hơn",
+        "  W L45: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+        "Bổ sung tags: tam tri nguoi moi bat dau, henry david thoreau."
+      ],
+      "sources": [
+        "https://bigthink.com/thinking/do-you-crave-deeper-knowledge-go-zen-and-learn-to-forget/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "c164b32ff7db13b41401c72edae958f9b7ef733e37ff1747d1610c1567d98b2e",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Quên đi điều đã học để hiểu biết sâu hơn\r\n",
+            "description: Từ lời Henry David Thoreau đến tâm trí người mới bắt đầu trong thiền của Shunryu Suzuki, thử nhìn lại một điều quen thuộc trước khi gọi tên và giải thích nó.\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - tam tri nguoi moi bat dau\r\n",
+            "  - henry david thoreau\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Henry David Thoreau viết như thế về lần gặp thứ ngàn với một vật trong tự nhiên. Câu khó nhất có lẽ nằm ở chữ quên. Một người đã bỏ công quan sát và ghi chép nhiều như Thoreau muốn quên điều gì khi trở lại một nơi ông đã biết rõ?\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "## Khi tên gọi đến trước điều ta nhìn thấy\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Giả sử ta đi cùng một người biết tên tất cả các cây ven đường. Trước một tán lá lạ, ta hỏi cây gì. Người ấy nói tên cây, ta gật đầu rồi đi tiếp. Ta đã biết thêm một điều. Cũng vừa lúc ấy, ta thôi nhìn.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Nếu không có người bạn đồng hành, có lẽ ta đã phải đứng lại. Lá mọc đối nhau hay so le, mặt dưới có cùng màu với mặt trên không, những cành thấp có còn giữ lá già không? Để tả cái cây cho người khác nhận ra, ta cần nhìn kỹ hơn để nhớ được tên của nó.\r\n"
+          ]
+        ],
+        [
+          29,
+          23,
+          [
+            "Tên cây rất có ích. Nhờ nó ta có thể tìm sách, biết mùa ra hoa, tìm xem ở đâu còn những cây cùng loài. Chỉ có một điều cái tên không làm thay ta được. Nó không cho ta biết hôm nay cái cây trước mặt đang ra sao.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "### Khoảng cách giữa điều đã đọc và điều đã thấy\r\n"
+          ]
+        ],
+        [
+          57,
+          9,
+          [
+            "Một cuốn sách có thể ghi loài cây này trổ hoa vào tháng ba. Nếu đi ngang qua vào cuối tháng hai và bắt gặp một chùm hoa, người còn nhớ điều đã học có thể nhận ra một việc đáng hỏi mà người chưa biết gì dễ bỏ qua.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Vậy điều cần tạm quên có khi chính là ý nghĩ sách đã nói hết. Biết mốc tháng ba giúp ta dừng chân. Tin rằng trước tháng ba không thể có hoa lại khiến ta nghi ngờ ngay cả điều vừa thấy. Bước tiếp theo là lại gần xem có nhận đúng cây không, rồi tìm hiểu thời tiết và cách người viết sách xác định mùa hoa.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "### Biết chỗ mình chưa biết\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Trong bản dịch chương thứ bảy mươi mốt của _Đạo Đức Kinh,_ nhà thơ David Hinton đặt cạnh nhau việc nhận ra mình chưa biết và việc không nhận ra sự thiếu hiểu biết ấy. Khó ở chỗ người thiếu một dữ kiện có thể đi tìm, còn người tin mình đã có đủ thường không đặt thêm câu hỏi.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Ta thử đổi câu tôi biết cây này thành những câu ngắn hơn. Tôi biết tên nó. Tôi đã thấy nó ra hoa một lần. Tôi chưa biết vì sao năm nay nó nở sớm. Chỉ đến câu cuối, việc cần làm tiếp mới hiện ra.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "## Tâm trí người mới bắt đầu\r\n"
+          ]
+        ],
+        [
+          79,
+          71,
+          [
+            "Shunryu Suzuki dùng hình ảnh tâm trí người mới bắt đầu để nói về một phẩm chất cần giữ ngay cả sau nhiều năm thực hành. Một người có thể ngồi xuống đúng chỗ vẫn ngồi mỗi sáng mà không mặc định buổi ngồi hôm nay sẽ giống hôm qua.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "### Lần đầu làm một việc đã rất quen\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "Người đã tập đàn lâu năm có thể chơi trọn một đoạn mà không cần nhìn tay. Đó là thành quả đáng quý. Nhưng nếu đoạn ấy cứ nghe vội ở một chỗ, bàn tay quá quen còn có thể đưa người chơi lướt qua đúng nơi cần dừng.\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Thử chỉ đánh mấy nốt trước chỗ vội. Lắng xem nốt nào chưa kịp ngân hết, ngón nào đã chuẩn bị cho câu sau. Trong vài phút, người chơi có kinh nghiệm lại làm việc của buổi đầu học đàn. Chỉ khác là bây giờ họ nghe được nhiều điều hơn.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "### Khi người đối diện cũng là người ta đã biết\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Có những câu chuyện ta nghe nhiều lần đến mức người kể mới mở lời, ta đã nhớ đoạn cuối. Rồi một hôm họ kể khác đi một chút. Nếu mải chờ câu kết quen, ta có thể không nghe ra chỗ vừa thay đổi.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Điều ấy càng dễ xảy ra với người thân. Biết một người từng sợ đi xa, ta từ chối thay họ một chuyến đi. Có lẽ đã mấy năm rồi ta không hỏi họ có còn sợ nữa không.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "## Điều người biết nhiều có thể bỏ sót\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Một người giỏi nghề thường nhận ra rất nhanh việc trước mặt thuộc loại nào. Sự mau lẹ ấy có được nhờ từng gặp rất nhiều trường hợp. Cũng vì vậy, một trường hợp gần giống nhưng khác ở chi tiết nhỏ có thể đánh lừa chính người có kinh nghiệm.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "### Đọc lại một câu văn\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Người biên tập nhìn thấy một chữ dùng lạ. Việc đầu tiên thường là sửa thành chữ vẫn gặp. Nếu đó là lỗi đánh máy thì không có gì phải bàn. Nhưng nếu nhân vật dùng chữ ấy suốt mấy trang, có thể ta vừa xóa mất một nét trong giọng nói của họ.\r\n"
+          ]
+        ],
+        [
+          173,
+          79,
+          [
+            "Có thể đánh dấu chỗ ngờ vực rồi tìm những lần chữ ấy trở lại. Khi có nhiều bản in, đối chiếu bản đầu với bản đã sửa. Thao tác chuyên môn vẫn cần thiết. Điều được hoãn lại chỉ là phán quyết ban đầu.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "### Một câu hỏi trước khi giải thích\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Thử kể cho một người khác điều vừa xảy ra mà tạm gác nguyên nhân sang một bên. Câu anh ấy không coi trọng buổi gặp sẽ phải đổi thành anh ấy đến sau giờ hẹn 20 phút. Câu sau ít tham vọng hơn, nhưng người kia có thể xác nhận, sửa lại hoặc bổ sung.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "Có lúc sau khi nghe đủ, ta vẫn đi tới nhận định cũ. Khác biệt là bây giờ ta biết mình dựa vào đâu và điều gì có thể khiến mình đổi ý.\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "## Nhìn lại lần thứ ngàn\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "Trở lại với cái cây của Thoreau, ta vẫn mang theo tên cây, cuốn sách và những mùa hoa đã thấy. Chỉ cần để dành cho cây một cơ hội làm ta ngạc nhiên. Lần thứ ngàn ấy, biết đâu ngay trên cành vẫn tưởng đã khô lại vừa có một chiếc lá.\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "– [Cách hiểu sâu một vấn đề thay vì biết hời hợt](https://nhavan.vn/bai-viet/hieu-sau-van-de)\r\n"
+          ]
+        ],
+        [
+          269,
+          23,
+          [
+            "– [Vì sao bạn luôn nên nghi ngờ nhận thức của mình?](https://nhavan.vn/bai-viet/nghi-ngo-nhan-thuc)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:52:01.567970+07:00"
+    },
+    "hinh-dang-su-song.md": {
+      "before": "c881e1fac4a977952667d19e54aa478d44d93dcac83f85a65d2c6507daffde74",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: khi quyen ngoai hanh tinh, vi sinh vat.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Sự sống ngoài hành tinh sẽ trông thế nào?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · hình dạng sự sống ngoài hành tinh = 0 – 10 · 20270101-054745.csv · Sự sống ngoài hành tinh sẽ trông thế nào?",
+        "Bổ sung tags: khi quyen ngoai hanh tinh, vi sinh vat."
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1902.04720",
+        "https://science.nasa.gov/exoplanets/search-for-life/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "60038a606f5e356cfd72edb8bd066d37a11c5b15443197a1fe1e4f5c4168d5a4",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Sự sống ngoài hành tinh sẽ trông thế nào?\r\n",
+            "description: Nếu nhìn Trái Đất từ xa suốt lịch sử của nó, khi nào ta thấy dấu hiệu sự sống? Khí quyển có thể tiết lộ gì về vi sinh vật và khả năng tồn tại của động vật?\r\n"
+          ]
+        ],
+        [
+          12,
+          0,
+          [
+            "  - khi quyen ngoai hanh tinh\r\n",
+            "  - vi sinh vat\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Nếu kính thiên văn ở một ngôi sao xa chụp được Trái Đất cách đây 3 tỷ năm, người xem có thể kết luận đây là một hành tinh không có sự sống. Khi ấy sinh vật đã có mặt, nhưng bầu khí quyển còn rất ít oxy tự do._\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "Sự sống ngoài hành tinh trông thế nào còn tùy ta nhìn từ đâu. Một nhà sinh học cầm mẫu dưới kính hiển vi và một nhà thiên văn chỉ nhận được chút ánh sáng từ cả hành tinh sẽ thấy những dấu vết rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "## Phần lớn lịch sử Trái Đất thuộc về vi sinh vật\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Trong phim, sinh vật ngoài Trái Đất thường bước ra khỏi tàu, nhìn quanh rồi làm một việc khiến ta nhận ra nó biết suy nghĩ. Nếu lấy ngẫu nhiên một thời điểm trong lịch sử sự sống ở đây, ta dễ gặp một thế giới không có đôi mắt nào để nhìn lại mình.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "### Một thế giới sống nhưng không có rừng\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Những dấu tích rất cổ được nghiên cứu gồm các lớp trầm tích có cấu trúc gợi hoạt động của quần xã vi sinh vật. Một số cấu trúc như vậy có thể hình thành khi các lớp vi sinh vật giữ hạt trầm tích và phát triển dần về phía trên.\r\n"
+          ]
+        ],
+        [
+          28,
+          33,
+          [
+            "Muốn đọc hồ sơ ấy, phải phân biệt cấu trúc có nguồn gốc sinh học với hình dạng quá trình vô cơ cũng có thể tạo ra. Dù còn tranh luận về dấu vết sớm nhất, sự sống vi sinh đã có một lịch sử rất dài trước khi động vật lớn để lại dấu tích phổ biến trong đá.\r\n"
+          ]
+        ],
+        [
+          64,
+          13,
+          [
+            "Nếu ở sát một vùng nước nông thời ấy, điều đập vào mắt có thể là một lớp màng có màu trên đá. Từ một hệ sao khác, lớp màng ấy chỉ góp một phần rất nhỏ vào tổng ánh sáng phản xạ của cả hành tinh.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "### Khi sự sống không có hình một cá thể\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Một tập hợp vi sinh vật có thể tạo những lớp khác nhau chỉ cách nhau một khoảng rất nhỏ. Lớp phía trên nhận nhiều ánh sáng, lớp bên dưới tiếp xúc với một môi trường hóa học khác. Nhìn từ xa, điều dễ nhận ra có khi là hình dạng của cả quần xã thay vì từng sinh vật.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Mẫu duy nhất là Trái Đất không đủ để khẳng định ở mọi nơi sự sống đều dừng rất lâu ở dạng vi sinh. Nhưng nó cho thấy một cuộc tìm kiếm chỉ nhắm vào thế giới có động vật lớn sẽ bỏ qua cả một quãng dài trong lịch sử của chính chúng ta.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "## Oxy làm thay đổi điều gì trên một hành tinh?\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Có 3 mốc rất dễ lẫn với nhau. Sinh vật bắt đầu tạo oxy, oxy bắt đầu tích lũy đáng kể trong khí quyển và oxy trở nên dồi dào ở một môi trường cụ thể. Chúng không nhất thiết trùng nhau.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "### Oxy được tạo ra rồi đi đâu?\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Oxy do quang hợp giải phóng có thể tham gia phản ứng với những vật chất khác, trong đó có sắt hòa tan trong nước biển. Chừng nào lượng oxy bị tiêu thụ còn theo kịp lượng tạo ra, một người chỉ đo không khí có thể đánh giá thấp hoạt động sinh học đang diễn ra.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Khoảng 2,4 tỷ năm trước, bằng chứng địa chất cho thấy oxy bắt đầu tích lũy đáng kể trong khí quyển Trái Đất. Sự kiện oxy hóa lớn không có nghĩa không khí ngay sau đó đã giống không khí ta hít thở hôm nay.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "### Nhu cầu của một cơ thể chuyển động\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Hô hấp sử dụng oxy cho phép nhiều sinh vật khai thác hiệu quả năng lượng từ thức ăn. Với một con vật phải đưa oxy đến những mô ở sâu trong cơ thể, kích thước, cách vận chuyển chất và mức hoạt động đều liên quan đến lượng oxy nó cần.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Một sinh vật mỏng có thể trao đổi chất qua phần lớn bề mặt. Với một cơ thể dày hơn, khoảng cách từ mặt ngoài tới các tế bào bên trong tăng lên. Sự khác biệt này gợi ý tại sao khi hình dung động vật ở một đại dương khác, ta nên hỏi oxy hòa tan có thể đi tới từng phần cơ thể bằng con đường nào.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Tuy vậy, nếu chưa biết dạng trao đổi chất của sinh vật giả định, không thể lấy nhu cầu của một con cá cụ thể làm ngưỡng chung cho mọi sự sống phức tạp.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "## Vùng có nước lỏng rộng hơn nơi động vật có thể sống?\r\n"
+          ]
+        ],
+        [
+          106,
+          99,
+          [
+            "Theo cách dùng quen thuộc, vùng có thể ở được quanh một ngôi sao là khoảng cách mà một hành tinh với khí quyển thích hợp có thể duy trì nước lỏng trên bề mặt.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "### Cái giá của việc giữ ấm\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Ở xa sao chủ, một hành tinh nhận ít năng lượng hơn. Trong một số mô hình khí hậu, cần nhiều khí carbon dioxide để hiệu ứng nhà kính đủ mạnh giữ nước khỏi đóng băng. Nhưng nồng độ cần để giữ ấm có thể lại quá cao với nhiều loài động vật trên Trái Đất.\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Năm 2019, Edward Schwieterman và cộng sự khảo sát điều gì xảy ra khi đưa giới hạn chịu đựng một số khí của sinh vật hiếu khí phức tạp vào phép tính. Trong những kịch bản họ xét, vùng phù hợp thu hẹp so với vùng chỉ xét khả năng duy trì nước lỏng.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "### Cùng một lượng ánh sáng, khác thành phần khí\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Phổ bức xạ của sao chủ ảnh hưởng đến phản ứng quang hóa trong khí quyển. Với một số sao mát, mô hình cho thấy carbon monoxide có thể tích lũy đến mức bất lợi cho nhiều động vật quen thuộc. Đây là chất khí khác với carbon dioxide vừa nói đến.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Kết quả phụ thuộc vào giả định về thành phần khí quyển, quá trình tạo và loại bỏ khí, cùng giới hạn sinh lý được chọn. Một hành tinh nằm ngoài vùng tính cho động vật kiểu Trái Đất vẫn có thể là nơi đáng tìm vi sinh vật.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "## Một chấm sáng có thể kể được bao nhiêu?\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Khi hành tinh đi qua trước đĩa sao, một phần ánh sáng xuyên qua khí quyển của nó. Nếu một chất hấp thụ mạnh ở một số bước sóng, hành tinh có vẻ che nhiều ánh sáng hơn ở những bước sóng ấy. Kính thiên văn James Webb có thể đo hiệu ứng này ở những mục tiêu thích hợp.\r\n"
+          ]
+        ],
+        [
+          224,
+          91,
+          [
+            "Từ những khác biệt nhỏ ấy, người ta thử tìm tổ hợp khí nào phù hợp với dữ liệu. Mây và sương mù có thể che những lớp khí bên dưới. Hoạt động trên chính bề mặt ngôi sao cũng có thể làm thay đổi phổ đo được.\r\n"
+          ]
+        ],
+        [
+          318,
+          1,
+          [
+            "### Một tín hiệu cần những tín hiệu khác\r\n"
+          ]
+        ],
+        [
+          320,
+          1,
+          [
+            "Nếu gặp oxy, cần hỏi liệu ánh sáng sao có thể phân tách các phân tử chứa oxy rồi để hydro thoát đi hay không. Nếu không thấy oxy, cần hỏi phép đo có đủ nhạy và oxy có thể đã bị tiêu thụ ở đại dương hoặc bề mặt hay không.\r\n"
+          ]
+        ],
+        [
+          322,
+          1,
+          [
+            "Ngay cả khi biết một khí do sinh vật tạo ra, ta vẫn chưa chắc biết sinh vật ấy trông ra sao. Hãy thử suy từ lượng oxy đo được trên Trái Đất đến hình dáng của tảo biển và cây thông. Cùng góp phần vào một dấu hiệu lớn, chúng khác nhau từ kích thước tới nơi cư trú.\r\n"
+          ]
+        ],
+        [
+          324,
+          1,
+          [
+            "## Nếu nhìn Trái Đất không đúng lúc\r\n"
+          ]
+        ],
+        [
+          326,
+          1,
+          [
+            "Một nhà thiên văn quan sát Trái Đất ở 2 thời điểm cách nhau vài tỷ năm có thể xếp cùng một hành tinh vào 2 nhóm rất khác nhau. Vì vậy, trước khi hỏi một thế giới xa có giống Trái Đất không, có lẽ phải nói thêm ta đang nghĩ tới Trái Đất của thời nào.\r\n"
+          ]
+        ],
+        [
+          328,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          330,
+          1,
+          [
+            "– [Sự sống ngoài Trái Đất có thể giống ta không?](https://nhavan.vn/bai-viet/cuoc-song-vu-tru)\r\n"
+          ]
+        ],
+        [
+          332,
+          43,
+          [
+            "– [24 ứng viên cho sự sống ngoài Trái Đất](https://nhavan.vn/bai-viet/hanh-tinh-su-song)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:52:01.567970+07:00"
+    },
+    "hinh-dang-vu-no-lon.md": {
+      "before": "cb783fab7baf727d7b61ee4c91481308f26e9b8ec80bc0e164b2c572943e59c0",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: so do big bang, he so ty le.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao Big Bang thường được vẽ như một ống?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · hình dạng vụ nổ lớn = 0 – 10 · 20270101-054745.csv · Vì sao Big Bang thường được vẽ như một ống?",
+        "Bổ sung tags: so do big bang, he so ty le."
+      ],
+      "sources": [
+        "https://science.nasa.gov/mission/wmap/",
+        "https://science.nasa.gov/universe/overview/",
+        "https://www.pablocarlosbudassi.com/",
+        "https://science.nasa.gov/dark-energy/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "aa2f9a30f3a8e1f8467eef7252ef9e6b837e90b9d1b27013cb84c271249608b8",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao Big Bang thường được vẽ như một ống?\r\n",
+            "description: Đọc trục thời gian, độ rộng và các lát cắt trong sơ đồ Big Bang để hiểu điều gì đang giãn nở, vì sao hình loe ra và đâu là phần hình vẽ không thể hiện được.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - so do big bang\r\n",
+            "  - he so ty le\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Ở đầu hẹp của hình vẽ là một vùng sáng, ở đầu rộng là các thiên hà. Nếu đó là hình vũ trụ, liệu ta có thể đi dọc chiếc ống về phía đầu hẹp để tìm nơi Big Bang xảy ra?_\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Muốn đọc đúng hình, hãy thử che tất cả trừ một lát cắt ngang. Lát cắt ấy đại diện cho không gian ở một thời điểm. Khi lần tay dọc theo ống, ta đang lật qua những thời điểm khác nhau chứ không đi từ thiên hà này tới thiên hà khác.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "## Một chiều của hình đã dành cho thời gian\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Trên một trang giấy, ta có thể vẽ bản đồ đường phố của một thành phố. Nếu muốn minh họa thành phố mở rộng qua 5 thế kỷ, ta có thể chồng 5 tấm bản đồ lên nhau, bản cũ nhất ở dưới cùng. Nối đường bao trên từng tờ sẽ được một khối có hình dạng khá lạ.\r\n"
+          ]
+        ],
+        [
+          28,
+          31,
+          [
+            "Không ai nghĩ người ở tầng trên của khối ấy sống trên nóc nhà người ở thế kỷ trước. Ta biết trục đứng dành cho thời gian. Với sơ đồ vũ trụ, việc đọc nhầm lại dễ hơn vì chính không gian là thứ đang được vẽ.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "### Điều đã bị lược đi\r\n"
+          ]
+        ],
+        [
+          64,
+          11,
+          [
+            "Để biểu diễn không gian 3 chiều qua thời gian, người vẽ thường bỏ bớt một chiều không gian. Một đĩa tròn có chấm nhỏ tượng trưng cho những thiên hà đủ để cho thấy khoảng cách trên lát cắt thay đổi thế nào. Đường tròn ngoài cùng có thể chỉ là giới hạn phần được chọn vẽ.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Chọn 2 chấm không có chuyển động riêng đáng kể so với dòng giãn nở. Khi hệ số tỷ lệ tăng gấp đôi, khoảng cách giữa 2 chấm trên lát cắt mới cũng gấp đôi. Điều ấy có thể đúng với nhiều cặp cùng lúc, dù ta chọn chấm nào làm mốc.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "### Đầu hẹp không phải tâm của vụ nổ\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Nếu lần ngược theo thời gian, vùng không gian được chọn vẽ nhỏ hơn và vật chất trong đó nóng, đặc hơn. Đó cũng là quá khứ của phần không gian chứa Trái Đất ngày nay. Không có một tọa độ đặc biệt trên bầu trời mà mọi người phải cùng chỉ tới để nói Big Bang đã diễn ra ở kia.\r\n"
+          ]
+        ],
+        [
+          84,
+          49,
+          [
+            "Trong hình minh họa có thêm một đoạn phình rất nhanh ở đầu, tác giả có thể đang biểu diễn giai đoạn lạm phát được giả thuyết hóa. Nếu vẽ đúng cùng tỷ lệ thời gian với hàng tỷ năm sau đó, giai đoạn cực ngắn ấy sẽ gần như không thể nhìn thấy.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Vì vậy, khoảng cách bằng nhau dọc trục trên một hình phổ thông chưa chắc đại diện cho số năm bằng nhau. Muốn so độ dài các giai đoạn, trước hết phải kiểm tra chú giải.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "## Bản đồ lấy Trái Đất làm tâm có ý nghĩa gì?\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Một kiểu minh họa khác, quen thuộc qua tác phẩm của Pablo Carlos Budassi, đặt Hệ Mặt Trời gần tâm rồi xếp những cấu trúc xa hơn ra phía ngoài theo thang logarit. Các quỹ đạo, vùng lân cận của Mặt Trời và những thiên hà rất xa cùng lọt vào một khung.\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "### Mỗi bước là một phép nhân\r\n"
+          ]
+        ],
+        [
+          144,
+          31,
+          [
+            "Trên một thang logarit cơ số 10, quãng từ 1 tới 10 dài bằng quãng từ 10 tới 100 và từ 100 tới 1.000. Những vòng cách đều vì thế đại diện cho các tỷ lệ khoảng cách giống nhau chứ không phải những quãng đường bằng nhau.\r\n"
+          ]
+        ],
+        [
+          178,
+          15,
+          [
+            "Đặt người quan sát ở tâm giúp trả lời vật ấy cách ta bao xa. Một người ở thiên hà khác có thể lập một bản đồ tương tự với chính họ ở tâm. Không bản nào đòi vũ trụ có một trung tâm vật lý tại đó.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "### Ánh sáng ở xa mang tin cũ\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Trên cùng một ảnh, ta nhìn Mặt Trăng của hơn 1 giây trước và Mặt Trời của hơn 8 phút trước. Với thiên hà rất xa, độ trễ có thể là hàng tỷ năm. Những gì đến máy ảnh cùng lúc đã rời nguồn vào những thời điểm khác nhau.\r\n"
+          ]
+        ],
+        [
+          200,
+          21,
+          [
+            "Bởi vậy, một bản đồ theo ánh sáng thu được hôm nay không tương đương với một lát cắt ngang qua chiếc ống. Lát cắt biểu diễn nhiều nơi ở cùng thời điểm vũ trụ. Ánh sáng ta thực sự nhận được lại lần theo nón ánh sáng quá khứ.\r\n"
+          ]
+        ],
+        [
+          224,
+          7,
+          [
+            "Cũng vì vũ trụ giãn nở trong lúc ánh sáng truyền đi, khoảng cách tới nguồn hiện nay không nhất thiết bằng tốc độ ánh sáng nhân với thời gian ánh sáng đã đi. Cần đọc rõ người vẽ dùng loại khoảng cách nào.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Ở rìa một số bản đồ có một vòng màu tượng trưng cho bức xạ nền vi sóng. Đây là giới hạn nhìn ngược bằng ánh sáng từ thời vũ trụ còn rất đục, không phải bức tường bao quanh toàn bộ không gian.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "## Vì sao thành ống lúc hẹp lúc loe?\r\n"
+          ]
+        ],
+        [
+          238,
+          25,
+          [
+            "Nếu bề rộng được vẽ theo hệ số tỷ lệ và chiều dài theo thời gian vũ trụ trên thang tuyến tính, độ dốc của thành ống cho biết hệ số ấy tăng nhanh đến đâu. Chỉ trong cách vẽ có quy ước rõ như vậy, ta mới có thể dùng đường cong để bàn định lượng về sự tăng tốc.\r\n"
+          ]
+        ],
+        [
+          266,
+          1,
+          [
+            "### Khi bức xạ và vật chất lần lượt chi phối\r\n"
+          ]
+        ],
+        [
+          268,
+          1,
+          [
+            "Lấy một khối có các cạnh cùng tăng gấp đôi theo sự giãn nở. Thể tích tăng gấp 8. Nếu số hạt vật chất bền bên trong không đổi, mật độ số hạt còn một phần 8.\r\n"
+          ]
+        ],
+        [
+          270,
+          29,
+          [
+            "Với photon, ngoài sự giảm mật độ số hạt, bước sóng còn dài gấp đôi nên năng lượng mỗi photon chỉ còn một nửa. Trong mô hình đơn giản này, mật độ năng lượng bức xạ còn một phần 16. Vì thế, dù từng chi phối lúc đầu, bức xạ nhường dần vai trò cho vật chất.\r\n"
+          ]
+        ],
+        [
+          302,
+          1,
+          [
+            "### Đoạn loe ra ở gần hiện tại\r\n"
+          ]
+        ],
+        [
+          304,
+          1,
+          [
+            "Trong mô hình có hằng số vũ trụ, mật độ năng lượng gắn với thành phần ấy không loãng đi như vật chất. Khi mật độ vật chất giảm đủ thấp, vũ trụ bước vào giai đoạn giãn nở tăng tốc.\r\n"
+          ]
+        ],
+        [
+          306,
+          27,
+          [
+            "Dấu hiệu tăng tốc đến từ những phép đo như quan hệ giữa độ dịch đỏ và độ sáng của siêu tân tinh loại Ia. Đường cong loe trên sơ đồ là cách minh họa kết quả ấy. Bản thân nét vẽ không phải bằng chứng quan sát.\r\n"
+          ]
+        ],
+        [
+          336,
+          1,
+          [
+            "Có sơ đồ lại vẽ kích thước phần ta quan sát được thay vì kích thước của một vùng được đánh dấu cố định theo dòng giãn nở. Vì ánh sáng có thêm thời gian tới người quan sát, đường bao của phần quan sát được có thể thay đổi vì nhiều lý do cùng lúc.\r\n"
+          ]
+        ],
+        [
+          338,
+          1,
+          [
+            "## Cách đọc một sơ đồ lịch sử vũ trụ\r\n"
+          ]
+        ],
+        [
+          340,
+          1,
+          [
+            "Trước một hình mới, tìm chiều nào biểu diễn thời gian, chiều rộng đang đo đại lượng gì và thang chia có đều hay không. Sau đó thử chọn 2 thiên hà trên cùng một lát cắt rồi lần theo chúng. Nếu phải đi dọc chiếc ống để từ hôm qua tới hôm nay, ta đã biết vì sao không thể lái tàu ra ngoài thành ống để ngắm toàn cảnh.\r\n"
+          ]
+        ],
+        [
+          342,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          344,
+          1,
+          [
+            "– [Big Bang xảy ra ở đâu trong vũ trụ?](https://nhavan.vn/bai-viet/khoang-cach-big-bang)\r\n"
+          ]
+        ],
+        [
+          346,
+          19,
+          [
+            "– [Vì sao ta không cảm thấy vũ trụ giãn nở?](https://nhavan.vn/bai-viet/cam-nhan-gian-no)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:52:01.567970+07:00"
+    },
+    "huyen-thoai-ngan-ha.md": {
+      "before": "8a07828629d520e84d1d0191ba70b808776b674e503aff06dd51e3511b13ba0a",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: than thoai ngan ha, chom sao toi.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Huyền thoại về dải Ngân Hà trên bầu trời",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · truyền thuyết dải ngân hà = 0 – 10 · 20270101-054745.csv · Huyền thoại về dải Ngân Hà trên bầu trời",
+        "  W L73: có thể Title Case; kiểm tra tên riêng",
+        "Bổ sung tags: than thoai ngan ha, chom sao toi."
+      ],
+      "sources": [
+        "https://www.nationalgallery.org.uk/paintings/jacopo-tintoretto-the-origin-of-the-milky-way",
+        "https://en.wikipedia.org/wiki/Milky_Way_(mythology)",
+        "https://en.wikipedia.org/wiki/The_Cowherd_and_the_Weaver_Girl",
+        "https://en.wikipedia.org/wiki/Coricancha",
+        "https://arxiv.org/abs/1403.0304",
+        "https://en.wikipedia.org/wiki/Nut_(goddess)",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "38cbea44c7fb8b4dcc65f02bfafc0109566c4621205ecaf636cbf14059f02850",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Huyền thoại về dải Ngân Hà trên bầu trời\r\n",
+            "description: Từ dòng sữa của Hera và sông Ngân chia cách Ngưu Lang với Chức Nữ đến bóng chim emu, các cộng đồng đã nhìn thấy những gì trong vùng sáng tối của dải Ngân Hà?\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - than thoai ngan ha\r\n",
+            "  - chom sao toi\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Cùng nhìn lên một vệt trắng vắt qua trời, người thấy sữa đổ, người thấy dòng sông, người lại thấy một con đường. Muốn tìm con chim emu trong chuyện kể ở Australia, ta còn phải đổi cách nhìn. Hãy tìm ở phần tối._\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Từ bên trong Ngân Hà, ta nhìn dọc theo đĩa thiên hà và thấy vô số sao xa hòa thành một dải sáng. Có nơi bụi giữa các sao che ánh sáng phía sau, để lại những vệt tối. Cả phần sáng lẫn phần bị che đều có thể trở thành nét vẽ trong một câu chuyện.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "## Sữa của Hera, vệt rơm và đường chim bay\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Tên tiếng Latinh _Via Lactea_ gợi một con đường bằng sữa. Trong một dị bản Hy Lạp, Zeus đưa Heracles còn bé đến bú sữa Hera lúc nữ thần đang ngủ. Khi tỉnh dậy, Hera đẩy đứa trẻ ra. Sữa bắn lên trời, để lại dải trắng ta nhìn thấy đến nay.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "### Một câu chuyện có nhiều người kể\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Trong một bản kể khác, Hera được nhờ cho đứa trẻ bú. Chi tiết ai đưa đứa bé đến và vì sao nữ thần đẩy nó ra thay đổi theo người kể. Điểm còn lại trong nhiều bản là khoảnh khắc sữa văng ra, một chuyển động ngắn để giải thích một vệt sáng dài qua trời.\r\n"
+          ]
+        ],
+        [
+          33,
+          47,
+          [
+            "Bức _The Origin of the Milky Way_ của Jacopo Tintoretto, hiện ở National Gallery tại London, cho phép ta nhìn một cách kể bằng hội họa. Người xem theo hướng chuyển động của các nhân vật từ đứa trẻ và người mẹ tới những ngôi sao. Trên toan, khoảnh khắc trong chuyện và dấu tích còn lại của nó cùng hiện diện.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "### Con đường của kẻ trộm rơm\r\n"
+          ]
+        ],
+        [
+          85,
+          11,
+          [
+            "Trong một truyền thuyết Armenia, Vahagn lấy rơm của vua Barsham. Trên đường mang đi, rơm rơi vãi, để lại một vệt trên trời. Nếu câu chuyện về Hera khiến ta chú ý đến màu trắng thì chuyện người lấy rơm lại khiến ta nhìn kỹ những chỗ đậm nhạt không đều dọc vệt sáng.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "### Đường chim di trú\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Trong tiếng Phần Lan, tên _Linnunrata_ gợi đường của chim. Thử đứng dưới bầu trời không có đèn thành phố khi những đàn chim lần lượt rời đi theo mùa. Dải sáng dài qua đêm dễ trở thành con đường cho những kẻ lên đường mà từ mặt đất ta không còn dõi theo được nữa.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Một tên gọi dân gian cho thấy người kể liên hệ bầu trời với hành trình của chim. Muốn biết loài chim nào thật sự dùng dấu hiệu nào để định hướng, ta cần quan sát tập tính của chính loài đó.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Ở châu Âu, dải sao còn được liên hệ với đường hành hương tới Santiago de Compostela. Bầu trời cho người đi bộ một hình ảnh đủ dài để nghĩ về quãng đường phải vượt qua trong nhiều ngày.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "## Một con đường nối người sống với người đã khuất\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Con đường trên cao có thể dẫn đến nơi người đi không trở về. Trong một số truyền thống Bắc Mỹ, dải sáng được kể như đường đi của linh hồn. Phần khó khi đặt các câu chuyện cạnh nhau là tránh ghép những chặng đường của nhiều cộng đồng thành một bản đồ duy nhất.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Chữ đường có thể khiến người nghe hình dung một lối đi dài, một ngã rẽ hoặc một điểm hẹn. Nhưng ai được đi, ai dẫn lối và ở cuối đường có gì là những điều thuộc về từng bản kể. Chỉ từ nét giống nhau trên bầu trời, ta chưa thể suy ra những người kể có cùng quan niệm về cái chết.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "### Nữ thần Nut có phải chính là Ngân Hà?\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Trong nghệ thuật Ai Cập cổ đại, nữ thần bầu trời Nut thường được thể hiện với thân mình uốn cong trên mặt đất. Cách tạo hình ấy khiến nhiều người liên tưởng tới vòm sao. Nhà thiên văn Or Graur đã khảo sát khả năng dải Ngân Hà góp phần vào cách hình dung nữ thần.\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Một khó khăn là dải sáng đổi hướng trên trời tùy mùa và giờ quan sát. Nếu muốn so với một tư thế trong tranh, cần đặt mình vào địa điểm và thời kỳ của người quan sát, rồi xét dải sao hiện ra thế nào qua nhiều đêm.\r\n"
+          ]
+        ],
+        [
+          119,
+          1,
+          [
+            "Có thể xem Ngân Hà là một nét giúp người xưa hình dung thân thể nữ thần mà không đồng nhất toàn bộ nữ thần bầu trời với riêng dải sáng. Đó là một cách diễn giải tư liệu, khác với việc có một văn bản cổ trực tiếp gọi 2 tên ấy là một.\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "## Dòng sông trên trời và cuộc hẹn Thất Tịch\r\n"
+          ]
+        ],
+        [
+          123,
+          109,
+          [
+            "Tên Ngân Hà đã chứa sẵn một hình ảnh. Ngân là bạc, hà là sông. Khi gọi dải sao là sông, ta cũng vừa tạo ra 2 bờ và để ngỏ câu hỏi ai đứng bên này, ai ở bên kia.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "### Ngưu Lang và Chức Nữ\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Trong chuyện kể quen thuộc ở Đông Á, người chăn trâu và người dệt vải bị dòng sông trời ngăn cách. Mỗi năm đến đêm mồng bảy tháng bảy âm lịch, đàn chim bắc cầu cho họ gặp nhau. Ở Việt Nam, người kể còn gọi chiếc cầu ấy là cầu Ô Thước.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Hai ngôi sao thường được gắn với đôi lứa là Altair và Vega. Từ mặt đất, ta có thể tìm cả 2 trên bầu trời mùa hè ở Bắc bán cầu. Điều làm nên cuộc hẹn trong truyện không phải việc 2 sao bỗng đổi chỗ trong đúng một đêm. Đó là cách một ngày trên lịch gắn với một cảnh nhìn thấy nhiều đêm trong năm.\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "Có bản kể những hạt mưa ngâu là nước mắt trong ngày gặp lại, có bản nhấn vào lúc phải xa nhau. Một năm đợi chờ được thu vào một đêm, rồi từ sáng hôm sau con sông lại rộng như cũ.\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "### Sông Hằng trên cao\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Ở Ấn Độ, tên Akash Ganga gợi sông Hằng trên trời. Một dòng sông đã có tên và có đời sống thiêng liêng trên mặt đất được nhận ra một lần nữa trên cao. Cách gọi ấy khác với việc lấy con sông làm ranh giới giữa 2 người yêu nhau.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "### Dòng Mayu ở vùng Andes\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Người Inca gọi dải sao là Mayu, dòng sông thiên giới. Bên dòng sông ấy còn có những con vật. Muốn thấy chúng, ta phải tạm bỏ thói quen lấy những ngôi sao sáng làm điểm rồi nối lại thành hình.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "## Những con vật hiện ra từ khoảng tối\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Trên bản đồ sao quen thuộc, người vẽ đánh dấu vai, thắt lưng và chân của một người thợ săn bằng những sao sáng. Với một chòm sao tối, đường viền hình thành ở chỗ ánh sáng của vô số sao phía sau bị che. Chính phần tưởng là nền bây giờ trở thành hình.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "### Con lạc đà không bướu trên dòng sông trời\r\n"
+          ]
+        ],
+        [
+          257,
+          93,
+          [
+            "Trong những hình tối được nhận ra ở vùng Andes có hình lạc đà không bướu mẹ và con. Trong chuyện về Yacana, con vật trên trời cúi xuống uống nước. Nhìn theo cách ấy, vùng tối và con sông sáng không còn là 2 hình tách rời. Dáng con vật chỉ rõ khi ta nhìn thấy nó trong quan hệ với dòng nước.\r\n"
+          ]
+        ],
+        [
+          353,
+          1,
+          [
+            "### Chim emu và cách ngắm bầu trời phương nam\r\n"
+          ]
+        ],
+        [
+          355,
+          1,
+          [
+            "Gần chòm Nam Thập Tự có một mảng tối nổi bật thường gọi là tinh vân Túi Than. Trong hình chim emu trên trời, người quan sát có thể bắt đầu từ phần đầu ở vùng tối ấy, rồi lần theo những dải bụi để tìm chiếc cổ và thân chim.\r\n"
+          ]
+        ],
+        [
+          357,
+          1,
+          [
+            "Công trình về tri thức bầu trời của người Kamilaroi và Euahlayi ở Australia ghi lại cách hình chim được nhận ra ở những tư thế khác nhau trong năm, gắn với đời sống của chim emu dưới mặt đất. Vì vậy, chỉ chép đường viền con chim lên một bản đồ sao tĩnh sẽ để mất phần quan trọng của câu chuyện.\r\n"
+          ]
+        ],
+        [
+          359,
+          1,
+          [
+            "Vào giờ ta thường ngước nhìn sau khi trời tối, vị trí dải sao thay đổi theo mùa. Hình dáng và độ nghiêng của con chim so với đường chân trời cũng đổi theo. Bầu trời có thể gợi lúc nên chú ý đến một hoạt động của loài chim, như mùa làm tổ.\r\n"
+          ]
+        ],
+        [
+          361,
+          1,
+          [
+            "Cách kể của 2 cộng đồng này không thay cho mọi truyền thống bản địa Australia. Cùng một vùng tối có thể mang một tên khác khi người ngắm đứng ở nơi khác và lớn lên cùng những câu chuyện khác.\r\n"
+          ]
+        ],
+        [
+          363,
+          1,
+          [
+            "## Khi ngước nhìn lần nữa\r\n"
+          ]
+        ],
+        [
+          365,
+          1,
+          [
+            "Lần sau ở một nơi đủ tối để thấy Ngân Hà, thử nhìn vệt sáng trước, rồi để mắt quen dần với những chỗ nó đứt quãng. Khi còn mải tìm dòng sông, ta dễ bỏ qua con vật đang cúi xuống bên bờ.\r\n"
+          ]
+        ],
+        [
+          367,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          369,
+          1,
+          [
+            "– [Firefly Sparkle giống Ngân Hà thuở nhỏ ở đâu?](https://nhavan.vn/bai-viet/dai-ngan-ha-tre-tho)\r\n"
+          ]
+        ],
+        [
+          371,
+          59,
+          [
+            "– [Ngôn ngữ qua những câu chuyện thần thoại](https://nhavan.vn/bai-viet/than-thoai-ngon-ngu)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:52:01.567970+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G25 – Biên tập bài 21 đến 24 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T05:52:01.567970+07:00"
+}

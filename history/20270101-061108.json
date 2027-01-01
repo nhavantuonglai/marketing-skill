@@ -1,0 +1,1313 @@
+{
+  "session_id": "20270101-061108",
+  "started": "2027-01-01T06:11:08.992774+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "mui-ten-thoi-gian.md": {
+      "before": "19ec9b7a5938083886f024a7e9cf79857672e012999258ce66b25d086f1d5841",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: mui ten nhiet dong luc hoc, quy maxwell.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao mũi tên thời gian chỉ một chiều?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · mũi tên thời gian và entropy = 0 – 10 · 20270101-061146.csv · Vì sao mũi tên thời gian chỉ một chiều?",
+        "Bổ sung tags: mui ten nhiet dong luc hoc, quy maxwell."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/time-thermo/",
+        "https://plato.stanford.edu/entries/information-entropy/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "cb149ce1106c4985cbf0d61817939969f2906b37b66d3beedbb2d8c08a4e29b2",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao mũi tên thời gian chỉ một chiều?\r\n",
+            "description: Nếu chuyển động của từng phân tử có thể đảo ngược, vì sao sữa đã hòa vào cà phê lại không tự tách ra? Tìm hiểu entropy, con quỷ Maxwell và vai trò của quá khứ.\r\n"
+          ]
+        ],
+        [
+          20,
+          0,
+          [
+            "  - mui ten nhiet dong luc hoc\r\n",
+            "  - quy maxwell\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "_Một đoạn phim quay quả bóng lăn đều trên mặt bàn có thể chạy xuôi hay ngược đều trông tự nhiên. Đến cảnh một giọt sữa loang trong tách cà phê, ta nhận ra ngay người chiếu phim vừa đảo chiều._\r\n"
+          ]
+        ],
+        [
+          26,
+          13,
+          [
+            "Cái lạ là khi nhìn đủ gần, ta lại thấy những phân tử va vào nhau, đổi hướng rồi đi tiếp. Nếu mỗi va chạm đều có thể diễn ra theo chiều ngược lại, vì sao cả tách cà phê lại để lộ đâu là quá khứ, đâu là tương lai?\r\n"
+          ]
+        ],
+        [
+          42,
+          7,
+          [
+            "Có thể nhận ra chiều của một bộ phim mà không cần nhìn thấy chiếc đồng hồ nào trong phòng. Dấu hiệu ta vừa dùng là một quá trình gần như không tự quay lại điểm xuất phát.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "## Đảo chiều một va chạm khó đến đâu?\r\n"
+          ]
+        ],
+        [
+          54,
+          5,
+          [
+            "Trong một mô hình đơn giản, cho 2 viên bi cứng va chạm đàn hồi rồi tách ra. Dừng hình, đổi chiều vận tốc cả 2 nhưng giữ nguyên độ lớn. Chúng sẽ quay về chỗ va chạm, đập vào nhau rồi lần lại đường cũ.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Nếu chỉ đổi chiều một viên, ta đã dựng một thí nghiệm khác. Nếu va chạm làm bàn rung và 2 viên ấm lên đôi chút, muốn diễn lại chính xác cảnh cũ còn phải đảo cả chuyển động của những phần đã nhận năng lượng ấy.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "### Đồng hồ nào đang chạy ngược?\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Khi cho các viên bi trở về vị trí ban đầu, đồng hồ của người làm thí nghiệm vẫn ghi thêm vài giây. Trở lại một cấu hình từng có và trở về đúng một thời điểm trong quá khứ là 2 chuyện khác nhau.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Nhiều phương trình cơ học cho phép dựng chuyển động đảo thời gian khi các đại lượng liên quan được biến đổi thích hợp. Có những quá trình trong tương tác yếu vi phạm đối xứng đảo thời gian. Nhưng ta không cần viện đến chúng để giải thích vì sao sữa loang trong cà phê. Ngay mô hình chỉ gồm những va chạm có thể đảo ngược cũng đã đặt ra câu hỏi ấy.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "## Entropy đếm điều gì trong một tách cà phê?\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Khi nói sữa còn ở một góc hay đã hòa đều, ta không ghi tọa độ và vận tốc của từng phân tử. Rất nhiều cách xếp các phân tử khác nhau đều cho cùng một hình ảnh nhìn từ miệng tách.\r\n"
+          ]
+        ],
+        [
+          74,
+          23,
+          [
+            "Trong cách mô tả của Boltzmann, entropy của một trạng thái vĩ mô liên hệ với logarit của số trạng thái vi mô tương ứng, khi các trạng thái được đếm với cùng trọng số. Cần nói rõ ta đang phân biệt những gì trước khi bắt đầu đếm.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "### Thử đếm với 4 hạt\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Chia một hộp thành nửa trái và nửa phải bằng một đường tưởng tượng. Đánh số 4 hạt để theo dõi. Nếu chỉ ghi mỗi hạt ở nửa nào, ta có 16 cách ghi. Chỉ có 1 cách để cả 4 cùng ở nửa trái. Có 6 cách để mỗi bên có 2 hạt.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Với 4 hạt, đợi một lúc rồi gặp lại cảnh cả 4 cùng bên trái không có gì đáng kinh ngạc. Nhưng với 100 hạt độc lập, mỗi hạt có xác suất ngang nhau ở 2 bên, xác suất cả 100 cùng ở bên trái là 1 chia cho 2 mũ 100.\r\n"
+          ]
+        ],
+        [
+          106,
+          19,
+          [
+            "Số phân tử trong một giọt sữa còn lớn hơn 100 rất nhiều. Trạng thái nhìn như đã hòa đều bao gồm vô số cách sắp xếp, kể cả những lúc một vùng nhỏ tình cờ có nhiều sữa hơn vùng bên cạnh một chút.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Bởi thế, nói entropy của một hệ cô lập luôn tăng trong từng khoảnh khắc là quá lời. Ở cân bằng, entropy vĩ mô có thể hầu như không đổi. Với hệ nhỏ, những thăng giáng theo chiều giảm còn có thể quan sát được.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "## Nếu có ai sắp lại từng phân tử thì sao?\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Một phản bác rất hay là chính bộ phim chiếu ngược đã cho ta cách sắp xếp cần thiết. Hãy lấy trạng thái cuối của tách cà phê, đổi chiều tất cả vận tốc trong mô hình rồi để các phân tử tự chạy. Chúng phải gom lại thành giọt sữa.\r\n"
+          ]
+        ],
+        [
+          134,
+          19,
+          [
+            "Lập luận ấy đúng trong mô hình thuận nghịch. Nhưng tách cà phê vừa được chuẩn bị có một điều mắt ta không thấy. Hướng chuyển động của từng hạt đã ăn khớp với những va chạm sắp tới, kể cả những va chạm cách nó rất xa.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "### Một tách cà phê khác trông giống hệt\r\n"
+          ]
+        ],
+        [
+          158,
+          17,
+          [
+            "Ta pha tách thứ hai cùng nhiệt độ, cùng màu và cùng tỷ lệ sữa. Chỉ dựa vào những số đo ấy thì 2 tách giống nhau. Nhưng việc pha thông thường không tạo ra mạng lưới tương quan đặc biệt mà thao tác đảo vận tốc đã đặt vào tách thứ nhất.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Mặt khác, ta vẫn có thể làm nhiệt độ một vật hạ xuống. Ngăn đá giữ nước đông trong khi phía sau tủ lạnh tỏa nhiệt. Nếu chỉ nhìn khay nước, ta đã bỏ qua điện cung cấp cho máy nén và nhiệt thải ra phòng.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "### Con quỷ của James Clerk Maxwell\r\n"
+          ]
+        ],
+        [
+          182,
+          17,
+          [
+            "Maxwell hình dung một sinh vật canh cửa giữa 2 ngăn khí. Nó chỉ mở cửa cho phân tử nhanh đi theo một chiều và phân tử chậm đi theo chiều kia. Sau một lúc, 2 ngăn ban đầu cùng nhiệt độ trở nên nóng lạnh khác nhau.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Muốn lặp lại công việc, người gác cửa phải xử lý thông tin về các phân tử. Nếu dùng bộ nhớ hữu hạn, đến lúc nó phải dành chỗ cho những lượt mới. Xóa một bit chưa biết giá trị theo cách không thể đảo ngược về logic có một chi phí nhiệt tối thiểu trong những điều kiện của nguyên lý Landauer.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Điểm cần tính là cả chu trình của khí, thiết bị và môi trường. Không nên gán một lượng nhiệt bắt buộc như nhau cho mọi hành động nhìn, đo hay mở cửa. Cũng không có chuyện khi bên khí được sắp lại, ký ức của người đứng ngoài phải chạy ngược.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "## Vì sao quá khứ lại đặc biệt?\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Còn một khó khăn mà phép đếm 4 hạt chưa giải quyết. Nếu chỉ đưa cho ta một tách đã hòa đều, các quy luật thuận nghịch không tự bảo rằng trước đó ít phút nhất định đã có một giọt sữa riêng biệt. Ta biết có giọt sữa vì đã chứng kiến lúc rót hoặc còn bản ghi của nó.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "### Ai đã chuẩn bị giọt sữa?\r\n"
+          ]
+        ],
+        [
+          212,
+          27,
+          [
+            "Trong phòng, ta có thể chỉ vào người rót, hộp sữa và chiếc tủ lạnh. Lần theo những nguồn năng lượng giúp duy trì các khác biệt ấy, ta gặp cả ánh sáng Mặt Trời và khoảng trời lạnh mà Trái Đất tỏa nhiệt vào.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Trong vũ trụ học, giả thuyết về một quá khứ có entropy thấp đặt điều kiện đặc biệt ở đầu lịch sử đang xét. Vật chất thời trẻ của vũ trụ gần đồng đều khiến câu chuyện khó hình dung nếu ta chỉ quen với khí trong hộp.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Khi tự hấp dẫn quan trọng, một phân bố gần đồng đều còn có thể tụ lại, tạo sao và lỗ đen. Trạng thái trơn nhẵn của vũ trụ sớm để ngỏ rất nhiều khả năng tăng entropy hấp dẫn. Vì sao điều kiện ban đầu lại đặc biệt như vậy vẫn là một câu hỏi.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "## Từ một tách cà phê đến mũi tên thời gian\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Để kể vì sao sữa lan ra, ta cần cả số cách các phân tử có thể sắp xếp lẫn dữ kiện sữa đã bắt đầu ở một góc. Bỏ phần sau, phép đếm không tự chọn giùm ta chiều nào là quá khứ.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Mũi tên nhiệt động lực học cho ta một dấu hiệu để nhận ra chiều diễn biến quen thuộc. Còn vì sao ta nhớ được hôm qua và cảm thấy thời gian trôi là những câu hỏi cần nói thêm về cách hình thành ký ức và trải nghiệm.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "– [Chiều thời gian khác chiều không gian ở đâu?](https://nhavan.vn/bai-viet/ket-cau-thoi-gian)\r\n"
+          ]
+        ],
+        [
+          256,
+          9,
+          [
+            "– [Big Bang có phải khởi đầu của vũ trụ?](https://nhavan.vn/bai-viet/khoi-dau-vu-tru)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:15:28.113026+07:00"
+    },
+    "nang-luong-vat-chat-toi.md": {
+      "before": "e33097a2c8d13c3454ee0feea32ac48ddc765c60d37f8c2ba93bebd55c1aef03",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: vat chat toi lanh, hang so vu tru.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vật chất tối có phải là năng lượng tối?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · vật chất tối và năng lượng tối = 10 – 100 · 20270101-061146.csv · Vật chất tối có phải là năng lượng tối?",
+        "  W L96: kiểm tra thuật ngữ có thông dụng: DESI",
+        "Bổ sung tags: vat chat toi lanh, hang so vu tru."
+      ],
+      "sources": [
+        "https://science.nasa.gov/dark-matter/",
+        "https://science.nasa.gov/dark-energy/",
+        "https://arxiv.org/abs/1807.06209",
+        "https://arxiv.org/abs/2503.14738",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "d6667adaa1ed8845542cb656cb82fd97a35316faae10a8833ccb7e6cefd0ffb9",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vật chất tối có phải là năng lượng tối?\r\n",
+            "description: Cùng được gọi là tối, vì sao một thành phần giúp thiên hà hình thành còn thành phần kia khiến vũ trụ giãn nở tăng tốc? Những phép đo nào tách được chúng?\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - vat chat toi lanh\r\n",
+            "  - hang so vu tru\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Giả sử xóa hết chữ tối khỏi 2 tên gọi. Một bài toán còn lại là vì sao các sao ở rìa thiên hà chuyển động nhanh như thế. Bài toán kia là vì sao sự giãn nở của vũ trụ đang tăng tốc._\r\n"
+          ]
+        ],
+        [
+          22,
+          19,
+          [
+            "Trong mô hình vũ trụ học chuẩn, vật chất tối và năng lượng tối là 2 thành phần khác nhau. Muốn gộp chúng lại, một lý thuyết phải giải thích được vì sao có nơi thành phần ấy tụ thành quầng quanh thiên hà, trong khi trên quy mô rất lớn nó lại có tác dụng gần như một mật độ năng lượng đồng đều.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "## Cân một thiên hà mà không cần nhìn thấy hết nó\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Ở khoảng cách lớn bên ngoài một khối cầu, biết vận tốc của vật chuyển động tròn và bán kính quỹ đạo, ta có thể suy ra khối lượng bên trong. Giữ nguyên khối lượng ấy mà đưa quỹ đạo ra xa gấp 4, vận tốc tròn sẽ giảm còn một nửa.\r\n"
+          ]
+        ],
+        [
+          48,
+          13,
+          [
+            "Đó là một lý do các hành tinh xa Mặt Trời đi chậm hơn các hành tinh gần. Nhưng khi các nhà thiên văn dùng chuyển động của khí và sao để khảo sát nhiều thiên hà xoắn ốc, họ gặp một bức tranh khác.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "### Ra xa mà không chậm đi bao nhiêu\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Ở nhiều thiên hà, qua khỏi vùng tập trung phần lớn ánh sáng sao, đường biểu diễn vận tốc quay theo bán kính vẫn khá phẳng. Nếu gần đúng phần khối lượng phía ngoài bằng một quầng hình cầu, vận tốc không đổi ngụ ý khối lượng chứa bên trong còn tăng gần tỷ lệ với bán kính.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Ta không thể cân một thiên hà dẹt chính xác bằng công thức dành cho khối cầu. Người nghiên cứu phải tính riêng sức hút của đĩa sao, khí và vùng phình ở giữa. Sau khi tính, nhiều thiên hà vẫn cần thêm sức hút.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "### Ánh sáng đi qua cũng bị lệch\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Còn một chiếc cân không cần dựa vào chuyển động tròn. Khối lượng ở phía trước làm biến dạng ảnh các thiên hà nền. Đo sự biến dạng của nhiều ảnh cho phép dựng lại phân bố khối lượng chiếu lên bầu trời trong khuôn khổ thuyết tương đối rộng.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Với một cụm thiên hà, ta có thể đặt bản đồ ấy cạnh ảnh tia X của khí nóng. Nếu ánh sáng khả kiến bỏ sót khối lượng chỉ vì phần lớn vật chất thông thường đang ở dạng khí nóng, 2 bản đồ phải kể được một câu chuyện nhất quán.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "## Vật chất tối để lại dấu vết ở những đâu?\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Trong cụm Bullet, khí nóng của 2 cụm va vào nhau, bị hãm và tụ lại ở vùng giữa. Những nơi có tín hiệu thấu kính mạnh lại gần các nhóm thiên hà đã đi xa hơn. Phần lớn khối lượng suy ra từ thấu kính không đi cùng phần lớn khí nóng.\r\n"
+          ]
+        ],
+        [
+          80,
+          43,
+          [
+            "Đây là manh mối về một thành phần đi xuyên qua cuộc va chạm dễ hơn khí. Bản đồ chưa nói hạt tạo nên thành phần ấy nặng bao nhiêu hay có thể bắt gặp nó trong một máy dò dưới lòng đất bằng cách nào.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "### Nếu sửa định luật hấp dẫn thì sao?\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Động lực học Newton sửa đổi mô tả được nhiều quan hệ đáng chú ý giữa phân bố vật chất nhìn thấy và vận tốc quay ở gia tốc rất nhỏ. Chính vì vậy, chỉ đưa ra một đường cong quay đẹp chưa đủ để phân xử giữa mọi lời giải thích.\r\n"
+          ]
+        ],
+        [
+          130,
+          29,
+          [
+            "Thử thách lớn hơn là dùng cùng một lý thuyết để tính cả chuyển động của khí, đường đi của ánh sáng, sự phát triển của cấu trúc và những dao động từng có trước khi thiên hà ra đời.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "### Một bằng chứng từ trước thời các ngôi sao\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Trước khi phần lớn electron gắn vào hạt nhân tạo nguyên tử trung hòa, photon và vật chất thông thường liên tục tác động lên nhau. Hấp dẫn kéo vật chất vào chỗ đặc, áp suất bức xạ chống lại sự nén. Kết quả là những dao động âm trong plasma.\r\n"
+          ]
+        ],
+        [
+          166,
+          19,
+          [
+            "Vật chất tối lạnh trong mô hình chuẩn không bị ánh sáng đẩy như plasma ấy. Nó góp phần tạo những vùng thế hấp dẫn để vật chất thông thường về sau tụ vào. Tỷ lệ độ cao của các đỉnh trong phổ dao động nền vi sóng giúp tách vai trò của 2 thành phần.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Trong mô hình phẳng cơ bản dùng để phân tích dữ liệu Planck 2018, có thể làm tròn tỷ phần mật độ năng lượng ngày nay thành 5% vật chất thông thường, 27% vật chất tối và 68% năng lượng tối. Đây là kết quả suy ra khi khớp mô hình, không phải 3 màu đếm trực tiếp trên một tấm ảnh.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "## Năng lượng tối thay đổi sự giãn nở thế nào?\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Đến đây ta có thể hỏi ngược lại. Nếu thêm vật chất để đủ sức hút trong thiên hà, liệu thêm thật nhiều vật chất trên khắp vũ trụ có giải thích được sự giãn nở tăng tốc không?\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Với vật chất lạnh có áp suất không đáng kể, câu trả lời là không. Trong phương trình gia tốc của thuyết tương đối rộng, thành phần ấy có tác dụng làm chậm sự giãn nở. Tăng lượng của nó càng làm bài toán khó hơn.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "### Điều siêu tân tinh cho biết\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Với siêu tân tinh loại Ia, từ hình dạng đường cong ánh sáng và màu sắc có thể hiệu chỉnh độ sáng để ước tính khoảng cách. So khoảng cách ấy với độ dịch đỏ cho phép kiểm tra những lịch sử giãn nở khác nhau.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Các quan sát cuối thế kỷ XX cho thấy những siêu tân tinh xa mờ hơn dự kiến trong những mô hình chỉ có vật chất đang được so sánh. Kết hợp với các phép đo khác, bức tranh nổi lên là sự giãn nở gần đây đã chuyển sang tăng tốc.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "### Vì sao áp suất lại có mặt?\r\n"
+          ]
+        ],
+        [
+          204,
+          35,
+          [
+            "Trong thuyết tương đối rộng, cả mật độ năng lượng lẫn áp suất đều tham gia vào gia tốc giãn nở. Hằng số vũ trụ tương ứng với một thành phần có áp suất âm, độ lớn bằng mật độ năng lượng khi dùng cùng đơn vị. Tác dụng tổng hợp có thể làm sự giãn nở tăng tốc.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Khi độ dài mỗi cạnh một vùng cùng giãn gấp đôi, mật độ vật chất lạnh giảm còn một phần 8 vì thể tích tăng gấp 8. Mật độ năng lượng của hằng số vũ trụ lại không đổi. Ngay cả khi chúng ngang nhau ở một thời điểm, sau đó tỷ lệ đã khác.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "### Liệu năng lượng tối có thay đổi?\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Kết quả DESI công bố năm 2025 dùng dấu vết dao động âm trong phân bố vật chất như một thước chuẩn. Khi ghép dữ liệu ấy với nền vi sóng và các mẫu siêu tân tinh khác nhau, nhóm thấy mức độ ủng hộ một mô hình năng lượng tối biến thiên thay đổi theo mẫu được dùng.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Đó là lý do để kiểm tra kỹ cách đo khoảng cách và giả định về lịch sử giãn nở. Một dấu hiệu cho thấy năng lượng tối có thể thay đổi vẫn chưa phải bằng chứng nó chính là vật chất tối.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "## Một lý thuyết có thể làm cả 2 việc không?\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "Có thể đề xuất một thành phần duy nhất với tính chất khác nhau tùy thời kỳ hoặc thang khoảng cách. Phép thử khó là nó phải vừa tụ lại đủ sớm để tạo quầng thiên hà, vừa cho đúng tốc độ tăng trưởng của các quầng ấy trong một vũ trụ đang giãn nở tăng tốc.\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "Cho đến khi so được cả 2 mặt ấy, chữ tối chỉ nói rằng ta còn thiếu hiểu biết về bản chất của mỗi thành phần. Nó chưa phải dấu hiệu cho thấy 2 cái tên cùng chỉ một thứ.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "– [Cụm thiên hà Bullet và dấu vết vật chất tối](https://nhavan.vn/bai-viet/cum-dan-sup-do)\r\n"
+          ]
+        ],
+        [
+          260,
+          21,
+          [
+            "– [Vũ trụ đang ở kỷ nguyên thứ mấy?](https://nhavan.vn/bai-viet/ky-nguyen-vu-tru)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:15:28.113026+07:00"
+    },
+    "nghich-ly-lo-den.md": {
+      "before": "b1de31e9ebb6ea42d97246cd227c9e4cedd521b3b24d08e2567cf6838bf8f4e5",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: buc xa hawking, duong cong page.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Nghịch lý thông tin lỗ đen nằm ở đâu?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · nghịch lý thông tin lỗ đen = 0 – 10 · 20270101-061146.csv · Nghịch lý thông tin lỗ đen nằm ở đâu?",
+        "Bổ sung tags: buc xa hawking, duong cong page."
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2006.06872",
+        "https://arxiv.org/abs/1905.08255",
+        "https://arxiv.org/abs/2305.18521",
+        "https://arxiv.org/abs/2306.07628",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "9921c1ec3ba575c186c73980db9e546fe469f0503ef3eef41256ddfb3d6e21bb",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Nghịch lý thông tin lỗ đen nằm ở đâu?\r\n",
+            "description: Nếu lỗ đen bay hơi hết, thông tin về những gì từng rơi vào sẽ đi đâu? Từ bức xạ Hawking đến đường cong Page, tìm hiểu điều các phép tính mới giải thích được.\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - buc xa hawking\r\n",
+            "  - duong cong page\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Thả một cuốn sách vào lỗ đen rồi chờ đến khi lỗ đen bay hơi hết. Nếu thu được toàn bộ bức xạ phát ra, về nguyên tắc ta có phân biệt được cuốn sách ấy với một tập giấy trắng cùng khối lượng không?_\r\n"
+          ]
+        ],
+        [
+          23,
+          19,
+          [
+            "Khó đọc lại một cuốn sách là chuyện thường. Nghịch lý thông tin lỗ đen đặt ra khả năng mạnh hơn nhiều. Có thể nào 2 trạng thái ban đầu khác nhau lại dẫn đến cùng một trạng thái cuối, đến mức không một phép đo nào còn phân biệt được chúng?\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "## Vì sao đốt sách chưa tạo ra nghịch lý?\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Sau một đám cháy, lấy tro ghép lại thành trang sách là việc gần như vô vọng. Nhưng tro chỉ là một phần kết quả. Còn có khí nóng, ánh sáng đã chạy ra cửa sổ và những phân tử không khí vừa va vào nhau.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Trong cơ học lượng tử thông thường, nếu tính toàn bộ hệ kín, sự tiến triển theo thời gian bảo toàn khả năng phân biệt những trạng thái ban đầu. Điều đó không hứa cho ta một cách thực tế để thu lại từng photon. Nó chỉ loại trừ việc 2 trạng thái ban đầu phân biệt hoàn toàn lại bị biến thành cùng một trạng thái của toàn hệ.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "### Nếu chỉ được nhìn một phần\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "Có những cặp hệ lượng tử mà đo từng bên riêng lẻ đều cho kết quả ngẫu nhiên như nhau. Sự khác biệt chỉ hiện ra khi so kết quả 2 bên. Một cặp luôn cho cùng kết quả khi đo theo một trục, cặp kia luôn cho kết quả trái nhau.\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Nếu đánh mất một bên, ta cũng mất khả năng nhận ra khác biệt ấy bằng những phép đo ở bên còn lại. Nhưng chừng nào cả 2 bên vẫn có mặt trong cách mô tả toàn hệ, chưa có lý do kết luận thông tin đã biến mất khỏi tự nhiên.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "### Khi cuốn sách đi qua chân trời\r\n"
+          ]
+        ],
+        [
+          59,
+          37,
+          [
+            "Với lỗ đen đã ổn định, người ở xa có thể đo khối lượng, điện tích và mômen động lượng. Những đại lượng ấy không kể cho họ biết từng dòng chữ trong sách. Tuy thế, nếu phần bên trong vẫn tồn tại, ta còn có chỗ để đặt những gì người ngoài không đọc được.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Trong vật lý cổ điển, dưới những điều kiện năng lượng thích hợp, diện tích chân trời không giảm. Khi vật chất mang entropy rơi vào, diện tích có thể tăng. Jacob Bekenstein đã gợi ra mối liên hệ giữa diện tích ấy và entropy của lỗ đen.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Kết quả của Stephen Hawking về nhiệt độ lỗ đen giúp xác định hệ số trong mối liên hệ này. Đo diện tích bằng đơn vị diện tích Planck, entropy lỗ đen tính theo đơn vị hằng số Boltzmann bằng một phần tư con số đó.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Sự phụ thuộc vào diện tích thay vì thể tích là manh mối đặc biệt. Nhưng từ một công thức đếm số trạng thái tới khẳng định từng dòng chữ nằm ở đâu trên chân trời vẫn còn xa.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "## Bức xạ Hawking làm câu hỏi khó hơn ở đâu?\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Hawking khảo sát trường lượng tử trên một hình học không thời gian mô tả sự hình thành lỗ đen. Điều một người ở rất xa nhận ra là các hạt đi ra với phổ gần nhiệt, còn bị biến đổi bởi cách sóng truyền qua vùng không thời gian cong bên ngoài.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "### Lỗ đen có thể nhẹ đi\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Với lỗ đen không quay, không mang điện, nhiệt độ Hawking tỷ lệ nghịch với khối lượng. Lỗ đen càng lớn càng lạnh. Một lỗ đen khối lượng sao hiện nay lạnh hơn rất nhiều so với nền vi sóng vũ trụ.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Hãy đặt nó vào một môi trường lý tưởng rất lạnh, để năng lượng phát ra vượt năng lượng nhận vào. Khi ấy khối lượng giảm, nhiệt độ tăng và tốc độ mất năng lượng cũng tăng. Nếu cứ kéo dài phép tính, cuối cùng ta phải đối mặt với câu hỏi phần bên trong còn tồn tại hay không.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "### Một phổ nhiệt chưa đủ để kết luận\r\n"
+          ]
+        ],
+        [
+          117,
+          49,
+          [
+            "Ánh sáng từ một vật nóng có thể trông gần như bức xạ nhiệt, trong khi các tương quan tinh tế vẫn mang thông tin về vật ấy. Điều gây khó trong phép tính Hawking là quan hệ giữa các lượng tử đi ra và những bậc tự do nằm phía trong chân trời.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Nếu chỉ quan sát phía ngoài, ta phải bỏ qua phần trong khi tính trạng thái bức xạ. Kết quả có thể là một trạng thái hỗn hợp ngay cả khi toàn hệ ban đầu ở trạng thái thuần. Đến đây tình thế vẫn giống việc ta chỉ đo được một bên của cặp hạt.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Nhưng giả sử lỗ đen biến mất hoàn toàn, không còn tàn dư hay một phần hệ nào khác để giữ các tương quan. Nếu toàn bộ bức xạ vẫn ở trạng thái hỗn hợp như cách ngoại suy phép tính ban đầu, trạng thái thuần đã thành hỗn hợp. Đó là chỗ nảy sinh nghịch lý.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "### Giới hạn của phép tính bán cổ điển\r\n"
+          ]
+        ],
+        [
+          175,
+          1,
+          [
+            "Trong cách tính ấy, trường vật chất được mô tả bằng cơ học lượng tử còn hình học nền được xử lý theo cách cổ điển. Cuối quá trình bay hơi, khi kích thước lỗ đen rất nhỏ, khó có thể tin gần đúng đó vẫn đủ. Vấn đề là liệu ta có thể đợi đến tận lúc ấy mới sửa nó hay không.\r\n"
+          ]
+        ],
+        [
+          177,
+          1,
+          [
+            "Năm 2023, Michael Wondrak và cộng sự đề xuất một cơ chế tạo cặp hạt liên quan đến độ cong có thể không cần chân trời. Một bài bình luận cùng năm chỉ ra những hệ quả khó dung hòa với kết quả đã biết về tạo cặp. Dù một vật không có chân trời cũng có thể phát hạt theo một cơ chế nào đó, vẫn phải tính các tương quan mới trả lời được câu hỏi về thông tin.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "## Đường cong Page và những cách giữ thông tin\r\n"
+          ]
+        ],
+        [
+          181,
+          1,
+          [
+            "Don Page đề nghị theo dõi một đại lượng qua suốt quá trình, entropy rối của toàn bộ bức xạ đã bay ra. Hãy tưởng tượng giữ từng phần bức xạ trong một kho lý tưởng không để mất gì. Sau mỗi lần nhận thêm, ta tính lại entropy lượng tử của cả kho.\r\n"
+          ]
+        ],
+        [
+          183,
+          1,
+          [
+            "### Vì sao đường cong phải đi xuống?\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Lúc đầu kho trống. Sau một thời gian, bức xạ trong kho có thể rối mạnh với lỗ đen còn lại nên entropy tăng. Nhưng nếu toàn hệ ban đầu thuần, tiến triển bảo toàn thông tin và cuối cùng chỉ còn bức xạ, trạng thái của cả kho lúc cuối cũng phải thuần. Entropy ấy phải trở về 0.\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Với mô hình bay hơi điển hình mà Page xét, đường cong tăng rồi quay xuống. Phần bức xạ đến muộn phải có những tương quan với phần đến sớm. Thêm hạt vào kho lúc này có thể làm entropy của cả kho giảm.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "Đó không phải nhiệt độ bức xạ giảm, cũng không phải mọi máy đo riêng lẻ bỗng thấy tín hiệu khác hẳn phổ nhiệt. Đại lượng đang xét phụ thuộc vào trạng thái chung của tất cả các hạt đã thu.\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "### Nếu còn một tàn dư?\r\n"
+          ]
+        ],
+        [
+          193,
+          69,
+          [
+            "Có thể giả định sau cùng vẫn có một vật nhỏ giữ tương quan với bức xạ. Khi ấy kho chưa chứa toàn bộ hệ. Tuy nhiên, mô hình cần giải thích bằng cách nào một vật nhẹ như thế có đủ trạng thái để phân biệt những gì từng rơi vào một lỗ đen rất lớn.\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "### Những hòn đảo trong phép tính entropy\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "Trong một số mô hình hấp dẫn lượng tử, khi tính entropy bức xạ ở xa, người ta phải xét thêm khả năng một miền phía trong lỗ đen cùng được tính vào vùng liên quan đến bức xạ. Miền ấy thường được gọi là đảo.\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "Có nhiều cách chọn miền ứng viên. Phép tính cân nhắc cả một số hạng diện tích lẫn entropy của trường lượng tử. Ở thời kỳ đầu, cách tính không có đảo có thể cho kết quả được chọn. Về sau, một cách tính có đảo trở nên thích hợp và cho nhánh đi xuống của đường cong Page.\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "Không có mảnh không gian nào phải bay xuyên qua chân trời tới kho. Điều thay đổi là cách lý thuyết gán các bậc tự do cho những vùng được dùng trong phép tính. Đây là tiến bộ đáng kể so với việc chỉ yêu cầu lời giải cuối phải có hình dạng mong muốn.\r\n"
+          ]
+        ],
+        [
+          273,
+          1,
+          [
+            "## Phần nào của nghịch lý vẫn còn mở?\r\n"
+          ]
+        ],
+        [
+          275,
+          1,
+          [
+            "Tái hiện được đường cong Page trong những mô hình có thể tính là bằng chứng lý thuyết quan trọng cho khả năng bảo toàn thông tin. Nhưng một đường cong entropy không phải bản hướng dẫn tìm từng câu chữ trong bức xạ của một lỗ đen hình thành từ sao thật.\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "Trở về thí nghiệm với cuốn sách, ta có thể chia việc cần làm thành 2 câu hỏi. Trạng thái cuối còn đủ khác nhau để phân biệt sách với giấy trắng không? Nếu có, phép đo nào trên bức xạ sẽ làm lộ khác biệt ấy? Tiến bộ trong câu hỏi đầu không tự động cho lời giải chi tiết của câu sau.\r\n"
+          ]
+        ],
+        [
+          279,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          281,
+          1,
+          [
+            "– [Vì sao mũi tên thời gian chỉ một chiều?](https://nhavan.vn/bai-viet/mui-ten-thoi-gian)\r\n"
+          ]
+        ],
+        [
+          283,
+          29,
+          [
+            "– [Điều gì xảy ra khi sóng hấp dẫn gặp lỗ đen?](https://nhavan.vn/bai-viet/hap-dan-lo-den)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:15:28.113026+07:00"
+    },
+    "nguon-goc-sieu-tan-tinh.md": {
+      "before": "cab31e52e5a71fcde0c14f6aeb298a1e11813421dcce8b4c92d2ef2f0cbdc212",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: sao lun trang, kich no kep.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao sao lùn trắng có thể nổ 2 lần?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · siêu tân tinh loại ia = 10 – 100 · 20270101-061146.csv · Vì sao sao lùn trắng có thể nổ 2 lần?",
+        "  W L94: kiểm tra thuật ngữ có thông dụng: MUSE",
+        "  W L94: kiểm tra thuật ngữ có thông dụng: VLT",
+        "Bổ sung tags: sao lun trang, kich no kep."
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s41550-025-02589-5",
+        "https://www.eso.org/public/news/eso2511/",
+        "https://doi.org/10.1038/nature10692",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "2906039f22f2e8287a4f262665f1e203922d7da8fb2e6d2b858280929defa494",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao sao lùn trắng có thể nổ 2 lần?\r\n",
+            "description: Hai lớp canxi trong tàn dư siêu tân tinh loại Ia cho thấy điều gì về vụ nổ ở lớp heli và trong lõi sao lùn trắng chưa đạt giới hạn khối lượng Chandrasekhar?\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - sao lun trang\r\n",
+            "  - kich no kep\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Trong tàn dư của một siêu tân tinh ở Đám mây Magellan Lớn, các nhà thiên văn nhìn thấy canxi tập trung thành 2 lớp. Vì sao 2 lớp vỏ còn lại sau hàng trăm năm có thể kể chuyện 2 lần phát nổ chỉ cách nhau một quãng rất ngắn?_\r\n"
+          ]
+        ],
+        [
+          20,
+          17,
+          [
+            "Trong kịch bản kích nổ kép, lớp heli trên mặt sao lùn trắng nổ trước. Sóng xung kích đi vào trong có thể khơi mào vụ nổ thứ hai trong lõi carbon và oxy. Ngôi sao bị phá hủy trong cùng một biến cố mà không cần lớn tới giới hạn Chandrasekhar.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "## Điều gì giữ một sao lùn trắng khỏi sụp đổ?\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Khi một ngôi sao có khối lượng ban đầu gần Mặt Trời đi đến cuối đời, nó có thể thải phần lớn lớp khí bao ngoài. Để lại ở giữa là một lõi nóng, đặc, phần lớn gồm carbon và oxy. Một vật có khối lượng đáng kể so với Mặt Trời giờ chỉ còn kích thước cỡ Trái Đất.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Nếu chỉ dựa vào nhiệt để chống sức nén, lõi sao nguội dần sẽ gặp rắc rối. Nhưng trong một sao lùn trắng có một nguồn áp suất vẫn tồn tại ngay cả khi nhiệt độ giảm rất thấp.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "### Chỗ đứng của các electron\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Hai electron không thể cùng chiếm một trạng thái lượng tử đầy đủ. Khi rất nhiều electron bị dồn vào một thể tích nhỏ, chúng phải lần lượt chiếm cả những trạng thái có động lượng lớn. Phân bố động lượng ấy tạo nên áp suất suy biến.\r\n"
+          ]
+        ],
+        [
+          50,
+          35,
+          [
+            "Càng thêm khối lượng, lực hấp dẫn càng nén vật chất mạnh. Trong một khoảng khối lượng rộng, sao lùn trắng nặng hơn lại có bán kính nhỏ hơn. Điều ấy trái với hình ảnh quen thuộc khi ta đổ thêm vật liệu lên một quả cầu đá.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "### Một người bạn đồng hành có thể thay đổi đoạn cuối\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Sirius B là một sao lùn trắng có sao đồng hành sáng hơn nhiều là Sirius A. Nhìn thấy 2 sao đi cùng nhau chưa đủ để tiên đoán một siêu tân tinh. Muốn trao đổi vật chất hiệu quả, quỹ đạo và kích thước mỗi sao phải thích hợp.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Trong một hệ gần hơn, khi sao đồng hành nở đủ lớn, khí có thể đi về phía sao lùn trắng. Vật chất mới đến thường chưa hòa ngay vào lõi mà phủ lên bề mặt. Từ đây cần hỏi nó gồm hydro hay heli, tích lại nhanh thế nào và nóng tới đâu.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Nếu cả 2 thành viên đều là sao lùn trắng, chúng có thể tiến lại gần vì mất năng lượng qua sóng hấp dẫn. Một sao có thể bị xé dần, truyền vật chất sang sao kia. Có trường hợp cả hệ đi tới hợp nhất.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Câu hỏi sao đồng hành thuộc loại nào và câu hỏi phần nào của sao lùn trắng bốc cháy trước có liên quan, nhưng không phải một. Cùng một kiểu sao đồng hành có thể dẫn tới những kết cục khác nhau.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "## Giới hạn Chandrasekhar có phải ngòi nổ?\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Khi mật độ tăng rất cao, vận tốc của nhiều electron đã gần tốc độ ánh sáng. Cách áp suất suy biến tăng theo mật độ thay đổi. Đầu thập niên 1930, Subrahmanyan Chandrasekhar nghiên cứu hệ quả của việc đưa thuyết tương đối vào bài toán này.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Với một sao lùn trắng lạnh, không quay và có thành phần thích hợp, khối lượng tối đa mà áp suất suy biến electron có thể nâng đỡ vào khoảng 1,4 lần khối lượng Mặt Trời. Giá trị chi tiết còn phụ thuộc thành phần và các hiệu chỉnh vật lý.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "### Giới hạn cân bằng khác điều kiện cháy\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Giới hạn ấy trả lời một câu hỏi về cân bằng của cả ngôi sao. Để biết phản ứng nhiệt hạch có bùng lên không, ta lại cần nhiệt độ, mật độ và thành phần ở nơi phản ứng bắt đầu.\r\n"
+          ]
+        ],
+        [
+          108,
+          65,
+          [
+            "Trong một chất khí thông thường, nhiệt độ tăng có thể làm khí nở, nguội bớt và hãm phản ứng. Ở vùng mà áp suất suy biến chi phối, áp suất ít nhạy hơn với nhiệt độ. Phản ứng có thể tăng tốc trước khi vật chất kịp nở đủ để làm nguội.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "### Khi carbon cháy gần tâm\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Một sao lùn trắng carbon và oxy tăng khối lượng dần có thể bị nén nóng tới lúc carbon bắt đầu cháy gần tâm. Trong những điều kiện thích hợp, phản ứng lan rộng và giải phóng đủ năng lượng để phá tung ngôi sao.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Kịch bản gần giới hạn Chandrasekhar từng rất hấp dẫn vì nó gợi ra một thang khối lượng chung cho nhiều vụ nổ. Nhưng siêu tân tinh loại Ia không có độ sáng cực đại giống hệt nhau. Chúng khác nhau cả về tốc độ mờ đi và những vạch xuất hiện trong phổ.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Một phần quan trọng của ánh sáng sau vụ nổ đến từ sự phân rã của nickel 56 qua cobalt 56 tới sắt 56. Lượng nickel được tạo ra phụ thuộc vào lượng vật chất cháy ở mật độ thích hợp. Hai sao có khối lượng gần nhau vẫn có thể cho lượng nickel khác nhau.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "### Tìm người bạn còn sống\r\n"
+          ]
+        ],
+        [
+          186,
+          43,
+          [
+            "Nếu một sao bình thường đã cho vật chất và sống sót qua vụ nổ, người ta có thể tìm nó gần tâm tàn dư. Nếu không thấy, có thể loại trừ một số loại sao đồng hành đủ sáng trong vùng đã khảo sát. Điều đó chưa tự cho biết ngọn lửa đã bắt đầu ở đâu.\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "Muốn tìm vị trí bắt lửa, ta cần một loại dấu vết khác. Vật chất cháy gần mặt sao và vật chất cháy sâu trong lõi gặp những điều kiện khác nhau. Nếu các sản phẩm còn để lại những lớp riêng, hình dạng của chúng có thể giúp phân biệt các kịch bản.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "## Dấu vết của 2 lần kích nổ trong một tàn dư\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "Hãy cho một lớp heli tích lại trên sao lùn trắng carbon và oxy. Áp suất ở đáy lớp tăng dần. Nếu điều kiện đủ để hình thành một mặt kích nổ tự duy trì, phản ứng cháy heli lan nhanh quanh sao, đồng thời đẩy sóng xung kích vào lõi.\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "### Lần thứ hai bắt đầu từ đâu?\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Những phần sóng đi theo các hướng khác nhau có thể hội tụ trong lòng sao. Ở nơi bị nén đủ mạnh và nóng trên một vùng đủ lớn, carbon có thể bắt cháy dữ dội. Lần kích nổ thứ hai này mới giải phóng phần lớn năng lượng phá hủy sao.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Không phải cứ thấy một lớp khí trên sao lùn trắng bùng sáng là sẽ có vụ nổ thứ hai. Một tân tinh thông thường có thể hất đi một phần lớp vật chất mới tích tụ mà lõi sao vẫn còn. Kịch bản kép đòi hỏi cú nén từ lớp ngoài đủ sức khơi mào phản ứng trong lõi.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "### Hai lớp canxi trong Đám mây Magellan Lớn\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Một số mô hình dự báo lớp heli cháy tạo ra vật chất giàu canxi ở phía ngoài. Khi lõi nổ, phản ứng trong những vùng có mật độ thích hợp lại tạo thêm canxi ở phía trong. Giữa chúng có thể còn một vùng thành phần khác.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Trong nghiên cứu công bố năm 2025 trên _Nature Astronomy,_ nhóm tác giả dùng thiết bị MUSE trên kính VLT của Đài thiên văn Nam Âu để khảo sát tàn dư của một siêu tân tinh loại Ia trong Đám mây Magellan Lớn.\r\n"
+          ]
+        ],
+        [
+          250,
+          47,
+          [
+            "Máy ghi phổ ở nhiều vị trí trên ảnh. Thay vì nhìn một vành sáng rồi đoán nó làm bằng gì, người nghiên cứu có thể lập bản đồ theo những vạch phát xạ đặc trưng của các ion. Bản đồ canxi cho thấy 2 lớp tách biệt như dự đoán của kịch bản kích nổ kép.\r\n"
+          ]
+        ],
+        [
+          300,
+          1,
+          [
+            "Đó là bằng chứng về trình tự cháy trong một tàn dư, không phải đoạn phim quay trực tiếp 2 mặt sóng. Khi đối chiếu với mô hình, còn phải tính đến việc những vùng khác nhau được sóng xung kích nung nóng và phát sáng khác nhau sau vụ nổ.\r\n"
+          ]
+        ],
+        [
+          302,
+          1,
+          [
+            "### Điều còn lại của giới hạn Chandrasekhar\r\n"
+          ]
+        ],
+        [
+          304,
+          1,
+          [
+            "Khả năng một sao nhẹ hơn giới hạn vẫn nổ không làm phép tính của Chandrasekhar sai. Nó cho thấy ngôi sao có thể bị phản ứng nhiệt hạch phá hủy khi về mặt cơ học nó vẫn còn khả năng tự nâng đỡ.\r\n"
+          ]
+        ],
+        [
+          306,
+          1,
+          [
+            "Muốn biết bao nhiêu siêu tân tinh loại Ia đi theo con đường ấy, cần tìm dấu vết tương tự ở những tàn dư khác rồi so với phổ và độ sáng của các vụ nổ vừa xảy ra. Hai lớp canxi cho ta một đặc điểm cụ thể để đi tìm.\r\n"
+          ]
+        ],
+        [
+          308,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          310,
+          1,
+          [
+            "– [Vàng đến từ những vụ va chạm sao neutron?](https://nhavan.vn/bai-viet/mon-qua-neutron)\r\n"
+          ]
+        ],
+        [
+          312,
+          5,
+          [
+            "– [Điều gì xảy ra sau khi Betelgeuse nổ siêu tân tinh?](https://nhavan.vn/bai-viet/vu-no-sieu-tan-tinh)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:15:28.113026+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G25 – Biên tập bài 41 đến 44 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T06:15:28.113026+07:00"
+}

@@ -1,0 +1,1114 @@
+{
+  "session_id": "20270101-054259",
+  "started": "2027-01-01T05:42:59.084129+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "hanh-tinh-hinh-tron.md": {
+      "before": "dc3573ef7aea5ef2fc9abff25c9eed349aad7be1a104650dbf371d9c47d66573",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: hinh dang hanh tinh, can bang thuy tinh.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao hành tinh gần hình cầu mà vẫn dẹt?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · vì sao hành tinh hình cầu = 0 – 10 · 20270101-054332.csv · Vì sao hành tinh gần hình cầu mà vẫn dẹt?",
+        "  W L57: có thể Title Case; kiểm tra tên riêng",
+        "Bổ sung tags: hinh dang hanh tinh, can bang thuy tinh."
+      ],
+      "sources": [
+        "https://science.nasa.gov/solar-system/planets/what-is-a-planet/",
+        "https://science.nasa.gov/saturn/facts/",
+        "https://science.nasa.gov/dwarf-planets/haumea/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "17ae65d20c50791e3804333a6118a44b560d1c07528b0b96ea448e6cde099550",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao hành tinh gần hình cầu mà vẫn dẹt?\r\n",
+            "description: Từ một tiểu hành tinh lởm chởm đến vành xích đạo phình ra của Sao Thổ, xem lực hấp dẫn, độ bền vật liệu và tốc độ quay cùng định hình thiên thể ra sao.\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - hinh dang hanh tinh\r\n",
+            "  - can bang thuy tinh\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Nhìn hình Sao Thổ rồi tạm che những vành đai đi, ta vẫn có thể nhận ra phần xích đạo phình ra và 2 cực hơi dẹt. Nếu hấp dẫn kéo vật chất về tâm, vì sao nó không san bằng luôn chỗ phình ấy?_\r\n"
+          ]
+        ],
+        [
+          21,
+          21,
+          [
+            "Hấp dẫn khiến một thiên thể đủ lớn có xu hướng tiến gần hình cầu. Hình dạng mà nó giữ được còn tùy độ bền của vật liệu, thời gian vật liệu có thể biến dạng và tốc độ thiên thể tự quay.\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "## Từ hòn đá góc cạnh đến một thế giới gần tròn\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Một viên đá có góc nhọn nằm trên bàn cũng có lực hấp dẫn riêng. Mỗi phần của viên đá đều hút các phần còn lại. Nhưng sức hút ấy quá yếu so với khả năng giữ hình dạng của khối đá. Đặt viên đá vào khoảng không rồi chờ, ta không có lý do gì để mong nó tự vo tròn.\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "### Chuyện gì xảy ra dưới chân một ngọn núi?\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Càng chất thêm vật liệu lên cao, phần đá ở chân núi càng phải chịu tải lớn. Khi ứng suất đủ lớn, đá có thể nứt, trượt hoặc biến dạng chậm. Một vật liệu cứng trong thời gian một đời người vẫn có thể thay đổi hình dạng đáng kể trong hàng triệu năm.\r\n"
+          ]
+        ],
+        [
+          53,
+          31,
+          [
+            "Trên một thiên thể có mật độ gần như đồng đều, tăng gấp đôi bán kính khiến thể tích và khối lượng tăng gấp 8 lần. Khoảng cách từ mặt ngoài tới tâm cũng tăng gấp đôi. Kết hợp 2 thay đổi ấy, gia tốc hấp dẫn ở mặt ngoài tăng khoảng gấp đôi.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Nếu cùng lúc chiều cao phần nhô lên cũng tăng gấp đôi, tải trọng trên mỗi đơn vị diện tích ở chân nó sẽ xấp xỉ gấp 4. Hình dạng lởm chởm dễ giữ được ở một vật nhỏ trở nên khó duy trì hơn nhiều ở một vật lớn.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "### Cân bằng thủy tĩnh nghĩa là gì?\r\n"
+          ]
+        ],
+        [
+          91,
+          19,
+          [
+            "Hãy xét một thiên thể không quay, đứng riêng và có vật chất dễ dịch chuyển. Ở mỗi độ sâu, chênh lệch áp suất cân bằng sức hút kéo vật chất vào trong. Trên bề mặt tự do, nếu còn một thành phần lực dọc mặt đủ làm vật liệu dịch chuyển, hình dạng ấy chưa ổn định.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "Trong điều kiện đối xứng này, hình cầu là kết quả tự nhiên. Một hành tinh có lớp vỏ rắn vẫn có thể giữ núi và vực. Điều quan trọng là độ cao của chúng nhỏ đến đâu so với bán kính toàn hành tinh.\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "## Vì sao xích đạo phình ra?\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Trên một quả cầu đang tự quay, điểm ở xích đạo vạch một đường tròn lớn trong mỗi vòng quay. Điểm gần cực vạch đường nhỏ hơn. Đúng ở cực, khoảng cách tới trục quay bằng 0.\r\n"
+          ]
+        ],
+        [
+          119,
+          27,
+          [
+            "Trong hệ quy chiếu quay cùng hành tinh, tác dụng ly tâm lớn nhất ở xích đạo và giảm dần về 2 cực. Với vật chất có thể phân bố lại, mặt cân bằng phình ra ở vùng cách xa trục quay.\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "### Từ Trái Đất đến Sao Thổ\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Bán kính xích đạo của Trái Đất lớn hơn bán kính cực khoảng 21 kilômét. Con số ấy đáng kể khi làm bản đồ chính xác, nhưng đặt bên cạnh bán kính hơn 6.300 kilômét, ta hiểu vì sao ảnh chụp từ xa vẫn gần như tròn.\r\n"
+          ]
+        ],
+        [
+          153,
+          15,
+          [
+            "Ở Sao Thổ, một ngày chỉ dài hơn 10 giờ. Hành tinh khổng lồ này quay nhanh và không có bề mặt đá cứng như nơi ta đứng trên Trái Đất. Sự chênh lệch giữa đường kính ngang xích đạo và đường kính qua 2 cực đủ lớn để nhận ra trên ảnh.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "### Vì sao Mặt Trời lại gần hình cầu đến thế?\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Mặt Trời cũng có chuyển động quay và vật chất ở đó có thể dịch chuyển. Nhưng muốn so độ dẹt, phải so tác dụng của chuyển động quay với hấp dẫn của chính thiên thể. Chỉ biết vật liệu là khí, plasma hay đá chưa đủ.\r\n"
+          ]
+        ],
+        [
+          175,
+          15,
+          [
+            "Bản thân Mặt Trời cũng không quay như một quả bóng đặc. Các vùng gần xích đạo và gần cực có chu kỳ tự quay khác nhau.\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "Ngoài chuyển động quay còn có lực thủy triều. Phía gần một thiên thể đồng hành bị hút mạnh hơn phía xa. Một vệ tinh ở rất gần hành tinh có thể bị kéo dài theo phương nối tâm 2 vật. Khi ấy, ngay cả 2 đường kính cùng nằm trong mặt phẳng xích đạo cũng có thể khác nhau.\r\n"
+          ]
+        ],
+        [
+          195,
+          1,
+          [
+            "## Thiên thể lớn đến đâu thì tròn?\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "Sẽ tiện biết bao nếu chỉ cần đo đường kính một tiểu hành tinh là biết ngay nó có tròn hay không. Nhưng cùng kích thước, một khối băng từng đủ ấm để biến dạng và một khối đá lạnh có thể giữ lại những dấu vết va chạm rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "### Vùng chuyển tiếp\r\n"
+          ]
+        ],
+        [
+          201,
+          21,
+          [
+            "Với các vật nhỏ, hố va chạm lớn có thể khuyết hẳn một phần đường viền nhìn từ xa. Ở nhóm trung gian, phần lớn bề mặt đã cong đều nhưng một vùng trũng lớn vẫn chưa kịp san bằng. Muốn hiểu hình dạng hôm nay phải biết cả lần va chạm xảy ra khi nào.\r\n"
+          ]
+        ],
+        [
+          225,
+          19,
+          [
+            "Một vật từng nóng và dễ biến dạng có thể giữ lại hình dạng của thời nó quay nhanh hơn, sau khi đã nguội và trở nên cứng. Đo tốc độ quay hiện tại rồi tính hình cân bằng đôi khi cho ta một kết quả không khớp. Độ lệch khi ấy lại là manh mối về lịch sử nhiệt.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "### Haumea và cách hiểu chữ tròn\r\n"
+          ]
+        ],
+        [
+          249,
+          15,
+          [
+            "Hành tinh lùn Haumea tự quay một vòng trong khoảng 4 giờ và có hình kéo dài rõ rệt. Nhìn từ các hướng khác nhau, diện tích bề mặt quay về phía ta thay đổi, góp phần làm độ sáng quan sát được biến thiên theo chu kỳ.\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "Theo cách phân loại của Liên đoàn Thiên văn Quốc tế dành cho Hệ Mặt Trời, khả năng tự hấp dẫn thắng độ bền vật liệu để đạt hình dạng cân bằng gần tròn là một tiêu chí. Phân biệt hành tinh với hành tinh lùn còn liên quan đến vai trò chi phối vùng lân cận quỹ đạo. Chỉ nhìn đường viền không quyết định được tên gọi.\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "## Có thể đọc gì từ đường viền một hành tinh?\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "Đường viền gần tròn cho biết hấp dẫn đã làm được rất nhiều việc. Phần lệch khỏi hình cầu mới giúp ta hỏi tiếp hành tinh quay nhanh đến đâu, bên trong dễ biến dạng thế nào và có thiên thể nào gần đó đang kéo nó khác đi không.\r\n"
+          ]
+        ],
+        [
+          273,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          275,
+          1,
+          [
+            "– [Vì sao 2 mặt của Mặt Trăng khác nhau?](https://nhavan.vn/bai-viet/be-mat-mat-trang)\r\n"
+          ]
+        ],
+        [
+          277,
+          13,
+          [
+            "– [Vì sao ta không cảm thấy vũ trụ giãn nở?](https://nhavan.vn/bai-viet/cam-nhan-gian-no)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:46:54.977589+07:00"
+    },
+    "hanh-tinh-mo-coi.md": {
+      "before": "32c8d8e54dddd213269ae75b19e07fb8a7d0e18569c9744cad3761b5ca2203b9",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: hanh tinh luu lac, vi thau kinh hap dan.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Hành tinh mồ côi được tìm thấy bằng cách nào?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · hành tinh mồ côi = 0 – 10 · 20270101-054332.csv · Hành tinh mồ côi được tìm thấy bằng cách nào?",
+        "  W L79: kiểm tra thuật ngữ có thông dụng: OGLE",
+        "  W L89: kiểm tra thuật ngữ có thông dụng: MOA",
+        "Bổ sung tags: hanh tinh luu lac, vi thau kinh hap dan."
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2009.12377",
+        "https://arxiv.org/abs/2303.08279",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "96c168f8dcb2bdf785d7083d72b159c5cfa29fd6b67c0ca06daf523e620b828c",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Hành tinh mồ côi được tìm thấy bằng cách nào?\r\n",
+            "description: Không còn ngôi sao mẹ để chiếu sáng, hành tinh lưu lạc vẫn có thể để lộ mình qua ánh sáng một ngôi sao xa. Vì sao một tín hiệu ngắn lại đáng chú ý đến thế?\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - hanh tinh luu lac\r\n",
+            "  - vi thau kinh hap dan\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Năm 2016, ánh sáng của một ngôi sao ở phía trung tâm Ngân Hà bỗng mạnh lên rồi dịu xuống. Vật gây ra biến đổi ấy có thể là một hành tinh nhỏ đến mức chính nó không hiện thành một chấm sáng riêng trong ảnh._\r\n"
+          ]
+        ],
+        [
+          21,
+          19,
+          [
+            "Hành tinh mồ côi là cách gọi những thiên thể có khối lượng cỡ hành tinh nhưng không quay quanh một ngôi sao chủ. Tên gọi gợi một cuộc chia lìa. Khó khăn là khi bắt gặp một vật đang đi một mình, ta chưa biết nó từng thuộc về hệ sao nào, thậm chí có từng thuộc về một hệ như thế hay không.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "## Một hành tinh mất ngôi sao mẹ bằng cách nào?\r\n"
+          ]
+        ],
+        [
+          45,
+          15,
+          [
+            "Trong bức tranh quen thuộc về sự ra đời của một hệ hành tinh, vật chất còn lại quanh một ngôi sao trẻ tạo thành đĩa. Các hạt rắn kết tụ, những vật lớn dần hút thêm vật liệu. Nhưng từ một đĩa có nhiều hành tinh non đến một hệ ổn định lâu dài còn có thể xảy ra nhiều cuộc gặp gần.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "### Cái giá của một lần đổi quỹ đạo\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "Một hành tinh nhỏ đi sát một hành tinh lớn đang chuyển động có thể bị bẻ hướng rất mạnh. Trong hệ quy chiếu gắn với ngôi sao, nó có thể nhận thêm năng lượng quỹ đạo. Hành tinh kia mất đi phần năng lượng tương ứng và có thể chuyển sang quỹ đạo gần sao hơn.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Nếu năng lượng thu được đủ lớn, vật nhỏ không còn bị giữ trên đường đi khép kín quanh ngôi sao. Nó tiếp tục đi xa, dù tốc độ giảm khi phải thoát khỏi sức hút của hệ.\r\n"
+          ]
+        ],
+        [
+          69,
+          27,
+          [
+            "Không phải cuộc gặp nào cũng kết thúc như vậy. Có vật bị đẩy ra một quỹ đạo dài nhưng vẫn quay lại sau rất nhiều năm. Có vật rơi vào sao hoặc va chạm với hành tinh khác. Những hệ ta quan sát khi chúng đã ổn định có thể đã mất một số thành viên từ lâu.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "### Một ngôi sao đi ngang\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Trong một cụm sao trẻ, khoảng cách giữa các sao có thể nhỏ hơn nhiều so với vùng quanh Mặt Trời ngày nay. Một ngôi sao đi gần có thể làm xáo trộn những quỹ đạo ngoài cùng, nơi các hành tinh bị giữ lỏng lẻo hơn.\r\n"
+          ]
+        ],
+        [
+          103,
+          21,
+          [
+            "Một vật thoát khỏi sao mẹ không vì thế mà thoát khỏi Ngân Hà. Nó vẫn chuyển động trong trường hấp dẫn chung của thiên hà, chỉ không còn những lần trở về đều đặn quanh một nguồn sáng gần.\r\n"
+          ]
+        ],
+        [
+          127,
+          1,
+          [
+            "### Có vật nào chưa từng có sao mẹ không?\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Các đám mây khí và bụi có thể phân mảnh khi co lại dưới tác dụng hấp dẫn. Một số mảnh nhỏ có thể tạo thành những vật thể rất nhẹ, không đủ khối lượng để duy trì phản ứng tổng hợp hydro như một ngôi sao.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "Ở đầu nhẹ của nhóm này, khối lượng có thể chồng lấn với khối lượng hành tinh khí khổng lồ. Có nên gọi một vật sinh ra như sao nhưng nhẹ như hành tinh là hành tinh không? Câu trả lời tùy người phân loại ưu tiên khối lượng hay con đường hình thành.\r\n"
+          ]
+        ],
+        [
+          133,
+          35,
+          [
+            "Điểm khó của quan sát là ta hiếm khi nhìn được toàn bộ tiểu sử ấy. Bởi vậy, cụm từ thiên thể trôi tự do có khối lượng cỡ hành tinh thường thận trọng hơn khẳng định nó đã bị tống khỏi một hệ.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "### Tìm qua nhiệt còn lại\r\n"
+          ]
+        ],
+        [
+          173,
+          19,
+          [
+            "Một thiên thể trẻ và đủ nặng có thể còn nóng do quá trình hình thành và co lại. Dù không có ánh sáng sao mẹ để phản chiếu, nó vẫn phát bức xạ hồng ngoại. Trong một cụm sao trẻ có tuổi ước tính được, người ta có thể so độ sáng với mô hình nguội dần để suy ra khối lượng.\r\n"
+          ]
+        ],
+        [
+          195,
+          1,
+          [
+            "Nhưng một vật nặng đã nguội lâu và một vật nhẹ còn trẻ có thể sáng gần như nhau. Đối với các hành tinh đá nhỏ và lạnh, khó khăn lớn hơn nhiều. Ta cần một cách phát hiện không phụ thuộc vào việc hành tinh tự phát sáng mạnh đến mức nào.\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "## Tìm một thế giới tối nhờ ánh sáng phía sau nó\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "Theo thuyết tương đối rộng, khối lượng làm lệch đường đi của ánh sáng. Khi một thiên thể đi gần đúng đường ngắm tới một ngôi sao xa, các ảnh của sao có thể sát nhau đến mức kính không tách riêng được. Thứ đo được lại là tổng độ sáng tăng lên rồi giảm xuống khi sự thẳng hàng qua đi.\r\n"
+          ]
+        ],
+        [
+          201,
+          23,
+          [
+            "Kỹ thuật này gọi là vi thấu kính hấp dẫn. Sao sáng lên trong dữ liệu là sao nền ở xa, không phải sao mẹ của vật đi ngang.\r\n"
+          ]
+        ],
+        [
+          227,
+          1,
+          [
+            "### Một dấu hiệu chỉ ngắn bằng giờ nghỉ trưa\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Sự kiện năm 2016 được nhóm khảo sát OGLE công bố năm 2020 có thời gian Einstein khoảng 41,5 phút. Đây là thời gian chuyển động tương đối quét qua một bán kính góc đặc trưng của thấu kính, không phải thời lượng cố định mà người quan sát thấy sao sáng hơn bình thường.\r\n"
+          ]
+        ],
+        [
+          231,
+          15,
+          [
+            "Khi xét được cả kích thước biểu kiến hữu hạn của sao nền, nhóm nghiên cứu còn ước tính được bán kính góc ấy. Giá trị rất nhỏ khiến một thiên thể có khối lượng cỡ hành tinh đất đá trở thành lời giải thích đáng chú ý.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "### Vì sao vẫn gọi là ứng viên?\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Thời gian tín hiệu phụ thuộc cả khối lượng, khoảng cách và vận tốc tương đối. Một sự kiện ngắn chưa đủ để cân chính xác vật gây ra nó. Nếu không thấy dấu hiệu sao chủ, vẫn có thể có một ngôi sao ở xa hành tinh đến mức không để lại dấu rõ trong đoạn quan sát.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Khảo sát MOA trong 9 năm cũng tìm thấy những ứng viên khối lượng thấp. Muốn suy ra quần thể từ các lần bắt gặp như thế, phải biết có bao nhiêu tín hiệu ngắn đã rơi vào giữa 2 lần chụp, vào lúc trời sáng hoặc lúc mây che.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "### Một thế giới không có bình minh\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Thiếu một ngôi sao gần, bề mặt hành tinh có thể rất lạnh. Nhiệt từ bên trong và một lớp cách nhiệt đủ tốt có thể làm điều kiện ở sâu bên dưới khác bề mặt. Nhưng đường cong ánh sáng của một sự kiện vi thấu kính chưa nói cho ta biết ở đó có nước, một đại dương hay sinh vật.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "## Có bao nhiêu hành tinh đang lưu lạc?\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "Nếu 2 chương trình quan sát nhìn cùng một vùng trời mà một chương trình chụp cách nhau vài phút, chương trình kia cách nhau vài giờ, chúng sẽ có cơ hội rất khác nhau để bắt gặp sự kiện dài 41,5 phút. Bởi vậy, trước mỗi ước tính về số hành tinh lưu lạc trong Ngân Hà, cần hỏi kính thiên văn có thể nhìn thấy bao nhiêu trong số những vật đang được đếm.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "– [Sự sống ngoài Trái Đất có thể giống ta không?](https://nhavan.vn/bai-viet/cuoc-song-vu-tru)\r\n"
+          ]
+        ],
+        [
+          267,
+          31,
+          [
+            "– [Cụm thiên hà Bullet và dấu vết vật chất tối](https://nhavan.vn/bai-viet/cum-dan-sup-do)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:46:54.977589+07:00"
+    },
+    "hanh-tinh-su-song.md": {
+      "before": "55decdde34f475a2ba4ae4321f1ac88bd206aeecd0c4fbf69296f0b2b9825f3f",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: ngoai hanh tinh, vung co the o duoc.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. 24 ứng viên cho sự sống ngoài Trái Đất",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · hành tinh phù hợp sự sống = 0 – 10 · 20270101-054332.csv · 24 ứng viên cho sự sống ngoài Trái Đất",
+        "Bổ sung tags: ngoai hanh tinh, vung co the o duoc."
+      ],
+      "sources": [
+        "https://news.wsu.edu/press-release/2020/10/05/planets-may-better-life-earth/",
+        "https://science.nasa.gov/exoplanets/search-for-life/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f32592afaada33bfda7b56b4fa90b0047d29e1b803dd48d341cbac16a91f1e04",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: 24 ứng viên cho sự sống ngoài Trái Đất\r\n",
+            "description: Nghiên cứu về 24 ứng viên có điều kiện thuận lợi cho sự sống đã đo được gì? Vì sao tuổi sao, kích thước hành tinh và nước vẫn chưa đủ để xác nhận có sinh vật?\r\n"
+          ]
+        ],
+        [
+          12,
+          0,
+          [
+            "  - ngoai hanh tinh\r\n",
+            "  - vung co the o duoc\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Năm 2020, một nhóm nghiên cứu chọn ra 24 ứng viên để tìm hiểu khả năng có những thế giới còn thuận lợi cho sự sống hơn Trái Đất. Không ứng viên nào đáp ứng đầy đủ các tiêu chí họ đề ra._\r\n"
+          ]
+        ],
+        [
+          18,
+          13,
+          [
+            "Con số 24 thường đi kèm một lời hứa lớn hơn điều dữ liệu cho phép. Đây là danh sách gợi ý nên quan sát nơi nào kỹ hơn. Chưa có bằng chứng rằng trên những thế giới ấy sinh vật đang phát triển tốt hơn ở đây.\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "## Từ hàng nghìn tín hiệu đến 24 ứng viên\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "Dirk Schulze-Makuch, René Heller và Edward Guinan đặt một câu hỏi khác với việc tìm bản sao Trái Đất. Giả sử mục tiêu là môi trường có thể duy trì một sinh quyển phong phú trong thời gian dài, những đặc điểm nào ở Trái Đất đáng giữ lại và đặc điểm nào có thể khác đi?\r\n"
+          ]
+        ],
+        [
+          38,
+          19,
+          [
+            "Theo thông tin Đại học Bang Washington công bố năm 2020, nhóm đối chiếu khoảng 4.500 đối tượng trong tập dữ liệu ngoại hành tinh khi đó. Trong 24 ứng viên được chú ý, có một ứng viên đáp ứng 4 đặc điểm quan trọng. Không nên đọc con số này như một bảng xếp hạng cập nhật liên tục.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "### Khi một ngôi sao mờ đi\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Với kính Kepler, một trong những đầu mối là độ sáng sao giảm lặp lại khi một vật đi qua trước đĩa sao. Độ sâu của lần giảm sáng cho biết tỷ lệ diện tích bị che trong một mô hình đơn giản. Muốn suy ra bán kính hành tinh, ta cần biết bán kính ngôi sao.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Khoảng cách thời gian giữa các lần đi qua cho biết chu kỳ quỹ đạo. Kết hợp với khối lượng sao, có thể ước tính kích thước quỹ đạo. Biết thêm độ sáng sao, ta tính được hành tinh nhận bao nhiêu năng lượng từ nó.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "### Một khoảng cách dài từ số đo đến khí hậu\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Hãy thử hình dung chỉ có đường kính Trái Đất, độ dài năm và độ sáng Mặt Trời. Từ 3 số đó, khó ai vẽ được đường bờ biển, đoán chính xác lượng mây hay biết bao nhiêu phần đất liền đang bị băng phủ. Với một hành tinh xa, phần thiếu ấy cũng lớn như vậy.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Một tín hiệu quá cảnh còn cần được kiểm tra để loại trừ những hệ sao có thể làm độ sáng thay đổi tương tự. Vì thế, khi trở lại một danh sách cũ, việc đầu tiên là tra tình trạng xác nhận hiện thời của từng đối tượng.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "## Thế nào là thuận lợi hơn Trái Đất?\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Sự sống đã tồn tại rất lâu trên Trái Đất, nhưng không phải mọi nơi trên bề mặt đều thuận lợi như nhau. Một vùng có nước lỏng ổn định và nguồn dinh dưỡng dồi dào có thể nuôi nhiều sinh khối hơn một sa mạc lạnh. Nhóm nghiên cứu thử đưa những khác biệt như vậy vào cách chọn mục tiêu ngoài Hệ Mặt Trời.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "### Một ngôi sao sống lâu\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Mặt Trời đã trải qua khoảng 4,6 tỷ năm. Nếu một hành tinh cần rất nhiều thời gian để phát triển sinh vật phức tạp, sao chủ còn duy trì điều kiện tương đối ổn định bao lâu trở thành câu hỏi quan trọng.\r\n"
+          ]
+        ],
+        [
+          80,
+          65,
+          [
+            "Nhóm tác giả đặc biệt chú ý sao lùn loại K. Chúng thường mát và có thời gian đốt hydro dài hơn Mặt Trời. Điều đó mở ra một khoảng thời gian tiềm năng, với điều kiện hành tinh còn giữ được khí quyển, nước và các quá trình địa chất cần thiết.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "### Một hành tinh hơi lớn hơn và ấm hơn\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Tăng bán kính một chút có thể cho thêm diện tích bề mặt. Tăng khối lượng có thể giúp giữ khí quyển. Tuy nhiên, nếu phần lớn bán kính đến từ một lớp khí dày, bên dưới chưa chắc có bề mặt đá với áp suất phù hợp.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Nghiên cứu cũng xét một thế giới có nhiệt độ trung bình cao hơn Trái Đất khoảng 5 độ C cùng độ ẩm thích hợp. Đây là giả thiết so sánh những hành tinh có lịch sử riêng, không phải dự báo rằng làm Trái Đất nóng thêm 5 độ sẽ khiến các hệ sinh thái hiện tại phát triển tốt hơn.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Cần hỏi thuận lợi cho ai. Một kiểu khí hậu có thể cho tổng sinh khối lớn mà vẫn không phù hợp với con người. Nơi thuận lợi cho vi sinh vật kỵ khí cũng chưa chắc có không khí để ta thở.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "## Những điều chưa thể đọc từ quỹ đạo\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Hai đại dương cùng nhiệt độ vẫn có thể khác nhau về độ mặn, độ axit, áp suất và lượng chất dinh dưỡng hòa tan. Những khác biệt ấy ảnh hưởng đến sinh vật nào có khả năng sử dụng môi trường đó.\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "### Nước có mặt và nước có thể sử dụng\r\n"
+          ]
+        ],
+        [
+          162,
+          33,
+          [
+            "Ở một dung dịch đậm đặc muối, nước vẫn có mặt nhưng không phải sinh vật nào cũng sử dụng được. Trong một đại dương rất sâu, đáy có thể chịu áp suất đủ lớn để hình thành các pha băng đặc biệt, làm thay đổi sự tiếp xúc giữa nước và đá.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Trên Trái Đất, hệ miệng phun thủy nhiệt Lost City ở Đại Tây Dương cho thấy phản ứng giữa nước và đá có thể tạo một môi trường hóa học rất khác vùng biển trên mặt. Đối với một hành tinh xa, biết tổng lượng nước mà chưa biết nước tiếp xúc với vật liệu nào vẫn để ngỏ nhiều câu hỏi.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "### Ánh sáng đi qua khí quyển\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Với một số mục tiêu thuận lợi, kính James Webb có thể đo độ sâu quá cảnh thay đổi thế nào theo bước sóng. Những biến đổi ấy có thể gợi ra thành phần khí quyển. Mây, nhiễu từ sao chủ và tín hiệu yếu đều có thể khiến nhiều mô hình cùng phù hợp với dữ liệu.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Không phải mọi thành viên trong một danh sách đáng chú ý về sinh học đều là mục tiêu dễ đo bằng kính hiện có. Một ứng viên ở gần, sao chủ sáng và đã biết rõ bán kính có khi cho phép kiểm tra nhiều giả thuyết hơn một đối tượng xa có vẻ lý tưởng trên giấy.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "## Nên nhìn lại ứng viên nào trước?\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Hãy bắt đầu bằng thông số có thể làm thay đổi quyết định. Nếu bán kính sao chủ còn chưa chắc, đo lại nó có thể khiến ta phải xếp hành tinh sang nhóm khác. Nếu kích thước đã rõ nhưng chưa biết hành tinh chủ yếu là đá hay khí, khối lượng có thể hữu ích hơn một ước tính nhiệt độ nữa.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Giá trị của danh sách 24 ứng viên nằm ở cách nó buộc ta nói rõ đang tìm điều gì. Muốn đi xa hơn việc tìm một Trái Đất thứ hai, trước hết phải biết đặc điểm nào thật sự có lợi cho sự sống và đặc điểm nào ta chỉ thấy quen.\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "– [5 câu hỏi về nguồn gốc sự sống trong vũ trụ](https://nhavan.vn/bai-viet/cau-hoi-su-song)\r\n"
+          ]
+        ],
+        [
+          216,
+          31,
+          [
+            "– [Sự sống ngoài Trái Đất có thể giống ta không?](https://nhavan.vn/bai-viet/cuoc-song-vu-tru)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:46:54.977589+07:00"
+    },
+    "hap-dan-lo-den.md": {
+      "before": "85b04e0cbc61dd3ef0e20284c3b72e1ec2ed0ffeeeb474c6adad9481784a045a",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: tan xa song hap dan, sieu buc xa.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Điều gì xảy ra khi sóng hấp dẫn gặp lỗ đen?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · sóng hấp dẫn gặp lỗ đen = 0 – 10 · 20270101-054332.csv · Điều gì xảy ra khi sóng hấp dẫn gặp lỗ đen?",
+        "  W L65: kiểm tra thuật ngữ có thông dụng: LIGO",
+        "Bổ sung tags: tan xa song hap dan, sieu buc xa."
+      ],
+      "sources": [
+        "https://arxiv.org/abs/0801.3805",
+        "https://arxiv.org/abs/1501.06570",
+        "https://www.ligo.caltech.edu/page/what-are-gw",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "5f1cb479965f78d677d52d3e074c79a1e5e7da601c71bed153cf4d331d129a97",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Sóng hấp dẫn có thể bị bẻ cong, tán xạ hoặc hấp thụ khi gặp lỗ đen. Trường hợp nào sóng trở ra còn mang thêm một phần năng lượng từ chuyển động quay của nó?\r\n"
+          ]
+        ],
+        [
+          18,
+          0,
+          [
+            "  - tan xa song hap dan\r\n",
+            "  - sieu buc xa\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "_Một lỗ đen nằm giữa vụ hợp nhất ở rất xa và đài quan sát của chúng ta. Nó có che khuất sóng hấp dẫn như một vật chắn sáng, hay sóng sẽ đi vòng qua và tới máy đo?_\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Một phần sóng có thể bị lỗ đen hấp thụ, phần khác bị tán xạ rồi tiếp tục đi xa. Với lỗ đen đang quay, còn một khả năng lạ hơn. Trong những điều kiện nhất định, phần sóng đi ra có thể mang nhiều năng lượng hơn phần truyền tới.\r\n"
+          ]
+        ],
+        [
+          25,
+          19,
+          [
+            "Chìa khóa nằm ở chỗ lỗ đen không chỉ có khối lượng. Nó còn có thể tích trữ năng lượng trong chuyển động quay.\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "## Phân biệt chân trời sự kiện với vùng bao quanh\r\n"
+          ]
+        ],
+        [
+          49,
+          7,
+          [
+            "Đặt một lỗ đen không quay vào vị trí một ngôi sao hình cầu có cùng khối lượng. Ở xa, nếu chỉ xét trường hấp dẫn bên ngoài trong điều kiện lý tưởng, một hành tinh không đột nhiên bị hút vào chỉ vì ngôi sao đã được thay bằng lỗ đen.\r\n"
+          ]
+        ],
+        [
+          59,
+          9,
+          [
+            "Điều khác biệt quan trọng là ta có thể tiến vào vùng rất gần lỗ đen mà không gặp bề mặt vật chất như ở ngôi sao. Ở đó, độ cong không thời gian ảnh hưởng mạnh đến đường truyền của tín hiệu.\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "### Ranh giới một chiều\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Chân trời sự kiện không phải một lớp vỏ cứng để sóng đập vào rồi nảy ra. Trong mô tả cổ điển, từ bên trong chân trời không có đường truyền tín hiệu ra tới người quan sát ở rất xa. Điều này áp dụng cho cả ánh sáng và sóng hấp dẫn.\r\n"
+          ]
+        ],
+        [
+          75,
+          13,
+          [
+            "Phần sóng quay trở ra mà ta sắp xét tương tác với hình học bên ngoài chân trời. Nó không kể lại một chuyến đi vào trong rồi thoát ra.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Cũng vì vậy, sóng ta thu từ một hệ lỗ đen hợp nhất không phải bản tin được gửi từ bên trong chân trời. Trường hấp dẫn bên ngoài thay đổi khi cả hệ chuyển động và tiến tới trạng thái ổn định mới.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "## Sóng hấp dẫn mang năng lượng như thế nào?\r\n"
+          ]
+        ],
+        [
+          95,
+          9,
+          [
+            "Hãy đặt một vòng các hạt thử đang rơi tự do trên mặt phẳng vuông góc với hướng truyền sóng. Với một phân cực thích hợp, khoảng cách giữa các hạt theo một trục tăng trong lúc theo trục kia giảm. Nửa chu kỳ sau, tác dụng đổi chiều.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "### Hạt trượt trên thanh của Richard Feynman\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Trong một thí nghiệm tưởng tượng nổi tiếng, ta cho một hạt có thể trượt dọc một thanh, nhưng giữa chúng có ma sát. Sóng hấp dẫn có xu hướng làm thay đổi khoảng cách giữa các vật tự do. Thanh lại chống biến dạng nhờ các lực bên trong vật liệu.\r\n"
+          ]
+        ],
+        [
+          111,
+          15,
+          [
+            "Nếu hạt chuyển động tương đối với thanh, ma sát làm nóng hệ. Nhiệt ấy phải có nguồn. Cách lập luận này giúp hình dung sóng hấp dẫn có thể truyền năng lượng cho vật chất, dù không có chất lỏng hay khí nào làm môi trường truyền sóng.\r\n"
+          ]
+        ],
+        [
+          129,
+          5,
+          [
+            "Giao thoa kế LIGO dùng một cách khác để nhận biết tác dụng của sóng. Thay vì chờ đo nhiệt, người ta so pha ánh sáng laser đi dọc 2 cánh tay.\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "Với lỗ đen, cũng có thể xét một bài toán thu chi năng lượng. Ta so năng lượng sóng từ xa truyền tới, năng lượng đi trở ra và sự thay đổi khối lượng cùng chuyển động quay của lỗ đen.\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "## Khi nào lỗ đen hấp thụ hoặc khuếch đại sóng?\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Muốn biết sóng bị chặn bao nhiêu, trước hết phải so bước sóng với kích thước đặc trưng của lỗ đen. Nếu bước sóng rất ngắn, hình ảnh nhiều tia truyền theo những đường khác nhau là gần đúng hữu ích.\r\n"
+          ]
+        ],
+        [
+          143,
+          21,
+          [
+            "Một số đường đi xa tâm chỉ lệch hướng ít. Những đường đến gần hơn có thể bị bẻ cong mạnh hoặc đi qua chân trời. Vì có nhiều đường tới cùng một phía, tín hiệu tới người quan sát có thể gồm những phần đi mất thời gian khác nhau.\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "### Khi không thể chỉ vẽ đường đi của tia\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Nếu bước sóng cùng cỡ với vùng không thời gian cong mạnh, phải xét sự nhiễu xạ và giao thoa. Các phần sóng gặp nhau có thể tăng cường hoặc làm yếu nhau. Tiết diện hấp thụ khi ấy không đơn giản là diện tích của một hình tròn vẽ quanh chân trời.\r\n"
+          ]
+        ],
+        [
+          171,
+          17,
+          [
+            "Nghiên cứu của Sam Dolan về sóng hấp dẫn phẳng gặp lỗ đen quay khảo sát cách tán xạ và hấp thụ thay đổi theo tần số, độ quay và phân cực. Hai tín hiệu đi tới cùng một lỗ đen có thể cho những phân bố năng lượng đi ra khác nhau.\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "### Năng lượng tăng thêm từ đâu?\r\n"
+          ]
+        ],
+        [
+          193,
+          7,
+          [
+            "Quanh một lỗ đen quay, chuyển động quay của nó ảnh hưởng đến các hệ quy chiếu ở gần. Một thành phần sóng có mô thức quay cùng chiều và đủ chậm so với chân trời có thể lấy đi một phần năng lượng quay của lỗ đen. Hiện tượng này gọi là siêu bức xạ.\r\n"
+          ]
+        ],
+        [
+          203,
+          5,
+          [
+            "Để hình dung điều kiện đủ chậm, hãy theo dõi một đỉnh của mô thức quanh trục quay. Tốc độ góc của mô thức phụ thuộc cả tần số sóng lẫn số lần hình dạng lặp lại trong một vòng. Vì thế, chỉ biết tần số mà chưa biết dạng dao động thì chưa đủ.\r\n"
+          ]
+        ],
+        [
+          211,
+          1,
+          [
+            "Khi siêu bức xạ xảy ra, lỗ đen mất năng lượng và mômen động lượng. Không có năng lượng nào tự sinh thêm, cũng không có tín hiệu nào phải đi từ bên trong chân trời ra ngoài.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "## Máy đo ở xa có thể ghi được gì?\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "Nếu tín hiệu mạnh hơn dự kiến ở một máy đo, chưa thể kết luận lỗ đen đã truyền thêm năng lượng cho sóng. Thấu kính hấp dẫn có thể dồn năng lượng về một số hướng và làm tín hiệu ở đó mạnh lên mà tổng năng lượng không tăng.\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "Muốn nhận ra sự khuếch đại do chuyển động quay, cần phân biệt việc năng lượng được phân bố lại theo hướng với việc tổng năng lượng đi ra lớn hơn năng lượng tới. Đó là 2 cách rất khác nhau để một tín hiệu trở nên mạnh hơn.\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "– [Sóng hấp dẫn có thể tạo ra lỗ đen không?](https://nhavan.vn/bai-viet/danh-sap-lo-den)\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "– [Cụm thiên hà Bullet và dấu vết vật chất tối](https://nhavan.vn/bai-viet/cum-dan-sup-do)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:46:54.977589+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G25 – Biên tập bài 17 đến 20 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T05:46:54.977589+07:00"
+}

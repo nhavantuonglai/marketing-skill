@@ -1,0 +1,146 @@
+{
+  "session_id": "20270101-062145",
+  "started": "2027-01-01T06:21:45.416504+07:00",
+  "version": "1.3.14",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "cong-dong-truong-tho.md": {
+      "before": "da486da5f28bd2a2d422439b321c0b89d8ca82532672bc418a95f91b5ee4141a",
+      "state": "qa-required",
+      "summary": "Khôi phục ý về chất lượng những năm cuối đời và môi trường sống từ dòng 361–365, phân biệt tự chủ với tự làm mọi việc.",
+      "body_review": {
+        "before": 9741,
+        "after": 9861,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-054955",
+        "sha256": "f1af80ec9278250910fbbc716985487206615354f3949c14d899d97e3dce1f73",
+        "before": 12181,
+        "after": 9861,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 12181, trước khôi phục 9741, sau 9861"
+      ],
+      "sources": [
+        "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "fc2e3f4e9f4728ea906d5eb43134e55be50bac2c97302a32fbd3773c0431de8e",
+      "delta": [
+        [
+          325,
+          0,
+          [
+            "Nếu chỉ đếm số người sống qua tuổi 90, ta bỏ sót một phần quan trọng trong câu chuyện ở Nicoya hay Loma Linda. Những năm sống thêm ấy, họ còn được quyết định điều gì trong ngày của mình? Họ có thể ghé thăm bạn, tự chọn bữa ăn, chăm mảnh vườn hay tiếp tục góp một tay vào công việc chung không?\r\n",
+            "\r\n",
+            "Tự chủ cũng không có nghĩa phải làm một mình. Một người cần con cháu đưa đến chợ vẫn có thể tự chọn rau, gặp người bán quen và quyết định chiều nay cả nhà ăn gì. Có khi chính sự giúp đỡ đúng chỗ giữ lại được phần đời sống mà người ấy quý nhất.\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:22:39.287683+07:00"
+    },
+    "hoa-hop-ton-giao.md": {
+      "before": "b205d40425634457e29ada658b7c06c63ab264200e536ee1e3b485ba6a0d977d",
+      "state": "qa-required",
+      "summary": "Khôi phục phân tích 2 mạng lưới nhận thức và câu hỏi nghiên cứu ở dòng 58–74, đối chiếu với ví dụ y sinh ở dòng 304. Không đồng nhất tương quan với nguyên nhân.",
+      "body_review": {
+        "before": 7836,
+        "after": 8124,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-055514",
+        "sha256": "df5dfbf84c08bfac5873d2878d0b0cd7b885a2fa409631907eda78d73c1abb2c",
+        "before": 10102,
+        "after": 8124,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 10102, trước khôi phục 7836, sau 8124"
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/religion-science/",
+        "https://ads.google.com/aw/keywordplanner/home",
+        "https://doi.org/10.1371/journal.pone.0149989"
+      ],
+      "after": "27fa84ff9f4d72678a1bcac5e938192b4f3b7f2f0558b2dd4844ac5796915b51",
+      "delta": [
+        [
+          41,
+          0,
+          [
+            "\r\n",
+            "### Quan tâm đến người khác có cản trở suy luận không?\r\n",
+            "\r\n",
+            "Một cách đặt vấn đề là so hoạt động của mạng lưới chế độ mặc định với những mạng lưới huy động khi người tham gia tập trung giải một nhiệm vụ bên ngoài. Trong một số thí nghiệm, khi hoạt động ở nhóm vùng này tăng thì ở nhóm vùng kia lại giảm. Từ đó nảy ra câu hỏi liệu có sự đánh đổi giữa việc đặt mình vào hoàn cảnh của người khác và việc phân tích một vấn đề hay không.\r\n",
+            "\r\n",
+            "Muốn trả lời, trước hết phải phân biệt những điều ta vẫn gọi chung là đồng cảm. Hiểu vì sao một người lo âu, thấy lo theo họ và muốn làm gì đó để giúp họ là những trải nghiệm gần nhau nhưng không trùng nhau. Một bảng hỏi đo sự quan tâm đến nỗi khổ của người khác chưa chắc đo được khả năng đoán đúng người ấy đang nghĩ gì.\r\n",
+            "\r\n",
+            "Cũng vậy, giải một câu đố trong ít phút khác với việc xem lại một niềm tin đã theo mình từ nhỏ. Ngay cả khi điểm của 2 bài đo có liên hệ trong một nhóm người, ta vẫn chưa biết ở một cá nhân, thay đổi khả năng này có làm thay đổi khả năng kia hay không.\r\n"
+          ]
+        ],
+        [
+          264,
+          0,
+          [
+            "Chẳng hạn, khi một gia đình muốn cùng cầu nguyện bên giường bệnh, có ít nhất 2 điều cần hỏi. Người đang nằm bệnh có mong điều ấy không? Và nếu có ai đề nghị ngừng một phương pháp điều trị, chứng cứ nào cho thấy ngừng lại sẽ có lợi hơn? Câu trả lời cho việc thứ nhất không thể thay người thầy thuốc và người bệnh quyết định việc thứ hai.\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:22:39.287683+07:00"
+    },
+    "hy-vong-nghich-canh.md": {
+      "before": "c744a201948f2eaf32d42ee2516cecbec2714f2785f6a89aa011769d8f976ba9",
+      "state": "qa-required",
+      "summary": "Phục hồi ví dụ dự án không thành công và thực hành quan sát cảm xúc ở dòng 56–76, tránh quy lỗi cho người gặp nạn.",
+      "body_review": {
+        "before": 8031,
+        "after": 8221,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-055514",
+        "sha256": "0ec45c0dc181a5cf0f2e323945e65dff4dc398708ff61a139ccc5e489113af59",
+        "before": 10218,
+        "after": 8221,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 10218, trước khôi phục 8031, sau 8221"
+      ],
+      "sources": [
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "062927f05099f7861aeb51b3e2d88eea019795cda09a59bbfc8a9db0a970d83c",
+      "delta": [
+        [
+          40,
+          0,
+          [
+            "\r\n",
+            "Khi một dự án đổ vỡ, câu _tôi đang trải qua một dự án không thành công_ rất dễ rút lại thành _tôi là một kẻ thất bại._ Ta tưởng chỉ nói ngắn đi, nhưng trong câu sau, cả những việc đã làm được trước đó lẫn những việc chưa kịp bắt đầu đều bị đem ra phán xét cùng một lúc.\r\n",
+            "\r\n",
+            "Thử trở về buổi họp cuối của dự án. Có tin nào mình đã nhận quá muộn? Có quyết định nào mình được quyền thay đổi mà lại chần chừ? Có việc nào dù biết trước mình cũng không tự quyết được? Tách từng việc như vậy, ta có thể nhận ra phần trách nhiệm của mình mà không phải nhận về cả những gì nằm ngoài khả năng.\r\n",
+            "\r\n",
+            "Có khi điều đầu tiên nhận ra chỉ là mình đang giận và rất sợ gặp lại những người từng đặt hy vọng vào mình. Chừng ấy cũng đáng kể. Ta có thể để bức thư vừa viết lại đến sáng mai, đọc thêm một lần khi cơn giận đã dịu rồi mới quyết định có gửi hay không.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:22:39.287683+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G21 – Khôi phục các đoạn về tự chủ, đồng cảm và nghịch cảnh từ bản đầu đợt",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T06:22:39.287683+07:00"
+}

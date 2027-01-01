@@ -6,26 +6,1205 @@
   "articles": {
     "bac-thang-nang-luong.md": {
       "before": "c446f13efc79f1bc067250cad1974daed44c2ace051c64c315a5d0d65cafc625",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: tong hop hat nhan, vu tru so khai.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vũ trụ nguội dần qua các bậc thang năng lượng",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · vũ trụ sơ khai = 10 – 100 · 20261231-214840.csv · Vũ trụ nguội dần qua các bậc thang năng lượng",
+        "Bổ sung tags: tong hop hat nhan, vu tru so khai."
+      ],
+      "sources": [
+        "https://science.nasa.gov/universe/overview/",
+        "https://home.cern/science/physics/early-universe",
+        "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-nucleosynthesis.pdf",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ca594bb6d546edeacc310c48aa7af4af62388ff9e16e425e740f1064abc9731d",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Từ plasma quark và gluon đến hạt nhân heli, vì sao vũ trụ phải nguội đi mới tạo được những cấu trúc bền và điều gì quyết định lượng hydro còn lại ngày nay?\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - tong hop hat nhan\r\n",
+            "  - vu tru so khai\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Trong một lúc, vũ trụ đã có sẵn proton và neutron mà vẫn chưa giữ được hạt nhân đơn giản nhất do 2 hạt này tạo thành. Thứ cản trở chúng lại chính là ánh sáng._\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Khi vũ trụ giãn nở, bước sóng của bức xạ bị kéo dài và năng lượng mỗi photon giảm đi. Đến một lúc, những photon đủ sức phá vỡ hạt nhân vừa hình thành trở nên quá hiếm. Đó là một bậc trên chiếc thang năng lượng mà vũ trụ đã đi xuống trong những phút đầu tiên.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "## Khi nhiệt độ thay đổi vai trò của các hạt\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Trong một căn phòng nóng, các phân tử chuyển động nhanh hơn trung bình so với trong căn phòng lạnh. Ở vũ trụ sơ khai, nhiệt độ cao đến mức phải tính thêm một khả năng. Năng lượng trong một vụ va chạm có thể chuyển thành khối lượng của những hạt mới.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "### Khi việc tạo hạt không theo kịp việc mất hạt\r\n"
+          ]
+        ],
+        [
+          29,
+          25,
+          [
+            "Một photon riêng lẻ trong chân không không thể tự biến thành một cặp electron và positron mà vẫn bảo toàn cả năng lượng lẫn động lượng. Nhưng 2 photon va chạm trong điều kiện thích hợp có thể tạo ra cặp ấy. Ở chiều ngược lại, electron và positron gặp nhau có thể hủy cặp, sinh ra photon.\r\n"
+          ]
+        ],
+        [
+          57,
+          1,
+          [
+            "Nếu cả 2 chiều xảy ra đủ nhanh so với sự giãn nở, số lượng các hạt có thể theo sát mức cân bằng ở nhiệt độ hiện thời. Khi nhiệt độ hạ, ngày càng ít va chạm đủ năng lượng tạo ra một cặp hạt nặng. Những cặp đã có vẫn có thể hủy nhau.\r\n"
+          ]
+        ],
+        [
+          59,
+          19,
+          [
+            "Đó là lý do hình ảnh bậc thang hữu ích. Mỗi loại hạt có một thang năng lượng liên quan đến khối lượng của nó. Nhưng không có giờ phút mọi va chạm trên toàn vũ trụ đồng loạt ngừng tạo ra loại hạt ấy. Ở cùng nhiệt độ, các hạt vẫn có nhiều mức năng lượng khác nhau.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "### Trường Higgs và sự thay đổi đối xứng điện yếu\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Ở nhiệt độ rất cao, cách phân biệt tương tác điện từ và tương tác yếu quen thuộc ngày nay không còn thích hợp. Khi vũ trụ nguội qua vùng chuyển tiếp điện yếu, giá trị trung bình của trường Higgs trong chân không trở nên khác 0.\r\n"
+          ]
+        ],
+        [
+          85,
+          17,
+          [
+            "Trong mô hình chuẩn, tương tác với trường này góp phần giải thích vì sao các hạt truyền tương tác yếu W và Z có khối lượng lớn trong khi photon không có khối lượng nghỉ.\r\n"
+          ]
+        ],
+        [
+          105,
+          21,
+          [
+            "Cần phân biệt trường Higgs với hạt Higgs. Hạt là một kích thích của trường. Một hạt Higgs có thể phân rã rất nhanh mà trường vẫn hiện diện. Không cần có cả một kho hạt Higgs còn sót lại từ thuở ban đầu để các electron hôm nay có khối lượng.\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Còn khối lượng của một proton lại đặt ra câu hỏi khác. Cộng khối lượng nghỉ của các quark hóa trị cấu thành proton, ta chỉ thu được một phần nhỏ khối lượng của chính proton. Phần lớn còn lại liên quan đến năng lượng của quark và trường gluon tương tác bên trong nó.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "## Từ quark và gluon đến proton và neutron\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Trong những phần triệu giây đầu, vật chất từng ở trạng thái plasma quark và gluon. Ở đó, các quark không bị giới hạn riêng trong từng proton hay neutron như trong vật chất thông thường.\r\n"
+          ]
+        ],
+        [
+          135,
+          31,
+          [
+            "Khi nhiệt độ giảm, quark và gluon liên kết thành các hạt không mang điện tích màu tổng cộng. Trong số đó có proton với 2 quark lên và 1 quark xuống, neutron với 1 quark lên và 2 quark xuống, nếu chỉ kể các quark hóa trị.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "### Vật chất còn dư sau những lần hủy cặp\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Phản proton và phản neutron cũng có mặt. Khi việc tạo mới trở nên khó khăn, phần lớn các hạt và phản hạt tương ứng đã hủy nhau. Nếu số lượng ban đầu cân bằng tuyệt đối và mọi cặp đều gặp được nhau, sẽ chẳng còn phần dư như ta quan sát.\r\n"
+          ]
+        ],
+        [
+          173,
+          37,
+          [
+            "Phần dư vật chất rất nhỏ so với số photon. Ngày nay, cứ khoảng 1 tỷ photon của nền vi sóng vũ trụ mới có chừng 0,6 baryon. Tỷ số này là một dữ kiện để tính lượng hạt nhân nhẹ được tạo thành, không phải lời giải cho câu hỏi sự chênh lệch vật chất và phản vật chất bắt nguồn từ đâu.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "Vật chất còn lại sẽ góp phần tạo nên các ngôi sao về sau. Tuy vậy, trong những phút đang xét, bức xạ vẫn chi phối tốc độ giãn nở. Việc vật chất thông thường nhiều hơn phản vật chất không đồng nghĩa năng lượng vật chất đã vượt năng lượng bức xạ.\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "## Vì sao proton còn lại nhiều hơn neutron?\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "Một neutron có thể hấp thụ neutrino electron rồi chuyển thành proton và electron. Ở chiều ngược lại, proton bắt electron có thể cho neutron và neutrino electron. Một cặp quá trình khác liên quan đến positron và phản neutrino electron.\r\n"
+          ]
+        ],
+        [
+          219,
+          27,
+          [
+            "Neutron nặng hơn proton một chút. Khi năng lượng nhiệt còn lớn so với độ chênh này, số lượng 2 loại hạt gần nhau. Càng nguội, chiều tạo ra hạt nặng hơn càng bất lợi.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "### Khi phản ứng không còn theo kịp sự giãn nở\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Quanh giây đầu tiên, các phản ứng yếu chuyển đổi proton và neutron dần không còn đủ nhanh để duy trì tỷ lệ cân bằng. Các nhà vật lý gọi quá trình này là đóng băng. Không có gì đông cứng theo nghĩa nước biến thành đá.\r\n"
+          ]
+        ],
+        [
+          253,
+          25,
+          [
+            "Neutron tự do vẫn có thể phân rã thành proton, electron và phản neutrino electron. Khoảng thời gian chờ đến khi neutron được giữ trong hạt nhân vì vậy cũng góp phần quyết định lượng heli cuối cùng.\r\n"
+          ]
+        ],
+        [
+          281,
+          1,
+          [
+            "Cùng thời kỳ này, phần lớn các cặp electron và positron hủy nhau. Năng lượng của chúng truyền chủ yếu sang bức xạ điện từ, trong khi neutrino đã gần như tách khỏi môi trường. Một lượng nhỏ electron còn lại cân bằng điện tích dương của vật chất.\r\n"
+          ]
+        ],
+        [
+          283,
+          1,
+          [
+            "## Khi hạt nhân deuteri có thể tồn tại\r\n"
+          ]
+        ],
+        [
+          285,
+          1,
+          [
+            "Hạt nhân deuteri gồm 1 proton và 1 neutron. Khi 2 hạt kết hợp, chúng có thể phát ra một photon. Nhưng một photon khác có đủ năng lượng lại có thể tách chúng ra.\r\n"
+          ]
+        ],
+        [
+          287,
+          25,
+          [
+            "Năng lượng liên kết của deuteri khoảng 2,22 triệu electronvolt. Vì sao phải đợi đến khi năng lượng nhiệt đặc trưng thấp hơn con số này rất nhiều thì deuteri mới tích lũy được?\r\n"
+          ]
+        ],
+        [
+          315,
+          1,
+          [
+            "### Nút thắt deuteri\r\n"
+          ]
+        ],
+        [
+          317,
+          1,
+          [
+            "Có quá nhiều photon so với số baryon. Ngay cả khi năng lượng trung bình đã thấp, một phần rất nhỏ photon ở phía năng lượng cao của phân bố vẫn đủ để phá các hạt nhân mới tạo. Phải đến vài phút sau khởi đầu nóng, sự cân bằng ấy mới nghiêng hẳn về phía deuteri tồn tại được.\r\n"
+          ]
+        ],
+        [
+          319,
+          19,
+          [
+            "Một khi có đủ deuteri, nhiều đường phản ứng qua triti và heli 3 dẫn tới heli 4 bền vững. Phần lớn neutron còn lại khi ấy đều được giữ trong heli 4.\r\n"
+          ]
+        ],
+        [
+          341,
+          1,
+          [
+            "### Từ tỷ lệ neutron đến lượng heli\r\n"
+          ]
+        ],
+        [
+          343,
+          1,
+          [
+            "Giả sử có 2 neutron và 14 proton, xấp xỉ tỷ lệ khi quá trình tổng hợp diễn ra mạnh. Ghép 2 neutron với 2 proton được 1 hạt nhân heli 4. Còn lại 12 proton, tức 12 hạt nhân hydro thông thường.\r\n"
+          ]
+        ],
+        [
+          345,
+          1,
+          [
+            "Chỉ 1 trong 13 hạt nhân là heli, nhưng nó chứa 4 trong tổng số 16 hạt cấu thành. Bỏ qua chênh lệch nhỏ về khối lượng, heli chiếm khoảng 25% khối lượng. Tỷ lệ theo số hạt nhân và theo khối lượng khác nhau nhiều là vì thế.\r\n"
+          ]
+        ],
+        [
+          347,
+          1,
+          [
+            "Phép tính gần đúng này bỏ qua deuteri, heli 3 và lượng nhỏ liti. Muốn dự đoán từng tỷ lệ, cần tính cả tốc độ giãn nở, thời gian sống của neutron và xác suất của nhiều phản ứng. Bản tổng quan về tổng hợp hạt nhân nguyên thủy của Particle Data Group trình bày cách đối chiếu các dự đoán đó với quan sát.\r\n"
+          ]
+        ],
+        [
+          349,
+          1,
+          [
+            "## Hạt nhân có trước nguyên tử bao lâu?\r\n"
+          ]
+        ],
+        [
+          351,
+          1,
+          [
+            "Hạt nhân nhẹ đã hình thành trong những phút đầu, nhưng phần lớn electron vẫn chuyển động tự do. Khoảng 380.000 năm sau Big Bang, vũ trụ mới đủ nguội để phần lớn proton giữ được electron thành nguyên tử hydro trung hòa.\r\n"
+          ]
+        ],
+        [
+          353,
+          1,
+          [
+            "Khi số electron tự do giảm mạnh, photon ít bị tán xạ hơn và có thể đi rất xa. Bức xạ nền vi sóng mà ta đo hôm nay cho phép ước tính mật độ vật chất thông thường theo một cách độc lập. Đem kết quả ấy đối chiếu với lượng deuteri còn lại là một phép thử cho câu chuyện xảy ra trước đó hàng trăm nghìn năm.\r\n"
+          ]
+        ],
+        [
+          355,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          357,
+          1,
+          [
+            "– [Big Bang xảy ra ở đâu trong vũ trụ?](https://nhavan.vn/bai-viet/khoang-cach-big-bang)\r\n"
+          ]
+        ],
+        [
+          359,
+          41,
+          [
+            "– [Vì sao vũ trụ cần đến các trường lượng tử?](https://nhavan.vn/bai-viet/truong-luong-tu)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:30:05.109069+07:00"
     },
     "ban-the-song-song.md": {
       "before": "ecf32f2c4dd5ac7450da95333ba60e324d9081cd3e65e5a483bf087769f763ea",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: lam phat vinh cuu, dien giai nhieu the gioi.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Có một bản sao của bạn trong đa vũ trụ?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · đa vũ trụ song song = 0 – 10 · 20261231-214840.csv · Có một bản sao của bạn trong đa vũ trụ?",
+        "Bổ sung tags: lam phat vinh cuu, dien giai nhieu the gioi."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/qm-manyworlds/",
+        "https://plato.stanford.edu/entries/cosmology/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "62e562510a65045d6c7c57fd936c9cdf0091049dbe1e52e52ac5601fad0cf93a",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Có một bản sao của bạn trong đa vũ trụ?\r\n",
+            "description: Từ các nhánh lượng tử đến những vùng không gian do lạm phát vũ trụ tạo ra, giả thuyết nào cho phép một bản sao của bạn và bằng chứng hiện nay đến đâu?\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - lam phat vinh cuu\r\n",
+            "  - dien giai nhieu the gioi\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Bạn đã vung rìu đốn một cái cây. Có nơi nào khác mà cũng chính bạn, với từng ấy ký ức cho đến trước lúc vung tay, lại đặt chiếc rìu xuống?_\r\n"
+          ]
+        ],
+        [
+          22,
+          15,
+          [
+            "Chưa có bằng chứng quan sát cho thấy một bản sao như thế tồn tại. Điều thú vị là ngay cả khi chấp nhận có nhiều vũ trụ, ta vẫn phải đặt thêm những giả thiết mới đi từ chữ nhiều đến một người giống hệt mình.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "## Bản sao trên một nhánh lượng tử\r\n"
+          ]
+        ],
+        [
+          42,
+          13,
+          [
+            "Hãy thay chiếc rìu bằng một thí nghiệm dễ mô tả hơn. Một photon đi vào bộ chia chùm cân bằng. Ở mỗi lối ra có một máy dò. Với cách bố trí lý tưởng và chỉ một photon đi vào, mỗi lần thử cho một máy báo tín hiệu, mỗi bên có xác suất 50%.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "### Hai kết quả và 2 bản ghi\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Trong cách diễn giải nhiều thế giới bắt nguồn từ công trình của Hugh Everett, trạng thái lượng tử của cả hệ tiếp tục tiến triển, bao gồm photon, thiết bị và người đọc kết quả. Trạng thái máy bên trái báo gắn với người thấy tín hiệu trái. Tương tự ở bên phải.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Tương tác với môi trường làm các thành phần tương ứng với những bản ghi vĩ mô mất khả năng giao thoa với nhau trong thực tế. Đó là vai trò của sự mất kết hợp lượng tử trong câu chuyện về các nhánh.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Mỗi người đọc chỉ nhớ một kết quả. Nếu gọi họ là 2 phiên bản của cùng một người, ta đang nói đến lịch sử chung trước phép đo. Sau đó, ít nhất một chi tiết trong ký ức đã khác.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Cách diễn giải này không nói rằng cứ hình dung ra một lựa chọn là tự nhiên phải tạo một nhánh thực hiện nó. Muốn gắn một kết quả với một nhánh, trước hết cần chỉ ra nó có mặt trong diễn biến vật lý của hệ.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "## Những vùng vũ trụ nằm ngoài tầm quan sát\r\n"
+          ]
+        ],
+        [
+          70,
+          25,
+          [
+            "Lạm phát vũ trụ là giả thuyết về một giai đoạn giãn nở có gia tốc rất sớm. Trong một số mô hình, lạm phát có thể kết thúc ở vùng này trong khi tiếp diễn ở vùng khác. Những vùng đã kết thúc lạm phát có thể bước vào giai đoạn nóng và phát triển riêng.\r\n"
+          ]
+        ],
+        [
+          98,
+          11,
+          [
+            "Đây là một ý nghĩa khác của chữ thế giới. Thay vì các bản ghi khác nhau của một phép đo, ta nói về những miền không gian có lịch sử riêng. Các miền ấy có thể ở ngoài phạm vi mà tín hiệu từ đó kịp tới chúng ta.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Ngay cả trong một vũ trụ duy nhất, phần quan sát được cũng không nhất thiết là toàn bộ không gian. Một thiên hà ngoài chân trời quan sát và một miền sinh ra trong lạm phát vĩnh cửu là 2 ý tưởng cần phân biệt.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "## Nếu các định luật vật lý cũng khác nhau\r\n"
+          ]
+        ],
+        [
+          116,
+          3,
+          [
+            "Trong một số cách xây dựng mô hình từ lý thuyết dây, hình học của các chiều phụ có thể ảnh hưởng đến những loại hạt và tương tác mà một người ở năng lượng thấp quan sát được.\r\n"
+          ]
+        ],
+        [
+          122,
+          9,
+          [
+            "Hãy hình dung một bản đồ địa hình có nhiều thung lũng. Mỗi thung lũng tượng trưng cho một trạng thái chân không khả dĩ. Đếm được nhiều chỗ một viên bi có thể nằm yên chưa cho biết đã có bao nhiêu viên bi hay chúng đã lăn theo đường nào.\r\n"
+          ]
+        ],
+        [
+          134,
+          17,
+          [
+            "Con số 10 lũy thừa 500 đôi khi được nêu để gợi quy mô của tập hợp các khả năng. Nó phụ thuộc cách xây dựng và cách đếm nghiệm. Không có cuộc kiểm kê thiên văn nào đếm được ngần ấy vũ trụ.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Một miền không cho phép nguyên tử bền sẽ khó có những cái cây và chiếc rìu giống ở đây. Càng cho phép các điều kiện vật lý thay đổi, ta càng cần giải thích vì sao những điều kiện cụ thể làm nên Trái Đất lại phải xuất hiện thêm lần nữa.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "## Có thể kiểm tra giả thuyết nào?\r\n"
+          ]
+        ],
+        [
+          158,
+          11,
+          [
+            "Ta có thể đo các tương quan lượng tử và phổ dao động của bức xạ nền vũ trụ. Nhưng từ việc một mô hình dự đoán đúng một quan sát đến việc nó là lời giải duy nhất còn một khoảng cách.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "### Cùng một kết quả có thể hợp với nhiều cách giải thích\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Kết quả 50% ở mỗi máy dò phù hợp với nhiều cách diễn giải cơ học lượng tử. Làm lại phép đo nhiều triệu lần có thể kiểm tra tỷ lệ rất chính xác mà vẫn không phân biệt được các cách diễn giải cùng dự đoán tỷ lệ ấy.\r\n"
+          ]
+        ],
+        [
+          176,
+          15,
+          [
+            "Tương tự, dữ liệu phù hợp với một số mô hình lạm phát không tự xác nhận lạm phát phải tiếp diễn mãi ở nơi khác. Muốn kiểm tra một dự đoán về va chạm giữa các miền, cần biết loại dấu vết nào sẽ còn lại và quá trình nào khác có thể tạo ra dấu vết tương tự.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Không tìm thấy một dấu vết có thể giúp loại bớt các mô hình dự đoán dấu vết ấy đủ mạnh để quan sát. Nó không bác bỏ mọi ý tưởng được gọi chung là đa vũ trụ.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "## Vô hạn có bảo đảm mọi thứ lặp lại?\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Dãy số chẵn kéo dài vô hạn mà không bao giờ có số 3. Còn dãy số tự nhiên cũng vô hạn nhưng từng số chỉ xuất hiện một lần. Vô hạn tự nó chưa nói điều gì sẽ lặp lại.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "### Nếu chỉ có hữu hạn cách sắp xếp\r\n"
+          ]
+        ],
+        [
+          202,
+          13,
+          [
+            "Giả sử có vô hạn căn phòng và mỗi phòng chỉ có 2 trạng thái là bật hoặc tắt đèn. Chắc chắn ít nhất một trạng thái lặp lại. Nhưng phòng của bạn vẫn có thể là phòng duy nhất bật đèn.\r\n"
+          ]
+        ],
+        [
+          218,
+          13,
+          [
+            "Để kết luận căn phòng của bạn có bản sao, cần thêm giả thiết về cách các trạng thái phân bố. Chẳng hạn, nếu mỗi phòng được bật đèn độc lập với cùng xác suất 50%, xác suất để tất cả các phòng khác đều tắt tiến về 0 khi số phòng tăng mãi.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Có thể coi những vùng vũ trụ xa nhau là các phép thử độc lập như thế không? Có bao nhiêu trạng thái vật lý phân biệt được trong một vùng và cần giống đến mức nào mới gọi là bản sao? Một người giống bạn trong ảnh đòi hỏi ít điều kiện hơn một người nhớ đúng từng chuyện bạn đã trải qua.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "## Còn cái cây đã bị đốn thì sao?\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "Nếu một người giống bạn ở rất xa đã đặt rìu xuống, điều ấy cũng không làm cái cây trước mặt bạn đứng dậy. Câu hỏi vật lý là có cơ chế nào tạo ra cả 2 lịch sử và để lại bằng chứng giúp ta phân biệt chúng. Câu hỏi người kia có phải chính bạn hay không còn đòi hỏi một quan niệm về điều làm nên một con người.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "– [Lạm phát vũ trụ xảy ra trước Big Bang?](https://nhavan.vn/bai-viet/lam-phat-vu-tru)\r\n"
+          ]
+        ],
+        [
+          244,
+          5,
+          [
+            "– [Vì sao đa vũ trụ có khả năng tồn tại?](https://nhavan.vn/bai-viet/da-vu-tru-ton-tai)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:30:05.109069+07:00"
     },
     "bat-dinh-luong-tu.md": {
       "before": "f23f4343608d9a6cd03b6d2ff973d1f4ea32a6c2dce0e2f867c30345e5ed80bf",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung. Vì sao vị trí và động lượng không cùng sắc nét? Sai số cho biết thiết bị đọc một đại lượng chính xác đến đâu Bổ sung tags: nguyen ly bat dinh, thi nghiem stern gerlach.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Nguồn gốc của sự bất định lượng tử là gì?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · nguyên lý bất định heisenberg = 100 – 1 N · 20261231-214840.csv · Nguồn gốc của sự bất định lượng tử là gì?",
+        "Bổ sung tags: nguyen ly bat dinh, thi nghiem stern gerlach."
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/qt-uncertainty/",
+        "https://www.nobelprize.org/prizes/physics/2022/summary/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "e82456291acf0253a20b3f8cd78c0b4592cff265bac3993dded3dc5c2301ebc9",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Vì sao phép đo chính xác vẫn cho nhiều kết quả? Từ gói sóng đến thí nghiệm Stern và Gerlach, phân biệt bất định lượng tử, sai số và tác động của phép đo.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - nguyen ly bat dinh\r\n",
+            "  - thi nghiem stern gerlach\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Một máy đo có thể cho biết rất chính xác một nguyên tử rơi vào vệt nào trên màn. Vậy mà với nguyên tử kế tiếp, dù được chuẩn bị giống hệt, ta vẫn có thể chỉ dự đoán được xác suất nó rơi vào mỗi vệt._\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "## Vì sao vị trí và động lượng không cùng sắc nét?\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Sai số cho biết thiết bị đọc một đại lượng chính xác đến đâu. Bất định của trạng thái lượng tử lại liên quan đến độ phân tán kết quả khi đo trên nhiều hệ được chuẩn bị như nhau. Làm máy đo tốt hơn giúp giảm sai số, nhưng không xóa được mọi độ phân tán.\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Hãy hình dung một sóng hình sin trải dài. Khoảng cách giữa các đỉnh sóng rất rõ. Nhưng nếu phải chỉ ra sóng đang nằm ở một chỗ nào, ta không thể chọn riêng một đỉnh rồi bỏ qua tất cả những đỉnh khác.\r\n"
+          ]
+        ],
+        [
+          28,
+          23,
+          [
+            "Muốn tạo một gói sóng tập trung quanh một vị trí, ta có thể cộng những sóng có bước sóng khác nhau. Ở giữa gói, chúng tăng cường nhau. Xa hơn, các đỉnh và đáy có thể triệt tiêu nhau phần lớn.\r\n"
+          ]
+        ],
+        [
+          54,
+          7,
+          [
+            "Trong cơ học lượng tử, bước sóng liên hệ với động lượng. Một gói sóng càng hẹp theo vị trí càng cần một dải thành phần động lượng đủ rộng. Đây là lý do ta gặp giới hạn ngay khi mô tả trạng thái, trước khi bàn đến chuyện dụng cụ có va vào hạt hay không.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "### Nguyên lý bất định Heisenberg\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Chuẩn bị nhiều hạt theo cùng một cách. Đo vị trí theo một trục trên nhóm thứ nhất và đo thành phần động lượng dọc chính trục ấy trên nhóm thứ hai. Từ mỗi bảng kết quả, tính độ lệch chuẩn để biết các số đo phân tán đến đâu.\r\n"
+          ]
+        ],
+        [
+          68,
+          15,
+          [
+            "Tích 2 độ lệch chuẩn này không thể nhỏ hơn một nửa hằng số Planck rút gọn. Đây là cận dưới. Nếu độ lệch chuẩn vị trí giảm một nửa, mức tối thiểu cho độ lệch chuẩn động lượng tăng gấp đôi. Giá trị thực của nó có thể đã lớn hơn mức ấy từ trước.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "### Không phải mọi cặp đại lượng đều như vậy\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Vị trí theo phương ngang và động lượng theo phương thẳng đứng không chịu cùng giới hạn vừa nêu. Hướng đo là một phần của phát biểu vật lý.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Quan hệ năng lượng và thời gian cũng cần thận trọng. Trong một cách dùng, thời gian là khoảng cần để trạng thái thay đổi đáng kể. Trong một cách dùng khác, người ta xét thời gian sống của một trạng thái phân rã và bề rộng vạch phổ. Không thể từ đó suy ra hạt được phép vay năng lượng tùy ý trong thời gian ngắn.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "## Có phải ta chỉ thiếu thông tin về hạt?\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Tung đồng xu, ta thường cho rằng nếu biết đủ chính xác lực tay, chuyển động quay và mặt bàn, ta có thể tính được nó sẽ nằm ngửa hay sấp. Liệu xác suất trong cơ học lượng tử cũng chỉ phản ánh những dữ kiện ta chưa biết?\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "### Điều định lý Bell loại trừ\r\n"
+          ]
+        ],
+        [
+          98,
+          29,
+          [
+            "John Bell tìm ra những giới hạn mà các tương quan giữa kết quả đo trên 2 hệ ở xa nhau phải tuân theo trong một lớp mô hình biến ẩn cục bộ. Trong các mô hình ấy, kết quả ở mỗi phía phụ thuộc vào cách đo tại chỗ và những thông tin chung đã có từ trước, với các giả thiết thích hợp về việc chọn phép đo.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Thí nghiệm với những cặp hạt rối cho thấy có thể vi phạm bất đẳng thức Bell. Các công trình được trao Nobel Vật lý năm 2022 đã góp phần kiểm tra những dự đoán này. Kết quả làm khó lời giải thích bằng các chỉ dẫn cục bộ có sẵn, nhưng không bác bỏ mọi lý thuyết tất định.\r\n"
+          ]
+        ],
+        [
+          132,
+          15,
+          [
+            "Đây là câu hỏi khác với giới hạn giữa vị trí và động lượng của một hạt. Vi phạm bất đẳng thức Bell được nhận ra từ tương quan giữa 2 phía. Độ rộng của gói sóng có thể được khảo sát mà không cần một cặp hạt rối.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "### Từ chùm nguyên tử bạc đến 2 vệt trên màn\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Trong thí nghiệm Stern và Gerlach, chùm nguyên tử bạc đi qua từ trường không đều và tách thành 2 thành phần. Hãy xét một phiên bản lý tưởng có thể chọn riêng một chùm để đưa qua máy tiếp theo.\r\n"
+          ]
+        ],
+        [
+          154,
+          13,
+          [
+            "Đặt máy thứ nhất theo trục đứng. Chỉ giữ chùm đi ra ở cửa trên. Nếu máy thứ hai cùng hướng và giữa 2 máy không có tương tác làm đổi trạng thái, chùm đã chọn lại đi ra ở cửa trên.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Xoay máy thứ hai để đo theo trục ngang. Lúc này 2 cửa ra đều có xác suất 50%. Chọn một cửa rồi đưa chùm ấy vào máy thứ ba đo theo trục đứng. Thay vì tất cả đi lên như sau máy đầu, ta lại thấy 2 kết quả với xác suất bằng nhau.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "## Phép đo làm thay đổi điều gì?\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Khi ta chỉ giữ một cửa ra của máy đo theo trục ngang, ta đã chuẩn bị một trạng thái mới. Trạng thái này cho kết quả xác định nếu đo lại ngay theo trục ngang, nhưng không cho kết quả xác định theo trục đứng.\r\n"
+          ]
+        ],
+        [
+          176,
+          21,
+          [
+            "Thử bỏ máy ngang đi. Trong điều kiện lý tưởng, kết quả đo đứng sau cùng lại trùng với kết quả đã chọn ban đầu. So sánh 2 cách bố trí cho phép ta chỉ ra phần nào trong chuỗi thao tác đã làm thay đổi dự đoán.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "### Có cần người nhìn vào màn không?\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Máy có thể ghi kết quả vào bộ nhớ khi phòng thí nghiệm vắng người. Tương tác giữa nguyên tử, từ trường và bộ phận ghi nhận không chờ nhà nghiên cứu mở tệp dữ liệu. Chữ quan sát ở đây dễ gây hiểu nhầm nếu ta đồng nhất nó với việc một người ý thức được kết quả.\r\n"
+          ]
+        ],
+        [
+          204,
+          15,
+          [
+            "Trong cơ học lượng tử, phương trình Schrödinger mô tả cách trạng thái của hệ kín tiến triển khi biết trạng thái ban đầu và quy luật tương tác. Quy tắc Born cho ta xác suất của các kết quả đo. Hai phát biểu này đảm nhiệm những công việc khác nhau.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Một số cách diễn giải coi kết quả riêng lẻ là ngẫu nhiên cơ bản. Những cách khác giữ sự tiến triển tất định ở một cấp mô tả rộng hơn. Chỉ riêng thí nghiệm 3 máy chưa phân xử được mọi cách diễn giải ấy.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "## Biết quy luật mà chưa biết từng kết quả\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Nếu máy cuối cho 2 vệt sắc nét với số đếm xấp xỉ bằng nhau, ta có thể đồng thời biết rất rõ mỗi nguyên tử đã đi vào cửa nào và chưa biết nguyên tử tiếp theo sẽ tới đâu. Độ sắc của từng vệt và tỷ lệ giữa 2 vệt trả lời 2 câu hỏi khác nhau.\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          230,
+          1,
+          [
+            "– [Vì sao vũ trụ cần đến các trường lượng tử?](https://nhavan.vn/bai-viet/truong-luong-tu)\r\n"
+          ]
+        ],
+        [
+          232,
+          3,
+          [
+            "– [Máy tính lượng tử có thật sự dùng vũ trụ song song?](https://nhavan.vn/bai-viet/luong-tu-song-song)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:30:05.109069+07:00"
     },
     "be-mat-mat-trang.md": {
       "before": "c786cd33707b70d916706723aedbe87d89f6cbdee1f505efb8da562e1ff246a1",
-      "state": "editing",
-      "summary": "Đang biên tập"
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung. Đọc địa hình từ những mảng sáng và tối Mặt gần có nhiều vùng trũng từng được dung nham lấp đầy Bổ sung tags: mat xa mat trang, hang nga 6.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao 2 mặt của Mặt Trăng khác nhau?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "1 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2026-12-31 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · mặt xa của mặt trăng = 10 – 100 · 20261231-214840.csv · Vì sao 2 mặt của Mặt Trăng khác nhau?",
+        "  W L62: kiểm tra thuật ngữ có thông dụng: GRAIL",
+        "Bổ sung tags: mat xa mat trang, hang nga 6."
+      ],
+      "sources": [
+        "https://science.nasa.gov/moon/facts/",
+        "https://science.nasa.gov/moon/moon-phases/",
+        "https://science.nasa.gov/mission/grail/",
+        "https://arxiv.org/abs/1406.2020",
+        "https://www.nature.com/articles/s41586-024-08382-0",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "f91e5cbba01703c16f5e849ec990ed60c97ad712b6c92e5e6939164223b6e6ae",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao 2 mặt của Mặt Trăng khác nhau?\r\n",
+            "description: Vì sao mặt gần Mặt Trăng có nhiều đồng bằng bazan còn mặt xa đầy cao nguyên? Dữ liệu trọng lực và mẫu đá Hằng Nga 6 cho biết gì về lịch sử núi lửa ở đó?\r\n"
+          ]
+        ],
+        [
+          18,
+          0,
+          [
+            "  - mat xa mat trang\r\n",
+            "  - hang nga 6\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Những mảng tối làm nên hình chú Cuội trên Mặt Trăng phần lớn là đồng bằng đá bazan. Nếu được nhìn từ phía bên kia, ta sẽ thấy ít mảng tối hơn hẳn, dù cả 2 mặt đều từng có núi lửa hoạt động._\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "## Đọc địa hình từ những mảng sáng và tối\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Mặt gần có nhiều vùng trũng từng được dung nham lấp đầy. Mặt xa nổi bật với cao nguyên sáng màu và lớp vỏ nhìn chung dày hơn. Điều còn phải giải thích là vì sao dung nham lại tràn lên bề mặt và phủ rộng ở một bán cầu hơn hẳn bán cầu kia.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Từ Trái Đất, người quan sát thời trước gọi các mảng tối trên Mặt Trăng là biển. Tên gọi còn đến nay dù những vùng ấy không chứa nước biển. Đá bazan ở đó phản xạ ít ánh sáng hơn đá giàu khoáng vật sáng màu trên cao nguyên.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "### Mặt xa không phải mặt tối\r\n"
+          ]
+        ],
+        [
+          32,
+          15,
+          [
+            "Mặt Trăng tự quay một vòng trong thời gian nó đi hết một vòng quanh Trái Đất so với các sao xa. Sự quay đồng bộ này khiến phần lớn bán cầu hướng về chúng ta vẫn là phần ấy từ tháng này sang tháng khác.\r\n"
+          ]
+        ],
+        [
+          50,
+          9,
+          [
+            "Nhưng hướng về Trái Đất và hướng về Mặt Trời là 2 chuyện khác nhau. Gần thời điểm trăng non, phần lớn mặt xa đang được Mặt Trời chiếu sáng. Đến trăng tròn, phần lớn mặt gần mới là phía đón nắng.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "### Vì sao trên cao nguyên có nhiều hố hơn?\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Năm 1959, tàu Luna 3 của Liên Xô gửi về những bức ảnh đầu tiên của mặt xa. Một trong những nét dễ nhận ra là ở đó có rất ít biển lớn như những biển quen thuộc với người quan sát từ Trái Đất.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Nhìn mật độ hố va chạm, ta dễ nghĩ Trái Đất đã che chắn cho mặt gần. Nhưng số hố nhìn thấy hôm nay còn phụ thuộc vào những gì xảy ra sau va chạm. Một dòng dung nham có thể lấp nhiều hố cũ. Khi nguội đi, bề mặt mới lại bắt đầu tích lũy dấu vết những lần va chạm sau.\r\n"
+          ]
+        ],
+        [
+          68,
+          21,
+          [
+            "Vì thế, khi so sánh 2 vùng phải xét cả tuổi bề mặt, kích thước hố được đếm và lịch sử các lớp phủ. Một đồng bằng ít hố có thể đã được trải lại bằng dung nham muộn hơn cao nguyên bên cạnh.\r\n"
+          ]
+        ],
+        [
+          92,
+          7,
+          [
+            "Ví dụ nổi bật là bồn địa Nam Cực – Aitken ở mặt xa. Chính nơi ít biển bazan lại có một trong những dấu tích va chạm lớn nhất trên Mặt Trăng.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "## Vì sao dung nham dễ tràn lên mặt gần hơn?\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Một vụ va chạm có thể tạo ra vùng trũng rộng và làm nứt vỏ. Để biến vùng ấy thành biển bazan, còn phải có đá nóng chảy từ sâu bên dưới, có đường cho magma đi lên và có đủ vật liệu để phủ đáy bồn địa.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "### Đo lớp vỏ từ trên quỹ đạo\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Hai tàu của sứ mệnh GRAIL bay nối nhau quanh Mặt Trăng. Khi đi qua những vùng có phân bố khối lượng khác nhau, chúng chịu lực hút hơi khác nhau. Những thay đổi rất nhỏ về khoảng cách giữa 2 tàu giúp dựng bản đồ trường trọng lực.\r\n"
+          ]
+        ],
+        [
+          110,
+          19,
+          [
+            "Kết hợp trường trọng lực với địa hình và ước tính mật độ đá, các nhà nghiên cứu suy ra độ dày lớp vỏ. Vỏ dày hơn ở phần lớn mặt xa là một trở ngại có thể ảnh hưởng tới đường đi của magma. Đây là suy luận từ mô hình, không phải kết quả khoan xuyên cả 2 bán cầu.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "### Khi Trái Đất còn rất nóng\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Theo giả thuyết va chạm lớn, vật liệu tạo nên Mặt Trăng có liên quan đến một vụ va chạm dữ dội trong lịch sử sơ khai của Trái Đất. Khi đó Trái Đất nóng hơn và Mặt Trăng ở gần hơn hiện nay.\r\n"
+          ]
+        ],
+        [
+          136,
+          13,
+          [
+            "Arpita Roy và cộng sự đề xuất rằng nếu Mặt Trăng sớm quay đồng bộ, bức xạ nhiệt từ Trái Đất có thể làm mặt gần nguội chậm hơn. Sự chênh lệch nhiệt độ có thể ảnh hưởng đến nơi các hợp chất chứa nhôm và canxi ngưng tụ, góp phần tạo khác biệt ban đầu trong lớp vỏ.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Để đánh giá giả thuyết này, phải xét thời điểm quay đồng bộ, thời gian Trái Đất duy trì nhiệt độ cao và mức độ vật liệu trên Mặt Trăng non trẻ trộn lẫn. Chỉ từ việc hôm nay ta luôn nhìn thấy cùng một phía, không thể suy ra chính xác từng điều kiện lúc bấy giờ.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "### Nguồn nhiệt bên trong\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Một phần mặt gần quanh khu vực Đại Dương Bão Tố tập trung nhiều nguyên tố như thori. Nhiệt do phân rã phóng xạ có thể góp phần duy trì nóng chảy ở sâu bên dưới. Phân bố nguồn nhiệt và độ dày lớp vỏ vì vậy liên quan đến 2 khâu khác nhau. Một khâu tạo magma, khâu kia ảnh hưởng khả năng magma lên tới bề mặt.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "## Mẫu đá Hằng Nga 6 kể chuyện gì?\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Muốn biết một vùng tối nhìn từ quỹ đạo có tuổi bao nhiêu, các nhà địa chất có thể đếm hố va chạm rồi so với những vùng đã có mẫu định tuổi. Càng ít mẫu ở mặt xa, việc kiểm tra quan hệ giữa số hố và tuổi đá tại đó càng khó.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "### Đưa mẫu về từ phía bị che khuất\r\n"
+          ]
+        ],
+        [
+          164,
+          21,
+          [
+            "Khi tàu đáp ở mặt xa, chính Mặt Trăng chắn đường truyền trực tiếp về Trái Đất. Sứ mệnh Hằng Nga 6 của Trung Quốc dùng vệ tinh chuyển tiếp để duy trì liên lạc trong những giai đoạn cần thiết.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Năm 2024, Hằng Nga 6 đưa về Trái Đất các mẫu thu tại bồn địa Apollo nằm trong bồn địa Nam Cực – Aitken. Đây là lần đầu tiên một sứ mệnh đưa được mẫu từ mặt xa về để phân tích trong phòng thí nghiệm.\r\n"
+          ]
+        ],
+        [
+          190,
+          21,
+          [
+            "Trong đất bề mặt có thể lẫn cả mảnh đá do va chạm hất tới từ nơi khác. Bởi vậy, xác định tuổi một mảnh đá và xác định tuổi lớp dung nham tại điểm lấy mẫu là 2 bước liên quan nhưng không đồng nhất.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "### Một lần phun trào cách đây khoảng 2,8 tỷ năm\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Nghiên cứu đăng trên _Nature_ về các mảnh bazan Hằng Nga 6 xác định hoạt động núi lửa ở vùng lấy mẫu cách đây khoảng 2,8 tỷ năm. Con số ấy nói về thời điểm đá bazan hình thành, không phải tuổi của vụ va chạm tạo nên toàn bộ bồn địa.\r\n"
+          ]
+        ],
+        [
+          218,
+          13,
+          [
+            "Như vậy, ở nơi có ít biển tối vẫn từng có magma lên đến bề mặt khá muộn trong lịch sử Mặt Trăng. Giả thuyết nào cho rằng lớp vỏ mặt xa chặn mọi hoạt động phun trào đều gặp khó khăn trước chính những mảnh đá này.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Một điểm lấy mẫu chưa đại diện cho cả bán cầu. Cần đối chiếu tuổi và thành phần đá ở nhiều vùng, nhất là những nơi độ dày vỏ và hàm lượng nguyên tố sinh nhiệt khác nhau. Khi ấy mới có thể tách rõ hơn vai trò của nguồn magma với vai trò của đường dẫn lên mặt đất.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "## Một lời giải cần giải thích cả 2 mặt\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "Bản đồ cho thấy dung nham đã phủ nơi nào. Trọng lực giúp ước tính bên dưới lớp phủ ấy có gì. Mẫu đá cho biết một phần dung nham đã nguội từ bao giờ. Đặt 3 loại bằng chứng cạnh nhau, câu hỏi đã cụ thể hơn. Vì sao cả 2 mặt đều từng có núi lửa, nhưng chỉ mặt gần có những biển bazan rộng đến mức ta nhận ra bằng mắt thường từ Trái Đất?\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          242,
+          17,
+          [
+            "– [Trái Đất sẽ ra sao nếu mất Mặt Trăng?](https://nhavan.vn/bai-viet/pha-huy-mat-trang)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T05:30:05.109069+07:00"
     }
   },
   "kind": "edit",
   "task": "G25 – Biên tập bài 1 đến 4 theo hàng đợi 20261231",
-  "next": "Hoàn tất biên tập và tự kiểm"
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T05:30:05.109069+07:00"
 }

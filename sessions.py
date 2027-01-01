@@ -27,6 +27,36 @@ def sha(b):
     return hashlib.sha256(b).hexdigest()
 
 
+def body_words(raw):
+    text=raw.decode('utf-8-sig').replace('\r\n','\n')
+    text=re.sub(r'\A---\n.*?\n---(?:\n|$)','',text,count=1,flags=re.S)
+    text=re.sub(r'(?m)^(?:image:|#{1,6}\s).*$', '', text)
+    text=re.sub(r'(?im)^_?Đọc thêm[.:]?_?\s*\n(?:\s*[–-] \[.*?\]\([^)]+\)\s*)+\Z','',text)
+    text=re.sub(r'!\[[^\]]*\]\([^)]+\)|https?://[^\s)]+','',text)
+    return sum(bool(re.search(r'[^\W_]',word)) for word in text.split())
+
+
+def check_cut(old,new,exception=None):
+    a,b=body_words(old),body_words(new)
+    need(10*b>=7*a,f'Cắt quá 30% thân bài: {a} → {b}')
+    if 5*b<4*a:
+        need(isinstance(exception,dict) and exception.get('category') in ('lan man','lặp lại','sai thông tin khoa học')
+             and all(isinstance(exception.get(k),str) and exception[k].strip() for k in ('location','reason')),
+             f'Cắt quá 20% thân bài: {a} → {b}. Cần chỉ rõ vị trí và căn cứ ngoại lệ')
+        if exception['category']=='sai thông tin khoa học':
+            need(isinstance(exception.get('source'),str) and exception['source'].strip(),
+                 'Thiếu nguồn đối chiếu thông tin khoa học sai')
+    return dict(before=a,after=b,exception=exception if 5*b<4*a else None)
+
+
+def check_baseline(name,sid,new,exception):
+    need(isinstance(sid,str) and re.fullmatch(STAMP,sid),'Sai mã phiên gốc')
+    original=load(H/(sid+'.json'))['articles'][name]
+    raw=(T/sid/name).read_bytes()
+    need(sha(raw)==original['before'],'Sai SHA gốc '+name)
+    return dict(session_id=sid,sha256=sha(raw),**check_cut(raw,new,exception))
+
+
 def now():
     return datetime.now(TZ)
 
@@ -405,6 +435,10 @@ def main(argv):
             need(new and new==new.rstrip(b' \t\r\n'),'Chạy session trim-eof rồi tính lại SHA: '+name)
             need(sha(old)==item['before'] and note['summary'] and note['reason'] and note['checks'] and isinstance(note['sources'],list),name)
             need(note['sha256']==sha(new),'Bản giao đã đổi '+name)
+            item['body_review']=check_cut(old,new,note.get('cut_exception'))
+            if 'baseline_session' in note or 'baseline_review' in item:
+                sid=note.get('baseline_session',item.get('baseline_review',{}).get('session_id'))
+                item['baseline_review']=check_baseline(name,sid,new,note.get('cut_exception'))
             item.update(summary=note['summary'],reason=note['reason'],checks=note['checks'],sources=note['sources'],
                         after=sha(new),delta=delta(old,new),state='editing',saved=t.isoformat())
         if a.cmd=='checkpoint':
@@ -415,6 +449,12 @@ def main(argv):
             need(item.get('after')==sha(source(van,name)), 'Chưa chốt hoặc tệp đã đổi '+name)
             need(not source(van,name).endswith((b'\r',b'\n',b' ',b'\t')),'Thừa ký tự cuối '+name)
             need(item['before']==sha((T/a.sid/name).read_bytes()),'Sai bản sao '+name)
+            item['body_review']=check_cut((T/a.sid/name).read_bytes(),source(van,name),
+                                          item.get('body_review',{}).get('exception'))
+            if 'baseline_review' in item:
+                ref=item['baseline_review']
+                need(check_baseline(name,ref['session_id'],source(van,name),ref['exception'])==ref,
+                     'Sai đối chiếu đầu đợt '+name)
             item['state']='qa-required' if item['before']!=item['after'] else 'unchanged'
         doc.update(closed=t.isoformat(),next='QA độc lập các tệp đã sửa')
         publish(doc)

@@ -1,0 +1,151 @@
+{
+  "session_id": "20270101-065808",
+  "started": "2027-01-01T06:58:08.421206+07:00",
+  "version": "1.3.14",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "ban-chat-thien-tong.md": {
+      "before": "3ca5cc09c794af2467a0a6e997b15556fec950c3cf78d7733d7ae7e20bc1f2c3",
+      "state": "qa-required",
+      "summary": "Phục hồi bối cảnh dịch kinh và phân giáo, tự viện và giới luật ở dòng 43–105, đường truyền thừa và công án, vấn đề bất nhị và hành xử ở dòng 107–169, vô niệm và giới hạn của thế tục hóa ở dòng 171–241. Đối chiếu Hershock, Thompson và bản kinh về vô ngã. Giữ riêng lịch sử văn bản với cách ứng dụng.",
+      "body_review": {
+        "before": 4892,
+        "after": 7016,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20261231-054442",
+        "sha256": "ad394904fbf4bc14c9ba78618db1d8877607f26f3be5657da3930033cce3c350",
+        "before": 8766,
+        "after": 7016,
+        "exception": null
+      },
+      "reason": "Khôi phục nội dung bị lược quá mức, giữ đính chính và siêu dữ liệu hiện hành.",
+      "checks": [
+        "Đã đối chiếu SHA gốc và hiện hành, ảnh và YAML giữ nguyên, không lỗi Markdown",
+        "Thân bài gốc 8766, trước khôi phục 4892, sau 7016"
+      ],
+      "sources": [
+        "https://plato.stanford.edu/entries/buddhism-chan/",
+        "https://ads.google.com/aw/keywordplanner/home",
+        "https://iep.utm.edu/huineng/",
+        "https://plato.stanford.edu/entries/buddhism-huayan/",
+        "https://suttacentral.net/sn22.59/en/sujato"
+      ],
+      "after": "cc8e17f13876bd5eec78039fe956f4cb334dac7dad6ed9cfb9ba52c144578253",
+      "delta": [
+        [
+          50,
+          0,
+          [
+            "### Người đọc kinh gặp một khó khăn gì?\r\n",
+            "\r\n",
+            "Nếu lần đầu tiếp xúc với Phật giáo qua một cuốn kinh, ta dễ hình dung người dịch chỉ cần tìm được chữ tương ứng trong tiếng mình là đã làm xong việc. Đến khi có thêm một cuốn kinh nữa, cũng được giới thiệu là lời Phật dạy, người đọc có thể gặp những lời chỉ dẫn thoạt nhìn rất khó đặt cạnh nhau.\r\n",
+            "\r\n",
+            "Trong một bài, người nghe được hướng dẫn theo dõi tỉ mỉ những gì đang xảy ra nơi thân và tâm. Ở một bài khác, điều được nhấn mạnh lại là đừng nắm giữ ngay cả những điều vừa được đem ra phân tích. Nên bắt đầu từ việc phân biệt cho thật rõ hay từ việc buông sự phân biệt ấy? Nếu một vị thầy khuyên người này học thêm, gặp người kia lại bảo tạm gác sách xuống, ta còn có thể hỏi thầy vì sao. Với những bản kinh đến từ nhiều nơi, qua nhiều người dịch và cách nhau nhiều đời, hỏi ai bây giờ?\r\n",
+            "\r\n",
+            "Một cách giải quyết trong lịch sử Phật giáo Trung Hoa là sắp các lời dạy theo đối tượng được nghe, theo những bước đường tu hay theo cách mỗi bản kinh trình bày điều được xem là rốt ráo. Công việc ấy thường được gọi là phán giáo. Tùy cách sắp mà một bản kinh có thể giữ vị trí khác nhau trong những hệ thống khác nhau.\r\n",
+            "\r\n",
+            "Người học hôm nay có thể mở mục lục một bộ sách đã in đủ và đi ngay tới phần cần tìm. Người từng chờ một bản kinh được dịch, nghe nói ở một ngôi chùa xa có bản dịch khác rồi tìm đến đối chiếu, hẳn gặp chữ kinh điển trong một hoàn cảnh khác hẳn. Chính những câu hỏi do kinh điển đặt ra cũng góp phần hình thành các truyền thống giảng dạy trên đất Trung Hoa.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          72,
+          0,
+          [
+            "### Một người học sống giữa những ai?\r\n",
+            "\r\n",
+            "Đọc những câu chuyện nhà Thiền, ta thường nhớ một vị thầy, một người học và một câu đáp. Ít ai kể trước buổi gặp người học đã ngủ ở đâu, ăn cùng những ai, nhờ đâu biết giờ đến nghe giảng, khi đau ốm có ai thay phần việc của mình. Đặt những câu hỏi tầm thường ấy, một ngôi chùa với bao nhiêu người bỗng hiện ra quanh 2 nhân vật.\r\n",
+            "\r\n",
+            "Có những việc người mới đến không thể tự ngồi yên rồi biết. Chỗ nào dành cho khách, vật dụng nào thuộc về đại chúng, lúc có việc phải rời chúng thì thưa với ai? Ở trong cùng một nhà, chỉ việc người này muốn thức khuya đọc sách trong khi người kia phải dậy sớm cũng đã cần một cách thu xếp.\r\n",
+            "\r\n",
+            "Trong mục từ về Thiền tông, Peter Hershock nhắc tới những quy định sinh hoạt thường được gọi là thanh quy và mối liên hệ trong truyền thống giữa thanh quy với Bách Trượng. Ở đây cũng nên giữ cách đọc thận trọng như khi đọc một phả hệ. Việc người sau quy một nếp sống về một vị tổ không có nghĩa từng điều khoản trong những bản văn lưu hành về sau đều được chính tay vị ấy viết xuống.\r\n",
+            "\r\n",
+            "Điều đáng chú ý là những câu nói có vẻ bất chấp khuôn phép của một số thiền sư được lưu truyền ngay trong những cộng đồng có giới luật và quy củ. Một lời đáp trong cuộc gặp riêng, đem tách khỏi nếp sống chung ấy rồi dùng làm phép xử sự với tất cả mọi người, có thể đưa ta đi khá xa khỏi hoàn cảnh của người nói.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          91,
+          0,
+          [
+            "\r\n",
+            "### Từ cuộc gặp riêng đến một công án\r\n",
+            "\r\n",
+            "Bản ghi một cuộc đối đáp có ít nhất 2 đời sống. Ở lần đầu, nếu cuộc gặp đã diễn ra như lời kể, câu đáp dành cho một người đang đứng trước vị thầy. Đến lúc được ghi lại, nó đến với những người không có mặt hôm ấy, có thể cách người hỏi đầu tiên hàng trăm năm.\r\n",
+            "\r\n",
+            "Trong đời sống thứ hai ấy, một lời đáp cũ lại trở thành câu hỏi cho người đọc mới. Vì sao thầy không đáp thẳng điều người kia hỏi? Vì sao cùng một việc, ở một cuộc gặp khác, thầy lại nói khác đi? Người đọc có thể nhớ thuộc lòng lời đáp mà chưa biết phải làm gì trước tình thế đã khiến câu ấy được thốt ra.\r\n",
+            "\r\n",
+            "Chữ công án thường được dùng để nói đến những trường hợp được nêu lên cho người học cùng xem xét như vậy. Trong tiếng Nhật, ta gặp cách đọc kōan. Nhìn một công án in riêng giữa trang giấy, ta dễ coi đó là một câu đố mà người soạn đã cất đáp án ở cuối sách. Đọc cả lời dẫn, lời bình và bài kệ đi kèm trong một tập công án, ta lại thấy đã có nhiều người tham dự vào việc đặt câu hỏi cho mình.\r\n",
+            "\r\n",
+            "Những bản ghi đối đáp còn tìm được độc giả trong giới văn nhân. Hershock lưu ý đến sự gặp gỡ giữa hình thức văn chương này và mối quan tâm của người có học ở Trung Hoa. Sang đời Tống, nhà Thiền có vị trí đáng kể trong những tự viện được triều đình bảo trợ. Chỉ đọc chuyện những vị thầy sống xa chốn đô hội, ta khó thấy được phần lịch sử ấy.\r\n",
+            "\r\n",
+            "Điều này cũng giúp giải thích một nghịch cảnh nhỏ trong việc đọc sách. Thầy trò có thể chỉ gặp nhau trong chốc lát. Để một người cách họ nhiều thế kỷ còn biết đến giây phút ấy, phải có người nhớ, người chép, người lựa giữa những bản kể, người khắc in và cả người thấy đáng giữ một cuốn sách trên kệ. Khó có thể kể chuyện truyền dạy của nhà Thiền mà bỏ hết những người làm việc với chữ nghĩa.\r\n"
+          ]
+        ],
+        [
+          117,
+          0,
+          [
+            "\r\n",
+            "### Không chia đôi có phải là không phân biệt điều nên làm?\r\n",
+            "\r\n",
+            "Nếu chiếc bát của người bên cạnh trước mặt mình đã cạn, ta vẫn phải biết bát nào còn cơm, bát nào đã hết mới có thể mời họ dùng thêm. Nếu nghe họ bảo đã no, mình còn phải nhận ra sự khác nhau giữa chiếc bát trống của người đã ăn đủ và chiếc bát trống của người chưa được chia phần.\r\n",
+            "\r\n",
+            "Đây là một việc nhỏ để thấy 2 cách dùng chữ phân biệt. Ta cần nhìn rõ những khác nhau trong một tình thế. Còn từ một lần người kia không nhận bát cơm mình đưa mà nghĩ họ thuộc hạng người kiêu ngạo, lần sau cứ thấy họ là thôi không mời nữa, ta đã làm thêm một việc khác. Nhận định trong một buổi đã đi trước cả việc nhìn xem hôm nay người ấy ra sao.\r\n",
+            "\r\n",
+            "Vấn đề từng khiến những nhà tư tưởng trong Phật giáo bận tâm còn đi xa hơn. Nếu cứ hành động tự nhiên theo điều đang khởi lên đã có thể gọi là tự do, lấy gì phân biệt một hành động giúp người với một cơn giận cũng bộc phát hết sức tự nhiên? Trong phần bàn về đạo đức của nhà Thiền, Hershock nhắc đến băn khoăn này ở Tông Mật.\r\n",
+            "\r\n",
+            "Bởi vậy, người đọc có lý do để dè dặt khi gặp lời khuyên cứ làm theo tâm mình. Ngay lúc nổi giận, điều mình muốn làm nhất có thể là nói cho người kia một câu thật đau. Cũng ngay lúc ấy, mình có thể nhận ra người đã làm mình giận đang đứng trước mặt con nhỏ của họ. Việc nhận ra thêm một người có mặt trong phòng đôi khi đã đủ làm ta đổi cách nói.\r\n",
+            "\r\n",
+            "Đó là một ví dụ để suy nghĩ về hành xử, chưa phải lời định nghĩa bất nhị. Muốn biết những người thuộc một truyền thống cụ thể dùng chữ ấy ra sao, cần trở lại với những cặp khái niệm họ đang bàn và điều họ muốn tháo gỡ trong từng trường hợp.\r\n"
+          ]
+        ],
+        [
+          156,
+          0,
+          [
+            "### Vô niệm có phải là đầu óc trống không?\r\n",
+            "\r\n",
+            "Có người thử ngồi xuống với quyết tâm trong ít phút sẽ không nghĩ tới điều gì. Vừa ngồi đã nhớ tới một việc chưa làm. Dẹp được việc ấy lại tự hỏi từ nãy đến giờ đã yên được bao lâu. Đến khi nhận ra câu hỏi vừa rồi cũng là một ý nghĩ, người ấy bắt đầu thấy việc ngồi yên thật khó.\r\n",
+            "\r\n",
+            "Nếu cứ đếm xem còn bao nhiêu ý nghĩ để biết đã gần vô niệm tới đâu, ta có thể bỏ qua điều quan trọng trong cách _Kinh Pháp Bảo Đàn_ dùng chữ này. John Thompson lưu ý rằng vô niệm trong mạch giảng ấy khác với mất khả năng cảm nhận hay hành động mà chẳng cần suy xét. Người học vẫn nhận ra điều đang xảy ra. Vấn đề là điều vừa hiện lên sẽ trói buộc cách mình đáp lại đến đâu.\r\n",
+            "\r\n",
+            "Chẳng hạn, một người từng mượn sách của ta rất lâu chưa trả vừa tới cửa. Nhìn thấy họ, ta nhớ ngay đến cuốn sách. Không nhất thiết phải quên cuốn sách mới mở cửa được. Nhưng nếu tin chắc họ lại tới mượn một thứ khác, có thể ta đã kịp nghĩ xong cả lời từ chối trước khi nghe họ lên tiếng.\r\n",
+            "\r\n",
+            "Hôm nay người ấy mang sách đến trả, lại còn kẹp giữa 2 trang một tờ giấy muốn hỏi về chỗ đã đọc. Ta cần nhớ cuốn sách ấy mới có thể cùng họ giở đúng trang. Cũng cái trí nhớ vừa giúp ta tìm trang sách, nếu chỉ giữ lấy chuyện họ trễ hẹn, có thể khiến ta lỡ mất một buổi cùng đọc.\r\n",
+            "\r\n",
+            "Ví dụ ấy còn có một mặt kia. Nếu ngày mai cần dùng sách để lên lớp, ta vẫn có thể nói rõ lần sau xin trả đúng hẹn. Thôi để một điều đã qua định đoạt trước tất cả những gì sắp đến không đòi ta bỏ luôn trí nhớ, sự cân nhắc hay trách nhiệm đối với việc ngày mai.\r\n",
+            "\r\n",
+            "Đọc trở lại hình ảnh đèn và ánh sáng, ta thấy lý do câu chuyện không khép lại ở chỗ người học đã ngồi được bao lâu. Đang đi, đứng, ngồi hay nằm, lúc tiếp khách hay làm công việc vẫn làm trong ngày, người ấy còn có dịp xem lại điều mình tưởng đã hiểu trong giờ ngồi thiền.\r\n",
+            "\r\n"
+          ]
+        ],
+        [
+          190,
+          0,
+          [
+            "### Khi một cách thực tập được mang sang nơi khác\r\n",
+            "\r\n",
+            "Hình dung một người tới học ở chùa vào ngày cuối tuần. Lúc trở về, chị chỉ cho mẹ cách ngồi sao cho đỡ mỏi và cùng mẹ để ý vài hơi thở. Bà mẹ chưa đọc bài kinh nào con vừa học, cũng chưa có ý định tới chùa. Vậy mà từ hôm ấy, 2 mẹ con có thêm một lúc ngồi bên nhau mỗi sáng.\r\n",
+            "\r\n",
+            "Nếu có người hỏi bà đang tập gì, câu trả lời giản dị nhất có lẽ là con gái chỉ cho tôi cách ngồi và thở. Nếu hỏi người con học ở đâu, chị có thể nhắc tên ngôi chùa, người đã hướng dẫn và lời dặn khi đứng lên tiếp tục công việc. Cùng một buổi ngồi, lần theo người dạy và hỏi ý nguyện của người học đưa tới những câu trả lời khác nhau. Cả 2 đều cần nếu muốn kể cho trọn việc một cách thực tập đi từ nơi này tới nơi khác.\r\n",
+            "\r\n",
+            "Khi soạn một khóa học cho nhiều người, những lựa chọn ấy càng rõ. Người soạn giữ lại thời gian ngồi, đổi cách xưng hô, bỏ phần tụng đọc và dành thêm giờ để người học kể về những khó khăn ở chỗ làm. Đó đã là những quyết định về nội dung. Người học có quyền biết phần nào đến từ truyền thống được nhắc tên, phần nào do người phụ trách khóa học đặt ra cho lớp này.\r\n",
+            "\r\n",
+            "Có những việc nhìn từ bên ngoài tưởng chỉ là thay cách trình bày. Chẳng hạn, trước giờ ngồi ở chùa, một người có thể đã nhận giới, sau giờ ngồi lại gặp thầy để hỏi về cách xử sự với người thân. Trong lớp ngắn hạn, người ấy chỉ được hỏi có thấy dễ chịu hơn lúc mới vào phòng không. Thay câu hỏi cuối buổi cũng là thay điều được dùng để nhận biết một buổi học có ích.\r\n",
+            "\r\n",
+            "Người muốn bớt mỏi mệt hoàn toàn có thể tìm đến một lớp vừa sức mình. Còn nếu từ kết quả của lớp ấy mà kết luận người trong nhà Thiền bao đời nay ngồi cũng chỉ để bớt mệt, ta đã lấy mục đích của người đến sau trả lời thay cho người đi trước.\r\n",
+            "\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:59:21.923024+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G21 – Khôi phục bối cảnh truyền dạy, giáo lý, vô niệm và thiền tập ngoài tôn giáo, giữ toàn văn hiện hành",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T06:59:21.923024+07:00"
+}

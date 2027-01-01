@@ -1,0 +1,1175 @@
+{
+  "session_id": "20270101-060630",
+  "started": "2027-01-01T06:06:30.497234+07:00",
+  "version": "1.3.12",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "mat-troi-giam-luong.md": {
+      "before": "4832793900431530f87c742bf3f449d33d80e02b70a40d31ad463610d873e23b",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: khoi luong mat troi, chu ky milankovitch.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Mặt Trời nhẹ đi, Trái Đất có lạnh hơn?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · mặt trời mất khối lượng = 0 – 10 · 20270101-060655.csv · Mặt Trời nhẹ đi, Trái Đất có lạnh hơn?",
+        "Bổ sung tags: khoi luong mat troi, chu ky milankovitch."
+      ],
+      "sources": [
+        "https://science.nasa.gov/sun/facts/",
+        "https://arxiv.org/abs/0801.4031",
+        "https://science.nasa.gov/climate-change/causes/",
+        "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "63291ba6981c25269b05491a995c1912df7493d1f87431974963a0ea5bb5f05a",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Mặt Trời nhẹ đi, Trái Đất có lạnh hơn?\r\n",
+            "description: Mặt Trời mất khối lượng làm quỹ đạo Trái Đất rộng dần. Vì sao lượng nắng nhận được vẫn có thể tăng và điều ấy có liên quan đến khí hậu hiện nay hay không?\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - khoi luong mat troi\r\n",
+            "  - chu ky milankovitch\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Mỗi giây Mặt Trời mất đi hàng triệu tấn khối lượng. Sức hút yếu dần, quỹ đạo Trái Đất rộng dần. Cứ theo lẽ càng ngồi xa bếp lửa càng lạnh, hẳn một ngày hành tinh của chúng ta sẽ rét cóng?_\r\n"
+          ]
+        ],
+        [
+          22,
+          15,
+          [
+            "Câu hỏi của độc giả Corina Gherasimescu có một chi tiết dễ bị bỏ quên. Trong lúc Trái Đất lùi ra xa, bếp lửa cũng thay đổi. Suốt phần lớn quãng đời Mặt Trời còn đốt hydro trong lõi, độ sáng tăng nhanh hơn mức quỹ đạo giãn ra có thể bù lại.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "## Một mét vuông ở Trái Đất nhận bao nhiêu nắng?\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Hãy tưởng tượng có một mặt cầu trong suốt bao quanh Mặt Trời, bán kính vừa bằng khoảng cách từ Mặt Trời đến Trái Đất. Toàn bộ năng lượng ánh sáng phát ra theo mọi hướng phải đi qua mặt cầu ấy.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Nếu giữ nguyên công suất phát sáng mà tăng bán kính lên gấp đôi, cùng lượng năng lượng phải trải trên diện tích gấp 4. Một tấm hứng nhỏ đặt vuông góc với tia nắng chỉ còn nhận được một phần tư công suất trước kia.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "### Từ tấm hứng đến cả hành tinh\r\n"
+          ]
+        ],
+        [
+          48,
+          13,
+          [
+            "Ở khoảng cách trung bình hiện nay, mỗi mét vuông đặt vuông góc với nắng phía trên khí quyển nhận khoảng 1.361 watt. Nhưng Trái Đất chắn ánh sáng bằng một tiết diện hình đĩa, trong khi có cả một mặt cầu để tỏa nhiệt.\r\n"
+          ]
+        ],
+        [
+          64,
+          15,
+          [
+            "Chia cho tỷ lệ diện tích là 4, ta được trung bình khoảng 340 watt trên mét vuông cho toàn hành tinh. Một phần lại bị mây, băng và các bề mặt khác phản xạ. Phần còn lại làm ấm đất, nước và khí quyển.\r\n"
+          ]
+        ],
+        [
+          82,
+          11,
+          [
+            "Muốn biết nhiệt độ bề mặt, còn phải xét năng lượng thoát ra ngoài bằng cách nào. Một hành tinh có nhiều khí hấp thụ hồng ngoại có thể có bề mặt ấm hơn hành tinh nhận cùng lượng nắng nhưng có khí quyển khác.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "### Hai kiểu thay đổi của Mặt Trời\r\n"
+          ]
+        ],
+        [
+          98,
+          3,
+          [
+            "Trong chu kỳ hoạt động khoảng 11 năm, số vết đen và độ sáng của các vùng xung quanh chúng thay đổi. Dao động nhỏ này chồng lên một quá trình chậm hơn rất nhiều.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Quá trình chậm ấy gắn với thành phần hóa học trong lõi. Trước khi nhìn vào đó, hãy thử tính xem Trái Đất phải lùi bao xa mới bù được một mức tăng độ sáng cho trước.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "## Quỹ đạo thay đổi thì khí hậu đổi thế nào?\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Giả sử công suất phát sáng tăng 10%. Để mỗi mét vuông vẫn nhận như cũ, diện tích mặt cầu tưởng tượng cũng phải tăng 10%. Vì diện tích tỷ lệ với bình phương bán kính, khoảng cách phải tăng theo căn bậc hai của 1,1, tức gần 4,9%.\r\n"
+          ]
+        ],
+        [
+          110,
+          19,
+          [
+            "Ở khoảng cách trung bình gần 150 triệu kilômét hiện nay, đó là hơn 7 triệu kilômét. Con số này là mốc so sánh, chưa phải dự báo về quỹ đạo.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "### Lùi xa và đổi mùa là 2 chuyện khác nhau\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Quỹ đạo Trái Đất vốn không phải đường tròn. Hiện nay hành tinh gần Mặt Trời nhất vào đầu tháng một, giữa mùa đông Bắc bán cầu. Khi ấy Nam bán cầu lại đang trải qua mùa hè.\r\n"
+          ]
+        ],
+        [
+          136,
+          15,
+          [
+            "Nguyên nhân chính tạo mùa là độ nghiêng trục quay. Bán cầu ngả về phía Mặt Trời có ngày dài hơn và nhận nắng với góc cao hơn. Cùng một chùm tia trải trên diện tích nhỏ hơn nên mỗi mét vuông nhận được nhiều năng lượng hơn.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Trong những khoảng thời gian hàng chục nghìn năm trở lên, hướng trục quay, độ nghiêng trục và độ lệch tâm quỹ đạo cùng biến đổi. Các chu kỳ Milankovitch làm thay đổi cách nắng phân bố theo mùa và vĩ độ.\r\n"
+          ]
+        ],
+        [
+          156,
+          15,
+          [
+            "Với một khối băng ở vĩ độ cao, mùa hè có đủ mát để một phần tuyết mùa đông còn lại đến năm sau hay không là chuyện quan trọng. Trung bình nắng của cả hành tinh có thể che khuất khác biệt ấy.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Một khi băng phủ rộng, ánh sáng phản xạ tăng, góp phần làm lạnh thêm. Khi băng rút, đất và nước sẫm màu lộ ra, hấp thụ nhiều nắng hơn. Những phản hồi như vậy khiến khí hậu không đơn giản đi đúng nhịp với một thay đổi nhỏ của quỹ đạo.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "## Mặt Trời vừa nhẹ đi vừa sáng lên bằng cách nào?\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Năng lượng rời Mặt Trời mang theo một phần khối lượng tương đương. Lấy công suất bức xạ khoảng 3,8 nhân 10 mũ 26 watt chia cho bình phương tốc độ ánh sáng, ta được khoảng 4,2 triệu tấn mỗi giây. Ngoài ra còn có vật chất thoát đi trong gió Mặt Trời.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "### Hàng triệu tấn so với bao nhiêu?\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Khối lượng Mặt Trời gần 2 nhân 10 mũ 30 kilôgam. Riêng phần tương đương năng lượng ánh sáng phát trong 1 năm chỉ bằng khoảng 7 phần trong 100 nghìn tỷ khối lượng ấy.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Khi một ngôi sao mất khối lượng đều theo mọi hướng và rất chậm so với một vòng quỹ đạo, bán trục lớn quỹ đạo hành tinh tăng gần tỷ lệ nghịch với khối lượng sao còn lại. Nếu chỉ tính phần bức xạ vừa nêu, mức tăng ở quỹ đạo Trái Đất vào khoảng 1 xentimét mỗi năm.\r\n"
+          ]
+        ],
+        [
+          186,
+          33,
+          [
+            "Không có cú đẩy nào vào cuối mỗi vòng quay. Hành tinh vẫn chuyển động trong trường hấp dẫn đang yếu đi rất chậm. Con số 1 xentimét là phần thay đổi do một cơ chế, không phải chênh lệch giữa 2 lần lấy thước đo khoảng cách vào 2 ngày bất kỳ.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "### Điều thay đổi trong lõi\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Phản ứng tổng hợp hydro để lại heli. Khi thành phần lõi thay đổi, số hạt tự do trên cùng một đơn vị khối lượng cũng thay đổi. Lõi co lại, nóng hơn và tốc độ giải phóng năng lượng tăng. Một Mặt Trời nhẹ hơn đôi chút vì thế vẫn có thể tỏa sáng mạnh hơn.\r\n"
+          ]
+        ],
+        [
+          226,
+          21,
+          [
+            "Đó là lý do không thể lấy mức giảm khối lượng rồi suy ra độ sáng tương lai bằng cách so với một ngôi sao trẻ có khối lượng thấp hơn. Bên trong 2 ngôi sao ấy không giống nhau.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Về sau, tới giai đoạn sao khổng lồ đỏ, Mặt Trời sẽ mất vật chất mạnh hơn nhiều. Khi đó quỹ đạo có thể nới rộng đáng kể. Nhưng lớp ngoài của ngôi sao cũng nở ra và tương tác thủy triều có thể lấy bớt năng lượng quỹ đạo. Muốn biết Trái Đất có bị nuốt hay không phải tính cả các tác động ấy.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "## Đi xa hơn có đủ để tránh nóng không?\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "Trong quãng đời còn lại của giai đoạn đốt hydro ở lõi, tác động làm mát do quỹ đạo rộng ra quá nhỏ để theo kịp mức tăng độ sáng. Trái Đất có thể mất điều kiện duy trì đại dương trên bề mặt từ rất lâu trước khi Mặt Trời thành sao khổng lồ đỏ.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Còn với sự nóng lên trong vài thế hệ gần đây, phải so những đại lượng đo được trong chính quãng thời gian đó. Bức xạ Mặt Trời không có xu thế tăng đủ để giải thích mức ấm lên quan sát được. Nguyên nhân chính là lượng khí nhà kính tăng do hoạt động của con người.\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "– [Einstein giải thích lực hấp dẫn Newton ra sao?](https://nhavan.vn/bai-viet/luat-hap-dan-co-ban)\r\n"
+          ]
+        ],
+        [
+          262,
+          9,
+          [
+            "– [Vì sao mùa đông trời tối nhanh hơn?](https://nhavan.vn/bai-viet/mua-dong-toi-nhanh)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:10:55.765410+07:00"
+    },
+    "mat-xich-lo-den.md": {
+      "before": "495ecd86842eb359d4ded73b333d9d3104b4c2d0573bbdaefc4e35b0e02e3edc",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: omega centauri, lo den khoi luong trung gian.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Lỗ đen khối lượng trung gian ẩn ở đâu?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · lỗ đen khối lượng trung gian = 0 – 10 · 20270101-060655.csv · Lỗ đen khối lượng trung gian ẩn ở đâu?",
+        "  W L44: kiểm tra thuật ngữ có thông dụng: LIGO",
+        "  W L46: kiểm tra thuật ngữ có thông dụng: LIGO",
+        "Bổ sung tags: omega centauri, lo den khoi luong trung gian."
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s41586-024-07511-z",
+        "https://www.nature.com/articles/s41586-024-08017-4",
+        "https://arxiv.org/abs/2009.01075",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "ff6024fac9951a4e9050dd96e33a5484e98171c5b81440a64b366d6188a10f03",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Lỗ đen khối lượng trung gian ẩn ở đâu?\r\n",
+            "description: Từ sóng hấp dẫn của một vụ hợp nhất đến 7 ngôi sao chạy nhanh ở tâm cụm Omega Centauri, các nhà thiên văn cân lỗ đen khối lượng trung gian bằng cách nào?\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - omega centauri\r\n",
+            "  - lo den khoi luong trung gian\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Ở gần tâm cụm sao Omega Centauri có 7 ngôi sao chuyển động nhanh đến mức nếu chỉ tính sức hút của phần cụm sao đã biết, ta khó giải thích vì sao chúng còn ở đó. Có thứ gì đang giữ chúng lại?_\r\n"
+          ]
+        ],
+        [
+          22,
+          17,
+          [
+            "Một ứng viên là lỗ đen có khối lượng ít nhất khoảng 8.200 lần Mặt Trời theo phân tích công bố năm 2024. Con số ấy nằm giữa 2 họ lỗ đen quen thuộc, một bên là những tàn dư của sao, bên kia là những vật khổng lồ ở tâm thiên hà.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "## Khoảng giữa 2 họ lỗ đen rộng đến đâu?\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Một lỗ đen nặng gấp 10 lần Mặt Trời có thể là phần lõi còn lại sau khi một ngôi sao lớn sụp đổ. Lỗ đen ở tâm Ngân Hà lại nặng khoảng 4 triệu lần Mặt Trời. Giữa 2 con số ấy có chỗ cho rất nhiều thế hệ lỗ đen.\r\n"
+          ]
+        ],
+        [
+          46,
+          21,
+          [
+            "Người ta thường dùng tên lỗ đen khối lượng trung gian cho khoảng từ cỡ 100 đến cỡ 100.000 lần khối lượng Mặt Trời. Ranh giới có thể khác giữa các công trình. Không có sự đổi tính chất đột ngột khi khối lượng vượt đúng một trong 2 mốc.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "### Một lỗ đen lớn lên bằng cách nào?\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Khí rơi về lỗ đen thường mang theo mômen động lượng. Muốn tiến sát vào trong, khí phải chuyển bớt mômen ấy ra ngoài. Trong quá trình đó, vật chất có thể nóng lên và phát sáng mạnh. Một phần năng lượng thoát đi dưới dạng bức xạ, phần còn lại góp vào khối lượng lỗ đen.\r\n"
+          ]
+        ],
+        [
+          74,
+          21,
+          [
+            "Con đường khác là hợp nhất. Nếu 2 lỗ đen quay quanh nhau đủ gần, chúng mất năng lượng quỹ đạo qua sóng hấp dẫn, tiến sát rồi nhập làm một. Khối lượng lỗ đen sau cùng thấp hơn tổng khối lượng ban đầu vì sóng đã mang đi năng lượng.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "### Khi LIGO và Virgo cân được một tàn dư\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Trong phân tích công bố năm 2020 về sự kiện GW190521, nhóm LIGO và Virgo ước tính tàn dư nặng khoảng 142 lần Mặt Trời. Khoảng bất định được báo cáo trải từ khoảng 126 tới 170 lần Mặt Trời.\r\n"
+          ]
+        ],
+        [
+          102,
+          19,
+          [
+            "Thông tin đến từ dạng sóng của cuộc hợp nhất. Ta có một cách tạo ra lỗ đen ở đầu nhẹ của miền trung gian. Nhưng từ 142 tới vài nghìn lần Mặt Trời vẫn còn một quãng lớn.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "Sau hợp nhất, nếu sóng mang động lượng ra các hướng không đều, lỗ đen mới có thể bị giật lùi. Muốn có thêm một lần hợp nhất ngay trong cụm, trước hết nó phải không bị cú giật ấy đẩy ra ngoài.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "## Vì sao lỗ đen cỡ vừa khó tìm?\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Một lỗ đen không có khí nóng quanh nó có thể rất tối. Nếu lại ở xa tâm thiên hà, nó không ở nơi kính thiên văn thường được hướng tới khi người ta đi tìm một khối lượng lớn bị che khuất.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "### Độ sáng có đủ để cân lỗ đen?\r\n"
+          ]
+        ],
+        [
+          132,
+          27,
+          [
+            "Một nguồn tia X rất sáng có thể khiến ta nghĩ đến một lỗ đen nặng đang hút khí. Nhưng một thiên thể nhẹ hơn nhận vật chất với tốc độ cao, hoặc phát bức xạ mạnh về phía ta, cũng có thể tạo ra ấn tượng ấy. Muốn cân nguồn, ta cần thêm dấu hiệu về chuyển động của vật chất chung quanh.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "### Phòng thí nghiệm ở tâm cụm sao\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Một cụm sao cầu chứa nhiều ngôi sao trong một thể tích tương đối nhỏ. Nếu có một lỗ đen khối lượng trung gian ở giữa, những ngôi sao đến gần nó nhất có thể chuyển động nhanh hơn mức ta dự đoán từ phần còn lại của cụm.\r\n"
+          ]
+        ],
+        [
+          166,
+          21,
+          [
+            "Khó ở chỗ vùng mà lỗ đen chi phối chuyển động có thể rất nhỏ trên ảnh. Ở nơi đông sao, 2 chấm sáng đặt gần nhau đến mức tưởng là một. Chỉ cần độ sáng tương đối của chúng thay đổi, vị trí của chấm gộp cũng có thể dịch đi dù từng ngôi sao chưa hề chạy nhanh như vậy.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Còn một khả năng khác. Một nhóm tàn dư sao tối cùng tụ về giữa cụm có thể làm tăng vận tốc của những sao xung quanh. Cân được khối lượng trong một vùng chưa đồng nghĩa với việc đã chứng minh toàn bộ khối lượng ấy nằm trong một vật.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "## 7 ngôi sao ở tâm Omega Centauri\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Omega Centauri ở cách chúng ta khoảng 17.000 năm ánh sáng. Dùng ảnh do kính Hubble thu qua nhiều năm, nhóm Maximilian Häberle nhận ra 7 ngôi sao chuyển động rất nhanh trong vùng cách vị trí tâm được xét không quá 3 giây cung.\r\n"
+          ]
+        ],
+        [
+          196,
+          19,
+          [
+            "Để hình dung việc đo ấy khó đến đâu, hãy chia một độ trên bầu trời thành 3.600 phần bằng nhau. Mỗi phần là 1 giây cung. Độ dịch chuyển cần theo dõi mỗi năm còn nhỏ hơn nhiều so với đơn vị đó.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "### Từ độ dịch trên ảnh tới một giới hạn dưới\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Đo vị trí của một sao trên nhiều ảnh cho biết góc nó đi được trong một năm. Biết thêm khoảng cách tới cụm, ta đổi góc ấy thành vận tốc ngang. Vận tốc thực trong không gian còn có thể lớn hơn vì sao cũng có thể tiến về phía ta hoặc lùi ra xa.\r\n"
+          ]
+        ],
+        [
+          222,
+          21,
+          [
+            "Tương tự, khoảng cách nhìn trên ảnh giữa sao và tâm cụm chỉ là hình chiếu. Nếu sao nằm phía trước hoặc phía sau tâm, khoảng cách thật lớn hơn. Hai điều chưa biết ấy khiến một giới hạn dưới có ý nghĩa hơn một con số cân chính xác.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Trong trường của một khối lượng điểm, bình phương vận tốc thoát tỷ lệ với khối lượng và tỷ lệ nghịch với khoảng cách. Muốn giữ một ngôi sao ở xa hơn mà vẫn chạy nhanh như cũ, cần khối lượng lớn hơn. Muốn giữ nó ở cùng khoảng cách mà chạy nhanh gấp đôi, cần khối lượng lớn gấp 4.\r\n"
+          ]
+        ],
+        [
+          248,
+          23,
+          [
+            "Phân tích thực tế còn phải tính thế hấp dẫn của cả cụm, vị trí tâm chưa biết chính xác và độ tin cậy của từng phép đo. Nhóm nghiên cứu đã xem xét cả khả năng ảnh sao bị lẫn với nguồn sáng kề bên.\r\n"
+          ]
+        ],
+        [
+          274,
+          5,
+          [
+            "Với cách giải thích những ngôi sao nhanh bị giữ bởi một lỗ đen trung tâm, nhóm suy ra cận dưới khoảng 8.200 lần khối lượng Mặt Trời. Đây không phải số đo khối lượng từng ngôi sao, cũng không phải phép cộng khối lượng của 7 sao.\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "### Điều nên đo tiếp\r\n"
+          ]
+        ],
+        [
+          284,
+          1,
+          [
+            "Nếu những lần chụp sau cho thấy đường đi của các sao cong về cùng một điểm, gia tốc và hướng của nó sẽ giúp xác định vị trí nguồn hút. Phép đo quang phổ cho thêm thành phần vận tốc dọc đường ngắm. Cả 2 giúp kiểm tra liệu khối lượng tập trung vào một điểm hay trải trên một vùng.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "## Mắt xích còn thiếu hay nhiều con đường lớn lên?\r\n"
+          ]
+        ],
+        [
+          288,
+          1,
+          [
+            "Sóng hấp dẫn cho ta thấy một lỗ đen cỡ trung bình có thể vừa ra đời. Chuyển động của sao lại cho ta cơ hội tìm một vật nặng hơn nhiều đang ở yên giữa một cụm sao già. Hai phép đo đi vào khoảng trống từ 2 phía.\r\n"
+          ]
+        ],
+        [
+          290,
+          1,
+          [
+            "Để biết những lỗ đen như thế có phải tổ tiên của các lỗ đen siêu khối lượng hay không, còn phải tìm xem chúng phổ biến ở đâu, bao nhiêu vật giữ được vị trí sau hợp nhất và nơi nào có đủ khí để chúng lớn tiếp.\r\n"
+          ]
+        ],
+        [
+          292,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          294,
+          1,
+          [
+            "– [Điều gì xảy ra khi sóng hấp dẫn gặp lỗ đen?](https://nhavan.vn/bai-viet/hap-dan-lo-den)\r\n"
+          ]
+        ],
+        [
+          296,
+          5,
+          [
+            "– [Sóng hấp dẫn có thể tạo ra lỗ đen không?](https://nhavan.vn/bai-viet/danh-sap-lo-den)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:10:55.765410+07:00"
+    },
+    "mon-qua-neutron.md": {
+      "before": "a5254f7ea7d9484db9de49dcccae6056c291ca7837597efbac0e9cf41f359bc4",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: nguon goc vang, sao neutron.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vàng đến từ những vụ va chạm sao neutron?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · vàng từ sao neutron = 0 – 10 · 20270101-060655.csv · Vàng đến từ những vụ va chạm sao neutron?",
+        "  W L74: kiểm tra thuật ngữ có thông dụng: NGC",
+        "  W L104: kiểm tra thuật ngữ có thông dụng: LHC",
+        "Bổ sung tags: nguon goc vang, sao neutron."
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1710.05832",
+        "https://www.nature.com/articles/s41586-019-1676-3",
+        "https://doi.org/10.1146/annurev-nucl-101916-123246",
+        "https://doi.org/10.3847/1538-4357/ac721c",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "4d5e02ef37a154d69b08f4fb4003902859b8369e38eae23c33c9fdcc3d31cb25",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vàng đến từ những vụ va chạm sao neutron?\r\n",
+            "description: Vàng trong món quà của các nhà thông thái có từ đâu? Từ hạt nhân sắt đến ánh sáng sau vụ hợp nhất sao neutron, lần theo dấu vết của những nguyên tố nặng.\r\n"
+          ]
+        ],
+        [
+          18,
+          0,
+          [
+            "  - nguon goc vang\r\n",
+            "  - sao neutron\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Trong những lễ vật các nhà thông thái mang đến cho Chúa Hài Đồng, nhũ hương và mộc dược có thể lần về những thân cây tiết nhựa. Còn vàng? Muốn tìm nơi làm ra hạt nhân vàng, ta phải đi xa hơn bất cứ con đường buôn hương liệu nào._\r\n"
+          ]
+        ],
+        [
+          24,
+          11,
+          [
+            "Có thể lần từ chiếc nhẫn về mỏ vàng, từ mỏ vàng về các dòng chất lưu nóng từng len qua khe đá. Nhưng đó mới là hành trình gom những nguyên tử vàng đã có sẵn. Muốn tạo ra một nguyên tử vàng, tự nhiên phải làm nên một hạt nhân có 79 proton.\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Một trong những nơi có thể làm việc ấy là vật chất văng ra khi 2 sao neutron lao vào nhau. Điều khiến các nhà thiên văn tin như vậy là sự gặp gỡ giữa vật lý hạt nhân và một đốm sáng đổi màu trong vài ngày.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "## Vì sao một ngôi sao khó đốt sắt thành vàng?\r\n"
+          ]
+        ],
+        [
+          42,
+          3,
+          [
+            "Bên trong Mặt Trời, quá trình biến hydro thành heli giải phóng năng lượng. Trong sao nặng hơn, các giai đoạn đốt nhiên liệu tiếp theo có thể tạo carbon, oxy và những hạt nhân thuộc nhóm sắt.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Càng tới gần nhóm sắt, phần năng lượng còn có thể thu được bằng cách ghép các hạt nhân nhẹ lại càng ít. Các hạt nhân vùng này đã liên kết rất chặt. Không thể cứ thêm một tầng đốt nhiên liệu và trông cậy vào năng lượng giải phóng để giữ cho sao sáng mãi đến khi có vàng.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "### Thêm một hạt không mang điện\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Hai hạt nhân cùng mang điện dương đẩy nhau. Muốn đưa chúng tới đủ gần để lực hạt nhân phát huy tác dụng, cần vượt qua rào cản ấy. Neutron không mang điện nên có thể đến gần hạt nhân theo một con đường khác.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Khi một hạt nhân vàng bắt thêm neutron, ban đầu nó vẫn là vàng vì số proton không đổi. Điều làm nguyên tố đổi tên nằm ở một bước sau đó. Trong một hạt nhân giàu neutron, một neutron có thể biến thành proton qua phân rã beta trừ, đồng thời phát ra electron và phản neutrino electron.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Qua những lần bắt neutron xen kẽ với phân rã, vật chất có thể đi từ hạt nhân nhẹ hơn tới những nguyên tố nặng hơn. Thứ quyết định đường đi là có bao nhiêu thời gian giữa 2 lần bắt.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "## Hai nhịp bắt neutron trong lòng vật chất\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Hãy đặt cạnh nhau 2 chiếc đồng hồ. Một chiếc đếm thời gian chờ đến khi hạt nhân bắt được neutron tiếp theo. Chiếc kia đếm thời gian đặc trưng trước khi hạt nhân không bền phân rã. Cái nào thường điểm trước?\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "### Khi hạt nhân kịp phân rã\r\n"
+          ]
+        ],
+        [
+          64,
+          37,
+          [
+            "Trong quá trình bắt neutron chậm, nhiều hạt nhân không bền kịp phân rã trước lần bắt kế tiếp. Con đường tạo nguyên tố vì thế đi gần những hạt nhân bền trên bản đồ đồng vị. Những sao già đang trải qua các đợt biến đổi trong lớp vỏ quanh lõi là một nơi quá trình này diễn ra.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Quá trình chậm góp phần quan trọng vào lượng stronti, bari và chì trong tự nhiên. Nó cũng góp một phần vào lượng vàng. Cho rằng mọi nguyên tố nặng hơn sắt đều phải do sao neutron va chạm tạo ra sẽ bỏ mất cả một nhánh của lịch sử ấy.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "### Khi neutron đến dồn dập\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Nếu môi trường có mật độ neutron tự do rất cao, hạt nhân có thể bắt liên tiếp nhiều neutron trước khi kịp phân rã. Đó là quá trình bắt neutron nhanh, thường được gọi là quá trình r.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "Khi vật chất giãn ra và nguồn neutron thưa dần, nhiều hạt nhân rất giàu neutron lần lượt phân rã về phía bền hơn. Trong số những sản phẩm cuối có thể có vàng. Tỷ lệ từng nguyên tố còn phụ thuộc nhiệt độ, độ giàu neutron và tốc độ giãn của vật chất.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Một mỏ vàng không lưu trên từng nguyên tử tấm nhãn ghi nó sinh ra bằng con đường nào. Để phân biệt các nguồn, người ta phải so cả mẫu phân bố của nhiều nguyên tố trong sao già, trong Hệ Mặt Trời và trong vật chất vừa được phóng ra.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "## Khi 2 sao neutron hợp nhất\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Sao neutron là tàn dư rất đặc của một số ngôi sao lớn. Khi 2 sao neutron trong một hệ đôi tiến sát tới lúc hợp nhất, lực thủy triều và va chạm có thể hất một phần vật chất ra ngoài. Sau đó, đĩa vật chất quanh tàn dư cũng có thể phát ra những dòng gió.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "### Một tiếng báo trước khi nhìn thấy ánh sáng\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Ngày 17 tháng 8 năm 2017, tín hiệu sóng hấp dẫn mang tên GW170817 cho biết có 2 vật thể đặc nhẹ đang xoắn vào nhau. Gần 2 giây sau có một chớp gamma ngắn. Các kính thiên văn sau đó tìm thấy một nguồn sáng mới trong thiên hà NGC 4993.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Dạng sóng cho biết về khối lượng và chuyển động của cặp sao trước khi nhập lại. Ánh sáng lại cho biết về thứ đã thoát ra ngoài. Chính phần nhỏ không bị giữ trong tàn dư mới có cơ hội mang các nguyên tố vừa tạo ra đi khắp thiên hà.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "### Vì sao đốm sáng đổi màu?\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Các hạt nhân không bền phân rã và truyền năng lượng cho vật chất đang nở ra. Ánh sáng thoát ra tạo nên hiện tượng kilonova. Những ngày đầu, nguồn sáng thay đổi nhanh, phần ánh sáng đỏ và hồng ngoại ngày càng nổi bật.\r\n"
+          ]
+        ],
+        [
+          128,
+          49,
+          [
+            "Các nguyên tố thuộc nhóm lanthanide có rất nhiều vạch hấp thụ, khiến ánh sáng nhìn thấy khó thoát qua vật chất giàu các nguyên tố ấy. Màu sắc vì thế là một manh mối về thành phần, nhưng còn chịu ảnh hưởng của nhiệt độ, vận tốc và hình dạng đám vật chất.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "### Đã nhìn thấy vàng hay chưa?\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Trong công trình công bố năm 2019, các nhà nghiên cứu nhận diện dấu hiệu của stronti trong quang phổ nguồn sáng sau GW170817. Nhận diện một nguyên tố cụ thể là bước tiến khác với việc chỉ thấy màu sắc phù hợp với một nhóm vật chất.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Stronti không phải vàng. Muốn ước tính lượng vàng tạo ra, phải dùng mô hình phản ứng hạt nhân và giả định về các phần vật chất bị phóng đi. Không thể lấy độ sáng của chớp gamma rồi đổi thẳng thành số chiếc nhẫn.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "## Có phải mọi hạt nhân vàng đều đến từ đó?\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Một sao neutron gặp lỗ đen cũng có thể để lại vật chất giàu neutron bên ngoài. Câu hỏi là sao có bị xé ra trước khi phần lớn vật chất đi qua chân trời hay không. Khối lượng và tốc độ quay của lỗ đen, hướng quay cùng độ đặc của sao neutron đều có vai trò.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Nếu sao bị nuốt gần như nguyên vẹn, sóng hấp dẫn vẫn có thể đến Trái Đất trong khi rất ít vật chất thoát đi. Bởi vậy, đếm các vụ hợp nhất chưa đủ để tính lượng vàng. Phải biết một vụ điển hình phóng ra bao nhiêu vật chất và những vụ thuận lợi hiếm đến đâu.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Các nhà nghiên cứu còn xét những vụ sụp đổ đặc biệt của sao nặng có đĩa vật chất quanh lỗ đen mới sinh. Muốn phân chia phần đóng góp giữa các nguồn, mô hình còn phải giải thích tại sao có những ngôi sao rất già đã chứa dấu vết của quá trình bắt neutron nhanh.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Trở về với những lễ vật, ta có thể nhận ra cây cho nhũ hương qua mùi nhựa, còn vàng đã đi qua quá nhiều lần trộn lẫn trước khi vào tay người thợ. Biết những ngôi sao chết có thể làm ra vàng là một chuyện. Gọi tên đúng cặp sao đã làm ra món quà ấy lại là một chuyện khác.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "– [Vật lý hạt sẽ đi đâu sau máy gia tốc LHC?](https://nhavan.vn/bai-viet/ket-cuc-vat-ly-hat)\r\n"
+          ]
+        ],
+        [
+          200,
+          17,
+          [
+            "– [Lỗ đen khối lượng trung gian ẩn ở đâu?](https://nhavan.vn/bai-viet/mat-xich-lo-den)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:10:55.765410+07:00"
+    },
+    "mua-dong-toi-nhanh.md": {
+      "before": "e356a7f75e42802f715abdea47e9864c084f44964ffcd071b233a70fd7538115",
+      "state": "qa-required",
+      "summary": "Điều chỉnh phần dẫn, kết, tiêu đề và mạch nội dung.   Bổ sung tags: chang vang, gio mat troi lan.",
+      "reason": "Giúp người đọc đối chiếu trực tiếp với văn bản. Vì sao mùa đông trời tối nhanh hơn?",
+      "checks": [
+        "SHA trước, ảnh và trường cố định khớp, EOF không CR/LF",
+        "2 đích bài nội bộ có tệp",
+        "0 lỗi Markdown",
+        "Google Keyword Planner · Edge ngoài · 2027-01-01 UTC+7 · Việt Nam · Vietnamese · Google · 12 tháng trước · vì sao mùa đông trời tối nhanh = 0 – 10 · 20270101-060655.csv · Vì sao mùa đông trời tối nhanh hơn?",
+        "Bổ sung tags: chang vang, gio mat troi lan."
+      ],
+      "sources": [
+        "https://aa.usno.navy.mil/faq/RST_defs",
+        "https://aa.usno.navy.mil/faq/alt_az",
+        "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/",
+        "https://ads.google.com/aw/keywordplanner/home"
+      ],
+      "after": "df7e15878e6e314a642a431258877106967b778e0ad142db6904a10bd4c8e3a6",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Vì sao mùa đông trời tối nhanh hơn?\r\n",
+            "description: Trời tối sớm và chạng vạng ngắn có phải cùng một chuyện? So sánh thời gian từ lúc Mặt Trời lặn đến khi trời tối ở Hà Nội vào mùa đông, mùa hè và ngày phân.\r\n"
+          ]
+        ],
+        [
+          22,
+          0,
+          [
+            "  - chang vang\r\n",
+            "  - gio mat troi lan\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "_Tan làm cùng một giờ, mùa hè ta còn kịp về nhà trước lúc nắng tắt. Mùa đông, mới ra khỏi cửa đã phải bật đèn xe. Mặt Trời lặn sớm hơn hay khoảng từ hoàng hôn đến tối cũng ngắn đi?_\r\n"
+          ]
+        ],
+        [
+          28,
+          13,
+          [
+            "Ở Hà Nội, nếu lấy từ lúc Mặt Trời lặn đến hết chạng vạng dân dụng, ngày đông chí và hạ chí chỉ chênh nhau chưa đầy 1 phút theo phép tính gần đúng. Phần lớn khác biệt ta cảm thấy lúc tan làm đến từ giờ Mặt Trời lặn.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "## Vì sao Mặt Trời lặn sớm vào mùa đông?\r\n"
+          ]
+        ],
+        [
+          46,
+          13,
+          [
+            "Đứng ở một chỗ có thể nhìn suốt về phía tây, thử đánh dấu nơi Mặt Trời khuất sau đường chân trời. Trở lại vào một mùa khác, ta sẽ thấy điểm lặn đã dời đi. Ở Hà Nội, gần đông chí Mặt Trời lặn về phía tây nam. Gần hạ chí, nó lặn về phía tây bắc.\r\n"
+          ]
+        ],
+        [
+          62,
+          7,
+          [
+            "Trục quay Trái Đất nghiêng khoảng 23,4 độ so với phương vuông góc với mặt phẳng quỹ đạo. Trong mùa đông Bắc bán cầu, đường đi biểu kiến hằng ngày của Mặt Trời có phần nằm trên đường chân trời ngắn hơn.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "### Một chiếc đồng hồ lấy buổi trưa làm mốc\r\n"
+          ]
+        ],
+        [
+          74,
+          9,
+          [
+            "Tạm gọi lúc Mặt Trời đi qua kinh tuyến địa phương là giữa trưa. Ở vĩ độ 21 độ Bắc, gần đông chí, từ giữa trưa đến lúc Mặt Trời lặn có khoảng 5 giờ 26 phút. Gần hạ chí, quãng ấy dài khoảng 6 giờ 42 phút.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Chênh lệch đã hơn 1 giờ trước khi tính đến chạng vạng. Để đổi sang giờ trên điện thoại còn phải tính kinh độ, múi giờ và sự chênh lệch giữa giờ Mặt Trời biểu kiến với giờ trung bình. Đó cũng là lý do ngày lặn sớm nhất không nhất thiết trùng ngày ngắn nhất.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "## Ánh sáng còn lại sau khi Mặt Trời lặn\r\n"
+          ]
+        ],
+        [
+          90,
+          17,
+          [
+            "Ngay khi vành trên của Mặt Trời vừa khuất, đứng dưới mặt đất ta đã ở trong bóng Trái Đất. Nhưng nhìn lên cao, ta vẫn thấy những đám mây còn bắt nắng. Ánh sáng tới các lớp khí trên cao rồi bị tán xạ về phía mắt ta.\r\n"
+          ]
+        ],
+        [
+          110,
+          7,
+          [
+            "Các phân tử khí tán xạ ánh sáng bước sóng ngắn mạnh hơn ánh sáng bước sóng dài. Lúc gần lặn, ánh sáng trực tiếp từ Mặt Trời đi một quãng dài trong khí quyển, mất bớt phần xanh trên đường tới mắt. Phần còn lại thường ngả vàng, cam hoặc đỏ.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "### Ranh giới của bóng tối\r\n"
+          ]
+        ],
+        [
+          122,
+          9,
+          [
+            "Ở nơi đủ thoáng, nhìn về phía đông sau hoàng hôn, đôi khi ta thấy một dải xanh xám dâng lên. Đó là bóng Trái Đất trên khí quyển. Phía trên dải tối có thể còn một vệt hồng do ánh sáng Mặt Trời bị tán xạ.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Mây thấp, bụi, hơi nước và cả ánh sáng thành phố đều làm cảnh vật sáng tối khác đi. Muốn so 2 buổi chiều cách nhau nửa năm, cần một mốc ít phụ thuộc thời tiết hơn lúc ta thấy khó đọc chữ trên trang giấy.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "## Đo chạng vạng ở Hà Nội qua các mùa\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Người ta dùng độ sâu của tâm Mặt Trời dưới đường chân trời. Chạng vạng dân dụng kết thúc khi tâm xuống 6 độ. Chạng vạng hàng hải kết thúc ở 12 độ. Đến 18 độ là hết chạng vạng thiên văn.\r\n"
+          ]
+        ],
+        [
+          140,
+          19,
+          [
+            "Tên gọi gợi những việc khác nhau. Người đi đường quan tâm còn đủ sáng để nhận ra đồ vật không. Người đi biển từng cần thấy cả sao lẫn chân trời. Người quan sát thiên hà mờ lại muốn phần sáng còn sót từ Mặt Trời giảm thêm nhiều nữa.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "### Cùng một vĩ độ, 3 buổi chiều\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Lấy vĩ độ 21 độ Bắc, gần với Hà Nội, giả sử chân trời phẳng và dùng mốc tâm Mặt Trời thấp hơn chân trời khoảng 0,83 độ lúc lặn để kể đến bán kính biểu kiến và khúc xạ trung bình. Từ đó tính thời gian đến từng mốc 6, 12 và 18 độ.\r\n"
+          ]
+        ],
+        [
+          166,
+          9,
+          [
+            "Gần đông chí, các khoảng tính từ lúc lặn lần lượt xấp xỉ 24, 52 và 79 phút. Gần hạ chí là 25, 54 và 85 phút. Vào ngày phân, kết quả tương ứng khoảng 22, 48 và 74 phút.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Ba con số trong mỗi trường hợp đều đếm từ lúc lặn, không cộng nối tiếp. Chẳng hạn, vào đông chí, từ hết chạng vạng dân dụng tới hết chạng vạng hàng hải chỉ thêm khoảng 28 phút.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Trước khi làm tròn, khoảng đầu ngày đông chí dài khoảng 24,2 phút, ngày hạ chí khoảng 24,8 phút. Chênh lệch chỉ hơn nửa phút. Nếu đợi đến hết chạng vạng thiên văn, chênh lệch đã gần 6 phút.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "### Vì sao ngày phân lại nhanh hơn?\r\n"
+          ]
+        ],
+        [
+          184,
+          15,
+          [
+            "Hãy nhìn một con đường dốc đi xuống bờ sông. Cùng một vận tốc, người đi gần như thẳng xuống sẽ hạ thấp nhanh hơn người đi men theo sườn dốc. Với Mặt Trời, phần chuyển động theo phương thẳng đứng mới quyết định mất bao lâu để xuống thêm 6 độ.\r\n"
+          ]
+        ],
+        [
+          202,
+          9,
+          [
+            "Trái Đất quay làm góc giờ của Mặt Trời đổi khoảng 15 độ mỗi giờ. Nhưng góc giờ không phải độ cao trên chân trời. Muốn đổi từ đại lượng này sang đại lượng kia phải biết vĩ độ người đứng nhìn và vị trí Mặt Trời về phía bắc hay nam xích đạo trời.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Ở Hà Nội gần ngày phân, đường đi lúc lặn cắt chân trời khá dốc. Gần 2 ngày chí, đường đi thoải hơn. Càng lên vĩ độ cao ở Bắc bán cầu, chạng vạng mùa hè càng có thể kéo dài. Ở 50 độ Bắc gần hạ chí, ngay cả lúc thấp nhất trong đêm, tâm Mặt Trời cũng chỉ xuống khoảng 16,6 độ. Đêm ấy không có lúc nào đạt mốc 18 độ.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "## Hôm nào trời tối nhanh nhất?\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Nếu tính từ khi Mặt Trời lặn đến hết chạng vạng dân dụng ở Hà Nội, những buổi chiều gần xuân phân và thu phân thường tối nhanh hơn cả 2 ngày chí. Còn nếu hỏi vì sao mùa đông vừa tan làm đã tối, hãy nhìn lên đồng hồ lúc Mặt Trời lặn. Phần chênh lớn nhất đã xảy ra trước khi chạng vạng bắt đầu.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "_Đọc thêm._\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "– [Mặt Trời nhẹ đi, Trái Đất có lạnh hơn?](https://nhavan.vn/bai-viet/mat-troi-giam-luong)\r\n"
+          ]
+        ],
+        [
+          224,
+          13,
+          [
+            "– [Hòa nhịp với mặt trời, đồng hồ sinh học của cơ thể](https://nhavan.vn/bai-viet/hoa-nhip-mat-troi)\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-01T06:10:55.765410+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G25 – Biên tập bài 37 đến 40 theo hàng đợi 20261231",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-01T06:10:55.765410+07:00"
+}

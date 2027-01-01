@@ -262,6 +262,18 @@ python marketing.py check
 
 ## Lịch sử phiên bản
 
+### v1.3.15 – 01/01/2027 – bao-toan-toan-van
+
+Giới hạn giảm 20% tổng thân bài. Chỉ được đến 30% với đoạn lan man, lặp lại hoặc sai khoa học có căn cứ. Hoàn nguyên giữ nguyên đầu tệp, lưu đính chính riêng.
+
+### v1.3.14 – 01/01/2027 – doi-chieu-ban-dau-dot
+
+Kiểm tra thêm SHA và mức cắt so với bản đầu đợt khi khôi phục, ghi cả 2 mốc đo và đồng bộ tiêu đề quy chuẩn.
+
+### v1.3.13 – 01/01/2027 – bao-toan-than-bai
+
+Giới hạn mức cắt thân bài từng phiên, yêu cầu căn cứ từng bài và chặn vượt ngưỡng tại checkpoint và finish.
+
 ### v1.3.12 – 31/12/2026 – qa-hai-vong
 
 Khép kín QA hai vòng trong cùng phiên, ưu tiên bản trong /van, chỉ ghi khi đã giải quyết toàn bài và chỉ QA lại theo yêu cầu chủ biên. Dùng chuẩn mới nhất khi biên tập, nhận diện khác biệt tên README và xuống dòng khi kiểm tra trên Windows.
@@ -340,4 +352,4 @@ Email liên hệ: nhavan.org@gmail.com.
 
 Bản quyền đã được bảo hộ. © 2013 Nhà văn Việt Nam (nhavan.vn).
 
-Cập nhật lần cuối: Ngày 31 tháng 12 năm 2026.
+Cập nhật lần cuối: Ngày 01 tháng 01 năm 2027.
