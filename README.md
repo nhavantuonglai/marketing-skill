@@ -262,6 +262,10 @@ python marketing.py check
 
 ## Lịch sử phiên bản
 
+### v1.3.29 – 01/01/2027 – chu-so-trong-tieu-de
+
+Dùng chữ số cho số đếm trong tiêu đề và đề mục, đối chiếu số ý, bảo toàn tên riêng và cách dùng không phải số đếm.
+
 ### v1.3.28 – 01/01/2027 – khoa-pham-vi-qa-hai-vong
 
 Khóa phạm vi theo tệp, bản hiện hành và chuỗi lịch sử sau vòng độc lập. Vòng hai hiển thị ID cần phản biện và kiểm đủ quyết định từng ID khi chốt đạt.
