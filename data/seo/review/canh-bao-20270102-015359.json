@@ -1,0 +1,5810 @@
+{
+ "before": {
+  "1": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10253,
+     "lead": 159,
+     "children": 6
+    },
+    {
+     "level": 2,
+     "line": 22,
+     "title": "Khám phá trí tuệ toán học và năng lực sinh tồn tiềm ẩn của loài cá",
+     "words": 538,
+     "lead": 538,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 40,
+     "title": "Từ định kiến sinh học đến những thực tại khoa học đáng kinh ngạc",
+     "words": 1275,
+     "lead": 295,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 52,
+     "title": "Định kiến về kích thước não bộ và sự linh hoạt của trí nhớ không gian",
+     "words": 514,
+     "lead": 514,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 70,
+     "title": "Thực nghiệm phòng thí nghiệm và sự bền vững của trí nhớ làm việc",
+     "words": 466,
+     "lead": 466,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 86,
+     "title": "Số học như một vũ khí sinh tồn",
+     "words": 2102,
+     "lead": 324,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 96,
+     "title": "Lợi ích sinh thái học và định luật pha loãng nguy cơ",
+     "words": 526,
+     "lead": 526,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 114,
+     "title": "Phân tích thực nghiệm trên loài cá tuế và sự lựa chọn số lượng",
+     "words": 481,
+     "lead": 481,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 128,
+     "title": "Sự phân định phức tạp giữa các đại lượng – Số lượng, mật độ và thể tích",
+     "words": 771,
+     "lead": 771,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 150,
+     "title": "Thực nghiệm Padua và sự phân đôi trong hệ thống nhận thức số lượng",
+     "words": 3023,
+     "lead": 322,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 160,
+     "title": "Cá bảy màu và giả thuyết về hệ thống xử lý số lượng kép",
+     "words": 860,
+     "lead": 860,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 186,
+     "title": "Sự tương đồng kỳ lạ giữa não cá và tư duy con người",
+     "words": 937,
+     "lead": 937,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 216,
+     "title": "Bằng chứng toán học từ những cá thể sơ sinh",
+     "words": 904,
+     "lead": 904,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 242,
+     "title": "Trí nhớ làm việc, năng lực cộng gộp và ý nghĩa tiến hóa vĩ mô",
+     "words": 2645,
+     "lead": 293,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 252,
+     "title": "Vượt qua ranh giới thị giác – Bài toán cộng gộp tuần tự ở cá mosquitofish",
+     "words": 812,
+     "lead": 812,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 278,
+     "title": "Khả năng số lượng như một vũ khí sinh thái và yếu tố định hình vai trò lãnh đạo",
+     "words": 803,
+     "lead": 803,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 302,
+     "title": "Sợi dây liên kết di truyền sâu xa giữa tư duy của cá và con người",
+     "words": 737,
+     "lead": 737,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 320,
+     "title": "Kết luận",
+     "words": 511,
+     "lead": 511,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L4: Meta Description 203 ký tự, cần 150–160",
+    "  E L24: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L46: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L56: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L62: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L66: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L72: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L78: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L90: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L98: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L100: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L108: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L110: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L116: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L120: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L126: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L130: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L142: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L144: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L156: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L158: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L166: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L170: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L176: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L180: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L180: kiểm tra thuật ngữ có thông dụng: ANS",
+    "  E L184: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L192: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L194: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L218: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L222: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L226: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L226: kiểm tra thuật ngữ có thông dụng: ANS",
+    "  E L228: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L234: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L240: kiểm tra thuật ngữ có thông dụng: DNA",
+    "  E L248: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L258: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L260: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L266: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L270: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L272: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L272: kiểm tra thuật ngữ có thông dụng: ANS",
+    "  E L274: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L276: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L288: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L294: kiểm tra thuật ngữ có thông dụng: ANS",
+    "  E L296: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L298: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L306: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L308: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L310: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L312: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L318: kiểm tra thuật ngữ có thông dụng: DNA",
+    "  E L328: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L328: kiểm tra thuật ngữ có thông dụng: ANS"
+   ],
+   "lead": 159,
+   "short": []
+  },
+  "2": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10008,
+     "lead": 151,
+     "children": 7
+    },
+    {
+     "level": 2,
+     "line": 24,
+     "title": "Sự dung hòa giữa nông nghiệp và bảo tồn thiên nhiên",
+     "words": 422,
+     "lead": 422,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 34,
+     "title": "Phân loại các mô hình sinh thái của cà phê bóng râm",
+     "words": 1565,
+     "lead": 184,
+     "children": 4
+    },
+    {
+     "level": 3,
+     "line": 42,
+     "title": "Mô hình Mộc mạc (Rustic)",
+     "words": 263,
+     "lead": 263,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 50,
+     "title": "Mô hình Đa văn hóa truyền thống (Traditional Polyculture)",
+     "words": 312,
+     "lead": 312,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 60,
+     "title": "Mô hình Đa canh thương mại (Commercial Polyculture)",
+     "words": 363,
+     "lead": 363,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 72,
+     "title": "Độc canh bóng mờ và Độc canh không bóng râm",
+     "words": 443,
+     "lead": 443,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 88,
+     "title": "Lợi ích đa chiều của cà phê trồng trong bóng râm",
+     "words": 1208,
+     "lead": 131,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 96,
+     "title": "Tối ưu hóa hương vị và thúc đẩy quá trình thụ phấn",
+     "words": 275,
+     "lead": 275,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 104,
+     "title": "Bảo vệ hệ sinh thái và duy trì đa dạng sinh học",
+     "words": 394,
+     "lead": 394,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 118,
+     "title": "Bảo vệ tài nguyên nước và cân bằng khí quyển",
+     "words": 408,
+     "lead": 408,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 134,
+     "title": "Hệ sinh thái kiến trong các vườn cà phê bóng râm",
+     "words": 1909,
+     "lead": 138,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 140,
+     "title": "Vai trò săn mồi và mối quan hệ cộng sinh phức tạp",
+     "words": 688,
+     "lead": 688,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 162,
+     "title": "Sự kiểm soát dịch hại tự nhiên và vòng lặp cạnh tranh",
+     "words": 1083,
+     "lead": 1083,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 192,
+     "title": "Lịch sử chuyển dịch phương thức canh tác và những hệ lụy sinh thái vĩ mô",
+     "words": 1244,
+     "lead": 1244,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 230,
+     "title": "Sứ mệnh bảo tồn liên loài và vai trò của các quần thể thiên địch",
+     "words": 1673,
+     "lead": 143,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 234,
+     "title": "Cú sốc suy giảm chim di cư và sự ra đời của các tiêu chuẩn chứng nhận",
+     "words": 775,
+     "lead": 775,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 254,
+     "title": "Sự hỗ trợ sinh thái từ chim và dơi trong việc kiểm soát dịch bệnh",
+     "words": 755,
+     "lead": 755,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 272,
+     "title": "Bài toán kinh tế nông nghiệp và khát vọng về một hệ sinh thái bền vững",
+     "words": 1836,
+     "lead": 162,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 278,
+     "title": "Điểm cân bằng năng suất và sự phức tạp của việc duy trì bóng râm",
+     "words": 533,
+     "lead": 533,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 296,
+     "title": "Trò chơi giáo dục sinh thái và tầm nhìn về một nền nông nghiệp xanh",
+     "words": 1141,
+     "lead": 1141,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L4: Giá trị meta chứa dấu hai chấm, ngoặc hoặc dấu nháy",
+    "  E L4: Meta Description 238 ký tự, cần 150–160",
+    "  W L24: H2 có 422 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L42: H3 có 263 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L50: H3 có 312 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L60: H3 có 363 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L72: H3 có 443 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  E L88: H2 có 131 chữ dẫn trước mục con, cần ít nhất 150",
+    "  W L96: H3 có 275 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L104: H3 có 394 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L118: H3 có 408 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  E L134: H2 có 138 chữ dẫn trước mục con, cần ít nhất 150",
+    "  E L230: H2 có 143 chữ dẫn trước mục con, cần ít nhất 150",
+    "  E L20: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L22: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L26: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L42: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L50: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L54: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L60: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L62: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L64: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L74: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L80: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L108: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L146: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L160: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L164: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L166: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L214: kiểm tra thuật ngữ có thông dụng: USAID",
+    "  W L218: kiểm tra thuật ngữ có thông dụng: USAID",
+    "  E L256: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L294: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L298: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L304: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 151,
+   "short": [
+    [
+     88,
+     131,
+     3
+    ],
+    [
+     134,
+     138,
+     2
+    ],
+    [
+     230,
+     143,
+     2
+    ]
+   ]
+  },
+  "3": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10127,
+     "lead": 29,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 18,
+     "title": "Cảnh quan âm thanh đại dương và sự phá vỡ ảo tưởng về một thế giới tĩnh lặng",
+     "words": 598,
+     "lead": 598,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 36,
+     "title": "Lịch sử nhận thức và bản chất vật lý của môi trường âm thanh dưới nước",
+     "words": 2878,
+     "lead": 307,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 44,
+     "title": "Ảo ảnh về sự tĩnh lặng và hệ lụy từ góc nhìn thị giác trung tâm",
+     "words": 883,
+     "lead": 883,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 64,
+     "title": "Đặc tính truyền dẫn âm thanh tuyệt hảo của môi trường nước",
+     "words": 843,
+     "lead": 843,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 86,
+     "title": "Sự tiến hóa của các hệ thống giao tiếp âm thanh ở động vật có vú biển",
+     "words": 845,
+     "lead": 845,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 108,
+     "title": "Vai trò sinh tồn của âm thanh đối với hệ động vật không xương sống",
+     "words": 2853,
+     "lead": 359,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 118,
+     "title": "Âm thanh như một la bàn định vị sinh thái và thu hút ấu trùng",
+     "words": 804,
+     "lead": 804,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 140,
+     "title": "Tín hiệu âm thanh trong việc điều chỉnh hành vi sinh sản và cạnh tranh",
+     "words": 839,
+     "lead": 839,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 166,
+     "title": "Cơ chế cảnh báo phòng vệ và chống lại động vật săn mồi",
+     "words": 851,
+     "lead": 851,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 192,
+     "title": "Kỷ nguyên nhân sinh và thảm họa ô nhiễm tiếng ồn đại dương",
+     "words": 2963,
+     "lead": 346,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 200,
+     "title": "Sự bành trướng của công nghiệp hàng hải và sự biến dạng cảnh quan âm thanh",
+     "words": 796,
+     "lead": 796,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 218,
+     "title": "Tác động tàn phá lên sinh lý học và sự rối loạn hành vi của sinh vật biển",
+     "words": 918,
+     "lead": 918,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 240,
+     "title": "Cuộc khủng hoảng ở Bắc Cực và những thách thức bảo tồn trong tương lai",
+     "words": 903,
+     "lead": 903,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 266,
+     "title": "Sứ mệnh khôi phục sự toàn vẹn của không gian âm thanh biển",
+     "words": 806,
+     "lead": 806,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L4: Meta Description 237 ký tự, cần 150–160",
+    "  E L1: H1 có 29 chữ dẫn trước mục con, cần ít nhất 150",
+    "  E L58: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L72: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L72: kiểm tra thuật ngữ có thông dụng: SOFAR",
+    "  W L74: kiểm tra thuật ngữ có thông dụng: SOFAR",
+    "  E L82: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L96: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L98: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L104: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L120: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L136: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L160: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L196: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L202: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L204: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L208: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L212: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L220: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L226: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L232: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L244: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L252: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L258: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L262: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 29,
+   "short": []
+  },
+  "4": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 13567,
+     "lead": 82,
+     "children": 6
+    },
+    {
+     "level": 2,
+     "line": 22,
+     "title": "Nhận thức mới đối với vũ trụ vi sinh vật trong lòng đại dương",
+     "words": 524,
+     "lead": 524,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 36,
+     "title": "Bản chất phân loại học và sự khủng hoảng của các ranh giới sinh học truyền thống",
+     "words": 2951,
+     "lead": 302,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 46,
+     "title": "Đặc tính sinh học dị biệt và sự mơ hồ trong định nghĩa về sự sống",
+     "words": 893,
+     "lead": 893,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 72,
+     "title": "Tốc độ biến dị di truyền và sự sụp đổ của khái niệm loài sinh học kinh điển",
+     "words": 882,
+     "lead": 882,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 98,
+     "title": "Sự hình thành khái niệm quần thể di truyền và danh pháp phân loại học hiện đại",
+     "words": 874,
+     "lead": 874,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 122,
+     "title": "Mật độ phân bố phi thường và những phản biện về rủi ro sinh học đối với hệ sinh thái vĩ mô",
+     "words": 3303,
+     "lead": 405,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 134,
+     "title": "Quy mô vật lý siêu thực và khối lượng sinh khối tiềm ẩn của mạng lưới di truyền",
+     "words": 1072,
+     "lead": 1072,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 158,
+     "title": "Sự giải cấu trúc nỗi sợ hãi sinh học và tính đặc hiệu trong cơ chế tương tác",
+     "words": 949,
+     "lead": 949,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 182,
+     "title": "Sự phân tầng sinh thái đa chiều và sự sụp đổ của mô hình hải dương học tuyến tính",
+     "words": 877,
+     "lead": 877,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 206,
+     "title": "Phương pháp luận siêu hệ gen học và bước tiến nhảy vọt của công nghệ giải trình tự sinh thái",
+     "words": 3369,
+     "lead": 411,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 216,
+     "title": "Sự bế tắc của kỹ thuật nuôi cấy sinh học cổ điển và hiện tượng bất thường đếm đĩa phân lập",
+     "words": 889,
+     "lead": 889,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 236,
+     "title": "Cơ chế vận hành của công nghệ siêu hệ gen học và sự giải phóng dữ liệu di truyền",
+     "words": 1091,
+     "lead": 1091,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 266,
+     "title": "Những giới hạn nội tại của hệ thống điện toán và nhu cầu xác thực bằng thực chứng phân tử",
+     "words": 978,
+     "lead": 978,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 294,
+     "title": "Tiềm năng thao túng sinh học và công nghệ địa kỹ thuật sinh thái trong bối cảnh biến đổi khí hậu toàn cầu",
+     "words": 2762,
+     "lead": 268,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 302,
+     "title": "Chu trình bơm cacbon sinh học và vai trò kiểm soát của hệ thống vi sinh vật biển",
+     "words": 851,
+     "lead": 851,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 324,
+     "title": "Khái niệm tái lập trình bộ gen siêu vi và chiến lược can thiệp địa kỹ thuật táo bạo",
+     "words": 808,
+     "lead": 808,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 348,
+     "title": "Những rủi ro thảm họa sinh thái học vĩ mô và sự phản biện về mặt đạo đức khoa học",
+     "words": 835,
+     "lead": 835,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 370,
+     "title": "Kết luận",
+     "words": 576,
+     "lead": 576,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L3: Meta Title 64 ký tự, cần 1 – 46",
+    "  E L4: Meta Description 196 ký tự, cần 150–160",
+    "  E L1: H1 có 82 chữ dẫn trước mục con, cần ít nhất 150",
+    "  W L126: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L138: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L142: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L146: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L170: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L184: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L224: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L226: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L238: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L252: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L260: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L264: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L272: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L278: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L280: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L296: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L304: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L312: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L316: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L326: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L326: kiểm tra thuật ngữ có thông dụng: CRISPR",
+    "  W L338: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L358: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L372: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+   ],
+   "lead": 82,
+   "short": []
+  },
+  "5": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 8190,
+     "lead": 38,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 22,
+     "title": "Di cư thực vật có hỗ trợ trước hiểm họa biến đổi khí hậu",
+     "words": 603,
+     "lead": 603,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 40,
+     "title": "Khủng hoảng sinh thái tại Northwoods và sự sụp đổ của các ranh giới thực vật",
+     "words": 2045,
+     "lead": 152,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 46,
+     "title": "Sự đe dọa đối với cây thông đỏ và các điều kiện cực đoan do biến đổi khí hậu",
+     "words": 955,
+     "lead": 955,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 72,
+     "title": "Sự xâm lấn của các loài thực vật ôn đới và nguy cơ xóa sổ rừng",
+     "words": 938,
+     "lead": 938,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 94,
+     "title": "Các dự án tiên phong và những phát hiện đột phá từ thực nghiệm di cư có hỗ trợ",
+     "words": 2871,
+     "lead": 144,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 100,
+     "title": "Thử nghiệm lâm sàng tại Rừng Thí nghiệm Cutfoot và sự bùng nổ của các loài cây phương nam",
+     "words": 817,
+     "lead": 817,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 118,
+     "title": "Sáng kiến Forest Assisted Migration Project và mạng lưới hợp tác đa bên",
+     "words": 956,
+     "lead": 956,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 140,
+     "title": "Xanh, Vàng và Đỏ trong việc lựa chọn loài",
+     "words": 954,
+     "lead": 954,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 166,
+     "title": "Những rủi ro sinh thái, chính sách quản lý và tư duy bảo tồn mới",
+     "words": 1709,
+     "lead": 142,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 172,
+     "title": "Sự tranh cãi về các loài xâm lấn và sự đánh đổi giữa rủi ro và cứu rỗi",
+     "words": 940,
+     "lead": 940,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 194,
+     "title": "Sự lan rộng của phong trào trên quy mô toàn cầu và sự thay đổi chính sách",
+     "words": 627,
+     "lead": 627,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 216,
+     "title": "Thiết kế tương lai cho những khu rừng năng suất",
+     "words": 924,
+     "lead": 924,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L4: Meta Description 238 ký tự, cần 150–160",
+    "  E L1: H1 có 38 chữ dẫn trước mục con, cần ít nhất 150",
+    "  E L94: H2 có 144 chữ dẫn trước mục con, cần ít nhất 150",
+    "  E L166: H2 có 142 chữ dẫn trước mục con, cần ít nhất 150",
+    "  E L30: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L36: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L70: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L110: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L114: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L120: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L148: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L150: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L156: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L158: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L164: kiểm tra thuật ngữ có thông dụng: FAMP",
+    "  E L200: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L200: kiểm tra thuật ngữ có thông dụng: ASCC",
+    "  W L212: kiểm tra thuật ngữ có thông dụng: US",
+    "  E L214: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 38,
+   "short": [
+    [
+     94,
+     144,
+     3
+    ],
+    [
+     166,
+     142,
+     2
+    ]
+   ]
+  },
+  "6": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 11257,
+     "lead": 109,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 19,
+     "title": "Mở đầu",
+     "words": 394,
+     "lead": 394,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 29,
+     "title": "Cơ chế hình thành và đặc điểm khí tượng học của hiện tượng mái vòm nhiệt",
+     "words": 3459,
+     "lead": 332,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 37,
+     "title": "Vai trò của dòng phản lực và hệ thống áp cao tĩnh tại",
+     "words": 977,
+     "lead": 977,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 65,
+     "title": "Hiệu ứng đoạn nhiệt và quá trình nén không khí",
+     "words": 1093,
+     "lead": 1093,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 93,
+     "title": "Mối liên hệ với sự nóng lên toàn cầu và biến đổi khí hậu",
+     "words": 1057,
+     "lead": 1057,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 121,
+     "title": "Tác động đa chiều của hiện tượng mái vòm nhiệt đối với xã hội và hệ sinh thái",
+     "words": 3623,
+     "lead": 364,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 131,
+     "title": "Ảnh hưởng nghiêm trọng đến sức khỏe và sinh mạng con người",
+     "words": 1116,
+     "lead": 1116,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 159,
+     "title": "Sự suy thoái của hệ sinh thái và môi trường tự nhiên",
+     "words": 1100,
+     "lead": 1100,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 189,
+     "title": "Tổn thất kinh tế và thách thức đối với cơ sở hạ tầng",
+     "words": 1043,
+     "lead": 1043,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 219,
+     "title": "Định hướng chiến lược ứng phó và giải pháp thích ứng với mái vòm nhiệt",
+     "words": 3119,
+     "lead": 355,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 229,
+     "title": "Tái thiết kế quy hoạch đô thị và phát triển hạ tầng làm mát",
+     "words": 901,
+     "lead": 901,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 251,
+     "title": "Cải thiện hệ thống cảnh báo sớm và năng lực y tế cộng đồng",
+     "words": 904,
+     "lead": 904,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 273,
+     "title": "Chuyển đổi mô hình kinh tế và giảm thiểu phát thải khí nhà kính",
+     "words": 959,
+     "lead": 959,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 297,
+     "title": "Kết luận",
+     "words": 553,
+     "lead": 553,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L4: Meta Description 235 ký tự, cần 150–160",
+    "  E L1: H1 có 109 chữ dẫn trước mục con, cần ít nhất 150",
+    "  W L19: H2 có 394 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục"
+   ],
+   "lead": 109,
+   "short": []
+  },
+  "7": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 8495,
+     "lead": 174,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 22,
+     "title": "Tác động qua lại giữa biến đổi khí hậu và các hệ thống tín ngưỡng",
+     "words": 354,
+     "lead": 354,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 36,
+     "title": "Cơ chế tác động tâm lý và xã hội của các biến cố khí hậu đối với tôn giáo",
+     "words": 2614,
+     "lead": 263,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 44,
+     "title": "Sự mong manh của các cấu trúc xã hội trước cú sốc môi trường",
+     "words": 809,
+     "lead": 809,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 68,
+     "title": "Tâm lý học về ngày tận thế và sự tìm kiếm ý nghĩa qua lăng kính tôn giáo",
+     "words": 795,
+     "lead": 795,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 90,
+     "title": "Nạn tế thần và sự bùng phát của các cuộc bách hại tín ngưỡng",
+     "words": 747,
+     "lead": 747,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 112,
+     "title": "Phân tích lịch sử về bốn thời kỳ biến đổi khí hậu định hình lại bản đồ tôn giáo toàn cầu",
+     "words": 2537,
+     "lead": 244,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 120,
+     "title": "Thế kỷ XIV và sự khởi đầu của Kỷ băng hà nhỏ cùng hệ lụy di cư",
+     "words": 734,
+     "lead": 734,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 140,
+     "title": "Thế kỷ XVI với cơn cuồng loạn săn phù thủy và sự phân cực của Kitô giáo",
+     "words": 704,
+     "lead": 704,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 164,
+     "title": "Thế kỷ XVII, XVIII và sự ra đời của các vùng đất tự do tôn giáo mới",
+     "words": 855,
+     "lead": 855,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 188,
+     "title": "Dự phóng về tương lai của tôn giáo trong kỷ nguyên nóng lên toàn cầu hiện đại",
+     "words": 2449,
+     "lead": 240,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 198,
+     "title": "Nguy cơ khủng hoảng nhân đạo và sự trỗi dậy của các phong trào tôn giáo cực đoan",
+     "words": 676,
+     "lead": 676,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 218,
+     "title": "Sự di cư hàng loạt và quá trình tái cấu trúc bản đồ tín ngưỡng toàn cầu",
+     "words": 602,
+     "lead": 602,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 236,
+     "title": "Khả năng hình thành các hệ tư tưởng tôn giáo sinh thái và cách mạng tâm linh",
+     "words": 931,
+     "lead": 931,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 266,
+     "title": "Kết luận",
+     "words": 367,
+     "lead": 367,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L3: Meta Title 47 ký tự, cần 1 – 46",
+    "  E L4: Meta Description 235 ký tự, cần 150–160",
+    "  W L22: H2 có 354 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L266: H2 có 367 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L162: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L164: kiểm tra thuật ngữ có thông dụng: XVIII"
+   ],
+   "lead": 174,
+   "short": []
+  },
+  "8": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 11965,
+     "lead": 152,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 23,
+     "title": "Tính tất định của các quy luật vật lý và sự biến thiên của môi trường Trái Đất",
+     "words": 851,
+     "lead": 851,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 49,
+     "title": "Cơ sở nhiệt động lực học và các điều kiện tiên quyết hình thành xoáy thuận nhiệt đới",
+     "words": 3553,
+     "lead": 451,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 63,
+     "title": "Vai trò của nhiệt độ đại dương và sự phân bố độ ẩm trong không gian",
+     "words": 1165,
+     "lead": 1165,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 97,
+     "title": "Động lực học của dòng thăng giáng và sự giải phóng nhiệt tiềm ẩn",
+     "words": 1015,
+     "lead": 1015,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 129,
+     "title": "Các yếu tố khí động học và sự hình thành cấu trúc hoàn lưu của tâm bão",
+     "words": 922,
+     "lead": 922,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 159,
+     "title": "Tác động của sự ấm lên toàn cầu đến động lực học và cường độ bão",
+     "words": 3724,
+     "lead": 371,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 171,
+     "title": "Sự gia tăng nhiệt độ cơ sở và sự mở rộng của các vùng biển ấm",
+     "words": 1300,
+     "lead": 1300,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 205,
+     "title": "Sự biến đổi về cường độ đỉnh và sự dịch chuyển vĩ độ của siêu bão",
+     "words": 1092,
+     "lead": 1092,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 237,
+     "title": "Hiệu ứng dây chuyền từ sức gió tàn phá và hệ quả ngập lụt ven biển",
+     "words": 961,
+     "lead": 961,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 263,
+     "title": "Giải mã những hiểu lầm về tần suất và tương lai của xoáy thuận nhiệt đới",
+     "words": 3126,
+     "lead": 316,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 271,
+     "title": "Khoảng trống dữ liệu lịch sử và thông tin sai lệch về tần suất bão",
+     "words": 960,
+     "lead": 960,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 299,
+     "title": "Biến số từ hạt khí dung và sự gia tăng cục bộ tại khu vực Đại Tây Dương",
+     "words": 945,
+     "lead": 945,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 327,
+     "title": "Kịch bản tương lai với những cơn bão thưa thớt nhưng mang sức mạnh hủy diệt",
+     "words": 905,
+     "lead": 905,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 347,
+     "title": "Nhận thức khoa học và hành động ứng phó trước kỷ nguyên biến đổi khí hậu",
+     "words": 559,
+     "lead": 559,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L3: Meta Title 47 ký tự, cần 1 – 46",
+    "  E L4: Meta Description 240 ký tự, cần 150–160",
+    "  E L41: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L59: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L65: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L71: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L75: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L79: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L113: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L117: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L121: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L123: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L125: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L141: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L163: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L173: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L177: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L195: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L207: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L233: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L235: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L303: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L341: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 152,
+   "short": []
+  },
+  "9": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10791,
+     "lead": 226,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 25,
+     "title": "Băng và khát vọng chinh phục tự nhiên của nhân loại",
+     "words": 405,
+     "lead": 405,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 39,
+     "title": "Khởi nguyên của kỹ thuật bảo quản nhiệt độ và giới hạn của khảo cổ học",
+     "words": 3023,
+     "lead": 175,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 45,
+     "title": "Kỷ nguyên Sumer và công trình mang tính biểu tượng của vua Shulgi",
+     "words": 933,
+     "lead": 933,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 73,
+     "title": "Những khoảng trống lịch sử và sự thất truyền của tri thức cổ đại",
+     "words": 1019,
+     "lead": 1019,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 105,
+     "title": "Vương quốc Mari và sự tái hiện của các cấu trúc lưu trữ nhiệt",
+     "words": 896,
+     "lead": 896,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 131,
+     "title": "Kỹ thuật thao túng vi khí hậu và sự giao thoa văn hóa thời kỳ cổ đại",
+     "words": 2893,
+     "lead": 192,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 139,
+     "title": "Triều đại Lim và những nỗ lực kiến tạo không gian bảo quản",
+     "words": 820,
+     "lead": 820,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 161,
+     "title": "Đỉnh cao ngoại giao và kỹ thuật dưới thời đại Zimri – Lim",
+     "words": 921,
+     "lead": 921,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 185,
+     "title": "Bí ẩn về mối liên hệ với công nghệ yakhchal của người Ba Tư",
+     "words": 960,
+     "lead": 960,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 211,
+     "title": "Sự tiếp biến văn hóa và kỹ thuật bảo quản nhiệt độ tại Hy Lạp và La Mã cổ đại",
+     "words": 3348,
+     "lead": 372,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 223,
+     "title": "Băng tuyết trong đời sống sinh hoạt và các chiến dịch quân sự của người Hy Lạp",
+     "words": 1033,
+     "lead": 1033,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 249,
+     "title": "Sự chuyển giao công nghệ và các kỹ thuật hầm chứa tại La Mã",
+     "words": 968,
+     "lead": 968,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 273,
+     "title": "Phân tầng xã hội, sự phản biện đạo đức và những thách thức về mặt vệ sinh",
+     "words": 975,
+     "lead": 975,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 299,
+     "title": "Khát vọng chế ngự tự nhiên và những bài học từ sự câm lặng của lịch sử",
+     "words": 896,
+     "lead": 896,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L4: Meta Description 223 ký tự, cần 150–160",
+    "  W L25: H2 có 405 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L17: Viết số thứ tự bằng chữ",
+    "  W L17: kiểm tra thuật ngữ có thông dụng: TCN",
+    "  W L19: Viết số thứ tự bằng chữ",
+    "  W L47: Viết số thứ tự bằng chữ",
+    "  W L49: kiểm tra thuật ngữ có thông dụng: TCN",
+    "  W L53: Viết số thứ tự bằng chữ",
+    "  E L141: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L141: kiểm tra thuật ngữ có thông dụng: TCN",
+    "  W L155: kiểm tra thuật ngữ có thông dụng: TCN",
+    "  E L173: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L187: kiểm tra thuật ngữ có thông dụng: TCN",
+    "  W L227: kiểm tra thuật ngữ có thông dụng: TCN",
+    "  E L231: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L255: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L259: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L283: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 226,
+   "short": []
+  },
+  "10": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 8481,
+     "lead": 28,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 19,
+     "title": "Khủng hoảng tách biệt tự nhiên và sự trỗi dậy của các liệu pháp sinh thái học",
+     "words": 580,
+     "lead": 580,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 37,
+     "title": "Cơ sở sinh học thần kinh và tác động miễn dịch của liệu pháp tắm rừng",
+     "words": 2678,
+     "lead": 322,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 47,
+     "title": "Cơ chế hóa sinh của các hợp chất hữu cơ bay hơi trong môi trường tự nhiên",
+     "words": 759,
+     "lead": 759,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 69,
+     "title": "Tác động vi mô đến sự gia tăng tế bào tiêu diệt tự nhiên và hệ miễn dịch",
+     "words": 747,
+     "lead": 747,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 89,
+     "title": "Giới hạn của liệu pháp tắm rừng và nguy cơ lãng mạn hóa tự nhiên",
+     "words": 850,
+     "lead": 850,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 111,
+     "title": "Lý thuyết phục hồi chú ý và tác động phục hồi nhận thức của môi trường tự nhiên",
+     "words": 2499,
+     "lead": 305,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 121,
+     "title": "Hội chứng mệt mỏi chú ý có chủ đích (DAF) và cơ chế quá tải đô thị",
+     "words": 742,
+     "lead": 742,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 143,
+     "title": "Tác động giảm nhẹ triệu chứng rối loạn tăng động giảm chú ý (ADHD) qua không gian xanh",
+     "words": 729,
+     "lead": 729,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 163,
+     "title": "Tính phổ quát của lý thuyết phục hồi và ảnh hưởng của thói quen kỹ thuật số",
+     "words": 723,
+     "lead": 723,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 183,
+     "title": "Các phương thức đa dạng của sinh thái trị liệu và mô hình can thiệp lâm sàng",
+     "words": 2349,
+     "lead": 275,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 191,
+     "title": "Liệu pháp làm vườn và vận động thể chất trong không gian tự nhiên",
+     "words": 707,
+     "lead": 707,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 211,
+     "title": "Liệu pháp hỗ trợ từ động vật và bảo tồn môi trường như một tiến trình chữa lành",
+     "words": 697,
+     "lead": 697,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 235,
+     "title": "Thách thức trong việc chuẩn hóa và đo lường hiệu quả lâm sàng",
+     "words": 670,
+     "lead": 670,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 253,
+     "title": "Tái định hình triết lý y khoa và kiến tạo tương lai bền vững",
+     "words": 347,
+     "lead": 347,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L3: Meta Title 51 ký tự, cần 1 – 46",
+    "  E L4: Meta Description 238 ký tự, cần 150–160",
+    "  E L1: H1 có 28 chữ dẫn trước mục con, cần ít nhất 150",
+    "  W L253: H2 có 347 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  E L27: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L39: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L63: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L65: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L81: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L83: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L115: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L115: kiểm tra thuật ngữ có thông dụng: ART",
+    "  E L121: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L121: kiểm tra thuật ngữ có thông dụng: DAF",
+    "  E L123: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L125: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L125: kiểm tra thuật ngữ có thông dụng: DAF",
+    "  W L127: kiểm tra thuật ngữ có thông dụng: DAF",
+    "  E L129: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L129: kiểm tra thuật ngữ có thông dụng: DAF",
+    "  E L133: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L135: kiểm tra thuật ngữ có thông dụng: DAF",
+    "  E L143: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L143: kiểm tra thuật ngữ có thông dụng: ADHD",
+    "  E L145: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L145: kiểm tra thuật ngữ có thông dụng: ADHD",
+    "  W L147: kiểm tra thuật ngữ có thông dụng: ADHD",
+    "  W L149: kiểm tra thuật ngữ có thông dụng: ADHD",
+    "  W L151: kiểm tra thuật ngữ có thông dụng: ADHD",
+    "  W L157: kiểm tra thuật ngữ có thông dụng: ADHD",
+    "  W L161: kiểm tra thuật ngữ có thông dụng: ADHD",
+    "  E L167: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L177: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L193: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L199: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L209: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L213: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L215: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L215: kiểm tra thuật ngữ có thông dụng: PTSD",
+    "  E L219: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L229: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L231: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L239: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L249: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 28,
+   "short": []
+  },
+  "11": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 12323,
+     "lead": 144,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 25,
+     "title": "Hiện tượng mưa axit trong tiến trình lịch sử và bối cảnh toàn cầu hóa môi trường",
+     "words": 523,
+     "lead": 523,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 39,
+     "title": "Lịch sử nhận diện và những hệ lụy sinh thái tàn khốc của hiện tượng mưa axit",
+     "words": 3648,
+     "lead": 350,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 51,
+     "title": "Quá trình đo lường và định chuẩn tính axit trong hệ thống giáng thủy",
+     "words": 1185,
+     "lead": 1185,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 83,
+     "title": "Tác động tàn phá đối với hệ sinh thái thủy sinh và quần thể sinh vật",
+     "words": 1084,
+     "lead": 1084,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 115,
+     "title": "Sự suy thoái của môi trường đất và những tổn thương đối với thảm thực vật",
+     "words": 1029,
+     "lead": 1029,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 145,
+     "title": "Cơ chế can thiệp chính sách và hiệu quả phục hồi sinh thái tại các quốc gia phát triển",
+     "words": 3651,
+     "lead": 391,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 157,
+     "title": "Đạo luật Không khí Sạch và tính ưu việt của mô hình thương mại hóa quyền phát thải",
+     "words": 1172,
+     "lead": 1172,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 187,
+     "title": "Quá trình tái thiết sinh học và sự hồi sinh của hệ thống hồ Lake Colden",
+     "words": 1072,
+     "lead": 1072,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 219,
+     "title": "Khả năng tự phục hồi của thảm thực vật rừng và những di chứng hóa học dài hạn",
+     "words": 1016,
+     "lead": 1016,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 247,
+     "title": "Sự dịch chuyển địa lý của khủng hoảng và thách thức tại các nền kinh tế đang phát triển",
+     "words": 3483,
+     "lead": 369,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 259,
+     "title": "Áp lực công nghiệp hóa và nguy cơ bùng phát mưa axit tại khu vực Châu Á",
+     "words": 1059,
+     "lead": 1059,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 289,
+     "title": "Quá trình đô thị hóa thiếu kiểm soát và hệ lụy môi trường tại Châu Phi cùng Mỹ Latinh",
+     "words": 1004,
+     "lead": 1004,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 315,
+     "title": "Cơ chế tài chính xanh và tiến trình chuyển giao công nghệ sinh thái toàn cầu",
+     "words": 1051,
+     "lead": 1051,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 343,
+     "title": "Kết luận – Từ bài học lịch sử đến tầm nhìn quản trị sinh quyển bền vững",
+     "words": 874,
+     "lead": 874,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L4: Meta Description 239 ký tự, cần 150–160",
+    "  E L1: H1 có 144 chữ dẫn trước mục con, cần ít nhất 150",
+    "  W L21: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L149: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L151: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L159: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L163: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L173: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L175: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L175: kiểm tra thuật ngữ có thông dụng: ETS",
+    "  W L175: kiểm tra thuật ngữ có thông dụng: EU",
+    "  E L179: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L191: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L191: kiểm tra thuật ngữ có thông dụng: ANC",
+    "  E L207: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L209: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L213: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L221: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L227: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L229: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L237: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L239: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L243: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L263: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L269: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L283: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L285: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L285: kiểm tra thuật ngữ có thông dụng: GDP",
+    "  E L287: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L303: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L307: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L317: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L323: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L325: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L325: kiểm tra thuật ngữ có thông dụng: FGD",
+    "  E L329: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L331: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L335: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L337: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L339: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L341: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L347: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 144,
+   "short": []
+  },
+  "12": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 11073,
+     "lead": 26,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 19,
+     "title": "Khái luận về Ngũ Đại Hồ và sự thức tỉnh của những tầng vỉa lịch sử chìm đắm",
+     "words": 561,
+     "lead": 561,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 35,
+     "title": "Biến động địa chất và bối cảnh sinh thái vĩ mô thời kỳ hậu băng hà",
+     "words": 3714,
+     "lead": 337,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 45,
+     "title": "Sự thoái lui của các đại băng hà và sự kiến tạo nền tảng bình đồ địa mạo",
+     "words": 1129,
+     "lead": 1129,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 81,
+     "title": "Cơ chế phục hồi đẳng tĩnh lớp vỏ trái đất và sự biến thiên của thủy văn",
+     "words": 1120,
+     "lead": 1120,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 111,
+     "title": "Sự dịch chuyển đới sinh thái và chiến lược thích ứng của con người tiền sử",
+     "words": 1128,
+     "lead": 1128,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 135,
+     "title": "Khảo cổ học dưới nước và sự phát lộ của phức hợp săn bắn Drop 45",
+     "words": 3362,
+     "lead": 367,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 145,
+     "title": "Giới hạn của khảo cổ học trên cạn và ưu thế bảo tồn dưới đáy hồ",
+     "words": 970,
+     "lead": 970,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 169,
+     "title": "Ứng dụng công nghệ khảo sát và cấu trúc kiến trúc săn bắn độc đáo",
+     "words": 1049,
+     "lead": 1049,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 195,
+     "title": "Khám phá Drop 45 và bằng chứng về mạng lưới giao thương xuyên lục địa",
+     "words": 976,
+     "lead": 976,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 223,
+     "title": "Danh tính bí ẩn của những thợ săn và sự kết thúc của một kỷ nguyên",
+     "words": 3036,
+     "lead": 278,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 231,
+     "title": "Sự đối chiếu thực tế ảo và tri thức bản địa Bắc Cực",
+     "words": 975,
+     "lead": 975,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 257,
+     "title": "Những công cụ đá dị biệt và sự đoạn tuyệt với truyền thống Clovis",
+     "words": 953,
+     "lead": 953,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 283,
+     "title": "Sự dâng cao của mực nước và sự biến mất của cộng đồng thợ săn",
+     "words": 830,
+     "lead": 830,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 307,
+     "title": "Kết luận",
+     "words": 374,
+     "lead": 374,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L4: Meta Description 239 ký tự, cần 150–160",
+    "  E L1: H1 có 26 chữ dẫn trước mục con, cần ít nhất 150",
+    "  W L307: H2 có 374 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  E L53: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L53: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  E L57: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L75: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  E L87: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L97: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L99: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L117: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L123: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L129: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L129: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  E L157: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L159: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L173: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  E L175: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L179: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L179: kiểm tra thuật ngữ có thông dụng: ROV",
+    "  E L181: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L183: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L187: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L189: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  E L199: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L201: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L203: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L207: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L211: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L229: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L233: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L235: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  E L241: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L241: kiểm tra thuật ngữ có thông dụng: VR",
+    "  E L251: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L259: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L259: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L261: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  E L265: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L267: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L271: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L273: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  E L277: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L277: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  E L281: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L285: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L297: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L299: kiểm tra thuật ngữ có thông dụng: AAR"
+   ],
+   "lead": 26,
+   "short": []
+  },
+  "13": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 7046,
+     "lead": 479,
+     "children": 4
+    },
+    {
+     "level": 2,
+     "line": 32,
+     "title": "Ngôn ngữ sinh thái và sự đứt gãy trong nhận thức tự nhiên",
+     "words": 2208,
+     "lead": 212,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 42,
+     "title": "Sự biến mất của từ vựng và hệ lụy đối với trải nghiệm",
+     "words": 603,
+     "lead": 603,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 60,
+     "title": "Thuật ngữ Psychoterratic và Kỷ nguyên Symbiocene",
+     "words": 775,
+     "lead": 775,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 82,
+     "title": "Sự phân ly giữa con người và tiến trình tiến hóa sinh học",
+     "words": 618,
+     "lead": 618,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 100,
+     "title": "Thực trạng mất cân bằng sinh thái học và hệ lụy tâm lý xã hội",
+     "words": 2172,
+     "lead": 203,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 108,
+     "title": "Sự đan xen giữa bệnh lý thể chất và tổn thương cảm xúc",
+     "words": 591,
+     "lead": 591,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 128,
+     "title": "Cuộc khủng hoảng sức khỏe tâm thần và khái niệm Ghedeist",
+     "words": 662,
+     "lead": 662,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 148,
+     "title": "Nỗi đau di dời và sự mất mát bản sắc văn hóa không gian",
+     "words": 716,
+     "lead": 716,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 170,
+     "title": "Giải pháp chuyển tiếp – Từ Kỷ Nhân Sinh đến Kỷ Symbiocene",
+     "words": 1844,
+     "lead": 268,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 180,
+     "title": "Hạn chế của các phong trào tự chữa lành cá nhân",
+     "words": 466,
+     "lead": 466,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 194,
+     "title": "Tính cấp thiết của hành động chính trị và trách nhiệm giải trình",
+     "words": 538,
+     "lead": 538,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 212,
+     "title": "Phản biện lập luận kinh tế và sự cần thiết phải thoát khỏi Kỷ Nhân Sinh",
+     "words": 572,
+     "lead": 572,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 226,
+     "title": "Kết luận",
+     "words": 343,
+     "lead": 343,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L3: Meta Title 53 ký tự, cần 1 – 46",
+    "  E L4: Meta Description 223 ký tự, cần 150–160",
+    "  W L226: H2 có 343 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  E L24: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L56: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L64: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L72: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L74: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L76: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L94: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L110: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L114: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L118: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L118: kiểm tra thuật ngữ có thông dụng: PTSD",
+    "  E L122: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L132: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L142: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L158: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L182: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L200: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L202: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L214: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L214: kiểm tra thuật ngữ có thông dụng: CEO",
+    "  W L214: kiểm tra thuật ngữ có thông dụng: GDP",
+    "  E L218: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 479,
+   "short": []
+  },
+  "14": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 9300,
+     "lead": 34,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 22,
+     "title": "Bối cảnh và nghịch lý của nền nông nghiệp hữu cơ trong kỷ nguyên biến đổi khí hậu",
+     "words": 602,
+     "lead": 602,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 42,
+     "title": "Cơ sở lý luận và thực tiễn về lượng phát thải carbon trong sản xuất nông nghiệp",
+     "words": 2354,
+     "lead": 393,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 54,
+     "title": "Khái niệm chi phí cơ hội carbon và nghịch lý của diện tích đất canh tác",
+     "words": 660,
+     "lead": 660,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 76,
+     "title": "Phân tích so sánh lượng phát thải giữa nông nghiệp hữu cơ và nông nghiệp thông thường",
+     "words": 618,
+     "lead": 618,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 98,
+     "title": "Hệ lụy môi trường từ yêu cầu mở rộng không gian canh tác",
+     "words": 683,
+     "lead": 683,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 118,
+     "title": "Đánh giá đa chiều về sự đánh đổi sinh thái và giới hạn thực tiễn của mô hình nông nghiệp hữu cơ",
+     "words": 3445,
+     "lead": 376,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 130,
+     "title": "Xung đột lợi ích giữa phúc lợi động vật, đa dạng sinh học vi mô và an ninh khí hậu vĩ mô",
+     "words": 1115,
+     "lead": 1115,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 160,
+     "title": "Sự phân hóa về cường độ phát thải carbon trong các chuỗi cung ứng thực phẩm đặc thù",
+     "words": 928,
+     "lead": 928,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 190,
+     "title": "Ảo vọng về sự tự nhiên và thực tại hữu hạn của tài nguyên sinh quyển",
+     "words": 1026,
+     "lead": 1026,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 214,
+     "title": "Tái định hình chiến lược an ninh lương thực và phát triển nông nghiệp thâm canh bền vững",
+     "words": 2510,
+     "lead": 294,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 222,
+     "title": "Tiến bộ công nghệ sinh học và tiềm năng của nông nghiệp thâm canh chính xác",
+     "words": 793,
+     "lead": 793,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 244,
+     "title": "Quản trị rủi ro sinh thái trong quy hoạch sử dụng đất nông nghiệp toàn cầu",
+     "words": 729,
+     "lead": 729,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 268,
+     "title": "Trách nhiệm của người tiêu dùng và sự dịch chuyển mô hình dinh dưỡng vĩ mô",
+     "words": 694,
+     "lead": 694,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 288,
+     "title": "Kết luận",
+     "words": 355,
+     "lead": 355,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L3: Meta Title 52 ký tự, cần 1 – 46",
+    "  E L4: Meta Description 165 ký tự, cần 150–160",
+    "  E L1: H1 có 34 chữ dẫn trước mục con, cần ít nhất 150",
+    "  W L288: H2 có 355 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  E L168: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L192: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L208: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L226: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L230: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L230: kiểm tra thuật ngữ có thông dụng: CRISPR",
+    "  W L230: kiểm tra thuật ngữ có thông dụng: GMO",
+    "  E L260: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L284: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L298: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+   ],
+   "lead": 34,
+   "short": []
+  },
+  "15": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 8353,
+     "lead": 111,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 25,
+     "title": "Biến đổi khí hậu và sự hiện diện của những khu rừng ma ven biển",
+     "words": 573,
+     "lead": 573,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 43,
+     "title": "Cơ chế xâm nhập mặn và quá trình hình thành của những khu rừng ma",
+     "words": 2914,
+     "lead": 404,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 53,
+     "title": "Động lực học của sự gia tăng mực nước biển và sự thẩm thấu nước mặn",
+     "words": 811,
+     "lead": 811,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 79,
+     "title": "Tác động sinh lý và sự thật từ các thử nghiệm kiểm soát độ mặn",
+     "words": 836,
+     "lead": 836,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 103,
+     "title": "Sự dịch chuyển thảm thực vật và nguy cơ đứt gãy các chuỗi sinh thái",
+     "words": 863,
+     "lead": 863,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 127,
+     "title": "Ứng dụng công nghệ viễn thám trong việc đánh giá sự suy thoái hệ sinh thái",
+     "words": 2486,
+     "lead": 307,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 135,
+     "title": "Kỷ nguyên của dữ liệu vệ tinh và hệ thống quan sát Trái Đất",
+     "words": 743,
+     "lead": 743,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 157,
+     "title": "Phân tích định lượng sự mất mát tại các khu vực bảo tồn nghiêm ngặt",
+     "words": 741,
+     "lead": 741,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 179,
+     "title": "Điểm tới hạn sinh thái và sự cộng hưởng của các thảm họa thời tiết",
+     "words": 695,
+     "lead": 695,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 201,
+     "title": "Chiến lược quản lý sinh thái – Bảo tồn nguyên trạng hay hỗ trợ sự chuyển đổi?",
+     "words": 1852,
+     "lead": 354,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 211,
+     "title": "Giới hạn của các phương pháp bảo tồn truyền thống và nhu cầu thích ứng",
+     "words": 689,
+     "lead": 689,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 231,
+     "title": "Tranh cãi xoay quanh việc chủ động đưa thực vật chịu mặn vào hệ sinh thái",
+     "words": 809,
+     "lead": 809,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 255,
+     "title": "Định hình lại nhận thức về sự sống còn của hệ sinh thái ven biển",
+     "words": 417,
+     "lead": 417,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L4: Meta Description 236 ký tự, cần 150–160",
+    "  E L1: H1 có 111 chữ dẫn trước mục con, cần ít nhất 150",
+    "  W L255: H2 có 417 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  E L115: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L121: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L125: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L137: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L137: kiểm tra thuật ngữ có thông dụng: NASA",
+    "  E L141: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L163: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L185: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L195: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L213: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L219: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L227: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L243: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L249: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 111,
+   "short": []
+  },
+  "16": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10394,
+     "lead": 32,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 21,
+     "title": "Mở đầu",
+     "words": 429,
+     "lead": 429,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 33,
+     "title": "Bức tranh sinh thái học và cấu trúc thực vật trước thảm họa Chicxulub",
+     "words": 2908,
+     "lead": 265,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 41,
+     "title": "Hệ thực vật hạt trần và kiến trúc không gian mở của kỷ Creta",
+     "words": 891,
+     "lead": 891,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 63,
+     "title": "Vai trò quy hoạch cảnh quan sinh thái của các bầy khủng long",
+     "words": 871,
+     "lead": 871,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 91,
+     "title": "Tính đa dạng sinh học sơ khai và mạng lưới tương tác thực vật côn trùng",
+     "words": 881,
+     "lead": 881,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 111,
+     "title": "Đứt gãy sinh học vĩ đại và quá trình tái thiết lập kỷ nguyên Paleogen",
+     "words": 2797,
+     "lead": 233,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 119,
+     "title": "Sự sụp đổ của chuỗi quang hợp và sự suy giảm đa dạng sinh học toàn cầu",
+     "words": 802,
+     "lead": 802,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 137,
+     "title": "Quá trình đào thải tàn nhẫn và sự biến mất của thực vật hạt trần",
+     "words": 834,
+     "lead": 834,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 159,
+     "title": "Quá trình phục hồi sinh thái học và sự trỗi dậy của thực vật hạt kín",
+     "words": 928,
+     "lead": 928,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 187,
+     "title": "Những nguyên nhân cốt lõi định hình hệ sinh thái rừng mưa hiện đại",
+     "words": 3792,
+     "lead": 355,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 199,
+     "title": "Sự tuyệt chủng của loài khủng long và sự bùng nổ sinh khối thực vật",
+     "words": 1130,
+     "lead": 1130,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 231,
+     "title": "Tác động hóa học của tro bụi thiên thạch đến chất lượng thổ nhưỡng",
+     "words": 1151,
+     "lead": 1151,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 263,
+     "title": "Sự cạnh tranh ánh sáng và sự phức tạp hóa cấu trúc vòm lá",
+     "words": 1156,
+     "lead": 1156,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 295,
+     "title": "Kết luận",
+     "words": 436,
+     "lead": 436,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L3: Meta Title 56 ký tự, cần 1 – 46",
+    "  E L4: Meta Description 238 ký tự, cần 150–160",
+    "  E L1: H1 có 32 chữ dẫn trước mục con, cần ít nhất 150",
+    "  W L21: H2 có 429 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L295: H2 có 436 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L23: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L39: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L129: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L135: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 32,
+   "short": []
+  },
+  "17": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 6845,
+     "lead": 77,
+     "children": 6
+    },
+    {
+     "level": 2,
+     "line": 24,
+     "title": "Sự sống tiềm ẩn dưới lớp vỏ khô cằn của hệ sinh thái vùng khô hạn",
+     "words": 415,
+     "lead": 415,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 40,
+     "title": "Đặc điểm cấu trúc và chức năng sinh thái cốt lõi của sinh địa tầng",
+     "words": 1505,
+     "lead": 204,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 48,
+     "title": "Cấu trúc vi sinh vật và sự đa dạng sinh học của lớp vỏ",
+     "words": 670,
+     "lead": 670,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 68,
+     "title": "Vai trò áo giáp sinh thái và hậu quả của sự suy thoái",
+     "words": 631,
+     "lead": 631,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 86,
+     "title": "Những mối đe dọa trực tiếp và hệ lụy từ biến đổi khí hậu toàn cầu",
+     "words": 1174,
+     "lead": 215,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 94,
+     "title": "Sự tàn phá cơ học từ bước chân con người",
+     "words": 519,
+     "lead": 519,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 112,
+     "title": "Sự nhạy cảm trước nhiệt độ và rối loạn chu kỳ lượng mưa",
+     "words": 440,
+     "lead": 440,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 126,
+     "title": "Những nỗ lực phục hồi và phát minh lại kỹ thuật nông nghiệp sinh thái",
+     "words": 1899,
+     "lead": 276,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 134,
+     "title": "Xây dựng môi trường ươm tạo và rèn luyện sức chịu đựng của sinh địa tầng",
+     "words": 484,
+     "lead": 484,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 148,
+     "title": "Các phương pháp cấy ghép sinh học sáng tạo – Từ gieo hạt đến trải thảm",
+     "words": 710,
+     "lead": 710,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 166,
+     "title": "Sàng lọc tiến hóa tự nhiên và phát triển siêu vi khuẩn chống biến đổi khí hậu",
+     "words": 429,
+     "lead": 429,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 178,
+     "title": "Chiến lược hợp tác liên ngành và vai trò của nhận thức cộng đồng",
+     "words": 1454,
+     "lead": 250,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 186,
+     "title": "Xây dựng liên minh bảo tồn và tích hợp chính sách quy hoạch hạ tầng",
+     "words": 488,
+     "lead": 488,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 198,
+     "title": "Trách nhiệm thực tiễn của cộng đồng và nghệ thuật bảo tồn tại gia",
+     "words": 716,
+     "lead": 716,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 218,
+     "title": "Kết luận về sự sống mong manh nhưng vĩ đại của sinh địa tầng",
+     "words": 321,
+     "lead": 321,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L4: Meta Description 171 ký tự, cần 150–160",
+    "  E L1: H1 có 77 chữ dẫn trước mục con, cần ít nhất 150",
+    "  W L24: H2 có 415 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L112: H3 có 440 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L166: H3 có 429 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L218: H2 có 321 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  E L52: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L110: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L150: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 77,
+   "short": []
+  },
+  "18": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 7650,
+     "lead": 118,
+     "children": 4
+    },
+    {
+     "level": 2,
+     "line": 25,
+     "title": "Bức tranh toàn cảnh về kỷ nguyên khủng long và thảm họa diệt vong",
+     "words": 815,
+     "lead": 815,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 51,
+     "title": "Biến đổi khí hậu thời kỳ cuối kỷ Phấn Trắng và sự suy yếu sinh lý của khủng long",
+     "words": 2807,
+     "lead": 487,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 67,
+     "title": "Sự biến thiên của nhiệt độ toàn cầu và chu kỳ lạnh đi đột ngột",
+     "words": 847,
+     "lead": 847,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 95,
+     "title": "Hạn chế sinh lý của sinh vật hằng nhiệt trung gian trước biến đổi khí hậu",
+     "words": 737,
+     "lead": 737,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 115,
+     "title": "Giả thuyết về sự mất cân bằng giới tính do nhiệt độ ấp trứng",
+     "words": 736,
+     "lead": 736,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 133,
+     "title": "Sự đứt gãy của chuỗi thức ăn và hiệu ứng sụp đổ dây chuyền sinh thái",
+     "words": 2806,
+     "lead": 384,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 143,
+     "title": "Sự biến đổi của thảm thực vật và sự trỗi dậy của loài khủng long mỏ vịt",
+     "words": 799,
+     "lead": 799,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 163,
+     "title": "Cạnh tranh sinh thái và sự tuyệt diệt của các quần thể ăn cỏ bản địa",
+     "words": 804,
+     "lead": 804,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 185,
+     "title": "Sự sụp đổ của động vật ăn thịt và sự tan rã của mạng lưới sinh thái",
+     "words": 819,
+     "lead": 819,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 211,
+     "title": "Thiên thạch như một Deus ex machina và sự định đoạt số phận của khủng long",
+     "words": 1104,
+     "lead": 1104,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L3: Meta Title 50 ký tự, cần 1 – 46",
+    "  E L4: Meta Description 235 ký tự, cần 150–160",
+    "  E L1: H1 có 118 chữ dẫn trước mục con, cần ít nhất 150",
+    "  E L21: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L29: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L53: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L89: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L99: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L119: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L119: kiểm tra thuật ngữ có thông dụng: TSD",
+    "  W L121: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L125: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L131: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L217: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L231: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 118,
+   "short": []
+  },
+  "19": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 9388,
+     "lead": 243,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 26,
+     "title": "Mở đầu",
+     "words": 566,
+     "lead": 566,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 46,
+     "title": "Những rào cản kỹ thuật và sinh thái trong việc ứng dụng vi khuẩn phân giải nhựa",
+     "words": 2537,
+     "lead": 274,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 54,
+     "title": "Sự phức tạp của cấu trúc hóa học và tính đặc thù của xúc tác sinh học",
+     "words": 702,
+     "lead": 702,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 74,
+     "title": "Khả năng thích ứng môi trường và những rủi ro sinh thái tiềm ẩn",
+     "words": 848,
+     "lead": 848,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 102,
+     "title": "Nghịch lý kinh tế học và giới hạn của mô hình tuần hoàn khép kín",
+     "words": 713,
+     "lead": 713,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 122,
+     "title": "Những bước tiến công nghệ đột phá trong kỷ nguyên tái chế sinh học",
+     "words": 2804,
+     "lead": 368,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 134,
+     "title": "Sự can thiệp của trí tuệ nhân tạo trong việc tối ưu hóa enzyme phân giải",
+     "words": 791,
+     "lead": 791,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 156,
+     "title": "Bước nhảy vọt từ quy mô thử nghiệm sang nền công nghiệp tuần hoàn thương mại",
+     "words": 797,
+     "lead": 797,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 178,
+     "title": "Ưu thế tuyệt đối của tái chế sinh học trước các rào cản cơ hóa học truyền thống",
+     "words": 848,
+     "lead": 848,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 200,
+     "title": "Sự chuyển dịch đa chiều – Từ vật liệu sinh học thay thế đến chính sách vĩ mô",
+     "words": 2757,
+     "lead": 313,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 210,
+     "title": "Tiềm năng cách mạng của các vật liệu phân hủy sinh học thế hệ mới",
+     "words": 793,
+     "lead": 793,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 234,
+     "title": "Quyền lực kiến tạo của các chính sách hạn chế và sự can thiệp từ chính phủ",
+     "words": 858,
+     "lead": 858,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 258,
+     "title": "Trách nhiệm cá nhân và sự bừng tỉnh của ý thức tiêu dùng",
+     "words": 793,
+     "lead": 793,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 280,
+     "title": "Định hình lại chiến lược chống ô nhiễm nhựa toàn cầu",
+     "words": 481,
+     "lead": 481,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L3: Meta Title 50 ký tự, cần 1 – 46",
+    "  E L4: Meta Description 237 ký tự, cần 150–160",
+    "  W L22: kiểm tra thuật ngữ có thông dụng: PTA",
+    "  E L24: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L140: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L182: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L184: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L274: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 243,
+   "short": []
+  },
+  "20": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10619,
+     "lead": 44,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 20,
+     "title": "Sự quyến rũ chết người của một thú vui tưởng chừng tĩnh tại",
+     "words": 821,
+     "lead": 821,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 44,
+     "title": "Cuộc tranh luận về tính thẩm mỹ và sự bóp méo giá trị lịch sử",
+     "words": 2441,
+     "lead": 148,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 50,
+     "title": "Sự xâm phạm cảnh quan và sự phản đối từ các nhà bảo tồn",
+     "words": 707,
+     "lead": 707,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 68,
+     "title": "Lịch sử vĩ đại và mục đích sinh tồn của Cairns thời cổ đại",
+     "words": 1173,
+     "lead": 1173,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 100,
+     "title": "Sự tha hóa của thú vui xếp đá hiện đại",
+     "words": 413,
+     "lead": 413,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 112,
+     "title": "Những hệ lụy sinh thái và địa chất của việc tự ý xê dịch cảnh quan",
+     "words": 3151,
+     "lead": 404,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 124,
+     "title": "Phá vỡ môi trường sống vi mô và tước đoạt nơi trú ẩn của sinh vật",
+     "words": 908,
+     "lead": 908,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 144,
+     "title": "Đẩy nhanh tốc độ phong hóa và gia tăng xói mòn bề mặt địa chất",
+     "words": 879,
+     "lead": 879,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 164,
+     "title": "Sự xâm phạm về mặt thẩm mỹ và vi phạm đạo đức môi trường hoang dã",
+     "words": 960,
+     "lead": 960,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 186,
+     "title": "Bằng chứng khoa học thực chứng và bài toán về quy mô bành trướng",
+     "words": 3843,
+     "lead": 204,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 192,
+     "title": "Nghiên cứu điển hình về sự suy thoái đa dạng sinh học tại Madeira",
+     "words": 1255,
+     "lead": 1255,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 218,
+     "title": "Khủng hoảng quy mô và sự quá tải tại các công viên quốc gia Hoa Kỳ",
+     "words": 1371,
+     "lead": 1371,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 246,
+     "title": "Sứ mệnh bảo tồn của nhà nước và giải pháp quy hoạch không gian giải trí",
+     "words": 1013,
+     "lead": 1013,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 268,
+     "title": "Kết luận",
+     "words": 319,
+     "lead": 319,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  E L3: Meta Title 48 ký tự, cần 1 – 46",
+    "  E L4: Meta Description 199 ký tự, cần 150–160",
+    "  E L1: H1 có 44 chữ dẫn trước mục con, cần ít nhất 150",
+    "  E L44: H2 có 148 chữ dẫn trước mục con, cần ít nhất 150",
+    "  W L100: H3 có 413 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L268: H2 có 319 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  E L22: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L56: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L76: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L86: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L90: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L96: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L110: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L128: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L148: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L208: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L210: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L212: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  E L222: Không dùng ngoặc hoặc dấu nháy trong văn xuôi",
+    "  W L234: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L240: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  E L248: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+   ],
+   "lead": 44,
+   "short": [
+    [
+     44,
+     148,
+     3
+    ]
+   ]
+  }
+ },
+ "after": {
+  "1": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10269,
+     "lead": 174,
+     "children": 6
+    },
+    {
+     "level": 2,
+     "line": 22,
+     "title": "Khám phá trí tuệ toán học và năng lực sinh tồn tiềm ẩn của loài cá",
+     "words": 538,
+     "lead": 538,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 40,
+     "title": "Từ định kiến sinh học đến những thực tại khoa học đáng kinh ngạc",
+     "words": 1275,
+     "lead": 295,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 52,
+     "title": "Định kiến về kích thước não bộ và sự linh hoạt của trí nhớ không gian",
+     "words": 514,
+     "lead": 514,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 70,
+     "title": "Thực nghiệm phòng thí nghiệm và sự bền vững của trí nhớ làm việc",
+     "words": 466,
+     "lead": 466,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 86,
+     "title": "Số học như một vũ khí sinh tồn",
+     "words": 2100,
+     "lead": 324,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 96,
+     "title": "Lợi ích sinh thái học và định luật pha loãng nguy cơ",
+     "words": 524,
+     "lead": 524,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 114,
+     "title": "Phân tích thực nghiệm trên loài cá tuế và sự lựa chọn số lượng",
+     "words": 481,
+     "lead": 481,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 128,
+     "title": "Sự phân định phức tạp giữa các đại lượng – Số lượng, mật độ và thể tích",
+     "words": 771,
+     "lead": 771,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 150,
+     "title": "Thực nghiệm Padua và sự phân đôi trong hệ thống nhận thức số lượng",
+     "words": 3023,
+     "lead": 322,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 160,
+     "title": "Cá bảy màu và giả thuyết về hệ thống xử lý số lượng kép",
+     "words": 860,
+     "lead": 860,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 186,
+     "title": "Sự tương đồng kỳ lạ giữa não cá và tư duy con người",
+     "words": 937,
+     "lead": 937,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 216,
+     "title": "Bằng chứng toán học từ những cá thể sơ sinh",
+     "words": 904,
+     "lead": 904,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 242,
+     "title": "Trí nhớ làm việc, năng lực cộng gộp và ý nghĩa tiến hóa vĩ mô",
+     "words": 2645,
+     "lead": 293,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 252,
+     "title": "Vượt qua ranh giới thị giác – Bài toán cộng gộp tuần tự ở cá mosquitofish",
+     "words": 812,
+     "lead": 812,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 278,
+     "title": "Khả năng số lượng như một vũ khí sinh thái và yếu tố định hình vai trò lãnh đạo",
+     "words": 803,
+     "lead": 803,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 302,
+     "title": "Sợi dây liên kết di truyền sâu xa giữa tư duy của cá và con người",
+     "words": 737,
+     "lead": 737,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 320,
+     "title": "Kết luận",
+     "words": 514,
+     "lead": 514,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L120: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L180: kiểm tra thuật ngữ có thông dụng: ANS",
+    "  W L226: kiểm tra thuật ngữ có thông dụng: ANS",
+    "  W L240: kiểm tra thuật ngữ có thông dụng: DNA",
+    "  W L272: kiểm tra thuật ngữ có thông dụng: ANS",
+    "  W L294: kiểm tra thuật ngữ có thông dụng: ANS",
+    "  W L312: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L318: kiểm tra thuật ngữ có thông dụng: DNA",
+    "  W L328: kiểm tra thuật ngữ có thông dụng: ANS"
+   ]
+  },
+  "2": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10056,
+     "lead": 168,
+     "children": 7
+    },
+    {
+     "level": 2,
+     "line": 26,
+     "title": "Sự dung hòa giữa nông nghiệp và bảo tồn thiên nhiên",
+     "words": 422,
+     "lead": 422,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 36,
+     "title": "Phân loại các mô hình sinh thái của cà phê bóng râm",
+     "words": 1564,
+     "lead": 184,
+     "children": 4
+    },
+    {
+     "level": 3,
+     "line": 44,
+     "title": "Canh tác dưới tán rừng tự nhiên",
+     "words": 263,
+     "lead": 263,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 52,
+     "title": "Mô hình đa canh truyền thống",
+     "words": 311,
+     "lead": 311,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 62,
+     "title": "Mô hình đa canh thương mại",
+     "words": 363,
+     "lead": 363,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 74,
+     "title": "Độc canh bóng mờ và Độc canh không bóng râm",
+     "words": 443,
+     "lead": 443,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 90,
+     "title": "Lợi ích đa chiều của cà phê trồng trong bóng râm",
+     "words": 1248,
+     "lead": 171,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 100,
+     "title": "Tối ưu hóa hương vị và thúc đẩy quá trình thụ phấn",
+     "words": 275,
+     "lead": 275,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 108,
+     "title": "Bảo vệ hệ sinh thái và duy trì đa dạng sinh học",
+     "words": 394,
+     "lead": 394,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 122,
+     "title": "Bảo vệ tài nguyên nước và cân bằng khí quyển",
+     "words": 408,
+     "lead": 408,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 138,
+     "title": "Hệ sinh thái kiến trong các vườn cà phê bóng râm",
+     "words": 1932,
+     "lead": 161,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 146,
+     "title": "Vai trò săn mồi và mối quan hệ cộng sinh phức tạp",
+     "words": 688,
+     "lead": 688,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 168,
+     "title": "Sự kiểm soát dịch hại tự nhiên và vòng lặp cạnh tranh",
+     "words": 1083,
+     "lead": 1083,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 198,
+     "title": "Lịch sử chuyển dịch phương thức canh tác và những hệ lụy sinh thái vĩ mô",
+     "words": 1244,
+     "lead": 1244,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 236,
+     "title": "Sứ mệnh bảo tồn liên loài và vai trò của các quần thể thiên địch",
+     "words": 1642,
+     "lead": 172,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 242,
+     "title": "Cú sốc suy giảm chim di cư và sự ra đời của các tiêu chuẩn chứng nhận",
+     "words": 775,
+     "lead": 775,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 262,
+     "title": "Sự hỗ trợ sinh thái từ chim và dơi trong việc kiểm soát dịch bệnh",
+     "words": 695,
+     "lead": 695,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 280,
+     "title": "Bài toán kinh tế nông nghiệp và khát vọng về một hệ sinh thái bền vững",
+     "words": 1836,
+     "lead": 162,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 286,
+     "title": "Điểm cân bằng năng suất và sự phức tạp của việc duy trì bóng râm",
+     "words": 533,
+     "lead": 533,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 304,
+     "title": "Trò chơi giáo dục sinh thái và tầm nhìn về một nền nông nghiệp xanh",
+     "words": 1141,
+     "lead": 1141,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L26: H2 có 422 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L44: H3 có 263 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L52: H3 có 311 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L62: H3 có 363 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L74: H3 có 443 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L100: H3 có 275 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L108: H3 có 394 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L122: H3 có 408 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L220: kiểm tra thuật ngữ có thông dụng: USAID",
+    "  W L224: kiểm tra thuật ngữ có thông dụng: USAID",
+    "  W L272: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L302: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+   ]
+  },
+  "3": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10146,
+     "lead": 165,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 22,
+     "title": "Cảnh quan âm thanh đại dương và sự phá vỡ ảo tưởng về một thế giới tĩnh lặng",
+     "words": 596,
+     "lead": 596,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 40,
+     "title": "Lịch sử nhận thức và bản chất vật lý của môi trường âm thanh dưới nước",
+     "words": 2763,
+     "lead": 307,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 48,
+     "title": "Ảo ảnh về sự tĩnh lặng và hệ lụy từ góc nhìn thị giác trung tâm",
+     "words": 768,
+     "lead": 768,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 68,
+     "title": "Đặc tính truyền dẫn âm thanh tuyệt hảo của môi trường nước",
+     "words": 843,
+     "lead": 843,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 90,
+     "title": "Sự tiến hóa của các hệ thống giao tiếp âm thanh ở động vật có vú biển",
+     "words": 845,
+     "lead": 845,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 112,
+     "title": "Vai trò sinh tồn của âm thanh đối với hệ động vật không xương sống",
+     "words": 2853,
+     "lead": 359,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 122,
+     "title": "Âm thanh như một la bàn định vị sinh thái và thu hút ấu trùng",
+     "words": 804,
+     "lead": 804,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 144,
+     "title": "Tín hiệu âm thanh trong việc điều chỉnh hành vi sinh sản và cạnh tranh",
+     "words": 839,
+     "lead": 839,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 170,
+     "title": "Cơ chế cảnh báo phòng vệ và chống lại động vật săn mồi",
+     "words": 851,
+     "lead": 851,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 196,
+     "title": "Kỷ nguyên nhân sinh và thảm họa ô nhiễm tiếng ồn đại dương",
+     "words": 2963,
+     "lead": 346,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 204,
+     "title": "Sự bành trướng của công nghiệp hàng hải và sự biến dạng cảnh quan âm thanh",
+     "words": 796,
+     "lead": 796,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 222,
+     "title": "Tác động tàn phá lên sinh lý học và sự rối loạn hành vi của sinh vật biển",
+     "words": 918,
+     "lead": 918,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 244,
+     "title": "Cuộc khủng hoảng ở Bắc Cực và những thách thức bảo tồn trong tương lai",
+     "words": 903,
+     "lead": 903,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 270,
+     "title": "Sứ mệnh khôi phục sự toàn vẹn của không gian âm thanh biển",
+     "words": 806,
+     "lead": 806,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L76: kiểm tra thuật ngữ có thông dụng: SOFAR",
+    "  W L78: kiểm tra thuật ngữ có thông dụng: SOFAR"
+   ]
+  },
+  "4": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 13528,
+     "lead": 157,
+     "children": 6
+    },
+    {
+     "level": 2,
+     "line": 24,
+     "title": "Nhận thức mới đối với vũ trụ vi sinh vật trong lòng đại dương",
+     "words": 460,
+     "lead": 460,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 38,
+     "title": "Bản chất phân loại học và sự khủng hoảng của các ranh giới sinh học truyền thống",
+     "words": 2901,
+     "lead": 302,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 48,
+     "title": "Đặc tính sinh học dị biệt và sự mơ hồ trong định nghĩa về sự sống",
+     "words": 893,
+     "lead": 893,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 74,
+     "title": "Tốc độ biến dị di truyền và sự sụp đổ của khái niệm loài sinh học kinh điển",
+     "words": 882,
+     "lead": 882,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 100,
+     "title": "Sự hình thành khái niệm quần thể di truyền và danh pháp phân loại học hiện đại",
+     "words": 824,
+     "lead": 824,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 124,
+     "title": "Mật độ phân bố phi thường và những phản biện về rủi ro sinh học đối với hệ sinh thái vĩ mô",
+     "words": 3303,
+     "lead": 405,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 136,
+     "title": "Quy mô vật lý siêu thực và khối lượng sinh khối tiềm ẩn của mạng lưới di truyền",
+     "words": 1072,
+     "lead": 1072,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 160,
+     "title": "Sự giải cấu trúc nỗi sợ hãi sinh học và tính đặc hiệu trong cơ chế tương tác",
+     "words": 949,
+     "lead": 949,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 184,
+     "title": "Sự phân tầng sinh thái đa chiều và sự sụp đổ của mô hình hải dương học tuyến tính",
+     "words": 877,
+     "lead": 877,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 208,
+     "title": "Phương pháp luận siêu hệ gen học và bước tiến nhảy vọt của công nghệ giải trình tự sinh thái",
+     "words": 3369,
+     "lead": 411,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 218,
+     "title": "Sự bế tắc của kỹ thuật nuôi cấy sinh học cổ điển và hiện tượng bất thường đếm đĩa phân lập",
+     "words": 889,
+     "lead": 889,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 238,
+     "title": "Cơ chế vận hành của công nghệ siêu hệ gen học và sự giải phóng dữ liệu di truyền",
+     "words": 1091,
+     "lead": 1091,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 268,
+     "title": "Những giới hạn nội tại của hệ thống điện toán và nhu cầu xác thực bằng thực chứng phân tử",
+     "words": 978,
+     "lead": 978,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 296,
+     "title": "Tiềm năng thao túng sinh học và công nghệ địa kỹ thuật sinh thái trong bối cảnh biến đổi khí hậu toàn cầu",
+     "words": 2762,
+     "lead": 268,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 304,
+     "title": "Chu trình bơm cacbon sinh học và vai trò kiểm soát của hệ thống vi sinh vật biển",
+     "words": 851,
+     "lead": 851,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 326,
+     "title": "Khái niệm tái lập trình bộ gen siêu vi và chiến lược can thiệp địa kỹ thuật táo bạo",
+     "words": 808,
+     "lead": 808,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 350,
+     "title": "Những rủi ro thảm họa sinh thái học vĩ mô và sự phản biện về mặt đạo đức khoa học",
+     "words": 835,
+     "lead": 835,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 372,
+     "title": "Kết luận",
+     "words": 576,
+     "lead": 576,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L18: kiểm tra thuật ngữ có thông dụng: DNA",
+    "  W L20: kiểm tra thuật ngữ có thông dụng: DNA",
+    "  W L34: kiểm tra thuật ngữ có thông dụng: DNA",
+    "  W L128: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L140: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L144: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L148: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L172: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L226: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L228: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L266: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L282: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L298: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L328: kiểm tra thuật ngữ có thông dụng: CRISPR",
+    "  W L340: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L374: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+   ]
+  },
+  "5": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 8371,
+     "lead": 167,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 26,
+     "title": "Di cư thực vật có hỗ trợ trước hiểm họa biến đổi khí hậu",
+     "words": 603,
+     "lead": 603,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 44,
+     "title": "Khủng hoảng sinh thái tại Northwoods và sự sụp đổ của các ranh giới thực vật",
+     "words": 2045,
+     "lead": 152,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 50,
+     "title": "Sự đe dọa đối với cây thông đỏ và các điều kiện cực đoan do biến đổi khí hậu",
+     "words": 955,
+     "lead": 955,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 76,
+     "title": "Sự xâm lấn của các loài thực vật ôn đới và nguy cơ xóa sổ rừng",
+     "words": 938,
+     "lead": 938,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 98,
+     "title": "Các dự án tiên phong và những phát hiện đột phá từ thực nghiệm di cư có hỗ trợ",
+     "words": 2895,
+     "lead": 168,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 106,
+     "title": "Thử nghiệm lâm sàng tại Rừng Thí nghiệm Cutfoot và sự bùng nổ của các loài cây phương nam",
+     "words": 817,
+     "lead": 817,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 124,
+     "title": "Sáng kiến Forest Assisted Migration Project và mạng lưới hợp tác đa bên",
+     "words": 956,
+     "lead": 956,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 146,
+     "title": "Xanh, Vàng và Đỏ trong việc lựa chọn loài",
+     "words": 954,
+     "lead": 954,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 172,
+     "title": "Những rủi ro sinh thái, chính sách quản lý và tư duy bảo tồn mới",
+     "words": 1737,
+     "lead": 167,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 180,
+     "title": "Sự tranh cãi về các loài xâm lấn và sự đánh đổi giữa rủi ro và cứu rỗi",
+     "words": 940,
+     "lead": 940,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 202,
+     "title": "Sự lan rộng của phong trào trên quy mô toàn cầu và sự thay đổi chính sách",
+     "words": 630,
+     "lead": 630,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 224,
+     "title": "Thiết kế tương lai cho những khu rừng năng suất",
+     "words": 924,
+     "lead": 924,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L116: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L170: kiểm tra thuật ngữ có thông dụng: FAMP",
+    "  W L208: kiểm tra thuật ngữ có thông dụng: ASCC",
+    "  W L220: kiểm tra thuật ngữ có thông dụng: US"
+   ]
+  },
+  "6": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 11283,
+     "lead": 176,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 21,
+     "title": "Mở đầu",
+     "words": 394,
+     "lead": 394,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 31,
+     "title": "Cơ chế hình thành và đặc điểm khí tượng học của hiện tượng mái vòm nhiệt",
+     "words": 3425,
+     "lead": 332,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 39,
+     "title": "Vai trò của dòng phản lực và hệ thống áp cao tĩnh tại",
+     "words": 977,
+     "lead": 977,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 67,
+     "title": "Hiệu ứng đoạn nhiệt và quá trình nén không khí",
+     "words": 1059,
+     "lead": 1059,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 95,
+     "title": "Mối liên hệ với sự nóng lên toàn cầu và biến đổi khí hậu",
+     "words": 1057,
+     "lead": 1057,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 123,
+     "title": "Tác động đa chiều của hiện tượng mái vòm nhiệt đối với xã hội và hệ sinh thái",
+     "words": 3623,
+     "lead": 364,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 133,
+     "title": "Ảnh hưởng nghiêm trọng đến sức khỏe và sinh mạng con người",
+     "words": 1116,
+     "lead": 1116,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 161,
+     "title": "Sự suy thoái của hệ sinh thái và môi trường tự nhiên",
+     "words": 1100,
+     "lead": 1100,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 191,
+     "title": "Tổn thất kinh tế và thách thức đối với cơ sở hạ tầng",
+     "words": 1043,
+     "lead": 1043,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 221,
+     "title": "Định hướng chiến lược ứng phó và giải pháp thích ứng với mái vòm nhiệt",
+     "words": 3112,
+     "lead": 355,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 231,
+     "title": "Tái thiết kế quy hoạch đô thị và phát triển hạ tầng làm mát",
+     "words": 901,
+     "lead": 901,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 253,
+     "title": "Cải thiện hệ thống cảnh báo sớm và năng lực y tế cộng đồng",
+     "words": 897,
+     "lead": 897,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 275,
+     "title": "Chuyển đổi mô hình kinh tế và giảm thiểu phát thải khí nhà kính",
+     "words": 959,
+     "lead": 959,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 299,
+     "title": "Kết luận",
+     "words": 553,
+     "lead": 553,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L21: H2 có 394 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục"
+   ]
+  },
+  "7": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 8488,
+     "lead": 178,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 24,
+     "title": "Tác động qua lại giữa biến đổi khí hậu và các hệ thống tín ngưỡng",
+     "words": 322,
+     "lead": 322,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 38,
+     "title": "Cơ chế tác động tâm lý và xã hội của các biến cố khí hậu đối với tôn giáo",
+     "words": 2614,
+     "lead": 263,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 46,
+     "title": "Sự mong manh của các cấu trúc xã hội trước cú sốc môi trường",
+     "words": 809,
+     "lead": 809,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 70,
+     "title": "Tâm lý học về ngày tận thế và sự tìm kiếm ý nghĩa qua lăng kính tôn giáo",
+     "words": 795,
+     "lead": 795,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 92,
+     "title": "Nạn tế thần và sự bùng phát của các cuộc bách hại tín ngưỡng",
+     "words": 747,
+     "lead": 747,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 114,
+     "title": "Khí hậu và đời sống tôn giáo từ thế kỷ XIV đến thế kỷ XVIII",
+     "words": 2598,
+     "lead": 305,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 122,
+     "title": "Thế kỷ XIV và sự khởi đầu của Kỷ băng hà nhỏ cùng hệ lụy di cư",
+     "words": 734,
+     "lead": 734,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 142,
+     "title": "Thế kỷ XVI với cơn cuồng loạn săn phù thủy và sự phân cực của Kitô giáo",
+     "words": 704,
+     "lead": 704,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 166,
+     "title": "Thế kỷ XVII, XVIII và sự ra đời của các vùng đất tự do tôn giáo mới",
+     "words": 855,
+     "lead": 855,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 190,
+     "title": "Dự phóng về tương lai của tôn giáo trong kỷ nguyên nóng lên toàn cầu hiện đại",
+     "words": 2449,
+     "lead": 240,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 200,
+     "title": "Nguy cơ khủng hoảng nhân đạo và sự trỗi dậy của các phong trào tôn giáo cực đoan",
+     "words": 676,
+     "lead": 676,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 220,
+     "title": "Sự di cư hàng loạt và quá trình tái cấu trúc bản đồ tín ngưỡng toàn cầu",
+     "words": 602,
+     "lead": 602,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 238,
+     "title": "Khả năng hình thành các hệ tư tưởng tôn giáo sinh thái và cách mạng tâm linh",
+     "words": 931,
+     "lead": 931,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 268,
+     "title": "Kết luận",
+     "words": 327,
+     "lead": 327,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L24: H2 có 322 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L268: H2 có 327 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L164: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L166: kiểm tra thuật ngữ có thông dụng: XVIII"
+   ]
+  },
+  "8": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10974,
+     "lead": 173,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 25,
+     "title": "Tính tất định của các quy luật vật lý và sự biến thiên của môi trường Trái Đất",
+     "words": 851,
+     "lead": 851,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 51,
+     "title": "Cơ sở nhiệt động lực học và các điều kiện tiên quyết hình thành xoáy thuận nhiệt đới",
+     "words": 3420,
+     "lead": 451,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 65,
+     "title": "Vai trò của nhiệt độ đại dương và sự phân bố độ ẩm trong không gian",
+     "words": 1045,
+     "lead": 1045,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 99,
+     "title": "Động lực học của dòng thăng giáng và sự giải phóng nhiệt tiềm ẩn",
+     "words": 1002,
+     "lead": 1002,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 131,
+     "title": "Các yếu tố khí động học và sự hình thành cấu trúc hoàn lưu của tâm bão",
+     "words": 922,
+     "lead": 922,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 161,
+     "title": "Tác động của sự ấm lên toàn cầu đến động lực học và cường độ bão",
+     "words": 3331,
+     "lead": 371,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 173,
+     "title": "Sự gia tăng nhiệt độ cơ sở và sự mở rộng của các vùng biển ấm",
+     "words": 983,
+     "lead": 983,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 207,
+     "title": "Sự biến đổi về cường độ đỉnh và sự dịch chuyển vĩ độ của siêu bão",
+     "words": 1016,
+     "lead": 1016,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 239,
+     "title": "Hiệu ứng dây chuyền từ sức gió tàn phá và hệ quả ngập lụt ven biển",
+     "words": 961,
+     "lead": 961,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 265,
+     "title": "Giải mã những hiểu lầm về tần suất và tương lai của xoáy thuận nhiệt đới",
+     "words": 2754,
+     "lead": 234,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 273,
+     "title": "Khoảng trống dữ liệu lịch sử và thông tin sai lệch về tần suất bão",
+     "words": 921,
+     "lead": 921,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 301,
+     "title": "Biến số từ hạt khí dung và sự gia tăng cục bộ tại khu vực Đại Tây Dương",
+     "words": 945,
+     "lead": 945,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 329,
+     "title": "Vì sao tỷ lệ bão mạnh có thể tăng ngay cả khi số cơn bão giảm?",
+     "words": 654,
+     "lead": 654,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 349,
+     "title": "Nhận thức khoa học và hành động ứng phó trước kỷ nguyên biến đổi khí hậu",
+     "words": 445,
+     "lead": 445,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L349: H2 có 445 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L235: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L237: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+   ]
+  },
+  "9": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10624,
+     "lead": 208,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 25,
+     "title": "Băng và khát vọng chinh phục tự nhiên của nhân loại",
+     "words": 405,
+     "lead": 405,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 39,
+     "title": "Khởi nguyên của kỹ thuật bảo quản nhiệt độ và giới hạn của khảo cổ học",
+     "words": 3004,
+     "lead": 175,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 45,
+     "title": "Kỷ nguyên Sumer và công trình mang tính biểu tượng của vua Shulgi",
+     "words": 914,
+     "lead": 914,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 73,
+     "title": "Những khoảng trống lịch sử và sự thất truyền của tri thức cổ đại",
+     "words": 1019,
+     "lead": 1019,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 105,
+     "title": "Vương quốc Mari và sự tái hiện của các cấu trúc lưu trữ nhiệt",
+     "words": 896,
+     "lead": 896,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 131,
+     "title": "Kỹ thuật thao túng vi khí hậu và sự giao thoa văn hóa thời kỳ cổ đại",
+     "words": 2893,
+     "lead": 192,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 139,
+     "title": "Triều đại Lim và những nỗ lực kiến tạo không gian bảo quản",
+     "words": 820,
+     "lead": 820,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 161,
+     "title": "Đỉnh cao ngoại giao và kỹ thuật dưới thời đại Zimri – Lim",
+     "words": 921,
+     "lead": 921,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 185,
+     "title": "Bí ẩn về mối liên hệ với công nghệ yakhchal của người Ba Tư",
+     "words": 960,
+     "lead": 960,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 211,
+     "title": "Sự tiếp biến văn hóa và kỹ thuật bảo quản nhiệt độ tại Hy Lạp và La Mã cổ đại",
+     "words": 3218,
+     "lead": 372,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 223,
+     "title": "Băng tuyết trong đời sống sinh hoạt và các chiến dịch quân sự của người Hy Lạp",
+     "words": 1033,
+     "lead": 1033,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 249,
+     "title": "Sự chuyển giao công nghệ và các kỹ thuật hầm chứa tại La Mã",
+     "words": 838,
+     "lead": 838,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 273,
+     "title": "Phân tầng xã hội, sự phản biện đạo đức và những thách thức về mặt vệ sinh",
+     "words": 975,
+     "lead": 975,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 299,
+     "title": "Khát vọng chế ngự tự nhiên và những bài học từ sự câm lặng của lịch sử",
+     "words": 896,
+     "lead": 896,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L25: H2 có 405 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L17: Viết số thứ tự bằng chữ",
+    "  W L17: kiểm tra thuật ngữ có thông dụng: TCN",
+    "  W L19: Viết số thứ tự bằng chữ",
+    "  W L49: kiểm tra thuật ngữ có thông dụng: TCN",
+    "  W L53: Viết số thứ tự bằng chữ",
+    "  W L141: kiểm tra thuật ngữ có thông dụng: TCN",
+    "  W L155: kiểm tra thuật ngữ có thông dụng: TCN",
+    "  W L187: kiểm tra thuật ngữ có thông dụng: TCN",
+    "  W L227: kiểm tra thuật ngữ có thông dụng: TCN"
+   ]
+  },
+  "10": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 8357,
+     "lead": 167,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 23,
+     "title": "Khủng hoảng tách biệt tự nhiên và sự trỗi dậy của các liệu pháp sinh thái học",
+     "words": 580,
+     "lead": 580,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 41,
+     "title": "Cơ sở sinh học thần kinh và tác động miễn dịch của liệu pháp tắm rừng",
+     "words": 2680,
+     "lead": 322,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 51,
+     "title": "Cơ chế hóa sinh của các hợp chất hữu cơ bay hơi trong môi trường tự nhiên",
+     "words": 761,
+     "lead": 761,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 73,
+     "title": "Tác động vi mô đến sự gia tăng tế bào tiêu diệt tự nhiên và hệ miễn dịch",
+     "words": 747,
+     "lead": 747,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 93,
+     "title": "Giới hạn của liệu pháp tắm rừng và nguy cơ lãng mạn hóa tự nhiên",
+     "words": 850,
+     "lead": 850,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 115,
+     "title": "Lý thuyết phục hồi chú ý và tác động phục hồi nhận thức của môi trường tự nhiên",
+     "words": 2231,
+     "lead": 305,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 125,
+     "title": "Vì sao việc duy trì chú ý giữa phố đông dễ gây mệt mỏi?",
+     "words": 742,
+     "lead": 742,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 147,
+     "title": "Không gian xanh và khả năng tập trung ở trẻ tăng động giảm chú ý",
+     "words": 461,
+     "lead": 461,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 167,
+     "title": "Tính phổ quát của lý thuyết phục hồi và ảnh hưởng của thói quen kỹ thuật số",
+     "words": 723,
+     "lead": 723,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 187,
+     "title": "Các phương thức đa dạng của sinh thái trị liệu và mô hình can thiệp lâm sàng",
+     "words": 2352,
+     "lead": 275,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 195,
+     "title": "Liệu pháp làm vườn và vận động thể chất trong không gian tự nhiên",
+     "words": 707,
+     "lead": 707,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 215,
+     "title": "Liệu pháp hỗ trợ từ động vật và bảo tồn môi trường như một tiến trình chữa lành",
+     "words": 700,
+     "lead": 700,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 239,
+     "title": "Thách thức trong việc chuẩn hóa và đo lường hiệu quả lâm sàng",
+     "words": 670,
+     "lead": 670,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 257,
+     "title": "Tái định hình triết lý y khoa và kiến tạo tương lai bền vững",
+     "words": 347,
+     "lead": 347,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L257: H2 có 347 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L67: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L85: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L119: kiểm tra thuật ngữ có thông dụng: ART",
+    "  W L129: kiểm tra thuật ngữ có thông dụng: DAF",
+    "  W L131: kiểm tra thuật ngữ có thông dụng: DAF",
+    "  W L133: kiểm tra thuật ngữ có thông dụng: DAF",
+    "  W L139: kiểm tra thuật ngữ có thông dụng: DAF",
+    "  W L149: kiểm tra thuật ngữ có thông dụng: ADHD",
+    "  W L155: kiểm tra thuật ngữ có thông dụng: ADHD",
+    "  W L219: kiểm tra thuật ngữ có thông dụng: PTSD"
+   ]
+  },
+  "11": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 12356,
+     "lead": 174,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 25,
+     "title": "Hiện tượng mưa axit trong tiến trình lịch sử và bối cảnh toàn cầu hóa môi trường",
+     "words": 524,
+     "lead": 524,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 39,
+     "title": "Lịch sử nhận diện và những hệ lụy sinh thái tàn khốc của hiện tượng mưa axit",
+     "words": 3650,
+     "lead": 350,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 51,
+     "title": "Quá trình đo lường và định chuẩn tính axit trong hệ thống giáng thủy",
+     "words": 1185,
+     "lead": 1185,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 83,
+     "title": "Tác động tàn phá đối với hệ sinh thái thủy sinh và quần thể sinh vật",
+     "words": 1084,
+     "lead": 1084,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 115,
+     "title": "Sự suy thoái của môi trường đất và những tổn thương đối với thảm thực vật",
+     "words": 1031,
+     "lead": 1031,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 145,
+     "title": "Cơ chế can thiệp chính sách và hiệu quả phục hồi sinh thái tại các quốc gia phát triển",
+     "words": 3678,
+     "lead": 391,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 157,
+     "title": "Đạo luật Không khí Sạch và tính ưu việt của mô hình thương mại hóa quyền phát thải",
+     "words": 1195,
+     "lead": 1195,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 187,
+     "title": "Quá trình tái thiết sinh học và sự hồi sinh của hệ thống hồ Lake Colden",
+     "words": 1072,
+     "lead": 1072,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 219,
+     "title": "Khả năng tự phục hồi của thảm thực vật rừng và những di chứng hóa học dài hạn",
+     "words": 1020,
+     "lead": 1020,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 247,
+     "title": "Sự dịch chuyển địa lý của khủng hoảng và thách thức tại các nền kinh tế đang phát triển",
+     "words": 3455,
+     "lead": 369,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 259,
+     "title": "Áp lực công nghiệp hóa và nguy cơ bùng phát mưa axit tại khu vực Châu Á",
+     "words": 1059,
+     "lead": 1059,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 289,
+     "title": "Quá trình đô thị hóa thiếu kiểm soát và hệ lụy môi trường tại Châu Phi cùng Mỹ Latinh",
+     "words": 1004,
+     "lead": 1004,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 315,
+     "title": "Cơ chế tài chính xanh và tiến trình chuyển giao công nghệ sinh thái toàn cầu",
+     "words": 1023,
+     "lead": 1023,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 343,
+     "title": "Kết luận – Từ bài học lịch sử đến tầm nhìn quản trị sinh quyển bền vững",
+     "words": 875,
+     "lead": 875,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L175: kiểm tra thuật ngữ có thông dụng: ETS",
+    "  W L175: kiểm tra thuật ngữ có thông dụng: EU",
+    "  W L191: kiểm tra thuật ngữ có thông dụng: ANC",
+    "  W L285: kiểm tra thuật ngữ có thông dụng: GDP",
+    "  W L325: kiểm tra thuật ngữ có thông dụng: FGD"
+   ]
+  },
+  "12": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 11223,
+     "lead": 167,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 23,
+     "title": "Khái luận về Ngũ Đại Hồ và sự thức tỉnh của những tầng vỉa lịch sử chìm đắm",
+     "words": 561,
+     "lead": 561,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 39,
+     "title": "Biến động địa chất và bối cảnh sinh thái vĩ mô thời kỳ hậu băng hà",
+     "words": 3717,
+     "lead": 337,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 49,
+     "title": "Sự thoái lui của các đại băng hà và sự kiến tạo nền tảng bình đồ địa mạo",
+     "words": 1129,
+     "lead": 1129,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 85,
+     "title": "Cơ chế phục hồi đẳng tĩnh lớp vỏ trái đất và sự biến thiên của thủy văn",
+     "words": 1120,
+     "lead": 1120,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 115,
+     "title": "Sự dịch chuyển đới sinh thái và chiến lược thích ứng của con người tiền sử",
+     "words": 1131,
+     "lead": 1131,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 139,
+     "title": "Khảo cổ học dưới nước và sự phát lộ của phức hợp săn bắn Drop 45",
+     "words": 3365,
+     "lead": 367,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 149,
+     "title": "Giới hạn của khảo cổ học trên cạn và ưu thế bảo tồn dưới đáy hồ",
+     "words": 970,
+     "lead": 970,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 173,
+     "title": "Ứng dụng công nghệ khảo sát và cấu trúc kiến trúc săn bắn độc đáo",
+     "words": 1052,
+     "lead": 1052,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 199,
+     "title": "Khám phá Drop 45 và bằng chứng về mạng lưới giao thương xuyên lục địa",
+     "words": 976,
+     "lead": 976,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 227,
+     "title": "Danh tính bí ẩn của những thợ săn và sự kết thúc của một kỷ nguyên",
+     "words": 3039,
+     "lead": 278,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 235,
+     "title": "Sự đối chiếu thực tế ảo và tri thức bản địa Bắc Cực",
+     "words": 978,
+     "lead": 978,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 261,
+     "title": "Những công cụ đá dị biệt và sự đoạn tuyệt với truyền thống Clovis",
+     "words": 953,
+     "lead": 953,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 287,
+     "title": "Sự dâng cao của mực nước và sự biến mất của cộng đồng thợ săn",
+     "words": 830,
+     "lead": 830,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 311,
+     "title": "Kết luận",
+     "words": 374,
+     "lead": 374,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L311: H2 có 374 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L57: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L79: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L133: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L163: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L177: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L183: kiểm tra thuật ngữ có thông dụng: ROV",
+    "  W L193: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L239: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L245: kiểm tra thuật ngữ có thông dụng: VR",
+    "  W L263: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L265: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L275: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L277: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L281: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L289: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L301: kiểm tra thuật ngữ có thông dụng: AAR",
+    "  W L303: kiểm tra thuật ngữ có thông dụng: AAR"
+   ]
+  },
+  "13": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 7062,
+     "lead": 511,
+     "children": 4
+    },
+    {
+     "level": 2,
+     "line": 32,
+     "title": "Ngôn ngữ sinh thái và sự đứt gãy trong nhận thức tự nhiên",
+     "words": 2189,
+     "lead": 212,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 42,
+     "title": "Sự biến mất của từ vựng và hệ lụy đối với trải nghiệm",
+     "words": 584,
+     "lead": 584,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 60,
+     "title": "Thuật ngữ Psychoterratic và Kỷ nguyên Symbiocene",
+     "words": 775,
+     "lead": 775,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 82,
+     "title": "Sự phân ly giữa con người và tiến trình tiến hóa sinh học",
+     "words": 618,
+     "lead": 618,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 100,
+     "title": "Thực trạng mất cân bằng sinh thái học và hệ lụy tâm lý xã hội",
+     "words": 2175,
+     "lead": 203,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 108,
+     "title": "Sự đan xen giữa bệnh lý thể chất và tổn thương cảm xúc",
+     "words": 594,
+     "lead": 594,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 128,
+     "title": "Cuộc khủng hoảng sức khỏe tâm thần và khái niệm Ghedeist",
+     "words": 662,
+     "lead": 662,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 148,
+     "title": "Nỗi đau di dời và sự mất mát bản sắc văn hóa không gian",
+     "words": 716,
+     "lead": 716,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 170,
+     "title": "Giải pháp chuyển tiếp – Từ Kỷ Nhân Sinh đến Kỷ Symbiocene",
+     "words": 1844,
+     "lead": 268,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 180,
+     "title": "Hạn chế của các phong trào tự chữa lành cá nhân",
+     "words": 466,
+     "lead": 466,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 194,
+     "title": "Tính cấp thiết của hành động chính trị và trách nhiệm giải trình",
+     "words": 538,
+     "lead": 538,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 212,
+     "title": "Phản biện lập luận kinh tế và sự cần thiết phải thoát khỏi Kỷ Nhân Sinh",
+     "words": 572,
+     "lead": 572,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 226,
+     "title": "Kết luận",
+     "words": 343,
+     "lead": 343,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L226: H2 có 343 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L118: kiểm tra thuật ngữ có thông dụng: PTSD",
+    "  W L214: kiểm tra thuật ngữ có thông dụng: CEO",
+    "  W L214: kiểm tra thuật ngữ có thông dụng: GDP"
+   ]
+  },
+  "14": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 9357,
+     "lead": 163,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 26,
+     "title": "Bối cảnh và nghịch lý của nền nông nghiệp hữu cơ trong kỷ nguyên biến đổi khí hậu",
+     "words": 613,
+     "lead": 613,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 46,
+     "title": "Cơ sở lý luận và thực tiễn về lượng phát thải carbon trong sản xuất nông nghiệp",
+     "words": 2268,
+     "lead": 393,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 58,
+     "title": "Khái niệm chi phí cơ hội carbon và nghịch lý của diện tích đất canh tác",
+     "words": 660,
+     "lead": 660,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 80,
+     "title": "Phân tích so sánh lượng phát thải giữa nông nghiệp hữu cơ và nông nghiệp thông thường",
+     "words": 560,
+     "lead": 560,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 102,
+     "title": "Hệ lụy môi trường từ yêu cầu mở rộng không gian canh tác",
+     "words": 655,
+     "lead": 655,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 122,
+     "title": "Đánh giá đa chiều về sự đánh đổi sinh thái và giới hạn thực tiễn của mô hình nông nghiệp hữu cơ",
+     "words": 3445,
+     "lead": 376,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 134,
+     "title": "Xung đột lợi ích giữa phúc lợi động vật, đa dạng sinh học vi mô và an ninh khí hậu vĩ mô",
+     "words": 1115,
+     "lead": 1115,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 164,
+     "title": "Sự phân hóa về cường độ phát thải carbon trong các chuỗi cung ứng thực phẩm đặc thù",
+     "words": 928,
+     "lead": 928,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 194,
+     "title": "Ảo vọng về sự tự nhiên và thực tại hữu hạn của tài nguyên sinh quyển",
+     "words": 1026,
+     "lead": 1026,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 218,
+     "title": "Tái định hình chiến lược an ninh lương thực và phát triển nông nghiệp thâm canh bền vững",
+     "words": 2513,
+     "lead": 294,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 226,
+     "title": "Tiến bộ công nghệ sinh học và tiềm năng của nông nghiệp thâm canh chính xác",
+     "words": 796,
+     "lead": 796,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 248,
+     "title": "Quản trị rủi ro sinh thái trong quy hoạch sử dụng đất nông nghiệp toàn cầu",
+     "words": 729,
+     "lead": 729,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 272,
+     "title": "Trách nhiệm của người tiêu dùng và sự dịch chuyển mô hình dinh dưỡng vĩ mô",
+     "words": 694,
+     "lead": 694,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 292,
+     "title": "Kết luận",
+     "words": 355,
+     "lead": 355,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L292: H2 có 355 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L234: kiểm tra thuật ngữ có thông dụng: CRISPR",
+    "  W L234: kiểm tra thuật ngữ có thông dụng: GMO",
+    "  W L302: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+   ]
+  },
+  "15": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 8284,
+     "lead": 176,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 27,
+     "title": "Biến đổi khí hậu và sự hiện diện của những khu rừng ma ven biển",
+     "words": 573,
+     "lead": 573,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 45,
+     "title": "Cơ chế xâm nhập mặn và quá trình hình thành của những khu rừng ma",
+     "words": 2842,
+     "lead": 337,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 55,
+     "title": "Động lực học của sự gia tăng mực nước biển và sự thẩm thấu nước mặn",
+     "words": 806,
+     "lead": 806,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 81,
+     "title": "Tác động sinh lý và sự thật từ các thử nghiệm kiểm soát độ mặn",
+     "words": 836,
+     "lead": 836,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 105,
+     "title": "Sự dịch chuyển thảm thực vật và nguy cơ đứt gãy các chuỗi sinh thái",
+     "words": 863,
+     "lead": 863,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 129,
+     "title": "Ứng dụng công nghệ viễn thám trong việc đánh giá sự suy thoái hệ sinh thái",
+     "words": 2424,
+     "lead": 307,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 137,
+     "title": "Kỷ nguyên của dữ liệu vệ tinh và hệ thống quan sát Trái Đất",
+     "words": 746,
+     "lead": 746,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 159,
+     "title": "Phân tích định lượng sự mất mát tại các khu vực bảo tồn nghiêm ngặt",
+     "words": 663,
+     "lead": 663,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 181,
+     "title": "Điểm tới hạn sinh thái và sự cộng hưởng của các thảm họa thời tiết",
+     "words": 708,
+     "lead": 708,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 203,
+     "title": "Chiến lược quản lý sinh thái – Bảo tồn nguyên trạng hay hỗ trợ sự chuyển đổi?",
+     "words": 1852,
+     "lead": 354,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 213,
+     "title": "Giới hạn của các phương pháp bảo tồn truyền thống và nhu cầu thích ứng",
+     "words": 689,
+     "lead": 689,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 233,
+     "title": "Tranh cãi xoay quanh việc chủ động đưa thực vật chịu mặn vào hệ sinh thái",
+     "words": 809,
+     "lead": 809,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 257,
+     "title": "Định hình lại nhận thức về sự sống còn của hệ sinh thái ven biển",
+     "words": 417,
+     "lead": 417,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L257: H2 có 417 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L139: kiểm tra thuật ngữ có thông dụng: NASA"
+   ]
+  },
+  "16": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10521,
+     "lead": 159,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 25,
+     "title": "Mở đầu",
+     "words": 429,
+     "lead": 429,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 37,
+     "title": "Bức tranh sinh thái học và cấu trúc thực vật trước thảm họa Chicxulub",
+     "words": 2908,
+     "lead": 265,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 45,
+     "title": "Hệ thực vật hạt trần và kiến trúc không gian mở của kỷ Creta",
+     "words": 891,
+     "lead": 891,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 67,
+     "title": "Vai trò quy hoạch cảnh quan sinh thái của các bầy khủng long",
+     "words": 871,
+     "lead": 871,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 95,
+     "title": "Tính đa dạng sinh học sơ khai và mạng lưới tương tác thực vật côn trùng",
+     "words": 881,
+     "lead": 881,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 115,
+     "title": "Đứt gãy sinh học vĩ đại và quá trình tái thiết lập kỷ nguyên Paleogen",
+     "words": 2797,
+     "lead": 233,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 123,
+     "title": "Sự sụp đổ của chuỗi quang hợp và sự suy giảm đa dạng sinh học toàn cầu",
+     "words": 802,
+     "lead": 802,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 141,
+     "title": "Quá trình đào thải tàn nhẫn và sự biến mất của thực vật hạt trần",
+     "words": 834,
+     "lead": 834,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 163,
+     "title": "Quá trình phục hồi sinh thái học và sự trỗi dậy của thực vật hạt kín",
+     "words": 928,
+     "lead": 928,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 191,
+     "title": "Những nguyên nhân cốt lõi định hình hệ sinh thái rừng mưa hiện đại",
+     "words": 3792,
+     "lead": 355,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 203,
+     "title": "Sự tuyệt chủng của loài khủng long và sự bùng nổ sinh khối thực vật",
+     "words": 1130,
+     "lead": 1130,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 235,
+     "title": "Tác động hóa học của tro bụi thiên thạch đến chất lượng thổ nhưỡng",
+     "words": 1151,
+     "lead": 1151,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 267,
+     "title": "Sự cạnh tranh ánh sáng và sự phức tạp hóa cấu trúc vòm lá",
+     "words": 1156,
+     "lead": 1156,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 299,
+     "title": "Kết luận",
+     "words": 436,
+     "lead": 436,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L25: H2 có 429 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L299: H2 có 436 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L27: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L43: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L133: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+   ]
+  },
+  "17": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 6965,
+     "lead": 152,
+     "children": 6
+    },
+    {
+     "level": 2,
+     "line": 26,
+     "title": "Sự sống tiềm ẩn dưới lớp vỏ khô cằn của hệ sinh thái vùng khô hạn",
+     "words": 416,
+     "lead": 416,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 42,
+     "title": "Đặc điểm cấu trúc và chức năng sinh thái cốt lõi của lớp vỏ sinh học",
+     "words": 1515,
+     "lead": 206,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 50,
+     "title": "Cấu trúc vi sinh vật và sự đa dạng sinh học của lớp vỏ",
+     "words": 674,
+     "lead": 674,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 70,
+     "title": "Vai trò áo giáp sinh thái và hậu quả của sự suy thoái",
+     "words": 635,
+     "lead": 635,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 88,
+     "title": "Những mối đe dọa trực tiếp và hệ lụy từ biến đổi khí hậu toàn cầu",
+     "words": 1184,
+     "lead": 218,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 96,
+     "title": "Sự tàn phá cơ học từ bước chân con người",
+     "words": 523,
+     "lead": 523,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 114,
+     "title": "Sự nhạy cảm trước nhiệt độ và rối loạn chu kỳ lượng mưa",
+     "words": 443,
+     "lead": 443,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 128,
+     "title": "Những nỗ lực phục hồi và phát minh lại kỹ thuật nông nghiệp sinh thái",
+     "words": 1916,
+     "lead": 278,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 136,
+     "title": "Xây dựng môi trường ươm tạo và rèn luyện sức chịu đựng của lớp vỏ sinh học",
+     "words": 488,
+     "lead": 488,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 150,
+     "title": "Các phương pháp cấy ghép sinh học sáng tạo – Từ gieo hạt đến trải thảm",
+     "words": 716,
+     "lead": 716,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 168,
+     "title": "Sàng lọc tiến hóa tự nhiên và phát triển siêu vi khuẩn chống biến đổi khí hậu",
+     "words": 434,
+     "lead": 434,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 180,
+     "title": "Chiến lược hợp tác liên ngành và vai trò của nhận thức cộng đồng",
+     "words": 1459,
+     "lead": 251,
+     "children": 2
+    },
+    {
+     "level": 3,
+     "line": 188,
+     "title": "Xây dựng liên minh bảo tồn và tích hợp chính sách quy hoạch hạ tầng",
+     "words": 490,
+     "lead": 490,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 200,
+     "title": "Trách nhiệm thực tiễn của cộng đồng và nghệ thuật bảo tồn tại gia",
+     "words": 718,
+     "lead": 718,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 220,
+     "title": "Kết luận về sự sống mong manh nhưng vĩ đại của lớp vỏ sinh học",
+     "words": 323,
+     "lead": 323,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L26: H2 có 416 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L114: H3 có 443 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L168: H3 có 434 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L220: H2 có 323 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục"
+   ]
+  },
+  "18": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 6575,
+     "lead": 177,
+     "children": 4
+    },
+    {
+     "level": 2,
+     "line": 25,
+     "title": "Bức tranh toàn cảnh về kỷ nguyên khủng long và thảm họa diệt vong",
+     "words": 644,
+     "lead": 644,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 51,
+     "title": "Biến đổi khí hậu thời kỳ cuối kỷ Phấn Trắng và sự suy yếu sinh lý của khủng long",
+     "words": 2328,
+     "lead": 448,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 67,
+     "title": "Sự biến thiên của nhiệt độ toàn cầu và chu kỳ lạnh đi đột ngột",
+     "words": 792,
+     "lead": 792,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 95,
+     "title": "Hạn chế sinh lý của sinh vật hằng nhiệt trung gian trước biến đổi khí hậu",
+     "words": 728,
+     "lead": 728,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 115,
+     "title": "Giả thuyết về sự mất cân bằng giới tính do nhiệt độ ấp trứng",
+     "words": 360,
+     "lead": 360,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 133,
+     "title": "Sự đứt gãy của chuỗi thức ăn và hiệu ứng sụp đổ dây chuyền sinh thái",
+     "words": 2753,
+     "lead": 382,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 143,
+     "title": "Sự biến đổi của thảm thực vật và sự trỗi dậy của loài khủng long mỏ vịt",
+     "words": 798,
+     "lead": 798,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 163,
+     "title": "Cạnh tranh sinh thái và sự tuyệt diệt của các quần thể ăn cỏ bản địa",
+     "words": 782,
+     "lead": 782,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 185,
+     "title": "Sự sụp đổ của động vật ăn thịt và sự tan rã của mạng lưới sinh thái",
+     "words": 791,
+     "lead": 791,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 211,
+     "title": "Vụ va chạm đã thay đổi số phận khủng long như thế nào?",
+     "words": 673,
+     "lead": 673,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L115: H3 có 360 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L45: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L53: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L89: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L219: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+   ]
+  },
+  "19": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 9389,
+     "lead": 269,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 26,
+     "title": "Mở đầu",
+     "words": 586,
+     "lead": 586,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 46,
+     "title": "Những rào cản kỹ thuật và sinh thái trong việc ứng dụng vi khuẩn phân giải nhựa",
+     "words": 2537,
+     "lead": 274,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 54,
+     "title": "Sự phức tạp của cấu trúc hóa học và tính đặc thù của xúc tác sinh học",
+     "words": 702,
+     "lead": 702,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 74,
+     "title": "Khả năng thích ứng môi trường và những rủi ro sinh thái tiềm ẩn",
+     "words": 848,
+     "lead": 848,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 102,
+     "title": "Nghịch lý kinh tế học và giới hạn của mô hình tuần hoàn khép kín",
+     "words": 713,
+     "lead": 713,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 122,
+     "title": "Những bước tiến công nghệ đột phá trong kỷ nguyên tái chế sinh học",
+     "words": 2759,
+     "lead": 368,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 134,
+     "title": "Sự can thiệp của trí tuệ nhân tạo trong việc tối ưu hóa enzyme phân giải",
+     "words": 746,
+     "lead": 746,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 156,
+     "title": "Bước nhảy vọt từ quy mô thử nghiệm sang nền công nghiệp tuần hoàn thương mại",
+     "words": 797,
+     "lead": 797,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 178,
+     "title": "Ưu thế tuyệt đối của tái chế sinh học trước các rào cản cơ hóa học truyền thống",
+     "words": 848,
+     "lead": 848,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 200,
+     "title": "Sự chuyển dịch đa chiều – Từ vật liệu sinh học thay thế đến chính sách vĩ mô",
+     "words": 2757,
+     "lead": 313,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 210,
+     "title": "Tiềm năng cách mạng của các vật liệu phân hủy sinh học thế hệ mới",
+     "words": 793,
+     "lead": 793,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 234,
+     "title": "Quyền lực kiến tạo của các chính sách hạn chế và sự can thiệp từ chính phủ",
+     "words": 858,
+     "lead": 858,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 258,
+     "title": "Trách nhiệm cá nhân và sự bừng tỉnh của ý thức tiêu dùng",
+     "words": 793,
+     "lead": 793,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 280,
+     "title": "Định hình lại chiến lược chống ô nhiễm nhựa toàn cầu",
+     "words": 481,
+     "lead": 481,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L18: kiểm tra thuật ngữ có thông dụng: FAST",
+    "  W L18: kiểm tra thuật ngữ có thông dụng: PET",
+    "  W L22: kiểm tra thuật ngữ có thông dụng: PET",
+    "  W L22: kiểm tra thuật ngữ có thông dụng: TPA",
+    "  W L138: kiểm tra thuật ngữ có thông dụng: PET",
+    "  W L140: kiểm tra thuật ngữ có thông dụng: FAST",
+    "  W L140: kiểm tra thuật ngữ có thông dụng: PET"
+   ]
+  },
+  "20": {
+   "nodes": [
+    {
+     "level": 1,
+     "line": 1,
+     "title": "H1",
+     "words": 10699,
+     "lead": 158,
+     "children": 5
+    },
+    {
+     "level": 2,
+     "line": 24,
+     "title": "Điều gì xảy ra khi ta nhấc một viên đá lên?",
+     "words": 821,
+     "lead": 821,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 48,
+     "title": "Khi nào một chồng đá là dấu chỉ đường?",
+     "words": 2407,
+     "lead": 182,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 56,
+     "title": "Sự xâm phạm cảnh quan và sự phản đối từ các nhà bảo tồn",
+     "words": 707,
+     "lead": 707,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 74,
+     "title": "Lịch sử vĩ đại và mục đích sinh tồn của Cairns thời cổ đại",
+     "words": 1105,
+     "lead": 1105,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 106,
+     "title": "Sự tha hóa của thú vui xếp đá hiện đại",
+     "words": 413,
+     "lead": 413,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 118,
+     "title": "Những hệ lụy sinh thái và địa chất của việc tự ý xê dịch cảnh quan",
+     "words": 3151,
+     "lead": 404,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 130,
+     "title": "Phá vỡ môi trường sống vi mô và tước đoạt nơi trú ẩn của sinh vật",
+     "words": 908,
+     "lead": 908,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 150,
+     "title": "Đẩy nhanh tốc độ phong hóa và gia tăng xói mòn bề mặt địa chất",
+     "words": 879,
+     "lead": 879,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 170,
+     "title": "Sự xâm phạm về mặt thẩm mỹ và vi phạm đạo đức môi trường hoang dã",
+     "words": 960,
+     "lead": 960,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 192,
+     "title": "Bằng chứng khoa học thực chứng và bài toán về quy mô bành trướng",
+     "words": 3843,
+     "lead": 204,
+     "children": 3
+    },
+    {
+     "level": 3,
+     "line": 198,
+     "title": "Nghiên cứu điển hình về sự suy thoái đa dạng sinh học tại Madeira",
+     "words": 1255,
+     "lead": 1255,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 224,
+     "title": "Khủng hoảng quy mô và sự quá tải tại các công viên quốc gia Hoa Kỳ",
+     "words": 1371,
+     "lead": 1371,
+     "children": 0
+    },
+    {
+     "level": 3,
+     "line": 252,
+     "title": "Sứ mệnh bảo tồn của nhà nước và giải pháp quy hoạch không gian giải trí",
+     "words": 1013,
+     "lead": 1013,
+     "children": 0
+    },
+    {
+     "level": 2,
+     "line": 274,
+     "title": "Kết luận",
+     "words": 319,
+     "lead": 319,
+     "children": 0
+    }
+   ],
+   "msg": [
+    "  W L106: H3 có 413 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L274: H2 có 319 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+    "  W L240: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+    "  W L246: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số"
+   ]
+  }
+ }
+}

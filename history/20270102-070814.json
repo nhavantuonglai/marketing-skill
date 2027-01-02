@@ -1,0 +1,750 @@
+{
+  "session_id": "20270102-070814",
+  "started": "2027-01-02T07:08:14.327778+07:00",
+  "version": "1.3.29",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "bac-thang-nang-luong.md": {
+      "before": "d615e02066865b2e37a8d23f7b04290998a916523c5e7affbf65602f9c157c8e",
+      "state": "qa-required",
+      "summary": "G25.01 – số trong đề mục",
+      "body_review": {
+        "before": 14495,
+        "after": 14495,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 4 phản ứng chi phối tỷ lệ proton và neutron.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – d615e02066865b2e37a8d23f7b04290998a916523c5e7affbf65602f9c157c8e",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "c51c8765432716d6111606520ef76d8655da5998a941167deea5367a06446ea5",
+      "delta": [
+        [
+          244,
+          1,
+          [
+            "### 4 phản ứng chi phối tỷ lệ proton và neutron\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "cam-nhan-gian-no.md": {
+      "before": "d55792b820cf0b605380ca28cf996aaa9d3714ba9e1d35bd865a7d660a14cced",
+      "state": "qa-required",
+      "summary": "G25.05 – số trong đề mục",
+      "body_review": {
+        "before": 14490,
+        "after": 14490,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – Định luật thứ 2 của Newton giải thích được gì?.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – d55792b820cf0b605380ca28cf996aaa9d3714ba9e1d35bd865a7d660a14cced",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "a14a2d159801dcc5f65fa3b7ca0a239e831d1b0dc42f1df0febe93dd9fd0d18e",
+      "delta": [
+        [
+          55,
+          1,
+          [
+            "### Định luật thứ 2 của Newton giải thích được gì?\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "cau-hoi-su-song.md": {
+      "before": "b3b26caac79185e73d50436d2fbbfabfd3f8c0c378f7948ab03052f55a3e8635",
+      "state": "qa-required",
+      "summary": "G25.06 – số trong đề mục",
+      "body_review": {
+        "before": 10193,
+        "after": 10193,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 3 hướng tìm kiếm dấu hiệu sự sống.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – b3b26caac79185e73d50436d2fbbfabfd3f8c0c378f7948ab03052f55a3e8635",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "96ab17797ac12265b827f126a33515a9ef6088ba7f6b771dab8c7e55e080d224",
+      "delta": [
+        [
+          267,
+          1,
+          [
+            "### 3 hướng tìm kiếm dấu hiệu sự sống\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "da-vu-tru-ton-tai.md": {
+      "before": "90f951594da0256dbfdb2911a7f016a4cf0f8176c5fcc75d34a9742541184769",
+      "state": "qa-required",
+      "summary": "G25.10 – số trong đề mục",
+      "body_review": {
+        "before": 8184,
+        "after": 8184,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 3 dự đoán của thuyết Big Bang.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 90f951594da0256dbfdb2911a7f016a4cf0f8176c5fcc75d34a9742541184769",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "a5d31fee045ac4ca1575186e8d583f8c600f4aaad183b8d2013368bb721dd615",
+      "delta": [
+        [
+          66,
+          1,
+          [
+            "### 3 dự đoán của thuyết Big Bang\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "danh-sap-lo-den.md": {
+      "before": "73609e2d0b15049835727fe7787d2e885121f51558dfa4a4e17bab59a053ef43",
+      "state": "qa-required",
+      "summary": "G25.11 – số trong đề mục",
+      "body_review": {
+        "before": 12163,
+        "after": 12163,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – Sự phân tán năng lượng trong không gian 3 chiều và giới hạn mật độ.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 73609e2d0b15049835727fe7787d2e885121f51558dfa4a4e17bab59a053ef43",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "a7c4afcf634dd6a698c61fff38bc4cd0f101039eb2337c97419428a18b258a29",
+      "delta": [
+        [
+          277,
+          1,
+          [
+            "### Sự phân tán năng lượng trong không gian 3 chiều và giới hạn mật độ\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "dua-rac-vao-mat-troi.md": {
+      "before": "611b8dc2abbd09fc3f7806daf23a066377c04f23f2cbfd0c1fcf53001d8fdcc1",
+      "state": "qa-required",
+      "summary": "G25.15 – số trong đề mục",
+      "body_review": {
+        "before": 7387,
+        "after": 7387,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 3 rào cản khi phóng rác vào Mặt Trời.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 611b8dc2abbd09fc3f7806daf23a066377c04f23f2cbfd0c1fcf53001d8fdcc1",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "3f9f31719855437cd508ace5c85c8ba2dd95c89dd912af010d11aace4a8c7f98",
+      "delta": [
+        [
+          224,
+          1,
+          [
+            "### 3 rào cản khi phóng rác vào Mặt Trời\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "ket-cau-thoi-gian.md": {
+      "before": "937134efa71ff67ae93f597285f01bbf6a269b9c3168088a9737990ab40a6d0b",
+      "state": "qa-required",
+      "summary": "G25.26 – số trong đề mục",
+      "body_review": {
+        "before": 11810,
+        "after": 11810,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – Mở rộng công thức đo khoảng cách sang không gian 3 chiều.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 937134efa71ff67ae93f597285f01bbf6a269b9c3168088a9737990ab40a6d0b",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "73bef466e6721e3fd9fb6dc5f4d610c10a7744459f8e5565edf1520d0f523ccf",
+      "delta": [
+        [
+          83,
+          1,
+          [
+            "### Mở rộng công thức đo khoảng cách sang không gian 3 chiều\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "lien-lac-vu-tru.md": {
+      "before": "b64e97dcb0f5cebdf95aab49023cfaefa8b8abbd51f06cfed9192f7d06c2cf41",
+      "state": "qa-required",
+      "summary": "G25.33 – số trong đề mục",
+      "body_review": {
+        "before": 15517,
+        "after": 15517,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – Độ trễ của liên lạc 2 chiều giữa các vì sao.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – b64e97dcb0f5cebdf95aab49023cfaefa8b8abbd51f06cfed9192f7d06c2cf41",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "825b89b43f97eae22d32732d8f378baadd24617fcb8cd61e0019e2e21d54e08b",
+      "delta": [
+        [
+          214,
+          1,
+          [
+            "### Độ trễ của liên lạc 2 chiều giữa các vì sao\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "luat-hap-dan-co-ban.md": {
+      "before": "d767d9ff90e04eea00cce015cae205c6e10d8ba1980252ede7cf55b762e1a993",
+      "state": "qa-required",
+      "summary": "G25.35 – số trong đề mục",
+      "body_review": {
+        "before": 9610,
+        "after": 9610,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – Sóng trong không gian 3 chiều và định luật nghịch đảo bình phương.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – d767d9ff90e04eea00cce015cae205c6e10d8ba1980252ede7cf55b762e1a993",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "cc9984461113f675e04ba6340d3913089be0d8e703cb79ca447e4f04c3ae1a5f",
+      "delta": [
+        [
+          245,
+          1,
+          [
+            "### Sóng trong không gian 3 chiều và định luật nghịch đảo bình phương\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "luong-tu-song-song.md": {
+      "before": "a2957f66f5545a6b8a4f64a4f537843b743a591ac407839a59908cd18e756903",
+      "state": "qa-required",
+      "summary": "G25.36 – số trong đề mục",
+      "body_review": {
+        "before": 7282,
+        "after": 7282,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 2 cách chuẩn bị qubit cho cùng kết quả trên một trục đo; 2 cách hiểu về vũ trụ song song.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – a2957f66f5545a6b8a4f64a4f537843b743a591ac407839a59908cd18e756903",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "41464b5bcca325d8e0844d60e0957072d32fd331c68a7dc24f7d7c7f8ed33229",
+      "delta": [
+        [
+          51,
+          1,
+          [
+            "## 2 cách chuẩn bị qubit cho cùng kết quả trên một trục đo\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "### 2 cách hiểu về vũ trụ song song\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "mat-xich-lo-den.md": {
+      "before": "8b9eb299d6e125a19dfe033d6049f85c4bc58f126fba9e84dc957d3e19127157",
+      "state": "qa-required",
+      "summary": "G25.38 – số trong đề mục",
+      "body_review": {
+        "before": 10007,
+        "after": 10007,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 7 ngôi sao chuyển động nhanh ở Omega Centauri.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 8b9eb299d6e125a19dfe033d6049f85c4bc58f126fba9e84dc957d3e19127157",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "cc8ae94ed5151abff9dcdc567ca52165ac3a1c15199164dd618d156a17badc7d",
+      "delta": [
+        [
+          238,
+          1,
+          [
+            "### 7 ngôi sao chuyển động nhanh ở Omega Centauri\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "mon-qua-neutron.md": {
+      "before": "5d42b1891637c542c9344435966b4029a66c5face5cce61a48c085133e33984d",
+      "state": "qa-required",
+      "summary": "G25.39 – số trong đề mục",
+      "body_review": {
+        "before": 7490,
+        "after": 7490,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 2 cơ chế kích hoạt phản ứng lượng tử.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 5d42b1891637c542c9344435966b4029a66c5face5cce61a48c085133e33984d",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "76169b6ebaa6e962c72c7096f3d4ff256c7c813d13b3af461098a9e494cdac5a",
+      "delta": [
+        [
+          156,
+          1,
+          [
+            "### 2 cơ chế kích hoạt phản ứng lượng tử\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "mua-dong-toi-nhanh.md": {
+      "before": "4c6de73e9ff8f1124e0da36bb41da5983b596a41915908eda92779718e84b88e",
+      "state": "qa-required",
+      "summary": "G25.40 – số trong đề mục",
+      "body_review": {
+        "before": 6929,
+        "after": 6929,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 3 giai đoạn chạng vạng.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 4c6de73e9ff8f1124e0da36bb41da5983b596a41915908eda92779718e84b88e",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "6ac1f55547ae1d39a359ad397b246c0ac45dfe9eb74e1542cfc839e0ad661508",
+      "delta": [
+        [
+          160,
+          1,
+          [
+            "### 3 giai đoạn chạng vạng\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "nguon-goc-sieu-tan-tinh.md": {
+      "before": "c968024cb0dc5626fcdbf885d091a9be4fddbd0aa04c36042e1999000c0a0753",
+      "state": "qa-required",
+      "summary": "G25.44 – số trong đề mục",
+      "body_review": {
+        "before": 10655,
+        "after": 10655,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 2 lớp canxi trong tàn dư SNR 0509−67.5.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – c968024cb0dc5626fcdbf885d091a9be4fddbd0aa04c36042e1999000c0a0753",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "ed25eb76dbc64c70315eec1e9445b7b48a1d819fb7ebe40191a18dc3f3b8aef2",
+      "delta": [
+        [
+          246,
+          1,
+          [
+            "### 2 lớp canxi trong tàn dư SNR 0509−67.5\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "sinh-tu-hu-khong.md": {
+      "before": "0a6d3c7844010d2602b05e533754e7a2494de6b2fbe45a8eb579920a4fda8cc3",
+      "state": "qa-required",
+      "summary": "G25.55 – số trong đề mục",
+      "body_review": {
+        "before": 7192,
+        "after": 7192,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 4 cách định nghĩa hư vô.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 0a6d3c7844010d2602b05e533754e7a2494de6b2fbe45a8eb579920a4fda8cc3",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "7c196b308b6ba04a6e539ab8915aa701829c4be57213e5684b1136a2f7e30382",
+      "delta": [
+        [
+          203,
+          1,
+          [
+            "### 4 cách định nghĩa hư vô\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "so-hoc-tu-nhien.md": {
+      "before": "46ae21dc995b76021189a5b63822c44a766ae12b4b6549026c117760fc424e35",
+      "state": "qa-required",
+      "summary": "G25.56 – số trong đề mục",
+      "body_review": {
+        "before": 8882,
+        "after": 8882,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 3 yếu tố lượng tử chưa có trong phương trình Schrödinger ban đầu.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 46ae21dc995b76021189a5b63822c44a766ae12b4b6549026c117760fc424e35",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "e58dba521309a5fc1676ceb0c308da68adbffd6aedef9af0c238dd5f83040cd3",
+      "delta": [
+        [
+          154,
+          1,
+          [
+            "### 3 yếu tố lượng tử chưa có trong phương trình Schrödinger ban đầu\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "thuyet-tuong-doi-hep.md": {
+      "before": "28f61a522f0b318bfb5c9b582fe2e7bed23f69360d89ade1e036a4f43f4bc322",
+      "state": "qa-required",
+      "summary": "G25.60 – số trong đề mục",
+      "body_review": {
+        "before": 13381,
+        "after": 13381,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 2 tiên đề của thuyết tương đối hẹp; Einstein phát biểu 2 tiên đề như thế nào?; Không – thời gian 4 chiều; Điện trường và từ trường là 2 mặt của cùng một hiện tượng.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 28f61a522f0b318bfb5c9b582fe2e7bed23f69360d89ade1e036a4f43f4bc322",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "ca391ee807b29d6f993335ceece98a9859ffaa213b2c4c4c84f2cc5e267f6794",
+      "delta": [
+        [
+          29,
+          1,
+          [
+            "## 2 tiên đề của thuyết tương đối hẹp\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "### Einstein phát biểu 2 tiên đề như thế nào?\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "### Không – thời gian 4 chiều\r\n"
+          ]
+        ],
+        [
+          435,
+          1,
+          [
+            "## Điện trường và từ trường là 2 mặt của cùng một hiện tượng\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "to-lich-mot-trang.md": {
+      "before": "fee121c83113ee053df974603e0dae1e460e52b89f45577a003bca56027f7643",
+      "state": "qa-required",
+      "summary": "G25.62 – số trong đề mục",
+      "body_review": {
+        "before": 9106,
+        "after": 9106,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – Bố cục 2 chiều của bảng lịch.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – fee121c83113ee053df974603e0dae1e460e52b89f45577a003bca56027f7643",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "2f732a1b10a9e7fd6eb3699f2004751a8597b43298e24560466919e8a46257b8",
+      "delta": [
+        [
+          104,
+          1,
+          [
+            "### Bố cục 2 chiều của bảng lịch\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "tong-hop-hat-nhan.md": {
+      "before": "965297a9a8fafefc2cf3f60635dfdb1247d1158a441e75841508122e61a4fa80",
+      "state": "qa-required",
+      "summary": "G25.64 – số trong đề mục",
+      "body_review": {
+        "before": 8214,
+        "after": 8214,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – Nhiệt hạch và 3 tiêu chí đánh giá nguồn năng lượng.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 965297a9a8fafefc2cf3f60635dfdb1247d1158a441e75841508122e61a4fa80",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "51d2a88ea2f3fc1be2e6b030dfa316727c840d2402857c1c6e46c09204c6ea7e",
+      "delta": [
+        [
+          117,
+          1,
+          [
+            "## Nhiệt hạch và 3 tiêu chí đánh giá nguồn năng lượng\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "troi-dem-danh-lua.md": {
+      "before": "c04de6cb2776dee4818e2ad91e9871d822ddb075265d2851b045ba8df29f03d7",
+      "state": "qa-required",
+      "summary": "G25.65 – số trong đề mục",
+      "body_review": {
+        "before": 14478,
+        "after": 14306,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 5 thiên hà có thể quan sát bằng mắt thường. Năm ví dụ gồm Ngân Hà, 2 Đám mây Magellan, M31 và M33, không phải giới hạn tuyệt đối.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – c04de6cb2776dee4818e2ad91e9871d822ddb075265d2851b045ba8df29f03d7",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "1434403e8cbd96c0aa03b70395df05163c3146a876a059e892dc99bf19a4a15b",
+      "delta": [
+        [
+          392,
+          1,
+          [
+            "### 5 thiên hà có thể quan sát bằng mắt thường\r\n"
+          ]
+        ],
+        [
+          394,
+          1,
+          [
+            "Giữa rất nhiều thiên hà, mắt thường chỉ nhận ra được một số ít. Ngay trong số ấy, có thiên hà ta thấy từ nơi mình ở, có thiên hà phải đi về phía nam mới nhìn rõ. Ở đây ta thử điểm mặt năm thiên hà, tính cả Dải Ngân Hà mà chúng ta đang sống bên trong.\r\n"
+          ]
+        ],
+        [
+          408,
+          1,
+          [
+            "Ngoài hai Đám mây Magellan, còn có thiên hà Tiên Nữ, tức M31 hay Andromeda, và thiên hà Tam Giác, tức M33 hay Triangulum. M33 khó thấy hơn nhiều. Muốn nhận ra vệt sáng mờ trải rộng của nó, người quan sát cần một bầu trời rất tối và trong.\r\n"
+          ]
+        ],
+        [
+          412,
+          1,
+          [
+            "Nếu chỉ dựa vào Dải Ngân Hà và bốn thiên hà ngoài nó vừa kể, ta dễ hình dung các thiên hà trong vũ trụ cách nhau bởi những khoảng trống không cùng. Nhưng điều mắt ta thấy còn tùy độ sáng bề mặt, khoảng cách, ánh sáng nền trời và khả năng quan sát của từng người.\r\n"
+          ]
+        ],
+        [
+          416,
+          1,
+          [
+            "Để đập tan ảo giác về một vũ trụ trống rỗng thưa thớt, nhân loại buộc phải từ bỏ hoàn toàn đôi mắt sinh học để chế tạo ra những cỗ máy quan sát vượt thời gian và không gian. Nếu như mắt thường chỉ nhận ra một số ít thiên hà, thì sự thật vật lý được khám phá bởi kính viễn vọng không gian lại mang tính chất áp đảo: Trong không gian của toàn bộ vũ trụ quan sát được, hiện hữu một số lượng khổng lồ lên tới hàng nghìn tỷ thiên hà đa dạng về hình thái, nhưng do bị giới hạn bởi khoảng cách không gian khổng lồ, phần lớn tuyệt đối trong số chúng đều vô cùng mờ nhạt và nằm ở những vị trí rất xa xôi so với Trái Đất.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "truong-luong-tu.md": {
+      "before": "7c0326df78d9bf4372761e8a2067626c6e771e7703e50edbff59eb6dc2ff6bbb",
+      "state": "qa-required",
+      "summary": "G25.66 – số trong đề mục",
+      "body_review": {
+        "before": 12529,
+        "after": 12529,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – Vì sao cần lượng tử hóa bậc 2 đối với các trường?.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 7c0326df78d9bf4372761e8a2067626c6e771e7703e50edbff59eb6dc2ff6bbb",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "74173b6de3d9e77d3955c5e156f334ae880da0afd96e10ae667f33256dc8d4b9",
+      "delta": [
+        [
+          232,
+          1,
+          [
+            "### Vì sao cần lượng tử hóa bậc 2 đối với các trường?\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "vu-tru-on-dinh.md": {
+      "before": "8081d4b202bff5a17d9b756db272e27844dbe73f2ca0a01ac2b3546ee9fa9594",
+      "state": "qa-required",
+      "summary": "G25.77 – số trong đề mục",
+      "body_review": {
+        "before": 13966,
+        "after": 13966,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – 4 dự đoán của thuyết Big Bang; 4 bằng chứng thực nghiệm thách thức mô hình trạng thái ổn định. Mục con đầu chứa 2 phép kiểm – phổ vật đen và nhiệt độ theo thời gian. Hai mục sau xét thiên hà và tổng hợp hạt nhân.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 8081d4b202bff5a17d9b756db272e27844dbe73f2ca0a01ac2b3546ee9fa9594",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "0736d6ef62635e793e04e57ad9d351dc7883f6b339796372aa3ea07a8792e10f",
+      "delta": [
+        [
+          109,
+          1,
+          [
+            "### 4 dự đoán của thuyết Big Bang\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "## 4 bằng chứng thực nghiệm thách thức mô hình trạng thái ổn định\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "dong-vat-bac-cao.md": {
+      "before": "dcd11b2acef8cb33ec9416d5d9a9c5ad1c1c8786655118a4ffefe60432737e13",
+      "state": "qa-required",
+      "summary": "G28.19 – số trong đề mục",
+      "body_review": {
+        "before": 12125,
+        "after": 12125,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – Những bước đi bằng 2 chân đầu tiên và kỷ nguyên Australopithecus.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – dcd11b2acef8cb33ec9416d5d9a9c5ad1c1c8786655118a4ffefe60432737e13",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "1b48e1d8d45f58c19b82e5f5f9ec1481b555d3cd3b3bc45ab0440cb3512a8e01",
+      "delta": [
+        [
+          112,
+          1,
+          [
+            "### Những bước đi bằng 2 chân đầu tiên và kỷ nguyên Australopithecus\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "ham-luong-cafe.md": {
+      "before": "783204435c2ea6d39f7e2070d7370cac46c8a6b04466d800d84c4ffb04079f6c",
+      "state": "qa-required",
+      "summary": "G28.25 – số trong đề mục",
+      "body_review": {
+        "before": 8562,
+        "after": 8562,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – Ung thư tuyến tụy và sai lệch trong nghiên cứu thế kỷ 20.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – 783204435c2ea6d39f7e2070d7370cac46c8a6b04466d800d84c4ffb04079f6c",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "1d83d889ababdd12a57f9eaec5ac5528be3dcbac8eecf769d16aafec61ccbb53",
+      "delta": [
+        [
+          47,
+          1,
+          [
+            "### Ung thư tuyến tụy và sai lệch trong nghiên cứu thế kỷ 20\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    },
+    "te-bao-bi-loi.md": {
+      "before": "f1365371a8e6a7a9003771fddcd5f0eba24f50ae2f98085e6b1d827b79824676",
+      "state": "qa-required",
+      "summary": "G28.62 – số trong đề mục",
+      "body_review": {
+        "before": 10376,
+        "after": 10376,
+        "exception": null
+      },
+      "reason": "Đối chiếu số lượng trong đề mục – Bước ngoặt đi lại bằng 2 chân trong lịch sử tiến hóa.",
+      "checks": "Đối chiếu số và nội dung, YAML, cấu trúc, Markdown, ảnh, bảng, liên kết. QA tổng kiểm.",
+      "sources": [
+        "20270102-064915 – f1365371a8e6a7a9003771fddcd5f0eba24f50ae2f98085e6b1d827b79824676",
+        "v1.3.29 – b238e45ea685"
+      ],
+      "after": "9e0e64b1852ed734791fa89d631a4d362ad3e7a14c996796ad88f19b86bbfa8e",
+      "delta": [
+        [
+          78,
+          1,
+          [
+            "### Bước ngoặt đi lại bằng 2 chân trong lịch sử tiến hóa\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T07:08:15.950860+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "Hồi tố số ở đề mục G25 và G28 – v1.3.29",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-02T07:08:15.950860+07:00"
+}

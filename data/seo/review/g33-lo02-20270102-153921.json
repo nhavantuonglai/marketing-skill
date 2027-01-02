@@ -1,0 +1,1523 @@
+{
+ "sid": "20270102-153921",
+ "prior": "20270102-152726",
+ "rules": "1.3.29",
+ "cards": {
+  "ban-ve-trung-co.md": {
+   "before": "6f5434c23b9fbbc16da668eaceeeedcc416f6dcb12bfe1dfa18982a71efd2bd4",
+   "after": "7813038d3b539cb45be26d8c8871be61fe3d2e081a577e451c0511af3632d016",
+   "check": {
+    "file": "ban-ve-trung-co.md",
+    "baseline": "20270102-133213",
+    "original": "6f5434c23b9fbbc16da668eaceeeedcc416f6dcb12bfe1dfa18982a71efd2bd4",
+    "keep": "Dẫn giữ chuyện sông Seine dưới dạng giai thoại; H2 về Noah giữ hình dáng, biểu tượng và các bản vẽ; H2 tu viện giữ lập luận thần học, lịch sử vật liệu và Richard; cuối giữ cách đọc xuyên thời gian.",
+    "plan": "Sửa người Scotland, phòng tu, giới hạn của văn bản, compa, mặt cắt và tuyên bố phát minh. Đối chiếu Aeon, Kane, Sáng Thế và Cambridge. Loại 403 tại 03-source.json, 03-check.json mục 0 và 2.",
+    "intent": "Tra lịch sử bản vẽ kiến trúc, đi sâu một trường hợp thay vì bao quát mọi công trình trung cổ. Websearch tiếng Việt Hugh Saint Victor bản vẽ kiến trúc con tàu Noah Kinsella tu sĩ Paris: thấy chính trang, chưa thấy bài tiếng Việt độc lập tương ứng. Aeon giải thích phép biểu diễn, Kane khảo lịch sử con tàu, Cambridge khảo hình tượng. Điểm riêng là cách đọc một cổng qua nhiều hình. Chưa xác nhận SERP Google. Đo lại cùng URL và truy vấn sau thu thập.",
+    "qa": "Kiểm lại bản dịch nhan đề, niên đại các thủ bản và chú giải, hình Apocalypse và Kircher, các neo còn lại. Kane xuất bản sau ngày bài, chỉ dùng để kiểm giai thoại hồi tố.",
+    "sources": [
+     "https://aeon.co/essays/the-surprising-history-of-architectural-drawing-in-the-west",
+     "https://www.nybooks.com/online/2025/05/24/one-cubit-at-a-time/",
+     "https://www.biblegateway.com/passage/?search=Genesis%206%3A14-16&version=NRSVUE",
+     "https://www.cambridge.org/core/journals/studies-in-church-history/article/abs/hugh-of-st-victor-isaiahs-vision-and-de-arca-noe/26E7248A255B5028E7FC3ADB30C18AEF"
+    ],
+    "sha": "7813038d3b539cb45be26d8c8871be61fe3d2e081a577e451c0511af3632d016",
+    "errors": [],
+    "messages": [
+     "  W L29: H2 có 246 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+     "  W L267: H2 có 312 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+     "  W L35: Kiểm tra số đếm, năm hoặc tỷ lệ cần viết bằng chữ số",
+     "  W L57: kiểm tra thuật ngữ có thông dụng: NRSVUE",
+     "  W L151: kiểm tra thuật ngữ có thông dụng: TCN"
+    ],
+    "cut": {
+     "before": 8357,
+     "after": 7099,
+     "exception": null
+    },
+    "changes": [
+     "--- ",
+     "+++ ",
+     "@@ -1,7 +1,7 @@",
+     " ---",
+     " pubDatetime: 2025-04-10T10:10:00Z",
+     "-title: Tu sĩ thế kỷ XII và phát minh bản vẽ kiến trúc",
+     "-description: Vào thế kỷ XII tại Paris, một tu sĩ người Scotland đã viết một bài bình luận kinh thánh và vô tình phát minh ra bản vẽ kiến trúc như chúng ta biết ngày nay. Một buổi sáng nào đó vào đầu thế kỷ XII, nhà thần học và giáo viên Hugh của Saint.",
+     "+title: Bản vẽ kiến trúc trong tu viện thế kỷ XII",
+     "+description: Từ con tàu của Noah đến ngôi đền trong thị kiến của Ezechiel, hai thầy trò ở Paris đã dùng mặt bằng và mặt cắt để đọc những dòng Kinh Thánh như thế nào?",
+     " image: https://nhavan.org/anh/van/ban-ve-trung-co-01.jpg",
+     " tags:",
+     "   - xa hoi hoc",
+     "@@ -14,70 +14,73 @@",
+     "   - lich su trung dai",
+     "   - ban ve trung co",
+     "   - nguyen dan nguyen",
+     "+  - kien truc",
+     " author: nguyen dan nguyen",
+     " ---",
+     " ",
+     "-_Vào thế kỷ XII tại Paris, một tu sĩ người Scotland đã viết một bài bình luận kinh thánh và vô tình phát minh ra bản vẽ kiến trúc như chúng ta biết ngày nay._",
+     "-",
+     "-Một buổi sáng nào đó vào đầu thế kỷ XII, nhà thần học và giáo viên Hugh của Saint Victor rời khỏi phòng giam của mình bên trong tu viện Saint Victor ở Paris và đi dạo. Chuyến đi bộ của ông nhanh chóng đưa ông dọc theo bờ sông Seine, và khi nhìn qua những con thuyền đang neo đậu, trí tuệ tò mò và năng động của ông, có lẽ một cách tự nhiên, đã hướng về [vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) nan giải về Noah và con tàu của ông.",
+     "-",
+     "-Điều đặc biệt thu hút sự chú ý của Hugh là những chiếc thuyền và tàu buồm trước mặt ông chỉ có thể nổi được nhờ sử dụng một chiếc sống tàu – một bộ phận có thể cắt qua nước và ngăn con tàu lật.",
+     "-",
+     "-## Khởi nguyên của bản vẽ kiến trúc từ góc nhìn thần học trung đại",
+     "-",
+     "-[Lịch sử](https://nhavan.vn/bai-viet/dau-vi-tinh-yeu) kiến trúc thường được ghi nhận qua những công trình đồ sộ hiện hữu bằng gạch đá, nhưng nguồn gốc của bản vẽ kiến trúc – công cụ nền tảng định hình nên không gian – lại xuất phát từ một bối cảnh hoàn toàn khác biệt. Vào thế kỷ XII tại Paris, một tu sĩ người Scotland tên là Hugh của Saint Victor (1096 – 1141) đã viết một bài bình luận kinh thánh và vô tình phát minh ra bản vẽ kiến trúc như chúng ta biết ngày nay.",
+     "-",
+     "-Hành trình [khám phá](https://nhavan.vn/bai-viet/kham-pha-tat-yeu) trí thức này không bắt nguồn từ một công trường xây dựng, mà khởi phát từ những trăn trở thần học khi Hugh quan sát những chiếc thuyền trên dòng sông Seine.",
+     "-",
+     "-Sự [tò mò](https://nhavan.vn/bai-viet/hoc-tap-hieu-qua) học thuật của ông đã dẫn đến một sự đối chiếu chưa từng có giữa văn bản Kinh Thánh và tính khả thi của kỹ thuật hàng hải, cụ thể là cấu trúc của con thuyền Noah. Từ một bài toán tưởng chừng chỉ mang tính tôn giáo, Hugh và sau này là người đệ tử Richard của Saint Victor, đã mở ra một kỷ nguyên mới cho tư duy không gian.",
+     "-",
+     "-Bằng cách chuyển hóa những ý niệm trừu tượng trong văn bản thành các hình ảnh trực quan, họ không chỉ giải quyết sự mơ hồ trong các văn bản cổ xưa mà còn thiết lập một hệ thống ngôn ngữ mới: Ngôn ngữ của hình học và kiến trúc.",
+     "-",
+     "-Quá trình này chứng minh rằng bản vẽ kiến trúc không đơn thuần là một công cụ kỹ thuật, mà từng được xem là ngôn ngữ của thần thánh, một phương tiện giao tiếp thiêng liêng giúp nhân loại thấu hiểu trật tự của vũ trụ. Bài viết này sẽ phân tích sâu sắc quá trình chuyển biến từ văn bản sang hình ảnh, từ biểu tượng tôn giáo sang [tư duy](https://nhavan.vn/bai-viet/con-duong-cua-tra) cấu trúc, và vai trò trung tâm của tu viện Saint Victor trong việc định hình nền tảng của bản vẽ kiến trúc.",
+     "+_Vì sao một người chú giải Kinh Thánh lại phải biết vẽ mặt bằng? Câu chuyện bắt đầu từ những chiếc thuyền neo bên bờ sông Seine ở Paris._",
+     "+",
+     "+Theo một giai thoại, một buổi sáng đầu thế kỷ XII, Hugh của Saint Victor, nhà thần học mất năm 1141, rời phòng riêng trong tu viện và đi dạo dọc bờ sông. Nhìn những chiếc thuyền trước mặt, ông chợt nghĩ đến một [vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) từng làm khó bao thế hệ độc giả. Con tàu của Noah trông như thế nào?",
+     "+",
+     "+Hugh chú ý đến sống thuyền. Đọc lại những chỉ dẫn trong sách Sáng Thế, ông có thể biết con tàu dài bao nhiêu, rộng và cao chừng nào. Nhưng nếu phải vẽ đường viền thân tàu, ông sẽ đưa ngòi bút đi theo đường cong nào? Hay cứ nối các góc lại thành một cái hộp?",
+     "+",
+     "+Ta có thể đọc lướt qua chỗ ấy mà chẳng thấy thiếu điều gì. Người cầm bút vẽ thì phải chọn.",
+     "+",
+     "+## Bản vẽ kiến trúc trong sách chú giải Kinh Thánh",
+     "+",
+     "+Người tìm đến tu viện Saint Victor để lần theo lịch sử bản vẽ kiến trúc sẽ gặp hai thầy trò. Hugh viết những lời chỉ dẫn tỉ mỉ để người đọc hình dung con tàu. Học trò ông, Richard của Saint Victor, một tu sĩ người Scotland mất năm 1173, lại để cho người đọc xem cùng một công trình từ nhiều phía.",
+     "+",
+     "+Trong cuốn _God’s Own Language: Architectural Drawing in the Twelfth Century_ (Karl Kinsella, 2023), sử gia nghệ thuật Karl Kinsella lần theo dấu vết của cách vẽ ấy trong những bản thảo mà thoạt nhìn, ít ai nghĩ đến khi đi tìm tài liệu về kiến trúc.",
+     "+",
+     "+Từ thời La Mã, Vitruvius đã bàn đến mặt bằng và mặt đứng trong _De architectura._ Vậy điều gì đáng chú ý ở những hình vẽ của Richard, hơn một nghìn năm sau?",
+     "+",
+     "+Chẳng hạn, muốn biết một lối đi dẫn tới đâu, hãy nhìn mặt bằng. Muốn biết khi bước qua cổng, trên đầu ta còn những tầng nào, hãy nhìn hình cắt qua công trình. Người đọc có thể đi từ hình này sang hình kia để kiểm tra xem các bộ phận ăn khớp với nhau ra sao.",
+     "+",
+     "+Với Richard, vẽ cũng là một cách trình bày cách hiểu của mình về một đoạn văn. Khi đường kẻ đã nằm trên trang giấy, người đọc có thể chỉ ngay vào một chỗ và hỏi vì sao ông đặt bức tường ở đây.",
+     " ",
+     " image: https://nhavan.org/anh/van/ban-ve-trung-co-04.jpg",
+     " ",
+     "-## Con thuyền Noah và sự thức tỉnh về logic kiến trúc trong tư duy thần học",
+     "-",
+     "-Vào đầu thế kỷ XII, nhà thần học Hugh của Saint Victor đã thực hiện một chuyến đi bộ từ tu viện của mình dọc theo bờ sông Seine. Khi quan sát những con thuyền neo đậu, [trí tuệ](https://nhavan.vn/bai-viet/lua-chon-thanh-cong) tò mò của ông đã hướng về vấn đề nan giải về con thuyền Noah. Ông nhận thấy những chiếc tàu buồm chỉ có thể nổi và không bị lật nhờ vào một chiếc sống tàu cắt qua mặt nước.",
+     "-",
+     "-Quan sát vật lý đơn giản này ngay lập tức va chạm với những kiến thức thần học [truyền thống](https://nhavan.vn/bai-viet/chuyen-bay-dot-pha) mà ông được giảng dạy. Những tác giả đi trước như Thánh Augustine hay Origen từng khẳng định con thuyền của Noah không có sống tàu, và đối với họ, các vấn đề vật lý không quan trọng vì công trình này được tạo ra bởi quyền năng tuyệt đối của Chúa.",
+     "-",
+     "-Tuy nhiên, từ góc nhìn thực tế, Hugh nhận ra rằng thiết kế của con thuyền, như được hình dung bởi những học giả đi trước, sẽ ngay lập tức [thất bại](https://nhavan.vn/bai-viet/to-mo-xuat-chung), và kéo theo đó là sự sụp đổ của toàn bộ kế hoạch cứu rỗi nhân loại. Sự bất đồng này với các nhân vật như Thánh Augustine không phải là một vấn đề nhỏ trong bối cảnh tri thức thời trung cổ.",
+     "-",
+     "-Điều này buộc Hugh phải tìm kiếm một phương thức mới để diễn giải Kinh Thánh, không chỉ dựa trên đức tin mù quáng mà phải gắn liền với tính hợp lý của cấu trúc vật chất, mở đường cho sự ra đời của tư duy kiến trúc trong thần học.",
+     "-",
+     "-### Sự mâu thuẫn giữa mô tả văn bản và tính khả thi vật lý của công trình",
+     "-",
+     "-Sự trăn trở của Hugh của Saint Victor bắt nguồn từ những khoảng trống thông tin khổng lồ trong sách Sáng Thế khi mô tả về con thuyền của Noah. Kinh Thánh kể lại rằng con thuyền – công trình đầu tiên trên đất liền hay trên biển – được xây dựng theo các chỉ dẫn truyền đạt trực tiếp từ Chúa. Những chỉ dẫn này chắc hẳn phải cực kỳ chính xác vì con thuyền đã thực sự nổi và bảo vệ [sinh mạng](https://nhavan.vn/bai-viet/coi-trong-sinh-mang) của Noah cùng muôn loài.",
+     "-",
+     "-Tuy nhiên, đối với những học giả muốn hình dung cấu trúc thực tế của nó, mô tả trong Kinh Thánh lại hoàn toàn không rõ ràng. Kích thước tổng thể có thể được phác thảo, nhưng không hề có thông tin về loại mái che, sự tồn tại của các cửa sổ, hay thậm chí là hình dạng cơ bản của thân tàu.",
+     "-",
+     "-Sự thiếu hụt này tạo ra vô vàn câu hỏi chưa được trả lời về mặt kỹ thuật, buộc các nhà thần học phải dựa vào trí tưởng tượng hoặc các lý thuyết trừu tượng để lấp đầy khoảng trống. Vấn đề cốt lõi nằm ở chỗ, nếu chỉ dựa vào văn bản thuần túy, người ta không thể nào chứng minh được tính khả thi của một công trình mang trọng trách cứu rỗi toàn bộ sự sống trên [Trái Đất](https://nhavan.vn/bai-viet/tim-kiem-khung-long).",
+     "-",
+     "-Trước thế kỷ XII, khuynh hướng giải nghĩa Kinh Thánh thường ưu tiên tính biểu tượng và bỏ qua các yếu tố vật lý thực tiễn. Có hai lý thuyết chính của Kitô giáo về hình dáng của con thuyền ở thời kỳ này: Một cho rằng đó là một [kim tự tháp](https://nhavan.vn/bai-viet/kim-tu-thap-co-dai) dài thon, và lý thuyết còn lại miêu tả nó như một chiếc thuyền đáy phẳng dài.",
+     "-",
+     "-Hugh của Saint Victor đã mạnh mẽ bác bỏ cả hai quan điểm này sau khi đối chiếu với hiện thực khách quan. Việc ông dám nghi ngờ tính hợp lý trong cách diễn giải của các bậc tiền bối như Thánh Augustine và Origen đánh dấu một sự chuyển dịch tư duy sâu sắc. Thay vì chấp nhận rằng con thuyền nổi được đơn thuần nhờ vào phép màu và quyền năng vô hạn của Chúa, Hugh đòi hỏi một sự giải thích mang tính logic về mặt cơ học.",
+     "-",
+     "-Quan điểm này không hề làm giảm đi sự vĩ đại của thần thánh, mà ngược lại, nó khẳng định rằng những chỉ dẫn của Chúa vốn dĩ đã chứa đựng sự hoàn hảo về mặt kỹ thuật và vật lý mà [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) cần phải dùng lý trí để khám phá.",
+     "-",
+     "-Sự mâu thuẫn này đòi hỏi một [công cụ](https://nhavan.vn/bai-viet/tiep-nhan-cai-moi) diễn đạt mới, vượt ra ngoài giới hạn của ngôn ngữ viết. Mặc dù con thuyền có ý nghĩa lịch sử và thần học vô cùng quan trọng, Hugh không có cách nào để hình dung nó hoặc thể hiện một phiên bản chính xác về mặt lịch sử cho độc giả của mình, vì trong thế kỷ XII không có ngôn ngữ chính thức nào được công nhận về bản vẽ kiến trúc.",
+     "-",
+     "-Các bản vẽ kế hoạch và phối cảnh hiếm khi xuất hiện, và nếu Hugh có phác thảo một bản vẽ nào đó, thì đến nay cũng không có bản nào được tìm thấy. Ông đành phải để lại một mô tả văn bản chi tiết về cách người ta có thể vẽ nó, một văn bản phức tạp và mù mịt tương đương với hệ thống ẩn dụ mà ông áp dụng cho thần học của mình.",
+     "-",
+     "-Sự khó hiểu này chính là [động lực](https://nhavan.vn/bai-viet/dong-luc-noi-so) thúc đẩy nhận thức rằng: Để hiểu được các cấu trúc không gian phức tạp, ngôn ngữ văn bản là không đủ, và sự tất yếu của bản vẽ kiến trúc bắt đầu hiện hình như một giải pháp duy nhất.",
+     "-",
+     "-### Vai trò của hình học và toán học trong việc giải mã các thông điệp kiến trúc",
+     "+## Con tàu của Noah trông như thế nào?",
+     "+",
+     "+Trở lại với những chiếc thuyền trên sông Seine. Dù không biết buổi đi dạo ấy có thật hay không, ta vẫn có thể thử làm công việc mà giai thoại gán cho Hugh. Hãy nhìn một chiếc thuyền từ bên bờ rồi hình dung phần thân chìm dưới nước.",
+     "+",
+     "+Một người quen nhìn những con thuyền đóng ở Paris có thể dễ dàng vẽ thêm vào đó những chi tiết mà người thợ ở địa phương vẫn làm. Nhưng lấy gì để biết Noah cũng đóng thuyền theo lối ấy?",
+     "+",
+     "+Khó khăn còn nằm ở chỗ Hugh đã có trước mắt những cách giải thích rất có uy tín, trong đó có cách đọc của Thánh Augustinô (354 – 430). Không phải người chú giải nào cũng đặt cùng một câu hỏi khi đọc đến những con số trong sách Sáng Thế.",
+     "+",
+     "+Với Hugh, đọc câu chuyện ấy theo nghĩa đen cũng là một cách tìm hiểu ý nghĩa tôn giáo của nó. Trước khi hỏi con tàu tượng trưng cho điều gì, ông muốn biết các bộ phận của nó có thể ghép lại với nhau như thế nào.",
+     "+",
+     "+### Kích thước nào còn thiếu trên bản vẽ?",
+     "+",
+     "+Sách Sáng Thế, chương 6, từ câu 14 đến câu 16, cho biết con tàu dài 300 cubit, rộng 50 và cao 30. Cubit là đơn vị đo chiều dài dựa trên độ dài cẳng tay. Dù chưa quy ra mét, ta đã có thể vẽ một hình chữ nhật dài gấp 6 lần chiều rộng để thử hình dung mặt bằng.",
+     "+",
+     "+Bản dịch NRSVUE còn nhắc đến mái, cửa bên hông và 3 tầng. Nhưng những chỉ dẫn ấy chưa cho ta một hình cắt duy nhất. Nhìn từ đầu tàu, hai bên thành sẽ đứng thẳng, nghiêng vào trong hay uốn cong khi xuống gần đáy?",
+     "+",
+     "+Một người vẽ có thể giữ nguyên cả 3 số đo mà vẫn tạo ra những khoang có sức chứa rất khác nhau. Đặt các cặp động vật vào từng tầng, sự khác biệt ấy lập tức trở nên đáng kể.",
+     "+",
+     "+Có thể hình dung sự khác biệt qua hai cách giải thích từng được các học giả Kitô giáo bàn đến: Một cho rằng đó là một [kim tự tháp](https://nhavan.vn/bai-viet/kim-tu-thap-co-dai) dài thon, và lý thuyết còn lại miêu tả nó như một chiếc thuyền đáy phẳng dài.",
+     "+",
+     "+Origen từng hình dung con tàu có dạng chóp. Augustinô vừa quan tâm đến ý nghĩa biểu tượng của các số đo vừa bàn đến cách tính xem có đủ chỗ cho muôn loài hay không. Khi Hugh đặt câu hỏi về hình dáng con tàu, ông đã tham dự vào một cuộc tranh luận kéo dài nhiều thế kỷ.",
+     "+",
+     "+Trong cách đọc ấy, việc đo đạc không làm suy giảm ý nghĩa thiêng liêng của con tàu. Nếu Noah đã nhận được những chỉ dẫn có thể làm theo, người chú giải có lý do để hỏi từng chi tiết có tác dụng gì.",
+     "+",
+     "+Để trình bày cách hiểu của mình, Hugh cần một [công cụ](https://nhavan.vn/bai-viet/tiep-nhan-cai-moi) giúp người đọc theo dõi nhiều quan hệ cùng lúc. Người ta có thể tả từng tầng một, từ dưới lên trên. Nhưng muốn thấy các tầng nằm gọn trong thân tàu ra sao, một hình vẽ lại có ích hơn.",
+     "+",
+     "+Ở đây cần phân biệt bức hình Hugh dùng để giảng giải với bản mô tả cách vẽ còn truyền lại. Bức hình đã thất lạc. Từ những chỉ dẫn trong văn bản, ta biết con tàu còn nằm trong một hình ảnh rộng hơn bao gồm cả vũ trụ và hình Chúa Kitô. Đọc bản hướng dẫn ấy đôi lúc cũng khó như giải nghĩa những ẩn dụ trong bài giảng.",
+     "+",
+     "+Cứ thử giữ trong đầu vị trí của từng khoang khi đọc hết một lượt những lời chỉ dẫn ấy. Đến lúc trở lại khoang đầu tiên, hẳn ta đã muốn có sẵn trên bàn một cây thước và một tờ giấy.",
+     "+",
+     "+### Hình học giúp người đọc hình dung các khoang tàu",
+     " ",
+     " Khi ngôn ngữ văn tự bộc lộ những giới hạn trong việc truyền tải không gian, các học giả thời trung cổ bắt đầu tìm kiếm câu trả lời từ các bộ môn khoa học chính xác. Ngôn ngữ của kích thước và các phép đo chính xác bằng cubit trong Kinh Thánh đã gợi ý cho nhiều [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) rằng toán học và hình học có thể làm sáng tỏ hình dáng thực sự của con thuyền.",
+     " ",
+     " image: https://nhavan.org/anh/van/ban-ve-trung-co-01.jpg",
+     " ",
+     "-Sự can thiệp của tư duy toán học không nhằm [mục đích](https://nhavan.vn/bai-viet/muc-dich-giang-sinh) thay thế niềm tin tôn giáo, mà để cung cấp một bộ công cụ giải mã những thông điệp thiêng liêng được mã hóa dưới dạng số liệu. Bằng cách áp dụng các nguyên tắc hình học cơ bản, những người diễn giải Kinh Thánh hy vọng có thể tái lập lại bản thiết kế nguyên thủy mà Chúa đã trao cho Noah.",
+     "-",
+     "-Quá trình này đánh dấu sự thăng hoa của các bộ môn khoa học tự nhiên trong môi [trường học](https://nhavan.vn/bai-viet/co-vua-truong-hoc) thuật của các tu viện, nơi toán học không chỉ là công cụ tính toán mà còn là phương tiện để tiếp cận gần hơn với chân lý của đấng sáng tạo.",
+     "-",
+     "-Việc ứng dụng toán học vào giải nghĩa không gian đã dẫn đến sự ra đời của các đại diện hình ảnh theo phong cách gọn gàng và mang tính sơ đồ. Những hình ảnh này tập trung truyền tải hình dáng tổng thể của cấu trúc, được tăng cường độ chính xác bằng việc sử dụng các công cụ hình học như la bàn. Một ví dụ điển hình là bản sao của cuốn _Apocalypse_ từ đầu thế kỷ XII, chứa một bản vẽ nổi của con thuyền Noah, trong đó các [loài động vật](https://nhavan.vn/bai-viet/an-toan-dong-vat) được sắp xếp thành từng cặp bên trong các khoang riêng biệt.",
+     "+Sự can thiệp của tư duy toán học không nhằm mục đích thay thế niềm tin tôn giáo, mà để cung cấp một bộ công cụ giải mã những thông điệp thiêng liêng được mã hóa dưới dạng số liệu. Bằng cách áp dụng các nguyên tắc hình học cơ bản, những người diễn giải Kinh Thánh hy vọng có thể tái lập lại bản thiết kế nguyên thủy mà Chúa đã trao cho Noah.",
+     "+",
+     "+Quá trình này đánh dấu sự thăng hoa của các bộ môn khoa học tự nhiên trong môi trường học thuật của các tu viện, nơi toán học không chỉ là công cụ tính toán mà còn là phương tiện để tiếp cận gần hơn với chân lý của đấng sáng tạo.",
+     "+",
+     "+Việc ứng dụng toán học vào giải nghĩa không gian đã dẫn đến sự ra đời của các đại diện hình ảnh theo phong cách gọn gàng và mang tính sơ đồ. Những hình ảnh này tập trung truyền tải hình dáng tổng thể của cấu trúc, được tăng cường độ chính xác bằng việc sử dụng các công cụ hình học như compa. Một ví dụ điển hình là bản sao của cuốn _Apocalypse_ từ đầu thế kỷ XII, chứa một hình vẽ của con thuyền Noah, trong đó các loài động vật được sắp xếp thành từng cặp bên trong các khoang riêng biệt.",
+     " ",
+     " Trong tác phẩm này, người nghệ sĩ đã cẩn thận sử dụng một cạnh thẳng để xây dựng các khoang vuông vức, thể hiện một tư duy phân chia không gian có hệ thống.",
+     " ",
+     "@@ -87,33 +90,33 @@",
+     " ",
+     " Tư duy phân lô, chia khoang và sắp xếp đối xứng chính là nền tảng sơ khởi của nghệ thuật quy hoạch không gian, minh chứng cho sự trưởng thành của nhận thức kiến trúc ngay trong lòng thần học trung đại.",
+     " ",
+     "-### Sự chuyển dịch từ biểu tượng tôn giáo sang tính toán kỹ thuật sơ khai",
+     "-",
+     "-Sự tiến hóa của bản vẽ kiến trúc có thể được quan sát rõ nét thông qua sự thay đổi trong cách mô tả hình dáng con thuyền Noah qua các thời kỳ lịch sử. Trong giai đoạn đầu của Kitô giáo, các đại diện về con thuyền thường mang tính biểu tượng cao và hoàn toàn phớt lờ các yếu tố kỹ thuật. Chẳng hạn, một bức bích họa từ thế kỷ III miêu tả con thuyền chỉ như một chiếc hộp đơn giản, phản ánh thuật ngữ tiếng Hebrew có nghĩa là _hòm_ hoặc _hộp._ Trong trường hợp này, con thuyền là sự hợp nhất trực tiếp giữa [từ ngữ](https://nhavan.vn/bai-viet/trao-doi-von-tu) và hình ảnh, một trò chơi chữ bằng thị giác mà ở đó, cấu trúc vật lý và không gian không đóng vai trò gì trong sự nhận thức của khán giả.",
+     "-",
+     "-Từ quan điểm của các tín hữu sơ khai, đó đơn thuần là lời của Chúa được thể hiện theo cách giản lược nhất có thể, không cần bất kỳ sự tô điểm hay tính toán thực tế nào. Sự phụ thuộc tuyệt đối vào ngôn từ này cho thấy tư duy không gian vẫn chưa thực sự được giải phóng khỏi cái bóng của biểu tượng [tôn giáo](https://nhavan.vn/bai-viet/nguoi-tre-truong-thanh).",
+     "+### Từ chiếc hòm trên bích họa đến con tàu nhiều tầng",
+     "+",
+     "+Sự tiến hóa của bản vẽ kiến trúc có thể được quan sát rõ nét thông qua sự thay đổi trong cách mô tả hình dáng con thuyền Noah qua các thời kỳ lịch sử. Trong giai đoạn đầu của Kitô giáo, các đại diện về con thuyền thường mang tính biểu tượng cao hơn là mô tả kỹ thuật đóng tàu. Chẳng hạn, một bức bích họa từ thế kỷ III miêu tả con thuyền chỉ như một chiếc hộp đơn giản, phản ánh thuật ngữ tiếng Hebrew có nghĩa là _hòm_ hoặc _hộp._ Trong trường hợp này, con thuyền là sự hợp nhất trực tiếp giữa [từ ngữ](https://nhavan.vn/bai-viet/trao-doi-von-tu) và hình ảnh, một trò chơi chữ bằng thị giác mà ở đó, cấu trúc vật lý và không gian ít được nhấn mạnh.",
+     "+",
+     "+Ta sẽ chẳng biết chiếc hòm ấy nổi thế nào nếu chỉ nhìn vào bức tranh. Nhưng có lẽ người vẽ chỉ cần người xem nhận ra Noah. Một hình ảnh dùng để nhận diện nhân vật và một hình ảnh giúp ta đếm số khoang trên tàu có thể khác nhau ngay cả khi người vẽ cùng đọc một văn bản.",
+     " ",
+     " Tuy nhiên, khi [nhu cầu](https://nhavan.vn/bai-viet/nhu-cau-doc-dao) thấu hiểu lịch sử ngày càng gia tăng, sự tập trung vào tính biểu tượng của từ ngữ dần nhường chỗ cho trải nghiệm vật lý và kỹ thuật thực tế. Trong các ví dụ thuộc thời kỳ sau, tính vật lý của con thuyền như một chiếc tàu hoạt động trên mặt nước được đặt vào vị trí trung tâm. Trong cuốn _Old English Hexateuch_ thời trung cổ, hình ảnh nửa trang về con thuyền đã tích hợp cả các yếu tố kiến trúc và hải quân, mang hình dáng giống như một chiếc thuyền dài thường thấy trên vùng biển nước Anh đương thời.",
+     " ",
+     " Mặc dù đây là một sự chiếu ngược hình ảnh của hiện tại vào quá khứ và ưu tiên [trải nghiệm](https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2016) thị giác quen thuộc hơn là độ chính xác lịch sử tuyệt đối, nó đánh dấu một bước tiến lớn: Công trình thiêng liêng đã được gắn liền với công nghệ xây dựng thực tế. Việc kết hợp các yếu tố hải quân đương đại vào một kiến trúc Kinh Thánh đã giúp khán giả kết nối quá khứ lịch sử với các công nghệ vật chất mà họ có thể trực tiếp quan sát và kiểm chứng.",
+     " ",
+     "-Quá trình chuyển dịch này đạt đến đỉnh cao ở các thế kỷ sau, khi sự phát triển công nghệ cho phép các nghệ sĩ áp dụng các [phương pháp luận khoa học](https://nhavan.vn/bai-viet/nhan-thuc-khoa-hoc) vào việc tái tạo hình ảnh quá khứ. Trong các tác phẩm của Athanasius Kircher vào cuối thế kỷ XVII, con thuyền được thể hiện qua hàng loạt bản vẽ, phối cảnh chi tiết và ấn tượng với sự chính xác toán học cao độ.",
+     "+Quá trình chuyển dịch này đạt đến đỉnh cao ở các thế kỷ sau, khi sự phát triển công nghệ cho phép các nghệ sĩ áp dụng các [phương pháp luận khoa học](https://nhavan.vn/bai-viet/nhan-thuc-khoa-hoc) vào việc tái tạo hình ảnh quá khứ. Trong các tác phẩm của Athanasius Kircher (1602 – 1680) vào cuối thế kỷ XVII, con thuyền được thể hiện qua hàng loạt bản vẽ, phối cảnh chi tiết và ấn tượng với nhiều kích thước được ghi cụ thể.",
+     " ",
+     " Những bức tranh này mang lại [sức mạnh](https://nhavan.vn/bai-viet/bo-lo-tu-tin) hùng biện lớn và một _hiệu ứng thực tế_ rõ rệt, tận dụng các tiến bộ công nghệ để tạo ra những cách diễn giải hoàn toàn hợp lý về một con thuyền có khả năng chứa đầy các loài động vật.",
+     " ",
+     " Dù không có một con thuyền thực sự nào tồn tại để làm mẫu, mỗi lần lặp lại và tinh chỉnh bản vẽ qua các thời kỳ đã đưa người xem tiến gần hơn đến khái niệm _con thuyền thực_ bằng các tiêu chuẩn kỹ thuật. Từ một chiếc hộp biểu tượng của thế kỷ III đến một bản vẽ phối cảnh phức tạp của thế kỷ XVII, lịch sử đại diện của con thuyền Noah chính là lịch sử của quá trình giải phóng tư duy kiến trúc khỏi những ràng buộc thần học để hướng tới sự duy lý của kỹ thuật.",
+     " ",
+     "-## Bản vẽ kiến trúc như ngôn ngữ thiêng liêng và sự lưu giữ thầm lặng qua các thế kỷ",
+     "-",
+     "-Sự ra đời của bản vẽ kiến trúc không chỉ là một giải pháp kỹ thuật nhằm đối phó với những giới hạn của ngôn ngữ văn bản, mà sâu xa hơn, nó được định hình bởi một thế giới quan tôn giáo đặc thù của thời trung cổ. Từ những quan sát thực tế bên bờ sông Seine, tư duy của các học giả tại tu viện Saint Victor đã mở rộng sang một phạm trù mang tính triết học và thần học sâu sắc hơn: Kiến trúc chính là ngôn ngữ mà đấng tối cao sử dụng để giao tiếp với [nhân loại](https://nhavan.vn/bai-viet/dong-vat-bac-cao).",
+     "+## Vì sao bản vẽ được lưu giữ trong tu viện?",
+     "+",
+     "+Việc dùng bản vẽ trong sách chú giải không chỉ là một giải pháp kỹ thuật nhằm đối phó với những giới hạn của ngôn ngữ văn bản, mà sâu xa hơn, nó được định hình bởi một thế giới quan tôn giáo đặc thù của thời trung cổ. Từ những quan sát thực tế bên bờ sông Seine, tư duy của các học giả tại tu viện Saint Victor đã mở rộng sang một phạm trù mang tính triết học và thần học sâu sắc hơn: Kiến trúc chính là ngôn ngữ mà đấng tối cao sử dụng để giao tiếp với [nhân loại](https://nhavan.vn/bai-viet/dong-vat-bac-cao).",
+     " ",
+     " Trong quan điểm này, những công trình kiến trúc xuất hiện trong Kinh Thánh không chỉ là bối cảnh của các sự kiện lịch sử, mà là hiện thân vật chất cho [ý chí](https://nhavan.vn/bai-viet/tranh-luan-triet-hoc) và trật tự của Chúa.",
+     " ",
+     " Tuy nhiên, một nghịch lý lớn trong lịch sử nghiên cứu kiến trúc là sự vắng bóng gần như hoàn toàn của các tài liệu lý thuyết và bản vẽ trong suốt nhiều thế kỷ. Khoảng trống từ thời cổ đại đến [thời kỳ Phục Hưng](https://nhavan.vn/bai-viet/phuc-hung-lang-quen) đã tạo ra một ảo giác rằng nghệ thuật vẽ kiến trúc đã hoàn toàn chìm vào quên lãng.",
+     " ",
+     "-Mặc dù vậy, sự thật là tri thức này không hề [biến mất](https://nhavan.vn/bai-viet/lay-lai-ca-tinh); nó chỉ lùi vào bóng tối của các tu viện châu Âu, nơi những tu sĩ uyên bác âm thầm duy trì và phát triển tư duy không gian.",
+     "-",
+     "-Sự tĩnh lặng của lịch sử cuối cùng đã bị phá vỡ vào thế kỷ XII nhờ những nỗ lực đột phá của các tu sĩ dòng Saint Victor, những người đã dũng cảm sử dụng hình ảnh để cụ thể hóa các khải tượng thiêng liêng, biến những ý niệm thần học trừu tượng thành các sơ đồ kỹ thuật rành mạch, qua đó xác lập nền móng đầu tiên cho sự phát triển của bản vẽ kiến trúc hiện đại.",
+     "+Từ chỗ còn rất ít hình vẽ đến chỗ kết luận người đương thời ít vẽ là một bước khá dài. Hãy thử nghĩ đến số phận của hai bản phác thảo cùng một cánh cổng. Một hình được người thợ vạch ra để hướng dẫn người phụ việc. Hình kia được chép cạnh một đoạn Kinh Thánh.",
+     "+",
+     "+Người thợ có thể xóa hình ngay khi hai bên đã hiểu nhau. Người sao sách lại có lý do để chép cả hình lẫn chữ, vì thiếu một trong hai thì lời chú giải của Richard trở nên khó hiểu.",
+     " ",
+     " ### Kiến trúc dưới góc nhìn của một ngôn ngữ thiêng liêng",
+     " ",
+     "@@ -133,7 +136,7 @@",
+     " ",
+     " Sự chuyển dịch từ một vị thần ban phép màu sang một vị thần lao động trí óc với các công cụ đo lường đã tái khẳng định rằng vũ trụ không phải là một sự ngẫu nhiên, mà là một kiệt tác được thiết kế với độ chính xác toán học tuyệt đối.",
+     " ",
+     "-Việc [thấu hiểu](https://nhavan.vn/bai-viet/chua-hieu-dan-ong) tính vật chất của các công trình kiến trúc Kinh Thánh, đặc biệt là con thuyền Noah, trở thành một nhiệm vụ học thuật mang tính sống còn đối với các trí thức như Hugh. Thực tế vật lý, vật chất và lịch sử của con thuyền đối với một người như Hugh rất quan trọng để biết và hiểu, bởi vì thông qua đó, nhân loại có thể hiểu rõ hơn về Chúa và tư duy hình học của Ngài.",
+     "+Việc thấu hiểu tính vật chất của các công trình kiến trúc Kinh Thánh, đặc biệt là con thuyền Noah, trở thành một nhiệm vụ học thuật mang tính sống còn đối với các trí thức như Hugh. Thực tế vật lý, vật chất và lịch sử của con thuyền đối với một người như Hugh rất quan trọng để biết và hiểu, bởi vì thông qua đó, nhân loại có thể hiểu rõ hơn về Chúa và tư duy hình học của Ngài.",
+     " ",
+     " Tính kiến trúc của sự sáng tạo của Chúa đã được công nhận rộng rãi trong thời trung cổ và lan tỏa ảnh hưởng đến tận những thế kỷ sau này.",
+     " ",
+     "@@ -141,85 +144,85 @@",
+     " ",
+     " Quá trình giải mã này không chỉ đòi hỏi đức tin mà còn yêu cầu một nền tảng tư duy phân tích không gian sắc bén, tạo tiền đề vững chắc cho các lý thuyết kiến trúc chính thức sẽ nở rộ trong các giai đoạn lịch sử tiếp theo.",
+     " ",
+     "-### Khoảng trống lịch sử và sự kế thừa thầm lặng tại các tu viện",
+     "+### Khoảng trống trong lịch sử bản vẽ",
+     " ",
+     " Khi các nhà nghiên cứu hiện đại nhìn lại toàn cảnh lịch sử của việc vẽ kiến trúc, thế kỷ XII thường hiện lên như không gì khác hơn là một khoảng trống mênh mông, thiếu vắng các minh chứng vật chất trực tiếp. Có rất ít ví dụ về các bản vẽ kiến trúc còn tồn tại từ thời kỳ này, đến mức người ta có thể châm biếm rằng nếu những bản vẽ trung cổ này thực sự là ngôn ngữ của Chúa, thì đó quả là một giai đoạn mà ngài đã chọn cách im lặng.",
+     " ",
+     "-Nhấn mạnh thêm cho sự vắng mặt đáng ngạc nhiên này là sự thiếu hoàn toàn các luận văn kiến trúc được viết ra giữa thời điểm tác phẩm của Vitruvius vào thế kỷ I TCN và sự xuất hiện của Alberti vào thế kỷ XV.",
+     "-",
+     "-Hơn một thiên niên kỷ trôi qua mà không có bất kỳ một hệ thống lý thuyết kiến trúc chính thức nào được xuất bản và lưu truyền rộng rãi trong thế giới phương Tây. Sự gián đoạn dài hạn này dễ dàng dẫn đến một kết luận vội vàng rằng nhân loại trong thời kỳ trung cổ đã hoàn toàn đánh mất sự quan tâm đối với khoa học xây dựng, và nghệ thuật thiết kế chỉ đơn thuần dựa vào kinh nghiệm thực hành truyền miệng của các thợ xây mà không có nền tảng lý luận hay bản vẽ dẫn đường.",
+     "-",
+     "-Tuy nhiên, việc không có tác giả nào thảo luận trực tiếp hoặc xuất bản sách về chủ đề kiến trúc trong khoảng thời gian đó tuyệt đối không nên bị hiểu là sự thờ ơ của thời đại đối với thực hành và quy trình thiết kế. Trái lại, sự quan tâm sâu sắc đối với kiến trúc vẫn không ngừng sục sôi nhưng được giữ ẩn giấu một cách an toàn bên trong các bức tường của những tu viện [châu Âu thời trung cổ](https://nhavan.vn/bai-viet/do-thai-trung-co).",
+     "+Đặt chuyên luận của Vitruvius ở thế kỷ I TCN cạnh tác phẩm về kiến trúc của Leon Battista Alberti (1404 – 1472), người ta dễ thấy một khoảng cách hơn một thiên niên kỷ. Khoảng cách ấy càng rõ nếu ta chỉ tìm những cuốn sách dành riêng cho kiến trúc.",
+     "+",
+     "+Thử đổi câu hỏi. Thay vì tìm xem ai đã viết một chuyên luận về cách vẽ nhà, ta hãy tìm xem ai cần cho độc giả thấy một ngôi nhà từ nhiều phía. Khi ấy, sách chú giải của các tu sĩ cũng trở thành tư liệu về cách biểu diễn không gian.",
+     "+",
+     "+Tuy nhiên, sự khan hiếm của các chuyên luận còn lưu lại trong khoảng thời gian đó tuyệt đối không nên bị hiểu là sự thờ ơ của thời đại đối với thực hành và quy trình thiết kế. Trái lại, sự quan tâm sâu sắc đối với kiến trúc vẫn không ngừng sục sôi nhưng được giữ ẩn giấu một cách an toàn bên trong các bức tường của những tu viện [châu Âu thời trung cổ](https://nhavan.vn/bai-viet/do-thai-trung-co).",
+     " ",
+     " image: https://nhavan.org/anh/van/ban-ve-trung-co-02.jpg",
+     " ",
+     " Tri thức này được lưu giữ và nuôi dưỡng bởi các thầy tu và các linh mục, những người có cảm giác phát triển cao về sự hiện diện không gian, không chỉ trong trí tưởng tượng tâm linh của họ mà còn được cụ thể hóa trên bề mặt của trang giấy.",
+     " ",
+     "-Trong những tu viện tĩnh lặng này, có cả một tiền sử phong phú của việc vẽ kiến trúc đang âm thầm hình thành, dù nó chưa bao giờ đóng một vai trò quan trọng hay trở thành trung tâm trong các [nghiên cứu lịch sử](https://nhavan.vn/bai-viet/phong-trao-zionism) nghệ thuật về chủ đề này, đặc biệt là nguồn gốc của nó trong thời kỳ trung cổ trung tâm. Các tu viện không chỉ là nơi chép kinh thánh mà còn là những trung tâm trí thức, nơi toán học, hình học và tư duy thiết kế được nghiên cứu như một phương tiện để tôn vinh sự hoàn hảo của các công trình tôn giáo.",
+     "+Trong những tu viện tĩnh lặng này, có cả một tiền sử phong phú của việc vẽ kiến trúc đang âm thầm hình thành, dù nó chưa bao giờ đóng một vai trò quan trọng hay trở thành trung tâm trong các nghiên cứu lịch sử nghệ thuật về chủ đề này, đặc biệt là nguồn gốc của nó trong thời kỳ trung cổ trung tâm. Các tu viện không chỉ là nơi chép kinh thánh mà còn là những trung tâm trí thức, nơi toán học, hình học và tư duy thiết kế được nghiên cứu như một phương tiện để tôn vinh sự hoàn hảo của các công trình tôn giáo.",
+     " ",
+     " Sự khan hiếm của các bản vẽ kiến trúc thời kỳ này phần lớn xuất phát từ bản chất của vật liệu và thái độ trân trọng đối với các loại tài liệu khác nhau. Hành động đơn giản của việc vẽ một bức tranh về một công trình dường như là một cách tự nhiên và bản năng để cho những người khác thấy nó trông như thế nào, và rõ ràng hiệu quả hơn nhiều so với việc chỉ dùng từ ngữ mô tả.",
+     " ",
+     "-Những bản vẽ sơ khai như vậy chắc chắn phải xuất hiện thường xuyên trong suốt phần lớn lịch sử nhân loại, nhưng chúng thường được vẽ trên các phương tiện dễ hỏng và mang tính tạm thời như mặt cát, bảng sáp và các chất liệu thừa thãi trong quá trình thi công.",
+     "-",
+     "-Việc chúng ta không còn lưu giữ được những hình ảnh này chỉ là bằng chứng lịch sử phũ phàng cho thấy các bản vẽ kỹ thuật không được đánh giá cao như các bản sao chứa đựng các văn bản quan trọng, ví dụ như các tác phẩm triết học của Thánh Augustin hay thực tế là chính các sách Phúc Âm thiêng liêng.",
+     "-",
+     "-Sự phân cấp giá trị này đã khiến các bản vẽ bị xóa bỏ ngay sau khi hoàn thành nhiệm vụ thực tiễn. Rất may mắn, đối với việc nghiên cứu nguồn gốc bản vẽ, chúng ta không phải tìm kiếm những đường kẻ đã bị gió cát thổi bay, mà là dấu mực vĩnh cửu được ghi lại trong một bình luận Kinh Thánh của một người Scotland tại Paris vào thế kỷ XII.",
+     "-",
+     "-### In visionem Ezechielis và bước đột phá của Richard của Saint Victor",
+     "-",
+     "-Nền tảng tư duy mà Hugh của Saint Victor xây dựng đã không dừng lại ở những suy ngẫm lý thuyết, mà được học trò xuất sắc của ông tiếp nối và biến thành hiện thực đồ họa. Vào giữa thế kỷ XII, người đệ tử của Hugh là Richard của Saint Victor (mất năm 1173) đã hoàn thành một bài bình luận Kinh Thánh mang tính bước ngoặt, được giới học thuật biết đến với tiêu đề Latin là _In visionem Ezechielis_ (nghĩa là _Về thị kiến của Ezechiel_).",
+     "-",
+     "-Tác phẩm này tập trung xem xét và diễn giải loạt các công trình phức tạp mà tiên tri Ezechiel đã mô tả trong một thị kiến về một ngôi đền thiêng mà người Israel được tiên tri sẽ xây dựng trong [tương lai](https://nhavan.vn/bai-viet/hung-thinh-ao-giac).",
+     "+Những bản vẽ sơ khai như vậy có thể đã xuất hiện trong suốt phần lớn lịch sử nhân loại, nhưng chúng thường được vẽ trên các phương tiện dễ hỏng và mang tính tạm thời như mặt cát, bảng sáp và các chất liệu thừa thãi trong quá trình thi công.",
+     "+",
+     "+Việc thiếu bản vẽ còn đặt ra câu hỏi về thứ tự ưu tiên của người giữ sách. Một bản phác phục vụ công việc trước mắt và một cuốn sách cần dùng cho nhiều thế hệ học trò khó có cùng cơ hội được gìn giữ.",
+     "+",
+     "+Với trường hợp ở Saint Victor, ta may mắn có thể theo dõi đường kẻ của người vẽ nhờ những bản sao bằng mực. Muốn tìm chúng, ta phải mở một cuốn sách viết về thị kiến của một nhà tiên tri.",
+     "+",
+     "+### Richard vẽ ngôi đền trong thị kiến của Ezechiel",
+     "+",
+     "+Vào thế kỷ XII, Richard viết một bản chú giải thường được gọi bằng tên Latin _In visionem Ezechielis,_ có thể dịch là _Về thị kiến của Ezechiel._",
+     "+",
+     "+Tác phẩm này tập trung xem xét và diễn giải loạt các công trình phức tạp mà tiên tri Ezechiel đã mô tả trong một thị kiến về một ngôi đền thiêng mà người Israel được tiên tri sẽ xây dựng trong tương lai.",
+     " ",
+     " Tiêu đề này tuy là do các thế hệ hiện đại đặt ra, nhưng nó phản ánh cực kỳ chính xác nội dung cốt lõi của tác phẩm, với sự nhấn mạnh đặc biệt vào tầm quan trọng của việc nhìn thấy những gì mà vị tiên tri thời cổ đại đã thực sự thấy, cũng như tầm quan trọng của việc người đọc đương thời có thể nhìn thấy các bản vẽ được đính kèm trong bình luận.",
+     " ",
+     " Đó là một trải nghiệm thị kiến theo hai chiều kích song song: Một thị kiến tâm linh thuộc về nhà tiên tri trong quá khứ, và một cách thứ hai là thị kiến trực quan dành cho người đọc đương đại, giúp họ có những trải nghiệm thấu cảm trực tiếp về thị kiến nguyên thủy của Ezechiel. Sự chuyển đổi từ việc nghe [lời tiên tri](https://nhavan.vn/bai-viet/chua-troi-da-chet) sang việc nhìn thấy bản thiết kế đánh dấu một cuộc cách mạng trong phương pháp truyền đạt tri thức tôn giáo.",
+     " ",
+     "-Để thực hiện tham vọng này, Richard đã vượt qua những giới hạn mà người thầy của mình từng vướng mắc bằng cách tích hợp trực tiếp hình ảnh vào văn bản. Có hơn một chục bản vẽ và mặt bằng chi tiết được cung cấp để giúp người đọc hình dung một cách cụ thể các công trình kiến trúc mà Ezechiel đã thấy, làm cho cách diễn giải của Richard về không gian quá khứ Kinh Thánh trở nên rành mạch và rõ ràng cho tất cả mọi người.",
+     "-",
+     "-Những bản vẽ này sở hữu một giá trị lịch sử vô song vì chúng là những bản vẽ đầu tiên được biết đến sử dụng sự kết hợp nhuần nhuyễn giữa bản vẽ mặt bằng và bản vẽ mặt đứng để minh họa nhiều công trình phức tạp cùng [mối quan hệ](https://nhavan.vn/bai-viet/tinh-ban-tri-tue) không gian của chúng với nhau.",
+     "-",
+     "-Bằng việc cung cấp nhiều góc nhìn kỹ thuật khác nhau cho cùng một cấu trúc, bình luận của Richard đã tiến bộ một bước rất dài so với mô tả chỉ dựa hoàn toàn bằng văn bản của Hugh về con thuyền Noah trước đó. Sự kết hợp giữa bình đồ và cao độ này chính là nguyên lý cốt lõi của phép chiếu trực giao, một kỹ thuật mà nhiều thế kỷ sau mới được định hình lý thuyết một cách hệ thống trong các trường phái kiến trúc Phục Hưng, chứng minh tư duy vượt thời đại của các tu sĩ Saint Victor.",
+     "-",
+     "-Sức mạnh của những bản vẽ này nằm ở khả năng triệt tiêu sự mơ hồ của ngôn từ và thiết lập một [sự thật khách quan](https://nhavan.vn/bai-viet/su-kien-rao-can) không thể chối cãi. Giống như trường hợp mô tả Kinh Thánh về con thuyền, các từ ngữ và cụm từ mà tiên tri Ezechiel sử dụng để miêu tả ngôi đền có thể rất khó theo dõi và thậm chí, đôi khi, mang tính mâu thuẫn nội tại, khiến người đọc hoàn toàn không chắc chắn về cấu trúc thực sự của những gì vị tiên tri đã thấy.",
+     "-",
+     "-Khi quyết định trình bày quá khứ Kinh Thánh như một loạt các bản vẽ kỹ thuật, Richard buộc bản thân phải rất rõ ràng và mạch lạc trong bình luận của mình; không thể có bất kỳ sự mơ hồ nào được phép tồn tại hay sự xem nhẹ các kích thước không thuận lợi trong quá trình vẽ.",
+     "-",
+     "-Sự rõ ràng tuyệt đối trong hình thức thị giác này thể hiện một sức mạnh hùng biện đáng kể đối với độc giả thời trung cổ, vì trong trường hợp này, thấy chính là tin tưởng. Thay vì để người đọc tự lạc lối trong mớ bòng bong của các số đo và ẩn dụ, bản vẽ của Richard cung cấp một bằng chứng vật lý ngay trên trang giấy, tái tạo lại hình dáng của một quá trình tư duy không gian đã từng bị chôn vùi trong những [đoạn văn](https://nhavan.vn/bai-viet/bat-dau-moi-thu) cổ xưa đầy bí ẩn.",
+     "-",
+     "-## Tính xuyên thời gian của bản vẽ và khát vọng kết nối lịch sử",
+     "+Richard đặt hơn một chục hình mặt bằng và mặt đứng vào bản chú giải. Thay vì chỉ bảo độc giả phải hình dung ra sao, ông cho họ thấy từng bộ phận của ngôi đền nằm ở đâu so với những bộ phận còn lại.",
+     "+",
+     "+Trong số ấy có một hình đặc biệt đáng dừng lại xem. Hãy tưởng tượng ta cắt dọc qua một nhà cổng rồi nhấc phần gần mình ra. Bây giờ, đứng bên ngoài, ta có thể nhìn vào bên trong và thấy cả những chi tiết vốn bị tường chắn khuất.",
+     "+",
+     "+Theo Kinsella, nét mới đáng kể là cách Richard phối hợp những hình chiếu khác nhau và trình bày mặt cắt rõ ràng. Gọi ông là người phát minh ra mọi bản vẽ kiến trúc sẽ làm ta bỏ qua cả tiền lệ từ thời cổ đại lẫn cái hay của chính hình vẽ này.",
+     "+",
+     "+Điều hiện lên trên trang giấy là một cách giải thích có thể kiểm tra. Nếu hai bức tường song song trên mặt bằng bỗng cách nhau một khoảng khác hẳn ở mặt cắt, người đọc có cơ sở để hỏi lại người vẽ.",
+     "+",
+     "+Đến đây có lẽ ta nên thử đổi vai. Khi đọc, ta có thể tạm bỏ qua một kích thước khó hiểu để theo dõi phần còn lại. Khi vẽ, ta sớm muộn cũng phải quyết định đặt đầu kia của nét bút ở đâu.",
+     "+",
+     "+Chính sự cụ thể ấy khiến hình vẽ có sức thuyết phục. Ta dễ tin vào điều mình nhìn thấy, kể cả khi một phần của nó là lời giải mà người chú giải đã chọn giữa nhiều khả năng.",
+     "+",
+     "+## Người đọc hôm nay còn nhận ra điều gì?",
+     " ",
+     " Các bản vẽ cho _In visionem Ezechielis_ không chỉ dừng lại ở chức năng minh họa cho một văn bản tôn giáo, mà chúng thực sự thể hiện một khả năng phi thường trong việc truyền tải một hình ảnh rõ ràng về quá khứ. Thực tế rằng những tác phẩm đồ họa phức tạp này được hình thành và vẽ hoàn toàn trong một tu viện khép kín không nên là một lý do để ngăn cản chúng khỏi việc được đưa vào lịch sử rộng lớn hơn của ngành kiến trúc.",
+     " ",
+     " Những nỗ lực của Richard của Saint Victor đã vượt ra khỏi giới hạn của thần học Kinh Thánh để chạm đến những nguyên lý cốt lõi của thiết kế không gian. Mục tiêu cao nhất của ông không chỉ là giải mã những thông điệp cổ xưa, mà là thiết lập một cây cầu nối liền khoảng cách thăm thẳm giữa thế giới cổ đại và thực tại thế kỷ XII.",
+     " ",
+     "-Thông qua việc hình tượng hóa các cấu trúc không gian phức tạp, Richard đã chứng minh rằng hình ảnh có một quyền năng đặc biệt trong việc vượt qua các rào cản của thời gian, ngôn ngữ và văn hóa. Khả năng tồn tại và giữ nguyên giá trị truyền đạt của các bản vẽ này sau hàng trăm năm cho thấy rằng tư duy kiến trúc thời trung cổ không hề rơi vào [trạng thái ngủ](https://nhavan.vn/bai-viet/giac-ngu-theo-mua) đông như nhiều giả định lịch sử trước đây.",
+     "-",
+     "-Phần này sẽ đi sâu vào phân tích tính bền vững của các phương pháp thị giác mà Richard đã sử dụng, mục đích lịch sử sâu xa đằng sau hành động vẽ của ông, và sự dịch chuyển quan trọng của phương tiện lưu trữ từ những chất liệu tạm thời sang những trang bản thảo bằng giấy da vĩnh cửu.",
+     "-",
+     "-### Sức sống vượt thời gian của các bản vẽ kỹ thuật thế kỷ XII",
+     "+Người đọc hôm nay có một lợi thế mà Richard khó lòng dự liệu. Ta có thể đặt bản sao trang sách của ông bên cạnh một bản vẽ nhà hiện đại, che phần chữ đi rồi tìm xem mình còn nhận ra được những gì.",
+     "+",
+     "+Nếu hôm nay ta vẫn nhận ra lối vào ngôi đền, liệu ta có đang nhìn thấy cùng một công trình mà người chép sách thời trung cổ đã hình dung? Có những đường nét dễ đọc đến mức ta quên rằng bản thân mình cũng đã học cách đọc chúng.",
+     "+",
+     "+### Đọc mặt bằng và mặt cắt sau nhiều thế kỷ",
+     " ",
+     " Khía cạnh đáng kinh ngạc nhất của các hình ảnh trong _In visionem Ezechielis_ là khả năng duy trì tính dễ đọc y như các bản vẽ kiến trúc tiêu chuẩn ngay cả khi đã 850 năm trôi qua. Bất chấp sự cách biệt khổng lồ về mặt thời gian, những biến động liên tục của các trào lưu nghệ thuật và sự thay đổi trong hệ thống ký hiệu kỹ thuật, các bản vẽ này vẫn tiếp tục truyền tải một cách trọn vẹn những phần quan trọng nhất của cách diễn giải đặc biệt của Richard về thị kiến của tiên tri Ezechiel.",
+     " ",
+     " Sự trường tồn này không đến từ việc sử dụng các vật liệu đắt đỏ, mà xuất phát từ tính logic nội tại của cấu trúc đồ họa được xây dựng trên trang giấy.",
+     " ",
+     "-Khi một học giả hay kiến trúc sư hiện đại tiếp cận các bản vẽ này, họ không cần phải trang bị quá nhiều kiến thức nền tảng về [hệ tư tưởng tôn giáo](https://nhavan.vn/bai-viet/thuong-yeu-dong-vat) thế kỷ XII để có thể nhận diện được các yếu tố không gian cốt lõi như tường, hệ thống cửa, hay tỷ lệ các gian phòng. Các nét vẽ của Richard tuân theo một tư duy tổ chức mặt bằng mang tính quy luật, nơi mỗi đường nét đều phục vụ một mục đích xác định hình khối học chứ không đơn thuần là chi tiết trang trí ngẫu hứng.",
+     "-",
+     "-Chính tư duy duy lý này đã giải phóng bản vẽ khỏi những lớp sương mù của tính biểu tượng thuần túy, biến nó thành một tài liệu kỹ thuật thực thụ.",
+     "-",
+     "-Theo nghĩa sâu sắc nhất, sự dễ đọc của các bản vẽ này đã vươn lên vượt qua mọi rào cản về ngôn ngữ và thời gian, hiện lên rõ ràng và minh bạch hệt như vào cái ngày đầu tiên chúng được tạo ra bởi bàn tay của các tu sĩ. Chúng đại diện cho một hệ thống ngôn ngữ không bị ảnh hưởng bởi sự bào mòn của thời gian hay sự chia cắt của không gian địa lý, và do đó, chúng vẫn hoàn toàn có thể nói chuyện trực tiếp với khán giả hiện đại chỉ với một ít sự giải thích phụ trợ.",
+     "-",
+     "-Nếu như ngôn [ngữ văn](https://nhavan.vn/bai-viet/bieu-cam) bản của Kinh Thánh hay các bản bình luận tiếng Latinh đòi hỏi người đọc phải trải qua quá trình học tập ngữ pháp phức tạp và diễn giải ngữ nghĩa, thì ngôn ngữ của hình học lại có khả năng tác động trực tiếp vào nhận thức không gian bẩm sinh của con người. Một bản vẽ mặt bằng kết hợp mặt đứng của đền thờ có thể được đọc hiểu bởi một thợ xây ở thế kỷ XII tại Paris cũng như một nhà nghiên cứu lịch sử trong thế kỷ XXI.",
+     "-",
+     "-Sự xuyên suốt này khẳng định luận điểm rằng kiến trúc, khi được thể hiện qua các hình chiếu kỹ thuật cơ bản, chính là một loại ngôn ngữ chung, có khả năng bảo lưu trọn vẹn các ý đồ thiết kế qua nhiều thế hệ.",
+     "+Một kiến trúc sư ngày nay có thể lần theo các bức tường, tìm lối đi rồi đối chiếu vị trí của nó trên mặt cắt trước khi đọc được một dòng chú giải tiếng Latin. Nhưng nếu muốn biết vì sao Richard chọn vẽ lối đi ấy, người xem vẫn phải trở về với văn bản.",
+     "+",
+     "+Cách đọc ấy cho phép ta học được đôi điều về kỹ thuật biểu diễn không gian mà không phải gạt bỏ ý nghĩa tôn giáo của hình vẽ.",
+     "+",
+     "+Vậy cái gì đã vượt qua khoảng cách thời gian? Có lẽ trước hết là thói quen đối chiếu. Ta nhìn một nét trên hình này, tìm lại nó ở hình khác rồi thử ghép cả hai trong trí tưởng tượng.",
+     "+",
+     "+Người chưa học cách đọc bản vẽ có thể thấy một khoảng ngắt trong hai đường song song chỉ là chỗ thiếu mực. Người quen với mặt bằng lại thử tìm một lối mở ngay tại đó. Cả hai đều cần đến ngữ cảnh để quyết định.",
+     "+",
+     "+Đó cũng là lý do một hình cắt có thể vừa quen vừa lạ. Ta nhận ra cách nhìn xuyên qua bức tường, nhưng chưa chắc đã hiểu ngay ý nghĩa mà người vẽ gán cho không gian bên kia.",
+     " ",
+     " Tất nhiên, tác phẩm _In visionem Ezechielis_ không phải là hoàn hảo tuyệt đối và nó hoàn toàn không thiếu những lỗi sai nhất định về mặt kỹ thuật đo lường hay phối cảnh, nhưng những điểm không hoàn thiện này không thể che mờ thực tế rằng các chiến lược hình ảnh được Richard đưa ra đã đi trước thời đại của ông hàng thập kỷ, nếu không muốn nói là đi trước hàng thế kỷ.",
+     " ",
+     "-Trong bối cảnh mà các họa sĩ cùng thời vẫn đang loay hoay với việc biểu diễn không gian theo lối xếp lớp phẳng, Richard đã nhận thức được sự cần thiết của việc kết hợp các góc nhìn để cung cấp một cái nhìn đa chiều về cấu trúc không gian.",
+     "+Một bức tranh có thể cho ta cảm giác mình đang đứng trước cổng. Richard lại muốn người xem có thể lần lượt đổi chỗ, khi thì nhìn từ trên xuống, khi thì nhìn thẳng vào dãy phòng phía trong.",
+     " ",
+     " Ông đã mạnh dạn áp dụng các phương pháp phân chia, sử dụng đường thẳng, góc vuông và tỷ lệ tương đối để khắc họa những khối nhà phức tạp mà chưa có một tác giả nào trước đó thử nghiệm trên giấy da. Những chiến lược đồ họa táo bạo này không chỉ giải quyết bài toán minh họa thị kiến của nhà tiên tri mà còn vô tình phác thảo nên nền tảng của môn hình học họa hình sơ khai, đặt những viên gạch vững chắc đầu tiên cho cuộc cách mạng thiết kế ở châu Âu.",
+     " ",
+     "-### Phương pháp luận lịch sử – Rút ngắn khoảng cách giữa hiện tại và quá khứ Kinh Thánh",
+     "+### Đọc quá khứ bằng kinh nghiệm hiện tại",
+     " ",
+     " Mục đích đằng sau việc biên soạn bình luận của Richard vô cùng trực diện và rất đơn giản: Đó là cung cấp cho người đọc đương thời một cảm giác chân thực nhất về những gì mà nhà tiên tri Ezechiel đã thực sự nhìn thấy. Để đạt được điều này, ông đã lựa chọn phương thức thể hiện các công trình thiêng liêng trên trời bằng sự kết hợp song song giữa cả văn bản mô tả và hình ảnh trực quan.",
+     " ",
+     "@@ -241,38 +244,38 @@",
+     " ",
+     " Mỗi đường kẻ, mỗi vách ngăn được vẽ ra trên giấy không chỉ làm rõ hình dáng của công trình, mà còn chứng minh rằng tâm trí con người có khả năng thấu hiểu trật tự của đấng tối cao thông qua logic toán học. Các mối liên kết thị giác này đã khẳng định tính liên tục của dòng chảy lịch sử kiến trúc.",
+     " ",
+     "-### Từ những nét vẽ trên cát đến di sản lưu danh trên giấy da",
+     "+### Từ nét vẽ trên cát đến mực trên giấy da",
+     " ",
+     " Xét về bản chất cốt lõi của hành vi con người, hành động đơn giản của việc vẽ một bức tranh về một công trình dường như luôn là một cách thức tự nhiên nhất để cho những người khác thấy công trình đó trông như thế nào. So với việc phải sử dụng hàng nghìn từ ngữ phức tạp để mô tả các chi tiết không gian, hướng gió hay vị trí hệ thống cửa, việc phác họa một bản vẽ chứng tỏ sự hiệu quả hơn rất nhiều trong [giao tiếp](https://nhavan.vn/bai-viet/giao-tiep-khoa-truong) thông tin.",
+     " ",
+     "-Chắc chắn rằng những bản vẽ sơ khai và mang tính phác thảo như vậy nên được mong đợi là đã tồn tại thường xuyên trong suốt phần lớn lịch sử phát triển của nhân loại.",
+     "+Ta có thể hình dung người thợ phác vài nét rồi xóa đi để thử một cách khác. Chính vì dễ sửa và dễ xóa, loại hình vẽ ấy ít để lại dấu vết cho người viết sử.",
+     " ",
+     " Từ các nhóm thợ xây lăng mộ cổ đại đến các kỹ sư thời La Mã, nhu cầu truyền đạt ý tưởng thiết kế thông qua hình ảnh luôn là một đòi hỏi bắt buộc. Bản năng thị giác này là thứ gắn liền với quá trình nhận thức không gian, nơi hình ảnh đóng vai trò như một bản nháp vật lý của tư duy, cho phép con người thử nghiệm các giải pháp kết cấu trước khi áp dụng vào thế giới thực.",
+     " ",
+     " Vấn đề nan giải lớn nhất khiến cho giới nghiên cứu lịch sử gặp nhiều [khó khăn](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) là thực tế các bản vẽ ứng dụng này thường xuyên được vẽ trên các phương tiện dễ hỏng như mặt cát, bảng sáp, hoặc trên các chất liệu thừa thãi trong quá trình thi công. Do tính chất tạm thời của công việc xây dựng, bản vẽ kỹ thuật thường bị xem là một công cụ sử dụng trong ngắn hạn.",
+     " ",
+     "-Việc chúng ta hoàn toàn không còn giữ lại được những hình ảnh cổ xưa này chỉ là một bằng chứng lịch sử rõ ràng cho thấy các bản vẽ làm việc không bao giờ được người xưa đánh giá cao như các bản sao chứa đựng các văn bản thần học quan trọng.",
+     "-",
+     "-Trong hệ thống giá trị của các thế kỷ trước, triết học của các tác giả lỗi lạc như Thánh Augustin hay thực tế là chính các quyển Phúc Âm thiêng liêng mới là thứ xứng đáng được lưu truyền cẩn thận. Sự phân cấp giá trị này đã tạo ra một khoảng trống khổng lồ trong biên niên sử của ngành kiến trúc, khiến chúng ta dễ lầm tưởng rằng tư duy thiết kế bằng hình vẽ đã hoàn toàn vắng bóng.",
+     "+Hình vẽ đã mất không cho ta biết có bao nhiêu người từng vẽ, càng không cho biết họ vẽ giỏi đến đâu. Ta chỉ có thể so sánh điều kiện bảo quản và lý do người ta muốn giữ một hình vẽ lâu hơn hình khác.",
+     "+",
+     "+Trong hệ thống giá trị của các thế kỷ trước, triết học của các tác giả lỗi lạc như Thánh Augustinô hay thực tế là chính các quyển Phúc Âm thiêng liêng mới là thứ xứng đáng được lưu truyền cẩn thận. Sự phân cấp giá trị này đã tạo ra một khoảng trống khổng lồ trong biên niên sử của ngành kiến trúc, khiến chúng ta dễ lầm tưởng rằng tư duy thiết kế bằng hình vẽ đã hoàn toàn vắng bóng.",
+     " ",
+     " Tuy nhiên, thật may mắn cho mục đích nghiên cứu và phục dựng lịch sử của chúng ta ngày nay, chúng ta không phải tuyệt vọng đi tìm kiếm những đường kẻ mong manh đã bị thời gian xóa nhòa trên cát, mà thay vào đó là những nét mực đậm nét được bảo quản cẩn thận trong một bình luận Kinh Thánh của một tu sĩ người Scotland sinh sống tại Paris vào thế kỷ XII.",
+     " ",
+     "-Sự thay đổi về phương tiện lưu trữ – từ cát và sáp chuyển sang mực trên giấy da – đã cứu rỗi toàn bộ di sản đồ họa của thời trung cổ khỏi sự hủy diệt. Và chính tại tu viện Saint Victor đó, vào đúng thời điểm đó, khái niệm _Ngôn ngữ của Chúa_ đã thực sự bắt đầu được định hình bằng các công cụ đo lường.",
+     "-",
+     "-Việc Richard của Saint Victor quyết định đặt các bản vẽ kỹ thuật vào trong một cuốn sách thần học đã vô tình đảm bảo sự trường tồn của chúng, đánh dấu sự ra đời của bản vẽ kiến trúc không chỉ như một công cụ kỹ thuật mà còn như một di sản văn hóa vĩnh cửu.",
+     "-",
+     "-## Di sản thiêng liêng của một kỷ nguyên bị lãng quên",
+     "+Mực trên giấy da có thể lưu dấu lâu hơn nét vạch trên cát hay trên sáp. Còn một yếu tố khác cũng quan trọng không kém chất liệu. Đó là việc có người muốn đọc bản chú giải và sẵn lòng sao lại nó.",
+     "+",
+     "+Khi người sao sách chép lại hình bên cạnh lời giải thích của Richard, họ cũng giữ cho chúng ta một mẫu vật về cách dạy người khác đọc bản vẽ.",
+     "+",
+     "+## Điều còn lại trên trang giấy da",
+     " ",
+     " Hành trình truy tìm nguồn gốc của bản vẽ kiến trúc thời trung cổ thông qua câu chuyện của tu viện Saint Victor mang đến một góc nhìn hoàn toàn mới mẻ, xóa bỏ định kiến về một thời kỳ tăm tối chìm trong sự mê tín. Từ sự trăn trở của Hugh của Saint Victor trước tính hợp lý của con thuyền Noah, cho đến các nỗ lực vượt bậc của người đệ tử Richard trong việc đồ họa hóa thị kiến của tiên tri Ezechiel, chúng ta chứng kiến sự trỗi dậy mạnh mẽ của một tư duy duy lý hoạt động ngay bên trong lòng thần học.",
+     " ",
+     " Các học giả này không chối bỏ đức tin, mà ngược lại, họ sử dụng chính đức tin làm động lực để đi tìm sự thật vật lý và cấu trúc không gian cho các văn bản cổ xưa.",
+     " ",
+     "-Bằng cách kết hợp toán học, hình học và quan sát thực tiễn, họ đã chứng minh rằng sự vĩ đại của đấng sáng tạo không chỉ nằm ở những phép màu siêu nhiên, mà còn được hiện thực hóa qua một trật tự kiến trúc hoàn hảo. Khái niệm bản vẽ như ngôn ngữ của Chúa đã nâng tầm công việc phác thảo không gian, biến nó từ một kỹ năng thợ thuyền trở thành một phương tiện trí thức cao cấp dùng để đối thoại với thiên giới.",
+     "-",
+     "-Nghiên cứu sâu sắc của tác giả Karl Kinsella – một giảng viên về lịch sử nghệ thuật tại Đại học Aberdeen, người từng nhận Huy chương Bài luận Hawksmoor vào năm 2013 và là chuyên gia về bản thảo thời trung cổ – đã làm sáng tỏ một di sản vô giá bị bỏ quên. Qua tác phẩm _Ngôn ngữ của Chúa: Vẽ kiến trúc trong thế kỷ XII,_ những nỗ lực thầm lặng tại tu viện Saint Victor đã được khôi phục vị thế xứng đáng trong lịch sử kiến trúc thế giới.",
+     "-",
+     "-Các bản vẽ đồ họa của Richard không chỉ là minh họa tôn giáo, mà là một bước tiến vượt thời đại về phương pháp luận, đặt nền móng cho kỹ thuật hình chiếu phức tạp sau này.",
+     "-",
+     "-Cuối cùng, nguồn gốc của bản vẽ kiến trúc như chúng ta biết ngày nay không sinh ra từ các công trường gạch đá [ồn ào](https://nhavan.vn/bai-viet/hanh-tinh-on-ao) hay sự tính toán lạnh lùng của kỹ thuật hiện đại, mà lại bắt nguồn từ một bài bình luận kinh thánh tĩnh lặng, từ khát vọng hiểu biết tột cùng của các tu sĩ, và từ một niềm tin mãnh liệt rằng con người hoàn toàn có khả năng dùng giấy mực để vẽ lại trật tự của vũ trụ.",
+     "+Trong hình ảnh bản vẽ như một thứ ngôn ngữ của Chúa, người thợ và người chú giải có một công việc chung. Cả hai đều phải hình dung từ những số đo rời rạc một công trình mà mình chưa thấy bao giờ.",
+     "+",
+     "+Khi lần theo những bản thảo này, Kinsella đưa người đọc trở về một nơi khá bất ngờ trong lịch sử kiến trúc. Ở Saint Victor, một câu hỏi về cách đọc Kinh Thánh cũng có thể dẫn đến một câu hỏi về cách vẽ.",
+     "+",
+     "+Richard muốn người đọc thấy ngôi đền của Ezechiel. Nhờ vậy, ta còn được thấy cả cách một người ở thế kỷ XII suy nghĩ về khoảng cách, chiều cao và phần không gian khuất sau một bức tường.",
+     "+",
+     "+Chiếc cổng ấy có một điều thú vị. Muốn đưa người đọc vào bên trong, Richard đã phải vẽ cho họ thấy điều mà một người đứng ngay trước cổng cũng không nhìn thấy được.",
+     " ",
+     " image: https://nhavan.org/anh/bia/0001-0801.jpg"
+    ],
+    "links": 22,
+    "removed": [
+     {
+      "line": 28,
+      "label": "Lịch sử",
+      "url": "https://nhavan.vn/bai-viet/dau-vi-tinh-yeu",
+      "target": "title: Vì sao chia tay lại đau đến vậy?",
+      "reason": "Lịch sử kiến trúc khác lịch sử chia tay."
+     },
+     {
+      "line": 30,
+      "label": "khám phá",
+      "url": "https://nhavan.vn/bai-viet/kham-pha-tat-yeu",
+      "target": "title: Khám phá khoa học có phải nhờ may mắn?",
+      "reason": "Thay lời dẫn chung bằng sách của Kinsella."
+     },
+     {
+      "line": 32,
+      "label": "tò mò",
+      "url": "https://nhavan.vn/bai-viet/hoc-tap-hieu-qua",
+      "target": "title: Học thế nào để nhớ và dùng được kiến thức?",
+      "reason": "Câu mới về Vitruvius thay neo học tập."
+     },
+     {
+      "line": 36,
+      "label": "tư duy",
+      "url": "https://nhavan.vn/bai-viet/con-duong-cua-tra",
+      "target": "title: Yugen và cảm thức huyền bí trong thẩm mỹ Thiền tông",
+      "reason": "Đọc hình cắt không liên quan trà."
+     },
+     {
+      "line": 42,
+      "label": "trí tuệ",
+      "url": "https://nhavan.vn/bai-viet/lua-chon-thanh-cong",
+      "target": "title: Khoa học, quyền lực và thước đo thành công",
+      "reason": "Quan sát thân thuyền không bàn thước đo thành công."
+     },
+     {
+      "line": 44,
+      "label": "truyền thống",
+      "url": "https://nhavan.vn/bai-viet/chuyen-bay-dot-pha",
+      "target": "title: Báo chí đã kể sai chuyến bay của nhà Wright",
+      "reason": "Thuyền trên sông Seine không liên quan Wright."
+     },
+     {
+      "line": 46,
+      "label": "thất bại",
+      "url": "https://nhavan.vn/bai-viet/to-mo-xuat-chung",
+      "target": "title: Trí tò mò giúp ta học từ thất bại thế nào?",
+      "reason": "Lịch sử chú giải thay nhận xét về tò mò."
+     },
+     {
+      "line": 52,
+      "label": "sinh mạng",
+      "url": "https://nhavan.vn/bai-viet/coi-trong-sinh-mang",
+      "target": "title: Vì sao ta coi trọng sinh mạng con người?",
+      "reason": "Dẫn số đo Sáng Thế thay suy đoán về sinh mạng."
+     },
+     {
+      "line": 56,
+      "label": "Trái Đất",
+      "url": "https://nhavan.vn/bai-viet/tim-kiem-khung-long",
+      "target": "title: Vì sao từng nghĩ Sao Kim có khủng long?",
+      "reason": "Sức chứa không liên quan khủng long."
+     },
+     {
+      "line": 62,
+      "label": "con người",
+      "url": "https://nhavan.vn/bai-viet/con-nguoi-tien-hoa",
+      "target": "title: Con người tác động đến tiến hóa thế nào?",
+      "reason": "Đọc chỉ dẫn đóng tàu không nói về tiến hóa."
+     },
+     {
+      "line": 68,
+      "label": "động lực",
+      "url": "https://nhavan.vn/bai-viet/dong-luc-noi-so",
+      "target": "title: Nỗi sợ có thể trở thành động lực mạnh mẽ",
+      "reason": "Hình dung khoang tàu không liên quan nỗi sợ."
+     },
+     {
+      "line": 76,
+      "label": "mục đích",
+      "url": "https://nhavan.vn/bai-viet/muc-dich-giang-sinh",
+      "target": "title: Quà Giáng sinh và câu hỏi về ý nghĩa đời người",
+      "reason": "Mục đích hình học khác quà Giáng sinh."
+     },
+     {
+      "line": 78,
+      "label": "trường học",
+      "url": "https://nhavan.vn/bai-viet/co-vua-truong-hoc",
+      "target": "title: Tại sao nên dạy cờ vua trong trường học?",
+      "reason": "Giảng dạy thần học khác cờ vua."
+     },
+     {
+      "line": 80,
+      "label": "loài động vật",
+      "url": "https://nhavan.vn/bai-viet/an-toan-dong-vat",
+      "target": "title: Vì sao động vật quanh nhà thường quay lại?",
+      "reason": "Động vật trong tranh không phải an toàn động vật."
+     },
+     {
+      "line": 94,
+      "label": "tôn giáo",
+      "url": "https://nhavan.vn/bai-viet/nguoi-tre-truong-thanh",
+      "target": "title: Học gì, làm gì sau khi tốt nghiệp cấp ba?",
+      "reason": "Nhận diện Noah không bàn trưởng thành."
+     },
+     {
+      "line": 114,
+      "label": "biến mất",
+      "url": "https://nhavan.vn/bai-viet/lay-lai-ca-tinh",
+      "target": "title: Cách tìm lại bản ngã trong kỷ nguyên số",
+      "reason": "Thất lạc bản vẽ không bàn cá tính."
+     },
+     {
+      "line": 136,
+      "label": "thấu hiểu",
+      "url": "https://nhavan.vn/bai-viet/chua-hieu-dan-ong",
+      "target": "title: Nỗi im lặng và gánh nặng thầm kín của đàn ông",
+      "reason": "Đọc công trình không bàn tâm lý đàn ông."
+     },
+     {
+      "line": 158,
+      "label": "nghiên cứu lịch sử",
+      "url": "https://nhavan.vn/bai-viet/phong-trao-zionism",
+      "target": "title: Zionism và sự ra đời của nhà nước Israel",
+      "reason": "Tu viện không bàn Zionism."
+     },
+     {
+      "line": 172,
+      "label": "tương lai",
+      "url": "https://nhavan.vn/bai-viet/hung-thinh-ao-giac",
+      "target": "title: Sự hưng thịnh của thế giới ảo và ý nghĩa sống",
+      "reason": "Lời tiên tri không phải ảo giác."
+     },
+     {
+      "line": 180,
+      "label": "mối quan hệ",
+      "url": "https://nhavan.vn/bai-viet/tinh-ban-tri-tue",
+      "target": "title: Tình bạn trí tuệ khác giới và ranh giới với tình yêu",
+      "reason": "Vị trí bộ phận không liên quan tình bạn."
+     },
+     {
+      "line": 184,
+      "label": "sự thật khách quan",
+      "url": "https://nhavan.vn/bai-viet/su-kien-rao-can",
+      "target": "title: Francis Bacon và 4 rào cản đối với sự thật",
+      "reason": "Bỏ khẳng định hình là sự thật khách quan."
+     },
+     {
+      "line": 188,
+      "label": "đoạn văn",
+      "url": "https://nhavan.vn/bai-viet/bat-dau-moi-thu",
+      "target": "title: Muốn bắt đầu, đừng chỉ nói bạn sẽ làm",
+      "reason": "Sức thuyết phục của hình không liên quan khởi đầu công việc."
+     },
+     {
+      "line": 196,
+      "label": "trạng thái ngủ",
+      "url": "https://nhavan.vn/bai-viet/giac-ngu-theo-mua",
+      "target": "title: Giấc ngủ thay đổi theo mùa như thế nào?",
+      "reason": "Không gian đền khác giấc ngủ."
+     },
+     {
+      "line": 206,
+      "label": "hệ tư tưởng tôn giáo",
+      "url": "https://nhavan.vn/bai-viet/thuong-yeu-dong-vat",
+      "target": "title: Đi lễ thường xuyên có liên quan đến nuôi mèo?",
+      "reason": "Đọc kiến trúc không liên quan thương yêu động vật."
+     },
+     {
+      "line": 212,
+      "label": "ngữ văn",
+      "url": "https://nhavan.vn/bai-viet/bieu-cam",
+      "target": "title: Văn biểu cảm và hai cách biểu đạt cảm xúc",
+      "reason": "Đọc bản vẽ không phải biểu cảm."
+     },
+     {
+      "line": 276,
+      "label": "ồn ào",
+      "url": "https://nhavan.vn/bai-viet/hanh-tinh-on-ao",
+      "target": "title: Tiếng ồn ảnh hưởng đến con người và động vật",
+      "reason": "Kết về cổng không bàn ô nhiễm tiếng ồn."
+     }
+    ],
+    "retained": "Dẫn giữ chuyện sông Seine dưới dạng giai thoại; H2 về Noah giữ hình dáng, biểu tượng và các bản vẽ; H2 tu viện giữ lập luận thần học, lịch sử vật liệu và Richard; cuối giữ cách đọc xuyên thời gian.",
+    "stage": "Tự kiểm trước QA"
+   },
+   "baseline_data": {
+    "id": "G33.03",
+    "sha": "6f5434c23b9fbbc16da668eaceeeedcc416f6dcb12bfe1dfa18982a71efd2bd4",
+    "title": "title: Tu sĩ thế kỷ XII và phát minh bản vẽ kiến trúc",
+    "words": 8357,
+    "tags": [
+     "xa hoi hoc",
+     "lich su",
+     "thoi trung co",
+     "ban ve kien truc",
+     "karl kinsella",
+     "ngon ngu cua chua",
+     "gods own language",
+     "lich su trung dai",
+     "ban ve trung co",
+     "nguyen dan nguyen"
+    ],
+    "blocks": [
+     {
+      "start": 19,
+      "end": 25,
+      "section": "H1",
+      "digest": "912a8ebb7c2be81fb98ee23d87672e58cea15045dec13883f2033dafb1cd9028",
+      "evidence": [
+       20
+      ]
+     },
+     {
+      "start": 26,
+      "end": 39,
+      "section": "## Khởi nguyên của bản vẽ kiến trúc từ góc nhìn thần học trung đại",
+      "digest": "3c9a5d9da33700f1b8f2b3b1efea44dd69bbccb11270bb7a9100ce1389991dec",
+      "evidence": [
+       28,
+       38
+      ]
+     },
+     {
+      "start": 40,
+      "end": 49,
+      "section": "## Con thuyền Noah và sự thức tỉnh về logic kiến trúc trong tư duy thần học",
+      "digest": "b43a3991e31e4e8831640752c18a06760d2c1f87f4d94feb73dcbdd929324f27",
+      "evidence": []
+     },
+     {
+      "start": 50,
+      "end": 69,
+      "section": "### Sự mâu thuẫn giữa mô tả văn bản và tính khả thi vật lý của công trình",
+      "digest": "333e5aa8475c2833060dec29db6fc830b9738f261535dd52d4780b0470c7e1fc",
+      "evidence": []
+     },
+     {
+      "start": 70,
+      "end": 89,
+      "section": "### Vai trò của hình học và toán học trong việc giải mã các thông điệp kiến trúc",
+      "digest": "f2d74d39c273049b4bb9b97ff518daf3c34a4516e2fd980661ebd88d5402f6c4",
+      "evidence": [
+       74,
+       80,
+       86
+      ]
+     },
+     {
+      "start": 90,
+      "end": 105,
+      "section": "### Sự chuyển dịch từ biểu tượng tôn giáo sang tính toán kỹ thuật sơ khai",
+      "digest": "5fd8ebb27a2abfa2a6efae73dd574db7e43f33888de775416a83000169c3074c",
+      "evidence": [
+       92,
+       96,
+       98,
+       102,
+       104
+      ]
+     },
+     {
+      "start": 106,
+      "end": 117,
+      "section": "## Bản vẽ kiến trúc như ngôn ngữ thiêng liêng và sự lưu giữ thầm lặng qua các thế kỷ",
+      "digest": "b30ae63beb4a0efe8d15f1ea23f6a627435832f350c148835753d476ade6b3a6",
+      "evidence": []
+     },
+     {
+      "start": 118,
+      "end": 143,
+      "section": "### Kiến trúc dưới góc nhìn của một ngôn ngữ thiêng liêng",
+      "digest": "eabc06360149d5287eb36302e3a4f63086d5580201a286e7be4b1cca839b837f",
+      "evidence": []
+     },
+     {
+      "start": 144,
+      "end": 167,
+      "section": "### Khoảng trống lịch sử và sự kế thừa thầm lặng tại các tu viện",
+      "digest": "601ecd76b162f7537f571024bf91cef1cecb0e2523728c9b8859f9441e2310c3",
+      "evidence": [
+       154
+      ]
+     },
+     {
+      "start": 168,
+      "end": 189,
+      "section": "### In visionem Ezechielis và bước đột phá của Richard của Saint Victor",
+      "digest": "237d544fa4444a11a7cb6882e2b398fa2e997ae3cc58f27e78eb1f9b32021c3d",
+      "evidence": [
+       170
+      ]
+     },
+     {
+      "start": 190,
+      "end": 199,
+      "section": "## Tính xuyên thời gian của bản vẽ và khát vọng kết nối lịch sử",
+      "digest": "3195242cf8aa6e56c337eaf2fc3853e4b68d88ff78b19270f60d90ea0acf6e0b",
+      "evidence": [
+       192
+      ]
+     },
+     {
+      "start": 200,
+      "end": 221,
+      "section": "### Sức sống vượt thời gian của các bản vẽ kỹ thuật thế kỷ XII",
+      "digest": "0982db83bcbb25db9b0452e3b1650014c9afba38692a37775aafae0ba93f9f2f",
+      "evidence": [
+       202,
+       216
+      ]
+     },
+     {
+      "start": 222,
+      "end": 243,
+      "section": "### Phương pháp luận lịch sử – Rút ngắn khoảng cách giữa hiện tại và quá khứ Kinh Thánh",
+      "digest": "89f08e84ddd3ef105f36643132585635e584099ab291cf50d370f04ecb34ca6c",
+      "evidence": [
+       230,
+       238
+      ]
+     },
+     {
+      "start": 244,
+      "end": 263,
+      "section": "### Từ những nét vẽ trên cát đến di sản lưu danh trên giấy da",
+      "digest": "4e5c2bc26c0efadaee3b82edfd7c43d86567108850b40d4ad0b1c510811f5336",
+      "evidence": [
+       260
+      ]
+     },
+     {
+      "start": 264,
+      "end": 278,
+      "section": "## Di sản thiêng liêng của một kỷ nguyên bị lãng quên",
+      "digest": "562672d34373aa8b078fe4b28bd68db9f84699fa733a9548527bdfed99fa852b",
+      "evidence": [
+       272,
+       278
+      ]
+     }
+    ],
+    "public": {
+     "url": "https://nhavan.vn/bai-viet/ban-ve-trung-co",
+     "vn": true,
+     "org": false,
+     "time": "2027-01-02T13:38:16.083379+07:00",
+     "status": 200,
+     "final": "https://nhavan.vn/bai-viet/ban-ve-trung-co",
+     "redirect": [],
+     "canonical": "https://nhavan.vn/bai-viet/ban-ve-trung-co",
+     "h1": [
+      "Tu sĩ thế kỷ XII và phát minh bản vẽ kiến trúc"
+     ],
+     "title": "Tu sĩ thế kỷ XII và phát minh bản vẽ kiến trúc | Nhà văn Việt Nam",
+     "description": "Vào thế kỷ XII tại Paris, một tu sĩ người Scotland đã viết một bài bình luận kinh thánh và vô tình phát minh ra bản vẽ kiến trúc như chúng ta biết ngày nay.",
+     "meta_robots": "index,follow",
+     "xrobots": null,
+     "schema": [
+      "WebSite",
+      "SearchAction",
+      "EntryPoint",
+      "Person",
+      "ProfilePage",
+      "ImageObject",
+      "Place",
+      "ContactPoint",
+      "PostalAddress",
+      "Person",
+      "OfferCatalog",
+      "Offer",
+      "Service",
+      "Offer",
+      "Service",
+      "Offer"
+     ],
+     "author": [],
+     "links": [
+      "https://nhavan.vn/bai-viet/hieu-sau-van-de",
+      "https://nhavan.vn/bai-viet/dau-vi-tinh-yeu",
+      "https://nhavan.vn/bai-viet/kham-pha-tat-yeu",
+      "https://nhavan.vn/bai-viet/hoc-tap-hieu-qua",
+      "https://nhavan.vn/bai-viet/con-duong-cua-tra",
+      "https://nhavan.vn/bai-viet/lua-chon-thanh-cong",
+      "https://nhavan.vn/bai-viet/chuyen-bay-dot-pha",
+      "https://nhavan.vn/bai-viet/to-mo-xuat-chung",
+      "https://nhavan.vn/bai-viet/coi-trong-sinh-mang",
+      "https://nhavan.vn/bai-viet/tim-kiem-khung-long",
+      "https://nhavan.vn/bai-viet/kim-tu-thap-co-dai",
+      "https://nhavan.vn/bai-viet/con-nguoi-tien-hoa",
+      "https://nhavan.vn/bai-viet/tiep-nhan-cai-moi",
+      "https://nhavan.vn/bai-viet/dong-luc-noi-so",
+      "https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc",
+      "https://nhavan.vn/bai-viet/muc-dich-giang-sinh",
+      "https://nhavan.vn/bai-viet/co-vua-truong-hoc",
+      "https://nhavan.vn/bai-viet/an-toan-dong-vat",
+      "https://nhavan.vn/bai-viet/nhung-ngoi-nha-nho",
+      "https://nhavan.vn/bai-viet/trao-doi-von-tu",
+      "https://nhavan.vn/bai-viet/nguoi-tre-truong-thanh",
+      "https://nhavan.vn/bai-viet/nhu-cau-doc-dao",
+      "https://nhavan.vn/bai-viet/bai-hoc-cuoi-nam-2016",
+      "https://nhavan.vn/bai-viet/nhan-thuc-khoa-hoc",
+      "https://nhavan.vn/bai-viet/bo-lo-tu-tin",
+      "https://nhavan.vn/bai-viet/dong-vat-bac-cao",
+      "https://nhavan.vn/bai-viet/tranh-luan-triet-hoc",
+      "https://nhavan.vn/bai-viet/phuc-hung-lang-quen",
+      "https://nhavan.vn/bai-viet/lay-lai-ca-tinh",
+      "https://nhavan.vn/bai-viet/nghi-ngo-nhan-thuc",
+      "https://nhavan.vn/bai-viet/cai-chet-thanh-nhan",
+      "https://nhavan.vn/bai-viet/chua-hieu-dan-ong",
+      "https://nhavan.vn/bai-viet/nghe-thuat-mo-ho",
+      "https://nhavan.vn/bai-viet/do-thai-trung-co",
+      "https://nhavan.vn/bai-viet/phong-trao-zionism",
+      "https://nhavan.vn/bai-viet/hung-thinh-ao-giac",
+      "https://nhavan.vn/bai-viet/chua-troi-da-chet",
+      "https://nhavan.vn/bai-viet/tinh-ban-tri-tue",
+      "https://nhavan.vn/bai-viet/su-kien-rao-can",
+      "https://nhavan.vn/bai-viet/bat-dau-moi-thu",
+      "https://nhavan.vn/bai-viet/giac-ngu-theo-mua",
+      "https://nhavan.vn/bai-viet/thuong-yeu-dong-vat",
+      "https://nhavan.vn/bai-viet/bieu-cam",
+      "https://nhavan.vn/bai-viet/lua-chon-cuoc-song",
+      "https://nhavan.vn/bai-viet/sinh-tu-hu-khong",
+      "https://nhavan.vn/bai-viet/giao-tiep-khoa-truong",
+      "https://nhavan.vn/bai-viet/hy-vong-nghich-canh",
+      "https://nhavan.vn/bai-viet/hanh-tinh-on-ao",
+      "/bai-viet/nghich-ly-vo-cuc",
+      "/bai-viet/tam-linh-truc-tuyen",
+      "/bai-viet/ly-thuyet-toan-tam",
+      "/bai-viet/thuong-yeu-dong-vat",
+      "/bai-viet/tu-the-uong-thuoc",
+      "/bai-viet/bai-hoc-cua-meo",
+      "/bai-viet/thuoc-tay-thay-doi",
+      "/bai-viet/than-kinh-ton-giao",
+      "/bai-viet/nam-bat-hom-nay",
+      "/bai-viet/ly-thuyet-tat-dinh",
+      "/bai-viet/giai-quyet-ngheo-doi",
+      "/bai-viet/truyen-cuoi-triet-gia",
+      "/bai-viet/2600-nam-triet-hoc",
+      "/bai-viet/tuyen-truyen-vu-khi",
+      "/bai-viet/dong-bang-thoi-gian",
+      "/bai-viet/lich-su-dia-nguc",
+      "/bai-viet/gian-diep-chien-tranh",
+      "/bai-viet/phat-trien-nguoi-cha",
+      "/bai-viet/thuc-pham-lanh-manh",
+      "/bai-viet/dai-dich-lang-quen",
+      "/bai-viet/khao-khat-thuy-ngan",
+      "/bai-viet/lich-su-thien-vi",
+      "/bai-viet/ban-dia-co-peru",
+      "/bai-viet/chu-x-bi-an",
+      "/bai-viet/hoi-giao-suy-tan",
+      "/bai-viet/thuyet-thoi-gian-ma"
+     ]
+    },
+    "tech": {
+     "final": "https://nhavan.vn/bai-viet/ban-ve-trung-co",
+     "status": 200,
+     "hops": [],
+     "canonical": "https://nhavan.vn/bai-viet/ban-ve-trung-co",
+     "viewport": "width=device-width, initial-scale=1.0",
+     "author": [
+      {
+       "@type": "Person",
+       "@id": "https://nhavan.vn/thong-tin#founder",
+       "name": "Nguyễn Đan Nguyên",
+       "url": "https://nhavan.org/thong-tin",
+       "sameAs": [
+        "https://www.facebook.com/nhavan.org",
+        "https://www.instagram.com/nhavantuonglai",
+        "https://www.threads.net/@nhavantuonglai",
+        "https://x.com/nhavantuonglai",
+        "https://www.tiktok.com/@nhavantuonglai",
+        "https://nhavan.substack.com/",
+        "https://www.linkedin.com/in/nguyenchanhdanh",
+        "https://github.com/nhavantuonglai",
+        "https://orcid.org/0009-0001-1447-6398",
+        "https://scholar.google.com/citations?user=xgmMV-YAAAAJ",
+        "https://www.pexels.com/@nhavan"
+       ]
+      }
+     ],
+     "types": [
+      "WebSite",
+      "Person",
+      [
+       "Library",
+       "Organization"
+      ],
+      "Article",
+      "BreadcrumbList"
+     ],
+     "title": "Tu sĩ thế kỷ XII và phát minh bản vẽ kiến trúc | Nhà văn Việt Nam"
+    },
+    "legacy": {},
+    "checks": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "scan": {
+     "nodes": [
+      {
+       "level": 1,
+       "line": 1,
+       "title": "H1",
+       "words": 8357,
+       "lead": 170,
+       "children": 5
+      },
+      {
+       "level": 2,
+       "line": 26,
+       "title": "Khởi nguyên của bản vẽ kiến trúc từ góc nhìn thần học trung đại",
+       "words": 346,
+       "lead": 346,
+       "children": 0
+      },
+      {
+       "level": 2,
+       "line": 40,
+       "title": "Con thuyền Noah và sự thức tỉnh về logic kiến trúc trong tư duy thần học",
+       "words": 2205,
+       "lead": 277,
+       "children": 3
+      },
+      {
+       "level": 3,
+       "line": 50,
+       "title": "Sự mâu thuẫn giữa mô tả văn bản và tính khả thi vật lý của công trình",
+       "words": 657,
+       "lead": 657,
+       "children": 0
+      },
+      {
+       "level": 3,
+       "line": 70,
+       "title": "Vai trò của hình học và toán học trong việc giải mã các thông điệp kiến trúc",
+       "words": 616,
+       "lead": 616,
+       "children": 0
+      },
+      {
+       "level": 3,
+       "line": 90,
+       "title": "Sự chuyển dịch từ biểu tượng tôn giáo sang tính toán kỹ thuật sơ khai",
+       "words": 655,
+       "lead": 655,
+       "children": 0
+      },
+      {
+       "level": 2,
+       "line": 106,
+       "title": "Bản vẽ kiến trúc như ngôn ngữ thiêng liêng và sự lưu giữ thầm lặng qua các thế kỷ",
+       "words": 2799,
+       "lead": 333,
+       "children": 3
+      },
+      {
+       "level": 3,
+       "line": 118,
+       "title": "Kiến trúc dưới góc nhìn của một ngôn ngữ thiêng liêng",
+       "words": 870,
+       "lead": 870,
+       "children": 0
+      },
+      {
+       "level": 3,
+       "line": 144,
+       "title": "Khoảng trống lịch sử và sự kế thừa thầm lặng tại các tu viện",
+       "words": 782,
+       "lead": 782,
+       "children": 0
+      },
+      {
+       "level": 3,
+       "line": 168,
+       "title": "In visionem Ezechielis và bước đột phá của Richard của Saint Victor",
+       "words": 814,
+       "lead": 814,
+       "children": 0
+      },
+      {
+       "level": 2,
+       "line": 190,
+       "title": "Tính xuyên thời gian của bản vẽ và khát vọng kết nối lịch sử",
+       "words": 2380,
+       "lead": 314,
+       "children": 3
+      },
+      {
+       "level": 3,
+       "line": 200,
+       "title": "Sức sống vượt thời gian của các bản vẽ kỹ thuật thế kỷ XII",
+       "words": 758,
+       "lead": 758,
+       "children": 0
+      },
+      {
+       "level": 3,
+       "line": 222,
+       "title": "Phương pháp luận lịch sử – Rút ngắn khoảng cách giữa hiện tại và quá khứ Kinh Thánh",
+       "words": 673,
+       "lead": 673,
+       "children": 0
+      },
+      {
+       "level": 3,
+       "line": 244,
+       "title": "Từ những nét vẽ trên cát đến di sản lưu danh trên giấy da",
+       "words": 635,
+       "lead": 635,
+       "children": 0
+      },
+      {
+       "level": 2,
+       "line": 264,
+       "title": "Di sản thiêng liêng của một kỷ nguyên bị lãng quên",
+       "words": 457,
+       "lead": 457,
+       "children": 0
+      }
+     ],
+     "msg": [
+      "  E L4: Meta Description 239 ký tự, cần 150–160",
+      "  W L26: H2 có 346 chữ, xét mạch ý trước khi gộp hoặc làm giàu mục",
+      "  W L148: kiểm tra thuật ngữ có thông dụng: TCN",
+      "  E L170: Không dùng ngoặc hoặc dấu nháy trong văn xuôi"
+     ],
+     "errors": []
+    },
+    "page": [
+     "0",
+     "0",
+     "0",
+     "1",
+     "0",
+     "1",
+     "0%",
+     "0%",
+     "0%",
+     "1",
+     "0",
+     "1"
+    ],
+    "other": {},
+    "historical": [],
+    "nearby": [
+     {
+      "file": "hoi-giao-suy-tan.md",
+      "topic": "title: Tư tưởng Hồi giáo thời Trung cổ đổi ra sao?",
+      "shared": [
+       "thoi trung co",
+       "lich su",
+       "nguyen dan nguyen"
+      ],
+      "link": false,
+      "back": true
+     },
+     {
+      "file": "thuyet-thoi-gian-ma.md",
+      "topic": "title: Thuyết thời gian ma và 300 năm bị xóa sổ",
+      "shared": [
+       "thoi trung co",
+       "nguyen dan nguyen"
+      ],
+      "link": false,
+      "back": true
+     },
+     {
+      "file": "tuoi-gia-hien-dai.md",
+      "topic": "title: Tuổi già có phải là hiện tượng hiện đại không?",
+      "shared": [
+       "lich su",
+       "xa hoi hoc",
+       "nguyen dan nguyen"
+      ],
+      "link": false,
+      "back": true
+     }
+    ]
+   },
+   "planner": [
+    {
+     "ngay_tra_vn": "2027-01-02",
+     "thi_truong": "Việt Nam",
+     "ngon_ngu": "Vietnamese",
+     "mang": "Google",
+     "ky": "12 tháng trước",
+     "truy_van": "lịch sử bản vẽ kiến trúc",
+     "hang_google": "",
+     "trung_binh_thang": "",
+     "trang_thai": "Không thấy hàng trên màn hình",
+     "nguon": "Edge UI Automation – hàng truy vấn hiển thị",
+     "bang_chung": "",
+     "csv": "20270102-134031.csv",
+     "raw": "terms-1.txt"
+    },
+    {
+     "ngay_tra_vn": "2027-01-02",
+     "thi_truong": "Việt Nam",
+     "ngon_ngu": "Vietnamese",
+     "mang": "Google",
+     "ky": "12 tháng trước",
+     "truy_van": "kiến trúc thời trung cổ",
+     "hang_google": "kiến trúc thời trung cổ",
+     "trung_binh_thang": "10 – 100",
+     "trang_thai": "Có hàng",
+     "nguon": "Edge UI Automation – hàng truy vấn hiển thị",
+     "bang_chung": "Chọn hàng \"kiến trúc thời trung cổ\" kiến trúc thời trung cổ. Đây là từ khóa do bạn cung cấp. 10 – 100 -90% 0% Thấp — — —",
+     "csv": "20270102-134734.csv",
+     "raw": "terms-10.txt"
+    }
+   ],
+   "exact": {
+    "metrics": [
+     [
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "0"
+     ],
+     [
+      "0%",
+      "0%"
+     ],
+     [
+      "1",
+      "0"
+     ]
+    ],
+    "raw": [
+     "74 Button Trang: https://nhavan.vn/bai-viet/ban-ve-trung-co",
+     "81 Button Tổng số lượt nhấp 0 30/11/26 - 27/12/26 0 2/11/26 - 29/11/26",
+     "87 Button Tổng số lượt hiển thị 1 30/11/26 - 27/12/26 0 2/11/26 - 29/11/26",
+     "93 Button CTR trung bình 0% 30/11/26 - 27/12/26 0% 2/11/26 - 29/11/26",
+     "99 Button Vị trí trung bình 1 30/11/26 - 27/12/26 0 2/11/26 - 29/11/26",
+     "123 DataItem Truy vấn phổ biến nhất",
+     "124 DataItem Lượt nhấp 30/11/26 - 27/12/26",
+     "125 DataItem Lượt nhấp 2/11/26 - 29/11/26",
+     "126 DataItem Lượt nhấp Chênh lệch",
+     "127 DataItem Lượt hiển thị 30/11/26 - 27/12/26",
+     "128 DataItem Lượt hiển thị 2/11/26 - 29/11/26",
+     "129 DataItem Lượt hiển thị Chênh lệch",
+     "130 DataItem CTR 30/11/26 - 27/12/26",
+     "131 DataItem CTR 2/11/26 - 29/11/26",
+     "132 DataItem CTR Chênh lệch",
+     "133 DataItem Vị trí 30/11/26 - 27/12/26",
+     "134 DataItem Vị trí 2/11/26 - 29/11/26",
+     "135 DataItem Vị trí Chênh lệch",
+     "136 Text Không có dữ liệu"
+    ],
+    "no_rows": true
+   },
+   "contains": {
+    "metrics": [
+     [
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "0"
+     ],
+     [
+      "0%",
+      "0%"
+     ],
+     [
+      "1",
+      "0"
+     ]
+    ],
+    "raw": [
+     "74 Button Trang: +ban-ve-trung-co",
+     "81 Button Tổng số lượt nhấp 0 30/11/26 - 27/12/26 0 2/11/26 - 29/11/26",
+     "87 Button Tổng số lượt hiển thị 1 30/11/26 - 27/12/26 0 2/11/26 - 29/11/26",
+     "93 Button CTR trung bình 0% 30/11/26 - 27/12/26 0% 2/11/26 - 29/11/26",
+     "99 Button Vị trí trung bình 1 30/11/26 - 27/12/26 0 2/11/26 - 29/11/26",
+     "125 DataItem Truy vấn phổ biến nhất",
+     "126 DataItem Lượt nhấp 30/11/26 - 27/12/26",
+     "127 DataItem Lượt nhấp 2/11/26 - 29/11/26",
+     "128 DataItem Lượt nhấp Chênh lệch",
+     "129 DataItem Lượt hiển thị 30/11/26 - 27/12/26",
+     "130 DataItem Lượt hiển thị 2/11/26 - 29/11/26",
+     "131 DataItem Lượt hiển thị Chênh lệch",
+     "132 DataItem CTR 30/11/26 - 27/12/26",
+     "133 DataItem CTR 2/11/26 - 29/11/26",
+     "134 DataItem CTR Chênh lệch",
+     "135 DataItem Vị trí 30/11/26 - 27/12/26",
+     "136 DataItem Vị trí 2/11/26 - 29/11/26",
+     "137 DataItem Vị trí Chênh lệch",
+     "138 Text Không có dữ liệu"
+    ],
+    "no_rows": true
+   },
+   "decision": "Tra lịch sử bản vẽ kiến trúc, đi sâu một trường hợp thay vì bao quát mọi công trình trung cổ. Websearch tiếng Việt Hugh Saint Victor bản vẽ kiến trúc con tàu Noah Kinsella tu sĩ Paris: thấy chính trang, chưa thấy bài tiếng Việt độc lập tương ứng. Aeon giải thích phép biểu diễn, Kane khảo lịch sử con tàu, Cambridge khảo hình tượng. Điểm riêng là cách đọc một cổng qua nhiều hình. Chưa xác nhận SERP Google. Đo lại cùng URL và truy vấn sau thu thập.",
+   "old": {
+    "pubDatetime": "2025-04-10T10:10:00Z",
+    "title": "Tu sĩ thế kỷ XII và phát minh bản vẽ kiến trúc",
+    "description": "Vào thế kỷ XII tại Paris, một tu sĩ người Scotland đã viết một bài bình luận kinh thánh và vô tình phát minh ra bản vẽ kiến trúc như chúng ta biết ngày nay. Một buổi sáng nào đó vào đầu thế kỷ XII, nhà thần học và giáo viên Hugh của Saint.",
+    "image": "https://nhavan.org/anh/van/ban-ve-trung-co-01.jpg",
+    "tags": [
+     "xa hoi hoc",
+     "lich su",
+     "thoi trung co",
+     "ban ve kien truc",
+     "karl kinsella",
+     "ngon ngu cua chua",
+     "gods own language",
+     "lich su trung dai",
+     "ban ve trung co",
+     "nguyen dan nguyen"
+    ],
+    "author": "nguyen dan nguyen"
+   },
+   "new": {
+    "pubDatetime": "2025-04-10T10:10:00Z",
+    "title": "Bản vẽ kiến trúc trong tu viện thế kỷ XII",
+    "description": "Từ con tàu của Noah đến ngôi đền trong thị kiến của Ezechiel, hai thầy trò ở Paris đã dùng mặt bằng và mặt cắt để đọc những dòng Kinh Thánh như thế nào?",
+    "image": "https://nhavan.org/anh/van/ban-ve-trung-co-01.jpg",
+    "tags": [
+     "xa hoi hoc",
+     "lich su",
+     "thoi trung co",
+     "ban ve kien truc",
+     "karl kinsella",
+     "ngon ngu cua chua",
+     "gods own language",
+     "lich su trung dai",
+     "ban ve trung co",
+     "nguyen dan nguyen",
+     "kien truc"
+    ],
+    "author": "nguyen dan nguyen"
+   },
+   "baseline": {
+    "session_id": "20270102-153921",
+    "sha256": "6f5434c23b9fbbc16da668eaceeeedcc416f6dcb12bfe1dfa18982a71efd2bd4",
+    "before": 8357,
+    "after": 7099,
+    "exception": null
+   }
+  }
+ },
+ "strategy": {
+  "baseline": "20270102-133213",
+  "rules": "1.3.29",
+  "mobile": {
+   "date": "2027-01-02",
+   "source": "https://nhavan.vn/bai-viet/chuyen-bay-dot-pha",
+   "method": "iframe cùng miền 390 × 844, trước sửa. Không phải CWV hay máy thật. 6 khung đầu đồng thời, 12 khung sau tuần tự. Không so thời gian giữa 2 chế độ.",
+   "fields": [
+    "slug",
+    "H1",
+    "innerWidth",
+    "scrollWidth",
+    "responseStart_ms",
+    "domContentLoadedEventEnd_ms"
+   ],
+   "samples": [
+    [
+     "am-sat-doi-thuc",
+     1,
+     390,
+     390,
+     193,
+     7067
+    ],
+    [
+     "banh-quy-may-man",
+     1,
+     390,
+     390,
+     486,
+     8044
+    ],
+    [
+     "chuyen-bay-dot-pha",
+     1,
+     390,
+     390,
+     220,
+     4015
+    ],
+    [
+     "khao-khat-thuy-ngan",
+     1,
+     390,
+     390,
+     325,
+     7518
+    ],
+    [
+     "ao-tuong-den-dich",
+     1,
+     390,
+     390,
+     248,
+     7206
+    ],
+    [
+     "ban-thanh-cong-ao",
+     1,
+     390,
+     390,
+     517,
+     8095
+    ],
+    [
+     "van-hoa-bo-lai",
+     1,
+     390,
+     390,
+     100,
+     1416
+    ],
+    [
+     "nhiep-anh-hoi-cho",
+     1,
+     390,
+     390,
+     163,
+     1080
+    ],
+    [
+     "kieu-nguoi-lao-dong",
+     1,
+     390,
+     390,
+     183,
+     1375
+    ],
+    [
+     "y-nghia-cong-viec",
+     1,
+     390,
+     390,
+     141,
+     1201
+    ],
+    [
+     "ac-quy-su-that",
+     1,
+     390,
+     390,
+     112,
+     1019
+    ],
+    [
+     "y-chi-whiskey",
+     1,
+     390,
+     390,
+     122,
+     1478
+    ],
+    [
+     "am-nhac-hung-phan",
+     1,
+     390,
+     390,
+     103,
+     1080
+    ],
+    [
+     "yeu-nguoi-quan-tam",
+     1,
+     390,
+     390,
+     94,
+     992
+    ],
+    [
+     "do-luong-phap-luat",
+     1,
+     390,
+     390,
+     146,
+     1282
+    ],
+    [
+     "xa-lo-lien-my",
+     1,
+     390,
+     390,
+     112,
+     1075
+    ],
+    [
+     "ao-giac-sieu-nhien",
+     1,
+     390,
+     390,
+     138,
+     1147
+    ],
+    [
+     "xung-dot-teller-sagan",
+     1,
+     390,
+     390,
+     98,
+     1436
+    ]
+   ]
+  },
+  "search": {
+   "coccoc": "G33.01–04 loại cả 4 bản thô do chọn nhầm khối chung chứa nhiều kết quả, tên miền có thể không thuộc tiêu đề. Dừng ở G33.05 khi chuyển Google /sorry/index. Không suy xếp hạng. queries-next.json chỉ là danh sách dự kiến, cần rà lại. Không tiếp tục trang xác minh.",
+   "G33.04": {
+    "websearch": "bánh quy may mắn Nhật Bản nguồn gốc Kyoto giam giữ người Mỹ gốc Nhật 1942 fortune cookies Smithsonian Yasuko Nakamachi",
+    "selected": [
+     [
+      "https://tuoitre.vn/nld/mon-ngon/tiem-banh-tien-tri-o-nhat-ban-20191021145402992.htm",
+      "Tiệm bánh tiên tri ở Nhật Bản. Bài báo về thợ thủ công và cách đặt lá thăm. Giữ thêm mạch gián đoạn nghề ở Mỹ."
+     ],
+     [
+      "https://vi.wikipedia.org/wiki/B%C3%A1nh_may_m%E1%BA%AFn",
+      "Tra cứu xuất xứ, có nhiều lời kể. Chỉ so ý định."
+     ],
+     [
+      "https://discovernikkei.org/en/journal/2007/11/01/fortune-cookie/",
+      "Gary Ono kể chuyện gia đình, quan hệ giữa Okamura và vườn trà. Có thể góp phần đổi công thức là suy đoán của người cháu."
+     ]
+    ],
+    "note": "Hai trang si.edu trả 403 khi truy cập trực tiếp, không dùng như toàn văn. Xem origins.json và cookie-source.json. Phân biệt tìm hiểu nguồn gốc với mua bánh và công thức."
+   }
+  },
+  "strategy": {
+   "scope": "286 bài, đối chiếu với mốc 1223. Ưu tiên toàn vẹn thân bài, chứng cứ, đời tư và câu hỏi người đọc.",
+   "routes": [
+    "G33.42 → 35 → 25: người viết lịch sử, định kiến và hồi ức gia đình",
+    "G33.04 → 29 → 39: lịch sử món ăn và thương mại",
+    "G34.30 → 37 → 68: hồi phục, nhịp làm việc và ranh giới",
+    "G35.16 → 33 → 02: hiểu biết, tri giác và dự đoán",
+    "G36.39 → 40 → 46: tình bạn, tình yêu và sự quan tâm",
+    "G37.06 → 09 → G38.17: di cư, hạ tầng và lịch sử cá nhân",
+    "G38.10 → 11 → 26: kinh nghiệm, địa chất và bằng chứng địa từ"
+   ],
+   "note": "Tuyến đề xuất, chưa xác nhận liên kết. So riêng G34.40 với G35.22 và G35.23 với G36.38, không kết luận cạnh tranh thiếu cặp truy vấn–URL.",
+   "phases": [
+    "Tuần 1–4 kiểm khối ghép, nguồn, mốc, thư mục và tác giả",
+    "Tuần 5–12 sau QA đối chiếu liên kết còn thiếu và điều hướng đọc",
+    "Tuần 13–24 so các cụm có dữ liệu đủ, xét mùa vụ, thương hiệu và cập nhật",
+    "Tháng 7–12 rà độ bền nguồn và nội dung phụ thuộc thời gian"
+   ],
+   "metric": "Chỉ sau xuất bản và thu thập lại, so nhấp, hiển thị, CTR và vị trí theo URL Web chính xác hai kỳ trọn 28 ngày. Tách site:, thương hiệu và hàng ẩn. Không tự lên lịch."
+  }
+ },
+ "cross": "# Đối chiếu thân bài từ G33 đến G38\n\nMốc `20270102-133213`, quy chuẩn `v1.3.29`. Đây là ghi chú biên tập cho bước đối chiếu sau khi QA khóa nhận định và SHA. Dữ liệu `pair-next.json` là các cặp dòng dài sau khi bỏ URL và chuẩn hóa chữ. Chỉ dùng để tìm vị trí. Không suy ra ý định tìm kiếm hoặc kết luận trùng bài từ số dòng.\n\n## G33.16 và G38.21\n\n`chuyen-bay-dot-pha.md` dòng 18–22 nói về Wright. Sau dòng 24 chuyển sang 3 chủ đề di truyền, can thiệp thần kinh và tự động hóa, kết thúc bằng phẩm giá con người. Cùng trình tự, 136 cặp dòng trùng với `thach-thuc-di-truyen.md`, từ 26/24 đến 332/328. NPS phân biệt chuyến đầu 12 giây, 120 feet với chuyến thứ 4 dài 59 giây, 852 feet. Số 57 giây trong điện tín thuộc lịch sử truyền tin. Smithsonian và Virginian-Pilot xác nhận có tin ngay 18/12/1903 nhưng sai chi tiết. Đối chiếu `origins.json` mục 10, `wright-source.json` mục 5, 6, `wright-press.json` mục 0, 4, 5. Truy vấn websearch `anh em Wright báo chí chuyến bay đầu tiên bị phớt lờ Virginian Pilot 18 December 1903 newspapers reporting Wright brothers`. Kết quả tiếng Anh, không suy thứ hạng Google. Hồ sơ Library of Congress `https://www.loc.gov/item/mcc.061` trả về qua websearch ghi sự nhầm lẫn khi truyền điện tín. Phân biệt với các URL khác trả 403. G38.21 cần tự đối chiếu lời hứa 4 câu hỏi với bản đúng trong lịch sử.\n\n## G34.28 và G34.40\n\n`giao-tiep-khoa-truong.md` dòng 24 và 134 mở cùng một chuỗi lập luận. 45 cặp dòng từ 26/136 đến 132/238. Đối chiếu từng chỗ khác nhau và ảnh, kiểm phần còn thiếu trong Git trước khi gộp. `ne-bay-nguy-bien.md` từ dòng 143 đổi sang học cách chia sẻ, lắng nghe và thấu cảm. 42 cặp dòng với `co-don-hien-dai.md` G21, từ 145/204 tới 269/318. Đối chiếu phần ngụy biện đúng ở Git, chưa mặc định đủ 10 ý.\n\n## G35.15 và G21\n\n`giao-duc-khai-phong.md` là trích đoạn của Gayle Greene. `trac-an-vua-du.md` đã qua phiên `20270101-192737`, nhưng thân hiện tại cùng tuyến về thị trường, giáo dục khai phóng và công nghệ. Có 42 cặp dòng giữa 2 bài, từ 34/28 đến 132/126. Xem `history-g21.json` và `git-g21`. Ở `276e833c2eb8`, tiêu đề hỏi về giới hạn đồng cảm, có lời kể ngôi thứ nhất, Hoffman và ẩn dụ con lắc. Ở `575fac983693`, nhan đề và phần đầu vẫn là đồng cảm nhưng dòng 26 đã đổi hẳn sang giáo dục khai phóng. Tệp lịch sử có ngày, ảnh và dấu phân cách khác hiện tại. Không dùng toàn tệp để thay thế.\n\nChuyển chủ biên và QA G21 xem xét phục hồi `trac-an-vua-du.md` theo phiên riêng, kiểm lời kể, tư liệu và cả metadata đã đổi. Không chỉnh G21 trong phạm vi G33–G38. Không xóa hoặc chuyển hướng G35.15 vì phần ghép ở G21. Bổ sung đối chiếu liên kết đến hai bài khi xử lý nguồn gốc.\n",
+ "states": {
+  "qa-required": 943,
+  "chưa mở": 280
+ },
+ "evidence": {
+  ".marketing-local\\g33\\03-check.json": "a20073fbea79a0525aba4300b2bc1a14cf59ddbb25a2bb76e38b7dfc6a6706bc",
+  ".marketing-local\\g33\\03-draft.json": "a80ed25690aa9714026390bc8f3b9711d58f3a68b2e77f8f825130de4dc920a0",
+  ".marketing-local\\g33\\03-preserve.json": "09f7b66067d8d23e0073c655900862df9e769b2e74b26046c8561e087b6fb8e5",
+  ".marketing-local\\g33\\03-source.json": "e56470252fb65e6630f8c5aaf2e9ae2ac6b729c110c3eee57c6d76bd88844947",
+  ".marketing-local\\g33\\04-draft.json": "457e3f91d1ecec84fb0331af1f1375a7dcd9a5013536ebebcc8f736c3b107e6a",
+  ".marketing-local\\g33\\04-preserve.json": "01e9af9abf143546e5988d8176321fd11b59c898cf2c14b97670404353a6464e",
+  ".marketing-local\\g33\\16-draft.json": "facee54fb0a3e7b0b0a1add40fd965651c6ed8db92717b0bca18138f32e59fd9",
+  ".marketing-local\\g33\\16-preserve.json": "c3df422996401f7a6044531e063a4c2d32f4551cbe0e5e25a83aab7502448ab0",
+  ".marketing-local\\g33\\36-draft.json": "e4b4f9c141a5ff731d57290d612ddf140cf30483212082ae2fd7f92fb58acbac",
+  ".marketing-local\\g33\\36-preserve.json": "861fd58ddda9617889e8868bcfafb430f83694733f35734ddf45ab06c0223d58",
+  ".marketing-local\\g33\\baseline-133213.json": "b44f118cd97c0ef4ce913f29121880a7dcc2127cd6deb9217d0b369404254ac4",
+  ".marketing-local\\g33\\contains-ledger.json": "82c580446c5c21ca34efaa5b7098404d8e244e3ceaae6edbca216ac1ebc89d2c",
+  ".marketing-local\\g33\\cookie-source.json": "2d05f9586b3689ebd608126f42069ae7dce5d1c23e5ef15e526b5e6c0f33b01d",
+  ".marketing-local\\g33\\cross-next.json": "b751c07db6530c6e60984a4ef77a7e1661c3d713c1737a72ff751cd9330c4cb6",
+  ".marketing-local\\g33\\exact-ledger.json": "6eabbf5ce0aba91cf27c6b8587f50674a4242fdbd8eb8f9e82ae179000b6eebe",
+  ".marketing-local\\g33\\history-g21.json": "09b43f89cc7a27aade994f99ef2b37a5d3bda7038224ae5d210d158efdac3656",
+  ".marketing-local\\g33\\history-next.json": "98a26da7a8100165b3c6c56b612674504abdd1f4b96b7063c217f42ddbfaca84",
+  ".marketing-local\\g33\\inbound-chuyen-bay-dot-pha.json": "60abf3b0ca8bc935735db11e56eb9779308038486c22ebff9cdc9413ada66b1e",
+  ".marketing-local\\g33\\inbound-giao-duc-khai-phong.json": "0c29d543348b9d748a6a552cfed8f707250aa56057d98a7d426c93a9cf75e286",
+  ".marketing-local\\g33\\inbound-giao-tiep-khoa-truong.json": "241d3cbc97d23ed0bf1167e108e4bb8503def554ca1dcfbcb4f6b1678d617fde",
+  ".marketing-local\\g33\\inbound-ne-bay-nguy-bien.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  ".marketing-local\\g33\\inbound-trac-an-vua-du.json": "796dbfff286605cdce297a89bf2b61889372dfcca52b20958194c8acbe6579ce",
+  ".marketing-local\\g33\\live.json": "84085b03630abfc0449407d17957d3a5ea53c56fdc3af0ae35c1629159541b38",
+  ".marketing-local\\g33\\logic-source.json": "f635a137a35891ec97f57a92f27f1ddaa87d1fc5940fd63d3a1e86589df07c16",
+  ".marketing-local\\g33\\maya-source.json": "7dc755193cba7323a937971e337c827824fe11dfeec0cf338994b9ef4eb30d7d",
+  ".marketing-local\\g33\\origins.json": "a86d65d4066d3e8b4ec12641e779fefe0b289f4e081f6c60883ee363b726ddad",
+  ".marketing-local\\g33\\pair-next.json": "4bd21c3282185e79f2e141be4a4d9bf93190b2684bb6cfaae9178e83337a0e5d",
+  ".marketing-local\\g33\\planner-ledger.json": "5f293102a825f5110a6c869b6848288f41be64d85aba20248199d93867f6078a",
+  ".marketing-local\\g33\\queries-next.json": "0bdc207aa4ddf0c4f025c8f208cf4bddafe4b9bdcd4e7935691a0fb3139dc8a2",
+  ".marketing-local\\g33\\research-next.json": "1b0eb4c7e2c73c8174f0fd3d8c000b6aa029230e193ee1b8f10b906167820fef",
+  ".marketing-local\\g33\\scan.json": "ef154704f64ae79046efbc078c5d2d5f23612689dfd72d1a0d72995e76fcd47b",
+  ".marketing-local\\g33\\tech.json": "5a025c7fc4b3592075e772979d5aed2b50678458b55f6bbb44cf9ddbd031701e",
+  ".marketing-local\\g33\\wright-pair.json": "591df7c1600cdb3bfd7671eccb5fdffd82e27c9b1550056f794a3102dc5775d4",
+  ".marketing-local\\g33\\wright-press.json": "00addf51ac5bcafae816335f34a01b6678826d4450cde8bd502394f25947e494",
+  ".marketing-local\\g33\\wright-source.json": "7848cc9a138bf1dd817123c62171b5d3628fe0bf7aa5a3cbea7e513e0419829a",
+  ".marketing-local\\g33\\writing-source.json": "3e7ae3b6712b9c0692e1171a7a29665cbd656104c622bd9afe325310ef8e0e0b"
+ },
+ "follow": "# G33 – Lô lo02 phiên `20270102-153921`\n\nMốc trước `20270102-152726`. Chỉ các bài có tên dưới đây sang QA. Chưa chốt toàn nhóm.\n\nTrong phiên sạch dùng `session queue`, đọc bản hiện hành và nguồn độc lập. Khóa nhận định và SHA bằng `session first` trước khi đọc ghi chú, lịch sử và `session review`. Đối chiếu lệch SHA thủ công trước khi `session decide`, dùng đúng `scope_id` và đủ từng ID trong `points`.\n\nTổng kiểm toàn văn, nguồn và thời điểm, dẫn và kết, trích dẫn và chú thích lần đầu, tên dịch, số lượng, tính liên tục của ảnh và độ phù hợp từng neo. Đọc bản đồ phần ghép trong `.marketing-local/g33/cross-qa-next.md` cùng phiếu ngoại lệ sau vòng khóa. Trường hợp G21 chuyển xem xét riêng. Không kết luận đạt chỉ từ validator.\n\nPlanner Việt Nam, Vietnamese, Google, 12 tháng trước. GSC Web 30/11–27/12/2026 so 02/11–29/11/2026. Không có hàng truy vấn theo URL. Chưa có SERP Google tiếng Việt do xác minh. Loại mẫu Cốc Cốc sai miền, bổ sung đối chiếu tiếng Việt trước quyết định xuất bản. Sau thu thập lại so 2 kỳ trọn 28 ngày cùng cặp URL và truy vấn, tách thương hiệu, site: và mùa vụ. Chưa có phép đo sau sửa.\n\nG33.03 `ban-ve-trung-co.md` – 8357 → 7099 chữ. Kiểm lại bản dịch nhan đề, niên đại các thủ bản và chú giải, hình Apocalypse và Kircher, các neo còn lại. Kane xuất bản sau ngày bài, chỉ dùng để kiểm giai thoại hồi tố."
+}

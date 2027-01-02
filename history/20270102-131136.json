@@ -1,0 +1,121 @@
+{
+  "session_id": "20270102-131136",
+  "started": "2027-01-02T13:11:36.037359+07:00",
+  "version": "1.3.29",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "nang-luong-tu-do.md": {
+      "before": "c441b4fc18fdedb2c8ac49ae2be980629aed3fef3477dee063ef78b156b12ce4",
+      "state": "qa-required",
+      "summary": "G31.16 – Đối chiếu tài liệu",
+      "body_review": {
+        "before": 12289,
+        "after": 12338,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270102-081439",
+        "sha256": "9c68299884419e7aed2408bdbcedd7586003ac97698c40a915c0c79e11c06345",
+        "before": 11983,
+        "after": 12338,
+        "exception": null
+      },
+      "reason": "Bổ sung dữ kiện thư mục đã đối chiếu. Giữ phân biệt bản thảo ReAct năm 2022 và ICLR 2023. Xác nhận phản biện Veit, họ tên de Vries, phụ đề, nguồn và định danh các bản thảo, thông báo RIKEN.",
+      "checks": "Tự kiểm delta từng dòng, render, cấu trúc, SHA và mốc gốc. QA đối chiếu ấn bản, tác giả tập thể, nguồn và thời điểm cập nhật.",
+      "sources": [
+        "https://doi.org/10.48550/arXiv.2603.20927",
+        "https://doi.org/10.48550/arXiv.2608.19202",
+        "https://doi.org/10.48550/arXiv.2412.10425",
+        "https://doi.org/10.48550/arXiv.2204.13576",
+        "https://doi.org/10.1017/S0140525X22000115",
+        "https://www.riken.jp/en/news_pubs/research_news/pr/2023/20230807_1/index.html",
+        "https://iclr.cc/virtual/2023/poster/11003",
+        "https://arxiv.org/abs/2210.03629"
+      ],
+      "after": "eb73094bc1c72a6fe9f60b2e8d9cc3e00421b288cbeba14fcc3aff47f57a746f",
+      "delta": [
+        [
+          269,
+          1,
+          [
+            "de Vries, B. (2026). _Active inference for physical AI agents: An engineering perspective_ [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2603.20927.\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "Dutta, S., Ramachandran, S. N., & Sra, S. (2026). _Active inference as context acquisition for AI agents_ [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2608.19202.\r\n"
+          ]
+        ],
+        [
+          287,
+          1,
+          [
+            "Prakki, R. (2024). _Active inference for self–organizing multi–LLM systems: A Bayesian thermodynamic approach to adaptation_ [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2412.10425.\r\n"
+          ]
+        ],
+        [
+          289,
+          1,
+          [
+            "Ramstead, M. J. D., & Sakthivadivel, D. A. R. (2022). _Some minimal notes on notation and minima: A comment on how particular is the physics of the free energy principle? By Aguilera, Millidge, Tschantz, and Buckley_ [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2204.13576.\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "RIKEN. (2023, August 8). _Mathematical theory predicts self–organized learning in real neurons_ [Press release].\r\n"
+          ]
+        ],
+        [
+          297,
+          1,
+          [
+            "Veit, W., & Browning, H. (2022). Life, mind, agency: Why Markov blankets fail the test of evolution. _Behavioral and Brain Sciences, 45,_ Article e214. https://doi.org/10.1017/S0140525X22000115.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T13:11:37.004120+07:00"
+    },
+    "tri-giac-nhan-tao.md": {
+      "before": "baf7082d0de859428e2c6aecb80b9922e72b8fe128dd2bca3724be67f962bc40",
+      "state": "qa-required",
+      "summary": "G31.22 – Đối chiếu tài liệu",
+      "body_review": {
+        "before": 11045,
+        "after": 11049,
+        "exception": null
+      },
+      "baseline_review": {
+        "session_id": "20270102-081439",
+        "sha256": "d88846fb8af5edc959681c1ac38249378ba4f5d9e394f4d5ed5f58b90a688e43",
+        "before": 10672,
+        "after": 11049,
+        "exception": null
+      },
+      "reason": "Đối chiếu bài nghiên cứu Jack Lindsey ngày 29/10/2025 với bài giới thiệu của Anthropic. Giữ phạm vi thử nghiệm, bổ sung đúng tên ấn phẩm và ngày công bố, giữ URL tại hồ sơ.",
+      "checks": "Tự kiểm delta từng dòng, render, cấu trúc, SHA và mốc gốc. QA đối chiếu ấn bản, tác giả tập thể, nguồn và thời điểm cập nhật.",
+      "sources": [
+        "https://transformer-circuits.pub/2025/introspection/index.html",
+        "https://www.anthropic.com/research/introspection"
+      ],
+      "after": "41ba20b29def4b02b377ff2534d9d16c470b5122c1734679bb2ff05cb789d258",
+      "delta": [
+        [
+          215,
+          1,
+          [
+            "Lindsey, J. (2025, October 29). _Emergent introspective awareness in large language models._ Transformer Circuits Thread.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T13:11:37.004120+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G31.16 và G31.22 – bổ sung thư mục đã kiểm nguồn, v1.3.29. Chuyển QA.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-02T13:11:37.004120+07:00"
+}

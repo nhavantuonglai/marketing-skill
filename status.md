@@ -1,8 +1,8 @@
 # Tiếp nhận marketing-skill
 
-Mốc `5c4711340618` · 2027-01-01T15:59:11+00:00 · 317 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
+Mốc `3280d25265db` · 2027-01-02T09:07:46+00:00 · 362 sự kiện. Bản xem tự sinh từ [nhật ký](events.jsonl).
 
-Lần ghi cuối: G26 5/5, G27 69/69 và 3 bài G25 theo quy tắc số. Phiên 20270101 – 225754 v1.3.29, 77 delta và diff khớp. Ba ngoại lệ giảm có căn cứ. Mốc 691 chờ QA, 532 chưa mở. → Dừng hết G27. QA độc lập khi được giao; sau khóa vòng đầu xem qa-20270101-225754.md.
+Lần ghi cuối: G33 lô lo05, 1 bài. Đã kiểm bản sao, SHA và phục hồi delta. Chuyển QA theo từng bài. → QA độc lập, thẩm định nguồn và bổ sung SERP Google tiếng Việt khi truy cập được.
 
 Đã phân loại sơ bộ 1,223 bài; 5 bài có sự kiện quản trị riêng. 1,264 dòng từ khóa theo nguồn.
 
@@ -11,6 +11,56 @@ Lần ghi cuối: G26 5/5, G27 69/69 và 3 bài G25 theo quy tắc số. Phiên 
 Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp cũ chỉ để đối chiếu, không thay thế trạng thái bản hiện hành.
 
 ## Đang làm, chờ duyệt và bị chặn
+
+– `g33-lo05-20270102-160726` · Chờ duyệt · G33 lô lo05, 1 bài. Đã kiểm bản sao, SHA và phục hồi delta. Chuyển QA theo từng bài. → QA độc lập, thẩm định nguồn và bổ sung SERP Google tiếng Việt khi truy cập được.
+
+– `van-20270102-160726` · Chờ duyệt · G33 · lo05 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập. → QA độc lập các tệp đã sửa
+
+– `g33-lo04-20270102-155652` · Chờ duyệt · G33 lô lo04, 1 bài. Đã kiểm bản sao, SHA và phục hồi delta. Chuyển QA theo từng bài. → QA độc lập, thẩm định nguồn và bổ sung SERP Google tiếng Việt khi truy cập được.
+
+– `van-20270102-155652` · Chờ duyệt · G33 · lo04 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập. → QA độc lập các tệp đã sửa
+
+– `g33-lo03-20270102-154602` · Chờ duyệt · G33 lô lo03, 1 bài. Đã kiểm bản sao, SHA và phục hồi delta. Chuyển QA theo từng bài. → QA độc lập, thẩm định nguồn và bổ sung SERP Google tiếng Việt khi truy cập được.
+
+– `van-20270102-154602` · Chờ duyệt · G33 · lo03 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập. → QA độc lập các tệp đã sửa
+
+– `g33-lo02-20270102-153921` · Chờ duyệt · G33 lô lo02, 1 bài. Đã kiểm bản sao, SHA và phục hồi delta. Chuyển QA theo từng bài. → QA độc lập, thẩm định nguồn và bổ sung SERP Google tiếng Việt khi truy cập được.
+
+– `van-20270102-153921` · Chờ duyệt · G33 · lo02 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập. → QA độc lập các tệp đã sửa
+
+– `g34-lo01-20270102-152726` · Chờ duyệt · G34 lô lo01, 2 bài. Đã kiểm bản sao, SHA và phục hồi delta. Chuyển QA theo từng bài. → QA độc lập, thẩm định nguồn và bổ sung SERP Google tiếng Việt khi truy cập được.
+
+– `van-20270102-152726` · Chờ duyệt · G34 · lo01 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập. → QA độc lập các tệp đã sửa
+
+– `g33-lo01-20270102-151235` · Chờ duyệt · G33 lô lo01, 3 bài. Đã kiểm bản sao, SHA và phục hồi delta. Chuyển QA theo từng bài. → QA độc lập, thẩm định nguồn và bổ sung SERP Google tiếng Việt khi truy cập được.
+
+– `van-20270102-151235` · Chờ duyệt · G33 · lo01 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập. → QA độc lập các tệp đã sửa
+
+– `g32-20270102-133213` · Chờ duyệt · G32 62 bài, 124 bộ lọc GSC, 62 bổ sung thẻ. Phục hồi G32.13 theo Git. Phụ lục Cốc Cốc G31 và G32. Đã kiểm SHA và khôi phục delta. → QA độc lập, thẩm định nguồn và bổ sung SERP Google tiếng Việt khi truy cập được.
+
+– `van-20270102-133213` · Chờ duyệt · G32.01 – 62 theo v1.3.29, phục hồi G32.13 có căn cứ. Bàn giao QA độc lập. Dừng cuối G32. → QA độc lập các tệp đã sửa
+
+– `g31-bo-sung-20270102-131136` · Chờ duyệt · G31 – đối chiếu 7 mục thư mục ở 2 bài và 5 cụm Planner mở rộng. Đã kiểm SHA, mốc gốc và khôi phục delta. → QA độc lập, thẩm định nguồn và bổ sung SERP Google tiếng Việt khi truy cập được.
+
+– `van-20270102-131136` · Chờ duyệt · G31.16 và G31.22 – bổ sung thư mục đã kiểm nguồn, v1.3.29. Chuyển QA. → QA độc lập các tệp đã sửa
+
+– `g31-20270102-081439` · Chờ duyệt · G31 28 bài, 26 bổ sung thẻ, 56 bộ lọc GSC. Phụ lục G30. Đã kiểm SHA và khôi phục delta. → QA tổng kiểm độc lập, xác minh nguồn và bổ sung SERP Google. Dừng cuối G31.
+
+– `van-20270102-081439` · Chờ duyệt · G31.01 – 28 theo v1.3.29. Tự kiểm phần sửa và bàn giao tổng kiểm cho QA. Dừng hết G31. → QA độc lập các tệp đã sửa
+
+– `seo-g25-g30-phieu-072737` · Chờ duyệt · Chuẩn hóa 4 phiếu Markdown, giữ mã phiên nguyên dạng. Nối 3 phiếu QA tới bằng chứng 622 bộ lọc Search Console. → QA độc lập sau khóa vòng đầu. Bổ sung phần SERP thiếu khi có thể xác minh.
+
+– `seo-g25-g30-20270102-072737` · Chờ duyệt · G25–G30 · 311 phiếu, 246 bài sửa, 117 thêm thẻ, 210 đổi heading. GSC 622 bộ lọc, Planner, 30 SERP. Mốc 20270102 – 072737 → Bổ sung 281 SERP còn thiếu khi xác minh Google; tổng kiểm độc lập thuộc QA. Dừng hết G30.
+
+– `van-20270102-072737` · Chờ duyệt · Biên tập G30.01 – 41, đối chiếu SEO và hồ sơ nguồn v1.3.29. Tổng kiểm chuyển QA. Dừng cuối G30. → QA độc lập các tệp đã sửa
+
+– `van-20270102-070814` · Chờ duyệt · Hồi tố số ở đề mục G25 và G28 – v1.3.29 → QA độc lập các tệp đã sửa
+
+– `van-20270102-064915` · Chờ duyệt · Bổ sung thẻ và H2 G25–G29 theo v1.3.29, giữ dấu vết từng bài. Tổng kiểm thuộc QA. → QA độc lập các tệp đã sửa
+
+– `van-20270102-015359` · Chờ duyệt · Biên tập G29.01 đến G29.20 theo v1.3.29. Dừng tại G29, giao tổng kiểm QA độc lập. → QA độc lập các tệp đã sửa
+
+– `van-20270102-000700` · Chờ duyệt · Biên tập G28.01 đến G28.95 theo v1.3.29. Dừng tại G28, giao tổng kiểm QA độc lập. → QA độc lập các tệp đã sửa
 
 – `van-20270101-225754` · Chờ duyệt · G26 và G27 theo v1.3.29, 3 tiêu đề G25 theo quy tắc số. Dừng hết G27, giao QA độc lập. → QA độc lập các tệp đã sửa
 
@@ -244,6 +294,18 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 
 ## Đã xong gần nhất
 
+– `g30-20270102-072737` · Đã xong · g30-20270102-072737 – đối chiếu SHA và delta 41 bài. {'articles': 41, 'changed': 41, 'tags': 18, 'headings': 40, 'states': Counter({'qa-required': 847, 'chưa mở': 376})} → QA tổng kiểm độc lập; các phần SEO còn mở ghi trong qa-20270102-072737.md.
+
+– `so-dem-g25-g28-20270102-070814` · Đã xong · so-dem-g25-g28-20270102-070814 – đối chiếu SHA và delta 25 bài. {'articles': 25, 'changed': 25, 'tags': 0, 'headings': 1, 'states': Counter({'qa-required': 806, 'chưa mở': 417})} → QA tổng kiểm độc lập; các phần SEO còn mở ghi trong qa-20270102-070814.md.
+
+– `seo-g25-g29-20270102-064915` · Đã xong · seo-g25-g29-20270102-064915 – đối chiếu SHA và delta 196 bài. {'articles': 270, 'changed': 196, 'tags': 99, 'headings': 157, 'states': Counter({'qa-required': 806, 'chưa mở': 417})} → QA tổng kiểm độc lập; các phần SEO còn mở ghi trong qa-20270102-064915.md.
+
+– `g29-qa-format-20270102-015359` · Đã xong · Sau d7e6d8b23353 chuẩn hóa dấu nối tuyến đọc ở dòng 9 và số thứ tự năm trị vì ở dòng 27 của phiếu QA G29. → Dừng G29, bàn giao tổng kiểm độc lập sau khi khóa vòng một.
+
+– `g29-20270102-015359` · Đã xong · G29 20/20. Phiên 20270102 – 015359 v1.3.29. Đối chiếu 20 delta và diff, không có ngoại lệ giảm. Mốc 806 chờ QA, 417 chưa mở. → Dừng hết G29. QA độc lập khi được giao; sau khóa vòng đầu xem qa-20270102-015359.md.
+
+– `g28-20270102-000700` · Đã xong · G28 95/95. Phiên 20270102 – 000700 v1.3.29. Đối chiếu 95 delta và diff. G28.81 có ngoại lệ riêng. G28.42 chờ đối chiếu mẫu và phiếu ở QA. Mốc 786 chờ QA, 437 chưa mở. → Dừng hết G28. QA độc lập khi được giao; sau khóa vòng đầu xem qa-20270102-000700.md.
+
 – `g26-g27-20270101-225754` · Đã xong · G26 5/5, G27 69/69 và 3 bài G25 theo quy tắc số. Phiên 20270101 – 225754 v1.3.29, 77 delta và diff khớp. Ba ngoại lệ giảm có căn cứ. Mốc 691 chờ QA, 532 chưa mở. → Dừng hết G27. QA độc lập khi được giao; sau khóa vòng đầu xem qa-20270101-225754.md.
 
 – `chu-so-trong-tieu-de` · Đã xong · Dùng chữ số cho số đếm trong tiêu đề và đề mục, đối chiếu số ý, bảo toàn tên riêng và cách dùng không phải số đếm. → Áp dụng cho G26, G27 và tiêu đề số mới sửa ở cuối G25. Phần cũ đối chiếu trong QA.
@@ -251,18 +313,6 @@ Trạng thái từng bản đang sửa lấy từ history/history.txt. Lô nháp
 – `g25-45-81-20270101-222055` · Đã xong · G25 đã biên tập 81/81. Phiên 20270101 – 222055 ghi 37 bài theo v1.3.28, tự kiểm 0 E, phục hồi 37/37 delta và đối chiếu bản ghi thay đổi. Mốc 617 bài chờ QA, 606 chưa mở. → Dừng hết G25. QA độc lập khi được giao. Sau khi khóa vòng đầu dùng qa-20270101-222055.md và g25-81-20270101-222055.csv. G26.01 chưa mở.
 
 – `khoa-pham-vi-qa-hai-vong` · Đã xong · Khóa phạm vi theo tệp, bản hiện hành và chuỗi lịch sử sau vòng độc lập. Vòng hai hiển thị ID cần phản biện và kiểm đủ quyết định từng ID khi chốt đạt. → Giữ đóng hồi tố 580. QA trong phiên sạch khi được giao. G25 dừng trước bài 45, chưa mở lại lịch.
-
-– `dong-hoi-to-580-213343` · Đã xong · Đóng đợt hồi tố riêng do chênh lệch quy chuẩn đến v1.3.27. Đủ 580 tệp riêng biệt, khớp SHA mốc 20270101 – 213343, đã có bàn giao QA. Không còn việc hồi tố riêng chặn biên tập. Chưa xác nhận đạt QA. → Không mở lại 580 bài chỉ vì phiên ghi cũ. QA độc lập khi được giao, vòng phản biện dùng qa-20270101-213343.md và bảng hồi tố, gồm 59 bài phiên cũ và 473 vị trí gợi ý, trong đó 128 cần tra nguồn trước khi thêm. Giữ dừng G25.45 chờ chủ biên.
-
-– `uu-tien-9-20270101-213343` · Đã xong · V1.3.27. Đã sửa 7 bài ưu tiên và 2 bài có lỗi xác định, 234 dòng, 0 E, phục hồi đủ 9 delta. Cập nhật 19 điểm đọc. → Tổng kiểm trực tiếp trong QA khi được giao. Sau khi khóa vòng đầu và mở session review dùng qa-20270101-213343.md. Mốc moc-1223-20270101-213343.csv. Dừng G25.45.
-
-– `bao-toan-y-va-tu-kiem` · Đã xong · Cho phép ngoại lệ trên 30% có căn cứ và vị trí giữ ý. Kiểm chú thích số, lập luận, số liệu, câu chữ, phạm vi hồi tố và giao tổng kiểm cho QA. → Xử lý 7 bài ưu tiên và 2 bài có lỗi đã xác định. Tổng kiểm thuộc QA.
-
-– `dinh-dang-doi-chieu-580` · Đã xong · Chuẩn hóa mã phiên trong phiếu đối chiếu 580 bài. Tất cả chờ QA. → Sau session first và session review đọc cả hai phiếu QA mốc 20270101 – 210139. Giữ dừng G25.45.
-
-– `doi-chieu-580-210139` · Đã xong · 580 tệp khớp SHA. Ghi điểm còn sót ở 2 bài, 66 bài có phiên ghi cuối trước v1.3.25 và khoảng trống quy trình. Chưa tổng kiểm. → Sau session first và session review đọc cả hai phiếu qa gắn mốc 20270101 – 210139. Giữ dừng G25.45.
-
-– `tham-dinh-20270101-210139` · Đã xong · Đối chiếu 824 vị trí thuộc 156 bài. Rà chú thích số trong 580 bài, gỡ 23 số không đích trong 2 bài, giữ 5 dãy minh họa. Sửa 221 dòng trong 66 bài, 0 E, phục hồi đúng 66 delta. Chờ tổng kiểm độc lập. → Theo moc-1223-20270101-210139.csv. Tổng kiểm 580 bài thuộc QA khi được giao. Sau khi khóa vòng đầu và mở session review, dùng qa-20270101-210139.md. Dừng G25.45.
 
 ## Bàn giao theo việc đang mở
 

@@ -1,0 +1,537 @@
+{
+  "session_id": "20270102-155652",
+  "started": "2027-01-02T15:56:52.288384+07:00",
+  "version": "1.3.29",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "bao-ve-cho-rez.md": {
+      "before": "45d86d75bc69ef512ea5a02d1f14ff44368545e37846661f90c9fa3406fd6316",
+      "state": "qa-required",
+      "summary": "Ai chăm sóc những chú chó Rez ở Bắc Mỹ?",
+      "body_review": {
+        "before": 9009,
+        "after": 7322,
+        "exception": null
+      },
+      "reason": "Giải nghĩa rez theo nơi cư trú, không nhầm tên giống hoặc khu bảo tồn thiên nhiên. Tách quản lý an toàn và quyền đi lại, bỏ quan niệm mọi cộng đồng có chung luật. Planner chó bản địa Mỹ dễ thiên về giống chó. Đích đọc là trách nhiệm chăm sóc chó thả tự do, không phải lịch sử giống. Websearch đối chiếu Coulter, CBC, khảo sát 14 người ở Fort Berthold; chưa có đối thủ tiếng Việt xác nhận. Đo lại theo cặp URL và truy vấn.",
+      "checks": "Tự kiểm phần sửa, bằng chứng, SHA, YAML, ảnh, neo, render, heading, EOF. QA tổng kiểm: Chủ biên đối chiếu pubDatetime 13/04/2021 trước sách 26/09/2023 và bài 29/09/2023. Kiểm bản quy định Ermineskin, lời dẫn Alberta SPCA, nguồn Northern Dogs và phần diễn giải chấn thương. Không lấy nghiên cứu 14 người đại diện Bắc Mỹ.",
+      "sources": [
+        "v1.3.29 · b238e45ea685",
+        "Mốc 20270102-154602 · 45d86d75bc69ef512ea5a02d1f14ff44368545e37846661f90c9fa3406fd6316",
+        "https://thereader.mitpress.mit.edu/in-the-spirit-of-survival-how-indigenous-protectors-are-saving-rez-dogs/",
+        "https://mitpress.mit.edu/9780262048286/defending-animals/",
+        "https://newsinteractives.cbc.ca/longform/neyaskweyak-atimwak",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10135030/",
+        "https://nativeamericanhumane.org/who-we-are/",
+        "20270102-134031.csv · chó bản địa mỹ",
+        "20270102-134734.csv · người bản địa bắc mỹ"
+      ],
+      "after": "4bfc408f22fc88658ca67367e3ec5a683cddeaba4779dd362ca269c6439518d8",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Ai chăm sóc những chú chó Rez ở Bắc Mỹ?\r\n",
+            "description: Một chú chó đi qua sân nhiều nhà có phải là chó vô chủ? Người Cree ở Ermineskin và cộng đồng Siksika có những cách riêng để chăm chó và giữ an toàn cho dân.\r\n"
+          ]
+        ],
+        [
+          16,
+          0,
+          [
+            "  - phuc loi dong vat\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "_Một con chó đi từ sân nhà này sang sân nhà khác mà chẳng có ai dắt. Làm sao biết nó đang đi lạc hay đang trên đường về nhà?_\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Ở một số cộng đồng bản địa Bắc Mỹ, cả hai gia đình có thể đều nhận ra con chó ấy. Một nhà vẫn cho nó ăn. Nhà kia có chỗ cho nó nằm ngủ. Nếu có người lạ đưa nó đi tìm chủ, có lẽ người bối rối trước tiên lại là những người vẫn chăm nó hằng ngày.\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "Những con chó sống ở các khu dành cho người bản địa tại Mỹ và Canada thường được gọi là _rez dogs._ Chữ _rez_ ở đây gợi đến nơi chúng sống. Chó Rez không phải tên một giống chó, cũng không đồng nghĩa với chó vô chủ.\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Một người nhìn thấy con chó quen của gia đình mình. Người khác có thể thấy một con vật khiến họ ngại đi qua quãng đường ấy. Có khi cả hai cùng nói về một con chó và đều có lý do để nói như vậy.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Một số người bản địa còn nhận ra trong những chú chó ấy hình bóng của chính mình. Cũng từng đói, từng bị xua đuổi, chúng vẫn tìm được cách sống sót. Có người gọi chúng là họ hàng.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Vậy khi một người từ nơi khác đến, ngỏ ý muốn cứu những con chó này, họ sẽ bắt đầu bằng việc gì? Hỏi con chó thuộc về ai, hỏi nó có cần một bác sĩ thú y, hay hỏi người dân trong vùng muốn được giúp ra sao?\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Trong cuốn _Defending Animals: Finding Hope on the Front Lines of Animal Protection_ (Kendra Coulter, 2023), tác giả kể chuyện những người làm công việc bảo vệ các [loài động vật](https://nhavan.vn/bai-viet/an-toan-dong-vat) ở Bắc Mỹ. Một phân biệt rất nhỏ trong lời kể của họ lại có thể làm thay đổi cả cách ta đến với một cộng đồng.\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Ta đến để giải cứu hay để hỗ trợ? Muốn hiểu vì sao hai chữ ấy có sức nặng đến thế, phải nhìn lại những lần người khác đã đến và quyết định thay cho các gia đình bản địa.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "## Những đứt gãy trong quan hệ giữa người và chó\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "Khi kể chuyện một gia đình phải rời nơi sinh sống, ta thường hỏi họ đã đi đâu, mang theo được những gì và để lại những gì. Ít khi ta hỏi chuyện gì đã xảy ra với những con chó cùng sống với họ.\r\n"
+          ]
+        ],
+        [
+          39,
+          1,
+          [
+            "Câu hỏi ấy đưa ta trở lại lịch sử thuộc địa ở Bắc Mỹ. Khi một cộng đồng bị buộc phải chuyển đi, những lối mòn quen thuộc, bãi săn, nơi kiếm thức ăn và cả khoảng cách giữa các gia đình đều có thể thay đổi.\r\n"
+          ]
+        ],
+        [
+          41,
+          1,
+          [
+            "Một con chó từng theo người trong nhà đi săn sẽ làm gì khi họ không còn được đến nơi vẫn săn bắn? Ai cho nó ăn khi chính gia đình ấy thiếu thức ăn? Nếu nó không còn đi cùng họ nữa, những đứa trẻ trong nhà sẽ học cách đối xử với nó từ ai?\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "Nhìn từ những việc nhỏ ấy, ta mới thấy vì sao câu chuyện về chó Rez nhiều khi lại được kể như một phần lịch sử gia đình.\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "### Khi những gia đình bản địa phải rời nơi ở\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Michael Yellow Bird, thành viên cộng đồng Mandan, Hidatsa và Arikara ở Bắc Dakota, từng là trưởng khoa công tác xã hội tại Đại học Manitoba. Khi tới thăm các cộng đồng bản địa, ông thường để mắt tìm những chú chó Rez mà ông gọi là họ hàng của mình.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Khi các gia đình bị dồn vào những khu đất dành riêng cho người bản địa, điều kiện đi lại và kiếm sống thay đổi. Một số cách chia sẻ thức ăn, phân công việc chăm sóc và trông nom chó từng dựa vào quan hệ láng giềng cũng trở nên khó duy trì.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "### Vì sao Yellow Bird gọi chó Rez là họ hàng?\r\n"
+          ]
+        ],
+        [
+          79,
+          1,
+          [
+            "Cách gọi của Yellow Bird gợi một mối liên hệ dễ bị bỏ qua. Khi người ta thấy một con chó gầy, họ có thể tự hỏi lần cuối nó được ăn là khi nào. Ít người hỏi thêm lần cuối gia đình nuôi nó có đủ thức ăn cho cả nhà là khi nào.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Có lẽ đó là lý do hình ảnh một con chó vẫn tìm được đường về sau bao [nghịch cảnh](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) lại có ý nghĩa đến thế với một số người. Người đi tìm nó cũng đang tìm một phần câu chuyện của gia đình mình.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "### Khi nhiều thế hệ cùng chịu hậu quả\r\n"
+          ]
+        ],
+        [
+          135,
+          1,
+          [
+            "## Khi người ngoài đến cứu chó\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "Một người nhìn thấy con chó đi lang thang giữa trời lạnh có thể muốn đưa nó ngay vào một chỗ ấm. Ở nơi có [khí hậu](https://nhavan.vn/bai-viet/khi-hau-dinh-hinh) khắc nghiệt, sự sốt ruột ấy rất dễ hiểu. Nhưng sau khi con chó đã được sưởi ấm, ai sẽ đi tìm những người vẫn chăm nó?\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "Có những con chó cần được đưa đi điều trị ngay. Có những con chỉ vừa chạy khỏi sân và vẫn thường trở về trước bữa tối. Nếu đưa cả hai ra khỏi địa bàn rồi mới hỏi thăm, ta có thể vô tình làm một gia đình mất con vật mà họ vẫn chăm sóc.\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Ở những nơi đường xa và dịch vụ thú y thưa thớt, còn một khó khăn khác. Một chuyến xe đưa chó đi có thể sắp xếp được trong ngày. Chuyến trở về sau khi chữa trị thì sao? Ai trả tiền xe và báo cho gia đình biết ngày đón?\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "Đến đây, chữ [hợp tác](https://nhavan.vn/bai-viet/vong-tron-hop-tac) có một nghĩa hết sức cụ thể. Trước khi xe chạy, ai trong cộng đồng có số điện thoại của người sẽ chăm con chó trong những ngày sắp tới?\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "### Ai quyết định đưa một con chó đi?\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Một chỗ trống thường chỉ lộ ra khi có người đi tìm chó. Nếu không ai ghi lại con vật được đón ở đâu, vào lúc nào và ai đã đồng ý cho đưa đi, ngay cả người có thiện chí cũng rất khó lần ra nó.\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "### Từ lời đề nghị giúp đỡ đến công việc chung\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "Một số tổ chức chọn cách liên lạc trước với người đại diện cộng đồng, giới thiệu những việc họ có thể làm rồi chờ lời mời. Chờ đợi ở đây cũng là chấp nhận rằng lời đề nghị có thể bị từ chối.\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Nếu được mời, đôi bên còn phải thống nhất nhu cầu nào nên được giải quyết trước. Một đợt khám ngắn ngày có thể giúp nhiều con vật cùng lúc. Một gia đình có chó cần điều trị lâu dài lại muốn biết sau khi đoàn đi, họ còn có thể hỏi ai.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Dự án Northern Dogs của Quỹ Quốc tế về Phúc lợi Động vật là một ví dụ. Ở Canada, nhóm làm việc theo lời mời của các cộng đồng First Nations. Điều đầu tiên cần trao đổi là người dân muốn giải quyết chuyện gì và phần việc nào họ cần có thêm người cùng làm.\r\n"
+          ]
+        ],
+        [
+          185,
+          1,
+          [
+            "Dĩ nhiên, không ai phải chờ tổ chức xong một cuộc họp mới giúp một con vật đang bị thương. Chính việc các bên đã biết nhau từ trước giúp người có mặt lúc ấy biết phải gọi ai, có thể đưa con chó đến đâu và báo tin cho gia đình nào.\r\n"
+          ]
+        ],
+        [
+          187,
+          1,
+          [
+            "Xây dựng một mối quan hệ như vậy thường mất nhiều thời gian hơn một đợt công tác. Người đến rồi đi có lịch của mình. Gia đình đang nuôi chó phải lo cho con vật cả những tháng không có đoàn nào tới.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "Thế nên, bên cạnh số con vật được khám trong một chuyến đi, còn có một câu hỏi đáng theo đuổi. Khi một con chó bị bệnh vào tháng sau, người chăm nó có dễ tìm được sự giúp đỡ hơn trước không?\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "Ở Northern Dogs, ý nghĩa của việc trao đổi kinh nghiệm nằm cả ở chiều ngược lại. Người làm thú y có thể chỉ cho gia đình những dấu hiệu cần theo dõi sau điều trị. Gia đình có thể chỉ cho họ cách nhận ra một con chó vốn quen đi khắp xóm bỗng có biểu hiện bất thường.\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "### Một chiếc vòng cổ cho ta biết những gì?\r\n"
+          ]
+        ],
+        [
+          195,
+          1,
+          [
+            "Một trong những điều người đến giúp khó biết ngay trong lần gặp đầu là con chó trước mặt có người chăm hay không. Ở nơi quen đăng ký chó theo từng hộ, người ta thường nhìn xem nó có đeo vòng cổ hay thẻ ghi tên không.\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "Ngay trong một cộng đồng, các gia đình cũng có thể có cách chăm chó khác nhau. Có nhà muốn chó ở trong sân. Có nhà quen nhìn nó sang chơi bên hàng xóm rồi tự về. Cả hai đều có thể lo lắng khi đến giờ ăn mà chưa thấy nó đâu.\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "Một chiếc vòng cổ có ghi số điện thoại giúp người tìm thấy chó biết gọi cho ai. Nhưng nếu nó không đeo vòng, ta mới chỉ biết rằng mình thiếu một đầu mối. Từ đó đến kết luận không có ai chăm nó vẫn còn một khoảng cách.\r\n"
+          ]
+        ],
+        [
+          201,
+          1,
+          [
+            "Cách tìm hiểu ít tốn công nhất có khi là hỏi người quanh đó lần cuối họ thấy con chó ở đâu. Câu trả lời giúp phân biệt một con vật đang đi theo thói quen với một con vừa xuất hiện, đang hoảng sợ và cần có người trông nom.\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "Người làm công việc bảo vệ động vật cũng có lý do để tự hỏi điều gì khiến mình muốn đưa con chó đi ngay. Đó là vì nó có dấu hiệu bị thương, đang đối mặt với nguy hiểm, hay vì mình chưa quen thấy chó đi ngoài đường một mình?\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "## Quyền tự quyết trong việc chăm sóc chó Rez\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "Có thể thấy rõ sự khác biệt khi đặt cạnh nhau lời mở đầu một văn bản của người Cree ở Ermineskin và lời giải thích của một nhân viên phụ trách động vật ở Siksika. Một bên cho ta biết cộng đồng nhận trách nhiệm gì. Bên kia cho ta thấy công việc hằng ngày của người thực hiện trách nhiệm ấy.\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "### Người Cree ở Ermineskin quy định những gì?\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Điều đáng chú ý là trước khi đi vào những tình huống cụ thể, văn bản dành chỗ để nói về mối quan hệ lâu đời giữa cộng đồng và các con vật sống cùng họ.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Lời mở đầu bày tỏ sự tôn trọng đối với luật tự nhiên của Đấng Sáng tạo, nhắc đến trách nhiệm chăm nom các con vật đã được thuần hóa và mối gắn bó về tinh thần với chúng, đặc biệt là chó. Trong tiếng Cree, từ dùng ở đây là _atimwak._\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "Lời mở đầu ấy có thể khiến người quen đọc các điều khoản xử phạt dừng lại một chút. Trước khi hỏi gia đình nào phải chịu trách nhiệm khi chó ra khỏi sân, văn bản nhắc đến trách nhiệm mà cộng đồng nhận về mình.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Công việc liên quan đến những con vật này cần được giải quyết chu đáo, tôn trọng và kịp thời. Yêu cầu sau cùng đặc biệt quan trọng khi một con chó bị thương hoặc khi một gia đình báo có chó đuổi theo trẻ nhỏ.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "Văn bản cũng nói rõ đạo luật bảo vệ động vật của tỉnh bang vẫn áp dụng trên địa bàn. Như vậy, việc Ermineskin đặt ra quy tắc riêng không có nghĩa là các quy định bảo vệ động vật khác đều hết hiệu lực.\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Từ một điều khoản đến lúc có người đến tận nơi vẫn còn quãng đường phải đi. Đội ngũ phụ trách cần được đào tạo, có phương tiện vận chuyển và có chỗ an toàn để giữ một con vật trong lúc tìm người chăm. Những việc ấy đều cần kinh phí.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "### Ở Siksika, một con chó có thể có mấy nhà?\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Tại Siksika First Nation, Norm Running Rabbit làm công việc chăm sóc và quản lý động vật. Ông lưu ý đến một khác biệt trong cách người ta nói về những con chó được tự do đi lại.\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Khi trao đổi với Hội Phòng chống Ngược đãi Động vật Alberta, thường gọi là Alberta SPCA, ông phân biệt việc con người cho phép một con chó đi lại tự do với việc nhìn nhận bản thân con chó là một sinh vật tự do.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Trong cách nói thứ nhất, ta dễ hình dung một cánh cổng. Có người mở cổng cho con chó ra ngoài và cũng người ấy có thể gọi nó về.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Cách nói thứ hai mời ta thử đi theo con chó một quãng. Qua khỏi cổng, nó đi đâu và những ai đang chờ nó ở đó?\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "Running Rabbit giải thích rằng ngay cả những con chó có người nuôi và chăm sóc cũng có thể đi lại tự do. Có con gắn bó với một nhà. Có con lại thường xuyên ghé qua sân và nhà của nhiều gia đình.\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Những con vật ở trường hợp sau thường được gọi là chó của cộng đồng. Câu trả lời cho người đi tìm chủ của chúng có khi là một danh sách những người hàng xóm.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "Running Rabbit biết rằng nhiều người chưa quen với cách nuôi ấy. Ông cũng không bỏ qua những trường hợp con vật gặp nạn hoặc gây nguy hiểm cho người khác.\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "Lãnh đạo và hội đồng Siksika đã lập kế hoạch hành động, trong đó có việc xây dựng đội ngũ và cơ sở vật chất của chính cộng đồng. Nhân viên phụ trách vừa phải theo dõi việc chăm sóc chó vừa tiếp nhận và xử lý những phản ánh về an toàn.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "Hai công việc ấy có thể đến cùng lúc. Khi một con chó bị thương và đang hoảng sợ chặn lối đi, người qua đường cần được giữ an toàn, còn con chó cần được khám. Biết nó thường ghé nhà ai cũng là một cách tìm người có thể giúp.\r\n"
+          ]
+        ],
+        [
+          265,
+          1,
+          [
+            "Siksika còn hợp tác với các tổ chức bên ngoài để có thêm dịch vụ thú y. Với người muốn đến làm việc, Running Rabbit nhấn mạnh việc tìm hiểu quy ước địa phương, gặp cả lãnh đạo lẫn người dân và tôn trọng văn hóa của nơi mình đến.\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "Đó là một công việc cần làm từ trước khi có người gọi điện báo nguy. Lúc ấy, người nhận điện thoại đã biết có thể nhờ ai đến cùng mình.\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "### Giải cứu và hỗ trợ khác nhau ở đâu?\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "Sự giúp đỡ cũng có thể bắt đầu bằng việc hỏi người nuôi chó muốn giữ lại điều gì trong nếp sống của mình. Câu trả lời đôi khi khiến người đến giúp phải thay đổi chính kế hoạch họ đã mất công chuẩn bị.\r\n"
+          ]
+        ],
+        [
+          287,
+          1,
+          [
+            "Một con chó đói cần được cho ăn. Người đang cố nuôi nó trong lúc gia đình túng thiếu có thể cần một nơi để xin thức ăn cho chó mà không phải lo mình sẽ bị coi là người bỏ bê con vật.\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "## Trước khi đưa một chú chó đi\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "Trở lại với chú chó đi từ sân nhà này sang sân nhà khác. Sau khi hỏi thăm, ta có thể biết nó vẫn đi con đường ấy mỗi ngày. Cũng có thể một người hàng xóm sẽ nhận ra hôm nay nó đi khập khiễng.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "Chính người biết nó vẫn chạy nhanh thế nào là người đầu tiên nhận ra bước chân ấy có gì khác. Khi họ gọi người phụ trách động vật, một chuyện mà khách qua đường không để ý lại trở thành lý do để đưa con chó đi khám.\r\n"
+          ]
+        ],
+        [
+          297,
+          1,
+          [
+            "Có lẽ đó là một cách hiểu lời nhắc của Yellow Bird về sự khác nhau giữa giải cứu và hỗ trợ. Đôi khi, điều có ích nhất ta làm được cho một chú chó là giúp những người vẫn trông nom nó tiếp tục làm công việc ấy.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T15:57:00.938945+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G33 · lo04 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-02T15:57:00.938945+07:00"
+}

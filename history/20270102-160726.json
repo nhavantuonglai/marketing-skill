@@ -1,0 +1,1003 @@
+{
+  "session_id": "20270102-160726",
+  "started": "2027-01-02T16:07:26.039507+07:00",
+  "version": "1.3.29",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "am-sat-doi-thuc.md": {
+      "before": "53f08dfd6bf2e45fd401a9d4480be6689ed24ed0e75974f1c5e9b5a899a58907",
+      "state": "qa-required",
+      "summary": "Người Nizari và huyền thoại giáo phái sát thủ",
+      "body_review": {
+        "before": 12577,
+        "after": 9455,
+        "exception": {
+          "category": "khác có căn cứ",
+          "location": "48–130, 146–200, 240–286, 322–408",
+          "reason": "Sửa mốc 1090 trước 1094, 1176 Masyaf không phải Alamut; tách 1256 và 1273, nhà nước và cộng đồng; hiệu chỉnh thiên kiến và ngôn ngữ tuyệt đối. Đặt lời kể dưới trách nhiệm nguồn, tránh biến suy đoán thành chứng cứ.",
+          "evidence": "Iranica ghi Hasan đã kiểm soát thành năm 1090. Cambridge, MWNF đối chiếu 1176. IIS Monuments 1273; Reuters về người Nizari hiện đại.",
+          "preserved": "Dẫn và kết giữ hình ảnh dao và ngàn quân. 38–130 lịch sử tôn giáo và địa chính trị. 132–220 lời kể về thuốc, khu vườn, nguồn gốc từ và cách đọc phương Đông. 222–302 giữ Qiwam, cảnh Conrad và ngoại giao với nhãn mức tin cậy. 304–408 tách Sinan, Masyaf, Alamut và kết cục Syria.",
+          "source": "https://www.iranicaonline.org/articles/hasan-sabbah/; https://www.iranicaonline.org/articles/alamut-valley-alborz-northeast-of-qazvin-/; https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/mashhad-rashid-aldin-sinan-a-13thcentury-ismaili-monument-in-the-syrian-jabal-ansariya/43E0AC1C555AD8C995688EDFAF7C0E17; https://explore.museumwnf.org/themes/t-1/c-sy/l-195/m-977; https://iis.ac.uk/wp-content/uploads/2024/10/nizari-monuments-1.pdf; https://theconversation.com/islamic-state-and-the-assassins-reviving-fanciful-tales-of-the-medieval-orient-53873; https://brill.com/display/book/9789004435544/BP000021.xml?language=en; https://www.reuters.com/article/world/secrets-of-assassins-fort-unearthed-in-syria-idUSNOA326833"
+        }
+      },
+      "reason": "Sửa mốc 1090 trước 1094, 1176 Masyaf không phải Alamut; tách 1256 và 1273, nhà nước và cộng đồng; hiệu chỉnh thiên kiến và ngôn ngữ tuyệt đối. Đặt lời kể dưới trách nhiệm nguồn, tránh biến suy đoán thành chứng cứ. Tra giáo phái sát thủ và hashashin theo lịch sử, không theo trò chơi. Iranica đi theo nhân vật, Cambridge đi theo dấu tích, Daftary theo lịch sử lời đồn. Chưa có SERP Google tiếng Việt. Đo sau thu thập bằng đúng truy vấn – URL.",
+      "checks": "Tự kiểm phần sửa, bằng chứng, SHA, YAML, ảnh, neo, render, heading, EOF. QA tổng kiểm: Rà Qiwam, nguồn ví von, cảnh tái dựng Conrad, tên dịch và ngày sinh chưa chắc chắn, các mốc Syria. Bài đăng 2019, Brill 2021 và IIS dùng để đối chiếu hồi tố. Kiểm mạch các khẳng định còn lại về huấn luyện, liên minh và người Mông Cổ.",
+      "sources": [
+        "v1.3.29 · b238e45ea685",
+        "Mốc 20270102-155652 · 53f08dfd6bf2e45fd401a9d4480be6689ed24ed0e75974f1c5e9b5a899a58907",
+        "https://www.iranicaonline.org/articles/hasan-sabbah/",
+        "https://www.iranicaonline.org/articles/alamut-valley-alborz-northeast-of-qazvin-/",
+        "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/mashhad-rashid-aldin-sinan-a-13thcentury-ismaili-monument-in-the-syrian-jabal-ansariya/43E0AC1C555AD8C995688EDFAF7C0E17",
+        "https://explore.museumwnf.org/themes/t-1/c-sy/l-195/m-977",
+        "https://iis.ac.uk/wp-content/uploads/2024/10/nizari-monuments-1.pdf",
+        "https://theconversation.com/islamic-state-and-the-assassins-reviving-fanciful-tales-of-the-medieval-orient-53873",
+        "https://brill.com/display/book/9789004435544/BP000021.xml?language=en",
+        "https://www.reuters.com/article/world/secrets-of-assassins-fort-unearthed-in-syria-idUSNOA326833",
+        "20270102-134031.csv · giáo phái sát thủ",
+        "20270102-134734.csv · hashashin"
+      ],
+      "after": "517ba36a6d8426dc73a6aa45b95632069bdee238bb7827fd854a6af0190886a4",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Người Nizari và huyền thoại giáo phái sát thủ\r\n",
+            "description: Vì sao người Nizari bị gọi là giáo phái sát thủ? Từ thư viện Alamut đến khu vườn của Marco Polo, lần theo những gì sử liệu kể và những gì lời đồn thêm vào.\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - hoi giao\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Nếu chỉ có một câu để kể về người Nizari, có lẽ ít câu nào dễ nhớ hơn thế. Nhưng thử đem câu ấy đặt bên cạnh 2 bản đồ. Trên tấm thứ nhất, ta đánh dấu những nơi xảy ra các vụ ám sát được quy cho họ. Trên tấm thứ hai, ta đánh dấu những thành trì, làng mạc và thung lũng nơi họ từng sinh sống.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Tấm thứ nhất sẽ đưa ta đến tận thành Tyre bên bờ Địa Trung Hải, nơi Conrad xứ Montferrat bị sát hại năm 1192. Tấm thứ hai đưa ta về vùng núi phía bắc Iran, đến một pháo đài có cả thư viện. Đó là Alamut.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Vì sao câu chuyện về một cộng đồng từng làm chủ những vùng đất cách xa nhau đến thế lại thường được kể như tiểu sử của một nhóm người cầm dao?\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "## Từ tên gọi của đối thủ đến huyền thoại sát thủ\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Độc giả gặp cái tên _Assassins_ trong một tác phẩm viết về các cuộc Thập tự chinh có thể tưởng đó là tên mà những người được nói tới tự đặt cho mình. Chính ở đây đã có một sự nhầm lẫn.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Nizari là một nhánh của cộng đồng Ismaili thuộc Hồi giáo Shia. Trong lịch sử của họ từng có những người nhận nhiệm vụ ám sát đối thủ chính trị. Còn danh xưng mà nhiều tác giả châu Âu dùng cho cả cộng đồng lại có nguồn gốc từ một lời miệt thị.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Hãy thử đặt mình vào vị trí một người chép sử ở xa. Tin một vị tể tướng bị giết có thể đến tai ông rất nhanh. Còn chuyện ai thu hoạch lúa trong thung lũng dưới chân thành, ai sao sách và người trong thành học gì lại ít có dịp đi xa như thế.\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Câu ví von về con dao và ngàn quân lính nói được khá nhiều về sức nặng của một vụ ám sát trong trí tưởng tượng của người nghe. Nó không cho biết những người trong thành đã sống ra sao qua mấy đời cai trị.\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "Một ngả đường để lần lại câu chuyện là lịch sử của từ _assassin._ Những biến thể của từ Ả Rập _ḥashīshī_ từng được dùng để hạ nhục người Nizari. Qua lời kể của những người tiếp xúc với họ ở miền đông Địa Trung Hải, cái tên ấy đi vào các ngôn ngữ châu Âu rồi dần trở thành danh từ chung.\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Từ một tên gọi gợi đến cần sa, người kể tiến thêm một bước. Họ dùng tác dụng của một thứ thuốc để giải thích vì sao có người sẵn sàng nhận nhiệm vụ mà họ biết mình khó sống sót trở về.\r\n",
+            "\r\n",
+            "Câu chuyện lặp lại nhiều đến mức về sau, khi có người hỏi bằng chứng ở đâu, chính cái tên lại được đưa ra làm bằng chứng. Muốn thoát khỏi vòng luẩn quẩn ấy, ta cần phân biệt tên người khác đặt cho họ với những gì họ thực sự làm.\r\n",
+            "\r\n",
+            "Muốn tách các lớp chuyện kể ấy ra, trước hết phải quay về những năm cuối thế kỷ XI, khi những người ở Alamut còn chưa được gọi là Nizari.\r\n",
+            "\r\n",
+            "## Vì sao Alamut trở thành trung tâm của người Nizari?\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "### Từ tranh chấp kế vị đến sự hình thành nhánh Nizari\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Sau khi nhà tiên tri Muhammad qua đời năm 632, một câu hỏi đặt ra cho cộng đồng Hồi giáo là ai sẽ kế tục ông trong vai trò lãnh đạo. Những bất đồng quanh câu hỏi ấy góp phần hình thành hai truyền thống về sau được gọi là Sunni và Shia.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Những người ủng hộ Ali ibn Abi Talib, em họ đồng thời là con rể của Muhammad, cho rằng Ali có quyền kế vị. Phía bên kia thừa nhận vai trò lãnh đạo của Abu Bakr, người trở thành vị caliph đầu tiên. Ali về sau cũng giữ cương vị caliph, từ năm 656 đến khi ông mất năm 661.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Trong đời sống tôn giáo của nhiều cộng đồng Shia, ký ức về những người đã chết vì đức tin giữ một vị trí quan trọng. Nhưng từ truyền thống tưởng niệm người tử đạo đến một quyết định chính trị cụ thể của người Nizari còn cả một quãng lịch sử dài.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Người ta đôi khi ví von rằng phải đi qua hết _một giáo phái trong một giáo phái_ mới tìm được người Nizari. Cách nói dễ nhớ ấy lại dễ khiến ta hình dung các nhánh đã có sẵn ngay từ buổi đầu.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Trên thực tế, chính những lần bất đồng về việc ai sẽ giữ ngôi imam đã tạo nên các nhánh khác nhau trong Hồi giáo Shia. Trong số đó có người Ismaili. Vương triều Fatimid của họ từng cai trị những vùng rộng lớn ở Bắc Phi và đặt kinh đô tại Cairo.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Năm 1094, sau khi vị caliph kiêm imam của triều Fatimid là al–Mustansir qua đời, ngai vàng ở Cairo về tay al–Mustali. Những người ủng hộ Nizar, một người con khác của al–Mustansir, không thừa nhận sự kế vị ấy.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Từ tên Nizar mà có tên Nizari. Tại Ba Tư, người đứng về phía ông là Hasan Sabbah, người đã nắm giữ Alamut từ năm 1090 và ở đó cho đến khi qua đời năm 1124.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Chênh lệch 4 năm giữa hai sự kiện làm thay đổi hẳn cách ta kể câu chuyện. Alamut đã là căn cứ của Hasan trước khi có cuộc tranh chấp ở Cairo. Không phải một đoàn người bị trục xuất sau năm 1094 mới tìm đến đây dựng thành.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Ở Ba Tư, Hasan đã có những đối thủ và những người ủng hộ tại chỗ. Quyết định không đi theo triều đình Cairo khiến ông phải tổ chức hoạt động truyền giáo độc lập với trung tâm cũ, trong khi cuộc đối đầu với nhà Seljuk vẫn tiếp diễn.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Có thể nhìn thấy ở đây cả bất đồng tôn giáo lẫn sự chống đối quyền lực Seljuk. Nếu chỉ gọi đó là một phong trào giải phóng dân tộc theo cách hiểu ngày nay, ta lại khó giải thích vì sao câu hỏi ai là imam chính thống có sức nặng đến thế với những người trong cuộc.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Điều Hasan có trong tay lúc ấy là một chỗ đứng trên núi và những mối liên hệ đã hình thành từ trước. Từ đó đến việc duy trì được nhiều thành trì cách xa nhau lại là một bài toán khác.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "### Giữa triều đình Fatimid và đế quốc Seljuk\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Nhìn từ Cairo, vấn đề là sự bất phục tùng của những người vẫn công nhận Nizar. Nhìn từ các trung tâm quyền lực Seljuk, điều đáng ngại là sự hiện diện của những thành trì nằm ngay trong vùng họ muốn kiểm soát. Hai mối bất đồng ấy không bắt đầu cùng lúc.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Vương triều Fatimid theo Hồi giáo Shia, còn các sultan Seljuk bảo trợ Hồi giáo Sunni. Tuy nhiên, ngay trong mỗi phía lại có những cuộc tranh chấp quyền lực khiến đường ranh giữa đồng minh và đối thủ nhiều lần thay đổi.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Năm 1092, quân Seljuk mở những chiến dịch lớn nhằm vào các cộng đồng Ismaili ở Rudbar và Quhistan. Đây là một trong những dấu mốc cho thấy cuộc đối đầu ở Ba Tư đã diễn ra trước khi có sự phân rẽ trong triều Fatimid.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Sự chia rẽ với Cairo còn có một hệ quả khác. Những người vốn cùng thuộc cộng đồng Ismaili nay không còn nhìn về cùng một trung tâm lãnh đạo. Tại Ba Tư, Hasan phải dựa nhiều hơn vào mạng lưới địa phương.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Sẽ có phần giản lược nếu hình dung Alamut bị hai đạo quân cùng tiến đến từ hai phía. Một đằng là nguy cơ vây thành rất cụ thể. Đằng kia là sự đoạn tuyệt với một trung tâm mà những người truyền giáo Ismaili từng nhìn về để nhận sự chỉ dẫn.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Họ không thể xây dựng những đạo quân hàng vạn người, cũng không thể tiến hành những cuộc bao vây các thành phố lớn hay thiết lập những tuyến hậu cần quy mô. Thay vào đó, dưới sự lãnh đạo tài tình của Hasan Sabbah, giáo phái đã thay đổi hoàn toàn mô hình định cư.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Các thành trì trên núi, tiêu biểu là Alamut, cho phép người giữ thành cầm cự trước những lực lượng đông hơn. Nhưng đứng trên tường thành nhìn xuống, ta cũng thấy ngay giới hạn của một pháo đài. Bên dưới là những thửa đất, nguồn nước và đường đi mà sự sống trong thành phụ thuộc vào.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "### Những giới hạn của một lực lượng ít quân\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Ngày nay, ta có thể dùng khái niệm chiến tranh phi đối xứng để nói về cuộc đối đầu giữa những lực lượng có nguồn lực rất khác nhau. Điều đó không có nghĩa người Nizari là những người đầu tiên trong lịch sử gặp phải tình thế này.\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Trong những tài liệu về thời kỳ Alamut, người ta thường gặp chữ _fida’i,_ có thể hiểu là người sẵn lòng hiến thân. Đây là những người nhận những nhiệm vụ đặc biệt nguy hiểm. Không phải cứ sống trong một thành trì Nizari là trở thành một fida’i.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Những chuyện kể về thời gian học ngoại ngữ, tìm hiểu phong tục và làm quen với nghi thức ở các triều đình đã khiến nhiều thế hệ độc giả hình dung ra một trường đào tạo bí mật. Từ vài trường hợp được kể lại đến một chương trình huấn luyện chung cho mọi người là một bước suy diễn.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Có lẽ không chi tiết nào hấp dẫn người kể chuyện hơn hình ảnh một người sống nhiều năm giữa những người không biết ông ta là ai. Nhưng chính những câu chuyện ấy cũng đòi hỏi ta hỏi lại người chép sử đã biết được bí mật của nhân vật từ đâu.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Việc người Nizari từng dùng đến ám sát trong các cuộc đối đầu chính trị có cơ sở trong sử liệu. Điều khó xác định hơn là ai đã quyết định trong từng vụ và có bao nhiêu vụ bị gán cho họ chỉ vì tiếng tăm ấy.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Trong những bản tường thuật đề cao tinh thần hiệp sĩ, một cái chết bất ngờ ngay giữa đoàn tùy tùng thường được đặt đối lập với cái chết ngoài chiến trận.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "Nhưng nếu chỉ giữ lại sự đối lập giữa lòng can đảm và sự hèn nhát, ta bỏ mất một phần nguyên nhân khiến các tác giả thời ấy bối rối. Chính người ra tay cũng thường khó toàn mạng. Vì sao họ lại chấp nhận điều đó?\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Tiếng đồn về những người có thể xuất hiện ở bất kỳ đâu còn nuôi dưỡng sự nghi kỵ trong triều đình. Một khi đã tin rằng đối thủ có mặt ở khắp nơi, người ta rất dễ nhìn thấy bàn tay của họ trong cả những vụ việc chưa rõ thủ phạm.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Tình thế của một nhóm thiểu số bị vây ép giúp giải thích vì sao những người lãnh đạo cân nhắc cả những biện pháp như thế. Nó không cho phép ta kết luận rằng họ chưa từng có lựa chọn nào khác.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Trong lịch sử của Alamut còn có những lần thương lượng, đình chiến và thay đổi đồng minh. Tuy nhiên, câu chuyện về một cuộc thương lượng ít khi theo chân lữ khách đi xa bằng câu chuyện về một con dao.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "## Khu vườn của Marco Polo và lời đồn về cần sa\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Sau khi quân Mông Cổ chiếm Alamut, nhiều sách trong thư viện bị thiêu hủy. Sự mất mát ấy làm cho những gì còn lại càng đáng chú ý. Cùng với các bản chép về tôn giáo, người ta còn nhắc đến những dụng cụ phục vụ việc quan sát bầu trời.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Thực ra, những lời đồn đã lưu hành từ trước khi thư viện bị đốt. Sự mất cân đối về tư liệu khiến người đọc về sau dễ gặp lời của người đứng ngoài hơn lời của những người từng sống ở Alamut.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "### Khu vườn trên núi trong lời kể của Marco Polo\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Một trong những phiên bản có sức lan truyền mạnh nhất gắn với tên tuổi thương nhân thành Venice là Marco Polo (1254 – 1324). Ở đây, những lời đồn về một thứ thuốc và về lòng trung thành của các thuộc hạ được nối lại với nhau bằng một hình ảnh mới, khu vườn bí mật.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Theo câu chuyện ấy, vị thủ lĩnh được gọi là _Ông già trên núi_ cho các chàng trai uống một thứ thuốc khiến họ ngủ mê. Những người kể lại về sau còn gọi tên nhiều thứ thuốc khác nhau, từ cần sa đến thuốc phiện.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Đến đây người kể đưa các chàng trai đang mê ngủ đến một nơi hoàn toàn khác. Họ không biết mình đã đi bao xa, cũng không biết đã ở đó bao lâu.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Khi tỉnh dậy, các chàng trai thấy mình ở giữa một khu vườn mà trong lời kể của thương nhân thành Venice, cảnh vật được sắp đặt theo những mô tả về thiên đường, tức _Jannah_ trong tiếng Ả Rập.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Những thiếu nữ xinh đẹp đón họ. Người đọc được mời hình dung một nơi mà mọi ham muốn đều có thể được thỏa mãn.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Giữa những dòng sữa và mật ong, các chàng trai tin rằng mình đã đến thiên đường. Rồi đột ngột họ lại thấy mình ở bên ngoài khu vườn.\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Làm thế nào để trở lại? Trong truyện, chỉ một người biết câu trả lời. Đó là vị thủ lĩnh có thể hứa với họ rằng cánh cửa thiên đường sẽ mở lần nữa nếu họ chết trong khi làm nhiệm vụ.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Thế là chỉ trong một đoạn kể, người nghe được giải thích cả vì sao các chàng trai vâng lời lẫn vì sao họ không sợ chết. Chính chỗ ăn khớp quá đẹp ấy khiến câu chuyện dễ nhớ. Còn có ai đã tận mắt thấy khu vườn?\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Có một khó khăn nhỏ về thời gian. Khi quân Mông Cổ chiếm Alamut năm 1256, Marco Polo mới khoảng 2 tuổi. Đến khi ông đi qua Ba Tư vào đầu thập niên 1270, gần 2 thập niên đã trôi qua. Đoạn kể về khu vườn không phải lời chứng của người từng đứng xem một buổi thu nhận tín đồ ở Alamut.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Điều đáng hỏi ở đây là các chi tiết đã đi theo lộ trình nào trước khi đến với độc giả của Marco Polo.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Cũng không thể bác câu chuyện bằng cách bảo rằng trên núi cao thì chẳng cây gì mọc được. Theo _Encyclopaedia Iranica,_ Hasan đã cho cải thiện việc canh tác và hệ thống tưới ở thung lũng Alamut để có thể tự túc lương thực.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Một thung lũng có nước tưới có thể có vườn. Điều cần chứng minh là có một khu vườn được dùng theo đúng cách mà câu chuyện mô tả. Một mảnh đất trồng được cây không trả lời câu hỏi ấy.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Vậy còn thứ thuốc khiến các chàng trai mê ngủ? Ở đây, người kể có một đầu mối tưởng chừng chắc chắn hơn cả địa hình. Họ có một cái tên.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "### Từ Hashīshīn có chứng minh việc dùng thuốc?\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Điều khiến lời kể về khu vườn có vẻ đáng tin là người ta tìm thấy ngay trong tên gọi một chi tiết tưởng như có thể kiểm chứng. Chữ _hashīshīn_ nghe rất gần với tên gọi thứ nhựa lấy từ cây cần sa.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Một chi tiết thường được nhắc đến khi nói về kỷ luật ở Alamut là số phận hai người con của Hasan. Theo tiểu sử của ông trong _Encyclopaedia Iranica,_ Hasan đã cho xử tử cả hai, một người bị cáo buộc giết người, người kia bị nghi uống rượu.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "Câu chuyện về hai người con cho ta biết các tác giả đã khắc họa sự nghiêm khắc của Hasan đến đâu. Nó cũng không thể thay cho bằng chứng về những việc từng diễn ra ở mọi thành trì trong suốt hơn một thế kỷ.\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Có một sự đảo ngược khá thú vị ở đây. Trong một số nguồn, điều khiến người ta tìm đến Hasan chính là nếp sống khắc khổ mà họ coi là biểu hiện của một đức tin chân thành.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Nếu chỉ thay chân dung những kẻ mê thuốc bằng chân dung những con người không hề có ham muốn trần tục, ta lại một lần nữa gán cho mọi người trong cộng đồng cùng một tính cách.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Sử gia Farhad Daftary lưu ý rằng ngay cả những nguồn Hồi giáo đương thời có thái độ thù địch với người Ismaili cũng không ghi nhận việc dùng thuốc có hệ thống để thúc đẩy các fida’i nhận nhiệm vụ. Một lời miệt thị cho ta biết thái độ của người dùng nó, chứ không cho ta biết người bị gọi như vậy đã uống gì.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "### Khi một lời đồn trở thành kiến thức về phương Đông\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Dưới góc nhìn phê phán lối hình dung phương Đông như một thế giới xa lạ và bí hiểm, điều đáng chú ý là cách một câu chuyện được nhắc đi nhắc lại. Độc giả có thể bắt gặp nó trong nhiều cuốn sách mà không biết các tác giả đều dựa vào cùng một lời kể.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "## Những vụ ám sát và những liên minh ít được kể\r\n"
+          ]
+        ],
+        [
+          230,
+          1,
+          [
+            "Ta biết có những nhân vật quyền thế đã chết dưới tay các fida’i. Nhưng con số những người đương thời tin rằng mình có thể là nạn nhân tiếp theo hẳn lớn hơn nhiều. Khoảng cách giữa hiểm họa thực tế và cảm giác bị đe dọa cũng là một phần của câu chuyện.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Có những trường hợp một hiệp ước giúp các bên có thêm thời gian. Có những trường hợp cái chết của một người lại làm thay đổi tương quan giữa nhiều phe. Khó đọc nhất có lẽ là những vụ mà ngay cả người đương thời cũng không biết chuyện gì đã xảy ra đằng sau cánh cửa triều đình.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "### Những lời đồn trong triều đình Seljuk\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Trong những câu chuyện về các fida’i ở triều đình, người nghe thường được mời hình dung một nhân vật am hiểu tiếng nói, phong tục và nghi thức đến mức không ai nhận ra ông ta đến từ đâu. Chuyện một người có thể đóng vai ấy và chuyện mọi người giữ chức vụ cao đều có thể là người của Alamut là hai điều rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Một giai thoại thường được nhắc đến là chuyện Qiwam làm tể tướng cho hoàng tử Mahmud của nhà Seljuk vào thập niên 1090. Theo lời kể này, ông là người của phía Ismaili. Cả chức vụ lẫn mối liên hệ ấy đều cần được đối chiếu trước khi coi câu chuyện là bằng chứng về tầm hoạt động của Alamut.\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Tể tướng, tức _vizier,_ là người có thể tác động đến nhiều quyết định của triều đình. Đó cũng là lý do để một lời đồn về lòng trung thành của người giữ chức vụ ấy có sức nặng đặc biệt.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Trong phiên bản kể về Qiwam, chỉ cần ông làm cho một quyết định bất lợi bị trì hoãn là những người ở xa triều đình đã có thêm thời gian. Sức hấp dẫn của câu chuyện nằm ở chỗ kết quả được quyết định trước khi trận đánh bắt đầu.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "Nhưng nếu một chiến dịch không diễn ra, làm sao phân biệt được đó là kết quả của sự can thiệp bí mật hay đơn giản vì những người trong triều không thống nhất được với nhau?\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Lời buộc tội một viên quan ngầm theo phe đối địch có thể làm ông ta mất uy tín ngay cả khi chưa có bằng chứng. Những người đang tranh giành chức vụ trong triều cũng có lý do riêng để lan truyền một tin như thế.\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "Người ta đôi khi gọi khả năng gây ảnh hưởng mà chưa phải giao chiến là quyền lực mềm. Với trường hợp này, cách gọi ấy dễ gây nhầm. Sức ép của một lời đe dọa không giống sức thu hút khiến người khác tự nguyện làm theo.\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "### Những cái chết được nhiều người chứng kiến\r\n"
+          ]
+        ],
+        [
+          264,
+          1,
+          [
+            "Cái chết của Conrad xứ Montferrat được kể đi kể lại trong những tác phẩm về cuộc Thập tự chinh thứ 3. Nếu chỉ đọc những trang ấy, người ta dễ tưởng đối tượng của các vụ ám sát phần lớn là các lãnh chúa Kitô giáo.\r\n"
+          ]
+        ],
+        [
+          266,
+          1,
+          [
+            "Thực ra, một trong những nạn nhân nổi tiếng nhất là Nizam al–Mulk (1018 – 1092), tể tướng của nhà Seljuk. Ông bị giết năm 1092, nghĩa là trước cả cuộc tranh chấp kế vị tạo nên tên gọi Nizari. Gọi vụ này là một phần lịch sử Alamut chính xác hơn là hình dung một tổ chức mang sẵn tên gọi về sau.\r\n"
+          ]
+        ],
+        [
+          274,
+          1,
+          [
+            "Cái chết công khai là thứ vũ khí gieo rắc nỗi kinh hoàng tối thượng, làm tê liệt ý chí chiến đấu của những kẻ kế nhiệm.\r\n"
+          ]
+        ],
+        [
+          276,
+          1,
+          [
+            "Ở Tyre năm 1192, Conrad vừa được chọn làm vua Jerusalem thì bị 2 người đàn ông tấn công. Nhiều bản tường thuật tả họ mặc đồ tu sĩ. Trong trí tưởng tượng của những người kể lại, chiếc mũ trùm đầu và tấm áo rộng đã trở thành phần mở màn của câu chuyện.\r\n"
+          ]
+        ],
+        [
+          278,
+          1,
+          [
+            "Hãy thử đọc đoạn sau như một cảnh dựng lại. Hai người trông như tu sĩ đang chờ Conrad. Trong câu chuyện mà độc giả đã biết trước đoạn kết, họ là những người được _Ông già trên núi_ phái đến.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "Conrad ngã xuống. Trong bản kể đầy kịch tính ấy, ngay cả con dao cũng có khắc chữ và cái chết trở thành một lời nhắn của _Ông già trên núi._\r\n",
+            "\r\n",
+            "Bước ra khỏi cảnh kể, ta gặp lại một câu hỏi mà những chi tiết sống động kia không trả lời được. Ai đứng sau vụ giết Conrad? Những lời buộc tội các đối thủ khác nhau của ông cũng là một phần của cuộc tranh giành quyền lực khi ấy.\r\n"
+          ]
+        ],
+        [
+          296,
+          1,
+          [
+            "Tại Syria, một thỏa thuận đình chiến có thể giúp giữ đường đi đến các thành trì như Masyaf. Người hôm trước là đối thủ lại có thể là người mà hai bên cần nhờ đến để đối phó với một thế lực thứ ba.\r\n"
+          ]
+        ],
+        [
+          304,
+          1,
+          [
+            "## Những kết cục khác nhau ở Ba Tư và Syria\r\n"
+          ]
+        ],
+        [
+          306,
+          1,
+          [
+            "Ở Alamut, điều người ta nhớ nhất về Hasan có lẽ là uy tín của ông đối với các thuộc hạ. Nhưng những việc ít được nhắc đến hơn, như cải thiện hệ thống tưới nước và xây dựng thư viện, cũng cho thấy ông hình dung thế nào về tương lai của nơi mình ở.\r\n"
+          ]
+        ],
+        [
+          308,
+          1,
+          [
+            "Một vùng đất có thể chống đỡ được bao lâu nếu không có lương thực? Một cộng đồng dựa vào những người truyền giảng giáo lý làm thế nào để đào tạo thế hệ kế tiếp nếu không có sách?\r\n"
+          ]
+        ],
+        [
+          310,
+          1,
+          [
+            "Những câu hỏi ấy còn theo người Nizari đến tận Syria. Ở đây, việc sống bên cạnh các thế lực đang tranh giành từng vùng đất buộc các thủ lĩnh địa phương phải tự cân nhắc khi nào nên đối đầu và khi nào nên thương lượng.\r\n"
+          ]
+        ],
+        [
+          312,
+          1,
+          [
+            "Cùng thuộc một cộng đồng tôn giáo, những người ở hai vùng núi không phải lúc nào cũng gặp cùng một đối thủ. Ngày họ mất quyền làm chủ các thành trì cũng không trùng nhau.\r\n"
+          ]
+        ],
+        [
+          314,
+          1,
+          [
+            "### Từ Hasan Sabbah đến Rashid al–Din Sinan\r\n"
+          ]
+        ],
+        [
+          318,
+          1,
+          [
+            "Hasan Sabbah không chỉ là một nhà thần học uyên bác mà còn là một [kiến trúc sư](https://nhavan.vn/bai-viet/nhung-ngoi-nha-nho) vĩ đại của nghệ thuật chiến tranh tâm lý. Ông thấu hiểu rằng bạo lực thuần túy, nếu không đi kèm với một hệ tư tưởng vững chắc và một chiến lược ngoại giao khôn khéo, sẽ nhanh chóng dẫn đến sự diệt vong.\r\n"
+          ]
+        ],
+        [
+          322,
+          1,
+          [
+            "Sự khắc khổ trong đời sống của Hasan và lý tưởng tôn giáo ông theo đuổi là những nét thường được nhắc lại trong chân dung người đứng đầu Alamut. Chúng góp phần giải thích uy tín của ông nhưng không đủ để ta biết ông đã quyết định những gì trong từng vụ việc.\r\n"
+          ]
+        ],
+        [
+          324,
+          1,
+          [
+            "Vài thập niên sau khi Hasan mất, Rashid al–Din Sinan trở thành người lãnh đạo cộng đồng Nizari ở Syria. Chính ở đây, trong nửa sau thế kỷ XII, câu chuyện về _Ông già trên núi_ bắt đầu lan rộng trong giới chép sử các cuộc Thập tự chinh.\r\n"
+          ]
+        ],
+        [
+          326,
+          1,
+          [
+            "Rashid al–Din Sinan, người thường được biết đến với biệt danh _Ông Già trên Núi_ trong các biên niên sử của quân Thập tự chinh, đã tiếp nối xuất sắc di sản này, duy trì sự độc lập của giáo phái tại khu vực Syria thông qua những liên minh phức tạp và những chiến dịch ám sát làm rung chuyển cả Hồi giáo lẫn Cơ Đốc giáo.\r\n"
+          ]
+        ],
+        [
+          328,
+          1,
+          [
+            "Dù vậy, tiếng tăm của một thủ lĩnh không thay được quân đội, lương thực và tường thành. Những giới hạn của sức mạnh quân sự, đôi khi được gọi là quyền lực cứng, bộc lộ rõ khi một đối thủ quyết định tiến quân.\r\n"
+          ]
+        ],
+        [
+          332,
+          1,
+          [
+            "Khả năng canh tác trong thung lũng giúp người giữ thành bớt phụ thuộc vào nguồn tiếp tế từ bên ngoài. Tuy nhiên, có đủ lương thực qua một mùa vây hãm không đồng nghĩa với việc có thể nuôi một đạo quân lớn đi chinh chiến xa nhà.\r\n"
+          ]
+        ],
+        [
+          334,
+          1,
+          [
+            "Tuy vậy, các thành trì không đứng riêng rẽ như những hòn đảo. Người Nizari đã nhiều lần giành được các vị trí mới, kể cả ở gần những trung tâm quyền lực Seljuk.\r\n"
+          ]
+        ],
+        [
+          336,
+          1,
+          [
+            "Chiếm thêm một tòa thành và giữ được đường liên lạc thường xuyên tới đó là hai việc khác nhau. Nhìn trên bản đồ, người ta dễ đếm được số thành hơn là biết phải mất bao lâu mới có tin từ thành này đến thành khác.\r\n"
+          ]
+        ],
+        [
+          342,
+          1,
+          [
+            "Nhưng điều làm một cuộc vây hãm chấm dứt đôi khi lại nằm ngoài tầm mắt của cả người giữ thành lẫn người đứng ngoài quan sát.\r\n"
+          ]
+        ],
+        [
+          344,
+          1,
+          [
+            "Chẳng hạn, nếu một đạo quân bỗng rời khỏi chân thành khi chưa chiếm được nó, bên nào có quyền tự nhận mình đã thắng?\r\n"
+          ]
+        ],
+        [
+          346,
+          1,
+          [
+            "### Vì sao Saladin rút khỏi Masyaf?\r\n"
+          ]
+        ],
+        [
+          348,
+          1,
+          [
+            "Năm 1176, Saladin đem quân vây thành Masyaf ở Syria. Phải 11 năm nữa ông mới chiếm lại Jerusalem. Còn Alamut, trung tâm của người Nizari ở Ba Tư, nằm cách chiến trường này rất xa.\r\n"
+          ]
+        ],
+        [
+          350,
+          1,
+          [
+            "Trước đó, Saladin đã thoát chết trong những vụ mưu sát được quy cho người Nizari. Trong lúc ông mở rộng quyền lực ở Syria, các thành trì do Sinan kiểm soát trở thành một mối bận tâm ở ngay gần những vùng ông vừa chiếm được.\r\n"
+          ]
+        ],
+        [
+          352,
+          1,
+          [
+            "Cuộc vây thành diễn ra trong thời gian ngắn. Có bản tường thuật tính rằng quân Saladin chỉ ở lại khoảng một tuần. Điều ít gây tranh cãi hơn số ngày là kết quả. Saladin rút quân và Masyaf vẫn nằm trong tay người Nizari.\r\n"
+          ]
+        ],
+        [
+          354,
+          1,
+          [
+            "Dao găm không thể đâm thủng những cỗ máy bắn đá. Vậy vì sao một người có thể huy động một đạo quân lớn lại bỏ dở cuộc vây hãm? Những người kể chuyện về Sinan có sẵn một lời giải thích.\r\n"
+          ]
+        ],
+        [
+          356,
+          1,
+          [
+            "Trong phiên bản được lưu truyền rộng rãi, điều khiến Saladin đổi ý xảy ra ngay trong lều của ông.\r\n"
+          ]
+        ],
+        [
+          358,
+          1,
+          [
+            "Chuyện kể rằng khi tỉnh giấc, Saladin thấy một con dao để ngay cạnh chỗ nằm. Nếu một người có thể đến gần ông tới mức ấy rồi rời đi, chẳng phải thông điệp đã quá rõ rồi sao? Trong giai thoại này, con dao không cần đụng đến ai mà vẫn khiến cả một đạo quân quay về.\r\n"
+          ]
+        ],
+        [
+          360,
+          1,
+          [
+            "Nhưng một lời cảnh cáo trong đêm không phải cách giải thích duy nhất. Có tài liệu nhắc đến vai trò trung gian của người cậu Saladin, người cai trị Hama. Tình thế quân sự ở những nơi khác cũng có thể đã ảnh hưởng đến quyết định rút quân.\r\n"
+          ]
+        ],
+        [
+          362,
+          1,
+          [
+            "Sự khác nhau giữa những lời kể ấy còn cho ta thấy mỗi bên muốn lưu lại điều gì. Với những người tưởng nhớ Sinan, việc một đạo quân rút khỏi chân thành có thể trở thành bằng chứng cho quyền năng phi thường của vị thủ lĩnh.\r\n"
+          ]
+        ],
+        [
+          364,
+          1,
+          [
+            "Đến nửa sau thế kỷ XIII, nơi người ta tin rằng Sinan từng đứng quan sát cuộc vây hãm đã gắn với những câu chuyện về phép lạ.\r\n"
+          ]
+        ],
+        [
+          366,
+          1,
+          [
+            "Lịch sử của một địa điểm tưởng niệm giúp ta biết thêm về sức sống của những câu chuyện ấy. Nó không đủ để xác nhận từng việc đã diễn ra trong lều Saladin.\r\n"
+          ]
+        ],
+        [
+          368,
+          1,
+          [
+            "Có một điểm đáng nhớ hơn cả. Masyaf vượt qua cuộc vây hãm năm 1176. Những thành trì cuối cùng của người Nizari ở Syria còn giữ được quyền tự chủ tới gần một thế kỷ sau.\r\n"
+          ]
+        ],
+        [
+          370,
+          1,
+          [
+            "### Khi quân Mông Cổ chiếm Alamut\r\n"
+          ]
+        ],
+        [
+          372,
+          1,
+          [
+            "Trong khi ký ức về Sinan dần khoác màu sắc huyền thoại ở Syria, tại Ba Tư, các thủ lĩnh Nizari phải đối diện với một thế lực mới từ phía đông.\r\n"
+          ]
+        ],
+        [
+          376,
+          1,
+          [
+            "Ở Alamut, uy tín được gây dựng qua nhiều cuộc đối đầu với nhà Seljuk khó có thể cho người giữ thành biết đối phương lần này sẽ hành động ra sao.\r\n"
+          ]
+        ],
+        [
+          378,
+          1,
+          [
+            "Nhìn ngược lại từ kết cục năm 1256, ta dễ có cảm giác không pháo đài nào có thể chống nổi quân Mông Cổ. Người sống vào lúc ấy lại phải cân nhắc việc thương lượng hay cố thủ khi chưa biết số phận của những thành trì khác.\r\n"
+          ]
+        ],
+        [
+          380,
+          1,
+          [
+            "Trong những câu chuyện kể về cuộc đối đầu này cũng xuất hiện lời đồn về âm mưu ám sát các nhân vật cao cấp của đế quốc Mông Cổ.\r\n"
+          ]
+        ],
+        [
+          382,
+          1,
+          [
+            "Một lần nữa, ta phải phân biệt giữa nỗi lo của người tin rằng mình bị đe dọa và những gì có thể biết về quyết định của phía Alamut.\r\n"
+          ]
+        ],
+        [
+          384,
+          1,
+          [
+            "Nếu chỉ dựa vào một lời đồn để giải thích vì sao quân Mông Cổ tiến vào các vùng đất của người Nizari, ta bỏ qua cả một chiến dịch mở rộng lãnh thổ đã diễn ra trên nhiều mặt trận.\r\n"
+          ]
+        ],
+        [
+          386,
+          1,
+          [
+            "Tại Ba Tư, người chỉ huy chiến dịch của quân Mông Cổ là Húc Liệt Ngột, còn được gọi là Hülegü. Các thành trì của người Nizari không cùng thất thủ trong một trận đánh.\r\n"
+          ]
+        ],
+        [
+          388,
+          1,
+          [
+            "Năm 1256, Alamut rơi vào tay quân Mông Cổ. Một phần thành bị phá hủy, nhiều sách bị đốt. Với sự sụp đổ của trung tâm quyền lực này, lịch sử nhà nước Nizari ở Ba Tư đi đến một bước ngoặt mà những người sống sót phải mất nhiều thế hệ để vượt qua.\r\n"
+          ]
+        ],
+        [
+          390,
+          1,
+          [
+            "Đối với những cộng đồng phải chịu cảnh tàn sát và ly tán, mất một thành trì còn có nghĩa là mất nhà cửa và nơi nương tựa. Một số người phải che giấu thân phận. Nhưng người Nizari vẫn tiếp tục đời sống tôn giáo của mình sau khi nhà nước ở Alamut sụp đổ.\r\n"
+          ]
+        ],
+        [
+          392,
+          1,
+          [
+            "Tại Syria, đến năm 1273, những thành trì cuối cùng mới đầu hàng Baybars, vị sultan của nhà Mamluk. Hai tấm bản đồ ta đặt cạnh nhau lúc đầu vì thế còn phải ghi hai niên đại khác nhau.\r\n"
+          ]
+        ],
+        [
+          394,
+          1,
+          [
+            "## Điều một con dao không kể được\r\n"
+          ]
+        ],
+        [
+          396,
+          1,
+          [
+            "Nếu dừng câu chuyện ở năm 1256, ta sẽ thấy thư viện cháy và cánh cổng thành đổi chủ. Nếu dừng ở năm 1273, ta sẽ thấy thêm những thành trì khác trên đất Syria phải đầu hàng. Không năm nào trong hai năm ấy là năm cuối cùng của người Nizari.\r\n"
+          ]
+        ],
+        [
+          398,
+          1,
+          [
+            "Có những vụ ám sát đã làm thay đổi số phận của nhiều người. Tách chúng khỏi huyền thoại về khu vườn không có nghĩa là coi nhẹ cái chết của nạn nhân hay sự kinh hoàng của những người có mặt.\r\n"
+          ]
+        ],
+        [
+          400,
+          1,
+          [
+            "Nhưng cũng không thể từ những cái chết ấy mà viết tiểu sử cho mọi người từng sống trong thung lũng Alamut. Cùng một pháo đài có thể là nơi ban ra một mệnh lệnh, nơi giữ một bản chép tay và nơi người dân tìm đến khi có chiến tranh.\r\n"
+          ]
+        ],
+        [
+          402,
+          1,
+          [
+            "Trong hơn một thế kỷ rưỡi từ khi Hasan nắm giữ Alamut đến khi quân Mông Cổ tiến vào, người ta đã phải nuôi sống những người trong thành, giữ đường liên lạc với những vùng ở xa và nhiều lần thương lượng với đối thủ.\r\n"
+          ]
+        ],
+        [
+          404,
+          1,
+          [
+            "Danh tiếng đáng sợ có lúc giúp người ta tránh một cuộc đối đầu. Có lúc chính danh tiếng ấy lại khiến họ bị quy trách nhiệm về những việc chưa biết rõ thủ phạm.\r\n"
+          ]
+        ],
+        [
+          406,
+          1,
+          [
+            "Còn trong ngôn ngữ, một chuyện khác đã xảy ra. Cái tên mà đối thủ dùng để gọi một cộng đồng dần trở thành một từ chỉ kẻ giết người. Người dùng từ ấy hôm nay thậm chí không cần biết Alamut nằm ở đâu.\r\n"
+          ]
+        ],
+        [
+          408,
+          1,
+          [
+            "Một con dao đôi khi có giá trị hơn cả ngàn quân lính. Trong trí nhớ của người đời, có lẽ nó còn lấn át cả một thư viện.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T16:07:28.181282+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G33 · lo05 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-02T16:07:28.181282+07:00"
+}

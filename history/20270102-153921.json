@@ -1,0 +1,587 @@
+{
+  "session_id": "20270102-153921",
+  "started": "2027-01-02T15:39:21.226947+07:00",
+  "version": "1.3.29",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "ban-ve-trung-co.md": {
+      "before": "6f5434c23b9fbbc16da668eaceeeedcc416f6dcb12bfe1dfa18982a71efd2bd4",
+      "state": "qa-required",
+      "summary": "Bản vẽ kiến trúc trong tu viện thế kỷ XII",
+      "body_review": {
+        "before": 8357,
+        "after": 7099,
+        "exception": null
+      },
+      "reason": "Sửa người Scotland, phòng tu, giới hạn của văn bản, compa, mặt cắt và tuyên bố phát minh. Đối chiếu Aeon, Kane, Sáng Thế và Cambridge. Loại 403 tại 03-source.json, 03-check.json mục 0 và 2. Tra lịch sử bản vẽ kiến trúc, đi sâu một trường hợp thay vì bao quát mọi công trình trung cổ. Websearch tiếng Việt Hugh Saint Victor bản vẽ kiến trúc con tàu Noah Kinsella tu sĩ Paris: thấy chính trang, chưa thấy bài tiếng Việt độc lập tương ứng. Aeon giải thích phép biểu diễn, Kane khảo lịch sử con tàu, Cambridge khảo hình tượng. Điểm riêng là cách đọc một cổng qua nhiều hình. Chưa xác nhận SERP Google. Đo lại cùng URL và truy vấn sau thu thập.",
+      "checks": "Tự kiểm phần sửa, bằng chứng, SHA, YAML, ảnh, neo, render, heading, EOF. QA tổng kiểm: Kiểm lại bản dịch nhan đề, niên đại các thủ bản và chú giải, hình Apocalypse và Kircher, các neo còn lại. Kane xuất bản sau ngày bài, chỉ dùng để kiểm giai thoại hồi tố.",
+      "sources": [
+        "v1.3.29 · b238e45ea685",
+        "Mốc 20270102-152726 · 6f5434c23b9fbbc16da668eaceeeedcc416f6dcb12bfe1dfa18982a71efd2bd4",
+        "https://aeon.co/essays/the-surprising-history-of-architectural-drawing-in-the-west",
+        "https://www.nybooks.com/online/2025/05/24/one-cubit-at-a-time/",
+        "https://www.biblegateway.com/passage/?search=Genesis%206%3A14-16&version=NRSVUE",
+        "https://www.cambridge.org/core/journals/studies-in-church-history/article/abs/hugh-of-st-victor-isaiahs-vision-and-de-arca-noe/26E7248A255B5028E7FC3ADB30C18AEF",
+        "20270102-134031.csv · lịch sử bản vẽ kiến trúc",
+        "20270102-134734.csv · kiến trúc thời trung cổ"
+      ],
+      "after": "7813038d3b539cb45be26d8c8871be61fe3d2e081a577e451c0511af3632d016",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Bản vẽ kiến trúc trong tu viện thế kỷ XII\r\n",
+            "description: Từ con tàu của Noah đến ngôi đền trong thị kiến của Ezechiel, hai thầy trò ở Paris đã dùng mặt bằng và mặt cắt để đọc những dòng Kinh Thánh như thế nào?\r\n"
+          ]
+        ],
+        [
+          17,
+          0,
+          [
+            "  - kien truc\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "_Vì sao một người chú giải Kinh Thánh lại phải biết vẽ mặt bằng? Câu chuyện bắt đầu từ những chiếc thuyền neo bên bờ sông Seine ở Paris._\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Theo một giai thoại, một buổi sáng đầu thế kỷ XII, Hugh của Saint Victor, nhà thần học mất năm 1141, rời phòng riêng trong tu viện và đi dạo dọc bờ sông. Nhìn những chiếc thuyền trước mặt, ông chợt nghĩ đến một [vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) từng làm khó bao thế hệ độc giả. Con tàu của Noah trông như thế nào?\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Hugh chú ý đến sống thuyền. Đọc lại những chỉ dẫn trong sách Sáng Thế, ông có thể biết con tàu dài bao nhiêu, rộng và cao chừng nào. Nhưng nếu phải vẽ đường viền thân tàu, ông sẽ đưa ngòi bút đi theo đường cong nào? Hay cứ nối các góc lại thành một cái hộp?\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Ta có thể đọc lướt qua chỗ ấy mà chẳng thấy thiếu điều gì. Người cầm bút vẽ thì phải chọn.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "## Bản vẽ kiến trúc trong sách chú giải Kinh Thánh\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Người tìm đến tu viện Saint Victor để lần theo lịch sử bản vẽ kiến trúc sẽ gặp hai thầy trò. Hugh viết những lời chỉ dẫn tỉ mỉ để người đọc hình dung con tàu. Học trò ông, Richard của Saint Victor, một tu sĩ người Scotland mất năm 1173, lại để cho người đọc xem cùng một công trình từ nhiều phía.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Trong cuốn _God’s Own Language: Architectural Drawing in the Twelfth Century_ (Karl Kinsella, 2023), sử gia nghệ thuật Karl Kinsella lần theo dấu vết của cách vẽ ấy trong những bản thảo mà thoạt nhìn, ít ai nghĩ đến khi đi tìm tài liệu về kiến trúc.\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Từ thời La Mã, Vitruvius đã bàn đến mặt bằng và mặt đứng trong _De architectura._ Vậy điều gì đáng chú ý ở những hình vẽ của Richard, hơn một nghìn năm sau?\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "Chẳng hạn, muốn biết một lối đi dẫn tới đâu, hãy nhìn mặt bằng. Muốn biết khi bước qua cổng, trên đầu ta còn những tầng nào, hãy nhìn hình cắt qua công trình. Người đọc có thể đi từ hình này sang hình kia để kiểm tra xem các bộ phận ăn khớp với nhau ra sao.\r\n",
+            "\r\n",
+            "Với Richard, vẽ cũng là một cách trình bày cách hiểu của mình về một đoạn văn. Khi đường kẻ đã nằm trên trang giấy, người đọc có thể chỉ ngay vào một chỗ và hỏi vì sao ông đặt bức tường ở đây.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "## Con tàu của Noah trông như thế nào?\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Trở lại với những chiếc thuyền trên sông Seine. Dù không biết buổi đi dạo ấy có thật hay không, ta vẫn có thể thử làm công việc mà giai thoại gán cho Hugh. Hãy nhìn một chiếc thuyền từ bên bờ rồi hình dung phần thân chìm dưới nước.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Một người quen nhìn những con thuyền đóng ở Paris có thể dễ dàng vẽ thêm vào đó những chi tiết mà người thợ ở địa phương vẫn làm. Nhưng lấy gì để biết Noah cũng đóng thuyền theo lối ấy?\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Khó khăn còn nằm ở chỗ Hugh đã có trước mắt những cách giải thích rất có uy tín, trong đó có cách đọc của Thánh Augustinô (354 – 430). Không phải người chú giải nào cũng đặt cùng một câu hỏi khi đọc đến những con số trong sách Sáng Thế.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Với Hugh, đọc câu chuyện ấy theo nghĩa đen cũng là một cách tìm hiểu ý nghĩa tôn giáo của nó. Trước khi hỏi con tàu tượng trưng cho điều gì, ông muốn biết các bộ phận của nó có thể ghép lại với nhau như thế nào.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "### Kích thước nào còn thiếu trên bản vẽ?\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Sách Sáng Thế, chương 6, từ câu 14 đến câu 16, cho biết con tàu dài 300 cubit, rộng 50 và cao 30. Cubit là đơn vị đo chiều dài dựa trên độ dài cẳng tay. Dù chưa quy ra mét, ta đã có thể vẽ một hình chữ nhật dài gấp 6 lần chiều rộng để thử hình dung mặt bằng.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Bản dịch NRSVUE còn nhắc đến mái, cửa bên hông và 3 tầng. Nhưng những chỉ dẫn ấy chưa cho ta một hình cắt duy nhất. Nhìn từ đầu tàu, hai bên thành sẽ đứng thẳng, nghiêng vào trong hay uốn cong khi xuống gần đáy?\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Một người vẽ có thể giữ nguyên cả 3 số đo mà vẫn tạo ra những khoang có sức chứa rất khác nhau. Đặt các cặp động vật vào từng tầng, sự khác biệt ấy lập tức trở nên đáng kể.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Có thể hình dung sự khác biệt qua hai cách giải thích từng được các học giả Kitô giáo bàn đến: Một cho rằng đó là một [kim tự tháp](https://nhavan.vn/bai-viet/kim-tu-thap-co-dai) dài thon, và lý thuyết còn lại miêu tả nó như một chiếc thuyền đáy phẳng dài.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Origen từng hình dung con tàu có dạng chóp. Augustinô vừa quan tâm đến ý nghĩa biểu tượng của các số đo vừa bàn đến cách tính xem có đủ chỗ cho muôn loài hay không. Khi Hugh đặt câu hỏi về hình dáng con tàu, ông đã tham dự vào một cuộc tranh luận kéo dài nhiều thế kỷ.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Trong cách đọc ấy, việc đo đạc không làm suy giảm ý nghĩa thiêng liêng của con tàu. Nếu Noah đã nhận được những chỉ dẫn có thể làm theo, người chú giải có lý do để hỏi từng chi tiết có tác dụng gì.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Để trình bày cách hiểu của mình, Hugh cần một [công cụ](https://nhavan.vn/bai-viet/tiep-nhan-cai-moi) giúp người đọc theo dõi nhiều quan hệ cùng lúc. Người ta có thể tả từng tầng một, từ dưới lên trên. Nhưng muốn thấy các tầng nằm gọn trong thân tàu ra sao, một hình vẽ lại có ích hơn.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Ở đây cần phân biệt bức hình Hugh dùng để giảng giải với bản mô tả cách vẽ còn truyền lại. Bức hình đã thất lạc. Từ những chỉ dẫn trong văn bản, ta biết con tàu còn nằm trong một hình ảnh rộng hơn bao gồm cả vũ trụ và hình Chúa Kitô. Đọc bản hướng dẫn ấy đôi lúc cũng khó như giải nghĩa những ẩn dụ trong bài giảng.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Cứ thử giữ trong đầu vị trí của từng khoang khi đọc hết một lượt những lời chỉ dẫn ấy. Đến lúc trở lại khoang đầu tiên, hẳn ta đã muốn có sẵn trên bàn một cây thước và một tờ giấy.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "### Hình học giúp người đọc hình dung các khoang tàu\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Sự can thiệp của tư duy toán học không nhằm mục đích thay thế niềm tin tôn giáo, mà để cung cấp một bộ công cụ giải mã những thông điệp thiêng liêng được mã hóa dưới dạng số liệu. Bằng cách áp dụng các nguyên tắc hình học cơ bản, những người diễn giải Kinh Thánh hy vọng có thể tái lập lại bản thiết kế nguyên thủy mà Chúa đã trao cho Noah.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Quá trình này đánh dấu sự thăng hoa của các bộ môn khoa học tự nhiên trong môi trường học thuật của các tu viện, nơi toán học không chỉ là công cụ tính toán mà còn là phương tiện để tiếp cận gần hơn với chân lý của đấng sáng tạo.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Việc ứng dụng toán học vào giải nghĩa không gian đã dẫn đến sự ra đời của các đại diện hình ảnh theo phong cách gọn gàng và mang tính sơ đồ. Những hình ảnh này tập trung truyền tải hình dáng tổng thể của cấu trúc, được tăng cường độ chính xác bằng việc sử dụng các công cụ hình học như compa. Một ví dụ điển hình là bản sao của cuốn _Apocalypse_ từ đầu thế kỷ XII, chứa một hình vẽ của con thuyền Noah, trong đó các loài động vật được sắp xếp thành từng cặp bên trong các khoang riêng biệt.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "### Từ chiếc hòm trên bích họa đến con tàu nhiều tầng\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Sự tiến hóa của bản vẽ kiến trúc có thể được quan sát rõ nét thông qua sự thay đổi trong cách mô tả hình dáng con thuyền Noah qua các thời kỳ lịch sử. Trong giai đoạn đầu của Kitô giáo, các đại diện về con thuyền thường mang tính biểu tượng cao hơn là mô tả kỹ thuật đóng tàu. Chẳng hạn, một bức bích họa từ thế kỷ III miêu tả con thuyền chỉ như một chiếc hộp đơn giản, phản ánh thuật ngữ tiếng Hebrew có nghĩa là _hòm_ hoặc _hộp._ Trong trường hợp này, con thuyền là sự hợp nhất trực tiếp giữa [từ ngữ](https://nhavan.vn/bai-viet/trao-doi-von-tu) và hình ảnh, một trò chơi chữ bằng thị giác mà ở đó, cấu trúc vật lý và không gian ít được nhấn mạnh.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Ta sẽ chẳng biết chiếc hòm ấy nổi thế nào nếu chỉ nhìn vào bức tranh. Nhưng có lẽ người vẽ chỉ cần người xem nhận ra Noah. Một hình ảnh dùng để nhận diện nhân vật và một hình ảnh giúp ta đếm số khoang trên tàu có thể khác nhau ngay cả khi người vẽ cùng đọc một văn bản.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Quá trình chuyển dịch này đạt đến đỉnh cao ở các thế kỷ sau, khi sự phát triển công nghệ cho phép các nghệ sĩ áp dụng các [phương pháp luận khoa học](https://nhavan.vn/bai-viet/nhan-thuc-khoa-hoc) vào việc tái tạo hình ảnh quá khứ. Trong các tác phẩm của Athanasius Kircher (1602 – 1680) vào cuối thế kỷ XVII, con thuyền được thể hiện qua hàng loạt bản vẽ, phối cảnh chi tiết và ấn tượng với nhiều kích thước được ghi cụ thể.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "## Vì sao bản vẽ được lưu giữ trong tu viện?\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Việc dùng bản vẽ trong sách chú giải không chỉ là một giải pháp kỹ thuật nhằm đối phó với những giới hạn của ngôn ngữ văn bản, mà sâu xa hơn, nó được định hình bởi một thế giới quan tôn giáo đặc thù của thời trung cổ. Từ những quan sát thực tế bên bờ sông Seine, tư duy của các học giả tại tu viện Saint Victor đã mở rộng sang một phạm trù mang tính triết học và thần học sâu sắc hơn: Kiến trúc chính là ngôn ngữ mà đấng tối cao sử dụng để giao tiếp với [nhân loại](https://nhavan.vn/bai-viet/dong-vat-bac-cao).\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Từ chỗ còn rất ít hình vẽ đến chỗ kết luận người đương thời ít vẽ là một bước khá dài. Hãy thử nghĩ đến số phận của hai bản phác thảo cùng một cánh cổng. Một hình được người thợ vạch ra để hướng dẫn người phụ việc. Hình kia được chép cạnh một đoạn Kinh Thánh.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Người thợ có thể xóa hình ngay khi hai bên đã hiểu nhau. Người sao sách lại có lý do để chép cả hình lẫn chữ, vì thiếu một trong hai thì lời chú giải của Richard trở nên khó hiểu.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Việc thấu hiểu tính vật chất của các công trình kiến trúc Kinh Thánh, đặc biệt là con thuyền Noah, trở thành một nhiệm vụ học thuật mang tính sống còn đối với các trí thức như Hugh. Thực tế vật lý, vật chất và lịch sử của con thuyền đối với một người như Hugh rất quan trọng để biết và hiểu, bởi vì thông qua đó, nhân loại có thể hiểu rõ hơn về Chúa và tư duy hình học của Ngài.\r\n"
+          ]
+        ],
+        [
+          144,
+          1,
+          [
+            "### Khoảng trống trong lịch sử bản vẽ\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Đặt chuyên luận của Vitruvius ở thế kỷ I TCN cạnh tác phẩm về kiến trúc của Leon Battista Alberti (1404 – 1472), người ta dễ thấy một khoảng cách hơn một thiên niên kỷ. Khoảng cách ấy càng rõ nếu ta chỉ tìm những cuốn sách dành riêng cho kiến trúc.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Thử đổi câu hỏi. Thay vì tìm xem ai đã viết một chuyên luận về cách vẽ nhà, ta hãy tìm xem ai cần cho độc giả thấy một ngôi nhà từ nhiều phía. Khi ấy, sách chú giải của các tu sĩ cũng trở thành tư liệu về cách biểu diễn không gian.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Tuy nhiên, sự khan hiếm của các chuyên luận còn lưu lại trong khoảng thời gian đó tuyệt đối không nên bị hiểu là sự thờ ơ của thời đại đối với thực hành và quy trình thiết kế. Trái lại, sự quan tâm sâu sắc đối với kiến trúc vẫn không ngừng sục sôi nhưng được giữ ẩn giấu một cách an toàn bên trong các bức tường của những tu viện [châu Âu thời trung cổ](https://nhavan.vn/bai-viet/do-thai-trung-co).\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Trong những tu viện tĩnh lặng này, có cả một tiền sử phong phú của việc vẽ kiến trúc đang âm thầm hình thành, dù nó chưa bao giờ đóng một vai trò quan trọng hay trở thành trung tâm trong các nghiên cứu lịch sử nghệ thuật về chủ đề này, đặc biệt là nguồn gốc của nó trong thời kỳ trung cổ trung tâm. Các tu viện không chỉ là nơi chép kinh thánh mà còn là những trung tâm trí thức, nơi toán học, hình học và tư duy thiết kế được nghiên cứu như một phương tiện để tôn vinh sự hoàn hảo của các công trình tôn giáo.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Những bản vẽ sơ khai như vậy có thể đã xuất hiện trong suốt phần lớn lịch sử nhân loại, nhưng chúng thường được vẽ trên các phương tiện dễ hỏng và mang tính tạm thời như mặt cát, bảng sáp và các chất liệu thừa thãi trong quá trình thi công.\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Việc thiếu bản vẽ còn đặt ra câu hỏi về thứ tự ưu tiên của người giữ sách. Một bản phác phục vụ công việc trước mắt và một cuốn sách cần dùng cho nhiều thế hệ học trò khó có cùng cơ hội được gìn giữ.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Với trường hợp ở Saint Victor, ta may mắn có thể theo dõi đường kẻ của người vẽ nhờ những bản sao bằng mực. Muốn tìm chúng, ta phải mở một cuốn sách viết về thị kiến của một nhà tiên tri.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "### Richard vẽ ngôi đền trong thị kiến của Ezechiel\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Vào thế kỷ XII, Richard viết một bản chú giải thường được gọi bằng tên Latin _In visionem Ezechielis,_ có thể dịch là _Về thị kiến của Ezechiel._\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Tác phẩm này tập trung xem xét và diễn giải loạt các công trình phức tạp mà tiên tri Ezechiel đã mô tả trong một thị kiến về một ngôi đền thiêng mà người Israel được tiên tri sẽ xây dựng trong tương lai.\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Richard đặt hơn một chục hình mặt bằng và mặt đứng vào bản chú giải. Thay vì chỉ bảo độc giả phải hình dung ra sao, ông cho họ thấy từng bộ phận của ngôi đền nằm ở đâu so với những bộ phận còn lại.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Trong số ấy có một hình đặc biệt đáng dừng lại xem. Hãy tưởng tượng ta cắt dọc qua một nhà cổng rồi nhấc phần gần mình ra. Bây giờ, đứng bên ngoài, ta có thể nhìn vào bên trong và thấy cả những chi tiết vốn bị tường chắn khuất.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "Theo Kinsella, nét mới đáng kể là cách Richard phối hợp những hình chiếu khác nhau và trình bày mặt cắt rõ ràng. Gọi ông là người phát minh ra mọi bản vẽ kiến trúc sẽ làm ta bỏ qua cả tiền lệ từ thời cổ đại lẫn cái hay của chính hình vẽ này.\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Điều hiện lên trên trang giấy là một cách giải thích có thể kiểm tra. Nếu hai bức tường song song trên mặt bằng bỗng cách nhau một khoảng khác hẳn ở mặt cắt, người đọc có cơ sở để hỏi lại người vẽ.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Đến đây có lẽ ta nên thử đổi vai. Khi đọc, ta có thể tạm bỏ qua một kích thước khó hiểu để theo dõi phần còn lại. Khi vẽ, ta sớm muộn cũng phải quyết định đặt đầu kia của nét bút ở đâu.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Chính sự cụ thể ấy khiến hình vẽ có sức thuyết phục. Ta dễ tin vào điều mình nhìn thấy, kể cả khi một phần của nó là lời giải mà người chú giải đã chọn giữa nhiều khả năng.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "## Người đọc hôm nay còn nhận ra điều gì?\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Người đọc hôm nay có một lợi thế mà Richard khó lòng dự liệu. Ta có thể đặt bản sao trang sách của ông bên cạnh một bản vẽ nhà hiện đại, che phần chữ đi rồi tìm xem mình còn nhận ra được những gì.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Nếu hôm nay ta vẫn nhận ra lối vào ngôi đền, liệu ta có đang nhìn thấy cùng một công trình mà người chép sách thời trung cổ đã hình dung? Có những đường nét dễ đọc đến mức ta quên rằng bản thân mình cũng đã học cách đọc chúng.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "### Đọc mặt bằng và mặt cắt sau nhiều thế kỷ\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Một kiến trúc sư ngày nay có thể lần theo các bức tường, tìm lối đi rồi đối chiếu vị trí của nó trên mặt cắt trước khi đọc được một dòng chú giải tiếng Latin. Nhưng nếu muốn biết vì sao Richard chọn vẽ lối đi ấy, người xem vẫn phải trở về với văn bản.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Cách đọc ấy cho phép ta học được đôi điều về kỹ thuật biểu diễn không gian mà không phải gạt bỏ ý nghĩa tôn giáo của hình vẽ.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Vậy cái gì đã vượt qua khoảng cách thời gian? Có lẽ trước hết là thói quen đối chiếu. Ta nhìn một nét trên hình này, tìm lại nó ở hình khác rồi thử ghép cả hai trong trí tưởng tượng.\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Người chưa học cách đọc bản vẽ có thể thấy một khoảng ngắt trong hai đường song song chỉ là chỗ thiếu mực. Người quen với mặt bằng lại thử tìm một lối mở ngay tại đó. Cả hai đều cần đến ngữ cảnh để quyết định.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Đó cũng là lý do một hình cắt có thể vừa quen vừa lạ. Ta nhận ra cách nhìn xuyên qua bức tường, nhưng chưa chắc đã hiểu ngay ý nghĩa mà người vẽ gán cho không gian bên kia.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Một bức tranh có thể cho ta cảm giác mình đang đứng trước cổng. Richard lại muốn người xem có thể lần lượt đổi chỗ, khi thì nhìn từ trên xuống, khi thì nhìn thẳng vào dãy phòng phía trong.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "### Đọc quá khứ bằng kinh nghiệm hiện tại\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "### Từ nét vẽ trên cát đến mực trên giấy da\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "Ta có thể hình dung người thợ phác vài nét rồi xóa đi để thử một cách khác. Chính vì dễ sửa và dễ xóa, loại hình vẽ ấy ít để lại dấu vết cho người viết sử.\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "Hình vẽ đã mất không cho ta biết có bao nhiêu người từng vẽ, càng không cho biết họ vẽ giỏi đến đâu. Ta chỉ có thể so sánh điều kiện bảo quản và lý do người ta muốn giữ một hình vẽ lâu hơn hình khác.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Trong hệ thống giá trị của các thế kỷ trước, triết học của các tác giả lỗi lạc như Thánh Augustinô hay thực tế là chính các quyển Phúc Âm thiêng liêng mới là thứ xứng đáng được lưu truyền cẩn thận. Sự phân cấp giá trị này đã tạo ra một khoảng trống khổng lồ trong biên niên sử của ngành kiến trúc, khiến chúng ta dễ lầm tưởng rằng tư duy thiết kế bằng hình vẽ đã hoàn toàn vắng bóng.\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "Mực trên giấy da có thể lưu dấu lâu hơn nét vạch trên cát hay trên sáp. Còn một yếu tố khác cũng quan trọng không kém chất liệu. Đó là việc có người muốn đọc bản chú giải và sẵn lòng sao lại nó.\r\n"
+          ]
+        ],
+        [
+          262,
+          1,
+          [
+            "Khi người sao sách chép lại hình bên cạnh lời giải thích của Richard, họ cũng giữ cho chúng ta một mẫu vật về cách dạy người khác đọc bản vẽ.\r\n"
+          ]
+        ],
+        [
+          264,
+          1,
+          [
+            "## Điều còn lại trên trang giấy da\r\n"
+          ]
+        ],
+        [
+          270,
+          1,
+          [
+            "Trong hình ảnh bản vẽ như một thứ ngôn ngữ của Chúa, người thợ và người chú giải có một công việc chung. Cả hai đều phải hình dung từ những số đo rời rạc một công trình mà mình chưa thấy bao giờ.\r\n"
+          ]
+        ],
+        [
+          272,
+          1,
+          [
+            "Khi lần theo những bản thảo này, Kinsella đưa người đọc trở về một nơi khá bất ngờ trong lịch sử kiến trúc. Ở Saint Victor, một câu hỏi về cách đọc Kinh Thánh cũng có thể dẫn đến một câu hỏi về cách vẽ.\r\n"
+          ]
+        ],
+        [
+          274,
+          1,
+          [
+            "Richard muốn người đọc thấy ngôi đền của Ezechiel. Nhờ vậy, ta còn được thấy cả cách một người ở thế kỷ XII suy nghĩ về khoảng cách, chiều cao và phần không gian khuất sau một bức tường.\r\n"
+          ]
+        ],
+        [
+          276,
+          1,
+          [
+            "Chiếc cổng ấy có một điều thú vị. Muốn đưa người đọc vào bên trong, Richard đã phải vẽ cho họ thấy điều mà một người đứng ngay trước cổng cũng không nhìn thấy được.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T15:39:22.338124+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G33 · lo02 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-02T15:39:22.338124+07:00"
+}

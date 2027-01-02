@@ -1,0 +1,1187 @@
+{
+  "session_id": "20270102-152726",
+  "started": "2027-01-02T15:27:26.737572+07:00",
+  "version": "1.3.29",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "giao-tiep-khoa-truong.md": {
+      "before": "7d52e79e876ebf159b57cba7c76cfbe94198f924a01db243335b1943ce9db782",
+      "state": "qa-required",
+      "summary": "Khi nào biệt ngữ làm người đọc khó hiểu?",
+      "body_review": {
+        "before": 7457,
+        "after": 2589,
+        "exception": {
+          "category": "lặp lại",
+          "location": "Dòng 134–238 lặp 24–132, dòng 170 gộp dòng 62 và 64. Khác vị trí ảnh và neo.",
+          "reason": "Gộp bản lặp, loại neo đi theo bản lặp và neo lạc chủ đề trong phần thay ví dụ. Khôi phục lập luận về việc dịch lời trong nghề, danh từ dùng làm động từ và lời khuyên từ Git. Đối chiếu Folger và NHS.",
+          "evidence": "Git d322dfaf946b6ac5ebb4f6afd312edaba1d34f61 SHA 94c10725e88e4473b8f2993ce48e819be1860f17b908277a9da09527420c49d7. Đối chiếu toàn bộ văn xuôi lặp cả thứ tự ví dụ. Shakespeare, biệt ngữ sản khoa, syntax, morphology, chữ HG và tình huống công ty được bảo toàn.",
+          "preserved": "Giữ mạch đầu về chức năng, quyền lực, viết tắt. Ảnh dòng 148,202 chuyển sang phần phục hồi. Git 34–48 phục hồi 3 tình huống, 52–60 vào phần cú pháp, HG và kết. Không đánh đồng nôn nghén nặng với buồn nôn.",
+          "source": "https://digital.gov/guides/plain-language; https://www.nngroup.com/articles/plain-language-experts/; https://www.nhs.uk/pregnancy/complications/severe-vomiting/; https://www.folger.edu/explore/shakespeares-works/richard-ii/read/2/3/"
+        }
+      },
+      "reason": "Gộp bản lặp, loại neo đi theo bản lặp và neo lạc chủ đề trong phần thay ví dụ. Khôi phục lập luận về việc dịch lời trong nghề, danh từ dùng làm động từ và lời khuyên từ Git. Đối chiếu Folger và NHS. Phân biệt viết rõ và bỏ thuật ngữ. Đọc nối G34.17.",
+      "checks": "Tự kiểm phần sửa, bằng chứng, SHA, YAML, ảnh, neo, render, heading, EOF. QA tổng kiểm: Rà bản dịch Shakespeare, ví dụ tiếng Anh theo thời điểm, thuật ngữ sản khoa, các neo và quyền sử dụng bản dịch.",
+      "sources": [
+        "v1.3.29 · b238e45ea685",
+        "Mốc 20270102-151235 · 7d52e79e876ebf159b57cba7c76cfbe94198f924a01db243335b1943ce9db782",
+        "https://digital.gov/guides/plain-language",
+        "https://www.nngroup.com/articles/plain-language-experts/",
+        "https://www.nhs.uk/pregnancy/complications/severe-vomiting/",
+        "https://www.folger.edu/explore/shakespeares-works/richard-ii/read/2/3/",
+        "20270102-135553.csv · biệt ngữ là gì",
+        "20270102-140020.csv · kỹ năng viết dễ hiểu"
+      ],
+      "after": "2bc68f3c304bb62e0db8b12979204440b046d65d52dbe1083a16d6e702cd05e0",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Khi nào biệt ngữ làm người đọc khó hiểu?\r\n",
+            "description: Từ lời chẩn đoán của bác sĩ đến thông báo cắt giảm nhân sự, thử xem khi nào cần giữ thuật ngữ, khi nào nên nói thẳng và cách giải thích để người đọc hiểu.\r\n"
+          ]
+        ],
+        [
+          19,
+          0,
+          [
+            "  - ky nang viet\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "_Nếu bạn muốn viết và nói tốt, hãy sử dụng từ ngữ phổ thông thay vì những từ ngữ quá cao siêu. Trừ khi bạn là William Shakespeare (1564 – 1616), bạn có khả năng sẽ khiến người khác khó chịu hơn là ấn tượng._\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Một người đọc bản thông báo của công ty và hỏi ngày mai mình có còn việc làm không. Đồng nghiệp của anh đã đọc kỹ cả trang giấy mà cũng không trả lời được. Hai người đều biết nghĩa của từng chữ trong cụm _điều chỉnh cơ cấu nhân sự._\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Nếu người viết thay cụm ấy bằng _sa thải,_ liệu câu văn có sáng sủa hơn không? Có, nếu công ty sắp cho một số nhân viên nghỉ việc. Còn nếu họ chỉ chuyển người từ phòng này sang phòng khác thì câu mới tuy ngắn hơn lại sai.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Chọn chữ giản dị đôi khi khó ở chỗ ấy. Ta buộc phải biết chính xác điều mình định nói. Cũng vì thế, muốn sửa một câu khó hiểu, bạn có thể bắt đầu bằng việc hỏi xem người đọc cần biết điều gì để quyết định bước tiếp theo.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Có một [vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) rất thường gặp khi viết về điều mình biết rõ. Những chữ ta dùng hằng ngày với đồng nghiệp có thể là những chữ bạn đọc mới gặp lần đầu.\r\n"
+          ]
+        ],
+        [
+          32,
+          3,
+          [
+            "Thử đọc lại một đoạn bạn vừa viết và đánh dấu những [từ ngữ](https://nhavan.vn/bai-viet/trao-doi-von-tu) mà ở nhà, trong một bữa cơm, bạn sẽ phải dừng lại để giải thích.\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Bạn có thể ngạc nhiên khi thấy vài chữ trong số đó chẳng giúp câu văn chính xác hơn chút nào. Bỏ chúng đi cũng chẳng phương hại gì đến trí tuệ của người viết.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Nhưng sẽ ra sao nếu trong số ấy có cả tên một căn bệnh mà người đọc cần biết để hỏi thêm bác sĩ? Lược bỏ cái tên chỉ vì sợ người đọc xa lánh nó cũng khiến họ mất đi một thông tin có ích.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Một cách khác là giữ cái tên, rồi làm điều mà con người vẫn làm mỗi khi thấy người đối diện có vẻ ngần ngại. Nói lại bằng những lời quen thuộc hơn.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "## Khi nào nên giữ một thuật ngữ?\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Thử hình dung bạn phải ghi lại cuộc trò chuyện giữa hai bác sĩ để một người thứ ba đọc. Nếu đó là bác sĩ sẽ nhận ca trực tiếp theo, có lẽ bạn nên giữ nguyên phần lớn thuật ngữ. Hai người đã có sẵn một vốn từ chung để hiểu nhau.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Với người nhà bệnh nhân, cùng một bản ghi có thể đặt ra hàng loạt câu hỏi. Tên căn bệnh cho họ một [công cụ](https://nhavan.vn/bai-viet/tiep-nhan-cai-moi) để tra cứu, nhưng chưa chắc đã cho họ biết bệnh có nặng không và cần chú ý điều gì khi về nhà.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Một thuật ngữ tốt giống như một lối đi tắt. Nó tiết kiệm thời gian cho những ai đã biết hai đầu con đường. Người mới đến cần được chỉ lối ít nhất một lần.\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Viết về công việc trong phòng thí nghiệm cũng vậy. Có những từ nên giải thích ngay vì người đọc sẽ gặp lại chúng suốt bài. Có những từ chỉ xuất hiện một lần rồi thôi.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Làm sao biết từ nào đáng giữ? Hãy bắt đầu với một ví dụ ngay trong nghề nghiên cứu ngôn ngữ.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "### Một tên gọi có thể thay cho cả lời giải thích\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Một người làm [khoa học hiện đại](https://nhavan.vn/bai-viet/khoa-hoc-hien-dai) phải học khá nhiều tên gọi mới. Thoạt đầu, chuyện ấy giống như học thêm một thứ tiếng. Rồi người ấy nhận ra có những điều rất khó bàn cho ra nhẽ nếu cứ mỗi lúc lại phải dừng để giải thích mình đang nói về cái gì.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Có thể coi thuật ngữ là một cách mã hóa những điều cả hai bên đã biết. Hai bác sĩ chỉ cần đọc một dòng trong hồ sơ là có thể bắt đầu trao đổi xem điều gì đã thay đổi từ lần khám trước.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Chẳng hạn, trong [ngôn ngữ học](https://nhavan.vn/bai-viet/ngon-ngu-thong-nhat), _syntax_ là cú pháp, tức cách các từ kết hợp thành cụm từ, mệnh đề và câu. Nếu định bàn về cú pháp suốt chương sách, bạn có lý do để dành hẳn một đoạn giải thích từ này.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Hãy thử bỏ chữ _cú pháp_ khỏi một cuộc thảo luận về 3 cách sắp xếp từ khác nhau trong cùng một câu. Bạn sẽ thấy vì sao dùng chung một tên gọi có thể tăng hiệu suất làm việc của cả nhóm.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Còn _morphology_ là hình thái học, ngành nghiên cứu cấu tạo và các dạng thức của từ. Thử tách từ tiếng Anh _unladylike_ thành 3 phần, _un,_ _lady_ và _like._ Người đọc có thể hiểu cách các phần ấy ghép lại mà chưa cần nhớ tên ngành học.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Tương tự, trong phòng mổ, người phẫu thuật có lý do để gọi đúng tên dụng cụ mình cần. Mô tả hình dáng và công dụng của nó mỗi lần đưa tay ra nhận hẳn sẽ làm khó cả người nói lẫn người nghe.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Ở đây, tên gọi đáp ứng một nhu cầu rất cụ thể. Người đưa dụng cụ cần lấy đúng thứ mà người đang phẫu thuật yêu cầu.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Dĩ nhiên, bạn có thể [phản biện](https://nhavan.vn/bai-viet/phan-bien-hoai-nghi) rằng đã gọi đúng tên thì sao còn có chuyện hiểu lầm. Thử đem chính tên dụng cụ ấy về kể cho người nhà bệnh nhân. Họ có thể nhớ rất rõ cách phát âm mà vẫn không biết người ta dùng nó để làm gì.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Chính xác với người này vẫn có thể là khó hiểu với người khác.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Người giải thích thường chỉ nhận ra sự thất bại của mình khi người nghe đem điều vừa nghe được ra áp dụng.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Nếu một người về đến nhà vẫn không biết khi nào cần uống thuốc, lời dặn của [vị bác sĩ](https://nhavan.vn/bai-viet/tho-lo-bac-si) có thể rất chính xác về chuyên môn mà vẫn chưa làm được việc quan trọng nhất.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "### Khi người nghe ngại hỏi lại\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Một câu hỏi của xã hội học về ngôn ngữ là ai có quyền đặt tên cho sự việc và ai phải đi hỏi xem cái tên ấy nghĩa là gì. Trong một cuộc trò chuyện, chỉ riêng việc phải liên tục hỏi lại cũng có thể khiến một người thấy mình lép vế.\r\n"
+          ]
+        ],
+        [
+          86,
+          1,
+          [
+            "Có người dùng biệt ngữ với mục đích gây ấn tượng. Có người chỉ quen cách gọi ấy trong công việc. Với người nghe, hai trường hợp này đôi khi cũng khó phân biệt như nhau.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Bạn có thể gật đầu vì không muốn ngắt lời người đối diện. Họ lại thấy cái gật đầu ấy và yên tâm rằng bạn đã hiểu.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Một lời giải thích ngắn đúng lúc có thể giúp cả hai tránh sự hiểu lầm đó.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "Lấy một ví dụ trong sản khoa. _Hyperemesis gravidarum_ là chứng nôn nghén nặng. Biết tên bệnh có thể giúp người đang mang thai tìm đúng tài liệu và kể lại với một bác sĩ khác điều mình được thông báo.\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Nhưng nghe lời chẩn đoán ấy, người bệnh có thể vẫn muốn biết vì sao lần này mình lại mệt hơn hẳn lần mang thai trước.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Nếu chỉ dịch từng phần của tên bệnh, ta cũng mới đi được nửa đường.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Trong tiếng Hy Lạp, _hyper_ chỉ mức độ vượt quá bình thường, _emesis_ là nôn. Phần _gravidarum_ có gốc Latin, chỉ những người đang mang thai.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Theo Dịch vụ Y tế Quốc gia Anh, người mắc chứng này có thể nôn nhiều đến mức không giữ được thức ăn và nước uống, có nguy cơ mất nước và đôi khi cần điều trị tại bệnh viện.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Nếu thay tên bệnh bằng hai chữ _buồn nôn,_ ta lại đánh mất chính điều người bệnh cần biết. Nói dễ hiểu đâu có nghĩa là nói nhẹ đi.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Một khi hiểu vì sao bác sĩ hỏi mình còn uống được nước không, người bệnh có thể kể cụ thể hơn những gì đã xảy ra. Cuộc trò chuyện lúc ấy mới thực sự là sự [hợp tác](https://nhavan.vn/bai-viet/vong-tron-hop-tac) giữa hai người.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Giữ lại tên bệnh và nói rõ nó ảnh hưởng thế nào đến người bệnh là hai việc ta có thể làm trong cùng một câu.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "### Viết tắt tiết kiệm thời gian cho ai?\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Có một cách lạm dụng thuật ngữ mà người viết thường không nhận ra vì trên trang giấy, nó trông hết sức gọn gàng.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Viết tắt bằng chữ cái đầu rất phổ biến trong tài liệu kỹ thuật. Một khi đã giới thiệu tên gọi đầy đủ, bạn có thể muốn dùng vài chữ in hoa thay cho cả một dòng dài.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Thử mở một bản báo cáo ở giữa trang và đọc bảng [dữ liệu](https://nhavan.vn/bai-viet/kinh-nghiem-song-con) đầu tiên bạn gặp. Bạn hiểu được bao nhiêu cột mà không cần lật lại phần chú giải?\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Mỗi lần lật lại, người đọc phải tạm gác dòng tư duy đang theo đuổi. Có khi đến lúc tìm thấy nghĩa của chữ viết tắt, họ đã quên mình định so sánh hai con số nào.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "Chẳng hạn, bạn viết _hyperemesis gravidarum_ ở trang đầu rồi gọi tắt là _HG_ suốt phần còn lại. Thật dễ có ảo tưởng rằng người đọc đã quen với hai chữ này như bạn.\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Bạn đã gõ hai chữ _HG_ hàng chục lần. Người đọc mới gặp chúng một lần ở đầu bài, trước khi gấp sách lại đi làm việc khác.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "Nếu cả đoạn chỉ nói về một bệnh, từ lần thứ hai bạn có thể viết _chứng bệnh này._ Khi so sánh với tình trạng nghén thông thường, hãy gọi rõ _chứng nôn nghén nặng._\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Đọc thử bản thảo từ giữa bài là một cách để bạn tự mình trải nghiệm cái bất tiện mà người đọc có thể gặp.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Đôi khi tên viết tắt lại quen thuộc hơn tên đầy đủ. Đừng bắt người đọc đánh vần một cái tên dài chỉ để tuân thủ một quy tắc.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Có một phép thử đơn giản. Đưa trang viết cho người chưa dự cuộc họp của bạn. Hỏi họ xem ai sẽ làm việc gì sau khi đọc xong.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Nếu họ có thể kể lại rành rọt, có lẽ những chữ viết tắt ấy không gây phiền hà gì. Còn nếu họ chỉ nhắc lại được đúng câu chữ của bạn, hãy thử tự dịch câu ấy sang lời ăn tiếng nói hằng ngày.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "## Khi nào phải dịch lời người trong nghề?\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Dịch thuật thậm chí còn quan trọng hơn khi các chính trị gia hoặc doanh nghiệp cố gắng che đậy tin xấu, làm đẹp những ý tưởng tầm thường, hoặc tạo ấn tượng thông qua các thuật ngữ được giới nội bộ yêu thích nhưng chưa từng nghe thấy trong cuộc trò chuyện hàng ngày.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Một bản tin có thể không chứa lấy một chữ viết tắt mà vẫn khó hiểu. Chẳng hạn, công ty cho biết sau khi sáp nhập, hai bên sẽ phát huy sức mạnh tổng hợp. Người giữ cổ phiếu muốn biết chi phí sẽ giảm bao nhiêu. Người làm công muốn biết phòng nào còn giữ lại. Câu ấy chưa trả lời được cho ai.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "Hãy thử đặt bản thông báo bên cạnh một lá thư bạn định gửi cho người bạn đang làm trong công ty. Trong thư, bạn sẽ viết thế nào? Chỗ nào ở bản thông báo khiến bạn phải nhấc điện thoại lên hỏi thêm, chỗ ấy rất có thể cần viết lại.\r\n"
+          ]
+        ],
+        [
+          142,
+          5,
+          [
+            "Có lúc bạn chỉ phải đổi một từ. Có lúc phải hỏi lại người ra quyết định, vì không từ điển nào cho biết cụ thể công ty này định làm gì.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "### Đổi tên cuộc họp có làm nó quan trọng hơn?\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Các cuộc họp hoặc hội nghị được gọi là _hội nghị thượng đỉnh._ _Granular_ dần thay thế cho _detailed._ _Brainstorming_ trở thành _ideation,_ và tại một trong những phiên _ideation,_ người ta quyết định rằng _learnings_ có giá trị hơn _lessons_ và _optics_ trang nhã hơn _appearances._ Không có từ nào trong số này cải thiện so với những từ cũ, thông dụng hơn; chúng chỉ mang lại sự mới mẻ.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Trong một bản tường trình bằng tiếng Việt, bạn cũng có thể thử thay _triển khai công tác rà soát_ bằng _kiểm tra._ Nếu câu mới vẫn nói đúng người nào cần xem lại giấy tờ gì, mấy chữ vừa bỏ đi đã làm được việc gì trong câu cũ?\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "### Khi danh từ được dùng như động từ\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Tiếng Anh vẫn thường lấy một danh từ làm động từ. Trong hồi II, cảnh 3 của vở _Richard II,_ khi Bolingbroke gọi York là chú, Shakespeare để York gạt phắt lời xưng hô ấy đi: _Grace me no grace, nor uncle me no uncle._\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Chữ _uncle_ vừa là một cách gọi thân tình đã thành hành động mà York không cho phép người đối diện làm với mình. Thử dịch thoát ý phần sau, ta có thể nghe ra giọng cáu kỉnh: _Đừng có chú cháu gì với ta._\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Hai động từ _contact_ và _host_ cũng từng làm một số người khó chịu. Nay chúng đã rất quen thuộc. Câu hỏi có ích hơn chuyện một từ mới hay cũ là nó có giúp người đọc hình dung được hành động hay không.\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Có người thích _to have an impact on_ hơn _to impact,_ thích _to gain access to_ hơn _to access._ Với _to showcase, to source, to segue_ hay _to target,_ hãy thử tìm một cách nói khác rồi đọc hai câu lên.\r\n"
+          ]
+        ],
+        [
+          166,
+          35,
+          [
+            "Còn khi đồng nghiệp đề nghị _to action, to gift, to interface_ hay _to whiteboard,_ hãy thử hỏi xem đến sáng mai họ muốn thấy gì trên bàn. Một bản vẽ, một món quà hay một quyết định?\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "### Khi lời thông báo làm khuất tin xấu\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Khi hai công ty sáp nhập, chữ _synergy_ thường đi kèm lời hứa rằng hợp sức lại, đôi bên sẽ làm được nhiều hơn. Có khi điều ấy có nghĩa là họ định làm nhiều việc hơn với ít nhân viên hơn.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Rồi công ty gặp _issues_ chứ hiếm khi gọi đó là _problems._ Nếu người phát ngôn nói _cyclical downturn,_ có thể họ tin khách hàng sẽ quay lại khi nền kinh tế phục hồi. Còn _secular downturn_ gợi một thay đổi dài hạn của cả ngành. Hai cách gọi ấy có thể dẫn đến hai quyết định rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Bởi vậy, khi nghe _reallocation of resources, refocusing, downsizing_ hay thậm chí _rightsizing,_ hãy trở lại câu hỏi của người nhân viên lúc đầu. Ngày mai tôi còn việc làm không?\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "## Viết thế nào để người đọc khỏi phải đoán?\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Hầu hết các nhà văn, đặc biệt trong lĩnh vực kinh doanh, tài chính, kinh tế và khoa học, sẽ cần sử dụng từ chuyên môn trong một số trường hợp. Đầu tiên, bạn nên xác định những thuật ngữ bạn sẽ sử dụng đủ thường xuyên để đáng giữ lại. Cách tốt nhất là _dạy_ chúng cho độc giả. Giải thích một khái niệm không quen thuộc bằng một khái niệm quen thuộc qua một phép ẩn dụ là cách hiệu quả để thực hiện điều này.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Nếu chỉ định nhắc đến cú pháp một lần, bạn cứ viết _cách sắp xếp các từ trong câu._ Nếu cần cho người đọc thấy trật tự ấy quan trọng ra sao, hãy thử đổi chỗ hai từ trong câu _Tôi gọi anh_ thành _Anh gọi tôi._\r\n"
+          ]
+        ],
+        [
+          218,
+          21,
+          [
+            "Trước khi gửi bản thảo, hãy tìm lại những chỗ chính bạn đã phải dừng bút để nghĩ cách giải thích. Rất có thể độc giả cũng sẽ dừng ở đấy. Viết thêm một câu cho họ đôi khi lại là cách ngắn nhất để nói điều bạn muốn nói.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T15:27:34.233591+07:00"
+    },
+    "ne-bay-nguy-bien.md": {
+      "before": "a7db609e5e07bc551fa1d64b5c41f3490c9c3708f50810a82918e8857d1d52ef",
+      "state": "qa-required",
+      "summary": "10 ngụy biện logic và cách nhận diện",
+      "body_review": {
+        "before": 9239,
+        "after": 3217,
+        "exception": {
+          "category": "khác có căn cứ",
+          "location": "Dòng 143–287 chuyển sang cô đơn và hàn gắn, so 145–269 với co-don-hien-dai.md 204–318.",
+          "reason": "Khôi phục 7 dạng lỗi bị mất, thay kết sai chủ đề. Giữ ví dụ ria mép nhưng sửa thành khái quát vội, phân biệt số vụ và tỷ lệ, sửa khẳng định về thử nghiệm và vaccine. Loại neo trong khối ghép và những chỗ không còn phù hợp ví dụ.",
+          "evidence": "Git e37737642a44efd1e3afc965cd3b6ccda47d01c6 SHA c591d1671995d353f08a3b5f54bffc8250e62c4291f4add545c3487aadfa4346. 42 cặp đoạn cùng thứ tự chia sẻ, lắng nghe và đồng cảm ở G21. Git có 10 mục gồm cặp thành phần và chia tách tính chung.",
+          "preserved": "Giữ 3 nhóm đầu hiện có dưới H2 đầu, Git 31–43 sửa phân loại ví dụ, 45–71 phục hồi 7 nhóm dưới H2 tiếp theo, 73–79 đối chiếu mục 2,3 và kết. Giữ 5 ảnh thân và thứ tự, bỏ lời mời mua poster ở 37.",
+          "source": "https://iep.utm.edu/fallacy/; https://plato.stanford.edu/entries/fallacies/; https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety; https://yourlogicalfallacyis.com/; https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Tu-quoque"
+        }
+      },
+      "reason": "Khôi phục 7 dạng lỗi bị mất, thay kết sai chủ đề. Giữ ví dụ ria mép nhưng sửa thành khái quát vội, phân biệt số vụ và tỷ lệ, sửa khẳng định về thử nghiệm và vaccine. Loại neo trong khối ghép và những chỗ không còn phù hợp ví dụ. Tra từng lỗi và nhận diện qua ví dụ. So với G35.22 khi có cặp truy vấn theo URL.",
+      "checks": "Tự kiểm phần sửa, bằng chứng, SHA, YAML, ảnh, neo, render, heading, EOF. QA tổng kiểm: Đối chiếu nguyên văn School of Thought, The Logical Place, Truly Fallacious, Fallacy Files, Clinton và ví dụ y tế. So chủ đích với G35.22. Kiểm bản dịch và số 10 theo 3, 4, 3.",
+      "sources": [
+        "v1.3.29 · b238e45ea685",
+        "Mốc 20270102-151235 · a7db609e5e07bc551fa1d64b5c41f3490c9c3708f50810a82918e8857d1d52ef",
+        "https://iep.utm.edu/fallacy/",
+        "https://plato.stanford.edu/entries/fallacies/",
+        "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety",
+        "https://yourlogicalfallacyis.com/",
+        "https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Tu-quoque",
+        "20270102-135640.csv · ngụy biện logic",
+        "20270102-140056.csv · các loại ngụy biện"
+      ],
+      "after": "5d22acc66353fc55b10ffc9a95a4460080b3aaf348ea7d1af88fa3775ea1b4ee",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: 10 ngụy biện logic và cách nhận diện\r\n",
+            "description: Một ví dụ có đủ bác bỏ cả quy luật? Từ chuyện bán kem đến lời bắt bẻ bạn cũng vậy, cùng nhận diện 10 kiểu ngụy biện dễ gặp khi tranh luận trong đời sống.\r\n"
+          ]
+        ],
+        [
+          20,
+          0,
+          [
+            "  - tu duy phan bien\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "_Bạn vừa chỉ ra được một lỗi trong lập luận của người đối diện. Thế là bạn đúng rồi chứ? Hãy khoan ăn mừng. Đó có thể là lúc bạn mắc một lỗi khác._\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Có người bảo bạn đừng thức khuya. Bạn chợt nhớ chính người ấy vừa gửi cho mình một tin nhắn lúc 2 giờ sáng. Còn gì dễ hơn là nhắc lại giờ gửi tin rồi quay về với bộ phim đang xem dở?\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Chúng ta thường bắt gặp những cái bẫy tư duy như thế giữa một cuộc cãi vã. Câu trả lời vừa rồi có thể khiến người khuyên ta im bặt. Chỉ có điều, câu hỏi thức khuya có hại hay không vẫn còn nguyên.\r\n"
+          ]
+        ],
+        [
+          29,
+          3,
+          [
+            "Đôi khi, điều làm ta chệch hướng khi tìm cách giải quyết một [vấn đề](https://nhavan.vn/bai-viet/hieu-sau-van-de) lại là một nhận xét hoàn toàn đúng. Người kia quả đã thức khuya. Nhưng từ sự thật ấy đến kết luận của ta còn thiếu một bước.\r\n"
+          ]
+        ],
+        [
+          35,
+          1,
+          [
+            "Tổ chức School of Thought có một tấm áp phích minh họa những lỗi lập luận thường gặp. Điều thú vị là khi dò từng mục, ta rất dễ nhớ ngay một người quen từng mắc lỗi ấy. Phải chịu khó thêm một chút mới nhớ ra lần gần nhất chính mình đã làm như vậy.\r\n"
+          ]
+        ],
+        [
+          37,
+          3,
+          [
+            "Dưới đây là 10 kiểu ngụy biện để bạn thử đối chiếu. Thành phần và chia tách được xếp chung vì chúng đi theo hai chiều ngược nhau giữa bộ phận và toàn thể.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "## Từ một điều có thật, ta được phép kết luận đến đâu?\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "Khi [phản biện](https://nhavan.vn/bai-viet/phan-bien-hoai-nghi) một ý kiến, bạn có thể thử viết nó thành hai câu. Câu đầu ghi lại điều mà cả hai bên đều công nhận. Câu sau bắt đầu bằng hai chữ _vì vậy._ Đọc liền hai câu, bạn có thấy mình cần giải thích thêm điều gì ở giữa không?\r\n"
+          ]
+        ],
+        [
+          47,
+          1,
+          [
+            "Giả sử đội bóng của bạn vừa tuyển được những cầu thủ xuất sắc nhất giải. Vì vậy, đội sẽ chơi hay nhất giải. Ta dễ gật đầu vì tuyển người giỏi chính là để đội chơi tốt hơn. Nhưng còn chuyện họ có phối hợp được với nhau hay không?\r\n"
+          ]
+        ],
+        [
+          49,
+          1,
+          [
+            "Cũng có lúc dữ kiện không hề sai mà ta lại hiểu sai mối quan hệ giữa chúng. Hai việc cùng xảy ra, chưa chắc việc này đã sinh ra việc kia.\r\n"
+          ]
+        ],
+        [
+          51,
+          1,
+          [
+            "Và ngay cả khi bạn phát hiện ra một bước suy luận sai, vẫn còn một việc phải làm. Tách câu hỏi người kia đã chứng minh được điều họ nói hay chưa khỏi câu hỏi điều đó có đúng hay không.\r\n"
+          ]
+        ],
+        [
+          53,
+          1,
+          [
+            "### 1. Ngụy biện thành phần và chia tách\r\n"
+          ]
+        ],
+        [
+          55,
+          1,
+          [
+            "Aristotle (384 – 322 TCN) đã bàn đến hai hướng suy luận dễ gây nhầm lẫn này. Một hướng đi từ bộ phận đến toàn thể, hướng kia đi từ toàn thể về từng bộ phận.\r\n"
+          ]
+        ],
+        [
+          59,
+          1,
+          [
+            "Một tập hợp có thể có đặc tính mà từng thành phần đứng riêng lẻ không có. Hãy nghĩ đến muối ăn. Tính chất của natri clorua khác với tính chất của natri kim loại và khí clo.\r\n"
+          ]
+        ],
+        [
+          61,
+          1,
+          [
+            "Biết khí clo độc khi hít phải không cho phép ta kết luận rằng mọi hợp chất chứa nguyên tố clo đều độc theo cùng một cách.\r\n"
+          ]
+        ],
+        [
+          63,
+          1,
+          [
+            "Trong đời sống, cách suy luận ấy có thể góp phần tạo nên thành kiến khi ta gán cho cả một nhóm đặc điểm của một số người mình từng gặp.\r\n"
+          ]
+        ],
+        [
+          65,
+          1,
+          [
+            "Ở chiều ngược lại, nếu đội bóng đoạt chức vô địch, liệu mỗi cầu thủ của đội có nhất thiết là người giỏi nhất giải ở vị trí của mình? Cho rằng ai cũng phải như thế là mắc lỗi chia tách.\r\n"
+          ]
+        ],
+        [
+          67,
+          1,
+          [
+            "Còn đây là một ví dụ gần giống, rất dễ xếp nhầm: A là giáo viên. A có ria mép. Vậy tất cả giáo viên đều có ria mép.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Đổi _có_ thành _không có_ trong cả hai câu sau cũng chẳng giúp lập luận khá hơn. Cả hai lần, ta đều khái quát vội vàng từ một người sang mọi người. Muốn có một ví dụ chia tách đúng nghĩa, phải bắt đầu bằng một thuộc tính của tập thể.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Điều khiến lỗi này khó nhận ra là đôi khi ta hoàn toàn có thể suy từ toàn thể ra từng phần. Mấu chốt nằm ở thuộc tính nào đang được nói tới.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Hãy thử thay chất liệu của một vật bằng khối lượng của nó trong cùng một lập luận.\r\n"
+          ]
+        ],
+        [
+          81,
+          1,
+          [
+            "Nhưng nếu khối vàng nặng 1 kilôgam, chẳng ai lại đòi mỗi mảnh nhỏ cắt ra từ đó cũng phải nặng 1 kilôgam. Vẫn là khối vàng ấy, vẫn đường suy luận ấy, chỉ thay thuộc tính mà kết quả đã khác.\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Vậy lần tới, khi thấy một lời khen dành cho cả đội được dùng để tiến cử một cầu thủ, hãy hỏi xem anh ấy đã đóng góp thế nào vào chiến thắng.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "### 2. Ngụy biện nguyên nhân giả\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Bạn đổi chỗ ngồi trước một trận bóng và đội nhà thắng. Trận sau, bạn trở về đúng chỗ ấy. Nếu đội lại thắng, bạn còn muốn đổi chỗ nữa không?\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Trang Your Logical Fallacy Is mô tả cái bẫy như sau: _Bạn giả định rằng mối quan hệ thực tế hoặc nhận thức giữa các sự vật nghĩa là một trong số đó gây ra cái kia._ Câu nhắc _tương quan không đồng nghĩa với quan hệ nhân quả_ nhằm giúp ta tránh chính lỗi này.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "David Hume (1711 – 1776) từng đặt câu hỏi về cách ta đi từ việc nhiều lần thấy sự kiện này nối tiếp sự kiện kia đến niềm tin rằng giữa chúng có một mối liên hệ tất yếu.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Người ta gọi một dạng của lỗi này là _post hoc ergo propter hoc_ – vì việc sau xảy ra sau việc trước nên việc trước hẳn đã gây ra việc sau. Chỗ ngồi của bạn trong trận bóng là một ví dụ.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Trong nghiên cứu khoa học, ngay cả khi hai dãy số cùng tăng, ta vẫn phải tìm xem còn yếu tố nào tác động đến cả hai. Chẳng hạn, giả sử tháng bán được nhiều kem nhất cũng là tháng có nhiều vụ đuối nước nhất.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Trời nóng có thể làm tăng cả nhu cầu ăn kem lẫn số người đi bơi. Nếu nhiều người xuống nước hơn, số vụ đuối nước có thể tăng dù nguy cơ tính trên mỗi lượt bơi không đổi.\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Một ví dụ có hậu quả nghiêm trọng hơn liên quan đến tiêm chủng. Có gia đình nhận ra những dấu hiệu tự kỷ ở con sau một lần tiêm vaccine. Họ có lý do để hỏi về mối liên hệ giữa hai sự kiện ấy.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Muốn trả lời, cần xem xét cả những trẻ không có cùng lịch sử tiêm chủng. Theo Tổ chức Y tế Thế giới, bằng chứng nghiên cứu không cho thấy vaccine gây tự kỷ.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Các [ngành khoa học thực chứng](https://nhavan.vn/bai-viet/triet-hoc-vo-nghia) có nhiều cách kiểm tra một giả thuyết nhân quả. Chọn cách nào còn tùy việc ta có thể chủ động thay đổi yếu tố đang xét hay không.\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Khi phù hợp về chuyên môn và đạo đức, thử nghiệm phân nhóm ngẫu nhiên có đối chứng giúp giảm nguy cơ hai nhóm vốn đã khác nhau ngay từ đầu. Dù vậy, phân nhóm ngẫu nhiên không bảo đảm mọi đặc điểm đều giống nhau trong từng lần thử.\r\n"
+          ]
+        ],
+        [
+          109,
+          1,
+          [
+            "Với dữ liệu quan sát, ngay cả một hệ số tương quan gần 1 cũng chưa cho biết chiều tác động. Có thể A ảnh hưởng đến B, B ảnh hưởng đến A, hoặc cả hai cùng thay đổi theo C.\r\n"
+          ]
+        ],
+        [
+          111,
+          1,
+          [
+            "Khi một chính trị gia nói rằng chính sách của mình đã thúc đẩy tăng trưởng kinh tế, bạn có thể hỏi xem cùng thời gian đó, những nơi không áp dụng chính sách ấy tăng trưởng ra sao. Câu hỏi tương tự cũng hữu ích trước một quảng cáo thực phẩm chức năng chỉ kể chuyện khách hàng đã khỏe lên sau khi dùng.\r\n"
+          ]
+        ],
+        [
+          113,
+          1,
+          [
+            "### 3. Thấy ngụy biện rồi bác luôn kết luận\r\n"
+          ]
+        ],
+        [
+          115,
+          1,
+          [
+            "Biết tên nhiều lỗi logic cũng có thể trở thành một thứ vũ khí trong tranh luận. Bạn chỉ ra được chỗ sai, gọi tên nó và nghĩ rằng chẳng còn gì phải bàn. Đây là cái bẫy có tên nghe hơi buồn cười, _ngụy biện ngụy biện._\r\n"
+          ]
+        ],
+        [
+          117,
+          1,
+          [
+            "Bạn đã chứng minh được lý do người kia đưa ra không đủ để bảo vệ kết luận của họ. Muốn chứng minh kết luận ấy sai, bạn còn phải làm một việc khác.\r\n"
+          ]
+        ],
+        [
+          121,
+          1,
+          [
+            "Ví dụ, một người nói: _Mặt trời mọc ở hướng Đông vì hôm nay tôi đã uống một tách cà phê rất ngon._ Dĩ nhiên tách cà phê chẳng liên quan. Nhưng nếu muốn kiểm tra hướng mặt trời mọc, bạn vẫn phải nhìn ra cửa sổ hoặc tra vị trí mặt trời vào sáng hôm ấy.\r\n"
+          ]
+        ],
+        [
+          123,
+          1,
+          [
+            "Chẳng lẽ chỉ vì lý do về tách cà phê sai mà ta quay sang phía tây đợi bình minh?\r\n"
+          ]
+        ],
+        [
+          125,
+          1,
+          [
+            "Như _Fallacy Files_ cảnh báo: _Khái niệm ngụy biện logic cũng có thể bị hiểu sai, lạm dụng, và thậm chí trở thành nguồn ngụy biện._ Có người chỉ đợi đối phương sơ hở để hô lên _công kích cá nhân_ hoặc _người rơm_ rồi bỏ đi.\r\n"
+          ]
+        ],
+        [
+          129,
+          1,
+          [
+            "Điều đáng tiếc là khi ấy ta cũng bỏ mất cơ hội trao đổi [tư tưởng](https://nhavan.vn/bai-viet/nghi-ngo-nhan-thuc) với một người có thể biết rất rõ sự việc nhưng không giỏi diễn đạt.\r\n"
+          ]
+        ],
+        [
+          131,
+          1,
+          [
+            "Một cách thử là tự tìm lý lẽ tốt nhất có thể cho kết luận mà mình vừa bác bỏ. Nếu tìm được, bạn có còn phản đối kết luận ấy không?\r\n"
+          ]
+        ],
+        [
+          133,
+          1,
+          [
+            "Đây là chỗ cần đến sự khiêm tốn. Ta có thể phát hiện lỗi logic bằng cách đọc một câu văn, còn để biết chuyện gì đã xảy ra ngoài đời, có khi phải đi tìm [dữ liệu thực nghiệm](https://nhavan.vn/bai-viet/tien-bo-triet-hoc).\r\n"
+          ]
+        ],
+        [
+          137,
+          1,
+          [
+            "Thay vì khép lại cuộc tranh luận, bạn có thể đặt thêm một [câu hỏi](https://nhavan.vn/bai-viet/song-cung-cau-hoi). Nếu tạm bỏ lý do ấy đi, còn điều gì khiến bạn tin như vậy?\r\n"
+          ]
+        ],
+        [
+          139,
+          1,
+          [
+            "Đôi khi người kia có một lý do tốt hơn mà họ chưa kịp nói ra. Khi ấy cuộc tranh luận lại trở thành một dịp [hợp tác](https://nhavan.vn/bai-viet/vong-tron-hop-tac).\r\n"
+          ]
+        ],
+        [
+          141,
+          1,
+          [
+            "Bạn cũng có thể thử đặt câu hỏi đó cho chính mình trước khi gửi câu trả lời.\r\n"
+          ]
+        ],
+        [
+          143,
+          1,
+          [
+            "## Khi câu trả lời làm ta quên câu hỏi\r\n"
+          ]
+        ],
+        [
+          145,
+          1,
+          [
+            "Trở lại với người vừa khuyên bạn đừng thức khuya. Bạn không cần phủ nhận bất cứ điều gì họ nói. Chỉ cần chuyển sang bàn chuyện họ làm gì vào 2 giờ sáng, cuộc tranh luận đã đổi chủ đề.\r\n"
+          ]
+        ],
+        [
+          147,
+          1,
+          [
+            "Có cách nào nhận ra lúc chuyện ấy xảy ra không? Thử nhờ hai người cùng ghi lại điều họ đang cố chứng minh. Một người viết _thức khuya có hại cho sức khỏe._ Người kia viết _anh cũng thức khuya._ Hai câu ấy có thể cùng đúng mà chẳng hề mâu thuẫn.\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "Cũng có khi cả hai cứ nhắc đi nhắc lại cùng một từ, nhưng mỗi người dùng nó theo một nghĩa khác. Hoặc họ nhất trí rằng một chuyện rất khó tin rồi xem chính cảm giác ấy là bằng chứng.\r\n"
+          ]
+        ],
+        [
+          151,
+          1,
+          [
+            "Trong những trường hợp này, trở lại với câu hỏi lúc đầu thường có ích hơn tìm xem ai vừa thắng được một lượt đối đáp.\r\n"
+          ]
+        ],
+        [
+          153,
+          1,
+          [
+            "### 4. Bạn cũng vậy\r\n"
+          ]
+        ],
+        [
+          155,
+          1,
+          [
+            "Bạn biết kiểu này: _Ồ, thế à? Nhưng bạn cũng vậy thôi._ Theo Logically Fallacious, ngụy biện này được định nghĩa là: _Chỉ ra rằng lập luận của người khác có sai sót bằng cách cho rằng họ không hành động nhất quán với quan điểm mà họ nêu ra._ Phụ huynh bạn đã từng nói gì về việc _hai cái sai không làm nên một cái đúng_ nhỉ?\r\n"
+          ]
+        ],
+        [
+          157,
+          1,
+          [
+            "Tên Latin của lỗi này là _tu quoque._ Tính nhất quán của người khuyên có thể đáng bàn nếu họ đang tự giới thiệu mình là tấm gương. Nó không quyết định lời khuyên có đúng hay không.\r\n"
+          ]
+        ],
+        [
+          159,
+          1,
+          [
+            "### 5. Ngụy biện mơ hồ\r\n"
+          ]
+        ],
+        [
+          161,
+          1,
+          [
+            "Theo Your Logical Fallacy Is, _Bạn đã sử dụng ngôn ngữ hai nghĩa hoặc mơ hồ để đánh lừa hoặc làm sai lệch sự thật._ Một ví dụ nổi bật là lời phủ nhận của Bill Clinton (1946) về quan hệ với Monica Lewinsky (1973). Tranh luận khi ấy xoay quanh cả cách hiểu cụm từ được dùng trong lời phủ nhận.\r\n"
+          ]
+        ],
+        [
+          163,
+          1,
+          [
+            "Thử một trường hợp gần hơn. Bạn được hứa một phòng họp _miễn phí._ Đến nơi, bạn mới biết tiền thuê phòng bằng không nhưng khách nào cũng phải mua một suất ăn. Trước khi tranh cãi, hãy hỏi rõ miễn khoản nào. Muốn xác định có lỗi lập luận hay không, hãy xem nghĩa của từ ấy có bị đánh tráo giữa lời hứa và kết luận hay không.\r\n"
+          ]
+        ],
+        [
+          165,
+          1,
+          [
+            "### 6. Không tin nổi nên cho là sai\r\n"
+          ]
+        ],
+        [
+          167,
+          1,
+          [
+            "Theo Truly Fallacious, ngụy biện này bao gồm _Cho rằng điều gì đó không đúng chỉ vì bạn thấy khó hiểu._\r\n"
+          ]
+        ],
+        [
+          169,
+          1,
+          [
+            "Bạn có thể rất khó hình dung Trái Đất hình cầu khi nhìn ra cánh đồng bằng phẳng. Một người khác có thể thấy khó tin rằng thay đổi nhỏ về nhiệt độ trung bình lại ảnh hưởng đến khí hậu. Cảm giác khó tin là một lý do tốt để hỏi thêm. Nó chưa phải bằng chứng bác bỏ câu trả lời.\r\n"
+          ]
+        ],
+        [
+          171,
+          1,
+          [
+            "### 7. Đánh giá lập luận chỉ qua xuất xứ\r\n"
+          ]
+        ],
+        [
+          173,
+          1,
+          [
+            "Ngụy biện này xảy ra khi bạn bác bỏ hoặc chấp nhận giá trị của một lập luận chỉ dựa trên nguồn gốc của nó. Như người ta thường nói: _Ngay cả đồng hồ hỏng cũng đúng hai lần mỗi ngày._ Hãy đánh giá trên cơ sở lập luận, không phải người nói.\r\n"
+          ]
+        ],
+        [
+          175,
+          59,
+          [
+            "Tên gọi _ngụy biện nguồn gốc_ chỉ việc dùng xuất xứ thay cho sự kiểm chứng. Biết ai tài trợ một cuộc khảo sát có thể giúp ta phát hiện xung đột lợi ích. Muốn biết kết quả có bị bóp méo hay không, còn phải xem cách chọn mẫu, đặt câu hỏi và công bố dữ liệu.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "## Bằng chứng có đại diện cho điều ta muốn biết?\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Giả sử một người mở cửa hàng ở 10 khu phố rồi chỉ đưa bạn tới xem cửa hàng đông khách nhất. Những người đang xếp hàng trước mặt bạn đều là khách thật. Bạn có sẵn lòng góp vốn mở cửa hàng thứ 11 ngay chiều hôm ấy không?\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "Có lẽ bạn sẽ muốn biết 9 cửa hàng kia ra sao. Câu hỏi này rất đáng mang theo khi đọc một lời quảng cáo hoặc nghe ai kể chuyện thành công. Ta có đang được xem cả bức tranh hay chỉ được chỉ cho một góc đẹp nhất?\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "Trong một cuộc tranh luận, ta cũng có thể gặp hai con số khác xa nhau. Lấy trung bình nghe có vẻ công bằng. Nhưng nếu một bên đã đo, còn bên kia chỉ đoán thì phép chia đôi không làm kết quả đáng tin hơn.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Ba cái bẫy cuối cùng đều có thể bắt đầu bằng một chi tiết hoàn toàn có thật.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "### 8. Tay súng bắn tỉa Texas\r\n"
+          ]
+        ],
+        [
+          249,
+          1,
+          [
+            "Lập luận của bạn có vẻ như dựa trên bằng chứng, nhưng, theo Your Logical Fallacy, _Bạn đã chọn lọc các dữ liệu phù hợp để minh chứng cho lập luận của mình, hoặc tìm ra mẫu dữ liệu phù hợp với giả định._ Cố gắng khá đấy, nhưng không qua mắt được đâu.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Hãy tưởng tượng một tay súng bắn lên tường rồi mới vẽ vòng tròn quanh chỗ đạn tụ lại nhiều nhất. Muốn biết anh ta bắn giỏi đến đâu, lần sau hãy vẽ bia trước khi anh ta bóp cò.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "### 9. Ngụy biện trung gian\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "Dù sự _trung gian_ – hay thỏa hiệp – đôi khi là giải pháp tốt, nó không có nghĩa rằng nó tiết lộ một sự thật mới.\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Hai người có thể thỏa thuận chia đôi tiền sửa một chiếc xe. Nếu một người bảo xe nặng 1 tấn, người kia bảo 3 tấn, ta không thể dùng cùng cách thương lượng ấy để biết chiếc xe nặng bao nhiêu. Lần này, thứ cần tìm là một cái cân.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "### 10. Dựa vào giai thoại\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "_Câu chuyện của tôi là bằng chứng!_ Trên thực tế, điều này chỉ dựa trên trải nghiệm cá nhân hạn hẹp của bạn, trong khi bạn có thể tiếp cận bằng chứng tốt hơn. Hãy nhớ rằng: Một ví dụ đơn lẻ không đại diện cho toàn bộ sự thật.\r\n"
+          ]
+        ],
+        [
+          263,
+          1,
+          [
+            "Lời kể của một khách hàng đủ để ta biết đã có người gặp sự cố. Muốn biết sự cố thường xảy ra đến đâu, ta phải tìm thêm số lần sản phẩm được dùng mà không gặp vấn đề. Ngược lại, chỉ một trường hợp được kiểm tra kỹ đã đủ bác bỏ lời khẳng định _chưa bao giờ có sự cố._\r\n"
+          ]
+        ],
+        [
+          265,
+          23,
+          [
+            "Lần tới, trước khi chỉ vào tấm áp phích và gọi tên lỗi của người khác, thử hỏi xem điều họ vừa kể chứng minh được đến đâu. Và nếu chính bạn đang tranh luận, hãy tự hỏi như lời nhắc ở cuối câu chuyện này: _Bạn muốn tìm kiếm sự thật, hay chỉ bị cuốn vào những mánh khóe?_\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T15:27:34.233591+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G34 · lo01 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-02T15:27:34.233591+07:00"
+}

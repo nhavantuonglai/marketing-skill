@@ -1,0 +1,1370 @@
+{
+  "session_id": "20270102-151235",
+  "started": "2027-01-02T15:12:35.674588+07:00",
+  "version": "1.3.29",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "banh-quy-may-man.md": {
+      "before": "7e12670d7584e010b1048cf398ee3f1803ebdce0e0fd945d89b07c0671158438",
+      "state": "qa-required",
+      "summary": "Bánh quy may mắn có nguồn gốc từ Nhật Bản",
+      "body_review": {
+        "before": 10330,
+        "after": 8834,
+        "exception": null
+      },
+      "reason": "Sửa mâu thuẫn niên đại ở 16,32. Đối chiếu bài Gary Ono về vị bánh, không quy công thức cho một người. Tách chính sách giam giữ khỏi định kiến động cơ doanh nghiệp, nối tên Jennifer 8. Lee. SERP websearch: Tiệm bánh tiên tri ở Nhật Bản thiên về nghề thủ công, trọng tâm bài là đường đi qua California. Mẫu Cốc Cốc 01–04 lỗi gắn tên miền, không dùng. Truy nguồn bánh qua khuôn, vị và gia đình, khác công thức hay mua bánh. Đọc nối G33.39.",
+      "checks": "Tự kiểm phần sửa, bằng chứng, SHA, YAML, ảnh, neo, render, heading, EOF. QA tổng kiểm: Đối chiếu nguyên văn Nakajo, Masakiyo Go, số doanh nghiệp hay doanh thu trong sách Lee, năm chuyển giao và tư liệu gia đình. Chưa xác nhận con số gấp bốn.",
+      "sources": [
+        "v1.3.29 · b238e45ea685",
+        "Mốc 20270102-133213 · 7e12670d7584e010b1048cf398ee3f1803ebdce0e0fd945d89b07c0671158438",
+        "https://discovernikkei.org/en/journal/2007/11/01/fortune-cookie/",
+        "https://www.archives.gov/milestone-documents/executive-order-9066",
+        "https://www.smithsonianmag.com/arts-culture/cracking-open-the-history-of-fortune-cookies-28538557/",
+        "https://tuoitre.vn/nld/mon-ngon/tiem-banh-tien-tri-o-nhat-ban-20191021145402992.htm",
+        "https://history.state.gov/milestones/1921-1936/immigration-act",
+        "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+        "https://discovernikkei.org/en/journal/2012/10/4/chop-suey-fortune-cookies/",
+        "https://www.history.com/articles/fortune-cookies-invented-chinese-japanese",
+        "20270102-134031.csv · bánh quy may mắn",
+        "20270102-134734.csv · fortune cookie"
+      ],
+      "after": "85880946b379afb0f8e3702d4a13988920141d83173f47d40fd297652056f0f3",
+      "delta": [
+        [
+          4,
+          1,
+          [
+            "description: Từ chiếc bánh kẹp lá thăm ở Kyoto đến món quà cuối bữa ở nhà hàng Trung Hoa tại Mỹ, chuyện những gia đình làm bánh hé lộ một khúc quanh trong Thế chiến II.\r\n"
+          ]
+        ],
+        [
+          13,
+          0,
+          [
+            "  - am thuc\r\n"
+          ]
+        ],
+        [
+          16,
+          1,
+          [
+            "_Vì sao một chiếc bánh có họ hàng ở Kyoto lại được bao thế hệ thực khách Mỹ nhớ đến như món quà cuối bữa ăn ở nhà hàng Trung Hoa?_\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "Những con phố dẫn đến cổng đỏ son của Đền Fushimi Inari ở Kyoto tràn ngập các cửa hàng gia đình. Những người bán hàng cung cấp đá bào, lươn nướng xiên, đũa sơn mài và khoai lang nướng trên than đỏ rực. Nhưng có một người đàn ông đội chiếc mũ trắng gọn gàng đang làm một thứ bánh có hình dáng quen thuộc với khách từ bên kia Thái Bình Dương.\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Nếu đã từng bẻ đôi một chiếc bánh quy may mắn để tìm mẩu giấy bên trong, bạn có thể nhận ra ngay hai đầu bánh cong lại như muốn chạm vào nhau. Chỉ có điều ở đây bạn chẳng cần bẻ bánh. Người thợ đã khéo léo kẹp lá thăm vào nếp gấp bên ngoài. Và khi cắn thử, thay vì vị ngọt thơm vani quen thuộc, bạn có thể bắt gặp vị mè rang và tương miso.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "## Chiếc bánh của ai?\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Người ta mua bánh để ăn, nhưng cũng có lúc [nhu cầu](https://nhavan.vn/bai-viet/nhu-cau-doc-dao) lớn nhất của người mua là biết trên mảnh giấy kia viết gì. Nếu chỉ giữ lại nếp gấp và lời nhắn, còn thay đổi cả hương lẫn vị, ta có còn làm ra cùng một thứ bánh?\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "Cái [nghịch lý](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) của bánh quy may mắn nằm ngay trong cách ta lần tìm lai lịch của nó. Hỏi một thực khách ở Mỹ, ta có thể nghe kể về lần đầu tiên họ được tặng bánh ở một nhà hàng Trung Hoa.\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Hỏi gia đình người làm bánh, ta lại được xem những chiếc khuôn sắt và nghe chuyện một vườn trà Nhật Bản ở San Francisco.\r\n",
+            "\r\n",
+            "Có nhiều lời kể về việc ai là người đầu tiên bán thứ bánh này ở California. Nhưng trước khi các gia đình [người nhập cư](https://nhavan.vn/bai-viet/quan-doi-nhap-cu) ở Mỹ kể lại câu chuyện lập nghiệp của mình, một bản khắc gỗ in tại Nhật Bản năm 1878 đã cho thấy người thợ nướng bánh bằng những chiếc khuôn rất giống loại còn lưu giữ ở San Francisco.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Chiếc bánh đã có mặt trong [xã hội](https://nhavan.vn/bai-viet/hoc-cach-that-bai) Mỹ từ trước Thế chiến II. Điều thay đổi sâu sắc trong những năm chiến tranh là ai còn có thể mở cửa tiệm mỗi sáng để làm bánh.\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Muốn hiểu vì sao tên tuổi một số gia đình làm bánh dần khuất sau món quà cuối bữa, ta phải trở lại những năm [chiến tranh](https://nhavan.vn/bai-viet/loi-ich-chien-tranh) và nhìn vào số phận của chính những gia đình ấy.\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "## Lá thăm trong chiếc bánh ở Nhật Bản\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "Ở Kyoto, chiếc bánh còn có một người họ hàng không làm bằng bột. Đó là mẩu giấy người ta rút ở đền, chùa để biết vận may của mình. Cả hai đều khiến ta muốn mở ra đọc ngay, dù đôi lúc ta có phần e ngại điều sẽ đọc được.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Có thể nhận ra chiếc bánh truyền thống ngay từ lúc nó còn nằm trên bếp. Những chiếc khuôn sắt có cán dài xếp quanh lò than. Người thợ lần lượt lật từng khuôn, mở ra, lấy bánh rồi lại đổ một lượt bột mới.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Chỗ thú vị nhất trong lịch sử của món bánh này có lẽ nằm ở mấy giây ngắn ngủi sau khi khuôn mở ra. Miếng bánh còn nóng đủ mềm để gập lại và kẹp lấy lá thăm. Đợi đến khi nó giòn như lúc ta ăn thì đã quá muộn.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Ở các tiệm bánh gần đền Fushimi Inari, những người thợ như Takeshi Matsuhisa vẫn làm loại bánh mang tên _tsujiura senbei_ hoặc _omikuji senbei._ Muốn hiểu vì sao một mảnh giấy lại tìm được chỗ trong nếp gấp ấy, phải lần về những tập tục đã có ở Nhật Bản từ trước khi bánh theo chân người di cư sang Mỹ.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Để hiểu ý nghĩa của lá thăm, hãy theo chân một người vừa cầu nguyện xong ở một ngôi đền Thần đạo hoặc một ngôi chùa Phật giáo tại Nhật Bản.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Ở đó, người đi lễ có thể rút một quẻ _omikuji._ Trên mảnh giấy nhỏ có lời đoán về vận may và những điều đáng lưu tâm trong cuộc sống.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Tuy nhiên, sự chuyển mình quan trọng nhất biến một thực hành tâm linh vô hình thành một sản phẩm vật chất cụ thể đã diễn ra trong thời kỳ Mạc phủ Edo (1603 – 1867), một thời kỳ [hòa bình](https://nhavan.vn/bai-viet/nobel-toi-te) lâu dài chứng kiến sự nở rộ của văn hóa thị dân. Theo lời kể mang tính kế thừa lịch sử của bà Satsuki Matsuhisa, người điều hành tiệm bánh Matsuya lâu đời ở Kyoto, trong thời kỳ Edo, hình thức bói toán _tsujiura_ đã dần rũ bỏ bớt sự trang nghiêm của tôn giáo để trở thành một loại hình giải trí phổ biến, phục vụ trực tiếp cho nhu cầu tiêu thụ văn hóa của giới bình dân.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "### Từ trang sách đến bản khắc gỗ năm 1878\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Trong một bản khắc gỗ in năm 1878, nhân vật Kinnosuke đang nướng _tsujiura senbei_ trên bếp than. Nhà nghiên cứu Yasuko Nakamachi chú ý đến những chiếc khuôn trong tay người thợ.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "Mặc dù [chia sẻ](https://nhavan.vn/bai-viet/noi-dieu-tham-kin) chung một nguồn gốc ý tưởng, nhưng một điểm khác biệt vô cùng đáng chú ý về mặt thiết kế cấu trúc là bánh của thương hiệu Tanakaya Senbei lại có hình dạng phẳng hoàn toàn, không hề có những nếp gấp uốn lượn tạo hình _suzu_ hình chuông Thần đạo đặc trưng như các phiên bản ở Kyoto.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "## Từ Kyoto đến vườn trà ở San Francisco\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Một biểu hiện của sự phân biệt đối xử ấy là Đạo luật Loại trừ người Trung Quốc năm 1882. Đạo luật đình chỉ việc nhập cảnh của lao động Trung Quốc trong 10 năm, có quy định ngoại lệ. Ngay cả những người không thuộc diện bị cấm cũng phải vượt qua nhiều trở ngại để chứng minh tư cách nhập cảnh.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Trong khi đó, các chủ doanh nghiệp cần nhân công lại [tích cực](https://nhavan.vn/bai-viet/vuot-qua-kho-khan) tuyển lao động từ Nhật Bản. Chẳng bao lâu, người Nhật cũng phải đối mặt với những hạn chế nhập cư.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Đạo luật Nhập cư năm 1924 dùng chính điều kiện nhập quốc tịch làm rào cản. Những người bị luật Mỹ thời đó loại khỏi diện có thể nhập quốc tịch vì chủng tộc hoặc quốc tịch gốc cũng bị hạn chế nhập cư. Trong số những người chịu ảnh hưởng có người Nhật muốn sang Mỹ đoàn tụ với gia đình.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Sự chuyển đổi từ một chiếc bánh chứa đựng lời cảm ơn đơn thuần sang một công cụ dự đoán tương lai mang tính chất giải trí là một quá trình tiếp biến văn hóa có chủ đích, phản ánh sự nhạy bén thương mại của Makoto Hagiwara trong việc [nắm bắt](https://nhavan.vn/bai-viet/nghe-thuat-mo-ho) tâm lý tò mò của khách hàng phương Tây. Về nguồn gốc thực sự của việc thay đổi nội dung bên trong, ông Benh Nakajo, một nhân chứng lịch sử sống động người đã làm việc tại Vườn Trà Nhật Bản trong 10 năm và có sự nghiệp gắn bó tại tiệm bánh Benkyodo ở khu phố Nhật San Francisco gần 50 năm, đã cung cấp một góc nhìn chân thực.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Khi số bánh cần làm vượt quá khả năng của gia đình, nhà Hagiwara tìm đến tiệm Benkyodo. Sự [hợp tác](https://nhavan.vn/bai-viet/vong-tron-hop-tac) giữa vườn trà và tiệm bánh giúp một món quà nhỏ đi xa hơn nơi phục vụ trà.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Suyeichi Okamura, [nhà sáng lập](https://nhavan.vn/bai-viet/khoi-nghiep-thieu-von) Benkyodo, là ông nội của Gary Ono. Nhiều năm sau, chính Ono đã lần theo những chiếc khuôn của gia đình để tìm hiểu vai trò của ông mình trong câu chuyện ấy.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Việc sản xuất tập trung tại Benkyodo không chỉ giúp ổn định chất lượng và tăng sản lượng mà còn tạo ra một không gian thử nghiệm, nơi các thợ bánh gốc Nhật bắt đầu tinh chỉnh công thức để biến chiếc bánh trở nên hấp dẫn hơn đối với người tiêu dùng phương Tây.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Nhưng có một điều mà nhìn vào khuôn bánh, ta không thể biết được. Chiếc bánh vừa nhấc khỏi bếp ở San Francisco có vị giống chiếc bánh ở Kyoto đến đâu?\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Trong bài viết trên Discover Nikkei, Gary Ono kể rằng bánh ở vườn trà đã được làm ngọt hơn cho hợp khẩu vị khách Mỹ. Vị mặn của miso nhường chỗ cho vị ngọt mà thực khách quen tìm trong một món tráng miệng.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "Ono hình dung ông nội mình, người làm bánh cho vườn trà, có thể đã góp tay vào việc sửa công thức. Ông kể điều đó như một phỏng đoán của người cháu.\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Dẫu chưa biết ai là người đầu tiên thêm vani vào bột, ta vẫn có thể nhận ra sự đổi khác ấy chỉ sau một miếng cắn.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Bánh quy ngọt thơm mùi vani dần phổ biến. Các tiệm bánh của người Nhật ở San Francisco và cả ở Los Angeles cũng làm bánh để bán với số lượng lớn hơn.\r\n"
+          ]
+        ],
+        [
+          218,
+          1,
+          [
+            "Một số nhà hàng bán món Hoa trên Bờ Tây lại do người Nhật làm chủ. Với những người mới mở quán, bán món mà khách địa phương đã quen gọi thường dễ hơn giới thiệu cả một thực đơn món Nhật.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "## Khi các tiệm bánh phải đóng cửa trong Thế chiến II\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Một tiệm bánh có thể mất khách vì người ta không còn thích ăn thứ bánh ấy. Nhưng ở San Francisco, có những tiệm phải đóng cửa dù khách vẫn chờ lấy bánh.\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "Hãy nhìn vào [chuỗi cung ứng](https://nhavan.vn/bai-viet/thuong-mai-tu-do) từ căn bếp của gia đình Okamura đến bàn ăn ở một nhà hàng. Người thợ cần một nơi đặt bếp, cần khuôn, bột và người mang bánh đi giao. Nhà hàng chỉ cần biết ngày mai ai sẽ giao mẻ bánh mới. Khi người thợ bị buộc phải rời khỏi nhà, hai bên đứng trước những câu hỏi khác hẳn nhau.\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "### Những gia đình bị buộc rời nhà ở Bờ Tây\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "Ngày 19 tháng 2 năm 1942, Tổng thống Franklin D. Roosevelt (1882 – 1945) ký Sắc lệnh 9066, cho phép giới chức quân sự lập những vùng có thể cấm người ra vào hoặc cư trú. Văn bản không nêu đích danh người gốc Nhật. Các lệnh ban hành sau đó đã buộc nhiều gia đình gốc Nhật ở Bờ Tây phải rời nhà và đưa họ đến những nơi giam giữ.\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "Trong số những người bị giam giữ có cả công dân Mỹ. Với những gia đình sống bằng nghề buôn bán, việc bị buộc rời nhà còn đe dọa sinh kế mà họ đã gây dựng qua nhiều năm.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Những cơ sở phải đóng cửa có cả nhà hàng bán món Hoa do người gốc Nhật điều hành và những tiệm vẫn cung cấp bánh cho các nhà hàng ấy.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Cả gia đình Hagiwara lẫn gia đình Okamura đều bị đưa đi giam giữ.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Những chiếc khuôn có thể để lại trong kho. Còn bàn tay biết phải gập chiếc bánh nóng vào đúng lúc nào để nó khỏi vỡ thì không còn ở đó.\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Benkyodo cũng phải đóng cửa. Cái tên của tiệm dần [biến mất](https://nhavan.vn/bai-viet/lay-lai-ca-tinh) khỏi câu chuyện mà thực khách biết về chiếc bánh, dù những chiếc khuôn của gia đình Okamura vẫn còn.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "### Vì sao bánh quy may mắn gắn với nhà hàng Trung Hoa?\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "Trong khi nhiều gia đình gốc Nhật bị buộc rời nhà, một số cơ sở của người Mỹ gốc Hoa mở rộng việc kinh doanh. Hai cộng đồng từng cùng chịu sự kỳ thị ở Mỹ giờ gặp những hoàn cảnh rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Trung Quốc là đồng minh của Mỹ trong chiến tranh. Sự [đồng cảm](https://nhavan.vn/bai-viet/dong-cam-tuyet-doi) của một bộ phận công chúng Mỹ với Trung Quốc cũng góp phần thay đổi cách họ nhìn khu phố người Hoa.\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "Trong cuốn _The Fortune Cookie Chronicles,_ nhà báo Jennifer 8. Lee dẫn một con số về nhịp độ thay đổi ấy: _Khu phố người Hoa tại San Francisco đã tăng gấp bốn lần số lượng doanh nghiệp chỉ trong giai đoạn ngắn từ năm 1941 đến năm 1943._\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "Ở các nhà hàng vẫn mở cửa, thực khách vẫn đợi chiếc bánh sau bữa ăn. Một số cơ sở của người gốc Hoa bắt đầu làm bánh để đáp ứng những đơn đặt hàng ấy.\r\n"
+          ]
+        ],
+        [
+          262,
+          1,
+          [
+            "Cứ thế, một thực khách có thể ăn ở cùng một nhà hàng, nhận cùng một món quà và không hay biết người nướng bánh đã đổi khác.\r\n"
+          ]
+        ],
+        [
+          264,
+          1,
+          [
+            "Có lẽ đó cũng là một cách hình thành [huyền thoại](https://nhavan.vn/bai-viet/hon-ca-quoc-gia) về xuất xứ của món ăn. Ta thường nhớ rất lâu nơi mình được mời ăn một món lạ, mà ít khi biết tên người đã làm ra nó.\r\n"
+          ]
+        ],
+        [
+          268,
+          1,
+          [
+            "Sau chiến tranh, gia đình Okamura lại làm bánh. Nhưng lúc này, cùng với quá trình [đô thị hóa](https://nhavan.vn/bai-viet/xa-hoi-lech-chuan), bánh quy may mắn đã theo các nhà hàng Trung Hoa đi xa khỏi San Francisco và Los Angeles.\r\n"
+          ]
+        ],
+        [
+          270,
+          1,
+          [
+            "Từ các khu phố người Hoa đến những nhà hàng ở ngoại ô, [sức mạnh](https://nhavan.vn/bai-viet/bo-lo-tu-tin) của sản xuất hàng loạt khiến chiếc bánh nhỏ, giòn và ngọt trở thành hình ảnh quen thuộc của ẩm thực Hoa ở Mỹ.\r\n"
+          ]
+        ],
+        [
+          272,
+          1,
+          [
+            "Gary Ono đã đi ngược lại hành trình ấy. Từ chiếc bánh quen thuộc trên bàn ăn, ông tìm về Benkyodo, hỏi chuyện những người còn nhớ vườn trà và đối chiếu những chiếc khuôn của gia đình với hình ảnh người thợ trong bản khắc gỗ ở Nhật.\r\n"
+          ]
+        ],
+        [
+          274,
+          1,
+          [
+            "### Người thợ ở Kyoto kể gì về chiếc bánh bên kia đại dương?\r\n"
+          ]
+        ],
+        [
+          284,
+          1,
+          [
+            "Những người thợ ở Kyoto cũng biết một món bánh của [nền ẩm thực](https://nhavan.vn/bai-viet/lich-su-banh-trai-cay) quê nhà đã trở nên nổi tiếng ở Mỹ với một hương vị khác.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "Đánh giá một cách khách quan về vai trò của người đã mang chiếc bánh sang phương Tây, ông Masakiyo Go khẳng định một cách thẳng thắn về tính lịch sử của sự kiện: _Hagiwara không phải người đầu tiên trên thế giới làm ra chiếc bánh quy này,_ ông phân tích. _Ông ấy thực chất chỉ mang công nghệ làm bánh có sẵn từ Nhật Bản sang lãnh thổ Mỹ mà thôi._ Tuy nhận thức rõ ràng sự thật lịch sử này, thái độ của các chủ cửa hàng Nhật Bản lại vô cùng cởi mở; các bài báo bằng tiếng Anh đề cập đến mối liên hệ lịch sử giữa Souhonke Inariya và tiệm bánh Benkyodo vẫn được họ trân trọng đóng khung và treo trang trọng trên tường cửa tiệm.\r\n"
+          ]
+        ],
+        [
+          304,
+          1,
+          [
+            "Việc giam giữ người Mỹ gốc Nhật đã cắt ngang công việc của những gia đình làm bánh. Điều dễ bị quên là sau chiến tranh, có người đã trở về, nhóm lại bếp và tiếp tục làm nghề.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T15:12:40.276053+07:00"
+    },
+    "chuyen-bay-dot-pha.md": {
+      "before": "c9c3f7a10ec15328ef65862eb30dd198fa325806cdb7177c821c35f9d0314e0d",
+      "state": "qa-required",
+      "summary": "Báo chí đã kể sai chuyến bay của nhà Wright",
+      "body_review": {
+        "before": 11236,
+        "after": 1540,
+        "exception": {
+          "category": "khác có căn cứ",
+          "location": "Dòng 24–334 bản đầu G33.16. So G38.21 từ dòng 22, giữ từng ảnh.",
+          "reason": "Thân hiện hành sau dẫn nói về di truyền, thần kinh và tự động hóa. Phục hồi theo lịch sử, giữ ảnh hiện hành. Bỏ những liên kết chỉ có ngữ cảnh ở G38.21. Đối chiếu hai chuyến và sự khác nhau giữa đưa tin sai với bỏ qua tin.",
+          "evidence": "Git 1ec188f4db325c7e54a65f1c0d291fd9a978e726 SHA 089080f72945e7f1e31bc8250dc1dcb82632371cc9f24978a63e8de8684f0d94. Thân ghép trùng G38.21 theo 3 chủ đề, 136 dòng dài đối ứng trong wright-pair.json. Lịch sử cùng tệp có lời dẫn, Root, báo chí, Huffman Prairie và 1908.",
+          "preserved": "Dẫn 18–22 và 2 neo đầu, 5 ảnh thân theo thứ tự. Git 22–30 phục hồi dưới 2 mục đầu, 32–38 ở mục trình diễn, 40–56 ở mục hoài nghi. Giữ 4 lời trích, cách nói hóm hỉnh và câu hỏi kết. Tách hai lượt bay; bỏ khẳng định không báo nào đưa tin.",
+          "source": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm; https://www.nps.gov/daav/learn/historyculture/huffman-prairie-flying-field.htm; https://www.nps.gov/articles/wright-brothers.htm; https://www.smithsonianmag.com/air-space-magazine/i-have-today-seen-wilbur-wright-and-his-great-white-bird-3899606/; https://www.pilotonline.com/2017/12/17/virginian-pilot-was-first-to-report-on-wright-brothers-historic-first-flight-but-had-a-few-errors/; https://virginialiving.com/culture/the-big-story/; https://www.loc.gov/item/mcc.061 – trích yếu qua websearch"
+        }
+      },
+      "reason": "Thân hiện hành sau dẫn nói về di truyền, thần kinh và tự động hóa. Phục hồi theo lịch sử, giữ ảnh hiện hành. Bỏ những liên kết chỉ có ngữ cảnh ở G38.21. Đối chiếu hai chuyến và sự khác nhau giữa đưa tin sai với bỏ qua tin. Kể quá trình đưa tin, không thay bằng tiểu sử. Đọc nối G31.02 về báo chí.",
+      "checks": "Tự kiểm phần sửa, bằng chứng, SHA, YAML, ảnh, neo, render, heading, EOF. QA tổng kiểm: Kiểm nguyên văn Cox, Detroit Free Press, New York Times, Washington Post và năm, Root với Scientific American. Kiểm ảnh và neo đầu. 581 neo truyền thống ở các bài khác lệch chủ đề, không tự sửa liên kho.",
+      "sources": [
+        "v1.3.29 · b238e45ea685",
+        "Mốc 20270102-133213 · c9c3f7a10ec15328ef65862eb30dd198fa325806cdb7177c821c35f9d0314e0d",
+        "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+        "https://www.nps.gov/daav/learn/historyculture/huffman-prairie-flying-field.htm",
+        "https://www.nps.gov/articles/wright-brothers.htm",
+        "https://www.smithsonianmag.com/air-space-magazine/i-have-today-seen-wilbur-wright-and-his-great-white-bird-3899606/",
+        "https://www.pilotonline.com/2017/12/17/virginian-pilot-was-first-to-report-on-wright-brothers-historic-first-flight-but-had-a-few-errors/",
+        "https://virginialiving.com/culture/the-big-story/",
+        "https://www.loc.gov/item/mcc.061 – trích yếu qua websearch",
+        "20270102-134115.csv · anh em nhà wright",
+        "20270102-134809.csv · chuyến bay đầu tiên"
+      ],
+      "after": "e38610f0c1465edd106f13d392d75757b39aeed30da49893d47bd31669788abf",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Báo chí đã kể sai chuyến bay của nhà Wright\r\n",
+            "description: Một bức điện báo tin vui, một bản tin phóng đại và những lần bay trước công chúng. Vì sao phải gần 5 năm người ta mới tin vào thành tựu của anh em nhà Wright?\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - bao chi\r\n"
+          ]
+        ],
+        [
+          18,
+          1,
+          [
+            "_Mất 12 giây để chiếc máy bay rời mặt đất rồi đáp xuống. Mất bao lâu để người ta tin rằng hai anh thợ xe đạp ở Dayton đã thực sự bay?_\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Ngày 17 tháng 12 năm 1903, trên bãi cát ở Kill Devil Hills, gần Kitty Hawk, Bắc Carolina, Orville Wright (1871 – 1948) nằm sấp trên cánh dưới của chiếc Flyer. Anh trai ông, Wilbur Wright (1867 – 1912), chạy bên cạnh. Lúc 10 giờ 35 phút, chiếc máy bay có động cơ rời đường ray. Orville điều khiển [thành công](https://nhavan.vn/bai-viet/cung-co-quan-he) chiếc Flyer qua quãng đường 120 feet, khoảng 37 mét.\r\n",
+            "\r\n",
+            "Hai anh em đổi phiên cho nhau. Đến lượt thứ 4, cũng là chuyến cuối cùng trong ngày, Wilbur bay được 852 feet trong 59 giây. Một cơn gió sau đó lật nhào chiếc máy bay, khiến hai anh em phải gác lại những lần thử tiếp theo.\r\n"
+          ]
+        ],
+        [
+          24,
+          13,
+          [
+            "Thế mà ngay trong ngày hôm ấy, khi báo tin về nhà, hai anh em còn phải nhờ cha một việc. Xin cha báo cho các tòa soạn.\r\n"
+          ]
+        ],
+        [
+          40,
+          1,
+          [
+            "## Từ bức điện gửi cha đến bản tin bay xa 3 dặm\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "Bức điện Orville gửi về Dayton, Ohio, ngắn đến mức người đọc có thể lướt qua trong vài giây. Cả 4 chuyến bay đều thành công. Hai anh em sẽ về nhà dịp Giáng sinh.\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Ngay trên đường truyền, một chi tiết đã sai. Theo chú giải của Thư viện Quốc hội Mỹ, 59 giây thành 57 giây. Tên Orville cũng bị đánh vần sai. Nhưng sai lệch ấy còn nhỏ so với những gì độc giả sắp đọc trên báo.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Gia đình Wright đã chuẩn bị sẵn một bản thông báo. Lorin, anh của Wilbur và Orville, mang bản tin cùng bức điện đến các tòa soạn ở Dayton. Tin nhận được ít sự chú ý hơn họ mong đợi. Tờ _Dayton Journal_ bỏ lỡ dịp đưa tin ngay từ đầu.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Trong khi đó, tại Norfolk, Virginia, nơi bức điện được chuyển tiếp, tin lọt đến tòa soạn tờ _Virginian–Pilot._ Sáng 18 tháng 12, độc giả được đọc ngay trên trang nhất rằng cỗ máy đã bay 3 dặm giữa gió lớn.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Ba dặm là gần 5 kilômét. Chuyến dài nhất trong ngày hôm trước chỉ đi được khoảng 260 mét. Bài báo còn kể người lái đã vòng lại, chọn chỗ đáp rồi nhẹ nhàng hạ cánh như một con chim lớn. Điều khiển máy bay vòng trở lại nơi xuất phát chính là một trong những việc hai anh em còn phải tập làm.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "Tin ấy lại về đến quê nhà. Tờ _Dayton Evening Herald_ đăng bản tường thuật đầy hào hứng rồi vài tuần sau đăng lời đính chính của hai nhà phát minh. Họ nói rõ mình đã cất cánh trên bãi cát bằng phẳng, mỗi người bay 2 lần.\r\n"
+          ]
+        ],
+        [
+          54,
+          9,
+          [
+            "Hóa ra có tờ báo chẳng mấy quan tâm, lại có tờ tin đến mức kể thêm cả những chuyện chưa từng xảy ra. Đối với hai anh em, cả hai cách đón nhận ấy đều gây khó khăn khi họ muốn người khác hiểu mình vừa làm được điều gì.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "## Người nuôi ong đã thấy gì ở Huffman Prairie?\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Năm 1904, hai anh em chuyển sang thử máy bay trên đồng cỏ Huffman Prairie gần Dayton. Lần này họ mời các phóng viên đến xem. Gió yếu và trục trặc máy móc khiến những người chờ đợi một màn trình diễn ngoạn mục chỉ được thấy chiếc máy bay nhấc khỏi mặt đất một quãng ngắn.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "Một phóng viên quay về tòa soạn sau buổi ấy có lẽ chẳng có bao nhiêu điều để kể. Nhưng nếu ngày nào ông cũng trở lại cánh đồng, ông hẳn đã viết một bài khác.\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Một người thường được nhắc đến trong số những nhân chứng lại chuyên viết về ong. Amos Ives Root (1839 – 1923) tới Huffman Prairie và được thấy máy bay lượn vòng. Trong số ra ngày 1 tháng 1 năm 1905 của tạp chí _Gleanings in Bee Culture,_ ông gợi cho bạn đọc hình ảnh một đầu máy xe lửa có đôi cánh trắng đang lao thẳng về phía mình.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Root từng muốn đưa câu chuyện đến độc giả của _Scientific American._ Bài kể của ông không xuất hiện ở đó. Trong lúc độc giả tạp chí nuôi ong đã có thể hình dung cảnh máy bay quay lại trước mắt người xem, giới quan tâm đến hàng không vẫn còn tranh cãi về những gì thật sự diễn ra trên đồng cỏ.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Đến ngày 5 tháng 10 năm 1905, Wilbur đã có thể giữ máy bay trên không hơn 38 phút, đi được hơn 24 dặm. Điều đáng kể không chỉ là chuyến bay dài hơn. Ông có thể đổi hướng, lượn vòng và trở lại nhiều lần trên cùng một khoảng đất.\r\n"
+          ]
+        ],
+        [
+          78,
+          77,
+          [
+            "Lúc này, chính hai anh em lại hạn chế những dịp người ngoài có thể xem họ bay. Họ muốn bảo vệ sáng chế và tìm người mua. Càng ít người được tận mắt chứng kiến, những con số gửi đến tòa soạn càng khó tin.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "## Khi người hoài nghi đứng ngay bên đường bay\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Tháng 8 năm 1908, tại Le Mans, Pháp, Wilbur lắp máy bay trước sự sốt ruột của những người đến xem. Ông cứ thong thả làm việc. Có báo đã chế giễu rằng màn bịp bợm vẫn đang tiếp diễn.\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "Ngày 8 tháng 8, Wilbur cất cánh, bay vòng sân rồi hạ xuống trước mắt công chúng. Qua những lần trình diễn, người xem có thể theo dõi cả những đường lượn hình số 8. Họ thấy chiếc máy bay nghiêng đi khi đổi hướng rồi lấy lại thăng bằng. Không một bức điện nào có thể cho họ thấy điều đó.\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Một tháng sau, đến lượt Orville trình diễn tại Fort Myer ở Virginia trước sự chứng kiến của quân đội Mỹ. Từ chuyến bay ngắn hôm 3 tháng 9 đến những lần bay kéo dài cả giờ, những người đứng trên sân đã có thể tự mình theo dõi chiếc máy bay và bấm giờ.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "Gần 5 năm đã trôi qua kể từ buổi sáng ở Bắc Carolina. Nhưng công bằng mà nói, các nhà báo và công chúng có lý do để nghi ngờ. Những thử nghiệm của Clément Ader, Hiram Maxim và Samuel Langley đã cho thấy nhấc được một cỗ máy nặng hơn không khí lên khỏi mặt đất và điều khiển nó bay theo ý muốn là hai chuyện khác nhau.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Nếu những người có trong tay cả một đội ngũ và nguồn kinh phí đáng kể còn gặp khó khăn, ai dám chắc hai anh thợ xe đạp ở Dayton đã giải được bài toán ấy?\r\n"
+          ]
+        ],
+        [
+          170,
+          105,
+          [
+            "_Thành thật mà nói, không ai trong chúng tôi tin điều đó,_ James M. Cox (1870 – 1957), nhà xuất bản của _Dayton Daily News,_ thừa nhận nhiều năm sau đó.\r\n"
+          ]
+        ],
+        [
+          278,
+          1,
+          [
+            "## Chủ nghĩa hoài nghi thời thượng\r\n"
+          ]
+        ],
+        [
+          280,
+          1,
+          [
+            "Vào cuối thế kỷ XIX và đầu thế kỷ XX, việc bi quan về khả năng bay như chim của con người là điều thời thượng. Một bài báo lập luận như sau trên _Detroit Free Press_ năm 1889.\r\n"
+          ]
+        ],
+        [
+          282,
+          1,
+          [
+            "_Trọng lượng nhỏ nhất có thể của một cỗ máy bay, bao gồm nhiên liệu cần thiết và kỹ sư, không thể ít hơn 300 hoặc 400 pound… Nhưng có một giới hạn trọng lượng thấp, chắc chắn không vượt quá 50 pound, mà trên đó không thể có loài vật nào bay được. Thiên nhiên đã đạt đến giới hạn này, và với mọi nỗ lực của mình vẫn không thể vượt qua nó._\r\n"
+          ]
+        ],
+        [
+          284,
+          1,
+          [
+            "Và năm 1903, cùng năm anh em nhà Wright đạt được chuyến bay vĩ đại của họ, _New York Times_ tuyên bố như sau.\r\n"
+          ]
+        ],
+        [
+          286,
+          1,
+          [
+            "_Cỗ máy bay thực sự có thể bay được có thể được phát minh bởi sự nỗ lực kết hợp và liên tục của các nhà toán học và cơ học trong vòng từ một triệu đến mười triệu năm._\r\n"
+          ]
+        ],
+        [
+          288,
+          1,
+          [
+            "Tác giả chỉ nhầm lẫn khoảng một đến mười triệu năm.\r\n"
+          ]
+        ],
+        [
+          290,
+          1,
+          [
+            "Thậm chí đến năm 1909, sau khi anh em nhà Wright chứng minh dứt khoát cho thế giới phát minh tưởng chừng không thể này, chủ nghĩa bi quan vẫn thống trị trên _Washington Post._\r\n"
+          ]
+        ],
+        [
+          292,
+          1,
+          [
+            "_Sẽ không bao giờ có cái gọi là tàu chở hàng trên không thương mại. Hàng hóa sẽ tiếp tục lặng lẽ nặng nề kéo lê qua mặt đất kiên nhẫn._\r\n"
+          ]
+        ],
+        [
+          294,
+          39,
+          [
+            "Thận trọng trước những đột phá bất ngờ là điều khôn ngoan, nhưng thực tế, chuyến bay có động cơ không phải là một hiện tượng đột ngột. Những thất bại được báo cáo thường xuyên khiến công chúng không tin tưởng, thậm chí gần như phủ nhận, thực ra lại giúp những nhà phát minh kiên trì như anh em nhà Wright đạt được thiết kế thực sự hiệu quả. Điều này khiến chúng ta tự hỏi: Phát minh nào khác, tưởng như không thể hôm nay, có thể chỉ đang chờ đợi ngay phía chân trời?\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T15:12:40.276053+07:00"
+    },
+    "khao-khat-thuy-ngan.md": {
+      "before": "1a995fca71626683239f1f6fc3d46fb9536c4a6d393c1b0715aa0d83a82d1150",
+      "state": "qa-required",
+      "summary": "Thủy ngân ở các đô thị Maya đến từ đâu?",
+      "body_review": {
+        "before": 11087,
+        "after": 7827,
+        "exception": {
+          "category": "sai thông tin khoa học",
+          "location": "G33.36 dòng 17–33, 69–107, 179–193, 195–297",
+          "reason": "Bản đầu nhiều lần suy từ mẫu trầm tích sang ngộ độc cả đô thị, suy giảm trí tuệ và quyết định của vua, nhầm methyl hóa với bay hơi. Giữ giả thuyết nhưng bỏ những hệ quả viết như đã đo được.",
+          "source": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2022.986119/full; https://www.who.int/news-room/fact-sheets/detail/mercury-and-health; https://www.nature.com/articles/s41598-020-67044-z; https://www.epa.gov/mercury/basic-information-about-mercury",
+          "evidence": "Cook và cộng sự 2022 tổng hợp 10 địa điểm, 7 có ít nhất một vị trí đạt hoặc vượt ngưỡng. Lentz và cộng sự 2020 đo trầm tích 4 hồ chứ không đo liều cá nhân. WHO và EPA phân biệt dạng chất và đường tiếp xúc.",
+          "preserved": "Giữ chu sa và nghi lễ 47–75, dữ liệu Tikal 83–105, giao thương và thủy ngân nguyên tố 109–193, so sánh xăng chì và phản biện 207–235, an toàn khảo cổ 237–259, đa nguyên nhân và kết luận 261–297. Số dòng gốc; xem diff từng đoạn."
+        }
+      },
+      "reason": "Tách địa điểm, mẫu, ngưỡng trầm tích và liều cá nhân. Chú thích 2015 ở 179,217,247 chưa định danh, giữ gốc trong diff, sửa sai ở 247 theo WHO và EPA. Ô nhiễm tại di tích, không lấy khoảng rộng của thủy ngân làm lượng tìm về Maya. Đọc nối G33.69 về suy tàn xã hội.",
+      "checks": "Tự kiểm phần sửa, bằng chứng, SHA, YAML, ảnh, neo, render, heading, EOF. QA tổng kiểm: Kiểm nguồn lời so sánh 217, dân số 45.000–62.000, tuyến ngọc bích, giả thuyết luyện kim và thiên kiến mô tả tín ngưỡng.",
+      "sources": [
+        "v1.3.29 · b238e45ea685",
+        "Mốc 20270102-133213 · 1a995fca71626683239f1f6fc3d46fb9536c4a6d393c1b0715aa0d83a82d1150",
+        "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2022.986119/full",
+        "https://www.who.int/news-room/fact-sheets/detail/mercury-and-health",
+        "https://www.nature.com/articles/s41598-020-67044-z",
+        "https://www.epa.gov/mercury/basic-information-about-mercury",
+        "20270102-134334.csv · nền văn minh maya sụp đổ",
+        "20270102-134938.csv · ô nhiễm thủy ngân"
+      ],
+      "after": "6c935c142bc63bc7a665b662f7609e2c7f206aef857b067e89cb6715d8201131",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Thủy ngân ở các đô thị Maya đến từ đâu?\r\n",
+            "description: Từ sắc đỏ của chu sa trên đền đài đến trầm tích trong hồ nước ở Tikal, dấu vết thủy ngân cho ta biết gì về đời sống và sự suy tàn của các đô thị Maya cổ đại?\r\n"
+          ]
+        ],
+        [
+          14,
+          0,
+          [
+            "  - khao co hoc\r\n"
+          ]
+        ],
+        [
+          17,
+          1,
+          [
+            "_Một vệt đỏ trên tường đền và một lớp bùn dưới đáy hồ có thể kể cùng một câu chuyện. Ở thành phố cổ Tikal, sợi dây nối chúng là thủy ngân._\r\n"
+          ]
+        ],
+        [
+          19,
+          1,
+          [
+            "Muốn đọc lại lịch sử của một thành phố, đôi khi phải lần theo đường đi của nước mưa. Ở Tikal, thuộc Guatemala ngày nay, nước từ những khoảng sân và mái công trình quanh trung tâm nghi lễ chảy về các hồ chứa. Trong mùa khô, thành phố trông cậy vào lượng nước đã dành dụm suốt những tháng mưa.\r\n"
+          ]
+        ],
+        [
+          21,
+          1,
+          [
+            "Trong số những vật liệu người Maya dùng để tô điểm đền đài có chu sa, một khoáng vật màu đỏ chứa thủy ngân. Từ lâu, giới khảo cổ đã biết sắc đỏ ấy qua những hiện vật còn lại. Điều khó thấy hơn là phần màu đã rời khỏi hiện vật. Những hạt nhỏ theo dòng nước đi đâu? Và nếu chúng lắng lại dưới đáy hồ, liệu dấu vết ấy có thể giúp [nhân loại](https://nhavan.vn/bai-viet/dong-vat-bac-cao) hiểu thêm vì sao nhiều người từng rời bỏ Tikal?\r\n"
+          ]
+        ],
+        [
+          23,
+          1,
+          [
+            "## Tikal đã trải qua những biến động nào?\r\n"
+          ]
+        ],
+        [
+          25,
+          1,
+          [
+            "Cuối thế kỷ IX, dân số Tikal giảm mạnh. Biến động của [xã hội](https://nhavan.vn/bai-viet/hoc-cach-that-bai) ở thành phố này là một phần trong quá trình nhiều trung tâm Maya vùng đất thấp suy yếu vào cuối thời Cổ điển. Các đô thị không cùng suy tàn vào một thời điểm. Người Maya vẫn tiếp tục sinh sống ở nhiều nơi cho đến ngày nay.\r\n"
+          ]
+        ],
+        [
+          27,
+          1,
+          [
+            "Để giải thích những thay đổi ấy, các nhà nghiên cứu đã xem xét hạn hán, sức ép lên đất canh tác và [chiến tranh](https://nhavan.vn/bai-viet/loi-ich-chien-tranh) giữa các trung tâm quyền lực. Nhưng ở một thành phố phải trữ nước qua mùa khô, lượng nước còn lại trong hồ chỉ trả lời được một nửa câu hỏi.\r\n"
+          ]
+        ],
+        [
+          29,
+          1,
+          [
+            "Nửa còn lại là chất lượng nước. Một hồ chứa vẫn đầy có thể không còn thích hợp cho [con người](https://nhavan.vn/bai-viet/con-nguoi-tien-hoa) sử dụng. Nghiên cứu trầm tích ở Tikal cho thấy vì sao ta cần xét cả hai khả năng.\r\n"
+          ]
+        ],
+        [
+          31,
+          1,
+          [
+            "Năm 2022, Duncan E. Cook và cộng sự tổng hợp số liệu về thủy ngân tại 10 địa điểm Maya. Ở 7 địa điểm, ít nhất một vị trí lấy mẫu có hàm lượng thủy ngân bằng hoặc cao hơn mốc tham chiếu hiện đại về độc tính môi trường. Đó là sức mạnh của việc đặt nhiều cuộc khảo sát cạnh nhau. Người ta có thể nhận ra một hiện tượng vượt khỏi phạm vi một thành phố.\r\n"
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            "Nhưng một vị trí có hàm lượng cao không đại diện cho cả thành phố. Muốn biết ô nhiễm đã tác động ra sao đến một [xã hội loài người](https://nhavan.vn/bai-viet/nghich-ly-niem-tin), còn phải tìm hiểu ai đã tiếp xúc, theo đường nào và trong bao lâu.\r\n"
+          ]
+        ],
+        [
+          37,
+          1,
+          [
+            "## Từ màu đỏ của chu sa đến trầm tích ở Tikal\r\n"
+          ]
+        ],
+        [
+          41,
+          1,
+          [
+            "Có hai thứ dễ bị lẫn khi cùng được gọi bằng tên thủy ngân. Một là kim loại lỏng ánh bạc, đôi khi được ví như _bạc sống._ Thứ kia là chu sa, hợp chất của thủy ngân với lưu huỳnh. Trong các di tích Maya, người ta bắt gặp chu sa thường xuyên hơn nhiều so với thủy ngân nguyên tố.\r\n"
+          ]
+        ],
+        [
+          43,
+          1,
+          [
+            "Sự khác biệt ấy quyết định cả cách ta đọc một phát hiện khảo cổ. Một bình đựng chất lỏng đặt trong mộ cho biết có người đã đưa nó đến đó. Một mẫu đất chứa thủy ngân thì có thể mang dấu vết của nhiều hoạt động cách nhau hàng thế kỷ.\r\n"
+          ]
+        ],
+        [
+          45,
+          1,
+          [
+            "Để thấu hiểu những dấu vết rất khác nhau ấy, hãy bắt đầu từ màu đỏ còn lưu lại trên các vật dụng và trong những ngôi mộ.\r\n"
+          ]
+        ],
+        [
+          69,
+          1,
+          [
+            "Nhìn từ góc độ [xã hội học](https://nhavan.vn/bai-viet/choi-dua-ton-giao), sự phân bố của chu sa trong các ngôi mộ gợi ra một câu hỏi về địa vị. Người có nhiều đồ tùy táng phủ sắc đỏ có phải cũng là người tiếp xúc nhiều nhất với chu sa khi còn sống?\r\n"
+          ]
+        ],
+        [
+          71,
+          1,
+          [
+            "Người nghiền bột màu, người quét màu lên tường và người được an táng giữa những đồ vật ấy có thể là ba người khác nhau. Họ cũng không nhất thiết tiếp xúc với cùng một dạng thủy ngân.\r\n"
+          ]
+        ],
+        [
+          73,
+          1,
+          [
+            "Trường hợp một vị vua cuối thời Cổ điển ở Tikal cho thấy giới hạn của [lập luận](https://nhavan.vn/bai-viet/chong-lai-cai-chet) dựa trên dấu hiệu bệnh tật. Một rối loạn chuyển hóa có thể có nhiều nguyên nhân. Muốn quy nó cho thủy ngân, trước hết phải có bằng chứng về mức phơi nhiễm khi nhà vua còn sống, tách được khỏi ảnh hưởng của các chất dùng lúc mai táng.\r\n"
+          ]
+        ],
+        [
+          75,
+          1,
+          [
+            "Càng khó đi từ một trường hợp riêng lẻ đến kết luận rằng giới cầm quyền đã mất khả năng ứng phó với [biến đổi khí hậu](https://nhavan.vn/bai-viet/hien-tuong-vom-nhiet). Để hiểu những khó khăn mà cả đô thị cùng gặp phải, ta hãy trở lại các hồ nước.\r\n"
+          ]
+        ],
+        [
+          77,
+          1,
+          [
+            "### Nước mưa đã mang gì xuống hồ?\r\n"
+          ]
+        ],
+        [
+          83,
+          1,
+          [
+            "Khi mưa trút xuống, dòng nước có thể cuốn theo những hạt màu bong khỏi lớp sơn trên công trình và mặt sân. Một phần vật liệu lắng xuống đáy hồ. Qua nhiều mùa mưa, lớp bùn ấy dày dần lên.\r\n"
+          ]
+        ],
+        [
+          85,
+          1,
+          [
+            "Năm 2020, David L. Lentz và cộng sự công bố trên Scientific Reports kết quả phân tích trầm tích từ 4 hồ chứa chính ở Tikal. Hai hồ gần đền và cung điện nổi bật bởi hàm lượng thủy ngân và phosphat cao, cùng dấu vết của vi khuẩn lam có khả năng sinh độc tố.\r\n"
+          ]
+        ],
+        [
+          87,
+          1,
+          [
+            "Ở hai hồ này, 25 mẫu có hàm lượng thủy ngân vượt ngưỡng tham chiếu 1 microgam trên mỗi gam trầm tích. Có 5 mẫu vượt hơn 10 lần ngưỡng đó. Đây là phép so sánh giữa các mẫu trầm tích, không phải số đo lượng thủy ngân trong từng ngụm nước, càng không phải thống kê về cái chết của cư dân Tikal.\r\n"
+          ]
+        ],
+        [
+          89,
+          1,
+          [
+            "Vào thời kỳ hoàng kim, dân số vùng lõi Tikal được ước tính vào khoảng 45.000 đến 62.000 người. Con số ấy gợi ra quy mô của bài toán cấp nước, nhất là vào cuối mùa khô.\r\n"
+          ]
+        ],
+        [
+          91,
+          1,
+          [
+            "Một gia đình có thể đổi nơi lấy nước khi thấy hồ gần nhà đổi màu hoặc bốc mùi. Nhưng nếu mùa khô kéo dài, họ có còn lựa chọn ấy không? Muốn ước tính số người thực sự gặp nguy hiểm, ta phải biết cả những nguồn nước khác mà họ có thể sử dụng.\r\n"
+          ]
+        ],
+        [
+          93,
+          1,
+          [
+            "Còn một khó khăn nữa. Phép đo tổng lượng thủy ngân trong bùn không cho biết bao nhiêu trong số đó đã chuyển thành dạng dễ đi vào cơ thể.\r\n"
+          ]
+        ],
+        [
+          95,
+          1,
+          [
+            "Trong một số điều kiện, [vi sinh vật](https://nhavan.vn/bai-viet/xuc-tac-su-song) có thể chuyển thủy ngân vô cơ thành methyl thủy ngân. Chất này có thể tích lũy trong cơ thể sinh vật và đi qua chuỗi thức ăn. Đó là một con đường phơi nhiễm khác với việc hít hơi thủy ngân nguyên tố.\r\n"
+          ]
+        ],
+        [
+          97,
+          1,
+          [
+            "Để đánh giá nguy cơ đối với sức khỏe và [sinh mạng](https://nhavan.vn/bai-viet/coi-trong-sinh-mang) của người sống quanh hồ, ta cần biết họ ăn gì, lấy nước ở đâu và tiếp xúc với chất nào. Mỗi câu hỏi đòi hỏi một loại chứng cứ riêng.\r\n"
+          ]
+        ],
+        [
+          99,
+          1,
+          [
+            "Một cách [phản biện](https://nhavan.vn/bai-viet/phan-bien-hoai-nghi) giả thuyết về vai trò của thủy ngân là tìm những nơi có hoàn cảnh tương tự nhưng nguồn nước khác nhau. Nếu cùng chịu một đợt hạn, các khu dân cư có nguồn nước sạch hơn có trụ lại lâu hơn không?\r\n"
+          ]
+        ],
+        [
+          101,
+          1,
+          [
+            "Điều [khó khăn](https://nhavan.vn/bai-viet/hy-vong-nghich-canh) là ngày người cuối cùng rời một khu nhà và niên đại của một lớp bùn thường chỉ xác định được trong một khoảng thời gian. Hai khoảng thời gian giao nhau chưa cho biết biến cố nào xảy ra trước.\r\n"
+          ]
+        ],
+        [
+          103,
+          1,
+          [
+            "Đó cũng là lý do người [nghiên cứu lịch sử](https://nhavan.vn/bai-viet/phong-trao-zionism) phải đặt bản đồ các hồ chứa cạnh bản đồ cư trú và đường dẫn nước qua từng thời kỳ.\r\n"
+          ]
+        ],
+        [
+          105,
+          1,
+          [
+            "Cách [tư duy](https://nhavan.vn/bai-viet/con-duong-cua-tra) ấy cho phép ta hỏi một câu hẹp hơn nhưng có thể kiểm tra được. Vào lúc dân số Tikal bắt đầu giảm, những hồ nào còn có thể cung cấp nước trong mùa khô?\r\n"
+          ]
+        ],
+        [
+          107,
+          1,
+          [
+            "Để tìm hiểu vì sao thủy ngân có mặt ở đây, ta còn phải đi theo một con đường khác, ngược từ thành phố đến nơi người ta khai thác chu sa. Trên những tuyến đường ấy, người ta còn trao đổi cả ngọc bích lẫn đá dùng làm công cụ và vũ khí.\r\n"
+          ]
+        ],
+        [
+          149,
+          1,
+          [
+            "Ngọc bích xanh gợi hình ảnh mầm ngô và sự tái sinh. Đá vỏ chai, một loại thủy tinh núi lửa, cho lưỡi dao sắc để chế tác công cụ và dao nghi lễ. Nếu chu sa đi cùng hai thứ vật liệu ấy, người buôn có thể đã tận dụng những tuyến đường sẵn có.\r\n"
+          ]
+        ],
+        [
+          179,
+          1,
+          [
+            "Một khả năng là người Maya đã nhận được những bình chứa thủy ngân lỏng qua trao đổi. Tại Teotihuacan ở miền trung Mexico, người ta cũng tìm thấy thủy ngân dưới Đền Rắn Lông Vũ. Phát hiện ấy mở ra một hướng so sánh, nhưng tự nó chưa chứng minh đã có chuyến hàng nào đi từ Teotihuacan đến Tikal.\r\n"
+          ]
+        ],
+        [
+          189,
+          1,
+          [
+            "Nếu từng có hoạt động chế tác tại chỗ, hơi thủy ngân là một nguy cơ cần tính đến đối với người thợ. Chưa rõ công việc ấy diễn ra ở đâu, thường xuyên đến mức nào và ai đảm nhiệm.\r\n"
+          ]
+        ],
+        [
+          191,
+          1,
+          [
+            "Có người hình dung những lò nhỏ, dùng xong rồi phá bỏ. Nhưng dấu tích của một lò nung có thể [biến mất](https://nhavan.vn/bai-viet/lay-lai-ca-tinh) vì nhiều lý do. Sự vắng mặt của nó không chứng minh đã có người cố ý giữ bí mật nghề nghiệp.\r\n"
+          ]
+        ],
+        [
+          193,
+          1,
+          [
+            "Dù được đưa đến bằng con đường nào, thủy ngân lỏng vẫn là phát hiện hiếm. Muốn đánh giá lượng thủy ngân đi vào [hệ sinh thái](https://nhavan.vn/bai-viet/so-menh-khung-long) quanh các đô thị, cần tính riêng những nguồn phân tán hơn nhiều, trong đó có bột màu.\r\n"
+          ]
+        ],
+        [
+          195,
+          1,
+          [
+            "## Ô nhiễm đã ảnh hưởng đến người Maya ra sao?\r\n"
+          ]
+        ],
+        [
+          197,
+          1,
+          [
+            "Một mảnh gốm tô chu sa có thể giúp ta tìm hiểu cách người thợ chọn màu. Một lớp bùn giàu thủy ngân cho biết điều gì đã tích lại ở một nơi nhất định. Cả hai đều chưa trả lời được câu hỏi một người sống ở đó đã hấp thu bao nhiêu thủy ngân.\r\n"
+          ]
+        ],
+        [
+          199,
+          1,
+          [
+            "Khi xem xét những biến động ở vùng đất thấp vào thế kỷ IX và X, sử học truyền thống chú ý nhiều đến hạn hán, đất canh tác và chiến tranh. Những phát hiện ở Tikal cho ta thêm một cách đọc chính những biến cố đó.\r\n"
+          ]
+        ],
+        [
+          201,
+          1,
+          [
+            "Chẳng hạn, điều gì sẽ xảy ra khi hạn hán buộc một gia đình phải dùng đến nguồn nước họ thường tránh? Trong tình cảnh ấy, nói họ lạm dụng một nguồn nước ô nhiễm có thể khiến ta bỏ qua điều quan trọng nhất. Họ còn có thể đi lấy nước ở đâu khác?\r\n"
+          ]
+        ],
+        [
+          203,
+          1,
+          [
+            "Chính mối liên hệ giữa sự khan hiếm và chất lượng nước khiến giả thuyết về thủy ngân đáng được xem xét.\r\n"
+          ]
+        ],
+        [
+          205,
+          1,
+          [
+            "Từ đó đến một chẩn đoán cho cả thành phố vẫn còn một khoảng cách.\r\n"
+          ]
+        ],
+        [
+          207,
+          1,
+          [
+            "### Có thể suy ra bệnh tật từ hàm lượng thủy ngân trong đất không?\r\n"
+          ]
+        ],
+        [
+          209,
+          1,
+          [
+            "Theo Tổ chức Y tế Thế giới, tác động của thủy ngân phụ thuộc vào dạng hóa học, lượng tiếp xúc, đường vào cơ thể, thời gian tiếp xúc và giai đoạn phát triển của người bị phơi nhiễm.\r\n"
+          ]
+        ],
+        [
+          211,
+          1,
+          [
+            "Một người thợ tiếp xúc với hơi kim loại trong lúc làm việc và một đứa trẻ ăn cá có chứa methyl thủy ngân không gặp cùng một nguy cơ. Ngay cả trong một gia đình, ảnh hưởng cũng có thể rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          213,
+          1,
+          [
+            "Trẻ đang phát triển đặc biệt nhạy cảm với methyl thủy ngân. Đây là lý do để chú ý đến thức ăn và nguồn nước, dù ta chưa thể dựng lại khẩu phần của từng gia đình ở Tikal.\r\n"
+          ]
+        ],
+        [
+          215,
+          1,
+          [
+            "Một số dạng thủy ngân có thể gây hại cho [hệ thần kinh](https://nhavan.vn/bai-viet/doc-hieu-tam-tri). Nhưng nhận biết một chất có độc tính và chứng minh chất ấy đã gây ra một chứng bệnh cụ thể trong quá khứ là hai việc khác nhau.\r\n"
+          ]
+        ],
+        [
+          217,
+          1,
+          [
+            "Để hình dung những tổn hại khó nhận thấy ở từng người, [tác giả](https://nhavan.vn/bai-viet/tac-gia-tac-pham-nguoi-doc) bài viết đã gợi ra một phép so sánh: _Có thể cư dân Maya đã bị ngộ độc thủy ngân một cách tinh tế, giống như cách mà xăng pha chì từng làm giảm IQ của hàng chục triệu người Mỹ trước khi bị loại bỏ._\r\n"
+          ]
+        ],
+        [
+          219,
+          1,
+          [
+            "Điều đáng giữ lại từ phép so sánh ấy là một câu hỏi về cách quan sát. Nếu chỉ chú ý đến những ca ngộ độc cấp tính, ta có bỏ sót những thay đổi nhỏ về trí nhớ hay [tư duy logic](https://nhavan.vn/bai-viet/suy-nghi-nguoi-tot) diễn ra trong một thời gian dài?\r\n"
+          ]
+        ],
+        [
+          221,
+          1,
+          [
+            "Tuy nhiên, chì và thủy ngân không phải cùng một chất. Cũng không có kết quả đo trí tuệ của cư dân Tikal để ta ước tính một mức [tụt hậu](https://nhavan.vn/bai-viet/cach-vat-duy-tri) rồi đem so với dân số Mỹ thế kỷ XX.\r\n"
+          ]
+        ],
+        [
+          223,
+          1,
+          [
+            "Hãy thử đặt mình vào hoàn cảnh một gia đình phải đi xa hơn để lấy nước giữa mùa hạn. Thời gian dành cho ruộng ngô sẽ ít đi, kể cả khi mọi người đều khỏe mạnh.\r\n"
+          ]
+        ],
+        [
+          225,
+          1,
+          [
+            "Vì thế, từ một vụ mùa thất bát, ta không thể suy ngược rằng người làm ruộng đã suy giảm [khả năng tư duy](https://nhavan.vn/bai-viet/nhan-biet-tu-duy) vì ngộ độc.\r\n"
+          ]
+        ],
+        [
+          227,
+          1,
+          [
+            "Câu hỏi tương tự cũng đặt ra với những người nắm quyền trong thời kỳ [khủng hoảng](https://nhavan.vn/bai-viet/khoi-phuc-duc-hanh). Các hồ gần cung điện có hàm lượng thủy ngân cao. Vậy ai thực sự lấy nước ở đó?\r\n"
+          ]
+        ],
+        [
+          229,
+          1,
+          [
+            "Vị trí của hồ giúp ta khoanh vùng những người có thể sử dụng nước. Đồ tùy táng lại cho biết một phần nghi lễ mà họ được hưởng khi qua đời. Hai loại dấu vết ấy nói về hai thời điểm khác nhau.\r\n"
+          ]
+        ],
+        [
+          231,
+          1,
+          [
+            "Muốn bàn đến tác động của bệnh tật lên một quyết định chính trị, còn phải biết ai ra quyết định, họ có những lựa chọn nào và sức khỏe của họ lúc ấy ra sao.\r\n"
+          ]
+        ],
+        [
+          233,
+          1,
+          [
+            "Sự suy yếu của một vương triều cũng không nhất thiết đẩy mọi cộng đồng từng lệ thuộc vào nó đến [trạng thái vô chính phủ](https://nhavan.vn/bai-viet/dao-duc-xep-hang). Một gia đình rời thành phố có thể tiếp tục cuộc sống ở một nơi khác.\r\n"
+          ]
+        ],
+        [
+          235,
+          1,
+          [
+            "Hình ảnh cả thành phố cùng uống một [liều thuốc độc](https://nhavan.vn/bai-viet/hieu-ve-tham-lam) có sức ám ảnh. Chính sự khác biệt giữa các hồ ở Tikal lại nhắc ta rằng cư dân thành phố có thể đã sống trong những điều kiện rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          237,
+          1,
+          [
+            "### Dấu tích còn lại có ý nghĩa gì với người khai quật?\r\n"
+          ]
+        ],
+        [
+          239,
+          1,
+          [
+            "Hơn một thiên niên kỷ sau, dấu vết hoạt động của con người vẫn còn trong môi trường [sinh thái tự nhiên](https://nhavan.vn/bai-viet/sinh-thai-tu-nhien) quanh các di tích. Đối với đoàn khảo cổ, chính lớp đất chứa thông tin quý giá cũng là vật liệu họ phải tiếp xúc hằng ngày.\r\n"
+          ]
+        ],
+        [
+          241,
+          1,
+          [
+            "Thủy ngân không phân bố đều. Mẫu lấy sát một mộ táng có rắc chu sa và mẫu ở khoảng sân cách đó một quãng có thể cho hai kết quả rất khác nhau.\r\n"
+          ]
+        ],
+        [
+          243,
+          1,
+          [
+            "Vì vậy, mốc tham chiếu dùng để so sánh trầm tích giữa các hồ không thể thay thế việc đánh giá điều kiện làm việc tại hố khai quật.\r\n"
+          ]
+        ],
+        [
+          245,
+          1,
+          [
+            "Chẳng hạn, việc xới lớp đất khô có thể làm bụi phát tán. Còn khi tìm thấy thủy ngân nguyên tố trong một không gian kín, điều cần lưu ý là hơi kim loại trong không khí.\r\n"
+          ]
+        ],
+        [
+          247,
+          1,
+          [
+            "Các thành viên đoàn khảo cổ cần đánh giá nguy cơ tại từng vị trí để lựa chọn biện pháp bảo vệ phù hợp, đặc biệt khi làm việc trong mộ kín. Nồng độ trong đất và nồng độ trong không khí là hai đại lượng khác nhau.\r\n"
+          ]
+        ],
+        [
+          251,
+          1,
+          [
+            "Thủy ngân nguyên tố có thể bay hơi ngay ở nhiệt độ phòng. Quá trình này không cần đến bước chuyển hóa thành methyl thủy ngân.\r\n"
+          ]
+        ],
+        [
+          253,
+          1,
+          [
+            "Bởi vậy, không thể dựa riêng vào khí hậu nhiệt đới để kết luận rằng cứ mở cửa một ngôi mộ Maya là người khai quật sẽ hít phải một liều gây ngộ độc.\r\n"
+          ]
+        ],
+        [
+          255,
+          1,
+          [
+            "Ở đây có một nghịch lý khiến ta khó quên. Trong cách đọc nghi lễ như một sự che chở người đã khuất trước [ma quỷ](https://nhavan.vn/bai-viet/lich-su-tru-ta), sắc đỏ có ý nghĩa bảo vệ. Còn với người khai quật, cũng màu đỏ ấy lại là dấu hiệu cần dừng tay để nhận diện vật liệu.\r\n"
+          ]
+        ],
+        [
+          257,
+          1,
+          [
+            "Hình ảnh người mặc đồ bảo hộ trông như những phi hành gia bước vào một không gian cổ xưa gợi ra khoảng cách giữa hai cách nhìn ấy.\r\n"
+          ]
+        ],
+        [
+          259,
+          1,
+          [
+            "Gọi đó là sự [phản bội](https://nhavan.vn/bai-viet/niem-tin-bien-minh) của vật liệu có lẽ chỉ đúng theo nghĩa bóng. Điều thay đổi là câu hỏi mà mỗi thời đại đặt ra cho nó.\r\n"
+          ]
+        ],
+        [
+          261,
+          1,
+          [
+            "### Thủy ngân có thể làm trầm trọng thêm một đợt hạn hay không?\r\n"
+          ]
+        ],
+        [
+          267,
+          1,
+          [
+            "Các đô thị Maya có hệ thống trữ nước và lịch sử chính trị khác nhau. Cùng một đợt hạn kéo dài có thể khiến nơi này mất mùa, nơi khác phải mở thêm nguồn cấp nước, trong khi nơi thứ ba vẫn trụ được.\r\n"
+          ]
+        ],
+        [
+          269,
+          1,
+          [
+            "Mật độ dân cư, diện tích canh tác và xung đột giữa các trung tâm quyền lực cũng ảnh hưởng đến khả năng xoay xở của từng nơi.\r\n"
+          ]
+        ],
+        [
+          271,
+          1,
+          [
+            "Trong bối cảnh ấy, ô nhiễm có thể làm một mối đe dọa sẵn có thêm nghiêm trọng. Cơ chế dễ hình dung nhất ở Tikal là sự thu hẹp số nguồn nước dùng được.\r\n"
+          ]
+        ],
+        [
+          273,
+          1,
+          [
+            "Trong những năm [hòa bình](https://nhavan.vn/bai-viet/nobel-toi-te) và mưa thuận, người dân có thể đi xa hơn hoặc đổi hồ lấy nước. Khi giao thông gián đoạn hoặc nhiều hồ cùng cạn, một lựa chọn từng rất bình thường bỗng trở nên khó khăn.\r\n"
+          ]
+        ],
+        [
+          275,
+          1,
+          [
+            "Tác động lên [sức khỏe cộng đồng](https://nhavan.vn/bai-viet/cuu-tro-bao-lu) vì thế có thể đến từ nhiều phía. Bên cạnh thủy ngân, nhóm nghiên cứu còn tìm thấy bằng chứng về vi khuẩn lam có khả năng sinh độc tố trong các hồ ở trung tâm.\r\n"
+          ]
+        ],
+        [
+          277,
+          1,
+          [
+            "Nếu một gia đình quyết định dời đi để tăng [cơ hội sống sót](https://nhavan.vn/bai-viet/tre-em-tu-vong), làm sao biết họ rời đi vì thiếu nước, vì nước không còn dùng được hay vì cả hai? Đó là lý do một trường hợp ở Tikal chưa thể giải thích mọi cuộc di dân trong vùng.\r\n"
+          ]
+        ],
+        [
+          283,
+          1,
+          [
+            "Cần đối chiếu dấu vết trong di cốt với đất bao quanh, vật liệu mai táng và niên đại của từng lớp trầm tích. Nếu không loại trừ được sự nhiễm bẩn sau khi chôn cất, kết quả đo rất dễ bị hiểu sai.\r\n"
+          ]
+        ],
+        [
+          289,
+          1,
+          [
+            "Khi một người thợ Maya tô màu lên một bức tường, hẳn khó ai hình dung có ngày phần màu bị mưa rửa trôi lại giúp người đời sau đọc thêm một đoạn lịch sử của thành phố.\r\n"
+          ]
+        ],
+        [
+          291,
+          1,
+          [
+            "Điều đáng chú ý ở Tikal là con đường đưa nước về hồ cũng có thể đưa những hạt màu nhỏ từ sân đền xuống đó. Một công trình giúp thành phố vượt qua mùa khô lại có thể khiến nguồn nước dễ bị ô nhiễm.\r\n"
+          ]
+        ],
+        [
+          293,
+          1,
+          [
+            "Muốn biết điều ấy đã góp phần thế nào vào biến động [nhân khẩu học](https://nhavan.vn/bai-viet/tuong-lai-ton-giao) cuối thời Cổ điển, cần đặt từng hồ nước vào đúng nơi, đúng thời và đúng cộng đồng sử dụng nó.\r\n"
+          ]
+        ],
+        [
+          295,
+          1,
+          [
+            "Hàm lượng thủy ngân trong bùn là dấu vết còn lại của một quá trình tích tụ lâu dài. Nó chưa cho ta biết người cuối cùng đến bên hồ đã uống nước ở đó hay đã quay đi.\r\n"
+          ]
+        ],
+        [
+          297,
+          1,
+          [
+            "Nhưng câu hỏi người ấy từng đối mặt có lẽ vẫn còn nguyên ý nghĩa với những thành phố trong [tương lai](https://nhavan.vn/bai-viet/hung-thinh-ao-giac). Khi mùa khô tới, trong số nước ta đã vất vả tích trữ, còn bao nhiêu nước thực sự dùng được?\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T15:12:40.276053+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G33 · lo01 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-02T15:12:40.276053+07:00"
+}

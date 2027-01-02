@@ -1,0 +1,891 @@
+{
+  "session_id": "20270102-154602",
+  "started": "2027-01-02T15:46:02.777662+07:00",
+  "version": "1.3.29",
+  "actor": "1119b1dc90cf2aeab9449589d75b2119dc5d161817966484f598e106a634e0a2",
+  "articles": {
+    "ban-dia-co-peru.md": {
+      "before": "c3308f797574aafde0d01fdccb752c47a7998f8bb38bfe249297b43f912310e1",
+      "state": "qa-required",
+      "summary": "Nguồn gốc người Uros trên hồ Titicaca",
+      "body_review": {
+        "before": 8888,
+        "after": 5011,
+        "exception": {
+          "category": "khác có căn cứ",
+          "reason": "Loại suy diễn về thuần chủng, đánh đồng tổ tiên với căn tính, gán động cơ và cảm xúc cho cả cộng đồng. Dùng nguồn Peru thay giả định cách ly, đảo chỉ do Inca, luật hủy khu bảo tồn. Giữ lời ví cỗ máy thời gian theo bản đầu; ở 204 chuyển câu dịch gán cho tóm tắt thành diễn giải vì đối chiếu không trùng; ở 216 diễn giải đúng chủ thể theo Điều 1.",
+          "location": "22–76 tuyến di cư và biệt lập; 90–160 thứ bậc nghề, ngôn ngữ và động cơ; 164–226 chứng cứ và hiệu lực luật; 230–260 môi trường.",
+          "evidence": "PLOS ONE 2013 có 388 người tại 22 địa điểm, phân biệt các nhóm Uros. BDPI ghi cống nạp, đa ngữ và khu bảo tồn đang tồn tại. SINIA ghi nhận 2011. Điều 1–3 Luật 30729 không hủy khu bảo tồn, không đặt điều kiện DNA. Gộp luận điệu chiến thắng và diệt vong lặp lại; không bỏ dẫn chứng trái chiều.",
+          "preserved": "18–38 câu hỏi đảo nổi, du lịch và ai xác nhận căn tính. 42–108 giả thuyết Amazon, Inca, cá, chim, totora, hợp tác, chuyện lấy mẫu. 110–180 thời thuộc địa, trang phục, ngôn ngữ, Sandoval, cỗ máy thời gian và 388 người. 182–226 kết quả hai dòng, quyền và luật 2018. 228–260 khí hậu và quyền lựa chọn. Ảnh cùng thứ tự. Bản đầu, lời trích và số cũ trong diff.",
+          "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0073006; https://bdpi.cultura.gob.pe/pueblos/uro; https://sinia.minam.gob.pe/normas/pueblo-originario-indigena-islas-flotantes-uros; https://busquedas.elperuano.pe/dispositivo/NL/1617088-1; https://doi.org/10.1177/0306312712468520"
+        }
+      },
+      "reason": "Loại suy diễn về thuần chủng, đánh đồng tổ tiên với căn tính, gán động cơ và cảm xúc cho cả cộng đồng. Dùng nguồn Peru thay giả định cách ly, đảo chỉ do Inca, luật hủy khu bảo tồn. Giữ lời ví cỗ máy thời gian theo bản đầu; ở 204 chuyển câu dịch gán cho tóm tắt thành diễn giải vì đối chiếu không trùng; ở 216 diễn giải đúng chủ thể theo Điều 1. Websearch tiếng Việt người Uros Titicaca đảo nổi hạn hán totora Peru. VnExpress 2023 giải thích kết cấu và tự vệ; Lao Động 2019 kể chuyến đi và bồi đảo; Nhân Dân 2026 sau ngày đăng, chỉ so ý định du ký. Bài này nối đời sống với hồ sơ lịch sử và luật. Không lấy nhịp bồi cố định hay số đảo từ bản tin. Không suy thứ hạng Google; so lại truy vấn người Uros và hồ Titicaca riêng.",
+      "checks": "Tự kiểm phần sửa, bằng chứng, SHA, YAML, ảnh, neo, render, heading, EOF. QA tổng kiểm: Kiểm gốc lời Sandoval 176, năm 2007, ước lượng 2.000 và 5.000 theo phạm vi, lời kể lãnh đạo, Uruquilla, dữ liệu hồ và quyền sử dụng tài nguyên. Bản luật đọc qua websearch El Peruano ngày 15/02/2018, không dùng bản PDF 503. Kiểm nguồn trích trước quyết định.",
+      "sources": [
+        "v1.3.29 · b238e45ea685",
+        "Mốc 20270102-153921 · c3308f797574aafde0d01fdccb752c47a7998f8bb38bfe249297b43f912310e1",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0073006",
+        "https://bdpi.cultura.gob.pe/pueblos/uro",
+        "https://sinia.minam.gob.pe/normas/pueblo-originario-indigena-islas-flotantes-uros",
+        "https://busquedas.elperuano.pe/dispositivo/NL/1617088-1",
+        "https://doi.org/10.1177/0306312712468520",
+        "https://vnexpress.net/nhung-hon-dao-nhan-tao-ton-tai-hang-tram-nam-4628080.html",
+        "https://laodong.vn/du-lich/hanh-trinh/ghe-tham-cac-hon-dao-tet-bang-lau-say-noi-tren-ho-titicaca-760392.html",
+        "https://nhandan.vn/ho-titicaca-noi-nenh-cung-dao-co-post956421.html",
+        "20270102-134031.csv · người uros",
+        "20270102-134734.csv · hồ titicaca"
+      ],
+      "after": "c946f2aa153cc68f65abf93dd14db0bfc00c7e77bef087c98344fce9b2e32f5e",
+      "delta": [
+        [
+          3,
+          2,
+          [
+            "title: Nguồn gốc người Uros trên hồ Titicaca\r\n",
+            "description: Vì sao người Uros làm đảo nổi bằng sậy trên hồ Titicaca? Những ghi chép từ thế kỷ XVI và nghiên cứu DNA kể gì về quan hệ của họ với cư dân quanh hồ ở Peru?\r\n"
+          ]
+        ],
+        [
+          15,
+          0,
+          [
+            "  - nhan hoc van hoa\r\n"
+          ]
+        ],
+        [
+          20,
+          1,
+          [
+            "Ở vịnh Puno, bên bờ hồ thuộc Peru, người ta có thể đi thuyền ra thăm một hòn đảo, bước vào một ngôi nhà rồi ngồi xuống một tấm đệm. Cả thuyền, đảo, nhà lẫn đệm đều có thể làm từ cùng một thứ cây mọc ở vùng nước nông, cây totora.\r\n"
+          ]
+        ],
+        [
+          22,
+          1,
+          [
+            "Có điều, muốn tìm hiểu lịch sử của hòn đảo, ta khó mà lần theo tuổi của những cọng sậy dưới chân mình. Lớp dưới ngấm nước, mục dần. Người sống trên đảo lại cắt sậy mới đem về bồi lên trên. Phần mà ta trông thấy có khi còn rất mới, trong khi cách làm đảo đã được truyền qua nhiều đời.\r\n"
+          ]
+        ],
+        [
+          24,
+          1,
+          [
+            "Câu chuyện về người Uros cũng có một điều dễ gây ngộ nhận như thế. Nghe một gia đình nói tiếng Aymara hôm nay, ta có thể biết được bao nhiêu về tổ tiên của họ?\r\n"
+          ]
+        ],
+        [
+          26,
+          1,
+          [
+            "## Những người đón khách trên đảo là ai?\r\n"
+          ]
+        ],
+        [
+          28,
+          1,
+          [
+            "Đối với khách đến Puno, câu hỏi thường là làm sao một hòn đảo bằng sậy có thể đỡ được cả một xóm nhà. Đối với những gia đình đón khách, có lúc chính việc họ kiếm sống nhờ những chuyến tham quan ấy lại khiến người ngoài nghi ngờ câu chuyện họ kể về mình.\r\n"
+          ]
+        ],
+        [
+          30,
+          1,
+          [
+            "Có người cho rằng cư dân trên đảo thực ra là người Aymara, chỉ nhận mình là hậu duệ của người Urus xưa để thu hút du khách. Lời nghi ngờ ấy dựa một phần vào những điều bất cứ ai ghé thăm cũng có thể quan sát được. Nhiều người Uros nói tiếng Aymara và có cách ăn mặc giống người sống trên bờ.\r\n"
+          ]
+        ],
+        [
+          32,
+          1,
+          [
+            "Nhưng thử đi xa hơn tuyến thuyền chở khách. Theo hồ sơ của Bộ Văn hóa Peru, ở những đảo phía bán đảo Capachica và gần đảo Amantaní, du lịch không giữ vai trò kinh tế như ở các điểm tham quan gần Puno.\r\n"
+          ]
+        ],
+        [
+          34,
+          1,
+          [
+            "Còn nếu chỉ đi tìm người Uros trên mặt nước, ta sẽ bỏ qua cả cộng đồng Uros Chulluni trên đất liền. Những gia đình ở đây cũng có tên trong đạo luật mà Peru ban hành để công nhận người Uros.\r\n"
+          ]
+        ],
+        [
+          36,
+          1,
+          [
+            "Năm 2007, theo lời kể về chuyến đi của nhóm nghiên cứu, các nhà di truyền học đến vùng hồ tìm người tham gia một cuộc khảo sát. Họ muốn biết những cộng đồng sống quanh hồ có quan hệ họ hàng xa gần ra sao.\r\n"
+          ]
+        ],
+        [
+          38,
+          1,
+          [
+            "Với một số người Uros, kết quả còn có thể giúp họ trả lời những ai phủ nhận mối liên hệ giữa mình và cư dân xưa trên cao nguyên Andes.\r\n",
+            "\r\n",
+            "Nhà nghiên cứu Michael Kent đã tìm hiểu vì sao người dân ở đây quan tâm đến di truyền học. Trong bài viết _The Importance of Being Uros_ công bố năm 2013, ông đặt câu chuyện ấy trong bối cảnh tranh chấp về lãnh thổ giữa cư dân trên đảo và nhà nước Peru.\r\n",
+            "\r\n",
+            "Ai được sử dụng bãi sậy, đánh cá và đón khách trên hồ? Những câu hỏi ấy liên quan đến sinh kế hằng ngày, dù người đặt câu hỏi có quan tâm đến lịch sử di cư hàng nghìn năm trước hay không.\r\n",
+            "\r\n",
+            "Thế là cùng một mẫu lấy từ niêm mạc miệng lại gợi ra hai niềm mong đợi. Một bên tìm dấu vết của những lần di chuyển và gặp gỡ trong quá khứ. Một bên muốn tiếng nói của mình được lắng nghe trong một cuộc tranh luận ở hiện tại.\r\n"
+          ]
+        ],
+        [
+          42,
+          1,
+          [
+            "## Vì sao người Uros sống trên đảo nổi?\r\n"
+          ]
+        ],
+        [
+          44,
+          1,
+          [
+            "Từ trên bờ nhìn ra, thật tự nhiên khi nghĩ rằng ở giữa hồ là một cách lánh xa những cuộc xung đột trên đất liền. Cũng có một cách nhìn khác. Đối với người đánh cá, săn chim nước và biết dùng totora để dựng nhà, đó lại là cách ở gần nơi mình làm việc.\r\n"
+          ]
+        ],
+        [
+          46,
+          1,
+          [
+            "Ngay câu hỏi có bao nhiêu người Uros cũng phụ thuộc vào việc ta đếm ai. Bài báo của nhóm nghiên cứu năm 2013 dẫn ước tính khoảng 2.000 người sống trên hồ ở phía Peru và khoảng 2.600 người thuộc các cộng đồng Uros ở Bolivia. Tính chung là gần 5.000 người.\r\n"
+          ]
+        ],
+        [
+          48,
+          1,
+          [
+            "Trong cuộc điều tra dân số Peru năm 2017, có 681 người trên cả nước tự nhận mình là người Uro dựa trên phong tục và tổ tiên. Không thể lấy 2.000 trừ đi 681 để tính xem bao nhiêu người đã rời đảo. Một bên là ước tính dân cư ở một địa bàn, bên kia là câu trả lời của từng người về mình vào một thời điểm khác.\r\n"
+          ]
+        ],
+        [
+          50,
+          1,
+          [
+            "Muốn lần theo đường đi của các gia đình ấy, ta phải nhìn ra ngoài vịnh Puno.\r\n"
+          ]
+        ],
+        [
+          52,
+          1,
+          [
+            "### Giả thuyết về một cuộc di cư từ Amazon\r\n"
+          ]
+        ],
+        [
+          54,
+          1,
+          [
+            "Người Uros ngày nay nhận mình là hậu duệ của người Urus xưa. Các tài liệu còn dùng những tên gọi như Uro và Uru. Điểm các nhà nghiên cứu tương đối thống nhất là lịch sử của họ trên cao nguyên có từ trước thời Inca. Còn họ đến từ đâu và vào lúc nào thì có nhiều cách giải thích.\r\n"
+          ]
+        ],
+        [
+          56,
+          1,
+          [
+            "Một giả thuyết từng được chú ý đặt tổ tiên của người Uros trong mối liên hệ với các nhóm nói tiếng Arawak ở lưu vực Amazon. Nếu lần ngược theo giả thuyết ấy, ta sẽ hình dung một hành trình từ vùng đất thấp nhiều đầm lầy lên cao nguyên Andes.\r\n"
+          ]
+        ],
+        [
+          58,
+          1,
+          [
+            "Điều khiến câu chuyện có sức gợi là vai trò của nước trong đời sống ở cả hai nơi. Người đã quen đánh cá và di chuyển bằng thuyền có thể đem theo một phần kinh nghiệm của mình khi đến một vùng hồ khác.\r\n"
+          ]
+        ],
+        [
+          60,
+          1,
+          [
+            "Nhưng hai cộng đồng cùng giỏi dùng cây mọc ven nước để làm thuyền vẫn có thể đã học được cách ấy ở hai nơi khác nhau. Sự giống nhau về nghề nghiệp chưa vạch được một tuyến đường di cư.\r\n"
+          ]
+        ],
+        [
+          62,
+          1,
+          [
+            "Ngay cả niên đại cư trú cũng cần đọc cho kỹ. Hồ sơ của Bộ Văn hóa Peru dẫn một ước tính đặt sự hiện diện của tổ tiên người Uros ở vùng này vào khoảng năm 1200 TCN. Một số tác giả khác lại liên hệ họ với thời kỳ trước khi có đồ gốm, khoảng 3000 đến 2000 TCN.\r\n"
+          ]
+        ],
+        [
+          64,
+          1,
+          [
+            "Giữa câu hỏi con người đã đến cao nguyên từ bao giờ và câu hỏi tổ tiên của một gia đình ở Puno đã đến đây từ bao giờ còn một khoảng cách. Một di chỉ có thể giúp trả lời câu thứ nhất mà chưa cho ta biết tên gọi của cộng đồng từng sống ở đó.\r\n"
+          ]
+        ],
+        [
+          66,
+          1,
+          [
+            "Lại còn một mốc khác dễ lẫn với cả hai. Đó là lúc người ta bắt đầu dựng nhà trên những nền sậy nổi. Cư dân ven hồ có thể đã biết dùng totora từ rất lâu trước khi có người nghĩ đến chuyện làm cả một hòn đảo.\r\n"
+          ]
+        ],
+        [
+          68,
+          1,
+          [
+            "Trong khi chưa thể đặt cả ba sự kiện lên một đường thời gian thật chính xác, ta vẫn có thể lần theo những lần cư dân quanh hồ phải thay đổi nơi ở và cách kiếm sống.\r\n"
+          ]
+        ],
+        [
+          70,
+          1,
+          [
+            "### Từ sức ép trên bờ đến nơi trú trên hồ\r\n"
+          ]
+        ],
+        [
+          72,
+          1,
+          [
+            "Trong những câu chuyện về các đảo nổi, người Inca thường xuất hiện ở đoạn người Uros quyết định rời bờ. Khi có nguy hiểm, một nền nhà có thể di chuyển trên nước hẳn có lợi thế mà một ngôi nhà dựng trên đất liền không có.\r\n"
+          ]
+        ],
+        [
+          74,
+          1,
+          [
+            "Tuy nhiên, sự tranh giành đất đai và nguồn sống quanh hồ đã diễn ra cả trước khi người Inca đến. Theo lịch sử vùng Collao do Bộ Văn hóa Peru tổng hợp, sự bành trướng của các nhóm Aymara đã đẩy một bộ phận cư dân về phía hồ và sông Desaguadero. Một bộ phận khác tham gia vào các cộng đồng làm nông.\r\n"
+          ]
+        ],
+        [
+          76,
+          1,
+          [
+            "Sau khi chinh phục Collao, người Inca vẫn thu cống vật của người Uros. Trong số những thứ được nhắc đến có cá và đồ đựng đan bằng rơm. Chi tiết nhỏ ấy cho thấy mặt nước có thể giúp người ta lánh đi mà không cắt đứt quan hệ với chính quyền trên bờ.\r\n"
+          ]
+        ],
+        [
+          78,
+          1,
+          [
+            "Còn để ở được lâu trên hồ, người ta cần một thứ vật liệu vừa có thể lấy ngay tại chỗ vừa có thể thay dần mà không phải dỡ cả ngôi nhà. Ven bờ Titicaca có những bãi totora.\r\n"
+          ]
+        ],
+        [
+          80,
+          1,
+          [
+            "Phần rễ kết thành từng khối tạo nên nền nổi. Người làm đảo ghép các khối ấy lại, rồi xếp nhiều lớp thân sậy lên trên. Hòn đảo đủ rộng để vài gia đình cùng dựng nhà. Thuyền cũng được kết từ những bó sậy.\r\n"
+          ]
+        ],
+        [
+          82,
+          1,
+          [
+            "Làm xong nền đảo mới chỉ là bước đầu. Bên dưới, nước vẫn tiếp tục công việc của nó. Bên trên, người ta phải biết chỗ nào đã mềm, lúc nào cần đi cắt sậy và nên bồi thêm ở đâu.\r\n"
+          ]
+        ],
+        [
+          84,
+          1,
+          [
+            "Gọi totora là linh hồn của đời sống trên hồ có lẽ cũng không quá lời. Hãy thử hình dung một buổi sáng người ta không thể đưa thuyền đến bãi sậy quen thuộc. Thiếu vật liệu sửa thuyền cũng có nghĩa là thiếu vật liệu sửa nhà và sửa cả con đường từ nhà này sang nhà khác.\r\n"
+          ]
+        ],
+        [
+          88,
+          1,
+          [
+            "Cá và chim nước giữ một vị trí quan trọng trong bữa ăn cũng như trong trao đổi với cư dân trên bờ. Có những gia đình về sau chuyển lên đất liền làm nông. Có gia đình lại kiếm thêm thu nhập bằng việc chở khách, bán đồ thủ công hoặc đón khách ở lại.\r\n"
+          ]
+        ],
+        [
+          90,
+          1,
+          [
+            "Sẽ thật khó giải thích lịch sử ấy nếu cứ xếp người săn bắt và người trồng trọt lên những bậc thấp cao của một chiếc thang. Cùng một gia đình có thể làm cả hai công việc, tùy chỗ ở, mùa nước và những gì họ có thể đem đổi.\r\n"
+          ]
+        ],
+        [
+          92,
+          1,
+          [
+            "Điều đáng hỏi hơn là những người cùng sống trên một hòn đảo phân chia công việc thế nào, nhất là khi thứ cần sửa lại nằm ngay dưới chân tất cả mọi người.\r\n"
+          ]
+        ],
+        [
+          94,
+          1,
+          [
+            "### Khi công việc chung cần đến sự đồng thuận\r\n"
+          ]
+        ],
+        [
+          96,
+          1,
+          [
+            "Khách tham quan có thể trả tiền cho một chuyến thuyền của một gia đình, mua một tấm thêu của một người khác rồi ra về. Công việc bồi lại nền đảo thì không dễ chia thành từng phần theo ranh giới của mỗi nhà.\r\n"
+          ]
+        ],
+        [
+          98,
+          1,
+          [
+            "Nhu cầu [hợp tác](https://nhavan.vn/bai-viet/vong-tron-hop-tac) hiện ra rõ nhất ở chỗ ấy. Một gia đình có thể tự thay mái nhà mình. Nhưng nếu nền sậy ở lối đi chung bắt đầu lún, chuyện sửa chữa liên quan đến cả những nhà bên cạnh.\r\n"
+          ]
+        ],
+        [
+          100,
+          1,
+          [
+            "Khi nhóm nghiên cứu đến hồ, họ cũng cần đến sự giúp đỡ của những người có uy tín trên đảo. Chỉ có điều, lần này còn có một quyết định mà không ai có thể đưa ra thay cho người khác.\r\n"
+          ]
+        ],
+        [
+          102,
+          1,
+          [
+            "Vì sao những người từ xa đến lại muốn lấy mẫu ở mặt trong má của mình? Họ sẽ dùng mẫu ấy làm gì? Đó là những điều người được mời tham gia một nghiên cứu có quyền hỏi.\r\n"
+          ]
+        ],
+        [
+          104,
+          1,
+          [
+            "Sự dè dặt trước một đề nghị như thế không cho phép ta suy ra người được hỏi sợ điều gì. Cũng không có lý do để nghĩ rằng mọi gia đình trên đảo đều mong nhận được cùng một câu trả lời từ phòng thí nghiệm.\r\n"
+          ]
+        ],
+        [
+          106,
+          1,
+          [
+            "Theo câu chuyện về cuộc vận động lấy mẫu, các lãnh đạo cộng đồng đã tìm cách thuyết phục người dân tham gia. Bài báo khoa học cho biết nhóm nghiên cứu giải thích công việc của mình, có trường hợp dùng cả tiếng bản địa, và lấy chữ ký đồng thuận trước khi lấy mẫu.\r\n"
+          ]
+        ],
+        [
+          108,
+          1,
+          [
+            "Mỗi người còn được hỏi về nơi sinh và nguồn gốc của người thân. Như vậy, ngay trong một công trình về DNA, lời kể của các gia đình cũng đã có mặt từ đầu.\r\n"
+          ]
+        ],
+        [
+          110,
+          1,
+          [
+            "## Khi người Uros nói tiếng Aymara\r\n"
+          ]
+        ],
+        [
+          112,
+          1,
+          [
+            "Nếu một người tự nhận là người Uros, còn cha mẹ và ông bà đều nói tiếng Aymara, người ghi chép sẽ xếp gia đình ấy vào đâu? Câu trả lời còn tùy vào việc người ấy đang lập danh sách những ai nói một thứ tiếng hay đang tìm hiểu lịch sử của một cộng đồng.\r\n"
+          ]
+        ],
+        [
+          114,
+          1,
+          [
+            "Ở vùng hồ Titicaca, hai danh sách có thể đã khác nhau từ nhiều thế kỷ trước. Người ta cần nói chuyện với láng giềng, trao đổi cá lấy nông sản, lập gia đình và làm việc với những người đến thu cống vật.\r\n"
+          ]
+        ],
+        [
+          116,
+          1,
+          [
+            "Sau khi người Tây Ban Nha đến, giấy tờ hành chính và những bản tường trình của người đi truyền giáo để lại thêm dấu vết về các cuộc gặp ấy. Đôi lúc, một tên gọi tồn tại trong sổ sách lâu hơn thứ tiếng mà người mang tên ấy từng nói.\r\n"
+          ]
+        ],
+        [
+          118,
+          1,
+          [
+            "Đọc những dòng ghi chép cũ bên cạnh lời kể của các gia đình ở Puno, ta có dịp thấy một cộng đồng thay đổi mà vẫn nhận ra mình qua nhiều thế hệ.\r\n"
+          ]
+        ],
+        [
+          120,
+          1,
+          [
+            "### Những ngôi nhà nổi trong ghi chép thế kỷ XVI\r\n"
+          ]
+        ],
+        [
+          122,
+          1,
+          [
+            "Trong thập niên 1570, dưới thời phó vương Francisco de Toledo (1515 – 1582), các bản tường trình của chính quyền thuộc địa đã phân biệt người Uros và người Aymara ở vùng Collao. Người viết quan tâm đến nơi cư trú, nghĩa vụ nộp cống và cả việc truyền giáo.\r\n"
+          ]
+        ],
+        [
+          124,
+          1,
+          [
+            "Điều lý thú là những người được ghi nhận là Uros khi ấy đã dùng nhiều thứ tiếng. Trong các tư liệu được Bộ Văn hóa Peru dẫn lại có những tên gọi Uroquilla, Puquina, Aymara và Quechua.\r\n"
+          ]
+        ],
+        [
+          126,
+          1,
+          [
+            "Vì thế, nếu chỉ căn cứ vào tiếng nói để lần tìm người Uros, ngay từ thế kỷ XVI ta đã có thể bỏ sót một phần cộng đồng.\r\n"
+          ]
+        ],
+        [
+          128,
+          1,
+          [
+            "Vào các năm 1590 và 1597, hai người chép sử Martín de Murúa và Baltasar Ramírez lần lượt nhắc đến những ngôi nhà dựng trên nền totora nổi trên nước. Chi tiết ấy trả lời được một phần lời nghi ngờ mà những người làm du lịch ở Puno ngày nay vẫn gặp.\r\n"
+          ]
+        ],
+        [
+          130,
+          1,
+          [
+            "Người ta đã sống trong những ngôi nhà nổi từ rất lâu trước khi có những chuyến thuyền chở du khách đến xem. Dĩ nhiên, điều đó không có nghĩa là hình dáng nhà cửa hay cách tiếp đón người lạ vẫn y nguyên từ thế kỷ XVI.\r\n"
+          ]
+        ],
+        [
+          132,
+          1,
+          [
+            "Chuyện kết hôn giữa các gia đình Uros và Aymara cũng góp phần làm thay đổi tiếng nói trong nhà. Một đứa trẻ có thể học cách đan sậy từ bên ngoại và học tiếng của bên nội mà không hề thấy mình phải chọn giữa hai điều ấy.\r\n"
+          ]
+        ],
+        [
+          134,
+          1,
+          [
+            "Mối giao lưu ấy diễn ra trong hoàn cảnh không phải cộng đồng nào cũng có quyền lực như nhau. Thứ tiếng dùng để buôn bán, làm việc với nhà chức trách hoặc đi học thường có thêm nhiều dịp được nói ngoài gia đình.\r\n"
+          ]
+        ],
+        [
+          136,
+          1,
+          [
+            "Cả [trang phục truyền thống](https://nhavan.vn/bai-viet/dong-hoa-ban-sac) cũng thay đổi khi người ta chung sống, cưới hỏi và trao đổi hàng hóa. Những nét giống nhau mà khách đến đảo nhận thấy có thể là dấu tích của chính lịch sử vùng hồ.\r\n"
+          ]
+        ],
+        [
+          138,
+          1,
+          [
+            "Nhưng khi một thứ tiếng không còn được truyền cho trẻ nhỏ, có những điều người ta khó lòng tìm lại chỉ bằng cách mở một cuốn sổ cũ.\r\n"
+          ]
+        ],
+        [
+          140,
+          1,
+          [
+            "### Tiếng nói từng được dùng ở Uros Chulluni\r\n"
+          ]
+        ],
+        [
+          142,
+          1,
+          [
+            "Theo hồ sơ của Bộ Văn hóa Peru, ở Uros Chulluni, tiếng Uro vẫn còn được dùng như tiếng mẹ đẻ cho đến thập niên 1920. Nhóm nghiên cứu về cư dân cao nguyên cũng dẫn một ghi nhận về việc dùng tiếng Uruquilla ở vịnh Puno đến năm 1929. Ngày nay, tiếng Aymara chiếm ưu thế. Nhiều người còn nói tiếng Tây Ban Nha.\r\n"
+          ]
+        ],
+        [
+          146,
+          1,
+          [
+            "Tên Uruquilla, cũng được ghi là Uroquilla, xuất hiện trong những câu chuyện về lịch sử ngôn ngữ vùng hồ. Khi nói một tiếng đã mất đi, điều quan trọng là nói rõ ở đâu và trong cộng đồng nào.\r\n"
+          ]
+        ],
+        [
+          148,
+          1,
+          [
+            "Bên kia biên giới, tại Santa Ana de Chipaya ở Bolivia, các nhà nghiên cứu vẫn ghi nhận người nói tiếng Chipaya, một ngôn ngữ cùng họ Uru–Chipaya. Không thể lấy tình hình ở một làng của Peru để nói thay cho cả vùng cao nguyên.\r\n"
+          ]
+        ],
+        [
+          150,
+          1,
+          [
+            "Khi một gia đình đổi tiếng nói trong nhà, những truyện kể, tên chim, tên cá và cách gọi từng phần của cây sậy có thể đi theo những con đường khác nhau. Có tên được dịch, có tên được giữ lại, có tên chỉ người lớn tuổi còn nhớ.\r\n"
+          ]
+        ],
+        [
+          152,
+          1,
+          [
+            "Một người có thể trở về đúng bãi sậy nơi ông bà mình từng làm việc mà không còn biết ông bà đã gọi nơi ấy là gì.\r\n"
+          ]
+        ],
+        [
+          154,
+          1,
+          [
+            "Ở Peru đã có những sáng kiến tìm lại tiếng nói cũ với sự hỗ trợ của Bộ Văn hóa. Mong muốn ấy xuất phát từ chính những người ngày nay vẫn dùng tiếng Aymara trong sinh hoạt.\r\n"
+          ]
+        ],
+        [
+          156,
+          1,
+          [
+            "Một lời buộc tội rằng họ chỉ đóng vai người Uros trước du khách vì thế bỏ qua cả những việc họ làm khi du khách đã về.\r\n"
+          ]
+        ],
+        [
+          158,
+          1,
+          [
+            "Dẫu vậy, trong một cuộc tranh chấp, kể lại lịch sử gia đình có thể chưa đủ sức thuyết phục người đứng ngoài. Điều ấy phần nào giải thích sự quan tâm mà các nghiên cứu về tổ tiên nhận được ở Puno.\r\n"
+          ]
+        ],
+        [
+          160,
+          1,
+          [
+            "Liệu một mẫu DNA có thể giúp người ta lần theo những mối liên hệ đã bị che khuất khi cả một cộng đồng đổi tiếng nói?\r\n"
+          ]
+        ],
+        [
+          162,
+          1,
+          [
+            "### Cỗ máy thời gian của José Sandoval\r\n"
+          ]
+        ],
+        [
+          164,
+          1,
+          [
+            "Dự án Genographic khởi động năm 2005 với tham vọng lần theo những cuộc di chuyển của con người qua các thế hệ. Một trong những nơi các nhà nghiên cứu tìm đến là cao nguyên nằm giữa Peru và Bolivia.\r\n"
+          ]
+        ],
+        [
+          166,
+          1,
+          [
+            "José Raúl Sandoval, tác giả đứng tên đầu trong bài báo về người Uros công bố năm 2013, cũng có một phần lịch sử gia đình ở vùng hồ.\r\n"
+          ]
+        ],
+        [
+          168,
+          1,
+          [
+            "Ông là người Aymara, sinh ra bên bờ Titicaca. Những tên làng xuất hiện trong bảng số liệu của nhóm ông cũng là tên những nơi cư dân quanh hồ có thể kể cho nhau nghe về họ hàng của mình.\r\n"
+          ]
+        ],
+        [
+          170,
+          1,
+          [
+            "Nhìn trên một khoảng thời gian đủ dài, các nhóm cư dân ở châu Mỹ có chung nhiều tổ tiên. Nhưng biết rằng hai gia đình có họ với nhau là một chuyện. Biết họ gặp nhau ở nhánh nào của cây gia đình lại là chuyện khác.\r\n"
+          ]
+        ],
+        [
+          172,
+          1,
+          [
+            "Một câu chuyện về nguồn gốc có thể bắt đầu ở bờ hồ, một câu chuyện khác bắt đầu ở vùng đất thấp. Càng lùi xa, địa danh gắn với một đời người càng khó xác định chỉ từ những gì con cháu họ mang theo.\r\n"
+          ]
+        ],
+        [
+          174,
+          1,
+          [
+            "Ngay cả khi mở rộng câu chuyện đến những cuộc di cư qua châu Á và xa hơn nữa, về châu Phi, ta vẫn chưa trả lời được câu hỏi gần gũi hơn của các gia đình ở Puno.\r\n"
+          ]
+        ],
+        [
+          176,
+          1,
+          [
+            "Sandoval từng ví von: _Nói chung, nếu chúng ta sử dụng DNA như một cỗ máy thời gian để quay lại quá khứ, chúng ta sẽ thấy tất cả chúng ta đều có quan hệ với nhau._\r\n"
+          ]
+        ],
+        [
+          178,
+          1,
+          [
+            "Trong công trình công bố trên _PLOS ONE,_ nhóm của ông phân tích mẫu của 388 người ở 22 địa điểm hoặc cộng đồng tại Peru và Bolivia. Con số 388 bao gồm cả những người thuộc các nhóm được đem ra so sánh, chứ không phải 388 người Uros trên các đảo nổi.\r\n"
+          ]
+        ],
+        [
+          180,
+          1,
+          [
+            "Trong số những người tham gia có cư dân vịnh Puno ở Peru và các cộng đồng Uru–Chipaya, Uru–Poopó ở Bolivia. Một trong những điều nhóm nghiên cứu muốn biết là người Uros ở những nơi ấy giống nhau đến mức nào.\r\n"
+          ]
+        ],
+        [
+          182,
+          1,
+          [
+            "## DNA cho biết gì về nguồn gốc người Uros?\r\n"
+          ]
+        ],
+        [
+          184,
+          1,
+          [
+            "Ta có thể vẽ một cây gia đình bắt đầu từ mình, rồi lần ngược về mẹ, bà ngoại, mẹ của bà ngoại. Đó là một đường đi qua mỗi thế hệ. Nếu quay lại chỗ bà ngoại rồi rẽ sang cha của bà, ta đã đi sang một nhánh khác.\r\n"
+          ]
+        ],
+        [
+          186,
+          1,
+          [
+            "Nghiên cứu của Sandoval lần theo dòng mẹ qua DNA ty thể và dòng cha qua các dấu hiệu trên nhiễm sắc thể Y. Nhìn vào cái cây vừa vẽ, ta thấy ngay vì sao việc đọc cả hai dòng vẫn còn để lại rất nhiều nhánh chưa được kể đến.\r\n"
+          ]
+        ],
+        [
+          188,
+          1,
+          [
+            "Hai đường ấy có thể giúp nhận ra những liên hệ xa xưa giữa các cộng đồng ngày nay sống cách nhau hàng trăm kilômét. Chúng không thể cho biết một người học nghề đan sậy từ ai, nói thứ tiếng nào với con hay muốn được gọi bằng tên gì.\r\n"
+          ]
+        ],
+        [
+          190,
+          1,
+          [
+            "### Những dòng tổ tiên riêng và những nhánh chung\r\n"
+          ]
+        ],
+        [
+          192,
+          1,
+          [
+            "Khi so sánh kết quả, nhóm nghiên cứu nhận thấy một số dòng ở người Uros khác biệt với phần lớn các nhóm cư dân Andes được khảo sát. Đồng thời, họ cũng tìm thấy những dòng chung với người Aymara và Quechua sống quanh hồ.\r\n"
+          ]
+        ],
+        [
+          194,
+          1,
+          [
+            "Kết quả thứ hai phù hợp với những gì sử liệu và các gia đình kể về giao lưu trong vùng. Lấy nhau, chuyển chỗ ở và gây dựng một gia đình trên bờ bên kia của hồ đều có thể để lại dấu vết qua nhiều đời.\r\n"
+          ]
+        ],
+        [
+          196,
+          1,
+          [
+            "Điều đáng chú ý là các nhóm Uros ở Peru và Bolivia cũng khác nhau. Nếu gộp tất cả vào một cột duy nhất mang tên Uros, ta dễ bỏ qua chính điều mà cuộc khảo sát ở nhiều địa điểm giúp nhận ra.\r\n"
+          ]
+        ],
+        [
+          198,
+          1,
+          [
+            "Còn giả thuyết về Amazon thì sao? Trong phép so sánh của nhóm Sandoval, người Uros có quan hệ gần hơn với các nhóm Aymara và Quechua quanh Titicaca so với những nhóm nói tiếng Arawak ở Amazon được đưa vào nghiên cứu.\r\n"
+          ]
+        ],
+        [
+          200,
+          1,
+          [
+            "Điều đó khiến ta phải dè dặt với câu chuyện về một cuộc di cư duy nhất từ đầm lầy lên núi. Nó cũng không cho phép ta phủ nhận mọi cuộc gặp gỡ từng có giữa cư dân cao nguyên và vùng đất thấp.\r\n"
+          ]
+        ],
+        [
+          202,
+          1,
+          [
+            "Một dấu hiệu chỉ gặp trong một nhóm ở lần khảo sát này vẫn có thể được tìm thấy ở nơi khác trong một lần khảo sát rộng hơn. Và một dòng tổ tiên có lịch sử lâu đời chưa cho biết từ bao giờ con cháu của họ bắt đầu dựng nhà trên mặt nước.\r\n"
+          ]
+        ],
+        [
+          204,
+          1,
+          [
+            "Với những người muốn tìm hiểu mối liên hệ với cư dân xưa trên cao nguyên, điều có ý nghĩa là ngay giữa một vùng từng trải qua nhiều lần thay đổi về tiếng nói và quyền cai trị, một số dấu vết của các dòng tổ tiên cũ vẫn còn.\r\n"
+          ]
+        ],
+        [
+          206,
+          1,
+          [
+            "Trong phần tóm tắt, Sandoval và cộng sự cho rằng các nhóm Uros ở Peru và Bolivia có thể bắt nguồn từ những dòng cư dân Andes cổ. Theo cách giải thích của họ, sự mở rộng của nông nghiệp và sự hình thành những xã hội phức tạp ở Andes về sau đã làm thay đổi một phần thành phần dân cư ấy.\r\n"
+          ]
+        ],
+        [
+          208,
+          1,
+          [
+            "Đó là một giả thuyết về lịch sử dân cư. Nếu biến nó thành phép thử xem ai đủ tư cách nhận mình là người Uros, ta sẽ đòi ở công trình một câu trả lời mà cách nghiên cứu này không thể cung cấp.\r\n"
+          ]
+        ],
+        [
+          210,
+          1,
+          [
+            "### Peru đã công nhận điều gì vào năm 2018?\r\n"
+          ]
+        ],
+        [
+          212,
+          1,
+          [
+            "Lùi lại vài năm sẽ thấy việc công nhận người Uros không bắt đầu từ ngày bài báo của Sandoval xuất hiện.\r\n"
+          ]
+        ],
+        [
+          214,
+          1,
+          [
+            "Hệ thống thông tin môi trường quốc gia Peru lưu một văn bản năm 2011 về việc công nhận cộng đồng trên các đảo nổi của người Uros ở Puno là cộng đồng bản địa. Đến tháng 1 năm 2013, tri thức và cách sử dụng totora của người Uros vùng hồ được công nhận là di sản văn hóa quốc gia.\r\n"
+          ]
+        ],
+        [
+          216,
+          1,
+          [
+            "Bài báo trên _PLOS ONE_ ra tháng 9 năm ấy. Các kết quả nghiên cứu có thể được viện dẫn trong tranh luận về nguồn gốc, nhưng trình tự các sự kiện không cho phép kể rằng phải đợi đến khi có kết quả này, người Uros mới được thừa nhận.\r\n",
+            "\r\n",
+            "Ngày 15 tháng 2 năm 2018, công báo _El Peruano_ đăng Luật số 30729. Điều 1 công nhận người Uros sống trên các đảo nổi ở vịnh Puno, phía tây hồ Titicaca, cùng cộng đồng Uros Chulluni thuộc vùng Puno là một dân tộc bản địa có lịch sử lâu đời của Peru.\r\n"
+          ]
+        ],
+        [
+          220,
+          1,
+          [
+            "Điều 2 đặt việc bảo vệ cộng đồng, đặc biệt là khôi phục văn hóa và ngôn ngữ, vào hàng những việc vì lợi ích quốc gia và cần thiết đối với công chúng. Điều 3 giao việc thực hiện cho Bộ Văn hóa và chính quyền vùng Puno theo thẩm quyền.\r\n"
+          ]
+        ],
+        [
+          222,
+          1,
+          [
+            "Cả 3 điều đều không đặt ra yêu cầu xét nghiệm DNA. Cũng không có điều khoản nào bãi bỏ khu bảo tồn quốc gia Titicaca. Trong hồ sơ về người Uro, Bộ Văn hóa Peru còn mô tả những đảo có cư dân sinh sống bên trong khu bảo tồn ấy.\r\n"
+          ]
+        ],
+        [
+          224,
+          1,
+          [
+            "Với người đi cắt sậy, câu hỏi thực tế vẫn là họ được lấy sậy ở đâu, vào lúc nào và có tiếng nói ra sao khi các quy định thay đổi. Muốn biết những quyền cụ thể ấy, phải đọc thêm các quy định quản lý tài nguyên ở địa phương.\r\n"
+          ]
+        ],
+        [
+          226,
+          1,
+          [
+            "Có một điều rất đáng chú ý trong cách đạo luật gọi tên cộng đồng. Những người sống trên đảo và những người ở Uros Chulluni cùng xuất hiện trong một điều luật. Không ai phải dọn nhà ra giữa hồ để được nhắc đến.\r\n"
+          ]
+        ],
+        [
+          228,
+          1,
+          [
+            "### Khi nước rút khỏi bãi sậy\r\n"
+          ]
+        ],
+        [
+          230,
+          1,
+          [
+            "Đối với một gia đình trên đảo, [biến đổi khí hậu](https://nhavan.vn/bai-viet/hien-tuong-vom-nhiet) có thể gợi lên một câu hỏi rất cụ thể. Nếu mực nước tiếp tục xuống thấp, còn có thể chèo thuyền theo lối cũ để đến bãi sậy không?\r\n"
+          ]
+        ],
+        [
+          232,
+          1,
+          [
+            "Mực nước ở Titicaca thay đổi theo lượng mưa, lượng nước từ các sông đổ về và lượng nước bốc hơi. Một khoảng nước đủ sâu cho thuyền đi qua vào mùa này có thể trở thành chỗ mắc cạn vào mùa khác.\r\n"
+          ]
+        ],
+        [
+          234,
+          1,
+          [
+            "Những năm khô hạn khiến người ta quan tâm đến vai trò của El Niño. Nhưng muốn giải thích một đợt nước rút cụ thể, cần xem mưa đã thiếu bao nhiêu, ở phần nào của lưu vực và trong bao lâu. Chỉ gọi tên một hiện tượng khí hậu trên Thái Bình Dương chưa cho ta biết tình hình ở từng bãi sậy.\r\n"
+          ]
+        ],
+        [
+          236,
+          1,
+          [
+            "Totora mọc ở vùng nước nông. Khi ranh giới giữa bờ và nước dịch chuyển, nơi người ta vẫn quen cắt sậy có thể thay đổi theo. Mà người làm đảo cần đến sậy mới cả khi không dựng thêm một ngôi nhà nào.\r\n"
+          ]
+        ],
+        [
+          238,
+          1,
+          [
+            "Những lớp sậy dưới đáy đảo vẫn mục dần. Nếu phải đi xa hơn mới lấy được vật liệu, mỗi lần bồi nền sẽ tốn thêm công và thời gian. Nếu đường thuyền bị ngắt quãng, ngay việc chở sậy về cũng thành chuyện đáng lo.\r\n"
+          ]
+        ],
+        [
+          240,
+          1,
+          [
+            "Ở đây có một nghịch cảnh. Hòn đảo có thể nổi lên hay hạ xuống cùng mặt nước, còn bến thuyền trên bờ thì đứng yên. Chỉ một thay đổi ở đoạn cuối đường đi cũng có thể ảnh hưởng đến cả chuyến chở khách hoặc đưa hàng ra chợ.\r\n"
+          ]
+        ],
+        [
+          242,
+          1,
+          [
+            "Người đánh cá và người săn chim nước lại quan tâm đến những thay đổi khác. Cá còn tìm đến vùng nước cũ không? Chim còn làm tổ trong những đám sậy ấy không? Câu trả lời có thể khác nhau giữa những nơi chỉ cách nhau một chuyến thuyền.\r\n"
+          ]
+        ],
+        [
+          244,
+          1,
+          [
+            "Một gia đình có thêm thu nhập từ khách tham quan sẽ xoay xở khác với gia đình sống xa tuyến du lịch. Bởi vậy, từ một con số đo mực nước hồ, ta chưa thể suy ra bữa ăn hay thu nhập của mọi gia đình đều đã thay đổi như nhau.\r\n"
+          ]
+        ],
+        [
+          246,
+          1,
+          [
+            "Nếu muốn biết hòn đảo còn ở được bao lâu, có lẽ phải hỏi cả người bồi nền lần gần nhất. Họ đã đi bao xa để lấy sậy, mất bao lâu để chở về và đến khi nào lại phải đi?\r\n"
+          ]
+        ],
+        [
+          248,
+          1,
+          [
+            "## Điều được truyền lại trên một hòn đảo\r\n"
+          ]
+        ],
+        [
+          250,
+          1,
+          [
+            "Khả năng [thích nghi](https://nhavan.vn/bai-viet/thich-nghi-bat-dinh) của người Uros thường được kể qua hình ảnh những ngôi nhà có thể di chuyển khi gặp nguy hiểm. Nhưng còn một sự thay đổi ít dễ nhìn thấy hơn. Có những người đã lên bờ, chuyển sang làm nông, nói một thứ tiếng khác mà vẫn kể cho con nghe về gia đình mình trên hồ.\r\n"
+          ]
+        ],
+        [
+          252,
+          1,
+          [
+            "Một phần ký ức ấy khó tìm lại khi tiếng Uro không còn được nói trong nhà. Một phần khác nằm trong những công việc người ta vẫn có thể học bằng cách đi theo cha mẹ ra bãi sậy.\r\n"
+          ]
+        ],
+        [
+          254,
+          1,
+          [
+            "Nghiên cứu về tổ tiên, ghi chép của những người từng đến vùng hồ và đạo luật năm 2018 mỗi thứ giữ lại một phần câu chuyện. Không tài liệu nào có thể thay người sống ở đó quyết định con cái họ rồi sẽ ở trên đảo hay trên bờ.\r\n"
+          ]
+        ],
+        [
+          256,
+          1,
+          [
+            "Nếu chỉ muốn giữ cho cảnh trên hồ giống hệt một tấm ảnh cũ, ta sẽ lúng túng trước một gia đình mua thuyền máy để chở khách hay gửi con vào thành phố đi học.\r\n"
+          ]
+        ],
+        [
+          258,
+          1,
+          [
+            "Còn nếu điều muốn giữ là khả năng tự chọn cách sống, thì chất lượng nước, đường đến bãi sậy và quyền tham gia quản lý hồ cũng quan trọng như việc lưu lại tên gọi của từng thứ cây bằng tiếng Uro.\r\n"
+          ]
+        ],
+        [
+          260,
+          1,
+          [
+            "Những cọng sậy mà người đầu tiên đặt xuống làm nền hẳn đã mục từ lâu. Điều giúp một hòn đảo còn nổi là vẫn có người biết tìm sậy ở đâu và bồi lớp mới lên như thế nào.\r\n"
+          ]
+        ]
+      ],
+      "saved": "2027-01-02T15:46:04.911826+07:00"
+    }
+  },
+  "kind": "edit",
+  "task": "G33 · lo03 theo v1.3.29. Chỉ các bài trong phiếu. QA độc lập sau biên tập.",
+  "next": "QA độc lập các tệp đã sửa",
+  "closed": "2027-01-02T15:46:04.911826+07:00"
+}
